@@ -746,6 +746,8 @@ const NOT_A_NEAR_MISS = [
   // a politician's plane ride to a ball game
   ['Mullin defends use of government plane to go to college football game after ground stop', 'sports', 'football'],
   ['Mullin flew to football game less than 24 hours after FAA ground stop', 'sports', 'football'],
+  // the same story as AP titled it later in the day, with no sport named
+  ['Mullin defends use of government plane to go to LSU-Texas game after ground stop', 'format', 'defends'],
   // a game called off, not a power grid
   ["EWU Women's basketball game against UC Irvine canceled due to power outage", 'sports', 'basketball'],
   // an explainer of a rumor, a research feature, a trade feature, an explainer

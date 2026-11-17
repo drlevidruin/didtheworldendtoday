@@ -668,6 +668,8 @@ export const EXCLUDE_FAMILIES = [
       // "How travel advisors responded to the ground stop": a feature about the reaction, not the near miss
       // (the exact forms, so "reactor", "responsible" and "handler" do not count)
       { pattern: 'how\\b[^.?!]{0,50}\\b(?:respon(?:d|ds|ded|ding|se|ses)|react(?:s|ed|ing|ion|ions)?|handle|handles|handled|handling)', label: 'how they responded' },
+      // someone defending what they did after the near miss (a senator's plane ride to a game) is the reaction, not the news
+      'defends', 'defended',
       // clips and animations, often an old one a news site dated again today
       { pattern: 'time-?lapse|animation', label: 'video feature' },
       // a planned outage is a utility notice, not an incident ("unplanned" and "unscheduled" are not caught)
