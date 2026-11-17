@@ -1,12 +1,13 @@
 // The shape of the repository itself: config against the spec, the package file,
-// the workflow, the build stub, and the writing rules.
+// the workflow, the public data copy, and the writing rules. The site build has
+// its own file, site.test.mjs.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { config } from '../scripts/config.mjs';
-import { build, publicCopy } from '../scripts/build.mjs';
-import { fixture, readJson, REPO, tmpRoot } from './helpers.mjs';
+import { publicCopy } from '../scripts/build.mjs';
+import { fixture, readJson, REPO } from './helpers.mjs';
 
 const cfg = config();
 const pkg = readJson(path.join(REPO, 'package.json'));
@@ -57,11 +58,12 @@ test('the headline cap is gentle: every query is a plain search string', () => {
 
 // ---- package.json ----------------------------------------------------------------
 
-test('package.json: ESM, Node 22, three scripts, two small dependencies', () => {
+test('package.json: ESM, Node 22, four scripts, two small dependencies', () => {
   assert.equal(pkg.type, 'module');
   assert.match(pkg.engines.node, />=\s?22/);
   assert.equal(pkg.scripts.update, 'node scripts/update.mjs');
   assert.equal(pkg.scripts.build, 'node scripts/build.mjs');
+  assert.equal(pkg.scripts.serve, 'node scripts/serve.mjs');
   assert.match(pkg.scripts.test, /^node --test /);
   assert.deepEqual(Object.keys(pkg.dependencies).sort(), ['@resvg/resvg-js', 'fast-xml-parser']);
   assert.equal(pkg.devDependencies, undefined);
@@ -91,6 +93,7 @@ test('workflow: triggers, concurrency, permissions, environment', () => {
   assert.match(workflow, /permissions:\s*\n\s*contents: write\s*\n\s*pages: write\s*\n\s*id-token: write/);
   assert.match(workflow, /SITE_URL: https:\/\/didtheworldendtoday\.com/);
   assert.match(workflow, /X_BEARER_TOKEN: \$\{\{ secrets\.X_BEARER_TOKEN \}\}/);
+  assert.match(workflow, /X_DAILY_BUDGET_USD: \$\{\{ vars\.X_DAILY_BUDGET_USD \}\}/);
   assert.match(workflow, /environment:\s*\n\s*name: github-pages/);
   const jobsText = workflow.slice(workflow.indexOf('\njobs:\n') + 7);
   assert.deepEqual([...jobsText.matchAll(/^  ([a-z_-]+):\s*$/gm)].map((m) => m[1]), ['update'], 'one job only');
@@ -134,26 +137,15 @@ test('workflow: current action versions, and no secret besides the optional X to
   assert.ok(!/\$\{\{\s*github\.event\.(?:issue|pull_request|comment)/.test(workflow), 'no untrusted text is put into a script');
 });
 
-// ---- the build stub --------------------------------------------------------------
+// ---- the public copy of the data ----------------------------------------------------
 
-test('build stub: writes the page and a public copy of the data, with nothing blank', () => {
-  const root = tmpRoot('dtwet-build-');
-  const none = build(root);
-  assert.equal(none.hasData, false);
-  assert.deepEqual(readJson(path.join(root, 'dist', 'api', 'today.json')), {});
-
-  fs.mkdirSync(path.join(root, 'data'), { recursive: true });
+test('the public data copy keeps what the page needs and drops the per-source status', () => {
   const latest = { schema: 1, score: 18, fired: ['grid'], stories: [{ id: 'a', title: 'x' }], sources: { google: { ok: true } } };
-  fs.writeFileSync(path.join(root, 'data', 'latest.json'), JSON.stringify(latest));
-  const out = build(root);
-  assert.equal(out.hasData, true);
-  const today = readJson(path.join(root, 'dist', 'api', 'today.json'));
-  assert.deepEqual(today, publicCopy(latest));
+  const today = publicCopy(latest);
+  assert.equal(today.score, 18);
+  assert.deepEqual(today.stories, latest.stories);
   assert.ok(!('sources' in today), 'per-source status stays private');
-  const html = fs.readFileSync(path.join(root, 'dist', 'index.html'), 'utf8');
-  assert.match(html, /<h1>ALMOST\.<\/h1>/);
-  assert.match(html, /<!-- If the world has ended and this still says ALMOST\., sorry\. We'll update it when we're back\. -->/);
-  for (const bad of ['undefined', 'NaN', '[object']) assert.ok(!html.includes(bad) && !JSON.stringify(today).includes(bad), bad);
+  assert.ok('sources' in latest, 'the input is not touched');
 });
 
 // ---- writing rules ---------------------------------------------------------------
@@ -167,7 +159,7 @@ function* files(dir) {
     const full = path.join(dir, name);
     const stat = fs.statSync(full);
     if (stat.isDirectory()) yield* files(full);
-    else if (name !== 'package-lock.json' && !name.endsWith('.png')) yield full;
+    else if (name !== 'package-lock.json' && !/\.(?:png|woff2|ttf)$/.test(name)) yield full;
   }
 }
 

@@ -19,6 +19,7 @@ permissions:
 env:
   SITE_URL: https://didtheworldendtoday.com
   X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+  X_DAILY_BUDGET_USD: ${{ vars.X_DAILY_BUDGET_USD }}
 
 jobs:
   update:

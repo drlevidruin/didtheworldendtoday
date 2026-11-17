@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-17T04:41:57.645Z",
-  "etDate": "2026-11-16",
-  "etStamp": "2026-11-16 23:41 ET",
+  "buildTime": "2026-11-17T05:11:38.976Z",
+  "etDate": "2026-11-17",
+  "etStamp": "2026-11-17 00:11 ET",
   "score": 74,
   "fired": [
     "flights",
@@ -31,21 +31,34 @@
       "points": 6
     }
   ],
-  "change": null,
-  "yesterday": null,
+  "change": 0,
+  "yesterday": {
+    "date": "2026-11-16",
+    "score": 74,
+    "fired": [
+      "flights",
+      "hacks",
+      "internet",
+      "space",
+      "earth",
+      "markets",
+      "ai",
+      "germs"
+    ]
+  },
   "record": {
     "date": "2026-11-16",
     "score": 74
   },
-  "headlinesRead": 357,
-  "lastSuccessAt": "2026-11-17T04:41:57.645Z",
+  "headlinesRead": 282,
+  "lastSuccessAt": "2026-11-17T05:11:38.976Z",
   "rollingFallback": false,
   "cats": {
     "space": 1,
     "flights": 8,
     "earth": 4,
-    "hacks": 11,
-    "internet": 24,
+    "hacks": 12,
+    "internet": 23,
     "ai": 2,
     "germs": 4,
     "markets": 4,
@@ -76,13 +89,7 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "SFO",
-          "hub": true,
-          "reason": "low ceilings"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
       "groundDelays": 2,
       "closures": 0,
@@ -110,8 +117,8 @@
           "description": "All Systems Operational"
         },
         {
-          "id": "claude",
-          "name": "Claude",
+          "id": "chatbot",
+          "name": "a popular AI chatbot",
           "indicator": "minor",
           "description": "Partially Degraded Service"
         },
@@ -178,15 +185,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 77,
+      "count": 0,
       "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
-      "lastOkAt": "2026-11-17T04:41:57.645Z"
+      "lastOkAt": "2026-11-17T05:11:38.976Z"
     },
     "bing": {
       "ok": true,
-      "count": 270,
+      "count": 272,
       "error": null,
-      "lastOkAt": "2026-11-17T04:41:57.645Z"
+      "lastOkAt": "2026-11-17T05:11:38.976Z"
     },
     "gdelt": {
       "ok": false,
@@ -198,37 +205,37 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "lastOkAt": "2026-11-17T04:41:57.645Z"
+      "lastOkAt": "2026-11-17T05:11:38.976Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-17T04:41:57.645Z"
+      "lastOkAt": "2026-11-17T05:11:38.976Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-17T04:41:57.645Z"
+      "lastOkAt": "2026-11-17T05:11:38.976Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-17T04:41:57.645Z"
+      "lastOkAt": "2026-11-17T05:11:38.976Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-17T04:41:57.645Z"
+      "lastOkAt": "2026-11-17T05:11:38.976Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-17T04:41:57.645Z"
+      "lastOkAt": "2026-11-17T05:11:38.976Z"
     },
     "x": {
       "ok": true,
@@ -241,7 +248,7 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-17T04:41:57.645Z"
+      "lastOkAt": "2026-11-17T05:11:38.976Z"
     }
   },
   "stories": [
@@ -362,15 +369,16 @@
       "source": "East Bay Times",
       "publishedAt": "2026-11-16T09:21:00.000Z",
       "firstSeenAt": "2026-11-17T04:14:48.722Z",
-      "outlets": 5,
+      "outlets": 6,
       "outletNames": [
         "East Bay Times",
         "PennLive",
         "apnews.com",
         "The Baltimore Sun",
-        "Los Angeles Daily News"
+        "Los Angeles Daily News",
+        "Associated Press News"
       ],
-      "score": 3.19
+      "score": 3.44
     },
     {
       "id": "e57fc73d6ac8",
@@ -1039,6 +1047,21 @@
       "score": 1.06
     },
     {
+      "id": "b8337388826c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Major bank customers report outages across country and Michigan",
+      "url": "https://www.jsonline.com/story/news/2026/11/16/major-bank-customers-outages-country-michigan/92813201007/",
+      "source": "Milwaukee Journal Sentinel",
+      "publishedAt": "2026-11-16T13:59:00.000Z",
+      "firstSeenAt": "2026-11-17T05:11:38.976Z",
+      "outlets": 1,
+      "outletNames": [
+        "Milwaukee Journal Sentinel"
+      ],
+      "score": 1.05
+    },
+    {
       "id": "c29b16cf74e7",
       "cat": "internet",
       "kind": "news",
@@ -1144,21 +1167,6 @@
       "score": 0.99
     },
     {
-      "id": "38fb16cfc41c",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft Explains 3 Reasons Behind Global Outage: Why Teams, Outlook And More Stopped Working",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaUVHVWRkSUVxUWxLODNvdm0ycjgwLUdwTlcycGRhaUdTWE1yeFJ4WXpraXktNkJCQjVYcWphN2dCMVVwWG5lVHNEX0Itak5rQUZkajZQWmpfY2NBZHpjY25nY3RUY1JWNmNqcFNJTWg4S0RNVHkzZ2JrcnRzZ2NUN3piaFZGaGNqZTlLVUtZVHl4cU0wYi16M095UDlnOWtEYWVXTHFpOENTekt6REtzclYzdnFjWHlhcmg4cThsX0xOMWdfV0tHRm53RjdGQU1aZEl6STFmRERNU0hqWDhvQ0ljVEZSNGZDN1E3N2dVQdIB9AFBVV95cUxPTmVaNEwyUHRUbDZoSzJCcVlSVEdIZWFkZ3M5VlNZV3lFclRZQlF5QUh3QmttTU8tYVU0dWthNllDa2l2VnlkQzl0SWFnWVJ0WGNmRjN6SzhLVnFZdXprNkRMMml0X29SaE40bXhVaUtpaFpIRVdrYml0QkstSl9hdkZGWDN1a2E0VUExTGV1R0FHazByX1BjUUM4d2pYaVZOWnEtSWtqdWp6V24xam1ITmdQU21MamhudUNhUGZuYWlOWTk3T2dwcGlwbEdGNEZTeE1rY2E5aGg4dUhzY1RPUEdxdVowWjNsc3ptMFdxWHlwSDV0?oc=5",
-      "source": "Times Now",
-      "publishedAt": "2026-11-16T10:26:45.000Z",
-      "firstSeenAt": "2026-11-17T04:41:57.645Z",
-      "outlets": 1,
-      "outletNames": [
-        "Times Now"
-      ],
-      "score": 0.97
-    },
-    {
       "id": "9c193d6b9dcb",
       "cat": "earth",
       "kind": "news",
@@ -1191,6 +1199,21 @@
       "score": 0.79
     },
     {
+      "id": "a2cf99615a28",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Undersea Volcanic Eruption Adds New Land to Iwoto Island in Tokyo",
+      "url": "https://japannews.yomiuri.co.jp/science-nature/environment/20261117-359326/",
+      "source": "The Japan News",
+      "publishedAt": "2026-11-16T15:47:00.000Z",
+      "firstSeenAt": "2026-11-17T05:11:38.976Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Japan News"
+      ],
+      "score": 0.78
+    },
+    {
       "id": "cab3e4329fac",
       "cat": "earth",
       "kind": "news",
@@ -1204,23 +1227,6 @@
         "The Irish Sun"
       ],
       "score": 0.77,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
-    },
-    {
-      "id": "9998ba6fb947",
-      "cat": "earth",
-      "kind": "news",
-      "title": "M7.1 Earthquake Strikes Maluku, Poses No Tsunami Threat",
-      "url": "https://en.tempo.co/read/2123786/m7-1-earthquake-strikes-maluku-poses-no-tsunami-threat",
-      "source": "Tempo.co English",
-      "publishedAt": "2026-11-16T13:21:00.000Z",
-      "firstSeenAt": "2026-11-17T04:41:57.645Z",
-      "outlets": 1,
-      "outletNames": [
-        "Tempo.co English"
-      ],
-      "score": 0.74,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
     }

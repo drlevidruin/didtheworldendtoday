@@ -154,3 +154,9 @@ export function safeUrl(u) {
     return null;
   }
 }
+
+// First letter up, the rest untouched: 'a popular AI chatbot' -> 'A popular AI chatbot'.
+export function capFirst(text) {
+  const t = String(text ?? '');
+  return t.charAt(0).toUpperCase() + t.slice(1);
+}

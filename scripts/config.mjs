@@ -118,7 +118,11 @@ export const CATEGORIES = [
       /\b(?:United|Delta|American Airlines|Southwest|JetBlue|Alaska Airlines|Spirit|Frontier|Ryanair|easyJet|Lufthansa|British Airways|Qantas|Air Canada|airlines?)\b[^.]{0,60}\b(?:outages?|technical (?:issues?|problems?)|tech issues?|technology issues?|computer (?:issues?|problems?)|delay(?:s|ed)? (?:departing )?flights)\b/i,
     ],
     reject: [],
-    captions: ["Nobody's going anywhere, which is technically safe."],
+    captions: [
+      "Nobody's going anywhere, which is technically safe.",
+      'The sky is open. The airlines would like a moment.',
+      'Somewhere, a very patient person is holding a boarding pass.',
+    ],
   },
   {
     id: 'hacks',
@@ -162,7 +166,11 @@ export const CATEGORIES = [
       // Threat reports and policy warnings are not incidents.
       /\bQ[1-4]\s+20\d\d\b|\b(?:underprepared|unprepared)\b/i,
     ],
-    captions: ['Your data is out there, making friends.'],
+    captions: [
+      'Your data is out there, making friends.',
+      'Your password is having the busiest week of its life.',
+      'The vault was fine. Then someone asked it nicely.',
+    ],
   },
   {
     id: 'internet',
@@ -194,7 +202,11 @@ export const CATEGORIES = [
     ],
     claim: [],
     reject: [/\bpower outages?\b/i, /\belectricity\b/i, /\bblackouts?\b/i],
-    captions: ['Half the internet is down. You found the other half.'],
+    captions: [
+      'Half the internet is down. You found the other half.',
+      'Have you tried turning the planet off and on again?',
+      'The cloud is just someone else\'s computer, and it is tired.',
+    ],
   },
   {
     id: 'space',
@@ -214,7 +226,11 @@ export const CATEGORIES = [
     ],
     claim: [],
     reject: [/\bmeteor showers?\b/i, /\bbuy\b/i],
-    captions: ['It missed. They always miss. So far.'],
+    captions: [
+      'It missed. They always miss. So far.',
+      'A very large rock just waved from a safe distance.',
+      "Physics says we're fine. Physics is undefeated so far.",
+    ],
   },
   {
     id: 'sun',
@@ -233,7 +249,11 @@ export const CATEGORIES = [
     ],
     claim: [],
     reject: [],
-    captions: ['The sun is having a moment.'],
+    captions: [
+      'The sun is having a moment.',
+      'The nearest star would like your attention.',
+      'Eight light minutes away and still making a scene.',
+    ],
   },
   {
     id: 'earth',
@@ -256,7 +276,11 @@ export const CATEGORIES = [
     ],
     claim: [],
     reject: [/\bstock|\bmarkets?\b/i],
-    captions: ['The ground has opinions today.'],
+    captions: [
+      'The ground has opinions today.',
+      'The planet shrugged. Everything on it noticed.',
+      'Tectonic plates are just slow arguments.',
+    ],
   },
   {
     id: 'markets',
@@ -286,7 +310,11 @@ export const CATEGORIES = [
       /\b(?:drug|clinical|trial|phase [123]|FDA|biotech|therapeutics|pharma\w*)\b/i,
       /\bmarket (?:size|share|research|report|outlook|analysis|trends?|to \d{4})\b|\b(?:to|by) 20[3-9]\d\b|\bCAGR\b/i,
     ],
-    captions: ['Line go down. Line usually comes back.'],
+    captions: [
+      'Line go down. Line usually comes back.',
+      'Somewhere, a chart is having a very dramatic afternoon.',
+      'The numbers are doing a bit. The numbers usually stop.',
+    ],
   },
   {
     id: 'ai',
@@ -309,7 +337,11 @@ export const CATEGORIES = [
       /\b(?:ChatGPT|Claude|Gemini|Copilot|Grok|OpenAI|Anthropic)\b[^.]{0,60}\b(?:down|outages?|glitch(?:es)?|disruptions?|failures?|not working|offline)\b/i,
     ],
     reject: [],
-    captions: ['The machines are learning. Slowly, we hope.'],
+    captions: [
+      'The machines are learning. Slowly, we hope.',
+      'The robot was asked to be helpful. It has questions.',
+      'Autocomplete has strong opinions today.',
+    ],
   },
   {
     id: 'grid',
@@ -332,7 +364,11 @@ export const CATEGORIES = [
     ],
     claim: [],
     reject: [/\b(?:media|TV|news|internet|social media|sports?) blackout\b/i, /\b90-day blackout\b/i],
-    captions: ['Somewhere, a very dark neighborhood.'],
+    captions: [
+      'Somewhere, a very dark neighborhood.',
+      'Have you tried candles? People used to love candles.',
+      'The electrons took the afternoon off.',
+    ],
   },
   {
     id: 'germs',
@@ -355,7 +391,11 @@ export const CATEGORIES = [
     ],
     claim: [],
     reject: [/\bhospitali[sz]\w*\b/i, /\bmistakes?\b|\btips\b|\bprotect\b/i],
-    captions: ['Something is spreading. Possibly just headlines.'],
+    captions: [
+      'Something is spreading. Possibly just headlines.',
+      'Wash your hands. Also, your feed.',
+      'Tiny things are making big plans.',
+    ],
   },
   {
     id: 'weather',
@@ -378,7 +418,11 @@ export const CATEGORIES = [
     ],
     claim: [],
     reject: [/\bawareness week\b/i, /\bwhat (?:watches|advisories|warnings)\b/i, /\bunderstanding\b/i, /\bstocks?\b|\bshares\b|\bsales\b/i],
-    captions: ['The sky is doing a bit.'],
+    captions: [
+      'The sky is doing a bit.',
+      'The atmosphere is just showing off now.',
+      'Clouds have entered their dramatic era.',
+    ],
   },
   {
     id: 'animals',
@@ -406,7 +450,11 @@ export const CATEGORIES = [
       // Team nicknames (Bears, Lions, Tigers, Sharks, Bulls) in a game report.
       /\b(?:NFL|NBA|NHL|MLB|NCAA|MLS|playoffs?|quarterback|touchdowns?|overtime|vs\.?|defeats?|beats?|wins?|loses?|scores?|rookie|coach)\b/i,
     ],
-    captions: ["The animals know something. They're not saying."],
+    captions: [
+      "The animals know something. They're not saying.",
+      'The animals have formed a committee.',
+      'Nature is writing a strongly worded letter.',
+    ],
   },
 ];
 
@@ -565,7 +613,8 @@ export const STATUS_PAGES = [
   { id: 'github', name: 'GitHub', host: 'www.githubstatus.com' },
   { id: 'cloudflare', name: 'Cloudflare', host: 'www.cloudflarestatus.com' },
   { id: 'openai', name: 'OpenAI', host: 'status.openai.com' },
-  { id: 'claude', name: 'Claude', host: 'status.claude.com' },
+  // Named by its role: the credit on /about is the only place the site says Claude.
+  { id: 'chatbot', name: 'a popular AI chatbot', host: 'status.claude.com', listed: false },
   { id: 'discord', name: 'Discord', host: 'discordstatus.com' },
   { id: 'reddit', name: 'Reddit', host: 'www.redditstatus.com' },
   { id: 'zoom', name: 'Zoom', host: 'www.zoomstatus.com' },

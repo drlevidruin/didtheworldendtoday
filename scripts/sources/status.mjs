@@ -4,7 +4,7 @@
 // none answers.
 import { statusRank } from '../lib/signals.mjs';
 import { etDate } from '../lib/time.mjs';
-import { clean } from '../lib/text.mjs';
+import { capFirst, clean } from '../lib/text.mjs';
 
 export const id = 'status';
 export const GAP_MS = 150;
@@ -32,9 +32,9 @@ export function statusSignal(page, reading, nowMs) {
     id: `sig:status:${page.id}:${etDate(nowMs)}`,
     kind: 'signal',
     cat: 'internet',
-    title: `${page.name} reports a ${reading.indicator} outage on its status page`,
+    title: `${capFirst(page.name)} reports a ${reading.indicator} outage on its status page`,
     url: `https://${page.host}/`,
-    source: `${page.name} status`,
+    source: `${capFirst(page.name)} status`,
     publishedAt: nowMs,
     rank: statusRank(reading.indicator),
     signal: { type: 'status', indicator: reading.indicator, page: page.id, description: reading.description },
