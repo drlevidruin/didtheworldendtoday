@@ -2528,3 +2528,24 @@ test('editor: the search and the categories are the editor\'s own bookkeeping, a
   assert.deepEqual(stateOf(s).bigTerms, ['older search', 'apple outage', 'icloud down', 'pixel outage']);
   assert.deepEqual(Object.keys(stateOf(s).bigCats).sort(), ['earth', 'grid', 'internet']);
 });
+
+test('editor: a big story only sent again starts no quiet hours, so an outage that trends all day does not keep its category quiet all day', async () => {
+  const s = setup({ stories: withBig(article(1)), state: lately() });
+  const client = fakeClient(answer(GOOD));
+  const first = await run(s, client);
+  assert.equal(first.lines[0], 'editor: breaking news: Apple outage, take 1: iCloud is back for some users');
+  assert.deepEqual(stateOf(s).bigCats, { internet: NOW });
+  // two hours on, a regular call sends the same big story again, with one plain story new to the day
+  const plain = story('p1', 'flights', 'Ground stop at a small airport for low clouds');
+  putDay(s, [...withBig(article(1)), plain]);
+  const regular = await run(s, client, { now: minutesAfter(120) });
+  assert.equal(regular.status, 'written', regular.lines.join(' | '));
+  assert.ok(regular.lines.every((l) => !l.includes('breaking news')), regular.lines.join(' | '));
+  assert.equal(sentAt(client, 1)[0].id, 'big1', 'the big story was sent again, first');
+  assert.deepEqual(stateOf(s).bigCats, { internet: NOW }, 'sent again, not sent first: the quiet hours still count from the first call');
+  // 3 hours and 1 minute after the first call, a new big internet story about another search breaks
+  putDay(s, [...withBig(article(1), article(2, 'icloud down')), plain]);
+  const late = await run(s, client, { now: minutesAfter(181) });
+  assert.equal(late.lines[0], 'editor: breaking news: Apple outage, take 2: iCloud is back for some users', late.lines.join(' | '));
+  assert.deepEqual(stateOf(s).bigCats, { internet: minutesAfter(181) });
+});

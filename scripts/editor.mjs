@@ -53,10 +53,11 @@
 // pacing does not apply, it may spend the reserve (the daily budget and the daily cap still stop it), and it is
 // made even when the stories are the same ids as at the last call, because a story that grew big changes no id.
 // At most EDITOR_BREAKING_MAX a day. It says "breaking news: <title>" before the call. Every call, breaking or
-// regular, sends every big story first, and afterwards remembers them in bigSent, their searches in bigTerms, and
-// the time of the call against each of their categories in bigCats. So a regular call that sends a big story of a
-// category starts that category's quiet hours again. The search and the category are the editor's own bookkeeping:
-// neither is sent to the model.
+// regular, sends every big story first, and afterwards remembers them in bigSent and their searches in bigTerms.
+// The first time a call sends a big story (its id and its search were not sent before), the time of the call goes
+// against its category in bigCats, and that starts the category's quiet hours. A big story that is only sent again,
+// as every regular call does while it stays big, starts nothing: an outage that trends all day does not keep its
+// category quiet all day. The search and the category are the editor's own bookkeeping: neither is sent to the model.
 //
 // When the API fails. A call that throws (an outage, an overload) counts in calls, because it was made, but not in
 // breakingCalls, and it adds no cost. failStreak counts the calls that threw in a row; a call that is answered,
@@ -69,8 +70,8 @@
 // breakingCalls, bigSent, bigTerms, bigCats, failStreak }. usd is today's spend in dollars: every answered call adds
 // what its usage costs at EDITOR_PRICES. lastCallAt is when the last call was made, breakingCalls counts the breaking
 // calls that were answered, bigSent holds the ids of the big stories already sent (at most EDITOR_BIG_SENT_MAX),
-// bigTerms their Google searches (at most EDITOR_BIG_TERMS_MAX), bigCats each category a big story was sent in, with
-// the time of the last answered call that sent one ({ "internet": "2026-11-17T15:00:00.000Z" }), and failStreak the
+// bigTerms their Google searches (at most EDITOR_BIG_TERMS_MAX), bigCats each category a big story was first sent in,
+// with the time of the last answered call that first sent one ({ "internet": "2026-11-17T15:00:00.000Z" }), and failStreak the
 // calls that threw in a row. All of it starts again with the Eastern day. A bigCats that is not an object is read as
 // empty, and an entry whose time is not a time as no entry.
 //
@@ -597,7 +598,8 @@ export async function runEditor({ client, now = Date.now(), dataDir, env = proce
     const sentBig = chosen.filter((s) => bigSet.has(s));
     state.bigSent = [...new Set([...state.bigSent, ...sentBig.map((s) => s.id)])].slice(-bigSentMax);
     state.bigTerms = withTerms(state.bigTerms, sentBig.map((s) => s.trendTerm), bigTermsMax);
-    state.bigCats = withCats(state.bigCats, sentBig, nowIso);
+    // Only a big story sent for the first time starts its category's quiet hours: one sent again starts nothing.
+    state.bigCats = withCats(state.bigCats, sentBig.filter((s) => !sentBefore.has(s.id) && !termSent(s)), nowIso);
     writeJsonIfChanged(f.state, state);
 
     if (!response || response.stop_reason !== 'end_turn') {
