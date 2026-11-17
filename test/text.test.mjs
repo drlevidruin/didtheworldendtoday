@@ -96,6 +96,17 @@ test('firstSentence: the text up to the first period that ends a sentence', () =
     ['"Gov. Healey" closed the roads. Snow kept falling.', '"Gov. Healey" closed the roads.'],
     // an ellipsis, then a space: the sentence ends there
     ['Wait... what happened. Next.', 'Wait...'],
+    // a closing quote or bracket after the period still ends the sentence, and goes with it
+    ['She said "It missed." Then left.', 'She said "It missed."'],
+    ['She said “It missed.” Then left.', 'She said “It missed.”'],
+    ['He called it ‘done.’ Then he left.', 'He called it ‘done.’'],
+    ['Planes were late (all of them.) Then it ended.', 'Planes were late (all of them.)'],
+    ['The sign read [closed.] Nobody came.', 'The sign read [closed.]'],
+    ['He said "Banks went dark."', 'He said "Banks went dark."'],
+    ['He said “Banks went dark.”', 'He said “Banks went dark.”'],
+    ['The rate was "3.5." Next.', 'The rate was "3.5."'],
+    // a closer with no space after it is not the end of a sentence
+    ['She said "stop."Then left. Next.', 'She said "stop."Then left.'],
   ];
   for (const [text, first] of cases) assert.equal(firstSentence(text), first, JSON.stringify(text));
   // the headline the card shows: sentence one, never "Still here."
