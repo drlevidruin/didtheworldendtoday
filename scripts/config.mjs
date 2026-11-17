@@ -810,8 +810,8 @@ export const X = {
     'is down': 'internet',
   },
   // Wording that holds one of those words and means something else. It is cut out before the words are looked for:
-  // "Bitcoin is down 5%" is a price, not an outage.
-  keywordVeto: [/\bis down\s+(?:\d|\$|by\b|from\b|to\b|about\b|nearly\b|over\b|more\b|less\b)/i],
+  // "Bitcoin is down 5%" is a price, not an outage, and "in breach of contract" is a broken deal, not a hack.
+  keywordVeto: [/\bis down\s+(?:\d|\$|by\b|from\b|to\b|about\b|nearly\b|over\b|more\b|less\b)/i, /\bbreach(?:es)?\s+of\b/i],
   minIntervalMinutes: 60,
   dailyBudgetUsd: 0.6, // override with X_DAILY_BUDGET_USD. The editor's 1.40 and this 0.60 make the owner's $2 a day.
   costPerPostRead: 0.005,

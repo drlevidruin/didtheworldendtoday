@@ -441,6 +441,9 @@ test('a headline that fits no category is filed by the first keyword it holds, a
   assert.equal(file('Electricity outage in the old town'), null, 'Internet down rejects an electricity outage');
   assert.equal(file('The S&P 500 is down 2.1% today'), null, 'a price');
   assert.equal(file('Bitcoin is down 5% after an outage at the exchange'), 'internet', 'the price is cut out, the outage still counts');
+  assert.equal(file('Judge finds company in breach of contract over pipeline deal'), null, 'a broken deal, not a hack');
+  assert.equal(file('Club says rival in breach of transfer rules'), null);
+  assert.equal(file('Data breach exposes millions of patient records'), 'hacks');
 });
 
 test('only an X post is filed by its keyword, and only after the quality and exclusion checks', () => {
