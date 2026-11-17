@@ -2526,12 +2526,11 @@ test('phase 6 tap targets: every control is at least 48px tall, a card and a hea
   assert.match(rule('.hla::after'), /content:"";position:absolute;inset:0/);
   // the donate link sits above the stretched link, so it can be tapped on its own
   assert.match(rule('.help'), /position:relative;z-index:1/);
-  // the source is two lines: the name on one line, with dots if it is too long, and the count under it
+  // the source is the name, on up to two lines so a long name is never cut short, and the count under it
   assert.match(rule('.src'), /min-width:0/);
-  assert.match(rule('.sn'), /display:block/);
-  assert.match(rule('.sn'), /white-space:nowrap/);
+  assert.match(rule('.sn'), /-webkit-line-clamp:2/);
   assert.match(rule('.sn'), /overflow:hidden/);
-  assert.match(rule('.sn'), /text-overflow:ellipsis/);
+  assert.doesNotMatch(rule('.sn'), /white-space:nowrap/);
   assert.match(rule('.sn'), /color:var\(--ink\)/);
   assert.match(rule('.sn'), /font-weight:700/);
   assert.match(rule('.sc'), /display:block/);
