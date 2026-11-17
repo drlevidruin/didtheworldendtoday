@@ -1,8 +1,8 @@
 // RSS: one item per day. The title is the day's headline and the description
 // lists its lines. Every line and source is escaped as text, every link is
 // checked, and the HTML inside each item is escaped once more because RSS
-// carries it as text.
-import { SITE_NAME, TAGLINE, shortDate } from './copy.mjs';
+// carries it as text. Dates are written in Eastern time with their real offset.
+import { SITE_NAME, TAGLINE, rfc822ET, shortDate } from './copy.mjs';
 import { esc, num, url } from './esc.mjs';
 
 export const FEED_DAYS = 30;
@@ -20,7 +20,7 @@ function itemHtml(day) {
 export function feedXml({ siteUrl, days, buildTime }) {
   const items = days.slice(0, FEED_DAYS).map((day) => {
     const link = `${siteUrl}/day/${day.date}/`;
-    const stamp = new Date(Date.parse(day.updatedAt) || Date.parse(buildTime) || 0).toUTCString();
+    const stamp = rfc822ET(Date.parse(day.updatedAt) || Date.parse(buildTime) || 0);
     return `<item>
 <title>${esc(day.headline)}</title>
 <link>${esc(link)}</link>
@@ -36,7 +36,7 @@ export function feedXml({ siteUrl, days, buildTime }) {
 <link>${esc(siteUrl)}/</link>
 <description>${esc(TAGLINE)}</description>
 <language>en-us</language>
-<lastBuildDate>${new Date(Date.parse(buildTime) || 0).toUTCString()}</lastBuildDate>
+<lastBuildDate>${rfc822ET(Date.parse(buildTime) || 0)}</lastBuildDate>
 <atom:link href="${esc(siteUrl)}/feed.xml" rel="self" type="application/rss+xml"/>
 ${items.join('\n')}
 </channel>

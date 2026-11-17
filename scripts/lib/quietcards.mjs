@@ -67,13 +67,19 @@ export function quietReason(story) {
 }
 
 // ---- where a quiet card points -----------------------------------------------
-// A quake that trips only on its size (M6.5 or more, PAGER green or missing, no
-// tsunami flag) is a quiet card with no link: nothing says anyone was hurt.
-// The link shows when PAGER says yellow, orange or red, when there is a tsunami
-// flag, or when the headline carries a disaster word (flood, wildfire,
-// hurricane, evacuation and the rest). It goes to the international Red Cross
-// and Red Crescent for a USGS quake outside the US, and to the US Red Cross for
-// everything else, a quake in a US state or territory included.
+// A quiet card links to a charity only when something says people were hurt.
+//
+// Our own quake headline is built from USGS fields, so only the instrument counts: PAGER
+// yellow, orange or red, or a tsunami flag. A quake that trips only on its size (M6.5 or
+// more, PAGER green or missing, no tsunami flag) is a quiet card with no link. The link
+// goes to the international Red Cross and Red Crescent for a quake outside the US, and to
+// the US Red Cross for a quake in a US state or territory.
+//
+// A story from a news site is read from its headline. It links only when the headline
+// reports harm to people or homes (damaged, destroyed, homes, evacuated, displaced and the
+// rest), and then by where it happened: the US Red Cross for a US place, the international
+// Red Cross and Red Crescent for a place abroad, and no link when no place is named. A
+// storm warning, a big quake that hurt no one and a forecast get the caption alone.
 
 const US_ABBREVIATIONS = new Set(
   'AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC PR VI GU AS MP'.split(' '),
@@ -95,8 +101,74 @@ export function isUsPlace(place) {
   return US_NAME_END.test(last) || US_NAME_START.test(text);
 }
 
-function hasDisasterWord(title) {
-  return KEYWORDS.test(String(title || '').replace(FALSE_FIRE, ' '));
+// Harm to people or homes, as a headline says it. "Damaging winds" is a forecast, not harm, so it is not here.
+const HARM = new RegExp(
+  '(?<![\\p{L}\\p{N}_])(?:' +
+    [
+      'damaged',
+      'destroy(?:s|ed)?',
+      'homes',
+      'evacuat(?:e|es|ed|ing|ions)', // "evacuation order lifted" is the end of harm, not a report of it
+      'displaced',
+      'injured',
+      'injuries',
+      'dead',
+      'deaths?',
+      'died',
+      'dies(?! down)', // "dies down" is a storm easing, not a death
+      'kills?',
+      'killed',
+      'fatalities',
+      'casualties',
+      'trapped',
+      'missing',
+    ].join('|') +
+    ')(?![\\p{L}\\p{N}_])',
+  'iu',
+);
+
+// A US place in a headline: a state, a territory, "U.S.", or a big city or region. A state
+// abbreviation counts only after a comma ("Moore, OK"), because "OK", "IN" and "OR" are words.
+const US_PLACES = new RegExp(
+  '(?<![\\p{L}\\p{N}_])(?:' +
+    [
+      'Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana',
+      'Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York',
+      'North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia',
+      'Washington State|Washington, D\\.?C\\.?|West Virginia|Wisconsin|Wyoming|Puerto Rico|Guam|U\\.S\\.|United States|USA',
+      'Los Angeles|San Francisco|Bay Area|San Diego|San Jose|Seattle|Portland|Las Vegas|Phoenix|Denver|Dallas|Houston|Austin|San Antonio|New Orleans',
+      'Chicago|Detroit|Atlanta|Miami|Tampa|Orlando|Charlotte|Nashville|Memphis|St\\. Louis|Kansas City|Minneapolis|Cleveland|Pittsburgh|Philadelphia',
+      'Baltimore|Boston|NYC|Gulf Coast|Midwest|Great Plains|Pacific Northwest|Northeast|East Coast|West Coast|Tornado Alley|Appalachia',
+    ].join('|') +
+    ')(?![\\p{L}\\p{N}_])',
+  'iu',
+);
+const US_ABBREVIATION_AFTER_COMMA = new RegExp(`,\\s*(?:${[...US_ABBREVIATIONS].join('|')})\\b`);
+const US_ALONE = /\b(?:US|USA)\b/; // capitals only: "us" is a word
+
+// A place outside the US, from a short list of where disasters turn up in the news.
+const ABROAD_PLACES = new RegExp(
+  '(?<![\\p{L}\\p{N}_])(?:' +
+    [
+      'Australia|NSW|New South Wales|Queensland|Tasmania|New Zealand|Indonesia|Japan|Philippines|India|Pakistan|Bangladesh|Nepal|Sri Lanka|China|Taiwan',
+      'Thailand|Vietnam|Malaysia|Papua New Guinea|Fiji|Vanuatu|Tonga|Mexico|Canada|Ontario|Quebec|British Columbia|Alberta|Brazil|Chile|Peru|Colombia',
+      'Ecuador|Haiti|Cuba|Jamaica|Honduras|Guatemala|UK|U\\.K\\.|Britain|England|Scotland|Wales|Ireland|France|Germany|Italy|Spain|Portugal|Greece|Turkey',
+      'Europe|Africa|Kenya|Nigeria|Ethiopia|Mozambique|Madagascar|South Africa',
+    ].join('|') +
+    ')(?![\\p{L}\\p{N}_])',
+  'u',
+);
+
+const inUs = (title) => US_PLACES.test(title) || US_ABBREVIATION_AFTER_COMMA.test(title) || US_ALONE.test(title);
+
+// Where a headline's card points: 'redcross', 'ifrc' or null. No harm in the headline, no link.
+// A US place wins when a headline names both a US place and one abroad.
+export function headlineLink(title) {
+  const t = String(title || '');
+  if (!HARM.test(t)) return null;
+  if (inUs(t)) return 'redcross';
+  if (ABROAD_PLACES.test(t)) return 'ifrc';
+  return null;
 }
 
 // null for a story that is not a quiet card, else { reason, link } where link is
@@ -111,5 +183,5 @@ export function quietCard(story) {
     const hurt = ['yellow', 'orange', 'red'].includes(pager) || Boolean(sig.tsunami);
     return { reason, link: hurt ? (isUsPlace(sig.place) ? 'redcross' : 'ifrc') : null };
   }
-  return { reason, link: hasDisasterWord(story.title) ? 'redcross' : null };
+  return { reason, link: headlineLink(story.title) };
 }

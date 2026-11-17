@@ -165,6 +165,35 @@ function buildSignal(members, now) {
   };
 }
 
+// One id, one story. A merged story takes the id of the earliest stored story in its group. A group can
+// join two different stories through a third headline that is close to both; when that headline leaves the
+// window the two come apart, and both can carry the id of the one they once shared. Here the story whose
+// own headline made the id keeps it. The other takes the id of its own headline, or a numbered one when
+// that is taken too. Ids that are not shared are never touched, so a stored story keeps its id.
+export function uniqueIds(stories) {
+  const owner = new Map();
+  for (const s of stories) {
+    if (s.kind === 'signal' || owner.has(s.id)) continue;
+    if (storyId(titleKey(s.title)) === s.id) owner.set(s.id, s);
+  }
+  const taken = new Set(owner.keys());
+  for (const s of stories) {
+    if (owner.get(s.id) === s) continue;
+    if (!taken.has(s.id)) {
+      taken.add(s.id);
+      owner.set(s.id, s);
+      continue;
+    }
+    const key = titleKey(s.title);
+    let id = storyId(key);
+    for (let n = 1; taken.has(id); n += 1) id = storyId(`${key}#${n}`);
+    s.id = id;
+    taken.add(id);
+    owner.set(id, s);
+  }
+  return stories;
+}
+
 export function mergeStories(existing, fresh, { now, fuzzy = FUZZY } = {}) {
   const nowMs = typeof now === 'number' ? now : now.getTime();
   const storedNodes = existing.map(fromStory).sort((a, b) => (a.id < b.id ? -1 : 1));
@@ -225,7 +254,7 @@ export function mergeStories(existing, fresh, { now, fuzzy = FUZZY } = {}) {
   const out = [];
   for (const members of groups.values()) out.push(buildNews(members, nowMs));
   for (const members of signalGroups.values()) out.push(buildSignal(members, nowMs));
-  return out;
+  return uniqueIds(out);
 }
 
 export function compareStories(a, b) {
