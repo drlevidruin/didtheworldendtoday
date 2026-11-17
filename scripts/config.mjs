@@ -189,6 +189,8 @@ export const CATEGORIES = [
       // "took down Microsoft 365", "knocked out Outlook"
       new RegExp(`\\b(?:took|take|taken|taking|brought|brings?|knock(?:ed|s)?)\\s+(?:down|out)\\s+(?:the\\s+)?(?:${SERVICES_STRICT})\\b`, 'i'),
       /\bdown(?: ?detector)\b|\bdown for (?:thousands|millions|many|users|customers)\b/i,
+      // Downdetector's own posts: "User reports indicate problems at Apple since 12:20 PM EST."
+      /\buser reports indicate\b/i,
       /\binternet (?:outages?|blackouts?|shutdowns?|disruptions?|down)\b/i,
       /\b(?:undersea|subsea|submarine) cables?\b/i,
       /\bDNS (?:outage|failure|issues?|problems?)\b/i,
@@ -727,6 +729,9 @@ export const X = {
     'BNONews', 'spectatorindex', 'Breaking911', 'unusual_whales', 'FlightRadar24', 'AP', 'Reuters',
     'BBCBreaking', 'cnnbrk', 'DownDetector',
   ],
+  // Every post from these counts, with or without a keyword. Each one must also be in accounts, in the same
+  // spelling, so its posts can be told from its author id.
+  everyPost: ['DownDetector'],
   keywords: [
     'outage', '"ground stop"', 'grounded', 'hacked', 'breach', 'blackout', '"power outage"', 'cyberattack',
     'ransomware', '"is down"', 'earthquake', '"solar flare"', 'asteroid', '"flash crash"', '"trading halted"',
@@ -823,6 +828,10 @@ export const EDITOR_DAILY_BUDGET_USD = 1.4;
 // What a call costs, in dollars per million tokens, for Opus 5.5 (Anthropic's pricing page, 2026-11-17).
 export const EDITOR_PRICES = { input: 4, output: 20, cacheWrite: 5, cacheRead: 0.2 };
 export const EDITOR_MAX_STORIES = 80;
+// The editor reads the new stories first: every story that came out in the last EDITOR_FRESH_HOURS hours,
+// newest first, at most EDITOR_FRESH_MAX of them, and then the rest in the page's order up to the 80.
+export const EDITOR_FRESH_HOURS = 6;
+export const EDITOR_FRESH_MAX = 30;
 
 export function config() {
   return {
@@ -851,6 +860,8 @@ export function config() {
       dailyBudgetUsd: EDITOR_DAILY_BUDGET_USD,
       prices: EDITOR_PRICES,
       maxStories: EDITOR_MAX_STORIES,
+      freshHours: EDITOR_FRESH_HOURS,
+      freshMax: EDITOR_FRESH_MAX,
     },
   };
 }
