@@ -577,6 +577,12 @@ const STILL_NEWS = [
   'Bird flu detected in Oklahoma dairy herd',
   'Internet Archive breach exposes 31 million accounts',
   'Wayback Machine back online after hackers knocked out Internet Archive',
+  // a sitting official in a real near miss is news, so a governor or a mayor is not a reason to drop a headline
+  'Governor declares state of emergency as wildfire forces evacuations',
+  // sites with archive in the name have real outages and breaches
+  'National Archives website hit by cyberattack',
+  'Archive of Our Own down after DDoS attack',
+  'The Wayback Machine archives went offline after attack',
 ];
 
 test('phase 6 taste: each headline the owner flagged is dropped, by the family that says why', () => {
@@ -584,7 +590,7 @@ test('phase 6 taste: each headline the owner flagged is dropped, by the family t
   for (const title of STILL_NEWS) assert.equal(verdict(title, { source: 'Example News' }), null, title);
 });
 
-test('phase 6 taste: lawsuits and the officials who bring them are politics, whatever the case', () => {
+test('phase 6 taste: lawsuits and attorneys general are politics, whatever the case, and a governor or a mayor in a near miss is not', () => {
   for (const title of [
     'Attorney General sues cloud company over outage',
     'Attorneys general warn exchange after crash',
@@ -592,12 +598,16 @@ test('phase 6 taste: lawsuits and the officials who bring them are politics, wha
     'Bank sues vendor over a day of downtime',
     'Class action lawsuit filed over bank outage',
     'Lawsuits pile up after the airline outage',
+  ]) assert.equal(verdict(title)?.family, 'politics', title);
+  // a governor or a mayor speaking in a real near miss is not a reason to drop it
+  for (const title of [
+    'Governor declares state of emergency as wildfire forces evacuations',
     'Governor orders power restored after blackout',
     'Governors ask for grid help',
     'Mayor says water back on after outage',
     'Mayors meet on the grid',
-  ]) assert.equal(verdict(title)?.family, 'politics', title);
-  // words that only look like them
+  ]) assert.equal(verdict(title), null, title);
+  // words that only look like the lawsuit words
   for (const title of ['Suede sofa outage at the airport lounge', 'Pursued by hackers, the bank stayed online', 'Sale of the outage insurance ended']) assert.equal(verdict(title), null, title);
 });
 
@@ -612,9 +622,10 @@ test('phase 6 taste: a school district is named by its capital initials, and onl
 test('phase 6 taste: animal culls, "the best" and photo archives are dropped, and a word that holds them is not', () => {
   for (const title of ['Cattle culled after outbreak', 'Officials cull flocks after bird flu', 'Culling of poultry begins', 'Hundreds of hens culls reported']) assert.equal(verdict(title)?.family, 'death', title);
   for (const title of ['A table that is the best of the best for outages', 'The best apps to use when the cloud is down', 'Why this is the best time to check your backups']) assert.ok(verdict(title), title);
-  for (const title of ['Photo archive: ice storm hits region', 'Archives show the grid failed before', 'The Wayback Machine archives went offline after attack']) assert.equal(verdict(title)?.family, 'format', title);
-  // the Internet Archive is a site with outages and breaches, so its name is not an "archive" headline
-  for (const title of ['Internet Archive hacked again', 'Internet Archive breach exposes 31 million accounts', 'Outage keeps the Internet Archive offline']) assert.equal(verdict(title), null, title);
+  // a photo-archive tag ends the headline or a clause
+  for (const title of ['Photo archive: ice storm hits region', 'Spring daffodils covered in snow after an ice storm hit the Niagara region April 15. Archives.', 'Photos from the archive | Storm hits region', 'Storm photos, archives', 'Flood photos: Archives']) assert.equal(verdict(title)?.family, 'format', title);
+  // a site with archive in its name has real outages and breaches, so a headline that merely names it is news
+  for (const title of ['National Archives website hit by cyberattack', 'Archive of Our Own down after DDoS attack', 'The Wayback Machine archives went offline after attack', 'Archives show the grid failed before', 'Internet Archive hacked again', 'Internet Archive breach exposes 31 million accounts', 'Outage keeps the Internet Archive offline']) assert.equal(verdict(title), null, title);
   for (const title of ['Mcculloch says the grid is back', 'Cullen says the cloud is up', 'Disarchive tool goes offline', 'The bestseller outage hits the store']) assert.equal(verdict(title), null, title);
 });
 
@@ -652,7 +663,8 @@ test('phase 6 taste: the door, a stored story and the build all read the same ru
   const raw = (over = {}) => ({ kind: 'news', cat: 'internet', title: 'Cloudflare outage knocks thousands of sites offline', url: 'https://pub.example/a', source: 'The Verge', publishedAt: now - 3600e3, ...over });
   assert.equal(gk.admit(raw(), now).keep?.title, 'Cloudflare outage knocks thousands of sites offline');
   assert.deepEqual(gk.admit(raw({ source: 'EIN Presswire' }), now), { drop: 'excluded:press release', detail: 'EIN Presswire' }, 'at the door');
-  assert.equal(gk.admit(raw({ title: 'Cloudflare outage over, says Mayor of Springfield' }), now).drop, 'excluded:politics');
+  assert.equal(gk.admit(raw({ title: 'Cloudflare outage over, says Attorney General of Texas' }), now).drop, 'excluded:politics');
+  assert.ok(gk.admit(raw({ title: 'Cloudflare outage over, says Mayor of Springfield' }), now).keep, 'a mayor is not a reason');
   const stored = { ...raw(), id: 'abc123abc123', firstSeenAt: '2026-11-17T12:00:00.000Z', outlets: 1, outletNames: ['EIN Presswire'] };
   assert.deepEqual(gk.recheck({ ...stored, source: 'EIN Presswire' }), { drop: 'excluded:press release', detail: 'EIN Presswire' }, 'a story already stored is cleaned on the next run');
   assert.equal(gk.recheck({ ...stored, title: 'Katy ISD network outage' }).drop, 'excluded:children');

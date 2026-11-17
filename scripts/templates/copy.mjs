@@ -269,12 +269,17 @@ export function sourceName(source) {
   return s;
 }
 
-// "CBS News \u00b7 32 news sites" on a card; just the name when one news site told it.
-export function sourceText(outlets, source) {
+// The two parts of a source: its name and, when more than one news site told the story, the count
+// ("32 news sites"). A card shows them on two lines; the list of every headline puts them on one.
+export function sourceParts(outlets, source) {
   const n = Number(outlets);
-  const name = sourceName(source);
-  if (Number.isFinite(n) && n > 1) return name ? `${name} \u00b7 ${Math.floor(n)} news sites` : `${Math.floor(n)} news sites`;
-  return name;
+  return { name: sourceName(source), count: Number.isFinite(n) && n > 1 ? `${Math.floor(n)} news sites` : '' };
+}
+
+// "CBS News \u00b7 32 news sites" on one line; just the name when one news site told it.
+export function sourceText(outlets, source) {
+  const { name, count } = sourceParts(outlets, source);
+  return [name, count].filter(Boolean).join(' \u00b7 ');
 }
 
 // "CBS News \u00b7 32 news sites \u00b7 Read it \u2192" under a headline in the full list. Without a link there is nothing to read.

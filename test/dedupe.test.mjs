@@ -168,6 +168,42 @@ test('uniqueIds: the story that made the id keeps it, the others take the id of 
   assert.deepEqual(uniqueIds([]), []);
 });
 
+test('uniqueIds: a twin never takes the id of a story that shares its id with nobody, whatever the order', () => {
+  const alpha = 'Alpha story title words here';
+  const beta = 'Beta story headline about something else';
+  const gamma = 'Gamma story that kept an older id';
+  const make = () => ({
+    keeper: { id: storyId(titleKey(alpha)), kind: 'news', title: alpha },
+    twin: { id: storyId(titleKey(alpha)), kind: 'news', title: beta },
+    // not shared with anyone, and it is the id the twin's own headline would make
+    later: { id: storyId(titleKey(beta)), kind: 'news', title: gamma },
+  });
+  for (const order of [['keeper', 'twin', 'later'], ['keeper', 'later', 'twin'], ['later', 'twin', 'keeper'], ['twin', 'keeper', 'later'], ['later', 'keeper', 'twin'], ['twin', 'later', 'keeper']]) {
+    const set = make();
+    const before = { keeper: set.keeper.id, later: set.later.id };
+    const out = uniqueIds(order.map((name) => set[name]));
+    assert.equal(new Set(out.map((s) => s.id)).size, 3, `${order}: three stories, three ids`);
+    assert.equal(set.keeper.id, before.keeper, `${order}: the keeper is untouched`);
+    assert.equal(set.later.id, before.later, `${order}: a story whose id nobody shares is untouched`);
+    assert.notEqual(set.twin.id, before.keeper, `${order}: the twin has left the shared id`);
+    assert.notEqual(set.twin.id, before.later, `${order}: and has not landed on the id of the story beside it`);
+    assert.equal(set.twin.id, storyId(`${titleKey(beta)}#1`), `${order}: it takes a numbered id of its own headline instead`);
+  }
+  // a twin whose own-headline id is free takes it, as before
+  const free = { keeper: { id: storyId(titleKey(alpha)), kind: 'news', title: alpha }, twin: { id: storyId(titleKey(alpha)), kind: 'news', title: beta } };
+  uniqueIds([free.keeper, free.twin]);
+  assert.equal(free.twin.id, storyId(titleKey(beta)));
+  // and the same through a merge of stored stories: the story with an unshared id keeps it
+  const keeper = { id: storyId(titleKey(alpha)), kind: 'news', cat: 'flights', title: alpha, url: 'https://a.example/1', source: 'A', outlets: 1, outletNames: ['A'], publishedAt: '2026-11-16T12:00:00.000Z', firstSeenAt: '2026-11-16T12:00:00.000Z', score: 1 };
+  const twin = { ...keeper, title: beta, url: 'https://b.example/2', source: 'B', outletNames: ['B'] };
+  const later = { ...keeper, id: storyId(titleKey(beta)), title: gamma, url: 'https://c.example/3', source: 'C', outletNames: ['C'] };
+  const merged = merge([keeper, twin, later], []);
+  assert.equal(merged.length, 3);
+  assert.equal(new Set(merged.map((x) => x.id)).size, 3);
+  assert.equal(merged.find((x) => x.title === gamma).id, later.id, 'the later story keeps its stored id');
+  assert.equal(merged.find((x) => x.title === alpha).id, keeper.id);
+});
+
 test('story rank = (1 + log2(outlets)) x boost x recency', () => {
   const t = NOW;
   assert.equal(newsRank({ outlets: 1, title: 'Plain outage', publishedAt: t, firstSeenAt: t }), 1);

@@ -16,9 +16,10 @@ import { createServer, resolveStatic, SUBFOLDER } from '../scripts/serve.mjs';
 import * as copy from '../scripts/templates/copy.mjs';
 import { almanacRows, headline as headlineRow, headlines as headlineRows, row as dayRow, rows as dayRows } from '../scripts/templates/parts.mjs';
 import { CSP } from '../scripts/templates/layout.mjs';
+import { feedXml } from '../scripts/templates/feed.mjs';
 import { esc, num, url } from '../scripts/templates/esc.mjs';
 import { capFirst, joinNames } from '../scripts/lib/text.mjs';
-import { isUsPlace, quietCard } from '../scripts/lib/quietcards.mjs';
+import { headlineLink, isUsPlace, quietCard } from '../scripts/lib/quietcards.mjs';
 import { validateEdition } from '../scripts/lib/editions.mjs';
 import { createGatekeeper } from '../scripts/lib/pipeline.mjs';
 import { fitHeadline, fitQuestion, fontFileIn, ogSvg, questionText, renderPng } from '../scripts/templates/graphics.mjs';
@@ -612,15 +613,19 @@ function rowFacts(html) {
     rank: get(/<span class="rn">([^<]*)<\/span>/),
     emoji: get(/<span class="em">([^<]*)<\/span>/),
     text: get(/<span class="txt">([^<]*)<\/span>/),
-    src: get(/<span class="src">([^<]*)<\/span>/),
+    // the source is two lines: the name, and under it how many news sites told the story
+    name: get(/<span class="sn">([^<]*)<\/span>/),
+    count: get(/<span class="sc">([^<]*)<\/span>/),
     cta: get(/<span class="cta">([^<]*)<\/span>/),
     href: get(/<a class="card" href="([^"]*)"/),
-    cap: get(/<p class="cap">([\s\S]*?)<\/p>/),
+    cap: get(/<span class="cap">([\s\S]*?)<\/span>/),
     help: get(/<a class="help" href="([^"]*)"/),
     helpText: get(/<a class="help"[^>]*>([^<]*)<\/a>/),
   };
 }
 const factsIn = (html) => rowsOf(html).map(rowFacts);
+// every caption on a page: a row's is inside its card, a headline's is a line of its own under it
+const capsIn = (html) => [...html.matchAll(/<(?:p|span) class="cap">([^<]*)/g)].map((m) => m[1]);
 const headlineOf = (html) => unesc((heroOf(html).match(/<p class="hl [^"]*">([^<]*)<\/p>/) || [])[1] || '');
 const lineCount = (html) => (html.match(/<li class="row/g) || []).length;
 const wordOf = (n) => (n === 1 ? 'headline' : 'headlines');
@@ -690,14 +695,18 @@ test('the homepage reads top to bottom: the question, ALMOST., the headline, the
 });
 
 test('today and yesterday are day blocks: a label, the rows, a way to the day, and a share button', () => {
-  for (const [label, base] of [['editions', edDist], ['plain headlines', dist]]) {
+  for (const [label, base, ranked] of [['editions', edDist, true], ['plain headlines', dist, false]]) {
     const [today, yesterday, ...more] = blocksOf(read('index.html', base));
     assert.equal(more.length, 0, `${label}: two days, two blocks`);
     // today
     assert.match(today, /^<section class="day" id="today" data-share-text=/);
     has(today, '<h2 class="dl"><span class="hot">TODAY</span><span> &middot; MONDAY, NOV 16</span></h2>');
-    has(today, '<p class="rank">Ranked from most world-ending to least.</p>');
-    assert.ok(today.indexOf('class="rank"') < today.indexOf('class="rows"'), `${label}: the rank note sits above the rows`);
+    if (ranked) {
+      has(today, '<p class="rank">Ranked from most world-ending to least.</p>');
+      assert.ok(today.indexOf('class="rank"') < today.indexOf('class="rows"'), `${label}: the rank note sits above the rows`);
+    } else {
+      assert.ok(!today.includes('class="rank"') && !today.includes('Ranked from'), `${label}: plain headlines are not ranked, so the page does not say they are`);
+    }
     assert.ok(!today.includes('class="dh"') && !today.includes('class="ds"'), `${label}: today's headline and score are already in the hero`);
     // yesterday
     assert.match(yesterday, /^<section class="day" data-share-text=/);
@@ -733,7 +742,8 @@ test('an edition is what its day says: the headline, the lines in order, the emo
     assert.deepEqual(facts.map((f) => f.emoji), ed.items.map((i) => i.emoji));
     facts.forEach((f, i) => {
       assert.equal(f.href, ed.items[i].url, `${ed.date} row ${i}: its own story`);
-      assert.equal(f.src, copy.sourceText(ed.items[i].outlets, ed.items[i].source), `${ed.date} row ${i}: the news site, and how many carried it`);
+      const parts = copy.sourceParts(ed.items[i].outlets, ed.items[i].source);
+      assert.deepEqual([f.name, f.count], [parts.name || null, parts.count || null], `${ed.date} row ${i}: the news site, and how many carried it`);
       assert.equal(f.cta, 'Read it →', `${ed.date} row ${i}: what the card says it does`);
     });
     for (const m of block.matchAll(/<a class="card" ([^>]*)>/g)) assert.match(m[1], /target="_blank" rel="noopener"/);
@@ -766,7 +776,7 @@ test('a day with no edition shows its plain headlines: up to five, two a categor
   has(yesterday, '<a class="plus" href="./day/2026-11-15/">Plus 1 more headline we read so you don&#39;t have to →</a>');
   assert.ok(home.includes(`<p class="dh">${copy.subline(11)}</p>`), "yesterday's headline is the ladder line for its score");
   // no joke anywhere: the only caption on the page is the plain line of a quiet story
-  const captions = [...home.matchAll(/<p class="cap">([^<]*)/g)].map((m) => m[1]);
+  const captions = capsIn(home);
   assert.ok(captions.length >= 1 && captions.every((c) => c.startsWith('No jokes on this one.')), `captions: ${captions}`);
 });
 
@@ -1117,7 +1127,7 @@ test('quiet mode: every day goes plain, the editions rest, nothing jokes, and th
   for (const item of [...ED16.items, ...ED15.items]) assert.ok(!home.includes(esc(item.line)), `the edition's line stays off: ${item.line}`);
   for (const text of [ED16.headline, ED15.headline]) assert.ok(!home.includes(esc(text)) && !read('almanac/index.html', out.dist).includes(esc(text)) && !read('feed.xml', out.dist).includes(esc(text)), text);
   has(yesterday, `<p class="dh">${copy.QUIET_LINE}</p>`);
-  const captions = [...home.matchAll(/<p class="cap">([^<]*)/g)].map((m) => m[1]);
+  const captions = capsIn(home);
   assert.ok(captions.length >= 1 && captions.every((c) => c.startsWith('No jokes on this one.')), `${captions}`);
   assert.match(read('index.html'), /data-quiet="0"/);
   // the day pages say the same
@@ -1283,14 +1293,15 @@ test('quiet cards: the page shows the right link, opening safely, for each case'
     assert.ok(row, 'the quake row is there');
     return row;
   };
-  // the caption is one line and the donate link is its own link under it, never inside the card
+  // the caption is a line of the card, and the donate link is its own link after the card, never inside it
   const abroad = quakeRow({ pager: 'orange' });
-  assert.ok(abroad.includes('<p class="cap">No jokes on this one.</p>\n<a class="help" href="https://www.ifrc.org/" target="_blank" rel="noopener">Support the Red Cross and Red Crescent →</a>'), 'Tual, Indonesia, PAGER orange');
+  assert.ok(abroad.includes('</a>\n<a class="help" href="https://www.ifrc.org/" target="_blank" rel="noopener">Support the Red Cross and Red Crescent →</a>'), 'Tual, Indonesia, PAGER orange');
   const home = quakeRow({ pager: 'yellow', place: '10 km W of Anchorage, Alaska' });
-  assert.ok(home.includes('<p class="cap">No jokes on this one.</p>\n<a class="help" href="https://www.redcross.org/donate" target="_blank" rel="noopener">Donate to the Red Cross →</a>'), 'Anchorage, Alaska, PAGER yellow');
+  assert.ok(home.includes('</a>\n<a class="help" href="https://www.redcross.org/donate" target="_blank" rel="noopener">Donate to the Red Cross →</a>'), 'Anchorage, Alaska, PAGER yellow');
   assert.ok(quakeRow({ tsunami: true }).includes('href="https://www.ifrc.org/"'), 'a tsunami flag outside the US');
   const green = quakeRow({ pager: 'green', tsunami: false });
-  assert.ok(green.includes('<p class="cap">No jokes on this one.</p>') && !green.includes('class="help"'), 'back to green: no link');
+  assert.ok(green.includes('<span class="cap">No jokes on this one.</span>') && !green.includes('class="help"'), 'back to green: no link');
+  for (const row of [abroad, home, green]) assert.equal(rowFacts(row).cap, 'No jokes on this one.', 'the caption is in the card');
   for (const row of [abroad, home]) {
     const facts = rowFacts(row);
     assert.ok(row.indexOf('</a>') < row.indexOf('class="help"'), 'the card closes before the donate link opens');
@@ -1303,7 +1314,7 @@ test('a quiet line whose story has left the day keeps its caption and has no lin
   const gone = { ...ED16, items: ED16.items.map((i, n) => (n === 5 ? { ...i, ids: ['gone:quake'], quiet: true } : i)) };
   const { dist: out } = withEditions({ ...EDITIONS, '2026-11-16': gone });
   const row = rowsOf(read('index.html', out)).find((x) => /^<li class="row[^"]*\bquiet\b/.test(x));
-  assert.ok(row && row.includes('<p class="cap">No jokes on this one.</p>'));
+  assert.ok(row && row.includes('<span class="cap">No jokes on this one.</span>') && !row.includes('class="help"'));
 });
 
 // ---- hostile text ---------------------------------------------------------------------------------------------------------
@@ -1318,7 +1329,7 @@ test('a headline that is HTML, with a javascript: link, renders as inert text: i
     assert.ok(!/href="javascript:/i.test(html), `${rel}: no javascript: link`);
     const first = rowsOf(html).find((r) => r.includes('&lt;img src=x'));
     assert.ok(first && !first.includes('<a '), `${rel}: the row has no link at all`);
-    assert.ok(first.includes('<span class="src">&lt;script&gt;alert(2)&lt;/script&gt; · 2 news sites</span>') && !first.includes('class="cta"'), `${rel}: but it still says where it came from, and offers nothing to open`);
+    assert.ok(first.includes('<span class="src"><span class="sn">&lt;script&gt;alert(2)&lt;/script&gt;</span><span class="sc">2 news sites</span></span>') && !first.includes('class="cta"'), `${rel}: but it still says where it came from, and offers nothing to open`);
     assert.ok(html.includes('&quot; onmouseover=&quot;alert(3)&quot; x=&quot;'), `${rel}: quotes are escaped`);
     const second = rowsOf(html).find((r) => r.includes('onmouseover'));
     assert.ok(second.includes('href="https://example.com/?q=%22%3E%3Cscript%3Ealert(4)%3C/script%3E"'), `${rel}: the link cannot break out of its attribute`);
@@ -1353,9 +1364,11 @@ test('a line the editor wrote that is HTML is just as inert: the headline, the l
   assert.deepEqual(facts.map((f) => f.text), ['<img src=x onerror=alert(1)> and "quotes" & <b>bold</b>', 'Second line with <a href="https://evil.example">a link</a> in it', 'Third line is plain.']);
   assert.equal(facts[0].emoji, '<b>\u{1F4A5}');
   assert.equal(facts[0].href, 'https://example.com/?q=%22%3E%3Cscript%3Ealert(4)%3C/script%3E');
-  assert.equal(facts[0].src, '<script>alert(2)</script>');
+  assert.equal(facts[0].name, '<script>alert(2)</script>');
+  assert.equal(facts[0].count, null, 'one news site, so no count');
   assert.equal(facts[0].cta, 'Read it →');
-  assert.equal(facts[2].src, BREACH.source, 'a count that is not a number reads as one news site');
+  assert.equal(facts[2].name, BREACH.source, 'a count that is not a number reads as one news site');
+  assert.equal(facts[2].count, null);
   for (const rel of ['index.html', 'day/2026-11-16/index.html', 'almanac/index.html', 'feed.xml']) {
     const text = read(rel, out.dist);
     for (const tag of ['<img src=x', '<script>alert', '<i>All', '<b>bold', '<b>\u{1F4A5}', '<a href="https://evil.example"']) assert.ok(!text.includes(tag), `${rel}: ${tag}`);
@@ -1393,7 +1406,7 @@ test('a row with a bad link shows its text and no anchor, and a row with missing
   const bad = dayRow({ emoji: '🌐', line: '<b>hi</b>', ids: ['a'], quiet: false, url: 'javascript:alert(1)', source: 'S', outlets: 1 }, 1, ctx);
   assert.ok(bad.includes('<span class="txt">&lt;b&gt;hi&lt;/b&gt;</span>'));
   assert.ok(!bad.includes('<a '), 'no anchor');
-  assert.ok(bad.includes('<span class="src">S</span>') && !bad.includes('class="cta"'), 'the words stay, and there is nothing to open');
+  assert.ok(bad.includes('<span class="src"><span class="sn">S</span></span>') && !bad.includes('class="cta"'), 'the words stay, and there is nothing to open');
   for (const odd of [{}, { line: 'Only a line' }, { emoji: null, line: undefined, url: 42, outlets: 'x', source: undefined }, null]) {
     const html = dayRow(odd || {}, 0, ctx);
     for (const token of ['undefined', 'NaN', '[object']) assert.ok(!html.includes(token), `${token} in ${JSON.stringify(odd)}`);
@@ -1598,7 +1611,8 @@ test('the feed is valid RSS: one item per day, the headline for a title, the lin
   }
   const first = [].concat(new XMLParser().parse(read('feed.xml', edDist)).rss.channel.item)[0];
   for (const item of ED16.items) assert.ok(first.description.includes(esc(item.line)), `the body has: ${item.line}`);
-  assert.ok(first.description.includes(`Nov 16 · Doom ${latest.score}/99`));
+  assert.ok(first.description.includes(`<p>Mon, Nov 16 · Doom Score ${latest.score} of 99</p>`), 'the first line reads like the page');
+  assert.ok(!first.description.includes('/99'), 'no fraction');
   assert.ok(first.description.includes(`<a href="${new URL(ED16.items[0].url).href}">Read it</a>`), 'each line links its story');
 });
 
@@ -2212,9 +2226,12 @@ test('phase 6 links: a row is one link across the whole card, the donate link st
       const card = row.match(/<a class="card" href="[^"]*" target="_blank" rel="noopener">([\s\S]*?)<\/a>/);
       assert.ok(card, `${label} row ${f.rank}: the card is a link that opens in a new tab`);
       // inside the card: the number a screen reader says, the line, and the bar with the news site and "Read it"
-      assert.match(card[1], new RegExp(`^<span class="sr">${f.rank}\\. </span><span class="txt">[\\s\\S]+</span><span class="bar"><span class="src">[\\s\\S]*</span><span class="cta">Read it →</span></span>$`), `${label} row ${f.rank}`);
-      // outside it: the rank and emoji (for the eye only), the tag, the caption and the donate link
-      for (const outside of ['class="rk"', 'class="tag"', 'class="cap"', 'class="help"']) assert.ok(!card[1].includes(outside), `${label} row ${f.rank}: ${outside} stands outside the card`);
+      // a quiet row has its caption in there too, between the line and the bar
+      assert.match(card[1], new RegExp(`^<span class="sr">${f.rank}\\. </span><span class="txt">[^<]+</span>(?:<span class="cap">[^<]+</span>)?<span class="bar"><span class="src">[\\s\\S]*</span><span class="cta">Read it →</span></span>$`), `${label} row ${f.rank}`);
+      assert.equal(card[1].includes('class="cap"'), f.quiet, `${label} row ${f.rank}: a quiet row has its caption in the card, and no other row has one`);
+      assert.ok(!row.includes('<p class="cap">'), `${label} row ${f.rank}: the caption is never a paragraph under the card`);
+      // outside it: the rank and emoji (for the eye only), the tag and the donate link
+      for (const outside of ['class="rk"', 'class="tag"', 'class="help"']) assert.ok(!card[1].includes(outside), `${label} row ${f.rank}: ${outside} stands outside the card`);
       assert.ok(row.includes('<div class="rk" aria-hidden="true"><span class="rn">'), `${label} row ${f.rank}: the number and the emoji are not read out`);
       assert.equal(f.tag, f.rank === '1' ? (at === 0 ? tag : 'CLOSEST CALL') : null, `${label} row ${f.rank}: only the first row has a tag`);
       assert.equal(f.best, f.rank === '1', `${label} row ${f.rank}: only the first row is the closest call`);
@@ -2296,6 +2313,132 @@ test('phase 6 quiet pages: no claim that the rows are ranked, "Top stories" over
   assert.ok(read('index.html', edDist).includes('<p class="rank">Ranked from most world-ending to least.</p>'));
 });
 
+// ---- phase 6 fix round -------------------------------------------------------------------------------------------------------
+
+test('phase 6 fix round: only an edition says its rows are ranked, and a day of plain headlines is "Top stories" with no claim', () => {
+  const RANKED = '<h2 class="sec">Ranked from most world-ending to least</h2>\n<ol class="rows" role="list">';
+  const TOP = '<h2 class="sec">Top stories</h2>\n<ol class="rows" role="list">';
+  // an edition on every day: the note on the homepage and the heading on both day pages
+  has(read('index.html', edDist), '<p class="rank">Ranked from most world-ending to least.</p>');
+  for (const rel of ['day/2026-11-16/index.html', 'day/2026-11-15/index.html']) has(read(rel, edDist), RANKED);
+  // no edition on any day: nothing says the rows are ranked, and the day pages say "Top stories"
+  const home = read('index.html');
+  assert.ok(!home.includes('class="rank"') && !home.includes(copy.RANK_NOTE) && !home.includes('Ranked from'), 'the plain homepage makes no claim about order');
+  for (const rel of ['day/2026-11-16/index.html', 'day/2026-11-15/index.html']) {
+    const page = read(rel);
+    has(page, TOP);
+    assert.ok(!page.includes(copy.RANK_HEADING) && !page.includes('class="rank"'), `${rel}: no ranking claim`);
+  }
+  // one day of each: every page says what its own day is
+  const todayOnly = withEditions({ '2026-11-16': ED16 }).dist;
+  has(read('index.html', todayOnly), '<p class="rank">Ranked from most world-ending to least.</p>');
+  has(read('day/2026-11-16/index.html', todayOnly), RANKED);
+  has(read('day/2026-11-15/index.html', todayOnly), TOP);
+  const yesterdayOnly = withEditions({ '2026-11-15': ED15 }).dist;
+  assert.ok(!read('index.html', yesterdayOnly).includes('class="rank"'), "today is plain headlines, so today's block does not say it is ranked");
+  has(read('day/2026-11-16/index.html', yesterdayOnly), TOP);
+  has(read('day/2026-11-15/index.html', yesterdayOnly), RANKED);
+});
+
+test('phase 6 fix round: a place is a US place only when it is only a US place, and a headline that says nobody was hurt gets no link', () => {
+  const link = (title) => headlineLink(title);
+  // the four the reviewer sent
+  assert.equal(link('Floods destroy homes in northeast India'), 'ifrc', 'a direction in front of a country abroad is not the US');
+  assert.equal(link('Hurricane destroys homes in Baja California'), 'ifrc', 'Baja California is Mexico, not California');
+  assert.equal(link('Storm destroys homes in Jamaica, US aid on the way'), 'ifrc', 'a named place abroad beats a bare "US"');
+  assert.equal(link("Nor'easter damages homes across New England"), 'redcross', 'New England is a US place, and "damages" is harm');
+  // a region word that is also a region of other countries names no place by itself
+  for (const title of ['Tornado destroys homes across the Midwest', 'Hurricane damages homes along the Gulf Coast', 'Storm destroys homes in the Northeast', 'Wildfire destroys homes on the East Coast', 'Flood damages homes on the West Coast']) assert.equal(link(title), null, title);
+  assert.equal(link('Cyclone damages homes on Australia’s east coast'), 'ifrc', 'the east coast of a country abroad');
+  assert.equal(link('Hurricane damages homes along the Gulf Coast of Mexico'), 'ifrc');
+  for (const title of ['Flood destroys homes in Baja California and southern California', 'Hurricane destroys homes in New Mexico', 'Storm damaged homes in the Pacific Northwest']) assert.equal(link(title), 'redcross', title);
+  assert.equal(link('Flood kills 12 in Baja California Sur'), 'ifrc');
+  // a named US place still wins over a named place abroad, and a bare "US" or "U.S." still counts when nothing else is named
+  assert.equal(link('Typhoon damaged homes in Guam and Japan'), 'redcross');
+  for (const title of ['Wildfire destroys homes, U.S. officials say', 'Flood damaged homes in Georgia, US', 'Storm destroys homes across the United States']) assert.equal(link(title), 'redcross', title);
+  // the harm words: damage, damages, displaces, displacing, evacuation, evacuations
+  for (const title of ['Heavy damage reported in Moore, OK after tornado', 'Storm damages homes in Moore, OK', 'Flood displaces thousands in Bangladesh', 'Floods displacing families in Louisiana', 'Evacuations ordered near Moore, OK', 'Evacuation ordered as wildfire nears Santa Barbara, CA']) assert.ok(link(title), title);
+  assert.equal(link('Flood displaces thousands in Bangladesh'), 'ifrc');
+  assert.equal(link('Floods displacing families in Louisiana'), 'redcross');
+  assert.equal(link('Damaging winds forecast for Texas'), null, '"damaging" is a forecast, not harm');
+  // an evacuation that is over, and harm that did not happen, is not harm
+  for (const title of [
+    'Wildfire evacuation order lifted in California',
+    'Wildfire evacuation orders lifted in California',
+    'Officials lift evacuation order after California wildfire',
+    'Cal Fire lifts the remaining evacuation orders in Texas',
+    'Strong quake shakes Tokyo, no damage reported',
+    'Quake near Santa Barbara, CA: no injuries reported',
+    'No one hurt as flood hits Texas town',
+    'Nobody was injured when the tornado crossed Oklahoma',
+  ]) assert.equal(link(title), null, title);
+  // but harm named next to it still counts
+  for (const title of ['No injuries, but homes destroyed in Moore, OK', 'No deaths reported, but dozens of homes damaged in Texas', 'Wildfire evacuation order lifted, but 40 homes destroyed in California']) assert.equal(link(title), 'redcross', title);
+  // a story is read the same way on the page
+  const news = (title) => ({ id: 'n', cat: 'weather', kind: 'news', title, url: 'https://example.com/n', source: 'Example', quiet: true });
+  assert.equal(quietCard(news('Floods destroy homes in northeast India')).link, 'ifrc');
+  assert.equal(quietCard(news('Hurricane destroys homes in Baja California')).link, 'ifrc');
+  assert.equal(quietCard(news('Wildfire evacuation order lifted in California')).link, null);
+});
+
+test('phase 6 fix round: the feed says the date and the Doom Score the way the page does', () => {
+  const items = [].concat(new XMLParser().parse(read('feed.xml', edDist)).rss.channel.item);
+  assert.ok(items[0].description.startsWith(`<p>Mon, Nov 16 · Doom Score ${latest.score} of 99</p>`), items[0].description);
+  assert.ok(items[1].description.startsWith('<p>Sun, Nov 15 · Doom Score 11 of 99</p>'), items[1].description);
+  // the cap is the page's cap, and a score that is not a number reads as 0
+  const day = { date: '2026-11-16', score: 'x', headline: 'H. Still here.', rows: [], updatedAt: '2026-11-16T22:30:00Z' };
+  const xml = (extra) => feedXml({ siteUrl: SITE, days: [day], buildTime: '2026-11-16T22:30:00Z', ...extra });
+  assert.ok(xml({ doomCap: 50 }).includes('Mon, Nov 16 · Doom Score 0 of 50'));
+  assert.ok(xml({}).includes('Mon, Nov 16 · Doom Score 0 of 99'));
+});
+
+test('phase 6 fix round: the source on a card is two lines, the name and under it the count, with no dot between them', () => {
+  const ctx = { byId: new Map(), quietMode: false, quietCaption: 'q', quietLink: '', quietLinkIntl: '' };
+  const make = (over) => dayRow({ emoji: 'e', line: 'A line.', ids: ['a'], url: 'https://x.example/a', source: 'TradingView', outlets: 4, ...over }, 1, ctx);
+  assert.ok(make({}).includes('<span class="bar"><span class="src"><span class="sn">TradingView</span><span class="sc">4 news sites</span></span><span class="cta">Read it →</span></span>'));
+  const one = make({ outlets: 1 });
+  assert.ok(one.includes('<span class="src"><span class="sn">TradingView</span></span>') && !one.includes('class="sc"'), 'one news site: the name alone');
+  const bar = (html) => html.match(/<span class="bar">[\s\S]*<\/span><\/span>/)[0];
+  assert.ok(!bar(make({})).includes('·') && !bar(make({})).includes('&middot;'), 'no dot between the name and the count');
+  assert.ok(make({ source: '', outlets: 5 }).includes('<span class="src"><span class="sc">5 news sites</span></span>'), 'no name, a count');
+  const bare = make({ source: '', outlets: 1 });
+  assert.ok(bare.includes('<span class="bar"><span class="src"></span><span class="cta">Read it →</span></span>'), 'no source: the empty span keeps "Read it" on the right');
+  assert.ok(!make({ source: '', outlets: 1, url: '' }).includes('class="bar"'), 'no source and no link: no bar');
+  assert.ok(make({ url: 'javascript:alert(1)' }).includes('<span class="bar"><span class="src"><span class="sn">TradingView</span><span class="sc">4 news sites</span></span></span>'), 'no safe link: the source, and no "Read it"');
+  // a web address reads as its host, on the first line
+  assert.ok(make({ source: 'https://www.essexcountynews.co.uk/' }).includes('<span class="sn">essexcountynews.co.uk</span>'));
+  // the parts, and the one-line form the list of every headline keeps
+  assert.deepEqual(copy.sourceParts(4, 'TradingView'), { name: 'TradingView', count: '4 news sites' });
+  assert.deepEqual(copy.sourceParts(1, 'TradingView'), { name: 'TradingView', count: '' });
+  assert.deepEqual(copy.sourceParts('x', ''), { name: '', count: '' });
+  const head = headlineRow({ id: 'h', cat: 'internet', title: 'A headline', url: 'https://x.example/a', source: 'TradingView', outlets: 4 }, ctx);
+  assert.ok(head.includes('<span class="hs">TradingView · 4 news sites · Read it →</span>'), 'the list keeps one line');
+});
+
+test('phase 6 fix round: a quiet row has its caption inside the card, between the line and the bar, and the donate link after the card', () => {
+  const lead = { id: 'q1', cat: 'weather', kind: 'news', title: 'Tornado destroys homes in Oklahoma town', url: 'https://example.com/q1', source: 'Example', quiet: true };
+  const ctx = { byId: new Map([['q1', lead]]), quietMode: false, quietCaption: 'No jokes on this one.', quietLink: cfg.quiet.quietLink, quietLinkIntl: cfg.quiet.quietLinkIntl };
+  const item = { emoji: '🌪️', line: 'A tornado hit Oklahoma.', ids: ['q1'], quiet: true, url: 'https://example.com/q1', source: 'Example', outlets: 3 };
+  const html = dayRow(item, 1, ctx);
+  const card = html.match(/<a class="card" href="[^"]*" target="_blank" rel="noopener">([\s\S]*?)<\/a>/)[1];
+  assert.equal(card, '<span class="sr">2. </span><span class="txt">A tornado hit Oklahoma.</span><span class="cap">No jokes on this one.</span><span class="bar"><span class="src"><span class="sn">Example</span><span class="sc">3 news sites</span></span><span class="cta">Read it →</span></span>');
+  assert.ok(html.includes('</a>\n<a class="help" href="https://www.redcross.org/donate" target="_blank" rel="noopener">Donate to the Red Cross →</a>\n</div>'), 'the donate link is its own link, after the card');
+  assert.equal(html.match(/class="cap"/g).length, 1, 'one caption');
+  assert.ok(!html.includes('<p class="cap">'), 'not a paragraph under the card');
+  assert.deepEqual(anchorDepth(html), { deepest: 1, end: 0 });
+  // a quiet row with nothing to link to still has its caption, in the card, and no donate link
+  const plain = dayRow({ ...item, ids: ['gone'] }, 1, ctx);
+  assert.ok(plain.includes('<span class="cap">No jokes on this one.</span><span class="bar">') && !plain.includes('class="help"'));
+  // a row with no safe link has the caption in the same place
+  const noLink = dayRow({ ...item, url: 'javascript:alert(1)' }, 1, ctx);
+  assert.ok(noLink.includes('<div class="card"><span class="sr">2. </span><span class="txt">A tornado hit Oklahoma.</span><span class="cap">No jokes on this one.</span><span class="bar">'));
+  // a row that is not quiet has no caption at all
+  assert.ok(!dayRow({ ...item, quiet: false }, 1, ctx).includes('class="cap"'));
+  // the list of every headline keeps its caption as a line under the link, and the donate link after it
+  const head = headlineRow(lead, ctx);
+  assert.ok(head.includes('</a>\n<p class="cap">No jokes on this one.</p>\n<a class="help" href="https://www.redcross.org/donate"'), head);
+});
+
 test('phase 6 one id, one story: when two stories carry one id, every page lists the story once, and so does the data file', () => {
   const r = copyRoot(root);
   const [a, b] = stored16.stories;
@@ -2355,7 +2498,8 @@ test('phase 6 source text: the news site, how many told it, and a web address re
   // a source that is an address never reaches a page as an address
   const ctx = { byId: new Map(), quietMode: false, quietCaption: 'q', quietLink: '', quietLinkIntl: '' };
   const row = dayRow({ emoji: 'e', line: 'A line.', ids: ['a'], url: 'https://x.example/a', source: 'https://www.essexcountynews.co.uk/', outlets: 1 }, 0, ctx);
-  assert.equal(rowFacts(row).src, 'essexcountynews.co.uk');
+  assert.equal(rowFacts(row).name, 'essexcountynews.co.uk');
+  assert.equal(rowFacts(row).count, null);
   const head = headlineRow({ id: 'h', cat: 'internet', title: 'A headline', url: 'https://x.example/a', source: 'https://www.essexcountynews.co.uk/', outlets: 2 }, ctx);
   assert.ok(head.includes('<span class="hs">essexcountynews.co.uk · 2 news sites · Read it →</span>'));
   assert.ok(!head.includes('https://www.essex'), 'the address itself is not shown');
@@ -2382,9 +2526,20 @@ test('phase 6 tap targets: every control is at least 48px tall, a card and a hea
   assert.match(rule('.hla::after'), /content:"";position:absolute;inset:0/);
   // the donate link sits above the stretched link, so it can be tapped on its own
   assert.match(rule('.help'), /position:relative;z-index:1/);
-  // the news site and its count wrap onto a second line rather than being cut short with dots
-  assert.ok(!/text-overflow|white-space:nowrap|overflow:hidden/.test(rule('.src')), 'the source is never cut off');
+  // the source is two lines: the name on one line, with dots if it is too long, and the count under it
   assert.match(rule('.src'), /min-width:0/);
+  assert.match(rule('.sn'), /display:block/);
+  assert.match(rule('.sn'), /white-space:nowrap/);
+  assert.match(rule('.sn'), /overflow:hidden/);
+  assert.match(rule('.sn'), /text-overflow:ellipsis/);
+  assert.match(rule('.sn'), /color:var\(--ink\)/);
+  assert.match(rule('.sn'), /font-weight:700/);
+  assert.match(rule('.sc'), /display:block/);
+  assert.equal(rem(rule('.sc'), 'font-size'), 0.8);
+  assert.match(rule('.sc'), /font-weight:500/);
+  assert.match(rule('.sc'), /color:var\(--mute\)/);
+  // the caption is a line of the card, so it is a block of its own
+  assert.match(rule('.cap'), /display:block/);
   assert.match(rule('.cta'), /flex:none/);
   // the small print: the tag is .75rem, the footer .9rem
   assert.match(rule('.tag'), /font:800 \.75rem\//);

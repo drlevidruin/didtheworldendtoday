@@ -611,8 +611,8 @@ export const EXCLUDE_FAMILIES = [
       // extended
       'Duffy', 'Buttigieg', 'midterm', 'midterms', 'White House', 'lawmakers', 'lawmaker', 'senator', 'senators',
       'Obama', 'impeach', 'impeachment',
-      // lawsuits and the officials who bring them
-      'attorney general', 'attorneys general', 'sues', 'sued', 'lawsuit', 'lawsuits', 'governor', 'governors', 'mayor', 'mayors',
+      // lawsuits and the attorneys general who bring them (a governor or a mayor can be a real near miss)
+      'attorney general', 'attorneys general', 'sues', 'sued', 'lawsuit', 'lawsuits',
       // trade, the Fed and the people who make the news about themselves
       { term: 'tariff', prefix: true }, 'Powell', 'Federal Reserve', 'Fed chair', 'Supreme Court', 'sanctions',
       'Elon Musk', { term: 'Musk', caseSensitive: true },
@@ -633,8 +633,10 @@ export const EXCLUDE_FAMILIES = [
       'prediction', 'predictions', 'horoscope', 'is there going to be', 'will there be', 'emergency supply',
       'supply list', 'prepare for', 'preparedness', 'survival guide', 'sponsored', 'press release',
       { pattern: "here['\\u2019]?s what" },
-      // a photo-archive tag ("Archives."), but not the Internet Archive, whose outages and breaches are news
-      { pattern: '(?<!Internet\\s)archives?', label: 'archives' },
+      // a photo-archive tag ("April 15. Archives." or "Photo archive: ..."): the word has to end the headline or a clause.
+      // The National Archives, Archive of Our Own and the Wayback Machine's archives are sites with real outages and
+      // breaches, and the Internet Archive is one too
+      { pattern: '(?<!Internet\\s)archives?(?=\\s*(?:[.:|]|$))', label: 'archives' },
       // A columnist's section label ("SOLAR FLARE | Life's just a rom-com") is not
       // an incident. Newsroom tags such as BREAKING | stay.
       {

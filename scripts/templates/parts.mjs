@@ -5,7 +5,7 @@
 // One story, one link. A row is a card whose link is stretched over the whole row by
 // the stylesheet, so the whole row opens the story. The donate link of a quiet row sits
 // next to the card, never inside it, so a link never holds another link.
-import { BEST_TAG, HELP_INTL, HELP_US, HEADLINES_SHOWN, READ_IT, TOP_TAG, headlineMeta, moreHeadlines, rowDate, sourceText } from './copy.mjs';
+import { BEST_TAG, HELP_INTL, HELP_US, HEADLINES_SHOWN, READ_IT, TOP_TAG, headlineMeta, moreHeadlines, rowDate, sourceParts } from './copy.mjs';
 import { esc, num, url } from './esc.mjs';
 import { quietCard } from '../lib/quietcards.mjs';
 import { quietLinkFor } from '../lib/editions.mjs';
@@ -14,12 +14,18 @@ const REL = 'noopener';
 
 // "No jokes on this one." and, when people are likely hurt, where to help. which is
 // 'redcross', 'ifrc' or null; a story that is only big gets the caption alone.
+function quietHelp(which, ctx) {
+  const href = url(which === 'ifrc' ? ctx.quietLinkIntl : which === 'redcross' ? ctx.quietLink : '');
+  if (!href) return '';
+  const text = which === 'ifrc' ? HELP_INTL : HELP_US;
+  return `<a class="help" href="${href}" target="_blank" rel="${REL}">${esc(`${text} \u2192`)}</a>`;
+}
+
+// In the list of every headline the caption is a line of its own under the link.
 function quietNote(which, ctx) {
   const caption = `<p class="cap">${esc(ctx.quietCaption)}</p>`;
-  const href = url(which === 'ifrc' ? ctx.quietLinkIntl : which === 'redcross' ? ctx.quietLink : '');
-  if (!href) return caption;
-  const text = which === 'ifrc' ? HELP_INTL : HELP_US;
-  return `${caption}\n<a class="help" href="${href}" target="_blank" rel="${REL}">${esc(`${text} →`)}</a>`;
+  const help = quietHelp(which, ctx);
+  return help ? `${caption}\n${help}` : caption;
 }
 
 // ---- the rows of a day -----------------------------------------------------------
@@ -31,17 +37,22 @@ export function row(item, index, ctx) {
   const quiet = Boolean(item.quiet);
   const rank = index + 1;
   const href = url(item.url);
-  const src = sourceText(num(item.outlets, 1), item.source);
+  const { name, count } = sourceParts(num(item.outlets, 1), item.source);
   const tag = index === 0 ? `<p class="tag">${esc(quiet || ctx.quietMode ? TOP_TAG : BEST_TAG)}</p>\n` : '';
-  const bar = src || href ? `<span class="bar"><span class="src">${esc(src)}</span>${href ? `<span class="cta">${esc(READ_IT)}</span>` : ''}</span>` : '';
-  const inner = `<span class="sr">${rank}. </span><span class="txt">${esc(item.line)}</span>${bar}`;
+  // The source is two lines: the name, then how many news sites told it (nothing when only one did).
+  const src = `<span class="src">${name ? `<span class="sn">${esc(name)}</span>` : ''}${count ? `<span class="sc">${esc(count)}</span>` : ''}</span>`;
+  const bar = name || count || href ? `<span class="bar">${src}${href ? `<span class="cta">${esc(READ_IT)}</span>` : ''}</span>` : '';
+  // The caption is part of the card, between the line and the bar. The donate link is not: it is
+  // its own link after the card, so a link never holds another link.
+  const cap = quiet ? `<span class="cap">${esc(ctx.quietCaption)}</span>` : '';
+  const inner = `<span class="sr">${rank}. </span><span class="txt">${esc(item.line)}</span>${cap}${bar}`;
   // A story whose link is not safe still reads; it just has nothing to open.
   const card = href ? `<a class="card" href="${href}" target="_blank" rel="${REL}">${inner}</a>` : `<div class="card">${inner}</div>`;
-  const note = quiet ? `\n${quietNote(quietLinkFor(item, ctx.byId), ctx)}` : '';
+  const help = quiet ? quietHelp(quietLinkFor(item, ctx.byId), ctx) : '';
   return `<li class="row${index === 0 ? ' best' : ''}${quiet ? ' quiet' : ''}">
 <div class="rk" aria-hidden="true"><span class="rn">${rank}</span><span class="em">${esc(item.emoji)}</span></div>
 <div class="rb">
-${tag}${card}${note}
+${tag}${card}${help ? `\n${help}` : ''}
 </div>
 </li>`;
 }

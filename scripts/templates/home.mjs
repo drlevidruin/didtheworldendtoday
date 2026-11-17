@@ -126,8 +126,9 @@ function dayBlock(d, v) {
   const score = Math.round(num(d.score));
   const head = `<h2 class="dl"><span${isToday ? ' class="hot"' : ''}>${esc(label.head)}</span><span> &middot; ${esc(label.rest)}</span></h2>`;
   // Today's headline is already in the hero, so only the earlier days repeat theirs. Today says
-  // how its rows are ordered; the plain quiet page does not.
-  const rank = d.rows.length && !v.quiet.quiet ? `\n<p class="rank">${esc(RANK_NOTE)}</p>` : '';
+  // how its rows are ordered; a day of plain headlines, and the quiet page, make no claim about order.
+  const ranked = !v.quiet.quiet && d.by !== 'fallback';
+  const rank = d.rows.length && ranked ? `\n<p class="rank">${esc(RANK_NOTE)}</p>` : '';
   const intro = isToday ? rank : `\n<p class="dh">${esc(d.headline)}</p>\n<p class="ds">Doom Score ${score} of ${num(v.doomCap, 99)}</p>`;
   const body = d.rows.length ? rows(d.rows, rowContext(d, v)) : `<p class="empty">${esc(isToday ? NOTHING_YET : NOTHING_FILED)}</p>`;
   const more = d.total - d.rows.length;
@@ -170,9 +171,11 @@ function dayBody(v) {
   const live = d.date === v.today;
   const ctx = rowContext(d, v);
   const parts = [];
-  const ranked = d.rows.length ? `<h2 class="sec">${esc(quiet ? RANK_HEADING_QUIET : RANK_HEADING)}</h2>\n${rows(d.rows, ctx)}` : `<p class="empty">${esc(NOTHING_FILED)}</p>`;
+  // Only an edition is ranked. Plain headlines, and every day in quiet mode, are "Top stories".
+  const ranked = !quiet && d.by !== 'fallback';
+  const list = d.rows.length ? `<h2 class="sec">${esc(ranked ? RANK_HEADING : RANK_HEADING_QUIET)}</h2>\n${rows(d.rows, ctx)}` : `<p class="empty">${esc(NOTHING_FILED)}</p>`;
   const follow = `<a class="follow" href="${esc(CREDIT_URL)}" target="_blank" rel="noopener">${esc(quiet ? FOLLOW_QUIET : FOLLOW_TEXT)}</a>`;
-  parts.push(`<section class="day" id="rows">\n${ranked}\n<div class="df">\n<button class="btn" type="button" data-act="share">${esc(SHARE_DAY)}</button>\n${follow}\n</div>\n</section>`);
+  parts.push(`<section class="day" id="rows">\n${list}\n<div class="df">\n<button class="btn" type="button" data-act="share">${esc(SHARE_DAY)}</button>\n${follow}\n</div>\n</section>`);
   if (d.stories.length) {
     const label = live ? allHeadlinesLive(Date.parse(v.lastSuccessAt || v.buildTime)) : ALL_HEADLINES;
     parts.push(`<section id="all">\n<h2 class="sec">${esc(label)}</h2>\n${headlines(d.stories, ctx)}\n</section>`);

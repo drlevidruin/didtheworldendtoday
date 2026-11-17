@@ -260,7 +260,7 @@ export function build(rootOrOpts, maybeOpts) {
 
   // ---- data, feed, search and app files ------------------------------------------------------
   write('api/today.json', toJson(publicCopy(latest, todayView)));
-  write('feed.xml', feedXml({ siteUrl, days: filed, buildTime: latest.buildTime }));
+  write('feed.xml', feedXml({ siteUrl, days: filed, buildTime: latest.buildTime, doomCap: cfg.doom.cap }));
   write('sitemap.xml', sitemapXml({ siteUrl, dates, lastmod: latest.buildTime }));
   write('robots.txt', robotsTxt(siteUrl));
   write('site.webmanifest', manifestJson());
