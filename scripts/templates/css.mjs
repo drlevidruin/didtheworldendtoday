@@ -73,6 +73,7 @@ a.band{text-decoration:none}
 .sec{font:400 24px/1.1 var(--disp);text-transform:uppercase;text-wrap:balance;color:var(--ink)}
 .dk{font:700 12px/1.2 var(--text);letter-spacing:.08em;text-transform:uppercase}
 .dl{margin-top:4px;font:400 30px/1.05 var(--disp);text-transform:uppercase;color:var(--ink)}
+.dl a{display:inline-flex;align-items:center;min-height:48px}
 .dh{margin-top:8px;font:600 18px/1.3 var(--text);text-wrap:balance;overflow-wrap:anywhere;color:var(--ink)}
 .ds{display:flex;align-items:center;gap:8px;margin-top:8px;font:700 14px/1.2 var(--text)}
 .ds .sq{gap:3px}

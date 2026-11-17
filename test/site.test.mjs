@@ -2059,6 +2059,8 @@ test('the type and the spacing are the ones the design names', () => {
   has(ruleFor(sheet, '.day+.day'), 'margin-top:48px');
   has(ruleFor(sheet, '.day+.day'), 'border-top:3px solid var(--ink)');
   has(ruleFor(sheet, '.dl'), 'font:400 30px/1.05 var(--disp)');
+  // the date of an earlier day links to its page: a 48px tap target
+  has(ruleFor(sheet, '.dl a'), 'min-height:48px');
   has(ruleFor(sheet, '.dh'), 'font:600 18px/1.3 var(--text)');
   has(ruleFor(sheet, '.ds .sq span'), 'width:10px');
   has(ruleFor(sheet, '.ds .sq span'), 'height:10px');
