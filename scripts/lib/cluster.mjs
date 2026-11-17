@@ -39,6 +39,11 @@ function trendOf(v) {
   return typeof v === 'number' && Number.isFinite(v) && v > 0 ? v : null;
 }
 
+// The Google search a story was filed by, when its headline alone fitted no category: a non-empty string, else null.
+function termOf(v) {
+  return typeof v === 'string' && v ? v : null;
+}
+
 function fromStory(s) {
   return {
     stored: true,
@@ -52,6 +57,7 @@ function fromStory(s) {
     publishedAt: toMs(s.publishedAt),
     latestAt: toMs(s.latestAt),
     trending: trendOf(s.trending),
+    trendTerm: termOf(s.trendTerm),
     firstSeenAt: toMs(s.firstSeenAt) ?? 0,
     signal: s.signal,
     score: s.score,
@@ -71,6 +77,7 @@ function fromItem(item, now) {
     publishedAt: toMs(item.publishedAt),
     latestAt: null,
     trending: trendOf(item.trending),
+    trendTerm: termOf(item.trendTerm),
     firstSeenAt: now,
     signal: item.signal,
     score: item.rank,
@@ -148,6 +155,9 @@ function buildNews(members, now) {
   const publishedAt = minOf(members.map((m) => m.publishedAt)) ?? firstSeenAt;
   const latestAt = latestOf(members, now, firstSeenAt);
   const trending = maxOf(members.map((m) => m.trending));
+  // The stored search stays; with none stored, the first of the new ones in alphabetical order, so the
+  // story does not change from run to run with the order of the feeds.
+  const trendTerm = members.filter((m) => m.trendTerm).sort((a, b) => Number(b.stored) - Number(a.stored) || (a.trendTerm < b.trendTerm ? -1 : a.trendTerm > b.trendTerm ? 1 : 0))[0]?.trendTerm ?? null;
   const earliest = [...members].sort(
     (a, b) => (a.publishedAt ?? Infinity) - (b.publishedAt ?? Infinity) || (titleKey(a.title) < titleKey(b.title) ? -1 : 1),
   )[0];
@@ -169,6 +179,8 @@ function buildNews(members, now) {
   // A story that was ever a Google trend keeps the biggest number it had, for as long as it lives. One that
   // never trended has no such key.
   if (trending !== null) base.trending = trending;
+  // A story filed by its Google search keeps the search, so the next run files it the same way.
+  if (trendTerm !== null) base.trendTerm = trendTerm;
   base.score = newsRank({ outlets, title: rep.title, publishedAt, firstSeenAt });
   return base;
 }

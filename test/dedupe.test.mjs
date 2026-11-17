@@ -326,3 +326,29 @@ test('trending: the highest number of any member, kept while the story lives, an
   assert.equal(merge([stored50k], [], NOW)[0].trending, 50000);
   assert.ok(!('trending' in merge([stored(CF, { cat: 'internet', trending: 0 })], [], NOW)[0]), 'a stored zero is no number');
 });
+
+test('trendTerm: the Google search a story was filed by is kept with it, the stored one first, and a story that was not filed by a search has no key', () => {
+  const [plain] = merge([], [from('A', '2026-11-16T19:00:00Z')]);
+  assert.ok(!('trendTerm' in plain));
+  const [one] = merge([], [from('A', '2026-11-16T19:00:00Z', { trendTerm: 'cloudflare outage', trending: 2000 })]);
+  assert.equal(one.trendTerm, 'cloudflare outage');
+  assert.equal(one.trending, 2000);
+  // the stored story keeps it when the trend is gone, and through a run with nothing new
+  assert.equal(merge([one], [], NOW + 3600e3)[0].trendTerm, 'cloudflare outage');
+  assert.equal(merge([one], [from('B', '2026-11-16T21:00:00Z')], NOW + 3600e3)[0].trendTerm, 'cloudflare outage', 'a plain neighbour does not take it away');
+  // two searches for the same story: the stored one stays, else the first in alphabetical order, so feed order changes nothing
+  assert.equal(merge([one], [from('B', '2026-11-16T21:00:00Z', { trendTerm: 'a different search' })], NOW + 3600e3)[0].trendTerm, 'cloudflare outage');
+  const a = from('A', '2026-11-16T19:00:00Z', { trendTerm: 'zeta' });
+  const b = from('B', '2026-11-16T19:10:00Z', { trendTerm: 'alpha' });
+  assert.equal(merge([], [a, b])[0].trendTerm, 'alpha');
+  assert.equal(merge([], [b, a])[0].trendTerm, 'alpha');
+  // a neighbour that never trended is not given one
+  const [other] = merge([one], [newsItem({ title: 'Rolling blackouts hit the regional grid', cat: 'grid', source: 'B', url: 'https://b.example/1' })], NOW + 3600e3).filter((s) => s.cat === 'grid');
+  assert.ok(!('trendTerm' in other));
+  // only a non-empty string counts
+  for (const bad of ['', 0, 5, null, undefined, {}, ['x']]) {
+    const [s] = merge([], [from('A', '2026-11-16T19:00:00Z', { trendTerm: bad })]);
+    assert.ok(!('trendTerm' in s), String(bad));
+    assert.ok(!('trendTerm' in merge([stored(CF, { cat: 'internet', trendTerm: bad })], [], NOW)[0]), `stored ${String(bad)}`);
+  }
+});

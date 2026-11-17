@@ -304,3 +304,120 @@ test('trends: a run where the source only fails reads nothing from it, and the r
   assert.deepEqual(latest.stories.map((s) => s.title), ['Cloudflare outage knocks thousands of sites offline']);
   assert.equal(report.results.find((r) => r.id === 'trends').count, 0);
 });
+
+// ---- a headline that fits no category is filed by its search --------------------------------------------------
+
+const WOBBLE = 'Apple fans left waiting as services wobble'; // no outage word: nothing in it fits a category
+const trendItem = (over = {}) => ({ via: 'trends', kind: 'news', cat: null, title: WOBBLE, url: 'https://news.example/wobble', source: 'USA Today', publishedAt: NOW.getTime() - 3600e3, trending: 50000, trendTerm: 'apple outage', ...over });
+
+test('trends: every headline carries the search it came from, and the search is still never a headline', () => {
+  const { items } = trends.parseTrends(fixture('trends.xml'));
+  assert.ok(items.every((i) => typeof i.trendTerm === 'string' && i.trendTerm));
+  assert.deepEqual([...new Set(items.map((i) => i.trendTerm))].sort(), [...SEARCHES].sort());
+  assert.deepEqual(items.filter((i) => i.trendTerm === 'apple outage').map((i) => i.title), APPLE);
+  assert.ok(items.every((i) => i.title !== i.trendTerm));
+  const blank = trends.parseTrends(feedXml(trendXml({ title: '  ', stories: [['Cloudflare outage knocks thousands of sites offline', 'https://example.com/a', 'Example']] }))).items;
+  assert.equal(blank.length, 1);
+  assert.ok(!('trendTerm' in blank[0]), 'a trend with no search text gives no key');
+});
+
+test('trends: a headline the gate files nothing for is filed by its search, and the headline is still judged as itself', () => {
+  const gk = createGatekeeper(cfg);
+  const nowMs = NOW.getTime();
+  // the search files it: "apple outage" is internet
+  const filed = gk.admit(trendItem(), nowMs);
+  assert.equal(filed.drop, undefined);
+  assert.equal(filed.keep.cat, 'internet');
+  assert.equal(filed.keep.title, WOBBLE, 'the headline is never rewritten');
+  assert.equal(filed.keep.trending, 50000);
+  assert.equal(filed.keep.trendTerm, 'apple outage', 'the search stays with it, so a stored story is filed the same way');
+  // no search, or a search that files nothing: as before
+  const bare = trendItem();
+  delete bare.trendTerm;
+  assert.equal(gk.admit(bare, nowMs).drop, 'off-topic');
+  assert.equal(gk.admit(trendItem({ trendTerm: 'pennsylvania lottery' }), nowMs).drop, 'off-topic');
+  for (const bad of ['', '   ', 5, null, {}]) assert.equal(gk.admit(trendItem({ trendTerm: bad }), nowMs).drop, 'off-topic', String(bad));
+  // a headline that fits on its own keeps its own category and does not carry the search
+  const own = gk.admit(trendItem({ title: 'Apple outage knocks iCloud offline for thousands' }), nowMs).keep;
+  assert.equal(own.cat, 'internet');
+  assert.ok(!('trendTerm' in own));
+  const gridTitle = gk.admit(trendItem({ title: 'Rolling blackouts hit regional grid as demand spikes' }), nowMs).keep;
+  assert.equal(gridTitle.cat, 'grid', 'the headline decides first; the search is only for a headline that fits nothing');
+  assert.ok(!('trendTerm' in gridTitle));
+  // the exclusion filter and the quality checks still judge the headline itself
+  assert.equal(gk.admit(trendItem({ title: "Can't sign in to your iCloud? Users report problems with several Apple services" }), nowMs).drop, 'excluded:question');
+  assert.equal(gk.admit(trendItem({ title: `Trump says ${WOBBLE.toLowerCase()}` }), nowMs).drop, 'excluded:politics');
+  assert.equal(gk.admit(trendItem({ source: 'PR Newswire' }), nowMs).drop, 'excluded:press release');
+  assert.equal(gk.admit(trendItem({ title: `${WOBBLE} and then something happens and the story is cut off in the middle of a sen...` }), nowMs).drop, 'quality:truncated');
+  assert.equal(gk.admit(trendItem({ title: 'Сбой в работе сервисов Apple затронул тысячи пользователей' }), nowMs).drop, 'quality:script');
+  assert.equal(gk.admit(trendItem({ url: 'javascript:alert(1)' }), nowMs).drop, 'bad-link');
+  assert.equal(gk.admit(trendItem({ publishedAt: nowMs - 10 * 86400e3 }), nowMs).drop, 'old');
+});
+
+test('trends: a stored story filed by its search is kept by it, one without a search is not, and the rules still judge the headline', () => {
+  const gk = createGatekeeper(cfg);
+  const story = { id: 'abc123', cat: 'internet', kind: 'news', title: WOBBLE, url: 'https://news.example/wobble', source: 'USA Today', publishedAt: '2026-11-17T17:20:00.000Z', latestAt: '2026-11-17T17:20:00.000Z', firstSeenAt: '2026-11-17T18:00:00.000Z', outlets: 1, outletNames: ['USA Today'], trending: 50000, score: 5 };
+  assert.equal(gk.recheck({ ...story, trendTerm: 'apple outage' }).keep.cat, 'internet');
+  assert.equal(gk.recheck({ ...story, trendTerm: 'apple outage' }).keep.trendTerm, 'apple outage');
+  assert.equal(gk.recheck(story).drop, 'off-topic', 'with no search its headline files nothing');
+  assert.equal(gk.recheck({ ...story, trendTerm: 'pennsylvania lottery' }).drop, 'off-topic', 'a search that no longer files it');
+  assert.equal(gk.recheck({ ...story, trendTerm: 'apple outage', title: `Trump says ${WOBBLE.toLowerCase()}` }).drop, 'excluded:politics');
+  assert.equal(gk.recheck({ ...story, trendTerm: 'apple outage', source: 'PR Newswire' }).drop, 'excluded:press release');
+  // a story that fits on its own never needed the search
+  assert.equal(gk.recheck({ ...story, title: 'Apple outage knocks iCloud offline for thousands' }).keep.cat, 'internet');
+});
+
+test('trends: the sample feed gives two internet stories for the Apple trend, both with 50000, and the question stays out', async () => {
+  const w = world();
+  w.body.now = fixture('trends.xml');
+  const { latest, report } = await w.go('2026-11-17T19:00:00Z');
+  const apple = latest.stories.filter((s) => s.trending === 50000);
+  assert.deepEqual(apple.map((s) => s.title).sort(), [APPLE[0], APPLE[2]].sort());
+  for (const s of apple) {
+    assert.equal(s.cat, 'internet');
+    assert.equal(s.publishedAt, '2026-11-17T17:20:00.000Z');
+    assert.ok(!('trendTerm' in s), 'they fit on their own headlines');
+  }
+  assert.deepEqual(latest.stories.filter((s) => s.trending !== 50000).map((s) => s.title), ['Cloudflare outage knocks thousands of sites offline'], 'nothing else from the sample feed becomes a story');
+  const gone = report.droppedList.filter((d) => d.via === 'trends');
+  assert.equal(gone.length, 27, '29 headlines, 2 kept');
+  assert.equal(gone.find((d) => d.title === APPLE[1]).reason, 'excluded:question');
+  assert.ok(gone.filter((d) => d.reason === 'off-topic').length >= 20);
+});
+
+test('trends: a story filed by its search is kept by it through every later run, and the trend leaving the feed does not drop it', async () => {
+  const w = world();
+  const wobbleFeed = feedXml(trendXml({ title: 'apple outage', traffic: '50000+', at: APPLE_AT, stories: [[WOBBLE, 'https://news.example/wobble', 'USA Today']] }));
+  w.body.now = wobbleFeed;
+  const first = await w.go('2026-11-17T19:00:00Z');
+  const wobble = first.latest.stories.find((s) => s.title === WOBBLE);
+  assert.ok(wobble, 'filed by its search');
+  assert.equal(wobble.cat, 'internet');
+  assert.equal(wobble.trending, 50000);
+  assert.equal(wobble.trendTerm, 'apple outage');
+  assert.equal(w.day().stories.find((s) => s.title === WOBBLE).trendTerm, 'apple outage', 'and the file keeps the search');
+  assert.ok(!('trendTerm' in first.latest.stories.find((s) => /^Cloudflare/.test(s.title))), 'a story that was not filed by a search has no key');
+
+  // the trend is gone from the feed
+  w.body.now = feedXml();
+  const second = await w.go('2026-11-17T20:00:00Z');
+  const still = second.latest.stories.find((s) => s.title === WOBBLE);
+  assert.ok(still, 'the story lives on');
+  assert.equal(still.id, wobble.id);
+  assert.equal(still.firstSeenAt, wobble.firstSeenAt, 'and is not seen again as new');
+  assert.equal(still.trending, 50000);
+  assert.equal(still.trendTerm, 'apple outage');
+  assert.deepEqual(second.report.cleaned ?? {}, {}, 'nothing was cleaned out of the archive');
+
+  // the source fails, and then the trend comes back with the same headline
+  w.body.status = 500;
+  const third = await w.go('2026-11-17T21:00:00Z');
+  assert.ok(third.latest.stories.some((s) => s.title === WOBBLE));
+  w.body.status = 200;
+  w.body.now = wobbleFeed;
+  const fourth = await w.go('2026-11-17T22:00:00Z');
+  const back = fourth.latest.stories.filter((s) => s.title === WOBBLE);
+  assert.equal(back.length, 1, 'one story, not two');
+  assert.equal(back[0].id, wobble.id);
+  assert.equal(back[0].firstSeenAt, wobble.firstSeenAt);
+});

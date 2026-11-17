@@ -3,10 +3,11 @@
 // One read per run of the daily trending feed (no key). A trend is a search ("apple outage") with how
 // many searches it drew ("50000+"), when it started trending, and up to three news stories about it.
 // Each news story becomes one headline: its own title, link and publisher, no category (the keyword gate
-// decides, as for X), dated when the trend started, and carrying the trend's number as `trending`. The
-// search itself is never a headline. Everything after this (the exclusion filter, the gate, the quality
-// check, the clustering) treats these like any headline, so sports, celebrity and lottery trends drop out
-// there.
+// decides, as for X), dated when the trend started, and carrying the trend's number as `trending` and the
+// search as `trendTerm`. The search itself is never a headline. Everything after this (the exclusion filter,
+// the gate, the quality check, the clustering) treats these like any headline, so sports, celebrity and
+// lottery trends drop out there. One difference: a headline that fits no category is filed by its search
+// when that fits one ("apple outage" is internet), see lib/pipeline.mjs.
 //
 // Like every source it fails soft: a bad answer, a timeout or a block is one line and no items.
 import { XMLParser } from 'fast-xml-parser';
@@ -58,6 +59,7 @@ export function parseTrends(xml) {
   for (const trend of Array.isArray(channel.item) ? channel.item : []) {
     const trending = searchCount(textOf(trend['ht:approx_traffic']));
     const publishedAt = toMs(textOf(trend.pubDate));
+    const search = textOf(trend.title);
     for (const story of Array.isArray(trend['ht:news_item']) ? trend['ht:news_item'] : []) {
       const item = newsItem({
         via: id,
@@ -67,7 +69,7 @@ export function parseTrends(xml) {
         source: textOf(story['ht:news_item_source']),
         publishedAt,
       });
-      if (item) items.push(trending === null ? item : { ...item, trending });
+      if (item) items.push({ ...item, ...(trending === null ? {} : { trending }), ...(search ? { trendTerm: search } : {}) });
     }
   }
   return { items, error: null };

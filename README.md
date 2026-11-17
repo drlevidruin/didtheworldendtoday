@@ -16,7 +16,7 @@ Every 15 minutes a GitHub Action reads the feeds, saves what it found as plain J
 - NASA/JPL: asteroid close approaches
 - FAA: ground stops
 - Status pages of big services: "is the internet down"
-- Google Trends: what people in the US are searching for right now (one read per run, no key). Each trend's news stories become headlines and go through the same filters as any other, and a story that was a trend carries how many searches it drew, so the editor can see what people are talking about
+- Google Trends: what people in the US are searching for right now (one read per run, no key). Each trend's news stories become headlines and go through the same filters as any other, and a story that was a trend carries how many searches it drew, so the editor can see what people are talking about. A headline that fits no category on its own is filed by its search instead ("apple outage" is internet), and the headline itself is still judged by the exclusion filter and the quality checks
 - X: only when turned on (see below). Every post from Downdetector always counts, whatever it says
 
 Headlines are stored as published, escaped when a page is built, and linked only if the link is http or https.
