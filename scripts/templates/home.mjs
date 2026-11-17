@@ -1,9 +1,11 @@
 // The homepage and the day pages.
 //
-// The homepage is a hero that fits one phone screen (the question, ALMOST., the
-// day's headline, the Doom Score, one big button) and then a feed of days: today
-// first, then up to six earlier days, each with its rows. A day page is the same
-// hero for another day, that day's rows, and every headline we read that day.
+// The homepage is a hero and then a feed of days: today first, then up to six earlier
+// days, each with its rows. The hero and the first row fit one phone screen, top to
+// bottom: the question, the date, ALMOST., the day's headline (the deck), the Doom Score,
+// the line over the rows, and row 1. A day page is the same hero for another day, that
+// day's rows, and every headline we read that day. One share button a page, right after
+// the rows it shares.
 //
 // A day is what resolveDays() hands over (scripts/lib/editions.mjs), plus the
 // numbers the build adds:
@@ -18,15 +20,10 @@ import {
   FEED_END_QUIET,
   FOLLOW_QUIET,
   FOLLOW_TEXT,
-  GO_TEXT,
-  GO_TEXT_QUIET,
   NOTHING_FILED,
   NOTHING_YET,
   OLDER_DAYS,
   QUIET_DESCRIPTION,
-  RANK_HEADING,
-  RANK_HEADING_QUIET,
-  RANK_NOTE,
   SHARE_DAY,
   SHARE_TODAY,
   STALE_AFTER_HOURS,
@@ -37,18 +34,16 @@ import {
   checkLines,
   dayLabel,
   dayTitle,
-  headlineClass,
   homeTitle,
   longDate,
-  mastText,
   plusText,
-  rowDate,
   scaleText,
+  sectionLine,
   shareText,
   shortDate,
   staleLine,
-  updatedText,
   weekdayDate,
+  whenText,
 } from './copy.mjs';
 import { esc, num } from './esc.mjs';
 import { footer, page } from './layout.mjs';
@@ -85,10 +80,10 @@ function shareAttrs(d, v) {
   return ` data-share-text="${esc(shareText({ ...args, withUrl: false }))}" data-share-full="${esc(shareText(args))}" data-share-url="${esc(`${v.siteUrl}/day/${d.date}/`)}"`;
 }
 
-// The fold: the question, ALMOST., the day's headline, the date with the Doom
-// Score, the orange button, the share pill. The date is the edition's Eastern date,
-// written into the page at build time; it is never swapped for the visitor's own date.
-// Every clock time here is Eastern.
+// The fold, top to bottom: the question, the date with the time of the last check, ALMOST.,
+// the day's headline, the Doom Score with its meter and scale, and the notes that belong with
+// them. The date is the edition's Eastern date, written into the page at build time; it is never
+// swapped for the visitor's own date. Every clock time here is Eastern.
 function hero(v) {
   const d = v.day;
   const live = d.date === v.today;
@@ -96,49 +91,47 @@ function hero(v) {
   const cap = num(v.doomCap, 99);
   const checkedMs = Date.parse(v.lastSuccessAt || v.buildTime);
   const question = live ? 'Did the world end today?' : `Did the world end on ${weekdayDate(d.date)}?`;
-  const updated = live ? updatedText(checkedMs) : '';
-  const upd = updated ? `<span class="sep wide" aria-hidden="true">&middot;</span><span class="upd">${esc(updated)}</span>` : '';
   const staleHours = (Date.parse(v.buildTime) - checkedMs) / HOUR_MS;
   const stale = live && Number.isFinite(staleHours) && staleHours > STALE_AFTER_HOURS;
   const lines = [];
   if (v.quiet.quiet && v.quiet.note) lines.push(`<p class="note">${esc(v.quiet.note)}</p>`);
   lines.push(`<p class="stale" id="stale" data-template="${esc(STALE_TEMPLATE)}"${stale ? '' : ' hidden'}>${stale ? esc(staleLine(checkedMs)) : ''}</p>`);
-  const go = v.quiet.quiet ? GO_TEXT_QUIET : GO_TEXT;
   return `<section class="hero" id="hero" data-lines="${jsonAttr(checkLines(v.headlinesRead))}">
-<h1 class="ask"><span class="q">${esc(question)}</span><button class="vbox" type="button" data-act="check"><span class="verdict" id="verdict">${esc(VERDICT)}</span><span class="check" id="check" aria-hidden="true"></span></button></h1>
-<p class="hl ${headlineClass(d.headline)}">${esc(d.headline)}</p>
-<p class="doom"><span class="pts">${live ? '<span class="dot" aria-hidden="true"></span>' : ''}<span class="when">${esc(rowDate(d.date))}</span><span class="sep" aria-hidden="true">&middot;</span><span>Doom Score <b class="n">${score}</b> of ${cap}</span></span>${upd}</p>
+<h1 class="q">${esc(question)}</h1>
+<p class="when">${esc(whenText(d.date, live, checkedMs))}</p>
+<button class="vbox" type="button" data-act="check"><span class="verdict" id="verdict">${esc(VERDICT)}</span><span class="check" id="check" aria-hidden="true"></span></button>
+<p class="deck">${esc(d.headline)}</p>
+<p class="doom">Doom Score <b class="n">${score}</b> of ${cap}</p>
 <progress class="meter" max="${cap}" value="${score}" aria-label="Doom Score ${score} of ${cap}">${score}</progress>
 <p class="scale">${esc(scaleText(cap))}</p>
 ${lines.join('\n')}
-<a class="go" href="${v.kind === 'home' ? '#today' : '#rows'}">${esc(go)}</a>
-<button class="sh" type="button" data-act="share">${esc(v.kind === 'home' ? SHARE_TODAY : SHARE_DAY)}</button>
-<p class="mast">${esc(mastText(v.siteHost))}</p>
 <p class="sr" id="said" role="status" aria-live="polite"></p>
 </section>`;
 }
 
 // ---- the feed of days ---------------------------------------------------------------
 
+// Today's block starts with the line over its rows and ends with the share button. An earlier
+// day keeps its label, its headline and its score (today's are already in the hero) and has no
+// share button of its own: its page has one.
 function dayBlock(d, v) {
   const isToday = d.date === v.today;
-  const label = dayLabel(d.date, v.today);
-  const score = Math.round(num(d.score));
-  const head = `<h2 class="dl"><span${isToday ? ' class="hot"' : ''}>${esc(label.head)}</span><span> &middot; ${esc(label.rest)}</span></h2>`;
-  // Today's headline is already in the hero, so only the earlier days repeat theirs. Today says
-  // how its rows are ordered; a day of plain headlines, and the quiet page, make no claim about order.
+  // Only an edition is ranked. A day of plain headlines, and the whole site in quiet mode, make no claim about order.
   const ranked = !v.quiet.quiet && d.by !== 'fallback';
-  const rank = d.rows.length && ranked ? `\n<p class="rank">${esc(RANK_NOTE)}</p>` : '';
-  const intro = isToday ? rank : `\n<p class="dh">${esc(d.headline)}</p>\n<p class="ds">Doom Score ${score} of ${num(v.doomCap, 99)}</p>`;
+  let head = '';
+  if (isToday) {
+    if (d.rows.length) head = `<h2 class="sec">${esc(sectionLine({ today: true, ranked }))}</h2>\n`;
+  } else {
+    const label = dayLabel(d.date, v.today);
+    head = `<h2 class="dl">${esc(label.head)} &middot; ${esc(label.rest)}</h2>\n<p class="dh">${esc(d.headline)}</p>\n<p class="ds">Doom Score ${Math.round(num(d.score))} of ${num(v.doomCap, 99)}</p>\n`;
+  }
   const body = d.rows.length ? rows(d.rows, rowContext(d, v)) : `<p class="empty">${esc(isToday ? NOTHING_YET : NOTHING_FILED)}</p>`;
   const more = d.total - d.rows.length;
   const plus = more > 0 ? `<a class="plus" href="${esc(v.root)}day/${esc(d.date)}/">${esc(plusText(more, v.quiet.quiet))}</a>\n` : '';
-  return `<section class="day"${isToday ? ' id="today"' : ''}${shareAttrs(d, v)}>
-${head}${intro}
-${body}
-<div class="df">
-${plus}<button class="btn" type="button" data-act="share">${esc(SHARE_DAY)}</button>
-</div>
+  const share = isToday ? `<button class="btn" type="button" data-act="share">${esc(SHARE_TODAY)}</button>\n` : '';
+  const foot = share || plus ? `\n<div class="df">\n${share}${plus}</div>` : '';
+  return `<section class="day"${isToday ? ` id="today"${shareAttrs(d, v)}` : ''}>
+${head}${body}${foot}
 </section>`;
 }
 
@@ -171,9 +164,9 @@ function dayBody(v) {
   const live = d.date === v.today;
   const ctx = rowContext(d, v);
   const parts = [];
-  // Only an edition is ranked. Plain headlines, and every day in quiet mode, are "Top stories".
+  // Only an edition is ranked. Plain headlines, and every day in quiet mode, are "top stories".
   const ranked = !quiet && d.by !== 'fallback';
-  const list = d.rows.length ? `<h2 class="sec">${esc(ranked ? RANK_HEADING : RANK_HEADING_QUIET)}</h2>\n${rows(d.rows, ctx)}` : `<p class="empty">${esc(NOTHING_FILED)}</p>`;
+  const list = d.rows.length ? `<h2 class="sec">${esc(sectionLine({ today: false, ranked }))}</h2>\n${rows(d.rows, ctx)}` : `<p class="empty">${esc(NOTHING_FILED)}</p>`;
   const follow = `<a class="follow" href="${esc(CREDIT_URL)}" target="_blank" rel="noopener">${esc(quiet ? FOLLOW_QUIET : FOLLOW_TEXT)}</a>`;
   parts.push(`<section class="day" id="rows">\n${list}\n<div class="df">\n<button class="btn" type="button" data-act="share">${esc(SHARE_DAY)}</button>\n${follow}\n</div>\n</section>`);
   if (d.stories.length) {

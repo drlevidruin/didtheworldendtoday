@@ -1,45 +1,61 @@
-// The pictures: the favicon, the app icon and the 1200x630 share image. The
-// share image is an SVG drawn here and turned into a PNG by resvg with the
-// Anton TTF, so it looks the same on any machine. It says the question,
-// ALMOST., the day's headline (two lines at most, shrunk until it fits), the
-// date, the Doom Score and where to find the site. No emoji glyphs in it: Anton
-// has none.
+// The pictures: the favicon, the app icon and the 1200x630 share image. The share image is
+// an SVG drawn here and turned into a PNG by resvg with the two TTFs in assets/fonts, so it
+// looks the same on any machine: League Gothic for the big type, Newsreader Medium for the
+// sentence. It has the question, DOOM SCORE with the number in red, ALMOST., a red rule, the
+// first sentence of the day's headline (two lines at most, shrunk until it fits) and the site's
+// address. In quiet mode there is no red anywhere. No emoji glyphs: neither font has any.
 import path from 'node:path';
 import resvg from '@resvg/resvg-js';
-import { CREDIT_HANDLE, longDate, rowDate } from './copy.mjs';
+import { rowDate } from './copy.mjs';
 import { esc, num } from './esc.mjs';
+import { HOT, INK, MUTE, PAPER } from './palette.mjs';
+import { firstSentence } from '../lib/text.mjs';
 
 const { Resvg } = resvg;
 
-const BG = '#0B0B0F';
-const INK = '#F2EFE8';
-const HOT = '#FF6A00';
-const MUTE = '#8C8C94';
+// The family names resvg sees inside the two TTFs (the name tables of the font files).
+export const DISPLAY = 'League Gothic';
+export const BODY = 'Newsreader';
+const BODY_WEIGHT = 500;
+
+export const fontFilesIn = (assetsDir) => [path.join(assetsDir, 'fonts', 'LeagueGothic-Regular.ttf'), path.join(assetsDir, 'fonts', 'Newsreader-Medium.ttf')];
+
+// ---- the icons ---------------------------------------------------------------------------
+// The "A" and the period are the outlines of League Gothic Regular (1000 units to the em, y up),
+// so the icons need no font. The A is ink and the period is red, on paper.
+const GLYPH_A = 'M115 0H10L121 735H253L364 0H259L239 150H135ZM224 264 193 496 190 515H184L181 496L150 264Z';
+const GLYPH_PERIOD = 'M26 0V111H131V0Z';
+const A_ADVANCE = 374;
 
 export function faviconSvg({ rounded = true } = {}) {
+  const s = 44 / 735; // the letters are 44 of the 64 units tall
+  const left = (64 - (A_ADVANCE + 131 - 10) * s) / 2 - 10 * s;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-<rect width="64" height="64"${rounded ? ' rx="14"' : ''} fill="${BG}"/>
-<circle cx="32" cy="32" r="21" fill="none" stroke="${HOT}" stroke-opacity="0.4" stroke-width="3"/>
-<circle cx="32" cy="32" r="11" fill="${HOT}"/>
+<rect width="64" height="64"${rounded ? ' rx="10"' : ''} fill="${PAPER}"/>
+<g transform="translate(${left.toFixed(2)} 54) scale(${s.toFixed(5)} ${(-s).toFixed(5)})">
+<path d="${GLYPH_A}" fill="${INK}"/>
+<path d="${GLYPH_PERIOD}" transform="translate(${A_ADVANCE} 0)" fill="${HOT}"/>
+</g>
 </svg>
 `;
 }
 
 // ---- measuring text -------------------------------------------------------------------
-// resvg can tell how wide a string is in Anton. A string is measured once at 100px;
-// every other size is that width scaled, so the headline can be fitted without
-// drawing it again and again.
+// resvg can tell how wide a string is in the font it is drawn in. A string is measured once at
+// 100px in its own family; every other size is that width scaled, so a line can be fitted
+// without drawing it again and again. Each text is measured with the font it is drawn in.
 
 const widths = new Map();
 
-function widthAt100(text, fontFile) {
-  const key = `${fontFile || ''}\n${text}`;
+function widthAt100(text, family, fontFiles) {
+  const key = `${family}\n${(fontFiles || []).join('|')}\n${text}`;
   if (widths.has(key)) return widths.get(key);
-  let w = text.length * 44; // a guess for when there is no font to ask
-  if (fontFile) {
+  let w = text.length * (family === DISPLAY ? 34 : 47); // a guess for when there are no fonts to ask
+  if (fontFiles && fontFiles.length) {
     try {
-      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="8000" height="300" viewBox="0 0 8000 300"><text x="0" y="200" font-family="Anton" font-size="100">${esc(text)}</text></svg>`;
-      const box = new Resvg(svg, { font: { fontFiles: [fontFile], loadSystemFonts: false, defaultFontFamily: 'Anton' } }).getBBox();
+      const weight = family === BODY ? ` font-weight="${BODY_WEIGHT}"` : '';
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="8000" height="300" viewBox="0 0 8000 300"><text x="0" y="200" font-family="${family}"${weight} font-size="100">${esc(text)}</text></svg>`;
+      const box = new Resvg(svg, { font: { fontFiles, loadSystemFonts: false, defaultFontFamily: family } }).getBBox();
       if (box && Number.isFinite(box.width) && box.width > 0) w = box.width;
     } catch {
       /* keep the guess */
@@ -49,13 +65,12 @@ function widthAt100(text, fontFile) {
   return w;
 }
 
-const SPACING = 0.025; // letter spacing, as a share of the font size
-
-function widthOf(text, size, fontFile, spacing = SPACING) {
-  return (widthAt100(text, fontFile) * size) / 100 + text.length * size * spacing;
+// spacing: letter spacing as a share of the font size
+function widthOf(text, size, { family, fontFiles, spacing = 0 }) {
+  return (widthAt100(text, family, fontFiles) * size) / 100 + text.length * size * spacing;
 }
 
-// Anton has no emoji; anything but letters, numbers, punctuation, currency and math signs and spaces is left out.
+// Neither font has emoji; anything but letters, numbers, punctuation, currency and math signs and spaces is left out.
 function drawable(text) {
   return String(text ?? '')
     .replace(/[^\p{L}\p{N}\p{P}\p{Sc}\p{Sm}\p{Zs}]/gu, '')
@@ -63,81 +78,99 @@ function drawable(text) {
     .trim();
 }
 
-// The headline in capitals on one line if it fits at the biggest size, else on two
-// balanced lines, shrinking one step at a time until both fit the width.
-export function fitHeadline(text, { width, fontFile = null, max = 64, min = 28 }) {
-  const line = drawable(text).toUpperCase();
-  if (!line) return { size: max, lines: [] };
+// ---- the sentence ---------------------------------------------------------------------
+// Sentence case, two lines at most. It starts at 64px and shrinks two pixels at a time until it
+// fits on one line or on two balanced ones; below 44px it goes to three lines at 40px instead.
+const SENTENCE = { max: 64, min: 44, threeLines: 40, lead: 1.2, capHeight: 0.67 };
+const RULE = { y: 378, height: 3, gap: 36 }; // the red rule under ALMOST., and the space before the sentence
+
+export function fitSentence(text, { width = 1072, fontFiles = [] } = {}) {
+  const line = drawable(text);
+  const font = { family: BODY, fontFiles };
+  if (!line) return { size: SENTENCE.max, lines: [] };
   const words = line.split(' ');
-  for (let size = max; size >= min; size -= 2) {
-    if (widthOf(line, size, fontFile) <= width) return { size, lines: [line] };
+  for (let size = SENTENCE.max; size >= SENTENCE.min; size -= 2) {
+    if (widthOf(line, size, font) <= width) return { size, lines: [line] };
     let best = null;
     for (let k = 1; k < words.length; k += 1) {
       const a = words.slice(0, k).join(' ');
       const b = words.slice(k).join(' ');
-      const wide = Math.max(widthOf(a, size, fontFile), widthOf(b, size, fontFile));
+      const wide = Math.max(widthOf(a, size, font), widthOf(b, size, font));
       if (!best || wide < best.wide) best = { wide, lines: [a, b] };
     }
     if (best && best.wide <= width) return { size, lines: best.lines };
   }
-  // A headline this long cannot be set in two lines at the smallest size: keep what fits.
-  const size = min;
-  let first = words;
-  while (first.length > 1 && widthOf(first.join(' '), size, fontFile) > width * 2 - 40) first = first.slice(0, -1);
-  const cut = Math.max(1, Math.ceil(first.length / 2));
-  return { size, lines: [first.slice(0, cut).join(' '), first.slice(cut).join(' ')].filter(Boolean) };
+  // Three lines at 40px, filled from the top. What would not fit on the third line is left out.
+  const size = SENTENCE.threeLines;
+  const lines = [];
+  let current = '';
+  let cut = false;
+  for (const word of words) {
+    const next = current ? `${current} ${word}` : word;
+    if (!current || widthOf(next, size, font) <= width) {
+      current = next;
+    } else if (lines.length < 2) {
+      lines.push(current);
+      current = word;
+    } else {
+      cut = true;
+      break;
+    }
+  }
+  lines.push(cut ? `${current}…` : current);
+  return { size, lines };
 }
 
-// The question in the top left. It is the biggest line after ALMOST. and the score, so it
-// reads in a feed. A past day names its date, which makes it longer, so it shrinks one step at a
-// time until it fits beside DOOM SCORE with room to spare. It never runs into it.
-const QUESTION = { max: 52, min: 34, spacing: 0.09, gap: 48 };
-const SCORE_LABEL = { text: 'DOOM SCORE', size: 38, spacing: 4.5 };
+// ---- the top line ---------------------------------------------------------------------
+// The question in the top left and DOOM SCORE with the number in the top right. A past day names its
+// date, which makes the question longer, so it shrinks one step at a time until it fits beside the
+// score with room to spare. It never runs into it.
+const QUESTION = { max: 56, min: 34, spacing: 0.03, gap: 56 };
+const SCORE_LABEL = { text: 'DOOM SCORE', size: 44, spacing: 0.03 };
 
 export function questionText(date, live) {
   const day = String(rowDate(date) || '').toUpperCase();
   return live || !day ? 'DID THE WORLD END TODAY?' : `DID THE WORLD END ON ${day}?`;
 }
 
-export function fitQuestion(text, { width = 1072, fontFile = null } = {}) {
-  const label = widthOf(SCORE_LABEL.text, SCORE_LABEL.size, fontFile, SCORE_LABEL.spacing / SCORE_LABEL.size);
+export function fitQuestion(text, { width = 1072, fontFiles = [], score = '' } = {}) {
+  const label = widthOf(`${SCORE_LABEL.text} ${score}`, SCORE_LABEL.size, { family: DISPLAY, fontFiles, spacing: SCORE_LABEL.spacing });
   const room = width - label - QUESTION.gap;
-  for (let size = QUESTION.max; size >= QUESTION.min; size -= 2) if (widthOf(text, size, fontFile, QUESTION.spacing) <= room) return size;
+  for (let size = QUESTION.max; size >= QUESTION.min; size -= 2) if (widthOf(text, size, { family: DISPLAY, fontFiles, spacing: QUESTION.spacing }) <= room) return size;
   return QUESTION.min;
 }
 
-// date, score: the day's own numbers. headline: the day's headline (or the quiet line).
-// live: the day is today, so the card asks about today; a past day asks about its own date.
-// fontFile: the Anton TTF, used to measure the headline; without it the fit is a guess.
-export function ogSvg({ date, score, host, headline = '', fontFile = null, live = true }) {
+// date, score: the day's own numbers. headline: the day's headline (or the quiet line); the card shows its
+// first sentence. live: the day is today, so the card asks about today; a past day asks about its own date.
+// quiet: the whole site is in quiet mode, so nothing on the card is red.
+// fontFiles: the two TTFs; they measure the text, and without them the fit is a guess.
+export function ogSvg({ date, score, host, headline = '', fontFiles = [], live = true, quiet = false }) {
   const s = Math.round(num(score));
+  const hot = quiet ? INK : HOT;
   const question = questionText(date, live);
-  const qSize = fitQuestion(question, { fontFile });
-  const fit = fitHeadline(headline, { width: 1072, fontFile });
-  const lead = Math.round(fit.size * 1.13);
-  const top = 412;
+  const qSize = fitQuestion(question, { fontFiles, score: String(s) });
+  const fit = fitSentence(firstSentence(headline), { width: 1072, fontFiles });
+  const lead = Math.round(fit.size * SENTENCE.lead);
+  const top = RULE.y + RULE.height + RULE.gap + Math.round(fit.size * SENTENCE.capHeight); // the first baseline
   const lines = fit.lines
-    .map((l, i) => `<text x="64" y="${top + i * lead}" font-family="Anton" font-size="${fit.size}" letter-spacing="${(fit.size * SPACING).toFixed(1)}" fill="${INK}">${esc(l)}</text>`)
+    .map((l, i) => `<text x="64" y="${top + i * lead}" font-family="${BODY}" font-weight="${BODY_WEIGHT}" font-size="${fit.size}" fill="${INK}">${esc(l)}</text>`)
     .join('\n');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-<rect width="1200" height="630" fill="${BG}"/>
-<text x="64" y="112" font-family="Anton" font-size="${qSize}" letter-spacing="${(qSize * QUESTION.spacing).toFixed(1)}" fill="${INK}">${esc(question)}</text>
-<text x="${1200 - 64}" y="112" text-anchor="end" font-family="Anton" font-size="${SCORE_LABEL.size}" letter-spacing="${SCORE_LABEL.spacing}" fill="${INK}" fill-opacity="0.7">${SCORE_LABEL.text}</text>
-<text x="58" y="326" font-family="Anton" font-size="200" fill="${INK}">ALMOST.</text>
-<text x="${1200 - 64}" y="326" text-anchor="end" font-family="Anton" font-size="200"><tspan fill="${HOT}">${s}</tspan><tspan fill="${MUTE}" font-size="64" letter-spacing="2">/99</tspan></text>
+<rect width="1200" height="630" fill="${PAPER}"/>
+<text x="64" y="104" font-family="${DISPLAY}" font-size="${qSize}" letter-spacing="${(qSize * QUESTION.spacing).toFixed(1)}" fill="${INK}">${esc(question)}</text>
+<text x="${1200 - 64}" y="104" text-anchor="end" font-family="${DISPLAY}" font-size="${SCORE_LABEL.size}" letter-spacing="${(SCORE_LABEL.size * SCORE_LABEL.spacing).toFixed(1)}" fill="${INK}">${SCORE_LABEL.text} <tspan fill="${hot}">${s}</tspan></text>
+<text x="61" y="360" font-family="${DISPLAY}" font-size="300" fill="${INK}">ALMOST.</text>
+<rect x="64" y="${RULE.y}" width="1072" height="${RULE.height}" fill="${hot}"/>
 ${lines}
-<text x="64" y="590" font-family="Anton" font-size="30" letter-spacing="3" fill="${MUTE}">${esc(longDate(date).toUpperCase())}</text>
-<text x="${1200 - 64}" y="590" text-anchor="end" font-family="Anton" font-size="26" letter-spacing="2.5" fill="${MUTE}">${esc(`${String(host || '').toUpperCase()} \u00b7 ${CREDIT_HANDLE.toUpperCase()}`)}</text>
+<text x="64" y="598" font-family="${BODY}" font-weight="${BODY_WEIGHT}" font-size="26" fill="${MUTE}">${esc(String(host || ''))}</text>
 </svg>
 `;
 }
 
-export function renderPng(svg, { fontFile, width }) {
+export function renderPng(svg, { fontFiles = [], width }) {
   const r = new Resvg(svg, {
     fitTo: { mode: 'width', value: width },
-    font: { fontFiles: [fontFile], loadSystemFonts: false, defaultFontFamily: 'Anton' },
+    font: { fontFiles, loadSystemFonts: false, defaultFontFamily: DISPLAY },
   });
   return r.render().asPng();
 }
-
-export const fontFileIn = (assetsDir) => path.join(assetsDir, 'fonts', 'Anton-Regular.ttf');

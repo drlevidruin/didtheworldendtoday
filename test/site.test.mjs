@@ -18,11 +18,13 @@ import { almanacRows, headline as headlineRow, headlines as headlineRows, row as
 import { CSP } from '../scripts/templates/layout.mjs';
 import { feedXml } from '../scripts/templates/feed.mjs';
 import { esc, num, url } from '../scripts/templates/esc.mjs';
-import { capFirst, joinNames } from '../scripts/lib/text.mjs';
+import { capFirst, firstSentence, joinNames } from '../scripts/lib/text.mjs';
 import { headlineLink, isUsPlace, quietCard } from '../scripts/lib/quietcards.mjs';
 import { validateEdition } from '../scripts/lib/editions.mjs';
 import { createGatekeeper } from '../scripts/lib/pipeline.mjs';
-import { fitHeadline, fitQuestion, fontFileIn, ogSvg, questionText, renderPng } from '../scripts/templates/graphics.mjs';
+import { BODY, DISPLAY, faviconSvg, fitQuestion, fitSentence, fontFilesIn, ogSvg, questionText, renderPng } from '../scripts/templates/graphics.mjs';
+import { HOT, INK, LINE, MUTE, PAPER } from '../scripts/templates/palette.mjs';
+import { css, css404 } from '../scripts/templates/css.mjs';
 import * as usgs from '../scripts/sources/usgs.mjs';
 import * as faa from '../scripts/sources/faa.mjs';
 import * as jpl from '../scripts/sources/jpl.mjs';
@@ -169,6 +171,8 @@ function pngSize(file) {
 // with the publishers' own text taken out of what is scanned (`live` is the list of those
 // strings, see thirdPartyStrings). Our own static pages are still held to the words.
 
+// The three web fonts the pages use: League Gothic for the big type, Newsreader 400 and 500 for the rest.
+const WEB_FONTS = ['leaguegothic.woff2', 'newsreader-400.woff2', 'newsreader-500.woff2'];
 const TOKENS = ['undefined', 'NaN', '[object'];
 // Words and hooks of features that were cut. They are ours, so no page may say them.
 const CUT_WORDS = ['Doom Bingo', 'Vital signs', 'The receipts', 'Check again', 'Closest call today', 'Your first check'];
@@ -244,7 +248,7 @@ function auditSite(base, { label = 'site', needDay = true, live = null } = {}) {
   const ownWords = (rel) => !live || OWN_FILES.has(rel);
   const ours = (text) => (live ? without(text, strings) : text);
   const pages = [...files.keys()].filter((r) => r.endsWith('.html'));
-  for (const need of ['index.html', 'about/index.html', 'almanac/index.html', '404.html', 'feed.xml', 'api/today.json', 'og/latest.png', 'robots.txt', 'sitemap.xml', 'favicon.svg', 'apple-touch-icon.png', 'site.webmanifest', 'assets/app.js', 'assets/anton.woff2']) {
+  for (const need of ['index.html', 'about/index.html', 'almanac/index.html', '404.html', 'feed.xml', 'api/today.json', 'og/latest.png', 'robots.txt', 'sitemap.xml', 'favicon.svg', 'apple-touch-icon.png', 'site.webmanifest', 'assets/app.js', ...WEB_FONTS.map((f) => `assets/${f}`)]) {
     assert.ok(files.has(need), `${label}: ${need} exists`);
   }
   assert.ok(!files.has('CNAME') && !files.has('.nojekyll'), `${label}: no CNAME and no .nojekyll`);
@@ -272,7 +276,9 @@ function auditSite(base, { label = 'site', needDay = true, live = null } = {}) {
   const sized = (rel) => fs.statSync(files.get(rel)).size;
   assert.ok(sized('index.html') < 100 * 1000, `${label}: index.html is ${sized('index.html')} bytes`);
   assert.ok(sized('assets/app.js') < 15 * 1000, `${label}: app.js is ${sized('assets/app.js')} bytes`);
-  assert.ok(sized('assets/anton.woff2') < 50 * 1000, `${label}: the font is ${sized('assets/anton.woff2')} bytes`);
+  for (const font of WEB_FONTS) assert.ok(sized(`assets/${font}`) < 50 * 1000, `${label}: ${font} is ${sized(`assets/${font}`)} bytes`);
+  assert.ok(!files.has('assets/anton.woff2'), `${label}: the old display font is gone`);
+  assert.deepEqual([...files.keys()].filter((f) => /\.(?:ttf|otf|woff)$/.test(f)), [], `${label}: no font file but the three woff2 ships`);
 
   for (const rel of pages) {
     const raw = fs.readFileSync(files.get(rel), 'utf8');
@@ -375,7 +381,7 @@ test('an edition the editor wrote can use words we cut from our own pages and th
     date: day,
     by: 'editor',
     writtenAt: `${day}T15:00:00.000Z`,
-    headline: 'Check again tomorrow. Still here.',
+    headline: 'Check again tomorrow for more of this news. Doom Bingo is not coming back. Still here.',
     items: lines.map((line, i) => ({
       emoji: '\u{1F527}',
       line,
@@ -394,7 +400,7 @@ test('an edition the editor wrote can use words we cut from our own pages and th
   const out = build(real, { siteUrl: SITE });
   const home = read('index.html', out.dist);
   for (const line of lines) assert.ok(home.includes(esc(line)), `the page carries the model's line: ${line}`);
-  assert.ok(home.includes('Check again tomorrow. Still here.'), 'and its headline');
+  assert.ok(home.includes('Check again tomorrow for more of this news. Doom Bingo is not coming back. Still here.'), 'and its headline');
   auditSite(out.dist, { label: 'model text', live: thirdPartyStrings(real) });
 });
 
@@ -554,7 +560,7 @@ const ED16 = {
   date: '2026-11-16',
   by: 'hand',
   writtenAt: '2026-11-17T09:16:00.000Z',
-  headline: 'Planes stopped, apps blinked, a rock waved. Still here.',
+  headline: 'A nationwide ground stop kept planes on the tarmac for hours. A big AWS outage knocked your favorite apps offline. Still here.',
   items: [
     itemOf(AIRLINES, '✈️', 'Airlines are digging out after a nationwide ground stop. Your bag is probably fine.'),
     itemOf(AWS, '🖥️', 'A big AWS outage knocked a bunch of your favorite apps offline for a while.'),
@@ -568,7 +574,7 @@ const ED15 = {
   date: '2026-11-15',
   by: 'hand',
   writtenAt: '2026-11-16T04:00:00.000Z',
-  headline: 'The grid blinked three times. Still here.',
+  headline: 'A substation failure left a whole city in the dark for a while. Fifty thousand customers sat without power until it came back. Still here.',
   items: [
     itemOf(SUBSTATION, '⚡', 'A substation failed and a whole city lost power for a while.'),
     itemOf(FIFTY, '🔌', 'Fifty thousand customers sat in the dark. The lights came back.'),
@@ -610,13 +616,10 @@ function rowFacts(html) {
     best: /^<li class="row[^"]*\bbest\b/.test(html),
     quiet: /^<li class="row[^"]*\bquiet\b/.test(html),
     tag: get(/<p class="tag">([^<]*)<\/p>/),
-    rank: get(/<span class="rn">([^<]*)<\/span>/),
-    emoji: get(/<span class="em">([^<]*)<\/span>/),
+    rank: get(/<span class="rn" aria-hidden="true">([^<]*)<\/span>/),
     text: get(/<span class="txt">([^<]*)<\/span>/),
-    // the source is two lines: the name, and under it how many news sites told the story
-    name: get(/<span class="sn">([^<]*)<\/span>/),
-    count: get(/<span class="sc">([^<]*)<\/span>/),
-    cta: get(/<span class="cta">([^<]*)<\/span>/),
+    // the source line: the news site, how many news sites told it when more than one did, and "Read it"
+    src: get(/<span class="src">([^<]*)<\/span>/),
     href: get(/<a class="card" href="([^"]*)"/),
     cap: get(/<span class="cap">([\s\S]*?)<\/span>/),
     help: get(/<a class="help" href="([^"]*)"/),
@@ -626,7 +629,7 @@ function rowFacts(html) {
 const factsIn = (html) => rowsOf(html).map(rowFacts);
 // every caption on a page: a row's is inside its card, a headline's is a line of its own under it
 const capsIn = (html) => [...html.matchAll(/<(?:p|span) class="cap">([^<]*)/g)].map((m) => m[1]);
-const headlineOf = (html) => unesc((heroOf(html).match(/<p class="hl [^"]*">([^<]*)<\/p>/) || [])[1] || '');
+const headlineOf = (html) => unesc((heroOf(html).match(/<p class="deck">([^<]*)<\/p>/) || [])[1] || '');
 const lineCount = (html) => (html.match(/<li class="row/g) || []).length;
 const wordOf = (n) => (n === 1 ? 'headline' : 'headlines');
 
@@ -647,39 +650,36 @@ test('the editions this file writes pass the same check the build and the editor
 
 // ---- the homepage ------------------------------------------------------------------------------------
 
-test('the homepage reads top to bottom: the question, ALMOST., the headline, the score, one button, today, yesterday, the end, the footer', () => {
+test('the first screen reads top to bottom: the question, the date, ALMOST., the headline, the Doom Score, the line over the rows, the first row and its source', () => {
   for (const [label, base, head] of [
     ['editions', edDist, ED16.headline],
     ['plain headlines', dist, copy.subline(latest.score)],
   ]) {
     const home = read('index.html', base);
-    const marks = ['<main', 'class="hero"', 'class="q"', 'id="verdict"', 'class="hl ', 'class="doom"', 'class="meter"', 'class="scale"', 'class="go"', 'class="sh"', 'class="mast"', 'id="today"', '<span class="hot">TODAY</span>', '<span>YESTERDAY</span>', 'class="end"', '<footer>'].map((m) => home.indexOf(m));
+    const marks = ['<main', 'class="hero"', 'class="q"', 'class="when"', 'data-act="check"', 'id="verdict"', 'class="deck"', 'class="doom"', 'class="meter"', 'class="scale"', 'id="today"', 'class="sec"', '<li class="row best"', 'class="src"', 'data-act="share"', 'class="end"', '<footer>'].map((m) => home.indexOf(m));
     assert.ok(marks.every((n) => n > 0), `${label}: ${marks}`);
     assert.deepEqual(marks, [...marks].sort((a, b) => a - b), `${label}: in this order`);
     const hero = heroOf(home);
-    assert.match(hero, /<span class="q">Did the world end today\?<\/span>/);
-    assert.match(hero, /<span class="verdict" id="verdict">ALMOST\.<\/span>/);
-    has(hero, `<p class="hl ${copy.headlineClass(head)}">${esc(head)}</p>`);
-    assert.ok(hero.indexOf('id="verdict"') < hero.indexOf('class="hl '), `${label}: under ALMOST.`);
+    has(hero, '<h1 class="q">Did the world end today?</h1>');
+    has(hero, '<p class="when">Mon, Nov 16 · Updated 5:30 PM ET</p>');
+    assert.ok(!/ago|checked/.test(hero.match(/<p class="when">[^<]*<\/p>/)[0]), `${label}: no ticking relative time`);
+    has(hero, '<button class="vbox" type="button" data-act="check"><span class="verdict" id="verdict">ALMOST.</span><span class="check" id="check" aria-hidden="true"></span></button>');
+    has(hero, `<p class="deck">${esc(head)}</p>`);
+    assert.ok(hero.indexOf('id="verdict"') < hero.indexOf('class="deck"'), `${label}: the headline is under ALMOST.`);
     const doom = hero.match(/<p class="doom">[\s\S]*?<\/p>/)[0];
-    assert.match(doom, /<span class="when">Mon, Nov 16<\/span>/, `${label}: the date`);
-    assert.match(doom, new RegExp(`Doom Score <b class="n">${latest.score}</b> of 99`), `${label}: the score`);
-    assert.match(doom, /<span class="upd">Updated 5:30 PM ET<\/span>/, `${label}: when it was updated, in Eastern time, as a clock time`);
-    assert.ok(!doom.includes('data-since') && !/ago|checked/.test(doom), `${label}: no ticking relative time`);
+    assert.equal(doom, `<p class="doom">Doom Score <b class="n">${latest.score}</b> of 99</p>`, `${label}: the score line`);
     assert.ok(!/[↑↓→]/.test(doom), `${label}: no arrow in the Doom line`);
     assert.ok(hero.includes(`<progress class="meter" max="99" value="${latest.score}"`), `${label}: the meter`);
     has(hero, '<p class="scale">0 is a quiet day. 99 is the end.</p>');
-    assert.ok(hero.indexOf('class="meter"') < hero.indexOf('class="scale"') && hero.indexOf('class="scale"') < hero.indexOf('class="go"'), `${label}: the scale sits under the meter`);
-    has(hero, '<p class="mast">didtheworldendtoday.com · @thelpdrive</p>');
-    assert.ok(hero.indexOf('class="mast"') > hero.indexOf('class="sh"'), `${label}: the masthead line is the last thing in the hero`);
+    assert.ok(hero.indexOf('class="doom"') < hero.indexOf('class="meter"') && hero.indexOf('class="meter"') < hero.indexOf('class="scale"'), `${label}: the meter and the scale sit under the score`);
     assert.ok(!hero.includes(copy.TAGLINE), `${label}: the tagline is for the footer`);
-    // one obvious button: a link to today, and "Share today" is plain text under it
-    assert.equal((home.match(/class="go"/g) || []).length, 1, `${label}: one big button`);
-    assert.match(hero, /<a class="go" href="#today">See what almost got us ↓<\/a>/);
-    assert.equal((home.match(/id="today"/g) || []).length, 1, `${label}: and its target exists once`);
-    assert.match(hero, /<button class="sh" type="button" data-act="share">Share today<\/button>/);
-    assert.equal((hero.match(/<button\b/g) || []).length, 2, `${label}: ALMOST. replays the check, Share today shares`);
-    assert.ok(!hero.includes('class="btns"'), `${label}: no row of buttons`);
+    // the old first screen is gone: no URL-and-handle line, no big button, no share button, no pulsing dot
+    for (const gone of ['class="mast"', 'class="go"', 'class="sh"', 'class="hl ', 'class="upd"', 'didtheworldendtoday.com', '@thelpdrive', 'Share', 'See what almost got us']) assert.ok(!hero.includes(gone), `${label}: the hero has no ${gone}`);
+    assert.equal((hero.match(/<button\b/g) || []).length, 1, `${label}: ALMOST. is the one button in the hero`);
+    assert.equal((home.match(/id="today"/g) || []).length, 1, `${label}: today's block is there once`);
+    // the share button comes once, after today's rows, and nothing else on the page says share
+    assert.equal((home.match(/data-act="share"/g) || []).length, 1, `${label}: one share button`);
+    assert.equal((blocksOf(home)[0].match(/<button\b/g) || []).length, 1, `${label}: and it is in today's block`);
     // the footer closes it
     assert.ok(home.indexOf('<p class="tagline">') > home.indexOf('<footer>'), `${label}: the tagline is in the footer`);
     for (const line of copy.FOOTER_LINES) assert.ok(home.includes(line), `${label}: ${line}`);
@@ -688,37 +688,31 @@ test('the homepage reads top to bottom: the question, ALMOST., the headline, the
     has(home, '<a href="https://x.com/thelpdrive" target="_blank" rel="noopener">@thelpdrive</a>');
     for (const link of ['href="./about/">About</a>', 'href="./feed.xml">RSS</a>']) has(home, link);
   }
-  // the one filled orange control is the big button
-  const css = read('index.html', edDist).match(/<style>([\s\S]*?)<\/style>/)[1];
-  assert.match(css, /\.go\{[^}]*background:var\(--hot\)/, 'the big button is orange');
-  for (const small of ['.btn', '.sh']) assert.ok(!new RegExp(`\\${small}\\{[^}]*background:var\\(--hot\\)`).test(css), `${small} is not orange`);
+  // one control is filled: the ink share button. Nothing is filled with the red.
+  const sheet = read('index.html', edDist).match(/<style>([\s\S]*?)<\/style>/)[1];
+  assert.match(sheet, /\.btn\{[^}]*background:var\(--ink\)/, 'the share button is ink');
+  assert.ok(!/\.btn\{[^}]*var\(--hot\)/.test(sheet), 'and it is not red');
 });
 
-test('today and yesterday are day blocks: a label, the rows, a way to the day, and a share button', () => {
+test('today and yesterday are day blocks: today has the line over its rows and the one share button, yesterday has a label, its headline and its score', () => {
   for (const [label, base, ranked] of [['editions', edDist, true], ['plain headlines', dist, false]]) {
-    const [today, yesterday, ...more] = blocksOf(read('index.html', base));
+    const home = read('index.html', base);
+    const [today, yesterday, ...more] = blocksOf(home);
     assert.equal(more.length, 0, `${label}: two days, two blocks`);
     // today
     assert.match(today, /^<section class="day" id="today" data-share-text=/);
-    has(today, '<h2 class="dl"><span class="hot">TODAY</span><span> &middot; MONDAY, NOV 16</span></h2>');
-    if (ranked) {
-      has(today, '<p class="rank">Ranked from most world-ending to least.</p>');
-      assert.ok(today.indexOf('class="rank"') < today.indexOf('class="rows"'), `${label}: the rank note sits above the rows`);
-    } else {
-      assert.ok(!today.includes('class="rank"') && !today.includes('Ranked from'), `${label}: plain headlines are not ranked, so the page does not say they are`);
-    }
-    assert.ok(!today.includes('class="dh"') && !today.includes('class="ds"'), `${label}: today's headline and score are already in the hero`);
-    // yesterday
-    assert.match(yesterday, /^<section class="day" data-share-text=/);
-    has(yesterday, '<h2 class="dl"><span>YESTERDAY</span><span> &middot; SUNDAY, NOV 15</span></h2>');
-    assert.ok(!yesterday.includes('id="today"'));
-    assert.ok(!yesterday.includes('class="rank"'), `${label}: only today's block says how its rows are ordered`);
+    has(today, `<h2 class="sec">${ranked ? 'TODAY’S NEAR MISSES, WORST FIRST' : 'TODAY’S TOP STORIES'}</h2>`);
+    assert.ok(today.indexOf('class="sec"') < today.indexOf('class="rows"'), `${label}: the line sits above the rows`);
+    assert.ok(!today.includes('class="dl"') && !today.includes('class="dh"') && !today.includes('class="ds"'), `${label}: today's label, headline and score are already in the hero`);
+    assert.ok(!today.includes('Ranked from') && !home.includes('class="rank"'), `${label}: no separate note about the order`);
+    has(today, '<button class="btn" type="button" data-act="share">Share today</button>');
+    assert.ok(today.indexOf('class="rows"') < today.indexOf('data-act="share"'), `${label}: the share button comes right after the rows`);
+    // yesterday: a label, a headline, a score, the rows, and no share button of its own
+    assert.match(yesterday, /^<section class="day">/);
+    has(yesterday, '<h2 class="dl">YESTERDAY &middot; SUNDAY, NOV 15</h2>');
     has(yesterday, '<p class="ds">Doom Score 11 of 99</p>');
-    // each ends with the same share button
-    for (const block of [today, yesterday]) {
-      has(block, '<button class="btn" type="button" data-act="share">Share this day</button>');
-      assert.ok(block.indexOf('class="rows"') < block.indexOf('class="df"'), `${label}: the rows come before the footer of the block`);
-    }
+    assert.ok(yesterday.indexOf('class="dl"') < yesterday.indexOf('class="dh"') && yesterday.indexOf('class="dh"') < yesterday.indexOf('class="ds"') && yesterday.indexOf('class="ds"') < yesterday.indexOf('class="rows"'), `${label}: label, headline, score, rows`);
+    assert.ok(!yesterday.includes('id="today"') && !yesterday.includes('class="sec"') && !yesterday.includes('data-act="share"'), `${label}: only today's block has the line over its rows and the share button`);
     // the first row of a block is the closest call, and only the first
     for (const block of [today, yesterday]) {
       const facts = rowsOf(block).map(rowFacts);
@@ -731,7 +725,7 @@ test('today and yesterday are day blocks: a label, the rows, a way to the day, a
   }
 });
 
-test('an edition is what its day says: the headline, the lines in order, the emoji, and one link to the story behind each', () => {
+test('an edition is what its day says: the headline, the lines in order, no emoji drawn, and one link to the story behind each', () => {
   const home = read('index.html', edDist);
   const [today, yesterday] = blocksOf(home);
   assert.ok(!yesterday.includes(`<p class="dh">${esc(ED16.headline)}</p>`), "today's headline is the hero's, not repeated");
@@ -739,15 +733,18 @@ test('an edition is what its day says: the headline, the lines in order, the emo
   for (const [block, ed] of [[today, ED16], [yesterday, ED15]]) {
     const facts = rowsOf(block).map(rowFacts);
     assert.deepEqual(facts.map((f) => f.text), ed.items.map((i) => i.line), `${ed.date}: every line, in the order the edition gave`);
-    assert.deepEqual(facts.map((f) => f.emoji), ed.items.map((i) => i.emoji));
+    // the emoji stay in the data and the share text; a row draws none
+    assert.ok(!/\p{Extended_Pictographic}/u.test(rowsOf(block).join('')), `${ed.date}: no emoji is drawn in a row`);
+    assert.ok(!block.includes('class="em"'), `${ed.date}: and no place for one`);
     facts.forEach((f, i) => {
       assert.equal(f.href, ed.items[i].url, `${ed.date} row ${i}: its own story`);
-      const parts = copy.sourceParts(ed.items[i].outlets, ed.items[i].source);
-      assert.deepEqual([f.name, f.count], [parts.name || null, parts.count || null], `${ed.date} row ${i}: the news site, and how many carried it`);
-      assert.equal(f.cta, 'Read it →', `${ed.date} row ${i}: what the card says it does`);
+      // "NASA/JPL · Read it", or "WSB-TV · 2 news sites · Read it": the news site, how many carried it, and what the row does
+      assert.equal(f.src, copy.headlineMeta(ed.items[i].outlets, ed.items[i].source, true), `${ed.date} row ${i}: the source line`);
+      assert.ok(f.src.endsWith(' · Read it'), `${ed.date} row ${i}: what the row says it does`);
     });
     for (const m of block.matchAll(/<a class="card" ([^>]*)>/g)) assert.match(m[1], /target="_blank" rel="noopener"/);
   }
+  has(today, esc(ED16.items.map((i) => i.emoji).join('')));
   // the lines are ours: no joke is added, no headline is swapped in
   assert.ok(!today.includes(esc(AIRLINES.title)), "the edition's line stands in for the publisher's headline");
   // "Plus N more": the day's stories minus the rows shown, and nothing at all when that is zero
@@ -764,13 +761,16 @@ test('a day with no edition shows its plain headlines: up to five, two a categor
   const facts = rowsOf(today).map(rowFacts);
   assert.equal(facts.length, cfg.edition.fallbackRows, 'five rows');
   const catOf = new Map(stored16.stories.map((s) => [s.title, s.cat]));
+  const storyOfTitle = new Map(stored16.stories.map((s) => [s.title, s]));
   const per = new Map();
   for (const f of facts) {
     assert.ok(catOf.has(f.text), `"${f.text}" is one of the day's own headlines`);
     per.set(catOf.get(f.text), (per.get(catOf.get(f.text)) || 0) + 1);
+    const story = storyOfTitle.get(f.text);
+    assert.equal(f.src, copy.headlineMeta(story.outlets, story.source, Boolean(url(story.url))), `"${f.text}": the source line`);
   }
   assert.ok([...per.values()].every((n) => n <= cfg.edition.fallbackPerCategory), `no category twice over: ${[...per]}`);
-  assert.ok(facts.every((f) => /^[^\s]/.test(f.emoji || '')), 'each row has an emoji');
+  assert.ok(!/\p{Extended_Pictographic}/u.test(rowsOf(today).join('')), 'no emoji is drawn in a row');
   assert.equal(facts[0].tag, 'CLOSEST CALL');
   assert.deepEqual(factsIn(yesterday).map((f) => f.text), ['Blackout hits city after substation failure', 'Power outage leaves 50,000 customers in the dark'], 'two grid stories at most, in the usual order');
   has(yesterday, '<a class="plus" href="./day/2026-11-15/">Plus 1 more headline we read so you don&#39;t have to →</a>');
@@ -784,11 +784,14 @@ test('an edition that breaks a rule is not used: its day shows plain headlines a
   const homeOf = (editions) => withEditions(editions).dist;
   const bad = (change) => ({ ...ED16, ...change });
   const plainRows = factsIn(blocksOf(read('index.html'))[0]).map((f) => f.text);
+  const two = 'A nationwide ground stop kept planes on the tarmac for hours. A big AWS outage knocked your favorite apps offline.';
   const cases = {
-    'no "Still here." at the end': bad({ headline: 'Planes stopped, apps blinked, a rock waved.' }),
-    'a headline with a dash in it': bad({ headline: `Planes stopped ${EM} apps blinked. Still here.` }),
-    'a headline with an exclamation mark': bad({ headline: 'Planes stopped, apps blinked! Still here.' }),
-    'a headline that is too long': bad({ headline: `${'Everything is fine and nothing is wrong at all today '.repeat(2)}Still here.` }),
+    'no "Still here." at the end': bad({ headline: two }),
+    'a headline with a dash in it': bad({ headline: `A nationwide ground stop kept planes on the tarmac ${EM} for hours. A big AWS outage knocked apps offline. Still here.` }),
+    'a headline with an exclamation mark': bad({ headline: 'A nationwide ground stop kept planes on the tarmac for hours. A big AWS outage knocked apps offline! Still here.' }),
+    'a headline that is too long': bad({ headline: `${'Everything is fine and nothing is wrong at all today. '.repeat(4)}Still here.` }),
+    'a headline that is one sentence and "Still here."': bad({ headline: 'A nationwide ground stop kept planes on the tarmac for hours today. Still here.' }),
+    'a first sentence of three words': bad({ headline: 'Planes stopped today. A big AWS outage knocked your favorite apps offline for a while. Still here.' }),
     'only two usable lines': bad({ items: ED16.items.slice(0, 2) }),
     'the wrong date': bad({ date: '2026-11-17' }),
     'no items': bad({ items: 'six' }),
@@ -803,6 +806,7 @@ test('an edition that breaks a rule is not used: its day shows plain headlines a
     has(blocksOf(home)[1], `<p class="dh">${esc(ED15.headline)}</p>`);
     assert.ok(!home.includes(ED16.items[0].line), `${name}: none of the lines`);
   }
+  assert.ok(two.length <= cfg.edition.headlineMax, 'the first case fails for its missing ending, not for its length');
   // a file that is not JSON at all counts as no edition
   const junk = withEditions({ ...EDITIONS, '2026-11-16': '{"headline": "Oops. Still here.", ' });
   assert.equal(headlineOf(read('index.html', junk.dist)), copy.subline(latest.score));
@@ -906,15 +910,19 @@ test('the share text is the verdict, the day\'s headline, its emoji, the date an
   assert.equal(attr(home, 'data-share-url'), `${SITE}/day/2026-11-16/`);
   const [today, yesterday] = blocksOf(home);
   assert.equal(attr(today, 'data-share-full'), attr(home, 'data-share-full'), 'today\'s block shares what the hero shares');
-  assert.deepEqual(attr(yesterday, 'data-share-full').split('\n'), ['Did the world end on Nov 15? ALMOST.', ED15.headline, ED15.items.map((i) => i.emoji).join(''), 'Sun, Nov 15 · Doom Score 11 of 99', 'didtheworldendtoday.com/day/2026-11-15/']);
-  assert.equal(attr(yesterday, 'data-share-url'), `${SITE}/day/2026-11-15/`);
-  // a day page shares its own day
-  assert.equal(attr(read('day/2026-11-15/index.html', edDist), 'data-share-full'), attr(yesterday, 'data-share-full'));
-  // plain headlines share the ladder line and the category emoji
-  const plain = attr(read('index.html'), 'data-share-full').split('\n');
+  // an earlier day on the homepage has no share button, so it carries no share text; its own page does
+  assert.equal(attr(yesterday, 'data-share-full'), null);
+  const day15 = attr(read('day/2026-11-15/index.html', edDist), 'data-share-full');
+  assert.deepEqual(day15.split('\n'), ['Did the world end on Nov 15? ALMOST.', ED15.headline, ED15.items.map((i) => i.emoji).join(''), 'Sun, Nov 15 · Doom Score 11 of 99', 'didtheworldendtoday.com/day/2026-11-15/']);
+  assert.equal(attr(read('day/2026-11-15/index.html', edDist), 'data-share-url'), `${SITE}/day/2026-11-15/`);
+  // plain headlines share the ladder line and the category emoji, which no row draws
+  const plainHome = read('index.html');
+  const plain = attr(plainHome, 'data-share-full').split('\n');
   assert.equal(plain.length, 5);
   assert.equal(plain[1], copy.subline(latest.score));
-  assert.equal(plain[2], factsIn(blocksOf(read('index.html'))[0]).map((f) => f.emoji).join(''));
+  const catOf = new Map(stored16.stories.map((s) => [s.title, s.cat]));
+  const emojiOf = new Map(cfg.categories.map((c) => [c.id, c.emoji]));
+  assert.equal(plain[2], factsIn(blocksOf(plainHome)[0]).map((f) => emojiOf.get(catOf.get(f.text))).join(''));
   assert.equal(plain[3], `Mon, Nov 16 · Doom Score ${latest.score} of 99`, 'the weekday and the date, then the score out of 99');
   // nothing the page prints for a person differs from what a share carries
   assert.ok(!full.some((line) => /[↑↓→]/.test(line)), 'no arrow in a share of a normal day');
@@ -959,28 +967,40 @@ test('the quiet page shares the quiet text, with a grid of twelve squares', () =
 
 // ---- the share image --------------------------------------------------------------------------------------------
 
-test('the share image carries the day\'s headline, in capitals, as big as fits in two lines, and leaves out what Anton cannot draw', () => {
-  const fontFile = fontFileIn(path.join(REPO, 'assets'));
-  const base = { date: '2026-11-16', score: 62, host: 'didtheworldendtoday.com', fontFile };
-  const fit = fitHeadline(ED16.headline, { width: 1072, fontFile });
-  assert.equal(fit.lines.join(' '), ED16.headline.toUpperCase());
-  assert.ok(fit.lines.length <= 2 && fit.size >= 28 && fit.size <= 64, `${fit.size} px on ${fit.lines.length} lines`);
+const FONT_FILES = fontFilesIn(path.join(REPO, 'assets'));
+const redCount = (svg) => (svg.match(new RegExp(HOT, 'gi')) || []).length;
+
+test('the share image carries the first sentence of the day\'s headline, in sentence case, as big as fits in two lines', () => {
+  const fontFiles = FONT_FILES;
+  const base = { date: '2026-11-16', score: 62, host: 'didtheworldendtoday.com', fontFiles };
+  const first = firstSentence(ED16.headline);
+  assert.equal(first, 'A nationwide ground stop kept planes on the tarmac for hours.');
+  const fit = fitSentence(first, { width: 1072, fontFiles });
+  assert.equal(fit.lines.join(' '), first, 'sentence case, the words as they were written');
+  assert.ok(fit.lines.length <= 2 && fit.size >= 44 && fit.size <= 64, `${fit.size} px on ${fit.lines.length} lines`);
   const svg = ogSvg({ ...base, headline: ED16.headline });
-  for (const line of fit.lines) assert.ok(svg.includes(`font-size="${fit.size}" letter-spacing=`) && svg.includes(`>${line}</text>`), `the card draws "${line}"`);
-  assert.ok(svg.indexOf('>ALMOST.<') < svg.indexOf(`>${fit.lines[0]}</text>`) && svg.indexOf(`>${fit.lines[0]}</text>`) < svg.indexOf('NOVEMBER 16, 2026'), 'under ALMOST., above the date');
-  assert.equal((svg.match(/<text /g) || []).length, 6 + fit.lines.length, 'the six fixed texts and the headline lines');
-  // a short line is set bigger than a long one, and the longest allowed still fits
-  const short = fitHeadline('Quiet day. Still here.', { width: 1072, fontFile });
-  const longest = fitHeadline(`${'Everything is fine and nothing is wrong at all, '.repeat(2).slice(0, 68)} Still here.`, { width: 1072, fontFile });
-  assert.equal(short.size, 64);
-  assert.ok(short.lines.length === 1 && longest.size < short.size && longest.lines.length <= 2 && longest.size >= 28, `${longest.size}`);
+  for (const line of fit.lines) has(svg, `font-family="${BODY}" font-weight="500" font-size="${fit.size}" fill="${INK}">${esc(line)}</text>`);
+  // only the first sentence is on the card: not the second one, and not "Still here."
+  assert.ok(!svg.includes('AWS') && !svg.includes('Still here'), 'the card shows sentence one alone');
+  assert.ok(svg.indexOf('>ALMOST.<') < svg.indexOf(`>${fit.lines[0]}</text>`) && svg.indexOf(`>${fit.lines[0]}</text>`) < svg.indexOf('>didtheworldendtoday.com<'), 'under ALMOST., above the address');
+  assert.equal((svg.match(/<text /g) || []).length, 4 + fit.lines.length, 'the question, DOOM SCORE, ALMOST., the sentence lines and the address');
+  // a short sentence is set at 64, a longer one smaller, and a very long one on three lines at 40
+  const short = fitSentence('Quiet day.', { width: 1072, fontFiles });
+  const medium = fitSentence('An asteroid the size of a bus missed Earth at 2:59 AM ET and kept going toward the sun.', { width: 1072, fontFiles });
+  const huge = fitSentence('Airlines across the country were held on the ground for more than an hour and a half while a system that tracks every crew and every plane was rebuilt by hand from the start.', { width: 1072, fontFiles });
+  assert.deepEqual([short.size, short.lines.length], [64, 1]);
+  assert.ok(medium.size < 64 && medium.size >= 44 && medium.lines.length === 2, `${medium.size} px on ${medium.lines.length} lines`);
+  assert.deepEqual([huge.size, huge.lines.length], [40, 3], 'three lines at 40px when two will not do');
+  // abbreviations and numbers do not end the sentence, so the card shows all of it
+  const abbreviations = 'Gov. Healey closed the U.S. Capitol for 3.5 hours on Monday. Banks stayed open. Still here.';
+  assert.equal(fitSentence(firstSentence(abbreviations), { width: 1072, fontFiles }).lines.join(' '), 'Gov. Healey closed the U.S. Capitol for 3.5 hours on Monday.');
   // emoji, escaping, and no headline at all
-  assert.deepEqual(fitHeadline('Planes ✈️ stopped. Still here.', { width: 1072, fontFile }).lines, ['PLANES STOPPED. STILL HERE.']);
-  assert.ok(ogSvg({ ...base, headline: '<b>&"' }).includes('&lt;B&gt;&amp;&quot;'), 'the headline is escaped');
-  assert.equal((ogSvg(base).match(/<text /g) || []).length, 6, 'no headline, no headline text');
-  assert.deepEqual(fitHeadline('', { width: 1072, fontFile }).lines, []);
+  assert.deepEqual(fitSentence('Planes ✈️ stopped for hours.', { width: 1072, fontFiles }).lines, ['Planes stopped for hours.'], 'neither font draws emoji, so none is asked for');
+  assert.ok(ogSvg({ ...base, headline: '<b>&"' }).includes('&lt;b&gt;&amp;&quot;'), 'the sentence is escaped');
+  assert.equal((ogSvg(base).match(/<text /g) || []).length, 4, 'no headline, no sentence text');
+  assert.deepEqual(fitSentence('', { width: 1072, fontFiles }).lines, []);
   // the pictures the build writes are these cards
-  const card = (headline, d = {}) => renderPng(ogSvg({ date: '2026-11-16', score: latest.score, host: 'didtheworldendtoday.com', headline, fontFile, live: true, ...d }), { fontFile, width: 1200 });
+  const card = (headline, d = {}) => renderPng(ogSvg({ date: '2026-11-16', score: latest.score, host: 'didtheworldendtoday.com', headline, fontFiles, live: true, ...d }), { fontFiles, width: 1200 });
   assert.ok(fs.readFileSync(path.join(edDist, 'og', 'latest.png')).equals(card(ED16.headline)), "today's headline on the latest card");
   assert.ok(fs.readFileSync(path.join(edDist, 'og', '2026-11-16.png')).equals(card(ED16.headline)), "and on today's own card");
   assert.ok(fs.readFileSync(path.join(edDist, 'og', '2026-11-15.png')).equals(card(ED15.headline, { date: '2026-11-15', score: 11, live: false })), "yesterday's headline on yesterday's card, which asks about its own date");
@@ -988,39 +1008,93 @@ test('the share image carries the day\'s headline, in capitals, as big as fits i
   assert.ok(!card(ED16.headline).equals(card(copy.subline(latest.score))), 'the picture changes with the headline');
   const r = copyRoot(edRoot);
   edit(latestFile(r), (l) => (l.quiet = { ...l.quiet, quiet: true, note: '' }));
-  assert.ok(fs.readFileSync(path.join(buildAt(r).dist, 'og', 'latest.png')).equals(card(copy.QUIET_LINE)), 'the quiet line in quiet mode');
+  assert.ok(fs.readFileSync(path.join(buildAt(r).dist, 'og', 'latest.png')).equals(card(copy.QUIET_LINE, { quiet: true })), 'the quiet line in quiet mode');
+});
+
+test('the share image is drawn with both fonts: League Gothic for the big type, Newsreader Medium for the sentence', () => {
+  const fontFiles = FONT_FILES;
+  assert.deepEqual(fontFiles.map((f) => path.basename(f)), ['LeagueGothic-Regular.ttf', 'Newsreader-Medium.ttf']);
+  for (const f of fontFiles) assert.ok(fs.existsSync(f) && fs.statSync(f).size > 10000, `${f} is there`);
+  assert.deepEqual([DISPLAY, BODY], ['League Gothic', 'Newsreader']);
+  const svg = ogSvg({ date: '2026-11-16', score: 62, host: 'didtheworldendtoday.com', headline: ED16.headline, fontFiles });
+  assert.deepEqual([...new Set([...svg.matchAll(/font-family="([^"]*)"/g)].map((m) => m[1]))].sort(), ['League Gothic', 'Newsreader'], 'no other family is asked for');
+  // resvg quietly uses another font when a family name is not one it knows, so prove each name finds its own file:
+  // the same text is a different width in each family, and a family is a different width without its file
+  const { Resvg } = resvg;
+  const width = (family, files) => new Resvg(`<svg xmlns="http://www.w3.org/2000/svg" width="8000" height="300" viewBox="0 0 8000 300"><text x="0" y="200" font-family="${family}" font-size="100">Did the world end today</text></svg>`, { font: { fontFiles: files, loadSystemFonts: false, defaultFontFamily: DISPLAY } }).getBBox().width;
+  const gothic = width(DISPLAY, fontFiles);
+  const news = width(BODY, fontFiles);
+  assert.ok(gothic > 100 && news > 100 && Math.abs(gothic - news) > 100, `League Gothic ${Math.round(gothic)}, Newsreader ${Math.round(news)}`);
+  assert.equal(Math.round(width(BODY, [fontFiles[0]])), Math.round(gothic), 'with no Newsreader file the name falls back to League Gothic');
+  assert.ok(Math.abs(width(DISPLAY, [fontFiles[1]]) - news) < 1, 'and with no League Gothic file it falls back to Newsreader');
+  // and the picture shows it: each font, taken away, changes the card
+  const both = renderPng(svg, { fontFiles, width: 1200 });
+  const noBody = renderPng(svg, { fontFiles: [fontFiles[0]], width: 1200 });
+  const noDisplay = renderPng(svg, { fontFiles: [fontFiles[1]], width: 1200 });
+  assert.ok(!both.equals(noBody) && !both.equals(noDisplay) && !noBody.equals(noDisplay), 'the card needs both files');
+  // the sentence is measured with the font it is drawn in: the same words are narrower in League Gothic, so they would be set bigger
+  const long = 'An asteroid the size of a bus missed Earth at 2:59 AM ET and kept going toward the sun.';
+  assert.equal(fitSentence(long, { width: 1072, fontFiles: [fontFiles[0]] }).size, 64, 'measured in League Gothic the sentence would fit at the top size');
+  assert.equal(fitSentence(long, { width: 1072, fontFiles }).size, 56, 'measured in Newsreader, the font it is drawn in, it has to shrink');
+});
+
+test('the share image has the red in three places and none in quiet mode: the score, the rule, and nothing else', () => {
+  const fontFiles = FONT_FILES;
+  const base = { date: '2026-11-16', score: 62, host: 'didtheworldendtoday.com', headline: ED16.headline, fontFiles };
+  const normal = ogSvg(base);
+  assert.equal(redCount(normal), 2, 'the Doom Score number and the rule under ALMOST.');
+  has(normal, `DOOM SCORE <tspan fill="${HOT}">62</tspan>`);
+  has(normal, `<rect x="64" y="378" width="1072" height="3" fill="${HOT}"/>`);
+  assert.ok(normal.includes(`<rect width="1200" height="630" fill="${PAPER}"/>`), 'on paper');
+  assert.ok(normal.includes(`fill="${MUTE}">didtheworldendtoday.com</text>`), 'the address in the muted ink');
+  const quiet = ogSvg({ ...base, headline: copy.QUIET_LINE, quiet: true });
+  assert.equal(redCount(quiet), 0, 'quiet mode draws no red');
+  assert.ok(quiet.includes('Not a day for jokes.') && !quiet.includes('Back soon'), 'and the quiet line, its first sentence');
+  for (const svg of [normal, quiet]) for (const color of svg.match(/#[0-9a-fA-F]{6}/g)) assert.ok([PAPER, INK, HOT, MUTE].includes(color.toUpperCase()), `${color} is one of the site's colors`);
+  // and the picture itself: the red is on the normal card, and not one pixel of it is on the quiet card
+  const { Resvg } = resvg;
+  const reds = (svg) => {
+    const pixels = new Resvg(svg, { fitTo: { mode: 'width', value: 1200 }, font: { fontFiles, loadSystemFonts: false, defaultFontFamily: DISPLAY } }).render().pixels;
+    let n = 0;
+    for (let i = 0; i < pixels.length; i += 4) if (pixels[i] > 150 && pixels[i + 1] < 70 && pixels[i + 2] < 90) n += 1;
+    return n;
+  };
+  assert.ok(reds(normal) > 1000, 'the normal card has red in it');
+  assert.equal(reds(quiet), 0, 'the quiet card has no red in it');
+  assert.ok(!/(?:drlevidruin|levidruin|github|@thelpdrive)/i.test(normal + quiet), 'no repository link and no name on the card');
 });
 
 test('the share image asks the question in full ink at the top left, names the date on a past day, and never runs into DOOM SCORE', () => {
-  const fontFile = fontFileIn(path.join(REPO, 'assets'));
+  const fontFiles = FONT_FILES;
   assert.equal(questionText('2026-11-17', true), 'DID THE WORLD END TODAY?');
   assert.equal(questionText('2026-11-17', false), 'DID THE WORLD END ON TUE, NOV 17?', 'a past day names its weekday and date, in capitals');
   assert.equal(questionText('2026-11-16', false), 'DID THE WORLD END ON MON, NOV 16?');
   assert.equal(questionText('nope', false), 'DID THE WORLD END TODAY?', 'a date that is not a date leaves the question as it is');
-  const live = ogSvg({ date: '2026-11-17', score: 92, host: 'didtheworldendtoday.com', headline: 'Asteroid missed. Still here.', fontFile, live: true });
-  const past = ogSvg({ date: '2026-11-17', score: 92, host: 'didtheworldendtoday.com', headline: 'Asteroid missed. Still here.', fontFile, live: false });
-  assert.match(live, /<text x="64" y="112" font-family="Anton" font-size="52" letter-spacing="[\d.]+" fill="#[0-9a-fA-F]{6}">DID THE WORLD END TODAY\?<\/text>/, 'the question: top left, Anton 52, full ink with no fade');
+  const live = ogSvg({ date: '2026-11-17', score: 92, host: 'didtheworldendtoday.com', headline: 'Asteroid missed Earth by a mile. Still here.', fontFiles, live: true });
+  const past = ogSvg({ date: '2026-11-17', score: 92, host: 'didtheworldendtoday.com', headline: 'Asteroid missed Earth by a mile. Still here.', fontFiles, live: false });
+  assert.match(live, /<text x="64" y="104" font-family="League Gothic" font-size="56" letter-spacing="[\d.]+" fill="#171512">DID THE WORLD END TODAY\?<\/text>/, 'the question: top left, League Gothic, full ink with no fade');
   assert.ok(!/<text x="64"[^>]*fill-opacity[^>]*>DID THE WORLD END/.test(live), 'the question is not faded');
-  assert.match(past, /<text x="64" y="112" font-family="Anton" font-size="\d+" [^>]*>DID THE WORLD END ON TUE, NOV 17\?<\/text>/);
+  assert.match(past, /<text x="64" y="104" font-family="League Gothic" font-size="\d+" [^>]*>DID THE WORLD END ON TUE, NOV 17\?<\/text>/);
   assert.ok(!live.includes('ON TUE'), 'the live card does not name a date in the question');
-  assert.equal((past.match(/<text /g) || []).length, 7, 'the six fixed texts and the one line of headline');
-  assert.equal((live.match(/<text /g) || []).length, 7);
+  assert.match(live, /<text x="1136" y="104" text-anchor="end" font-family="League Gothic" font-size="44"[^>]*>DOOM SCORE <tspan fill="#C8102E">92<\/tspan><\/text>/, 'DOOM SCORE and the number, top right, the number in red');
+  assert.equal((past.match(/<text /g) || []).length, 5, 'the question, DOOM SCORE, ALMOST., one line of the sentence and the address');
+  assert.equal((live.match(/<text /g) || []).length, 5);
   // the question never runs into DOOM SCORE: measured with the real font, every weekday and month, longest first
   const { Resvg } = resvg;
-  const box = (textEl) => new Resvg(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">${textEl}</svg>`, { font: { fontFiles: [fontFile], loadSystemFonts: false, defaultFontFamily: 'Anton' } }).getBBox();
-  const label = box(live.match(/<text [^>]*>DOOM SCORE<\/text>/)[0]);
-  let day = Date.parse('2026-11-17T12:00:00Z');
+  const box = (textEl) => new Resvg(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">${textEl}</svg>`, { font: { fontFiles, loadSystemFonts: false, defaultFontFamily: DISPLAY } }).getBBox();
+  const label = box(live.match(/<text [^>]*>DOOM SCORE [\s\S]*?<\/text>/)[0]);
+  const day = Date.parse('2026-11-17T12:00:00Z');
   for (let i = 0; i < 400; i += 3) {
     const date = new Date(day + i * 86400e3).toISOString().slice(0, 10);
     for (const isLive of [true, false]) {
-      const svg = ogSvg({ date, score: 7, host: 'h', headline: '', fontFile, live: isLive });
-      const q = box(svg.match(/<text x="64" y="112"[^>]*>[^<]*<\/text>/)[0]);
+      const svg = ogSvg({ date, score: 92, host: 'h', headline: '', fontFiles, live: isLive });
+      const q = box(svg.match(/<text x="64" y="104"[^>]*>[^<]*<\/text>/)[0]);
       assert.ok(q.x + q.width <= label.x - 40, `${date} ${isLive ? 'live' : 'past'}: the question ends ${Math.round(q.x + q.width)}px, DOOM SCORE starts ${Math.round(label.x)}px`);
-      assert.ok(fitQuestion(questionText(date, isLive), { fontFile }) >= 34, `${date}: the question stays easy to read`);
+      assert.ok(fitQuestion(questionText(date, isLive), { fontFiles, score: '92' }) >= 34, `${date}: the question stays easy to read`);
     }
   }
-  // the footer: the site and the one credited handle
-  assert.match(live, />DIDTHEWORLDENDTODAY\.COM \u00b7 @THELPDRIVE<\/text>/, 'the address and the handle, bottom right');
+  // the address is the site's, in the bottom left, and the card names no one
+  assert.match(live, />didtheworldendtoday\.com<\/text>/, 'the address');
   assert.ok(!/drlevidruin|levidruin|github/i.test(live + past), 'no link to the repository and no name of a person');
 });
 
@@ -1107,9 +1181,15 @@ test('quiet mode: every day goes plain, the editions rest, nothing jokes, and th
   const hero = heroOf(home);
   assert.equal(headlineOf(home), copy.QUIET_LINE);
   has(hero, '<p class="note">Thinking of everyone affected.</p>');
-  has(hero, `<a class="go" href="#today">${esc("See today's stories ↓")}</a>`);
-  assert.ok(!hero.includes('See what almost got us'), 'no joke on the button');
+  assert.ok(hero.indexOf('class="scale"') < hero.indexOf('class="note"'), 'the note sits under the score, on the first screen');
+  assert.ok(!hero.includes('class="go"') && !hero.includes('See what almost got us'), 'no button to scroll, and no joke on one');
   assert.match(home, /<html lang="en"[^>]*data-quiet="1"/);
+  // no red on a quiet page: the red is set once, as a variable, and a quiet page sets it to ink
+  const sheet = home.match(/<style>([\s\S]*?)<\/style>/)[1];
+  assert.ok(!sheet.includes(HOT) && !home.includes(HOT), 'the red is nowhere on a quiet page');
+  assert.ok(sheet.includes(`--hot:${INK}`) && sheet.includes('html[data-quiet="1"]{--hot:var(--ink)}'), 'the red variable is ink, and a page that turns quiet while it is open does the same');
+  assert.ok(read('index.html', edDist).match(/<style>([\s\S]*?)<\/style>/)[1].includes(`--hot:${HOT}`), 'a normal page sets it to the red');
+  has(home, '<h2 class="sec">TODAY\u2019S TOP STORIES</h2>');
   assert.ok(!home.includes(copy.TAGLINE), 'no tagline');
   assert.ok(!home.includes('robot with low standards'));
   for (const line of copy.FOOTER_LINES_QUIET) assert.ok(home.includes(line), line);
@@ -1329,7 +1409,7 @@ test('a headline that is HTML, with a javascript: link, renders as inert text: i
     assert.ok(!/href="javascript:/i.test(html), `${rel}: no javascript: link`);
     const first = rowsOf(html).find((r) => r.includes('&lt;img src=x'));
     assert.ok(first && !first.includes('<a '), `${rel}: the row has no link at all`);
-    assert.ok(first.includes('<span class="src"><span class="sn">&lt;script&gt;alert(2)&lt;/script&gt;</span><span class="sc">2 news sites</span></span>') && !first.includes('class="cta"'), `${rel}: but it still says where it came from, and offers nothing to open`);
+    assert.ok(first.includes('<span class="src">&lt;script&gt;alert(2)&lt;/script&gt; · 2 news sites</span>') && !first.includes('Read it'), `${rel}: but it still says where it came from, and offers nothing to open`);
     assert.ok(html.includes('&quot; onmouseover=&quot;alert(3)&quot; x=&quot;'), `${rel}: quotes are escaped`);
     const second = rowsOf(html).find((r) => r.includes('onmouseover'));
     assert.ok(second.includes('href="https://example.com/?q=%22%3E%3Cscript%3Ealert(4)%3C/script%3E"'), `${rel}: the link cannot break out of its attribute`);
@@ -1348,7 +1428,7 @@ test('a headline that is HTML, with a javascript: link, renders as inert text: i
 test('a line the editor wrote that is HTML is just as inert: the headline, the lines, the source, the link, the share text, the feed and the card', () => {
   const hostile = {
     ...ED16,
-    headline: '<i>All fine</i> & "ok" <script>alert(5)</script>. Still here.',
+    headline: '<i>All fine</i> & "ok" <script>alert(5)</script> said the page today. A <b>second</b> sentence follows with more words. Still here.',
     items: [
       itemOf(AIRLINES, '<b>\u{1F4A5}', '<img src=x onerror=alert(1)> and "quotes" & <b>bold</b>', { source: '<script>alert(2)</script>', title: '" onmouseover="alert(3)" x="', url: 'https://example.com/?q="><script>alert(4)</script>', outlets: 1 }),
       itemOf(AWS, '🖥️', 'Second line with <a href="https://evil.example">a link</a> in it', { source: "O'Reilly & <Sons>", outlets: 1 }),
@@ -1359,16 +1439,12 @@ test('a line the editor wrote that is HTML is just as inert: the headline, the l
   assert.equal(validateEdition(hostile, { date: '2026-11-16', excluder: gk.excluder }).ok, true, 'it passes the check, so the page must be the one to keep it safe');
   auditSite(out.dist, { label: 'hostile edition' });
   const home = read('index.html', out.dist);
-  has(home, '&lt;i&gt;All fine&lt;/i&gt; &amp; &quot;ok&quot; &lt;script&gt;alert(5)&lt;/script&gt;. Still here.');
+  has(home, '&lt;i&gt;All fine&lt;/i&gt; &amp; &quot;ok&quot; &lt;script&gt;alert(5)&lt;/script&gt; said the page today. A &lt;b&gt;second&lt;/b&gt; sentence follows with more words. Still here.');
   const facts = factsIn(blocksOf(home)[0]);
   assert.deepEqual(facts.map((f) => f.text), ['<img src=x onerror=alert(1)> and "quotes" & <b>bold</b>', 'Second line with <a href="https://evil.example">a link</a> in it', 'Third line is plain.']);
-  assert.equal(facts[0].emoji, '<b>\u{1F4A5}');
   assert.equal(facts[0].href, 'https://example.com/?q=%22%3E%3Cscript%3Ealert(4)%3C/script%3E');
-  assert.equal(facts[0].name, '<script>alert(2)</script>');
-  assert.equal(facts[0].count, null, 'one news site, so no count');
-  assert.equal(facts[0].cta, 'Read it →');
-  assert.equal(facts[2].name, BREACH.source, 'a count that is not a number reads as one news site');
-  assert.equal(facts[2].count, null);
+  assert.equal(facts[0].src, '<script>alert(2)</script> · Read it', 'one news site, so no count');
+  assert.equal(facts[2].src, `${BREACH.source} · Read it`, 'a count that is not a number reads as one news site');
   for (const rel of ['index.html', 'day/2026-11-16/index.html', 'almanac/index.html', 'feed.xml']) {
     const text = read(rel, out.dist);
     for (const tag of ['<img src=x', '<script>alert', '<i>All', '<b>bold', '<b>\u{1F4A5}', '<a href="https://evil.example"']) assert.ok(!text.includes(tag), `${rel}: ${tag}`);
@@ -1377,7 +1453,7 @@ test('a line the editor wrote that is HTML is just as inert: the headline, the l
   const xml = read('feed.xml', out.dist);
   assert.equal(XMLValidator.validate(xml), true);
   const item = [].concat(new XMLParser().parse(xml).rss.channel.item)[0];
-  assert.equal(item.title, '<i>All fine</i> & "ok" <script>alert(5)</script>. Still here.', 'a title is plain text in RSS');
+  assert.equal(item.title, hostile.headline, 'a title is plain text in RSS');
   const leftover = item.description.replace(/<\/?(?:p|ol|li)>/g, '').replace(/<a href="[^"]*">Read it<\/a>/g, '');
   assert.ok(!leftover.includes('<'), `the description is escaped HTML, so no tag of theirs is in it: ${leftover.slice(0, 120)}`);
   // the share text is an attribute: the quotes cannot end it
@@ -1406,7 +1482,7 @@ test('a row with a bad link shows its text and no anchor, and a row with missing
   const bad = dayRow({ emoji: '🌐', line: '<b>hi</b>', ids: ['a'], quiet: false, url: 'javascript:alert(1)', source: 'S', outlets: 1 }, 1, ctx);
   assert.ok(bad.includes('<span class="txt">&lt;b&gt;hi&lt;/b&gt;</span>'));
   assert.ok(!bad.includes('<a '), 'no anchor');
-  assert.ok(bad.includes('<span class="src"><span class="sn">S</span></span>') && !bad.includes('class="cta"'), 'the words stay, and there is nothing to open');
+  assert.ok(bad.includes('<span class="src">S</span>') && !bad.includes('Read it'), 'the words stay, and there is nothing to open');
   for (const odd of [{}, { line: 'Only a line' }, { emoji: null, line: undefined, url: 42, outlets: 'x', source: undefined }, null]) {
     const html = dayRow(odd || {}, 0, ctx);
     for (const token of ['undefined', 'NaN', '[object']) assert.ok(!html.includes(token), `${token} in ${JSON.stringify(odd)}`);
@@ -1439,20 +1515,24 @@ const headFacts = (html) => {
 test('day pages: the same hero for another day, that day\'s lines, every headline we read that day, and a way to the next and previous', () => {
   const past = read('day/2026-11-15/index.html', edDist);
   has(past, '<title>Did the world end on November 15, 2026? ALMOST.</title>');
-  has(past, '<span class="q">Did the world end on Sunday, Nov 15?</span>');
+  has(past, '<h1 class="q">Did the world end on Sunday, Nov 15?</h1>');
   assert.equal(headlineOf(past), ED15.headline);
-  has(past, '<span class="when">Sun, Nov 15</span>');
+  has(past, '<p class="when">Sun, Nov 15</p>');
   has(past, 'Doom Score <b class="n">11</b> of 99');
-  assert.ok(!past.includes('class="ago"') && !past.includes('class="dot"'), 'a finished day is not "checked just now"');
-  has(past, '<a class="go" href="#rows">See what almost got us ↓</a>');
-  assert.ok(!past.includes('data-act="share">Share today'), 'Share today is for the homepage');
-  assert.equal((past.match(/data-act="share"/g) || []).length, 2, 'the share pill in the hero and the share button at the bottom');
-  has(past, '<button class="sh" type="button" data-act="share">Share this day</button>');
+  assert.ok(!past.includes('class="ago"') && !past.includes('class="dot"') && !past.includes('Updated'), 'a finished day is not "checked just now"');
+  assert.ok(!past.includes('class="go"') && !past.includes('class="sh"') && !past.includes('Share today'), 'no big button, and Share today is for the homepage');
+  assert.equal((past.match(/data-act="share"/g) || []).length, 1, 'one share button on the page');
+  has(past, '<button class="btn" type="button" data-act="share">Share this day</button>');
   has(past, '<section class="day" id="rows">');
+  has(past, '<h2 class="sec">NEAR MISSES, WORST FIRST</h2>');
   assert.deepEqual(factsIn(past).map((f) => f.text), ED15.items.map((i) => i.line));
+  // the same first screen as the homepage, for that day, then the share button right after the rows
+  const marks = ['class="top"', 'class="hero"', 'class="q"', 'class="when"', 'data-act="check"', 'class="deck"', 'class="doom"', 'class="meter"', 'class="scale"', 'class="sec"', '<li class="row best"', 'class="src"', 'data-act="share"', 'id="all"', 'class="dnav"'].map((m) => past.indexOf(m));
+  assert.ok(marks.every((n) => n > 0), `${marks}`);
+  assert.deepEqual(marks, [...marks].sort((a, b) => a - b), 'the day page reads in the same order');
   has(past, `${SITE}/og/2026-11-15.png`);
   has(past, 'data-live="0"');
-  assert.ok(past.includes('<meta name="description" content="The grid blinked three times. Still here. Doom Score 11 of 99 on November 15, 2026. Every story links to its source.">'), 'the description says the headline, the score, the day, and that every story links to its source');
+  assert.ok(past.includes(`<meta name="description" content="${esc(ED15.headline)} Doom Score 11 of 99 on November 15, 2026. Every story links to its source.">`), 'the description says the headline, the score, the day, and that every story links to its source');
   has(past, 'href="../2026-11-16/">Nov 16 &rarr;</a>');
   assert.ok(!past.includes('&larr;'), 'no day before it');
   has(past, '<h2 class="sec">Every headline we read that day</h2>');
@@ -1460,10 +1540,10 @@ test('day pages: the same hero for another day, that day\'s lines, every headlin
 
   const today = read('day/2026-11-16/index.html', edDist);
   has(today, '<title>Did the world end on November 16, 2026? ALMOST.</title>');
-  has(today, '<span class="q">Did the world end today?</span>');
+  has(today, '<h1 class="q">Did the world end today?</h1>');
   assert.equal(headlineOf(today), ED16.headline);
   has(today, 'data-live="1"');
-  has(today, '<span class="upd">Updated 5:30 PM ET</span>');
+  has(today, '<p class="when">Mon, Nov 16 · Updated 5:30 PM ET</p>');
   assert.ok(!today.includes('data-since'), 'no ticking time');
   has(today, 'href="../2026-11-15/">&larr; Nov 15</a>');
   assert.ok(!today.includes('&rarr;'), 'nothing after today');
@@ -1473,7 +1553,7 @@ test('day pages: the same hero for another day, that day\'s lines, every headlin
   // each headline is the link, with its source and outlet count under it
   const cloud = heads.find((h) => h.title === 'Cloudflare outage knocks thousands of sites offline');
   assert.equal(cloud.href, 'https://pub0.example/internet/0');
-  assert.equal(cloud.source, 'Pub A · Read it →', 'the news site, then what the headline does');
+  assert.equal(cloud.source, 'Pub A · Read it', 'the news site, then what the headline does');
   assert.equal(heads.find((h) => h.title === '<img src=x onerror=alert(1)>').source, '<script>alert(2)</script> · 2 news sites', 'no link, so no "Read it"');
   assert.equal(heads.filter((h) => h.quiet).length, 1);
   for (const m of today.matchAll(/<a class="hla" ([^>]*)>/g)) assert.match(m[1], /target="_blank" rel="noopener"/);
@@ -1559,7 +1639,7 @@ test('the homepage shows today and up to six earlier days, then a way to the old
   const home9 = read('index.html', nine.dist);
   const blocks = blocksOf(home9);
   assert.equal(blocks.length, 7, 'seven blocks, not nine');
-  has(blocks[2], '<h2 class="dl"><span>SATURDAY</span><span> &middot; NOV 14</span></h2>');
+  has(blocks[2], '<h2 class="dl">SATURDAY &middot; NOV 14</h2>');
   has(blocks[2], '<p class="ds">Doom Score 20 of 99</p>');
   has(home9, '<p class="end"><a href="./almanac/">Every day so far →</a></p>');
   assert.ok(!home9.includes(esc(copy.FEED_END)), 'and not "that is every day"');
@@ -1584,10 +1664,10 @@ test('a new day with nothing filed yet shows "Nothing new yet today." and stays 
   auditSite(out.dist, { label: 'midnight' });
   const home = read('index.html', out.dist);
   const [today, yesterday] = blocksOf(home);
-  has(today, '<h2 class="dl"><span class="hot">TODAY</span><span> &middot; TUESDAY, NOV 17</span></h2>');
+  assert.ok(!today.includes('class="sec"') && !today.includes('class="rows"'), 'no line over rows that are not there');
   has(today, '<p class="empty">Nothing new yet today.</p>');
   assert.ok(!today.includes('class="plus"'));
-  has(yesterday, '<h2 class="dl"><span>YESTERDAY</span><span> &middot; MONDAY, NOV 16</span></h2>');
+  has(yesterday, '<h2 class="dl">YESTERDAY &middot; MONDAY, NOV 16</h2>');
   assert.deepEqual(factsIn(yesterday).map((f) => f.text), ED16.items.map((i) => i.line), 'yesterday keeps its edition');
   assert.equal(headlineOf(home), copy.subline(11), 'the ladder line over the empty day');
   assert.deepEqual(almanacRowsOf(read('almanac/index.html', out.dist)).map((row) => row[0]), ['../day/2026-11-16/', '../day/2026-11-15/']);
@@ -1618,17 +1698,26 @@ test('the feed is valid RSS: one item per day, the headline for a title, the lin
 
 // ---- the first words and the check -------------------------------------------------------------------------------------------
 
-test('the subline ladder breaks exactly where the spec says', () => {
+test('the subline ladder breaks exactly where the spec says, and every line is two plain sentences or so and ends with "Still here."', () => {
+  const quiet = 'A quiet day in the news. Suspiciously quiet. Still here.';
   const ladder = [
-    [0, 'Suspiciously quiet.'], [19, 'Suspiciously quiet.'],
-    [20, 'Routine background apocalypse.'], [39, 'Routine background apocalypse.'],
-    [40, 'The usual amount of almost.'], [59, 'The usual amount of almost.'],
-    [60, 'Louder than usual. Still here.'], [79, 'Louder than usual. Still here.'],
-    [80, 'Not for lack of trying.'], [94, 'Not for lack of trying.'],
-    [95, 'Honestly, impressive. Still no.'], [99, 'Honestly, impressive. Still no.'],
+    [0, quiet], [19, quiet],
+    [20, 'A few small things went wrong today. Still here.'], [39, 'A few small things went wrong today. Still here.'],
+    [40, 'The usual number of things went wrong today. Still here.'], [59, 'The usual number of things went wrong today. Still here.'],
+    [60, 'More went wrong today than usual. Still here.'], [79, 'More went wrong today than usual. Still here.'],
+    [80, 'A lot went wrong today. Still here.'], [94, 'A lot went wrong today. Still here.'],
+    [95, 'Nearly everything went wrong today. Still here.'], [99, 'Nearly everything went wrong today. Still here.'],
   ];
   for (const [score, line] of ladder) assert.equal(copy.subline(score), line, String(score));
-  assert.equal(copy.subline('nope'), 'Suspiciously quiet.');
+  assert.equal(copy.subline('nope'), quiet);
+  assert.deepEqual(copy.LADDER.map(([from]) => from), [0, 20, 40, 60, 80, 95], 'the same thresholds as before');
+  for (const [, line] of copy.LADDER) {
+    assert.ok(line.endsWith(' Still here.'), `"${line}" ends with Still here.`);
+    assert.ok(!line.includes(EM) && !line.includes(EN) && !line.includes(' - '), `"${line}" has no dash`);
+    assert.ok(!/[!;:]/.test(line), `"${line}" is plain`);
+    assert.ok(line.length <= cfg.edition.headlineMax, `"${line}" fits the headline limit`);
+    assert.ok(firstSentence(line).length < line.length, `"${line}" has a first sentence the card can show alone`);
+  }
 });
 
 test('the home page says what section 9 says', () => {
@@ -1752,33 +1841,168 @@ test('the About page: every fact the Doom Score runs on is there in plain words,
   assert.ok(page.includes('in the last 12 hours or the next three days'), 'the window reads from the code');
 });
 
-test('design tokens: the three colors, Anton for the big type, system fonts for the rest, and a size class for every length of headline', () => {
+// The stylesheet of a page, as its inlined text. A rule is `selector{declarations}`.
+const sheetOf = (html) => html.match(/<style>([\s\S]*?)<\/style>/)[1];
+const rulesOf = (sheet) => [...sheet.matchAll(/([^{}]+)\{([^{}]*)\}/g)].map((m) => ({ selector: m[1].trim(), body: m[2] }));
+const ruleFor = (sheet, selector) => {
+  const hit = rulesOf(sheet).find((r) => r.selector === selector);
+  assert.ok(hit, `the style sheet has ${selector}`);
+  return hit.body;
+};
+
+test('design tokens: paper, ink and one red, League Gothic for the big type, Newsreader for the rest, and no other font', () => {
+  assert.deepEqual([PAPER, INK, HOT, MUTE, LINE], ['#F4EFE4', '#171512', '#C8102E', '#6B655B', '#D8D1C2']);
   const home = read('index.html');
-  for (const c of ['#0B0B0F', '#F2EFE8', '#FF6A00']) assert.ok(home.includes(c), c);
-  assert.ok(home.includes('font-family:Anton') && home.includes('system-ui') && home.includes('ui-monospace'));
-  assert.ok(home.includes('url(./assets/anton.woff2)'), 'the font is relative to the page');
-  assert.ok(read('day/2026-11-16/index.html').includes('url(../../assets/anton.woff2)'));
-  assert.ok(!/fonts\.(?:googleapis|gstatic)/.test(home));
-  const { from, to, step } = copy.HEADLINE_BUCKETS;
-  for (let n = from; n <= to; n += step) assert.ok(home.includes(`.n${n}{--n:${n}}`), `.n${n}`);
-  const seen = new Set();
-  for (let length = 0; length <= 120; length += 1) {
-    const klass = copy.headlineClass('x'.repeat(length));
-    seen.add(klass);
-    assert.ok(home.includes(`.${klass}{--n:`), `${length} characters: ${klass} is in the style sheet`);
-  }
-  assert.equal(copy.headlineClass('x'.repeat(10)), `n${from}`, 'a short line takes the biggest type');
-  assert.equal(copy.headlineClass('x'.repeat(200)), `n${to}`, 'a long one the smallest');
-  assert.ok(seen.size > 10);
+  const sheet = sheetOf(home);
+  has(sheet, ':root{--bg:#F4EFE4;--ink:#171512;--hot:#C8102E;--mute:#6B655B;--line:#D8D1C2;');
+  assert.ok(sheet.includes('color-scheme:light') && !/prefers-color-scheme/.test(sheet), 'light only');
+  assert.ok(sheet.includes('html{background:var(--bg);color:var(--ink);'), 'ink on paper');
+  has(home, '<meta name="theme-color" content="#F4EFE4">');
+  has(home, '<meta name="color-scheme" content="light">');
+  // the fonts: League Gothic for the display type, Newsreader 400 and 500 for the rest
+  has(sheet, '@font-face{font-family:"League Gothic";src:url(./assets/leaguegothic.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}');
+  has(sheet, '@font-face{font-family:Newsreader;src:url(./assets/newsreader-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}');
+  has(sheet, '@font-face{font-family:Newsreader;src:url(./assets/newsreader-500.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}');
+  assert.equal((sheet.match(/font-display:swap/g) || []).length, 3, 'text shows at once, in a fallback, while a font loads');
+  assert.equal((sheet.match(/@font-face/g) || []).length, 3, 'three font files and no more');
+  assert.ok(read('day/2026-11-16/index.html').includes('url(../../assets/leaguegothic.woff2)'), 'the fonts are relative to the page, two folders down too');
+  for (const gone of ['Anton', 'anton.woff2', 'system-ui', 'ui-monospace', '-apple-system', 'BlinkMacSystemFont', 'Helvetica', 'Roboto']) assert.ok(!sheet.includes(gone), `${gone} is not in the style sheet`);
+  assert.ok(!/fonts\.(?:googleapis|gstatic)/.test(home), 'no font comes from another site');
+  // the two files the first screen needs most are preloaded
+  assert.deepEqual(
+    [...home.matchAll(/<link rel="preload" href="([^"]*)" as="font" type="font\/woff2" crossorigin>/g)].map((m) => m[1]),
+    ['./assets/leaguegothic.woff2', './assets/newsreader-500.woff2'],
+  );
+  assert.deepEqual(
+    [...read('day/2026-11-16/index.html').matchAll(/<link rel="preload" href="([^"]*)"/g)].map((m) => m[1]),
+    ['../../assets/leaguegothic.woff2', '../../assets/newsreader-500.woff2'],
+  );
+  // the things that went with the old look are gone
+  for (const old of ['.n40{', '.go{', '.sh{', '.mast', '.hl{', '.pulse', '@keyframes pulse', 'border-radius:999px', 'border-radius:14px', 'border-radius:12px', '.cta', '.em{', '.sn{', '.sc{']) assert.ok(!sheet.includes(old), `${old} is gone`);
+  // a font on every page: the 404 reads the two it needs from the site's own address
+  const css404Text = css404(SITE);
+  assert.ok(css404Text.includes(`url(${SITE}/assets/leaguegothic.woff2)`) && css404Text.includes(`url(${SITE}/assets/newsreader-500.woff2)`));
+  assert.ok(css404Text.includes(`background:${PAPER}`) && css404Text.includes(`color:${INK}`), 'the 404 is on paper too');
 });
 
-test('robots, sitemap and manifest', () => {
+test('the type and the spacing are the ones the design names', () => {
+  const sheet = sheetOf(read('index.html'));
+  // the first screen
+  has(ruleFor(sheet, '.hero'), 'max-width:600px');
+  has(ruleFor(sheet, '.hero'), 'padding:24px 20px 36px');
+  has(ruleFor(sheet, '.q'), 'font:400 26px/1.1 var(--disp)');
+  has(ruleFor(sheet, '.when'), 'margin-top:6px');
+  has(ruleFor(sheet, '.when'), 'font:400 14px/1.5 var(--text)');
+  has(ruleFor(sheet, '.when'), 'border-bottom:1px solid var(--line)');
+  has(ruleFor(sheet, '.vbox'), 'margin:8px 0 0');
+  has(ruleFor(sheet, '.verdict'), 'font-size:calc(100cqw / 2.31)');
+  has(ruleFor(sheet, '.deck'), 'font:500 20px/1.35 var(--text)');
+  has(ruleFor(sheet, '.deck'), 'max-width:330px');
+  has(ruleFor(sheet, '.deck'), 'margin:14px auto 0');
+  has(ruleFor(sheet, '.deck'), 'text-wrap:balance');
+  has(ruleFor(sheet, '.doom'), 'margin-top:20px');
+  has(ruleFor(sheet, '.hero'), 'padding:24px 20px 36px');
+  has(ruleFor(sheet, '.meter'), 'height:3px');
+  has(ruleFor(sheet, '.meter'), 'border-radius:0');
+  assert.ok(ruleFor(sheet, '.meter::-webkit-progress-value').includes('border-radius:0'), 'a square meter in WebKit too');
+  has(ruleFor(sheet, '.scale'), 'font:400 14px/1.4 var(--text)');
+  // the rows
+  has(ruleFor(sheet, '.dl,.sec'), 'font:400 22px/1.1 var(--disp)');
+  has(ruleFor(sheet, '.rows'), 'margin-top:14px');
+  has(ruleFor(sheet, '.row'), 'grid-template-columns:44px minmax(0,1fr)');
+  has(ruleFor(sheet, '.row'), 'column-gap:14px');
+  has(ruleFor(sheet, '.row'), 'padding:18px 0');
+  has(ruleFor(sheet, '.row+.row'), 'border-top:1px solid var(--line)');
+  has(ruleFor(sheet, '.rn'), 'font:400 40px/1 var(--disp)');
+  has(ruleFor(sheet, '.tag'), 'font:500 12px/1.5 var(--text)');
+  has(ruleFor(sheet, '.tag'), 'letter-spacing:.08em');
+  has(ruleFor(sheet, '.txt'), 'font:400 18px/1.55 var(--text)');
+  has(ruleFor(sheet, '.src'), 'font:400 15px/1.4 var(--text)');
+  has(ruleFor(sheet, '.src'), 'color:var(--mute)');
+  has(ruleFor(sheet, '.src'), 'text-decoration:underline');
+  has(ruleFor(sheet, '.dh'), 'font:500 18px/1.35 var(--text)');
+  has(ruleFor(sheet, '.wrap'), 'max-width:600px');
+  has(ruleFor(sheet, '.wrap'), 'padding:0 20px');
+  // the body text is never above 19px: no rule on the page sets a Newsreader size past it, except the deck (20px) and the lede on the About page
+  const sizes = [...sheet.matchAll(/font:(?:400|500) (\d+)px\/[\d.]+ var\(--text\)/g)].map((m) => Number(m[1]));
+  assert.ok(sizes.length >= 10 && Math.max(...sizes) === 20, `Newsreader sizes: ${[...new Set(sizes)].sort((a, b) => a - b)}`);
+  assert.equal(sizes.filter((n) => n > 19).length, 2, 'the deck and the About lede are the only two above 19px');
+  // a button is an ink fill or a 1px ink outline with a 2px corner, and never a pill
+  has(ruleFor(sheet, '.btn'), 'border-radius:2px');
+  has(ruleFor(sheet, '.btn'), 'min-height:48px');
+  has(ruleFor(sheet, '.btn'), 'background:var(--ink)');
+  has(ruleFor(sheet, '.more summary'), 'border:1px solid var(--ink)');
+  assert.ok(!/border-radius:(?:[3-9]|\d\d)/.test(sheet), 'no corner is rounder than 2px');
+  assert.ok(!/box-shadow|text-shadow|linear-gradient|radial-gradient|backdrop-filter/.test(sheet), 'flat: no shadows and no gradients');
+});
+
+test('the red is used in three places only: the Doom Score number, the meter fill, and the number and kicker of the closest call', () => {
+  const sheet = sheetOf(read('index.html'));
+  assert.equal(sheet.split(HOT).length - 1, 1, 'the red is written once, as the variable');
+  const using = rulesOf(sheet).filter((r) => r.body.includes('var(--hot)')).map((r) => r.selector).sort();
+  assert.deepEqual(using, ['.doom .n', '.meter', '.meter::-webkit-progress-value', '.meter::-moz-progress-bar', '.row.best:not(.quiet) .rn', '.row.best:not(.quiet) .tag'].sort(), 'only these rules take the red');
+  // and the closest call is red only when it is a closest call: a quiet row, or a quiet page, is not
+  assert.ok(sheet.includes('.row.best:not(.quiet) .rn{color:var(--hot)}') && sheet.includes('.row.best:not(.quiet) .tag{color:var(--hot)}'));
+  assert.ok(!sheet.includes('.row.best .rn{color:var(--hot)}'), 'a quiet row is not red');
+  // a quiet page keeps the same rules and has the variable set to ink, so no red can show
+  const r = copyRoot(edRoot);
+  edit(latestFile(r), (l) => (l.quiet = { ...l.quiet, quiet: true, note: '' }));
+  const quiet = sheetOf(read('index.html', buildAt(r).dist));
+  assert.ok(!quiet.includes(HOT) && quiet.includes(`--hot:${INK}`), 'a quiet build never prints the red');
+  assert.deepEqual(rulesOf(quiet).filter((x) => x.body.includes('var(--hot)')).map((x) => x.selector).sort(), using, 'the same rules');
+  // no page prints the red anywhere but its style sheet
+  const bare = read('index.html', edDist).replace(/<style>[\s\S]*?<\/style>/, '');
+  assert.ok(!bare.includes(HOT), 'the red is not in the markup');
+});
+
+// Every file we wrote that draws or styles something, read as text.
+function authored(dirRel, pattern) {
+  const out = [];
+  (function walk(dir) {
+    for (const name of fs.readdirSync(dir)) {
+      const full = path.join(dir, name);
+      if (fs.statSync(full).isDirectory()) walk(full);
+      else if (pattern.test(name)) out.push(full);
+    }
+  })(path.join(REPO, dirRel));
+  return out;
+}
+
+test('no color of the old look is left in scripts/ or assets/: only the five of the new one', () => {
+  const OLD = ['#0B0B0F', '#F2EFE8', '#FF6A00', '#FF8230', '#6A6A74', '#7A7A84', '#9A9AA3', '#A3A3AC', '#8C8C94', '#5A2E10', '#34343E', '#2A2A33', '#24242C', '#15151B', '#000'];
+  const FIVE = new Set([PAPER, INK, HOT, MUTE, LINE].map((c) => c.toLowerCase()));
+  const files = [...authored('scripts', /\.(?:mjs|js|json|css|svg|html)$/), ...authored('assets', /\.(?:js|css|svg|json|html)$/)];
+  assert.ok(files.length >= 20, `${files.length} files looked at`);
+  for (const file of files) {
+    const text = fs.readFileSync(file, 'utf8');
+    const where = path.relative(REPO, file);
+    for (const hex of text.match(/#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b/g) || []) {
+      assert.ok(!OLD.some((old) => old.toLowerCase() === hex.toLowerCase()), `${where} still has ${hex} from the old look`);
+      assert.ok(FIVE.has(hex.toLowerCase()), `${where} uses ${hex}, which is not one of the five`);
+    }
+    assert.ok(!/\bAnton\b/.test(text), `${where} still names Anton`);
+  }
+  // the font files of the old look are gone, and the two new families come with their licenses
+  const fonts = fs.readdirSync(path.join(REPO, 'assets', 'fonts')).sort();
+  assert.deepEqual(fonts, ['LeagueGothic-Regular.ttf', 'Newsreader-Medium.ttf', 'OFL-LeagueGothic.txt', 'OFL-Newsreader.txt', 'leaguegothic.woff2', 'newsreader-400.woff2', 'newsreader-500.woff2']);
+  for (const license of ['OFL-LeagueGothic.txt', 'OFL-Newsreader.txt']) assert.ok(/SIL OPEN FONT LICENSE/i.test(fs.readFileSync(path.join(REPO, 'assets', 'fonts', license), 'utf8')), `${license} is the license text`);
+});
+
+test('robots, sitemap, manifest and the icons', () => {
   assert.equal(read('robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
   const locs = [...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   assert.deepEqual(locs, [`${SITE}/`, `${SITE}/almanac/`, `${SITE}/about/`, `${SITE}/day/2026-11-16/`, `${SITE}/day/2026-11-15/`]);
   const manifest = readJson(path.join(dist, 'site.webmanifest'));
   assert.equal(manifest.start_url, './');
-  assert.equal(manifest.background_color, '#0B0B0F');
+  assert.equal(manifest.background_color, '#F4EFE4');
+  assert.equal(manifest.theme_color, '#F4EFE4');
+  // the icons: an ink A with a red period on paper, drawn from the font's own outlines so no font is needed
+  const icon = read('favicon.svg');
+  assert.ok(icon.includes(`fill="${PAPER}"`) && icon.includes(`fill="${INK}"`) && icon.includes(`fill="${HOT}"`), 'paper, an ink A and a red period');
+  assert.ok(!icon.includes('<text') && !icon.includes('font-family'), 'outlines, not text');
+  assert.equal(icon, faviconSvg());
+  assert.ok(!faviconSvg({ rounded: false }).includes('rx='), 'the apple icon is square, the system rounds it');
+  assert.deepEqual(pngSize(path.join(dist, 'apple-touch-icon.png')), [180, 180]);
 });
 
 // ---- one date --------------------------------------------------------------------------------------------------------------------------
@@ -1806,8 +2030,7 @@ test('one date everywhere: the edition\'s Eastern date, whatever the machine clo
     l.etDate = '2026-11-16';
   });
   const home = read('index.html', buildAt(r).dist);
-  assert.match(home, /<span class="when">Mon, Nov 16<\/span>/);
-  has(home, 'TODAY</span><span> &middot; MONDAY, NOV 16</span>');
+  assert.match(home, /<p class="when">Mon, Nov 16(?: · Updated [^<]*)?<\/p>/);
   assert.equal(attr(home, 'data-share-full').split('\n')[3].slice(0, 11), 'Mon, Nov 16');
   assert.ok(!home.includes('Nov 17'), 'no UTC date on the page');
   // Nothing on the page or in the script reads the visitor's own calendar date.
@@ -1834,13 +2057,12 @@ test('the page and its script agree: every hook the script reads is on the page,
     for (const name of ['root', 'live', 'build', 'success', 'quiet', 'date', 'page']) assert.ok(new RegExp(`<html [^>]*data-${name}="`).test(home), `${label}: data-${name}`);
     for (const once of ['id="main"', '<footer>', 'id="hero"', 'id="verdict"']) assert.equal(home.split(once).length - 1, 1, `${label}: ${once} once, so the page can be swapped in place`);
     assert.match(home, /<main id="main" data-share-text="[^"]*" data-share-full="[^"]*" data-share-url="[^"]*" data-build="/, `${label}: Share today reads the main block`);
-    const blocks = blocksOf(home);
-    assert.equal(blocks.length, 2);
-    for (const block of blocks) {
-      assert.ok(block.includes('data-share-full="') && block.includes('data-share-text="') && block.includes('data-share-url="'), `${label}: a block carries its own share text`);
-      assert.equal((block.match(/data-act="share"/g) || []).length, 1, `${label}: and its own button`);
-    }
-    assert.equal((home.match(/data-act="share"/g) || []).length, 3, `${label}: Share today and one button per day`);
+    const [today, earlier, ...rest] = blocksOf(home);
+    assert.equal(rest.length, 0);
+    assert.ok(today.includes('data-share-full="') && today.includes('data-share-text="') && today.includes('data-share-url="'), `${label}: today's block carries its own share text`);
+    assert.equal((today.match(/data-act="share"/g) || []).length, 1, `${label}: and its one button`);
+    assert.ok(!earlier.includes('data-act="share"') && !earlier.includes('data-share-full'), `${label}: an earlier day has no button, so no share text; its own page has both`);
+    assert.equal((home.match(/data-act="share"/g) || []).length, 1, `${label}: one share button on the page`);
     assert.equal((home.match(/data-act="check"/g) || []).length, 1, `${label}: ALMOST. is the one check button`);
   }
   for (const token of ["'[data-share-full]'", "'data-share-text'", "'data-share-full'", "'data-share-url'", "'#main'", "'#hero'", "'#verdict'", "'#check'", "'#said'", "'#stale'", "'data-lines'", "'data-template'"]) assert.ok(code.includes(token), `app.js reads ${token}`);
@@ -2025,7 +2247,7 @@ function fakeBrowser({ quiet = '0', build = '2026-11-17T15:00:00.000Z', fetched 
   const intervals = [];
   const appended = [];
   const element = () => {
-    const node = { className: '', innerHTML: '', type: '', _on: {}, classList: { add() {}, remove() {} }, setAttribute() {}, remove() {}, addEventListener(type, fn) { node._on[type] = fn; } };
+    const node = { className: '', innerHTML: '', textContent: '', type: '', _on: {}, classList: { add() {}, remove() {} }, setAttribute() {}, remove() {}, addEventListener(type, fn) { node._on[type] = fn; } };
     return node;
   };
   const document = {
@@ -2061,7 +2283,8 @@ test('page script: the refresh banner has no joke, and the page takes quiet from
   assert.equal(goingQuiet.attrs['data-quiet'], '1', 'the fetched data says quiet, so the page does too');
   const bar = goingQuiet.appended.find((node) => node.className === 'fresh');
   assert.ok(bar, 'newer data shows the banner');
-  assert.ok(bar.innerHTML.includes('Updated. Tap to refresh.') && !bar.innerHTML.includes('near misses'), bar.innerHTML);
+  assert.equal(bar.textContent, 'Updated. Tap to refresh.', 'plain words');
+  assert.equal(bar.innerHTML, '', 'and no markup, so no pulsing dot');
   // And the other way round: the quiet is lifted.
   const lifted = fakeBrowser({ quiet: '1', fetched: { buildTime: later, quiet: { quiet: false, note: '' } } });
   pageScript(lifted.globals);
@@ -2147,7 +2370,8 @@ test('serve: a real server answers on a loopback port, at the root and in the su
     assert.equal(sub.status, 200);
     assert.equal(sub.body, home.body, 'the same page in the subfolder');
     assert.match((await ask(`${SUBFOLDER}/assets/app.js`)).headers['content-type'], /javascript/);
-    assert.equal((await ask('/assets/anton.woff2')).headers['content-type'], 'font/woff2');
+    for (const font of WEB_FONTS) assert.equal((await ask(`/assets/${font}`)).headers['content-type'], 'font/woff2', font);
+    assert.equal((await ask('/assets/anton.woff2')).status, 404, 'the old display font is gone');
     const missing = await ask('/nope');
     assert.equal(missing.status, 404);
     assert.ok(missing.body.includes("This page ended. The world didn&#39;t."));
@@ -2219,20 +2443,20 @@ test('phase 6 links: a row is one link across the whole card, the donate link st
       const f = rowFacts(row);
       if (row.includes('<div class="card">')) {
         // a story with no safe link still reads, and has nothing to open
-        assert.ok(!row.includes('<a ') && !row.includes('class="cta"'), `${label} row ${f.rank}: no link, so no "Read it"`);
+        assert.ok(!row.includes('<a ') && !row.includes('Read it'), `${label} row ${f.rank}: no link, so no "Read it"`);
         continue;
       }
       assert.equal((row.match(/<a class="card"/g) || []).length, 1, `${label} row ${f.rank}: one card link`);
       const card = row.match(/<a class="card" href="[^"]*" target="_blank" rel="noopener">([\s\S]*?)<\/a>/);
       assert.ok(card, `${label} row ${f.rank}: the card is a link that opens in a new tab`);
-      // inside the card: the number a screen reader says, the line, and the bar with the news site and "Read it"
-      // a quiet row has its caption in there too, between the line and the bar
-      assert.match(card[1], new RegExp(`^<span class="sr">${f.rank}\\. </span><span class="txt">[^<]+</span>(?:<span class="cap">[^<]+</span>)?<span class="bar"><span class="src">[\\s\\S]*</span><span class="cta">Read it →</span></span>$`), `${label} row ${f.rank}`);
+      // inside the card: the number a screen reader says, the line, and the source line with "Read it";
+      // a quiet row has its caption in there too, between the line and the source line
+      assert.match(card[1], new RegExp(`^<span class="sr">${f.rank}\\. </span><span class="txt">[^<]+</span>(?:<span class="cap">[^<]+</span>)?<span class="src">[^<]*Read it</span>$`), `${label} row ${f.rank}`);
       assert.equal(card[1].includes('class="cap"'), f.quiet, `${label} row ${f.rank}: a quiet row has its caption in the card, and no other row has one`);
       assert.ok(!row.includes('<p class="cap">'), `${label} row ${f.rank}: the caption is never a paragraph under the card`);
-      // outside it: the rank and emoji (for the eye only), the tag and the donate link
-      for (const outside of ['class="rk"', 'class="tag"', 'class="help"']) assert.ok(!card[1].includes(outside), `${label} row ${f.rank}: ${outside} stands outside the card`);
-      assert.ok(row.includes('<div class="rk" aria-hidden="true"><span class="rn">'), `${label} row ${f.rank}: the number and the emoji are not read out`);
+      // outside it: the rank number (for the eye only), the tag and the donate link
+      for (const outside of ['class="rn"', 'class="tag"', 'class="help"']) assert.ok(!card[1].includes(outside), `${label} row ${f.rank}: ${outside} stands outside the card`);
+      assert.ok(row.includes('<span class="rn" aria-hidden="true">'), `${label} row ${f.rank}: the number is not read out, the card reads it`);
       assert.equal(f.tag, f.rank === '1' ? (at === 0 ? tag : 'CLOSEST CALL') : null, `${label} row ${f.rank}: only the first row has a tag`);
       assert.equal(f.best, f.rank === '1', `${label} row ${f.rank}: only the first row is the closest call`);
       if (f.help) assert.ok(row.indexOf('</a>') < row.indexOf('class="help"'), `${label} row ${f.rank}: the card closes before the donate link opens`);
@@ -2257,16 +2481,15 @@ test('phase 6 day pages: someone who lands from a shared link can find today, ev
     has(html, '<div class="top"><a href="../../">← Today</a><a href="../../almanac/">Every day so far →</a></div>');
     assert.equal((html.match(/class="top"/g) || []).length, 1, `${label}: once`);
     assert.ok(html.indexOf('class="top"') < html.indexOf('<section class="hero"'), `${label}: above the hero`);
-    // the hero: the scale under the meter, the share button, then the masthead line
+    // the hero: the scale under the meter, and no share button in it
     const hero = heroOf(html);
     has(hero, '<p class="scale">0 is a quiet day. 99 is the end.</p>');
     assert.ok(hero.indexOf('class="meter"') < hero.indexOf('class="scale"'), `${label}: the scale sits under the meter`);
-    has(hero, '<button class="sh" type="button" data-act="share">Share this day</button>');
-    has(hero, '<p class="mast">didtheworldendtoday.com · @thelpdrive</p>');
-    assert.ok(hero.indexOf('class="sh"') < hero.indexOf('class="mast"'), `${label}: the masthead line is last`);
+    assert.ok(!hero.includes('data-act="share"') && !hero.includes('class="mast"'), `${label}: the hero has no share button and no masthead line`);
     // the rows say how they are ordered, and the foot of the rows shares and follows
-    has(html, '<h2 class="sec">Ranked from most world-ending to least</h2>\n<ol class="rows" role="list">');
+    has(html, '<h2 class="sec">NEAR MISSES, WORST FIRST</h2>\n<ol class="rows" role="list">');
     has(html, '<div class="df">\n<button class="btn" type="button" data-act="share">Share this day</button>\n<a class="follow" href="https://x.com/thelpdrive" target="_blank" rel="noopener">Follow @thelpdrive for tomorrow&#39;s ALMOST.</a>\n</div>');
+    assert.equal((html.match(/data-act="share"/g) || []).length, 1, `${label}: the one share button`);
   }
   // the live day's list is the last 24 hours and says when it was read; a finished day's list is that day's
   has(live, '<h2 class="sec">Headlines from the last 24 hours, as of 5:30 PM ET</h2>');
@@ -2297,11 +2520,12 @@ test('phase 6 quiet pages: no claim that the rows are ranked, "Top stories" over
   edit(latestFile(r), (l) => (l.quiet = { ...l.quiet, quiet: true, note: '' }));
   const out = buildAt(r);
   const home = read('index.html', out.dist);
-  assert.ok(!home.includes('class="rank"') && !home.includes(copy.RANK_NOTE), 'the quiet homepage does not say its rows are ranked');
+  assert.ok(!home.includes('NEAR MISSES') && !home.includes('WORST FIRST'), 'the quiet homepage does not say its rows are ranked');
+  has(home, '<h2 class="sec">TODAY’S TOP STORIES</h2>');
   for (const rel of ['day/2026-11-16/index.html', 'day/2026-11-15/index.html']) {
     const page = read(rel, out.dist);
-    has(page, '<h2 class="sec">Top stories</h2>\n<ol class="rows" role="list">');
-    assert.ok(!page.includes(copy.RANK_HEADING), `${rel}: no ranking claim`);
+    has(page, '<h2 class="sec">TOP STORIES</h2>\n<ol class="rows" role="list">');
+    assert.ok(!page.includes('NEAR MISSES') && !page.includes('WORST FIRST'), `${rel}: no ranking claim`);
     has(page, '<a class="follow" href="https://x.com/thelpdrive" target="_blank" rel="noopener">Follow @thelpdrive</a>');
     assert.ok(!page.includes('ALMOST.</a>') && !page.includes('tomorrow'), `${rel}: no joke in the follow line`);
     assert.equal(rowFacts(rowsOf(page)[0]).tag, 'TOP STORY', `${rel}: the first row is the top story`);
@@ -2309,35 +2533,41 @@ test('phase 6 quiet pages: no claim that the rows are ranked, "Top stories" over
   }
   // an ordinary build is the other way round, so these checks can fail
   const normal = read('day/2026-11-16/index.html', edDist);
-  assert.ok(normal.includes(copy.RANK_HEADING) && normal.includes('tomorrow&#39;s ALMOST.') && !normal.includes('>Top stories<'));
-  assert.ok(read('index.html', edDist).includes('<p class="rank">Ranked from most world-ending to least.</p>'));
+  assert.ok(normal.includes('<h2 class="sec">NEAR MISSES, WORST FIRST</h2>') && normal.includes('tomorrow&#39;s ALMOST.') && !normal.includes('>TOP STORIES<'));
+  assert.ok(read('index.html', edDist).includes('<h2 class="sec">TODAY’S NEAR MISSES, WORST FIRST</h2>'));
 });
 
 // ---- phase 6 fix round -------------------------------------------------------------------------------------------------------
 
 test('phase 6 fix round: only an edition says its rows are ranked, and a day of plain headlines is "Top stories" with no claim', () => {
-  const RANKED = '<h2 class="sec">Ranked from most world-ending to least</h2>\n<ol class="rows" role="list">';
-  const TOP = '<h2 class="sec">Top stories</h2>\n<ol class="rows" role="list">';
-  // an edition on every day: the note on the homepage and the heading on both day pages
-  has(read('index.html', edDist), '<p class="rank">Ranked from most world-ending to least.</p>');
+  const RANKED = '<h2 class="sec">NEAR MISSES, WORST FIRST</h2>\n<ol class="rows" role="list">';
+  const TOP = '<h2 class="sec">TOP STORIES</h2>\n<ol class="rows" role="list">';
+  const RANKED_TODAY = '<h2 class="sec">TODAY’S NEAR MISSES, WORST FIRST</h2>';
+  const TOP_TODAY = '<h2 class="sec">TODAY’S TOP STORIES</h2>';
+  // an edition on every day: the line on the homepage and on both day pages
+  has(read('index.html', edDist), RANKED_TODAY);
   for (const rel of ['day/2026-11-16/index.html', 'day/2026-11-15/index.html']) has(read(rel, edDist), RANKED);
-  // no edition on any day: nothing says the rows are ranked, and the day pages say "Top stories"
+  // no edition on any day: nothing says the rows are ranked, and the pages say "Top stories"
   const home = read('index.html');
-  assert.ok(!home.includes('class="rank"') && !home.includes(copy.RANK_NOTE) && !home.includes('Ranked from'), 'the plain homepage makes no claim about order');
+  assert.ok(!home.includes('NEAR MISSES') && !home.includes('WORST FIRST'), 'the plain homepage makes no claim about order');
+  has(home, TOP_TODAY);
   for (const rel of ['day/2026-11-16/index.html', 'day/2026-11-15/index.html']) {
     const page = read(rel);
     has(page, TOP);
-    assert.ok(!page.includes(copy.RANK_HEADING) && !page.includes('class="rank"'), `${rel}: no ranking claim`);
+    assert.ok(!page.includes('NEAR MISSES') && !page.includes('WORST FIRST'), `${rel}: no ranking claim`);
   }
   // one day of each: every page says what its own day is
   const todayOnly = withEditions({ '2026-11-16': ED16 }).dist;
-  has(read('index.html', todayOnly), '<p class="rank">Ranked from most world-ending to least.</p>');
+  has(read('index.html', todayOnly), RANKED_TODAY);
   has(read('day/2026-11-16/index.html', todayOnly), RANKED);
   has(read('day/2026-11-15/index.html', todayOnly), TOP);
   const yesterdayOnly = withEditions({ '2026-11-15': ED15 }).dist;
-  assert.ok(!read('index.html', yesterdayOnly).includes('class="rank"'), "today is plain headlines, so today's block does not say it is ranked");
+  has(read('index.html', yesterdayOnly), TOP_TODAY);
+  assert.ok(!read('index.html', yesterdayOnly).includes('NEAR MISSES'), "today is plain headlines, so today's block does not say it is ranked");
   has(read('day/2026-11-16/index.html', yesterdayOnly), TOP);
   has(read('day/2026-11-15/index.html', yesterdayOnly), RANKED);
+  // the words themselves, not only what the constants say
+  assert.deepEqual([copy.SECTION_TODAY, copy.SECTION_TODAY_PLAIN, copy.SECTION_DAY, copy.SECTION_DAY_PLAIN], ['TODAY’S NEAR MISSES, WORST FIRST', 'TODAY’S TOP STORIES', 'NEAR MISSES, WORST FIRST', 'TOP STORIES']);
 });
 
 test('phase 6 fix round: a place is a US place only when it is only a US place, and a headline that says nobody was hurt gets no link', () => {
@@ -2392,46 +2622,45 @@ test('phase 6 fix round: the feed says the date and the Doom Score the way the p
   assert.ok(xml({}).includes('Mon, Nov 16 · Doom Score 0 of 99'));
 });
 
-test('phase 6 fix round: the source on a card is two lines, the name and under it the count, with no dot between them', () => {
+test('phase 6 fix round: the source line of a row is one line, the news site, how many news sites told it, and "Read it", each after a dot', () => {
   const ctx = { byId: new Map(), quietMode: false, quietCaption: 'q', quietLink: '', quietLinkIntl: '' };
   const make = (over) => dayRow({ emoji: 'e', line: 'A line.', ids: ['a'], url: 'https://x.example/a', source: 'TradingView', outlets: 4, ...over }, 1, ctx);
-  assert.ok(make({}).includes('<span class="bar"><span class="src"><span class="sn">TradingView</span><span class="sc">4 news sites</span></span><span class="cta">Read it →</span></span>'));
-  const one = make({ outlets: 1 });
-  assert.ok(one.includes('<span class="src"><span class="sn">TradingView</span></span>') && !one.includes('class="sc"'), 'one news site: the name alone');
-  const bar = (html) => html.match(/<span class="bar">[\s\S]*<\/span><\/span>/)[0];
-  assert.ok(!bar(make({})).includes('·') && !bar(make({})).includes('&middot;'), 'no dot between the name and the count');
-  assert.ok(make({ source: '', outlets: 5 }).includes('<span class="src"><span class="sc">5 news sites</span></span>'), 'no name, a count');
-  const bare = make({ source: '', outlets: 1 });
-  assert.ok(bare.includes('<span class="bar"><span class="src"></span><span class="cta">Read it →</span></span>'), 'no source: the empty span keeps "Read it" on the right');
-  assert.ok(!make({ source: '', outlets: 1, url: '' }).includes('class="bar"'), 'no source and no link: no bar');
-  assert.ok(make({ url: 'javascript:alert(1)' }).includes('<span class="bar"><span class="src"><span class="sn">TradingView</span><span class="sc">4 news sites</span></span></span>'), 'no safe link: the source, and no "Read it"');
-  // a web address reads as its host, on the first line
-  assert.ok(make({ source: 'https://www.essexcountynews.co.uk/' }).includes('<span class="sn">essexcountynews.co.uk</span>'));
+  assert.ok(make({}).includes('<span class="src">TradingView · 4 news sites · Read it</span>'));
+  assert.ok(make({ outlets: 1 }).includes('<span class="src">TradingView · Read it</span>') && !make({ outlets: 1 }).includes('news sites'), 'one news site: the name and "Read it"');
+  assert.ok(make({ source: 'NASA/JPL', outlets: 1 }).includes('<span class="src">NASA/JPL · Read it</span>'));
+  assert.ok(make({ source: 'WSB-TV', outlets: 2 }).includes('<span class="src">WSB-TV · 2 news sites · Read it</span>'));
+  assert.ok(make({ source: '', outlets: 5 }).includes('<span class="src">5 news sites · Read it</span>'), 'no name, a count');
+  assert.ok(make({ source: '', outlets: 1 }).includes('<span class="src">Read it</span>'), 'no source: just "Read it"');
+  assert.ok(!make({ source: '', outlets: 1, url: '' }).includes('class="src"'), 'no source and no link: no line');
+  assert.ok(make({ url: 'javascript:alert(1)' }).includes('<span class="src">TradingView · 4 news sites</span>'), 'no safe link: the source, and no "Read it"');
+  // a web address reads as its host
+  assert.ok(make({ source: 'https://www.essexcountynews.co.uk/' }).includes('<span class="src">essexcountynews.co.uk · 4 news sites · Read it</span>'));
   // the parts, and the one-line form the list of every headline keeps
   assert.deepEqual(copy.sourceParts(4, 'TradingView'), { name: 'TradingView', count: '4 news sites' });
   assert.deepEqual(copy.sourceParts(1, 'TradingView'), { name: 'TradingView', count: '' });
   assert.deepEqual(copy.sourceParts('x', ''), { name: '', count: '' });
   const head = headlineRow({ id: 'h', cat: 'internet', title: 'A headline', url: 'https://x.example/a', source: 'TradingView', outlets: 4 }, ctx);
-  assert.ok(head.includes('<span class="hs">TradingView · 4 news sites · Read it →</span>'), 'the list keeps one line');
+  assert.ok(head.includes('<span class="hs">TradingView · 4 news sites · Read it</span>'), 'the list keeps one line too');
 });
 
-test('phase 6 fix round: a quiet row has its caption inside the card, between the line and the bar, and the donate link after the card', () => {
+test('phase 6 fix round: a quiet row has its caption inside the card, between the line and the source line, and the donate link after the card', () => {
   const lead = { id: 'q1', cat: 'weather', kind: 'news', title: 'Tornado destroys homes in Oklahoma town', url: 'https://example.com/q1', source: 'Example', quiet: true };
   const ctx = { byId: new Map([['q1', lead]]), quietMode: false, quietCaption: 'No jokes on this one.', quietLink: cfg.quiet.quietLink, quietLinkIntl: cfg.quiet.quietLinkIntl };
   const item = { emoji: '🌪️', line: 'A tornado hit Oklahoma.', ids: ['q1'], quiet: true, url: 'https://example.com/q1', source: 'Example', outlets: 3 };
   const html = dayRow(item, 1, ctx);
   const card = html.match(/<a class="card" href="[^"]*" target="_blank" rel="noopener">([\s\S]*?)<\/a>/)[1];
-  assert.equal(card, '<span class="sr">2. </span><span class="txt">A tornado hit Oklahoma.</span><span class="cap">No jokes on this one.</span><span class="bar"><span class="src"><span class="sn">Example</span><span class="sc">3 news sites</span></span><span class="cta">Read it →</span></span>');
+  assert.equal(card, '<span class="sr">2. </span><span class="txt">A tornado hit Oklahoma.</span><span class="cap">No jokes on this one.</span><span class="src">Example · 3 news sites · Read it</span>');
   assert.ok(html.includes('</a>\n<a class="help" href="https://www.redcross.org/donate" target="_blank" rel="noopener">Donate to the Red Cross →</a>\n</div>'), 'the donate link is its own link, after the card');
   assert.equal(html.match(/class="cap"/g).length, 1, 'one caption');
   assert.ok(!html.includes('<p class="cap">'), 'not a paragraph under the card');
+  assert.ok(!html.includes(item.emoji), 'and no emoji is drawn');
   assert.deepEqual(anchorDepth(html), { deepest: 1, end: 0 });
   // a quiet row with nothing to link to still has its caption, in the card, and no donate link
   const plain = dayRow({ ...item, ids: ['gone'] }, 1, ctx);
-  assert.ok(plain.includes('<span class="cap">No jokes on this one.</span><span class="bar">') && !plain.includes('class="help"'));
+  assert.ok(plain.includes('<span class="cap">No jokes on this one.</span><span class="src">') && !plain.includes('class="help"'));
   // a row with no safe link has the caption in the same place
   const noLink = dayRow({ ...item, url: 'javascript:alert(1)' }, 1, ctx);
-  assert.ok(noLink.includes('<div class="card"><span class="sr">2. </span><span class="txt">A tornado hit Oklahoma.</span><span class="cap">No jokes on this one.</span><span class="bar">'));
+  assert.ok(noLink.includes('<div class="card"><span class="sr">2. </span><span class="txt">A tornado hit Oklahoma.</span><span class="cap">No jokes on this one.</span><span class="src">'));
   // a row that is not quiet has no caption at all
   assert.ok(!dayRow({ ...item, quiet: false }, 1, ctx).includes('class="cap"'));
   // the list of every headline keeps its caption as a line under the link, and the donate link after it
@@ -2488,63 +2717,53 @@ test('phase 6 source text: the news site, how many told it, and a web address re
     [undefined, ''],
   ]) assert.equal(copy.sourceName(given), shown, String(given));
   assert.equal(copy.sourceText(3, 'https://www.essexcountynews.co.uk/'), 'essexcountynews.co.uk · 3 news sites');
-  // under a headline in the list: the same words, then what the headline does
-  assert.equal(copy.headlineMeta(1, 'Pub A', true), 'Pub A · Read it →');
-  assert.equal(copy.headlineMeta(2, 'Pub A', true), 'Pub A · 2 news sites · Read it →');
+  // under a row and under a headline in the list: the same words, then what the link does
+  assert.equal(copy.headlineMeta(1, 'Pub A', true), 'Pub A · Read it');
+  assert.equal(copy.headlineMeta(2, 'Pub A', true), 'Pub A · 2 news sites · Read it');
   assert.equal(copy.headlineMeta(1, 'Pub A', false), 'Pub A', 'no link, nothing to read');
-  assert.equal(copy.headlineMeta(1, '', true), 'Read it →');
+  assert.equal(copy.headlineMeta(1, '', true), 'Read it');
   assert.equal(copy.headlineMeta(1, '', false), '');
-  assert.equal(copy.headlineMeta(7, 'https://www.example.com/x', true), 'example.com · 7 news sites · Read it →');
+  assert.equal(copy.headlineMeta(7, 'https://www.example.com/x', true), 'example.com · 7 news sites · Read it');
+  assert.equal(copy.READ_IT, 'Read it');
   // a source that is an address never reaches a page as an address
   const ctx = { byId: new Map(), quietMode: false, quietCaption: 'q', quietLink: '', quietLinkIntl: '' };
   const row = dayRow({ emoji: 'e', line: 'A line.', ids: ['a'], url: 'https://x.example/a', source: 'https://www.essexcountynews.co.uk/', outlets: 1 }, 0, ctx);
-  assert.equal(rowFacts(row).name, 'essexcountynews.co.uk');
-  assert.equal(rowFacts(row).count, null);
+  assert.equal(rowFacts(row).src, 'essexcountynews.co.uk · Read it');
   const head = headlineRow({ id: 'h', cat: 'internet', title: 'A headline', url: 'https://x.example/a', source: 'https://www.essexcountynews.co.uk/', outlets: 2 }, ctx);
-  assert.ok(head.includes('<span class="hs">essexcountynews.co.uk · 2 news sites · Read it →</span>'));
+  assert.ok(head.includes('<span class="hs">essexcountynews.co.uk · 2 news sites · Read it</span>'));
   assert.ok(!head.includes('https://www.essex'), 'the address itself is not shown');
 });
 
 test('phase 6 tap targets: every control is at least 48px tall, a card and a headline link spread over their whole row, and the small print is big enough', () => {
-  const css = read('index.html', edDist).match(/<style>([\s\S]*?)<\/style>/)[1];
-  const rule = (selector) => {
-    const m = css.match(new RegExp(`(?:^|[}\\n])${selector.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\{([^}]*)\\}`));
-    assert.ok(m, `a rule for ${selector}`);
-    return m[1];
-  };
-  const rem = (body, prop) => {
-    const m = body.match(new RegExp(`(?:^|;)${prop}:([\\d.]+)rem`));
+  const sheet = sheetOf(read('index.html', edDist));
+  const px = (body, prop) => {
+    const m = body.match(new RegExp(`(?:^|;)${prop}:([\\d.]+)px`));
     return m ? Number(m[1]) : 0;
   };
-  for (const selector of ['.go', '.sh', '.btn', '.help', '.plus', '.follow', '.end a', '.hla', '.more summary', '.dnav a', '.top a']) {
-    assert.ok(rem(rule(selector), 'min-height') >= 3, `${selector} is at least 48px tall`);
+  for (const selector of ['.btn', '.help', '.plus,.follow', '.end a', '.hla', '.al', '.more summary', '.dnav a', '.top a', '.fresh']) {
+    assert.ok(px(ruleFor(sheet, selector), 'min-height') >= 48, `${selector} is at least 48px tall`);
   }
+  assert.ok(sheet.includes('.vbox{') && ruleFor(sheet, '.vbox').includes('width:100%'), 'ALMOST. is a button as wide as the column, taller than any finger');
   // the row is the frame and the link's own box is stretched over it, so a tap anywhere in the row opens the story
-  assert.match(rule('.row'), /position:relative/);
-  assert.match(rule('.card::after'), /content:"";position:absolute;inset:0/);
-  assert.match(rule('.hd'), /position:relative/);
-  assert.match(rule('.hla::after'), /content:"";position:absolute;inset:0/);
+  assert.match(ruleFor(sheet, '.row'), /position:relative/);
+  assert.match(ruleFor(sheet, '.card::after'), /content:"";position:absolute;inset:0/);
+  assert.match(ruleFor(sheet, '.hd'), /position:relative/);
+  assert.match(ruleFor(sheet, '.hla::after'), /content:"";position:absolute;inset:0/);
   // the donate link sits above the stretched link, so it can be tapped on its own
-  assert.match(rule('.help'), /position:relative;z-index:1/);
-  // the source is the name, on up to two lines so a long name is never cut short, and the count under it
-  assert.match(rule('.src'), /min-width:0/);
-  assert.match(rule('.sn'), /-webkit-line-clamp:2/);
-  assert.match(rule('.sn'), /overflow:hidden/);
-  assert.doesNotMatch(rule('.sn'), /white-space:nowrap/);
-  assert.match(rule('.sn'), /color:var\(--ink\)/);
-  assert.match(rule('.sn'), /font-weight:700/);
-  assert.match(rule('.sc'), /display:block/);
-  assert.equal(rem(rule('.sc'), 'font-size'), 0.8);
-  assert.match(rule('.sc'), /font-weight:500/);
-  assert.match(rule('.sc'), /color:var\(--mute\)/);
-  // the caption is a line of the card, so it is a block of its own
-  assert.match(rule('.cap'), /display:block/);
-  assert.match(rule('.cta'), /flex:none/);
-  // the small print: the tag is .75rem, the footer .9rem
-  assert.match(rule('.tag'), /font:800 \.75rem\//);
-  assert.match(rule('footer'), /font-size:\.9rem/);
+  assert.match(ruleFor(sheet, '.help'), /position:relative;z-index:1/);
+  // the source line is a mute underlined line of the card, and the caption is a block of its own
+  assert.match(ruleFor(sheet, '.src'), /display:block/);
+  assert.match(ruleFor(sheet, '.src'), /overflow-wrap:anywhere/, 'a long name wraps instead of running off the card');
+  assert.match(ruleFor(sheet, '.cap'), /display:block/);
+  // the focus ring of a stretched link is drawn on the row
+  assert.match(ruleFor(sheet, '.card:focus-visible::after'), /outline:2px solid var\(--ink\)/);
+  // nothing is set smaller than 12px, which is the kicker; the date, the scale and the footer are 14px
+  const sizes = [...sheet.matchAll(/(?:font:(?:400|500) |font-size:)(\d+)px/g)].map((m) => Number(m[1]));
+  assert.ok(sizes.length > 20 && Math.min(...sizes) === 12, `smallest type ${Math.min(...sizes)}px`);
+  assert.equal(sizes.filter((n) => n < 14).length, 1, 'only the kicker is below 14px');
+  assert.match(ruleFor(sheet, 'footer'), /font:400 14px\/1\.75 var\(--text\)/);
   // the details button is a real button for the eye and the finger
-  assert.match(rule('.more summary'), /cursor:pointer/);
+  assert.match(ruleFor(sheet, '.more summary'), /cursor:pointer/);
 });
 
 test('phase 6 words: no page says the old names for things, and the about page explains the rank, the time and the doom score', () => {

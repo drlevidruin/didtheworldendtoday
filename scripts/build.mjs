@@ -1,7 +1,7 @@
 // npm run build
 //
 // Renders the site from data/ into dist/. Nothing is downloaded and nothing
-// is fetched: the data files, the day editions, the committed font and the
+// is fetched: the data files, the day editions, the committed fonts and the
 // committed page script are all it needs.
 //
 //   dist/index.html                 the homepage: a feed of days, today first
@@ -12,7 +12,8 @@
 //                                   plus today's headline and lines
 //   dist/og/YYYY-MM-DD.png, latest.png   1200x630 share images
 //   dist/favicon.svg  dist/apple-touch-icon.png
-//   dist/assets/app.js  dist/assets/anton.woff2
+//   dist/assets/app.js  dist/assets/leaguegothic.woff2  dist/assets/newsreader-400.woff2
+//   dist/assets/newsreader-500.woff2
 //
 // Every internal link is relative (a ROOT prefix per page type), so the same
 // build works at the root of a domain and inside a subfolder. Absolute URLs
@@ -36,13 +37,16 @@ import { safeUrl } from './lib/text.mjs';
 import { NOT_FOUND_LINE, QUIET_LINE, subline } from './templates/copy.mjs';
 import { aboutPage, almanacPage } from './templates/pages.mjs';
 import { feedXml } from './templates/feed.mjs';
-import { faviconSvg, fontFileIn, ogSvg, renderPng } from './templates/graphics.mjs';
+import { faviconSvg, fontFilesIn, ogSvg, renderPng } from './templates/graphics.mjs';
 import { pageHtml } from './templates/home.mjs';
 import { notFoundPage } from './templates/layout.mjs';
 import { manifestJson, robotsTxt, sitemapXml } from './templates/seo.mjs';
 
 export const DEFAULT_SITE_URL = 'https://didtheworldendtoday.com';
 const ASSETS = path.join(REPO_ROOT, 'assets');
+
+// The web fonts the pages ask for (see the stylesheet): Latin subsets, one file each.
+export const WEB_FONTS = ['leaguegothic.woff2', 'newsreader-400.woff2', 'newsreader-500.woff2'];
 
 // What api/today.json shows the world: the page's own numbers and stories, and
 // none of the machinery. It is a list of what is public, so a field added to the
@@ -266,17 +270,18 @@ export function build(rootOrOpts, maybeOpts) {
   write('site.webmanifest', manifestJson());
   write('favicon.svg', faviconSvg());
   write('assets/app.js', fs.readFileSync(path.join(assets, 'app.js')));
-  write('assets/anton.woff2', fs.readFileSync(path.join(assets, 'fonts', 'anton.woff2')));
+  for (const font of WEB_FONTS) write(`assets/${font}`, fs.readFileSync(path.join(assets, 'fonts', font)));
 
   // ---- pictures --------------------------------------------------------------------------------
-  // The card carries the day's headline, the same words the page puts under ALMOST.
-  const fontFile = fontFileIn(assets);
-  const og = (view) => renderPng(ogSvg({ date: view.date, score: view.score, host: siteHost, headline: view.headline, fontFile, live: view.date === today }), { fontFile, width: 1200 });
+  // The card carries the first sentence of the day's headline, the words the page puts under ALMOST.
+  // In quiet mode that is the quiet line and the card has no red.
+  const fontFiles = fontFilesIn(assets);
+  const og = (view) => renderPng(ogSvg({ date: view.date, score: view.score, host: siteHost, headline: view.headline, fontFiles, live: view.date === today, quiet: quiet.quiet }), { fontFiles, width: 1200 });
   write('og/latest.png', og(todayView));
   // The homepage points at today's own card, so it has one even before today's file exists.
   if (!dates.includes(today)) write(`og/${today}.png`, og(todayView));
   for (const view of views) write(`og/${view.date}.png`, og(view));
-  write('apple-touch-icon.png', renderPng(faviconSvg({ rounded: false }), { fontFile, width: 180 }));
+  write('apple-touch-icon.png', renderPng(faviconSvg({ rounded: false }), { fontFiles, width: 180 }));
 
   return { dist: p.dist, hasData, days: dates, files: out };
 }

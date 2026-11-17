@@ -4,8 +4,9 @@
 //
 // One story, one link. A row is a card whose link is stretched over the whole row by
 // the stylesheet, so the whole row opens the story. The donate link of a quiet row sits
-// next to the card, never inside it, so a link never holds another link.
-import { BEST_TAG, HELP_INTL, HELP_US, HEADLINES_SHOWN, READ_IT, TOP_TAG, headlineMeta, moreHeadlines, rowDate, sourceParts } from './copy.mjs';
+// next to the card, never inside it, so a link never holds another link. A row is a plain
+// line on the paper: a number, the line, and the source with "Read it". No emoji is drawn.
+import { BEST_TAG, HELP_INTL, HELP_US, HEADLINES_SHOWN, TOP_TAG, headlineMeta, moreHeadlines, rowDate } from './copy.mjs';
 import { esc, num, url } from './esc.mjs';
 import { quietCard } from '../lib/quietcards.mjs';
 import { quietLinkFor } from '../lib/editions.mjs';
@@ -30,27 +31,27 @@ function quietNote(which, ctx) {
 
 // ---- the rows of a day -----------------------------------------------------------
 // ctx: { byId: Map of the day's stories, quietMode, quietCaption, quietLink, quietLinkIntl }
-// item: { emoji, line, ids, quiet, url, source, outlets }
+// item: { emoji, line, ids, quiet, url, source, outlets }  (the emoji stays in the data and the share text)
 // The rank is the place in the list: the list is already in order, closest call first.
 
 export function row(item, index, ctx) {
   const quiet = Boolean(item.quiet);
   const rank = index + 1;
   const href = url(item.url);
-  const { name, count } = sourceParts(num(item.outlets, 1), item.source);
   const tag = index === 0 ? `<p class="tag">${esc(quiet || ctx.quietMode ? TOP_TAG : BEST_TAG)}</p>\n` : '';
-  // The source is two lines: the name, then how many news sites told it (nothing when only one did).
-  const src = `<span class="src">${name ? `<span class="sn">${esc(name)}</span>` : ''}${count ? `<span class="sc">${esc(count)}</span>` : ''}</span>`;
-  const bar = name || count || href ? `<span class="bar">${src}${href ? `<span class="cta">${esc(READ_IT)}</span>` : ''}</span>` : '';
-  // The caption is part of the card, between the line and the bar. The donate link is not: it is
+  // "NASA/JPL \u00b7 Read it", or "WSB-TV \u00b7 2 news sites \u00b7 Read it" when more than one news site told it.
+  // Without a link there is nothing to read, so the line is the source alone.
+  const meta = headlineMeta(num(item.outlets, 1), item.source, Boolean(href));
+  const src = meta ? `<span class="src">${esc(meta)}</span>` : '';
+  // The caption is part of the card, between the line and the source. The donate link is not: it is
   // its own link after the card, so a link never holds another link.
   const cap = quiet ? `<span class="cap">${esc(ctx.quietCaption)}</span>` : '';
-  const inner = `<span class="sr">${rank}. </span><span class="txt">${esc(item.line)}</span>${cap}${bar}`;
+  const inner = `<span class="sr">${rank}. </span><span class="txt">${esc(item.line)}</span>${cap}${src}`;
   // A story whose link is not safe still reads; it just has nothing to open.
   const card = href ? `<a class="card" href="${href}" target="_blank" rel="${REL}">${inner}</a>` : `<div class="card">${inner}</div>`;
   const help = quiet ? quietHelp(quietLinkFor(item, ctx.byId), ctx) : '';
   return `<li class="row${index === 0 ? ' best' : ''}${quiet ? ' quiet' : ''}">
-<div class="rk" aria-hidden="true"><span class="rn">${rank}</span><span class="em">${esc(item.emoji)}</span></div>
+<span class="rn" aria-hidden="true">${rank}</span>
 <div class="rb">
 ${tag}${card}${help ? `\n${help}` : ''}
 </div>

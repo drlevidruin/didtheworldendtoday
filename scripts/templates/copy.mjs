@@ -14,15 +14,15 @@ export const CREDIT_HANDLE = '@thelpdrive';
 export const CREDIT_URL = 'https://x.com/thelpdrive';
 
 // ---- the ladder, by score -----------------------------------------------------
-// The headline of a day that has no written edition.
+// The headline of a day that has no written edition. Every line ends in "Still here."
 
 export const LADDER = [
-  [0, 'Suspiciously quiet.'],
-  [20, 'Routine background apocalypse.'],
-  [40, 'The usual amount of almost.'],
-  [60, 'Louder than usual. Still here.'],
-  [80, 'Not for lack of trying.'],
-  [95, 'Honestly, impressive. Still no.'],
+  [0, 'A quiet day in the news. Suspiciously quiet. Still here.'],
+  [20, 'A few small things went wrong today. Still here.'],
+  [40, 'The usual number of things went wrong today. Still here.'],
+  [60, 'More went wrong today than usual. Still here.'],
+  [80, 'A lot went wrong today. Still here.'],
+  [95, 'Nearly everything went wrong today. Still here.'],
 ];
 
 export function subline(score) {
@@ -177,8 +177,6 @@ export function changeText(change) {
 
 // ---- the buttons and labels of the day feed -----------------------------------
 
-export const GO_TEXT = 'See what almost got us \u2193';
-export const GO_TEXT_QUIET = "See today's stories \u2193"; // quiet mode: no joke on the button
 export const SHARE_TODAY = 'Share today';
 export const SHARE_DAY = 'Share this day';
 export const BEST_TAG = 'CLOSEST CALL';
@@ -190,16 +188,20 @@ export const OLDER_DAYS = EVERY_DAY;
 export const ALMANAC_LINK = EVERY_DAY;
 export const ALMANAC_LEAD = "Every day we've checked, newest first.";
 export const TODAY_LINK = '\u2190 Today';
-export const RANK_NOTE = 'Ranked from most world-ending to least.'; // under TODAY on the homepage
-export const RANK_HEADING = 'Ranked from most world-ending to least'; // over the rows of a day page
-export const RANK_HEADING_QUIET = 'Top stories';
+// The line over the rows of a day. Only an edition is ranked: plain headlines, and every day in
+// quiet mode, are "top stories". The homepage's today block says "today's", a day page does not.
+export const SECTION_TODAY = 'TODAY\u2019S NEAR MISSES, WORST FIRST';
+export const SECTION_TODAY_PLAIN = 'TODAY\u2019S TOP STORIES';
+export const SECTION_DAY = 'NEAR MISSES, WORST FIRST';
+export const SECTION_DAY_PLAIN = 'TOP STORIES';
+export const sectionLine = ({ today, ranked }) => (today ? (ranked ? SECTION_TODAY : SECTION_TODAY_PLAIN) : ranked ? SECTION_DAY : SECTION_DAY_PLAIN);
 export const ALL_HEADLINES = 'Every headline we read that day';
 export const NOTHING_YET = 'Nothing new yet today.';
 export const NOTHING_FILED = 'Nothing on file for this day.';
 export const FIRST_DAY_PENDING = 'The first day is still being written.';
 export const FOLLOW_TEXT = `Follow ${CREDIT_HANDLE} for tomorrow's ${VERDICT}`;
 export const FOLLOW_QUIET = `Follow ${CREDIT_HANDLE}`;
-export const READ_IT = 'Read it \u2192';
+export const READ_IT = 'Read it';
 export const HELP_US = 'Donate to the Red Cross';
 export const HELP_INTL = 'Support the Red Cross and Red Crescent';
 
@@ -221,20 +223,16 @@ export function allHeadlinesLive(ms) {
 }
 
 export const scaleText = (cap) => `0 is a quiet day. ${cap} is the end.`;
-export const mastText = (host) => `${host} \u00b7 ${CREDIT_HANDLE}`;
 export const moreHeadlines = (n) => `Show ${n} more ${n === 1 ? 'headline' : 'headlines'}`;
 
-// The size class of a day headline: the longer the line, the smaller the type, so
-// it never takes more than two lines on a phone. The classes are in the stylesheet.
-export const HEADLINE_BUCKETS = { from: 40, to: 80, step: 2 };
-export function headlineClass(text) {
-  const { from, to, step } = HEADLINE_BUCKETS;
-  const n = String(text ?? '').length;
-  return `n${Math.min(to, Math.max(from, Math.ceil(n / step) * step))}`;
+// The line under the question: "Tue, Nov 17 \u00b7 Updated 9:10 AM ET". A past day shows only its date.
+export function whenText(date, live, ms) {
+  const updated = live ? updatedText(ms) : '';
+  return [rowDate(date), updated].filter(Boolean).join(' \u00b7 ');
 }
 
 // "TODAY \u00b7 TUESDAY, NOV 17", "YESTERDAY \u00b7 MONDAY, NOV 16", "SUNDAY \u00b7 NOV 15".
-// Returns the pieces so the page can color the first word.
+// Returns the pieces; the page puts them on one line.
 export function dayLabel(date, today) {
   const yesterday = new Date(`${today}T12:00:00Z`);
   yesterday.setUTCDate(yesterday.getUTCDate() - 1);

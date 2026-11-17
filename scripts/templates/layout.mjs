@@ -1,12 +1,17 @@
 // The page shell: the comment, the head (security policy, titles, share
 // cards), the inlined style, and the one external script.
-import { CSS_404, css } from './css.mjs';
+import { css, css404 } from './css.mjs';
 import { COMMENT, CREDIT_HANDLE, CREDIT_URL, DESCRIPTION, FOOTER_LINES, FOOTER_LINES_QUIET, SITE_NAME, TAGLINE } from './copy.mjs';
 import { esc } from './esc.mjs';
+import { PAPER } from './palette.mjs';
 
 // Section 8: nothing loads from anywhere but this site, no inline script.
 export const CSP =
   "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'";
+
+// The two font files the first screen needs most, loaded before the stylesheet asks for them:
+// League Gothic for the question and ALMOST., Newsreader Medium for the headline under it.
+export const PRELOADED_FONTS = ['leaguegothic.woff2', 'newsreader-500.woff2'];
 
 const IMAGE_ALT = "ALMOST. Did the world end today? The day's headline and the Doom Score.";
 
@@ -27,15 +32,15 @@ export function page(opts) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${esc(canonical)}">
-<meta name="theme-color" content="#0B0B0F">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="${PAPER}">
+<meta name="color-scheme" content="light">
 <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${esc(root)}apple-touch-icon.png">
 <link rel="manifest" href="${esc(root)}site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="${esc(SITE_NAME)}" href="${esc(root)}feed.xml">
-<link rel="preload" href="${esc(root)}assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+${PRELOADED_FONTS.map((f) => `<link rel="preload" href="${esc(root)}assets/${f}" as="font" type="font/woff2" crossorigin>`).join('\n')}
 ${social({ title, description, canonical, image })}
-<style>${css(root)}</style>
+<style>${css(root, { quiet: data.quiet === '1' })}</style>
 ${script ? `<script src="${esc(root)}assets/app.js" defer></script>\n` : ''}</head>
 <body>
 ${body}
@@ -75,8 +80,8 @@ ${tag}${lines}
 </footer>`;
 }
 
-// The 404 page is served at any depth: own style, system fonts, no relative
-// links, home by the absolute site address.
+// The 404 page is served at any depth: own style, the fonts and home by the absolute
+// site address, no relative links.
 export function notFoundPage({ siteUrl, line, linkText }) {
   const home = `${siteUrl}/`;
   const title = line;
@@ -90,9 +95,9 @@ export function notFoundPage({ siteUrl, line, linkText }) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(DESCRIPTION)}">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0B0B0F">
+<meta name="theme-color" content="${PAPER}">
 ${social({ title, description: DESCRIPTION, canonical: home, image: `${siteUrl}/og/latest.png` })}
-<style>${CSS_404}</style>
+<style>${css404(siteUrl)}</style>
 </head>
 <body>
 <main>

@@ -64,11 +64,14 @@ const item = (id, over = {}) => ({
   ...over,
 });
 
+// Two plain sentences, then "Still here.": what every edition in these tests says unless a test says otherwise.
+const HEADLINE = 'Banks went dark for an hour. Planes were late in three cities. Still here.';
+
 const edition = (date, ids, over = {}) => ({
   date,
   by: 'editor',
   writtenAt: `${date}T15:00:00.000Z`,
-  headline: 'Banks down. Planes late. Still here.',
+  headline: HEADLINE,
   items: ids.map((id) => item(id)),
   ...over,
 });
@@ -87,7 +90,7 @@ test('validation: a good edition passes, the first row is the closest call, and 
   assert.deepEqual(r.dropped, []);
   assert.equal(r.edition.date, TODAY);
   assert.equal(r.edition.by, 'editor');
-  assert.equal(r.edition.headline, 'Banks down. Planes late. Still here.');
+  assert.equal(r.edition.headline, HEADLINE);
   assert.deepEqual(r.edition.items.map((i) => i.ids), [['a'], ['b'], ['c'], ['d']]);
   assert.deepEqual(r.edition.items.map((i) => Boolean(i.best)), [true, false, false, false], 'only the first row is the closest call');
   assert.deepEqual(Object.keys(r.edition.items[0]), ['emoji', 'line', 'ids', 'best', 'quiet', 'cat', 'title', 'url', 'source', 'outlets']);
@@ -121,30 +124,66 @@ test('validation: anything that is not an edition fails with a reason and never 
   assert.equal(r.dropped.length, 5);
 });
 
-test('validation: the headline must end in "Still here." and stay short and plain', () => {
+test('validation: the headline is two plain sentences and then "Still here.", up to 170 characters', () => {
   const run = (headline) => validateEdition(edition(TODAY, ['a', 'b', 'c'], { headline }), ctx());
-  assert.equal(run('Banks down. Planes late. Still here.').ok, true);
-  assert.equal(run('Still here.').ok, true);
-  assert.equal(run('   Banks down.   Still here.  ').edition.headline, 'Banks down. Still here.', 'spaces are tidied');
+  assert.equal(EDITION.headlineMax, 170);
+  assert.equal(run(HEADLINE).ok, true);
+  // a headline of three sentences (two, then "Still here.") passes, whatever the topic
+  assert.equal(run('An asteroid the size of a bus missed Earth at 2:59 AM ET. Grounded flights sent one Vegas wedding to the Atlanta airport. Still here.').ok, true);
+  assert.equal(run('U.S. banks went dark for an hour. Planes were late in three cities. Still here.').ok, true, 'U.S. does not end the first sentence');
+  assert.equal(run('   Banks went dark for an hour.   Planes were late in three cities.   Still here.  ').edition.headline, HEADLINE, 'spaces are tidied');
+  // exactly as long as the limit passes, one character more does not
+  const sized = (n) => {
+    const start = 'Banks went dark for an hour. Planes were late in';
+    const end = '. Still here.';
+    const room = n - start.length - end.length; // characters for the words in between
+    return `${start}${' many'.repeat(Math.floor(room / 5))}${'s'.repeat(room % 5)}${end}`;
+  };
+  assert.equal(sized(EDITION.headlineMax).length, EDITION.headlineMax);
+  assert.equal(run(sized(EDITION.headlineMax)).ok, true, 'at the limit');
+  assert.equal(run(sized(EDITION.headlineMax + 1)).ok, false, 'one over');
   for (const bad of [
     '',
-    'Banks down. Planes late.',
-    'Still here. Banks down.',
-    'Banks down. Still here',
-    'x'.repeat(EDITION.headlineMax) + ' Still here.',
-    `Banks down ${EM} still here. Still here.`,
-    `Banks down ${EN} planes late. Still here.`,
-    'Banks down; planes late. Still here.',
-    'Banks down! Still here.',
-    'Banks undefined. Still here.',
-    'Trump says banks down. Still here.',
+    'Banks went dark for an hour. Planes were late in three cities.',
+    'Still here. Banks went dark for an hour. Planes were late in three cities.',
+    'Banks went dark for an hour. Planes were late in three cities. Still here',
+    'Still here.',
+    `Banks went dark for an hour. ${'Planes were late in three cities. '.repeat(6)}Still here.`,
+    `Banks went dark ${EM} for an hour. Planes were late in three cities. Still here.`,
+    `Banks went dark for an hour. Planes were late ${EN} in three cities. Still here.`,
+    'Banks went dark; planes were late in three cities. Still here.',
+    'Banks went dark for an hour. Planes were late in three cities! Still here.',
+    'Banks went dark for an hour. Planes were undefined in three cities. Still here.',
+    'Trump says banks went dark for an hour. Planes were late in three cities. Still here.',
   ]) {
     const r = run(bad);
     assert.equal(r.ok, false, JSON.stringify(bad));
   }
   for (const odd of [undefined, null, 7, [], {}]) assert.equal(run(odd).ok, false, String(odd));
-  assert.match(run('Banks down. Planes late.').reason, /Still here/);
-  assert.match(run('x'.repeat(100) + ' Still here.').reason, /length/);
+  assert.match(run('Banks went dark for an hour. Planes were late in three cities.').reason, /Still here/);
+  assert.match(run(`Banks went dark for an hour. ${'a'.repeat(200)}. Still here.`).reason, /length/);
+});
+
+test('validation: the text before "Still here." is at least 8 words, and the first sentence at least 4 and not the whole headline', () => {
+  const run = (headline) => validateEdition(edition(TODAY, ['a', 'b', 'c'], { headline }), ctx());
+  assert.equal(EDITION.headlineMinWords, 8);
+  assert.equal(EDITION.firstSentenceMinWords, 4);
+  // 8 words before "Still here." passes, 7 does not
+  assert.equal(run('Banks went dark again. Planes were late today. Still here.').ok, true, '4 and 4 words');
+  const seven = run('Banks went dark again. Planes were late. Still here.');
+  assert.equal(seven.ok, false);
+  assert.match(seven.reason, /headline too short/);
+  // a first sentence of 4 words passes, 3 does not, even when the whole headline is long enough
+  assert.equal(run('Banks went dark again. Planes were late in three cities. Still here.').ok, true);
+  const short = run('Banks went dark. Planes were late in three cities across the country. Still here.');
+  assert.equal(short.ok, false);
+  assert.match(short.reason, /first sentence too short/);
+  // one sentence and then "Still here." is not enough, however long the sentence is
+  const one = run('Banks went dark for an hour and planes were late in three cities. Still here.');
+  assert.equal(one.ok, false);
+  assert.match(one.reason, /one sentence/);
+  // no sentence end at all before "Still here." is the same thing
+  assert.equal(run('Banks went dark for an hour and planes were late in three cities and Still here.').ok, false);
 });
 
 test('validation: a line with a dash, a semicolon, an exclamation mark or a stray token is dropped, and its neighbours stay', () => {
@@ -422,7 +461,7 @@ test('days: a day with no edition shows its plain headline from the ladder, and 
   const editions = new Map([['2026-11-16', edition('2026-11-16', ['a', 'b', 'c'])]]);
   const out = resolve(days, editions);
   assert.equal(out.get('2026-11-15').headline, subline(10));
-  assert.equal(out.get('2026-11-16').headline, 'Banks down. Planes late. Still here.');
+  assert.equal(out.get('2026-11-16').headline, HEADLINE);
   assert.equal(out.get('2026-11-17').headline, subline(83));
   // quiet mode: no day uses its edition, and every plain day says the quiet line
   const quiet = resolve(days, editions, { quietMode: true, fallbackHeadline: () => QUIET_LINE });
@@ -558,14 +597,14 @@ test('launch editions: both pass the one check exactly as written, and the 17th 
   assert.deepEqual(sixteenth.dropped, [], 'nothing was dropped');
   assert.equal(sixteenth.edition.items.length, 6);
   assert.equal(sixteenth.edition.by, 'hand');
-  assert.equal(sixteenth.edition.headline, 'Microsoft found its bug. Banks down. Goats loose. Still here.');
+  assert.equal(sixteenth.edition.headline, 'Microsoft says a bug hiding since July knocked out Outlook around the world. Three goats got loose in East Greenwich. Still here.');
   const used = new Set(sixteenth.edition.items.flatMap((i) => i.ids));
   const seventeenth = validateEdition(launch('2026-11-17'), ctx({ date: '2026-11-17', used }));
   assert.equal(seventeenth.ok, true, seventeenth.reason);
   assert.deepEqual(seventeenth.dropped, [], 'nothing was dropped, so no id of the 17th was told on the 16th');
   assert.equal(seventeenth.edition.items.length, 6);
   assert.equal(seventeenth.edition.by, 'hand');
-  assert.equal(seventeenth.edition.headline, 'Asteroid missed. Banks back. Wedding moved to the airport. Still here.');
+  assert.equal(seventeenth.edition.headline, 'An asteroid the size of a bus missed Earth at 2:59 AM ET. Grounded flights sent one Vegas wedding to the Atlanta airport. Still here.');
   for (const e of [sixteenth.edition, seventeenth.edition]) {
     assert.deepEqual(e.items.map((i) => Boolean(i.best)), [true, false, false, false, false, false], 'the closest call is first');
     for (const it of e.items) {

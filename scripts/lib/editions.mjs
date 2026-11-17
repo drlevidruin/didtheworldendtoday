@@ -2,8 +2,9 @@
 //
 // data/editions/YYYY-MM-DD.json   { date, by, writtenAt, headline, items[] }
 //
-// by is "hand" or "editor". The headline is one short line that ends in "Still
-// here.". Each item is one near miss, closest call first:
+// by is "hand" or "editor". The headline is two plain sentences and then "Still
+// here.", up to 170 characters. The share card shows the first sentence alone.
+// Each item is one near miss, closest call first:
 //   { emoji, line, ids[], best?, quiet, cat, title, url, source, outlets }
 // ids[0] is the lead story. cat, title, url, source and outlets are copied from
 // the lead when the edition is written, so an edition never depends on a story
@@ -24,7 +25,7 @@ import { readJsonLenient } from './json.mjs';
 import { receiptsOrder } from './order.mjs';
 import { looksNotEnglish } from './quality.mjs';
 import { quietCard } from './quietcards.mjs';
-import { clean, safeUrl } from './text.mjs';
+import { clean, firstSentence, safeUrl, wordCount } from './text.mjs';
 import { isDateStr } from './time.mjs';
 
 export const STILL_HERE = EDITION.headlineEnd;
@@ -200,6 +201,12 @@ export function validateEdition(raw, { date, used = new Set(), byId = new Map(),
   const headline = typeof raw.headline === 'string' ? clean(raw.headline) : '';
   if (!headline || headline.length > EDITION.headlineMax) return fail('headline length');
   if (!headline.endsWith(STILL_HERE)) return fail('headline does not end with Still here.');
+  // Two sentences before "Still here.": the first one is what the share card shows alone.
+  const lead = headline.slice(0, headline.length - STILL_HERE.length).trim();
+  if (wordCount(lead) < EDITION.headlineMinWords) return fail('headline too short');
+  const first = firstSentence(headline);
+  if (wordCount(first) < EDITION.firstSentenceMinWords) return fail('headline first sentence too short');
+  if (first.length >= lead.length) return fail('headline is one sentence');
   const badHead = badText(headline);
   if (badHead) return fail(`headline has ${badHead}`);
   if (excludedBy(excluder, headline, false)) return fail('headline excluded');

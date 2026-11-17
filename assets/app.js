@@ -319,7 +319,7 @@
     bar = doc.createElement('button');
     bar.type = 'button';
     bar.className = 'fresh';
-    bar.innerHTML = '<span class="dot" aria-hidden="true"></span><span>Updated. Tap to refresh.</span>';
+    bar.textContent = 'Updated. Tap to refresh.';
     bar.addEventListener('click', function () {
       swapMain().catch(function () {
         window.location.reload();

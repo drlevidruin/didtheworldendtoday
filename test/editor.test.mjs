@@ -99,7 +99,7 @@ const answer = (body, extra = {}) => ({
 
 const GOOD = {
   date: DATE,
-  headline: 'Planes late. Banks down. Servers back. Still here.',
+  headline: 'United planes sat late for an hour and a half. Chase banking went down for part of Monday. Still here.',
   items: [
     { emoji: '✈️', line: 'United systems went down for an hour and departures were delayed.', ids: ['s01'] },
     { emoji: '\u{1F3E6}', line: 'Chase online banking was down for hours on Monday.', ids: ['s02'] },
@@ -115,7 +115,7 @@ const OLD = {
   date: DATE,
   by: 'editor',
   writtenAt: '2026-11-17T09:00:00.000Z',
-  headline: 'Old headline here. Still here.',
+  headline: 'The old headline says one thing about the day. It also says a second thing. Still here.',
   items: ['s01', 's02', 's03'].map((id) => ({
     emoji: '\u{1F5A5}️',
     line: `The old line for ${id}.`,
@@ -130,7 +130,7 @@ const OLD = {
   })),
 };
 
-const HAND = { ...OLD, by: 'hand', headline: 'Hand written headline here. Still here.' };
+const HAND = { ...OLD, by: 'hand', headline: 'A hand written headline says one thing about the day. It says a second thing too. Still here.' };
 
 const run = (s, client, over = {}) => {
   const lines = [];
@@ -437,13 +437,23 @@ test('editor: the prompt asks for a ranking from most world-ending to least, and
     /3\. Rank the events from most world-ending to least and list them in that order, so item 1 is the closest call\. Picture each one at a bigger scale, then weigh how many people it would reach, how much of the world, how fragile the system looked, and how close it came\. Outlet counts don't decide the rank\. A serious story is ranked by the same test, never put on top just for being serious, and keeps its plain line\./,
   );
   assert.match(p, /\n4\. line: what happened, in 25 words or fewer\./);
-  assert.match(p, /\n5\. headline: the whole day in 12 words or fewer, fragments are fine, built only from your items, ending with "Still here\." Start it with item 1\.\n/);
+  assert.ok(
+    p.includes(
+      '\n5. headline: two full sentences, then "Still here." Sentence one says what item 1 was and how it missed us, with one real detail from its line (a size, a time like 2:59 AM ET, a number) and no period inside it (write US, not U.S.), because the share card shows sentence one alone. Sentence two tells one more item in words a sixth grader would follow, the one most people felt or the day\'s lightest. Use 18 to 25 words in all and only facts already in your items.\n',
+    ),
+    'rule 5 asks for two plain sentences and then Still here.',
+  );
+  assert.ok(!p.includes('the whole day in 12 words or fewer'), 'the old rule 5 is gone');
   assert.ok(!/\bbest:/.test(p) && !/the id of the closest call/.test(p), 'no best step');
   assert.ok(!/the closest call first: bigger scale, more outlets/.test(p), 'outlet counts no longer decide');
   assert.match(p, /- Clock times are Eastern, written like 2:59 AM ET\.\n/);
   assert.match(p, /- An Nvidia-led sell-off pushed the Nasdaq into a correction, which is Wall Street for a big drop\.\n/);
   assert.ok(!/Line went down\. It usually comes back\./.test(p), 'the old Nasdaq example is gone');
-  assert.match(p, /A headline in the right voice: "Microsoft found its bug\. Banks down\. Goats loose\. Still here\."\n/);
+  assert.ok(
+    p.includes('\nA headline in the right voice: "An asteroid the size of a bus missed Earth at 2:59 AM ET. Grounded flights sent one Vegas wedding to the Atlanta airport. Still here."\n'),
+    'the example is two sentences and Still here.',
+  );
+  assert.ok(!p.includes('Microsoft found its bug'), 'the old example is gone');
   assert.ok(!/[\u2013\u2014]/.test(p), 'no em or en dash in what the editor is told');
 });
 
@@ -515,7 +525,17 @@ test('editor: fewer than 3 usable items keeps the old edition exactly as it was'
 });
 
 test('editor: a headline that breaks the rules keeps the old edition', async () => {
-  for (const headline of ['Planes late. Banks down.', `Planes late ${EM} banks down. Still here.`, 'Planes late! Still here.', '']) {
+  const longOne = 'United planes sat late for an hour and a half on Monday and for most of Tuesday. Still here.';
+  const tooLong = `United planes sat late for an hour. ${'Banks went down for a while. '.repeat(8)}Still here.`;
+  for (const headline of [
+    'Planes late. Banks down.',
+    `United planes sat late for an hour and a half. Chase banking went down ${EM} for part of Monday. Still here.`,
+    'United planes sat late for an hour and a half. Chase banking went down for part of Monday! Still here.',
+    '',
+    'Planes late. Banks down. Still here.',
+    longOne,
+    tooLong,
+  ]) {
     const s = setup({ editions: { [DATE]: OLD } });
     const before = s.read(`data/editions/${DATE}.json`);
     const r = await run(s, fakeClient(answer(withItems(GOOD.items, { headline }))));

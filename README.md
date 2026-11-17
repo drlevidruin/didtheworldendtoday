@@ -1,6 +1,6 @@
 # Did the world end today?
 
-A site that answers "Did the world end today?" with ALMOST. and then shows the day's near misses, one day at a time. Every day gets a short headline and 4 to 6 lines, a Doom Score from 0 to 99, and its own page. The homepage is a feed of the last week. Older days live in the Almanac of Almost. Made by [@thelpdrive](https://x.com/thelpdrive).
+A site that answers "Did the world end today?" with ALMOST. and then shows the day's near misses, one day at a time. Every day gets a headline of two plain sentences and then "Still here.", 4 to 6 lines, a Doom Score from 0 to 99, and its own page. It looks like a newsprint front page. The homepage is a feed of the last week. Older days live in the Almanac of Almost. Made by [@thelpdrive](https://x.com/thelpdrive).
 
 ## How it works
 
@@ -36,11 +36,11 @@ Today's score and stories are the last 24 hours, and each run saves that view as
 
 ### The daily edition
 
-Each day has an edition in `data/editions/YYYY-MM-DD.json`: a short headline that ends in "Still here." and 4 to 6 lines, one per near miss, ranked from most world-ending to least, so line 1 is the closest call. The order of the lines is the rank; there is no separate best story. A story shows up once. If an earlier day's edition already told it, it never appears in a later edition or in a later day's plain headlines.
+Each day has an edition in `data/editions/YYYY-MM-DD.json`: a headline of two plain sentences and then "Still here." (up to 170 characters) and 4 to 6 lines, one per near miss, ranked from most world-ending to least, so line 1 is the closest call. The order of the lines is the rank; there is no separate best story. A story shows up once. If an earlier day's edition already told it, it never appears in a later edition or in a later day's plain headlines.
 
 The editor (`npm run edit`, `scripts/editor.mjs`) writes today's edition by sending the day's headlines to the Claude API. It calls the API at most 12 times a day, no more than once every 2 hours, and only when the stories have changed since the last call. It does nothing when quiet mode is on, and it never replaces an edition written by hand. It never fails a run: if the key is missing, the call fails, or the answer breaks a rule, it logs one line and the edition already on file stays.
 
-One check decides whether an edition can be used, for the editor and for the build. It needs a headline that ends in "Still here.", at least 3 usable lines, no dashes, semicolons or exclamation marks in our own text, nothing the taste filter blocks, and ids that are real stories not used on an earlier day. A day with no usable edition shows its plain headlines instead: up to 5, in the usual order, no more than 2 from one category, and no jokes. The first two editions (Nov 16 and Nov 17, 2026) were written by hand.
+One check decides whether an edition can be used, for the editor and for the build. It needs a headline of two sentences and then "Still here." (at least 8 words before "Still here.", a first sentence of at least 4 words, up to 170 characters), at least 3 usable lines, no dashes, semicolons or exclamation marks in our own text, nothing the taste filter blocks, and ids that are real stories not used on an earlier day. A day with no usable edition shows its plain headlines instead: up to 5, in the usual order, no more than 2 from one category, and no jokes. The first two editions (Nov 16 and Nov 17, 2026) were written by hand.
 
 ## Run it on your computer
 
@@ -57,7 +57,13 @@ npm test           # offline, no network
 
 `npm run serve` also serves the same files under `http://127.0.0.1:8787/didtheworldendtoday/`. Every link on the site is relative, so both addresses work. `PORT` and `HOST` change where it listens. `SITE_URL` changes the address used in share images, the feed and the sitemap (the default is `https://didtheworldendtoday.com`).
 
-The fonts are committed in `assets/fonts/` (Anton, SIL Open Font License). The build never downloads anything.
+The fonts are committed in `assets/fonts/`: League Gothic and Newsreader, both under the SIL Open Font License (the license texts sit next to them). The pages use three small woff2 files, and the share image is drawn by resvg from two TTF files, League Gothic Regular and Newsreader Medium. The build never downloads anything.
+
+## The look
+
+A newsprint front page: paper (`#F4EFE4`), ink (`#171512`), a muted ink and a pale rule, and one newspaper red (`#C8102E`) in three places only. The red is the Doom Score number, the meter fill, and the number and kicker of the day's closest call. Quiet mode has no red at all. League Gothic sets the big type and Newsreader sets everything else. The five colors live in `scripts/templates/palette.mjs`.
+
+The share image shows the first sentence of the day's headline, so the first sentence has to make sense on its own. A card is 1200 by 630: the question, the Doom Score, ALMOST., a red rule, that sentence, and the address.
 
 ## Quiet mode
 
@@ -109,7 +115,7 @@ At the registrar, point the domain at GitHub Pages with these records:
 - `scripts/build.mjs` and `scripts/templates/`: the site builder (`npm run build`)
 - `scripts/serve.mjs`: the local server (`npm run serve`)
 - `scripts/config.mjs`: every query, keyword and number in one place, including the news sites we never publish (`EXCLUDE_SOURCES`) and one-off headlines to hide (`HIDE_TITLES`)
-- `assets/`: the page script and the fonts
+- `assets/`: the page script and the fonts (League Gothic and Newsreader, with their licenses)
 - `data/`: what the pipeline and the editor save, committed by the bot
 - `test/`: the offline tests
 - `quiet.json`: the manual quiet switch
