@@ -17,6 +17,19 @@ export const LIMITS = {
   rollingStories: 100, // stories in latest.json
 };
 
+// The first edition of the Almanac. No day before this date is ever written
+// or kept, so launch day has no "yesterday" and no fake change arrow.
+export const FIRST_EDITION = '2026-11-16';
+
+// Variety in the receipts: no category takes more than `firstMax` of the first
+// `first` stories, or more than `secondMax` of the first `second`. The overflow
+// keeps its rank order after them (under "show more").
+export const VARIETY = { first: 12, firstMax: 3, second: 30, secondMax: 6 };
+
+// Publishers whose headlines are mostly stock-chatter, shopping or machine
+// translations. Matched on the publisher name, ignoring case and punctuation.
+export const BLOCKED_PUBLISHERS = ['note', 'BigGo Finance', 'Moomoo', 'Pluang', 'Traders Union', 'TradingKey', 'Fakti.bg', 'Chiang Rai Times'];
+
 // ---------------------------------------------------------------------------
 // Doom Score: a plain rule, published on /about. No tuning constant.
 // ---------------------------------------------------------------------------
@@ -499,6 +512,15 @@ export const EXCLUDE_FAMILIES = [
     ],
   },
   {
+    // Shopping and clickbait that borrow our keywords ("Black Friday hack").
+    name: 'junk',
+    terms: [
+      'must know', 'black friday', 'cyber monday', 'promo code', 'coupon', 'coupons', 'life hack', 'life hacks',
+      'hack you', 'hacks for', 'hacks to', 'travel hack', 'travel hacks', 'money hack', 'money hacks', 'best deals',
+      '% off',
+    ],
+  },
+  {
     // A headline that is a question is rarely an incident report. "Is X down?"
     // style headlines are the exception.
     name: 'question',
@@ -627,6 +649,9 @@ export function config() {
   return {
     window: WINDOW,
     limits: LIMITS,
+    firstEdition: FIRST_EDITION,
+    variety: VARIETY,
+    blockedPublishers: BLOCKED_PUBLISHERS,
     doom: DOOM,
     categories: CATEGORIES,
     exclude: EXCLUDE_FAMILIES,

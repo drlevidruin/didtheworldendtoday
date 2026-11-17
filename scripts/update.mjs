@@ -42,7 +42,8 @@ import { mergeStories, selectForDay } from './lib/cluster.mjs';
 import { computeDoom } from './lib/doom.mjs';
 import { quietReason } from './lib/quietcards.mjs';
 import { createGatekeeper } from './lib/pipeline.mjs';
-import { buildIndex, readDay, recordDay, saveDay, saveIndex } from './lib/store.mjs';
+import { receiptsOrder } from './lib/order.mjs';
+import { buildIndex, pruneBefore, readDay, recordDay, saveDay, saveIndex } from './lib/store.mjs';
 import { emptyLatch, evaluateTopStories, normalizeLatch, readQuietFile, resolveQuiet } from './lib/quietmode.mjs';
 import { withDevCache } from './lib/devcache.mjs';
 import { normalizeState as normalizeXState } from './sources/x.mjs';
@@ -119,7 +120,9 @@ export async function runUpdate(opts = {}) {
 
   // ---- what we already have ----------------------------------------------
   const today = etDate(nowMs);
-  const poolDates = [today, addDays(today, -1), addDays(today, -2)];
+  // Nothing before the first edition is written or kept.
+  const poolDates = [today, addDays(today, -1), addDays(today, -2)].filter((d) => d >= cfg.firstEdition);
+  pruneBefore(p, cfg.firstEdition);
   const prevDays = {};
   const stored = [];
   for (const d of poolDates) {
@@ -213,7 +216,7 @@ export async function runUpdate(opts = {}) {
   const rolling = selectForDay(rollingPool, { limit: cfg.limits.rollingStories, ...selCfg });
   const rollingDoom = computeDoom(rolling, doomCfg);
 
-  const index = buildIndex(p);
+  const index = buildIndex(p, cfg.firstEdition);
   saveIndex(p, index);
   const yesterdayEntry = index.find((e) => e.date === addDays(today, -1)) || null;
   const record = recordDay(index);
@@ -291,7 +294,8 @@ export async function runUpdate(opts = {}) {
     quiet: quietOut,
     x: { enabled: Boolean(byId.x?.enabled), skipped: byId.x?.skipped ?? null },
     sources: sourcesOut,
-    stories: rolling,
+    // Listed so no one category fills the top of the page (see lib/order.mjs).
+    stories: receiptsOrder(rolling, cfg.variety),
   };
   writeJsonIfChanged(p.latest, latest);
 

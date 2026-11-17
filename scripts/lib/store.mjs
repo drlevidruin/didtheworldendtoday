@@ -2,6 +2,9 @@
 //
 // data/days/YYYY-MM-DD.json  { date, score, fired, bumps, updatedAt, stories[] }
 // data/days.json             [{ date, score, fired, top, cats }], newest first
+//
+// The site has a first edition (config FIRST_EDITION). A day before it was
+// never published, so it is never written and never kept.
 import fs from 'node:fs';
 import path from 'node:path';
 import { readJson, readJsonLenient, writeJsonIfChanged } from './json.mjs';
@@ -71,9 +74,22 @@ export function indexEntry(day) {
   };
 }
 
-export function buildIndex(p) {
+// Removes any day file dated before the first edition. Returns the dates.
+export function pruneBefore(p, floor) {
+  const removed = [];
+  for (const date of listDayDates(p)) {
+    if (floor && date < floor) {
+      fs.rmSync(dayFile(p, date), { force: true });
+      removed.push(date);
+    }
+  }
+  return removed;
+}
+
+export function buildIndex(p, floor = null) {
   const out = [];
   for (const date of listDayDates(p)) {
+    if (floor && date < floor) continue;
     const day = readDayLenient(p, date);
     if (day && day.date === date && Array.isArray(day.stories)) out.push(indexEntry(day));
   }

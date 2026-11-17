@@ -202,6 +202,7 @@ test('the same story from two sources is one story with two outlets', async () =
 
 test('the score, yesterday, change and the record day across three days', async () => {
   const root = tmpRoot();
+  const early = { config: { ...cfg, firstEdition: '2026-11-01' } }; // days before the real first edition
   // One story per category per day, run by three outlets. Titles differ from day to day on purpose:
   // the same story seen again on a later day belongs to the day it was first seen.
   const story3 = (title, at, cat) =>
@@ -218,18 +219,18 @@ test('the score, yesterday, change and the record day across three days', async 
     ...story3('Power outage leaves 50,000 customers in the dark', at, 'grid'),
     ...story3('Hackers breach customer database at retailer', at, 'hacks'),
   ];
-  const r14 = await go(root, '2026-11-14T20:00:00Z', [feed(day14('2026-11-14T15:00:00Z'))]);
+  const r14 = await go(root, '2026-11-14T20:00:00Z', [feed(day14('2026-11-14T15:00:00Z'))], early);
   assert.equal(r14.latest.score, 24);
   assert.equal(r14.latest.yesterday, null);
   assert.equal(r14.latest.change, null);
   assert.deepEqual(r14.latest.record, { date: '2026-11-14', score: 24 });
 
-  const r15 = await go(root, '2026-11-15T20:00:00Z', [feed(day15('2026-11-15T15:00:00Z'))]);
+  const r15 = await go(root, '2026-11-15T20:00:00Z', [feed(day15('2026-11-15T15:00:00Z'))], early);
   assert.equal(r15.latest.score, 12);
   assert.deepEqual(r15.latest.yesterday, { date: '2026-11-14', score: 24, fired: ['flights', 'internet', 'markets', 'grid'] });
   assert.equal(r15.latest.change, 12 - 24);
 
-  const r16 = await go(root, '2026-11-16T20:00:00Z', [feed(day16('2026-11-16T15:00:00Z'))]);
+  const r16 = await go(root, '2026-11-16T20:00:00Z', [feed(day16('2026-11-16T15:00:00Z'))], early);
   assert.equal(r16.latest.score, 18);
   assert.deepEqual(r16.latest.fired, ['hacks', 'internet', 'grid']);
   assert.equal(r16.latest.yesterday.date, '2026-11-15');
@@ -241,6 +242,36 @@ test('the score, yesterday, change and the record day across three days', async 
   assert.deepEqual(index.map((e) => [e.date, e.score]), [['2026-11-16', 18], ['2026-11-15', 12], ['2026-11-14', 24]]);
   assert.ok(index[0].top && index[0].top.title && index[0].top.url);
   assert.equal(readJson(dayPath(root, '2026-11-14')).stories.length, 4, 'the 14th keeps exactly what was seen on the 14th');
+});
+
+test('nothing before the first edition is written or kept, and launch day has no yesterday', async () => {
+  const root = tmpRoot();
+  // An earlier run left a file for the day before launch, with its own index line.
+  fs.mkdirSync(path.join(root, 'data', 'days'), { recursive: true });
+  fs.writeFileSync(
+    dayPath(root, '2026-11-15'),
+    JSON.stringify({ date: '2026-11-15', score: 68, fired: ['grid'], bumps: [], stories: [], updatedAt: '2026-11-15T12:00:00.000Z' }),
+  );
+  fs.writeFileSync(path.join(root, 'data', 'days.json'), JSON.stringify([{ date: '2026-11-15', score: 68, fired: ['grid'], top: null, cats: {} }]));
+
+  // The launch day itself, with a story published late the evening before.
+  const late = newsItem({ cat: 'grid', title: 'Blackout hits city after substation failure', source: 'Pub A', url: 'https://a.example/late', publishedAt: Date.parse('2026-11-16T03:30:00Z') });
+  const { latest } = await go(root, '2026-11-16T15:00:00Z', [feed([...cat3('internet', '2026-11-16T14:00:00Z'), late])]);
+  assert.equal(fs.existsSync(dayPath(root, '2026-11-15')), false, 'the day before launch is deleted');
+  assert.equal(fs.existsSync(dayPath(root, '2026-11-14')), false);
+  assert.deepEqual(readJson(path.join(root, 'data', 'days.json')).map((e) => e.date), ['2026-11-16']);
+  assert.equal(latest.yesterday, null);
+  assert.equal(latest.change, null);
+  assert.deepEqual(latest.record, { date: '2026-11-16', score: latest.score });
+});
+
+test('a story published before the first edition day is not filed under a day we never published', async () => {
+  const root = tmpRoot();
+  const evening = cat3('grid', '2026-11-16T04:30:00Z'); // 11:30 pm on the 15th in New York
+  const { latest, report } = await go(root, '2026-11-16T15:00:00Z', [feed([...evening, ...cat3('internet', '2026-11-16T14:00:00Z')])]);
+  assert.equal(fs.existsSync(dayPath(root, '2026-11-15')), false);
+  assert.ok(latest.stories.every((s) => s.cat === 'internet'));
+  assert.equal(report.outOfWindow, 3);
 });
 
 test('instruments fire their categories and add their fixed bumps, and a big quake gets a quiet card', async () => {
