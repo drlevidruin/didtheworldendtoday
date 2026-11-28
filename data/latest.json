@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-28T22:35:24.968Z",
+  "buildTime": "2026-11-28T22:50:24.514Z",
   "etDate": "2026-11-28",
-  "etStamp": "2026-11-28 17:35 ET",
+  "etStamp": "2026-11-28 17:50 ET",
   "score": 67,
   "fired": [
     "flights",
@@ -47,18 +47,18 @@
     "date": "2026-11-16",
     "score": 80
   },
-  "headlinesRead": 1078,
-  "lastSuccessAt": "2026-11-28T22:35:24.968Z",
+  "headlinesRead": 1001,
+  "lastSuccessAt": "2026-11-28T22:50:24.514Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 38,
+    "hacks": 39,
     "earth": 16,
     "internet": 4,
-    "grid": 16,
+    "grid": 15,
+    "germs": 4,
     "sun": 4,
     "flights": 8,
     "weather": 4,
-    "germs": 4,
     "markets": 4,
     "animals": 2
   },
@@ -185,57 +185,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 809,
+      "count": 766,
       "error": null,
-      "lastOkAt": "2026-11-28T22:35:24.968Z"
+      "lastOkAt": "2026-11-28T22:50:24.514Z"
     },
     "bing": {
       "ok": true,
-      "count": 236,
-      "error": null,
-      "lastOkAt": "2026-11-28T22:35:24.968Z"
+      "count": 202,
+      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-11-28T22:50:24.514Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-11-28T19:19:52.939Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-11-28T22:35:24.968Z"
+      "lastOkAt": "2026-11-28T22:50:24.514Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-28T22:35:24.968Z"
+      "lastOkAt": "2026-11-28T22:50:24.514Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-28T22:35:24.968Z"
+      "lastOkAt": "2026-11-28T22:50:24.514Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-28T22:35:24.968Z"
+      "lastOkAt": "2026-11-28T22:50:24.514Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-28T22:35:24.968Z"
+      "lastOkAt": "2026-11-28T22:50:24.514Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-28T22:35:24.968Z"
+      "lastOkAt": "2026-11-28T22:50:24.514Z"
     },
     "x": {
       "ok": true,
@@ -248,13 +248,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-28T22:35:24.968Z"
+      "lastOkAt": "2026-11-28T22:50:24.514Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-28T22:35:24.968Z"
+      "lastOkAt": "2026-11-28T22:50:24.514Z"
     }
   },
   "stories": [
@@ -314,6 +314,29 @@
       "quietReason": "quake M6.5 or more"
     },
     {
+      "id": "cb4259de16b0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
+      "url": "https://apnews.com/article/united-fidelity-bank-a01d066d778855d919761cc77e1b0b00",
+      "source": "Associated Press News",
+      "publishedAt": "2026-11-28T01:30:00.000Z",
+      "latestAt": "2026-11-28T20:12:00.000Z",
+      "firstSeenAt": "2026-11-28T17:34:33.155Z",
+      "outlets": 8,
+      "outletNames": [
+        "Associated Press News",
+        "Richmond Register",
+        "Newsday",
+        "Southeast Missourian",
+        "The Independent",
+        "WRDW",
+        "Bangor Daily News",
+        "WABI"
+      ],
+      "score": 4.1
+    },
+    {
       "id": "c768c3e8f920",
       "cat": "hacks",
       "kind": "news",
@@ -341,28 +364,6 @@
       ],
       "xUrl": "https://x.com/Reuters/status/2126780704448979076",
       "score": 3.98
-    },
-    {
-      "id": "cb4259de16b0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
-      "url": "https://apnews.com/article/united-fidelity-bank-a01d066d778855d919761cc77e1b0b00",
-      "source": "Associated Press News",
-      "publishedAt": "2026-11-28T01:30:00.000Z",
-      "latestAt": "2026-11-28T20:12:00.000Z",
-      "firstSeenAt": "2026-11-28T17:34:33.155Z",
-      "outlets": 7,
-      "outletNames": [
-        "Associated Press News",
-        "Richmond Register",
-        "Newsday",
-        "Southeast Missourian",
-        "The Independent",
-        "WRDW",
-        "Bangor Daily News"
-      ],
-      "score": 3.9
     },
     {
       "id": "sig:status:cloudflare:2026-11-28",
@@ -487,6 +488,23 @@
       "score": 2.41
     },
     {
+      "id": "ff5b0d91f7b8",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Toothpaste Mouthwash Products Recalled Nationwide Due To Hormone Contamination",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdFhCaUhJQUY4bS12ZThYUmJEMDRvejNIeC12ZS1MaVZOOU96OXZpRlJQc1FJaGV2VlNkT2tpV0FyZ0pDdXd6WUdab0NVLTdBTFhTUkpBWVZPUHNLaUdTQTUwX0V5ZDE2djd3X05LdUk0UUx1S0V5UEJmWVZMLVZFa0F3QzVlcDdHWHRWWWtoUHV5M1ZpT1VKeVJVZWpTeWR6UXJRcHBfNGdxLU1GbUxKUXJMYTF5dXJER0pnYlZCd3BHYkVMVWZmaVNMcUFtb0xaNEdXeEFDWQ?oc=5",
+      "source": "News12 | Brooklyn",
+      "publishedAt": "2026-11-28T11:32:44.000Z",
+      "latestAt": "2026-11-28T21:05:51.000Z",
+      "firstSeenAt": "2026-11-28T22:50:24.514Z",
+      "outlets": 2,
+      "outletNames": [
+        "News12 | Brooklyn",
+        "News12 | New Jersey"
+      ],
+      "score": 2.27
+    },
+    {
       "id": "75c00368c23d",
       "cat": "sun",
       "kind": "news",
@@ -520,23 +538,6 @@
         "https://streamlinefeed.co.ke/"
       ],
       "score": 1.99
-    },
-    {
-      "id": "9b4619b62eed",
-      "cat": "flights",
-      "kind": "news",
-      "title": "The impact of GPS jamming on flights – and when it can be dangerous",
-      "url": "https://inews.co.uk/news/world/impact-gps-jamming-flights-when-dangerous-4935466",
-      "source": "inews.co.uk",
-      "publishedAt": "2026-11-28T01:22:00.000Z",
-      "latestAt": "2026-11-28T09:22:28.000Z",
-      "firstSeenAt": "2026-11-28T09:33:18.208Z",
-      "outlets": 2,
-      "outletNames": [
-        "The i Paper",
-        "inews.co.uk"
-      ],
-      "score": 1.73
     },
     {
       "id": "cdbafa021d88",
@@ -734,6 +735,23 @@
       "score": 1.98
     },
     {
+      "id": "9b4619b62eed",
+      "cat": "flights",
+      "kind": "news",
+      "title": "The impact of GPS jamming on flights – and when it can be dangerous",
+      "url": "https://inews.co.uk/news/world/impact-gps-jamming-flights-when-dangerous-4935466",
+      "source": "inews.co.uk",
+      "publishedAt": "2026-11-28T01:22:00.000Z",
+      "latestAt": "2026-11-28T09:22:28.000Z",
+      "firstSeenAt": "2026-11-28T09:33:18.208Z",
+      "outlets": 2,
+      "outletNames": [
+        "The i Paper",
+        "inews.co.uk"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "f61dc0909598",
       "cat": "flights",
       "kind": "news",
@@ -814,20 +832,20 @@
       "score": 1.21
     },
     {
-      "id": "82218d53aaad",
+      "id": "b8d3baa90b3a",
       "cat": "flights",
       "kind": "news",
-      "title": "Timeline of the FAA nationwide ground stop: How it developed",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGtmU3BzdllUMng4SXBOQzk1TWdnOFRTLUZQNkJManhIb1RQNXFNRWh3b3JNZnlhcVhydlNUa1VCWDc2Z01Lem5vOVZ3eFhKRUt0ZmdjLV9rbTFjRUNjLVJOSTBycmlGbVRZMjRodUhWWVpfaEt1Ny1jUWQybW5kd0U4MVZEYUdZa3dhT0d0NlfSAZYBQVVfeXFMTzhqZl81M2hodnN2dl8xYjFWay01bXNZRnF1aWdTejdKZUxGZ2lWa3pNWldIdlAwMC1YVjhZSUFHaTNHdnozUmZ0YkI0OHZJOFNmRVYtU1BneldYTHZTclZ4d0NZR1ZSdlhMbnJrY3VFd0pGUXNBdEw2T05relZIbFRDbkJ3UGYyNDhwTS1naEt3WDBTR1h3?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-11-28T08:26:59.000Z",
-      "latestAt": "2026-11-28T08:26:59.000Z",
-      "firstSeenAt": "2026-11-28T21:20:10.493Z",
+      "title": "Rant and Rave: Readers praise workers during nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcDhlb244V05xRDlDVl9ZTFpFVW1GX1BiWjJpVktvZ05jemEtbG1jWnN5LU1RRjR1SXF4SjY2OEoyblg3cmI3OV9XbkdvNDdsVTlEYzlURkZIWUtiVmJzR3h1UW9zMlFBRF9DcW5TRWNSUnY2STdFTG56MXFoMGQ3dTJrdjNLUS1ISW1iVlRQZ2ZWRjJTbkl4b0lwTlpwenNaNWhTLV9ZclgzV0ZhUmdkVg?oc=5",
+      "source": "The Seattle Times",
+      "publishedAt": "2026-11-28T14:00:03.000Z",
+      "latestAt": "2026-11-28T14:00:03.000Z",
+      "firstSeenAt": "2026-11-28T22:50:24.514Z",
       "outlets": 1,
       "outletNames": [
-        "ABC News - Breaking News, Latest News and Videos"
+        "The Seattle Times"
       ],
-      "score": 1.1
+      "score": 1.19
     },
     {
       "id": "c5b71ec7251e",
@@ -858,22 +876,6 @@
       "outlets": 1,
       "outletNames": [
         "@downdetector on X"
-      ],
-      "score": 1
-    },
-    {
-      "id": "71c0cf5603e4",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird flu confirmed in Coimbatore after 14 Egrets die",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2c2NmV2ZjJNWE8td0swa18yUkM2QWVRem84ZEtLbG84d1ktSEFxT1U2clhIT290bXhvV29TOWpTVjd4ZjRVQzJFYnpsWE9ldUZuWWJLY1dRNWc3WTdYLTJvTVZFQ2pkT2E4M0o0V1lLYmFDWlJOWVE5WFo3eFBtX3JXTWlBekhuNnkzOTFUTQ?oc=5",
-      "source": "Afternoon",
-      "publishedAt": "2026-11-28T11:56:54.000Z",
-      "latestAt": "2026-11-28T11:56:54.000Z",
-      "firstSeenAt": "2026-11-28T12:03:41.518Z",
-      "outlets": 1,
-      "outletNames": [
-        "Afternoon"
       ],
       "score": 1
     },
@@ -968,6 +970,42 @@
       "score": 2.29
     },
     {
+      "id": "55f1d4d65a5e",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack on SAT administrator College Board exposed user data, organization says",
+      "url": "https://www.msn.com/en-ca/news/news/cyberattack-on-sat-administrator-college-board-exposed-user-data-organization-says/ar-AA2irxqs",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-11-28T14:32:59.000Z",
+      "latestAt": "2026-11-28T22:32:59.000Z",
+      "firstSeenAt": "2026-11-28T22:50:24.514Z",
+      "outlets": 3,
+      "outletNames": [
+        "Reuters on MSN",
+        "The Straits Times",
+        "Internazionale"
+      ],
+      "score": 2.23
+    },
+    {
+      "id": "bcd0baf0e759",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "US Air Force's Cloud One Platform Breached in Major Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUVVRhUGFzcy1UaHh2UkVYUGJHVnhtazItVmRZRzhaSXlJdWo4TWtHRWg2Tks4czJKNjFjWnhwUkNHR3ZyazRXTUtBNTVJOENtdDk3NXo3b0NPVk5LRUcxOEZReGI4QmZFc09IenRTY0RiY2JndXN3dDBIQVc?oc=5",
+      "source": "Indianweb2.com",
+      "publishedAt": "2026-11-27T23:35:59.000Z",
+      "latestAt": "2026-11-28T06:50:54.000Z",
+      "firstSeenAt": "2026-11-28T22:35:24.968Z",
+      "outlets": 3,
+      "outletNames": [
+        "Indianweb2.com",
+        "Operativ Məlumat Mərkəzi",
+        "FOX One"
+      ],
+      "score": 2.23
+    },
+    {
       "id": "a7cb43050461",
       "cat": "hacks",
       "kind": "news",
@@ -984,23 +1022,6 @@
         "LinkedIn"
       ],
       "score": 2.15
-    },
-    {
-      "id": "bcd0baf0e759",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "US Air Force's Cloud One Platform Breached in Major Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUVVRhUGFzcy1UaHh2UkVYUGJHVnhtazItVmRZRzhaSXlJdWo4TWtHRWg2Tks4czJKNjFjWnhwUkNHR3ZyazRXTUtBNTVJOENtdDk3NXo3b0NPVk5LRUcxOEZReGI4QmZFc09IenRTY0RiY2JndXN3dDBIQVc?oc=5",
-      "source": "Indianweb2.com",
-      "publishedAt": "2026-11-28T06:37:00.000Z",
-      "latestAt": "2026-11-28T06:50:54.000Z",
-      "firstSeenAt": "2026-11-28T22:35:24.968Z",
-      "outlets": 2,
-      "outletNames": [
-        "Indianweb2.com",
-        "Operativ Məlumat Mərkəzi"
-      ],
-      "score": 2.05
     },
     {
       "id": "2e0e259ee671",
@@ -1173,6 +1194,23 @@
       "score": 1.7
     },
     {
+      "id": "1387abab8168",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FZU92dkhOTzZHdGhNT01SSkNNSWJsei11UnBDQkltRExZMkZFZHZiT0dOc2R2MXByQnFRRlBNNFBvTDk2WWRreldNMTFhUFJ5Y1dqSTNGUnZDNDRRQjdJQUtKZlI3b0VYTzY2dkRJa3p4ZnNiOFdOUDNn?oc=5",
+      "source": "Beinsure",
+      "publishedAt": "2026-11-28T12:39:35.000Z",
+      "latestAt": "2026-11-28T17:07:42.000Z",
+      "firstSeenAt": "2026-11-28T22:50:24.514Z",
+      "outlets": 2,
+      "outletNames": [
+        "Beinsure",
+        "GBHackers News"
+      ],
+      "score": 1.66
+    },
+    {
       "id": "ae7d151f1af7",
       "cat": "hacks",
       "kind": "news",
@@ -1240,6 +1278,22 @@
       "score": 1.4
     },
     {
+      "id": "4a89ce93752e",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Inside the ‘Black Sky’ plans for a nationwide blackout",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+      "source": "Herald.Wales",
+      "publishedAt": "2026-11-28T21:33:40.000Z",
+      "latestAt": "2026-11-28T21:33:40.000Z",
+      "firstSeenAt": "2026-11-28T22:50:24.514Z",
+      "outlets": 1,
+      "outletNames": [
+        "Herald.Wales"
+      ],
+      "score": 1.37
+    },
+    {
       "id": "4c1c1356ee75",
       "cat": "earth",
       "kind": "news",
@@ -1247,7 +1301,7 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa0RJUEhsV0cyQzkzaUNra1hleE1aTjVxT29pMklZOWI4b0JkaW9Zd3RFRDRhOWRMN3lMTXlhdDRBc2xZYkowamJfemdlRS1MU1FOSHBZUHotajFFTzF2TFVuQWxaMUQ4ajduS3R0UjB4RVIxMG8zNnRob0lVSjlVTDZoQlhJc1hVWHRzc3ZTNGNpY1F0WEs3Z1E1NEMyX256WFZTUksydw?oc=5",
       "source": "MyNewsLA.com",
       "publishedAt": "2026-11-28T19:42:40.000Z",
-      "latestAt": "2026-11-28T19:42:40.000Z",
+      "latestAt": "2026-11-28T21:42:18.000Z",
       "firstSeenAt": "2026-11-28T22:05:20.601Z",
       "outlets": 1,
       "outletNames": [
@@ -1372,23 +1426,6 @@
       "score": 1.2
     },
     {
-      "id": "c88bc78c66ae",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Hundreds of thousands still without power after Thanksgiving storms snarl US travel",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMXhoZW5YMFd1cTZfSDRRam9ueG1aNGpYNXNjcVJDS005WUdLMzUweUQ5eWNlVjRzeGZDSE1CelZES0VneEdncUF2TmZoeWZzMTFNeGpuSGowcnJ1VGExdExnaGxGQmdJWEZZWWdWc3ByeUJQb3V5UTRvWHROWWpSREx2S1k5VldFRWJNOGdxWXcyWmEyWkdhYlhEQXVoVmNyY3VVNWZnMndEVlluWUNVMlpB?oc=5",
-      "source": "www.thetraveler.org",
-      "publishedAt": "2026-11-27T22:38:32.000Z",
-      "latestAt": "2026-11-28T02:38:00.000Z",
-      "firstSeenAt": "2026-11-28T22:35:24.968Z",
-      "outlets": 2,
-      "outletNames": [
-        "www.thetraveler.org",
-        "NBC News"
-      ],
-      "score": 1.2
-    },
-    {
       "id": "4c624040e96b",
       "cat": "hacks",
       "kind": "news",
@@ -1403,6 +1440,38 @@
         "Independent Journal Review"
       ],
       "score": 1.15
+    },
+    {
+      "id": "82218d53aaad",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Timeline of the FAA nationwide ground stop: How it developed",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGtmU3BzdllUMng4SXBOQzk1TWdnOFRTLUZQNkJManhIb1RQNXFNRWh3b3JNZnlhcVhydlNUa1VCWDc2Z01Lem5vOVZ3eFhKRUt0ZmdjLV9rbTFjRUNjLVJOSTBycmlGbVRZMjRodUhWWVpfaEt1Ny1jUWQybW5kd0U4MVZEYUdZa3dhT0d0NlfSAZYBQVVfeXFMTzhqZl81M2hodnN2dl8xYjFWay01bXNZRnF1aWdTejdKZUxGZ2lWa3pNWldIdlAwMC1YVjhZSUFHaTNHdnozUmZ0YkI0OHZJOFNmRVYtU1BneldYTHZTclZ4d0NZR1ZSdlhMbnJrY3VFd0pGUXNBdEw2T05relZIbFRDbkJ3UGYyNDhwTS1naEt3WDBTR1h3?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-11-28T08:26:59.000Z",
+      "latestAt": "2026-11-28T08:26:59.000Z",
+      "firstSeenAt": "2026-11-28T21:20:10.493Z",
+      "outlets": 1,
+      "outletNames": [
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      "score": 1.1
+    },
+    {
+      "id": "44620eb59ef2",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Autonomous AI Agents Exploit Zero-Day Flaw",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLW8wcFNRR0VKclFsNlEweVRZM3pJaFRRb29NY1Jzc0diamhnb3M2bjN5V0RFR3NsVkJiYUlLd1NBczFxNHNZYmotbEExYnAtSWdfOEIyVGwzTGg0RUF3WVcwVldiYVFINTJGZ05TX2s3Sm5xUnNfTEozclhBRkhST2F1UFNKbFE?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-11-28T22:43:09.000Z",
+      "latestAt": "2026-11-28T22:43:09.000Z",
+      "firstSeenAt": "2026-11-28T22:50:24.514Z",
+      "outlets": 1,
+      "outletNames": [
+        "Wisevoter"
+      ],
+      "score": 1
     },
     {
       "id": "c0a3b5771c57",
@@ -1709,66 +1778,18 @@
       "score": 1
     },
     {
-      "id": "b2cf5510fd51",
-      "cat": "grid",
+      "id": "71c0cf5603e4",
+      "cat": "germs",
       "kind": "news",
-      "title": "Rosslyn, VA Power Outage Hits 2,600+ Customers Friday Night",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGROc0NFQlZjYjJuZEVnTzFxUkFoN2MzWEdGaS14R2hFMnpZNWZOYlR3V1hKaEhYM2hsZ0RDN1FtTjdtektMZjMwcnQ1OGN0ZHk5Z0pKRzdJMzJSbG9FcVRKc2dFMlVUU2RvSkVjcDNnTV9HWlc3Wk10NzRqWFNGZ0xyMGUzVHNrcHlFOXIzQnBSNjg2eV9seThvWEt0R0t3OVBUcDNqWQ?oc=5",
-      "source": "Hoodline",
-      "publishedAt": "2026-11-28T13:42:37.000Z",
-      "latestAt": "2026-11-28T13:42:37.000Z",
-      "firstSeenAt": "2026-11-28T13:49:00.759Z",
+      "title": "Bird flu confirmed in Coimbatore after 14 Egrets die",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2c2NmV2ZjJNWE8td0swa18yUkM2QWVRem84ZEtLbG84d1ktSEFxT1U2clhIT290bXhvV29TOWpTVjd4ZjRVQzJFYnpsWE9ldUZuWWJLY1dRNWc3WTdYLTJvTVZFQ2pkT2E4M0o0V1lLYmFDWlJOWVE5WFo3eFBtX3JXTWlBekhuNnkzOTFUTQ?oc=5",
+      "source": "Afternoon",
+      "publishedAt": "2026-11-28T11:56:54.000Z",
+      "latestAt": "2026-11-28T11:56:54.000Z",
+      "firstSeenAt": "2026-11-28T12:03:41.518Z",
       "outlets": 1,
       "outletNames": [
-        "Hoodline"
-      ],
-      "score": 1
-    },
-    {
-      "id": "7dc07ce7abcf",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Unknown drone grounds flights at Germany’s Cologne/Bonn Airport",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT0xIT1BuSWV0cndXZF8yWm5uMjNWNTRtVjJoenlzMl9CVTd5WTRHZWs3N1o3Q2JpeWl3T09kb3BqdFFaVmRvMURiOXlSQndRZzBocGpJdHY4S1J0RkxxQUhVREVoaUVXaUZteHkyTTZiSEFJVDFfYTlQM1FYRmoxaUNzQVVONUxqN1FtRVRLSThLQQ?oc=5",
-      "source": "RBC-Ukraine",
-      "publishedAt": "2026-11-28T13:37:17.000Z",
-      "latestAt": "2026-11-28T13:37:17.000Z",
-      "firstSeenAt": "2026-11-28T13:49:00.759Z",
-      "outlets": 1,
-      "outletNames": [
-        "RBC-Ukraine"
-      ],
-      "score": 1
-    },
-    {
-      "id": "d593fa608ec4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Indonesia Denies Reports Of 90 Million Passport Data Breach",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcHl3S2NrLU9tUEtlbXEwUVBzS1VJWnBETVJDZzFWZUphSkh5aDY3MEhPaUo2VlBvR0YzcTZTLUhsVFZfTXdpRVh1RXo5U0RtMXZoUUJBY0taNFRCZksybFJfeGM1WDJfZ21pZlBseVpXR3BlR0EybGtnMU9VSUJzenNWNVp1cHBvSWxfeVQwNk1CYkEyUE5RVnFlODBWQUE3NU1RbDQ4QQ?oc=5",
-      "source": "BusinessToday Malaysia",
-      "publishedAt": "2026-11-28T13:20:46.000Z",
-      "latestAt": "2026-11-28T13:20:46.000Z",
-      "firstSeenAt": "2026-11-28T13:33:59.388Z",
-      "outlets": 1,
-      "outletNames": [
-        "BusinessToday Malaysia"
-      ],
-      "score": 1
-    },
-    {
-      "id": "6b3f2d2a017f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cybersecurity's Customer Risk Extends Beyond the Data Breach",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZXNfQkhhamlCelpIOUxTZU8wX0ZnMHdrUGN0VGFWSDZMblZNNGlYUTVPeTY2LTloM3l4a2k0UlJraHA2TzlTbEMxNy1HdnVkcFBiZ0t6N0lpLWZuOVdyUmU2R2JkOERtbnRKMUhDa3NpYnNKYzBaeU9iTjZJakxXLWNMaVNoZw?oc=5",
-      "source": "CX Today",
-      "publishedAt": "2026-11-28T12:03:31.000Z",
-      "latestAt": "2026-11-28T12:03:31.000Z",
-      "firstSeenAt": "2026-11-28T12:18:47.372Z",
-      "outlets": 1,
-      "outletNames": [
-        "CX Today"
+        "Afternoon"
       ],
       "score": 1
     },
@@ -1833,22 +1854,6 @@
       "outlets": 1,
       "outletNames": [
         "WSMV"
-      ],
-      "score": 1
-    },
-    {
-      "id": "e398910a6e7d",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird flu confirmed in dairy herd",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkpzdXcxdHRSVC1adVlzMHdBNXpZczhGeGk0aUp1aU16cnB0bE9tRnQ2S1NiaklfM1FTVFdxX2N0cmhqajRIZFRVZnZqUmZ4dF9zeXZ3OXpLbFMxVi00aGxaS3MwWG5fX2tSREtzUTZ2OS1GSjYwbjlyQTJaRWFtci1FQ250Rkkz?oc=5",
-      "source": "Sequoyah County Times",
-      "publishedAt": "2026-11-28T04:03:42.000Z",
-      "latestAt": "2026-11-28T04:03:42.000Z",
-      "firstSeenAt": "2026-11-28T04:17:34.288Z",
-      "outlets": 1,
-      "outletNames": [
-        "Sequoyah County Times"
       ],
       "score": 1
     },
