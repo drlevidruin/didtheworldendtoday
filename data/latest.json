@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-28T22:20:18.997Z",
+  "buildTime": "2026-11-28T22:35:24.968Z",
   "etDate": "2026-11-28",
-  "etStamp": "2026-11-28 17:20 ET",
+  "etStamp": "2026-11-28 17:35 ET",
   "score": 67,
   "fired": [
     "flights",
@@ -47,18 +47,18 @@
     "date": "2026-11-16",
     "score": 80
   },
-  "headlinesRead": 1065,
-  "lastSuccessAt": "2026-11-28T22:20:18.997Z",
+  "headlinesRead": 1078,
+  "lastSuccessAt": "2026-11-28T22:35:24.968Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 38,
-    "germs": 5,
     "earth": 16,
     "internet": 4,
-    "grid": 15,
+    "grid": 16,
     "sun": 4,
     "flights": 8,
     "weather": 4,
+    "germs": 4,
     "markets": 4,
     "animals": 2
   },
@@ -180,80 +180,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 842,
+      "count": 809,
       "error": null,
-      "lastOkAt": "2026-11-28T22:20:18.997Z"
+      "lastOkAt": "2026-11-28T22:35:24.968Z"
     },
     "bing": {
       "ok": true,
-      "count": 191,
-      "error": "5 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-11-28T22:20:18.997Z"
+      "count": 236,
+      "error": null,
+      "lastOkAt": "2026-11-28T22:35:24.968Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-11-28T19:19:52.939Z"
     },
     "hn": {
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-11-28T22:20:18.997Z"
+      "lastOkAt": "2026-11-28T22:35:24.968Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-28T22:20:18.997Z"
+      "lastOkAt": "2026-11-28T22:35:24.968Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-28T22:20:18.997Z"
+      "lastOkAt": "2026-11-28T22:35:24.968Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-28T22:20:18.997Z"
+      "lastOkAt": "2026-11-28T22:35:24.968Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-28T22:20:18.997Z"
+      "lastOkAt": "2026-11-28T22:35:24.968Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-28T22:20:18.997Z"
+      "lastOkAt": "2026-11-28T22:35:24.968Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-28T22:20:18.997Z"
+      "lastOkAt": "2026-11-28T22:20:18.997Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-28T22:20:18.997Z"
+      "lastOkAt": "2026-11-28T22:35:24.968Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-28T22:20:18.997Z"
+      "lastOkAt": "2026-11-28T22:35:24.968Z"
     }
   },
   "stories": [
@@ -286,30 +287,6 @@
         "Temple Daily Telegram"
       ],
       "score": 5.01
-    },
-    {
-      "id": "ff5b0d91f7b8",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Toothpaste, mouthwash products recalled nationwide due to hormone contamination",
-      "url": "https://longisland.news12.com/2026/11/28/toothpaste-mouthwash-products-recalled-nationwide-due-to-hormone-contamination/4D69ZFcMnp4QG4TmkuyhwO",
-      "source": "News 12 Long Island",
-      "publishedAt": "2026-11-27T22:29:00.000Z",
-      "latestAt": "2026-11-28T21:05:51.000Z",
-      "firstSeenAt": "2026-11-28T11:48:51.893Z",
-      "outlets": 9,
-      "outletNames": [
-        "News 12 Long Island",
-        "News12 | New Jersey",
-        "News12 | Bronx",
-        "News 12 The Bronx",
-        "News12 | Westchester",
-        "Amazon S3 on MSN",
-        "News12 | Brooklyn",
-        "News12 | Connecticut",
-        "News 12 - Hudson Valley"
-      ],
-      "score": 4.54
     },
     {
       "id": "sig:quake:us6000ue3p",
@@ -372,19 +349,20 @@
       "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
       "url": "https://apnews.com/article/united-fidelity-bank-a01d066d778855d919761cc77e1b0b00",
       "source": "Associated Press News",
-      "publishedAt": "2026-11-28T04:30:00.000Z",
+      "publishedAt": "2026-11-28T01:30:00.000Z",
       "latestAt": "2026-11-28T20:12:00.000Z",
       "firstSeenAt": "2026-11-28T17:34:33.155Z",
-      "outlets": 6,
+      "outlets": 7,
       "outletNames": [
         "Associated Press News",
         "Richmond Register",
         "Newsday",
         "Southeast Missourian",
         "The Independent",
-        "WRDW"
+        "WRDW",
+        "Bangor Daily News"
       ],
-      "score": 3.93
+      "score": 3.9
     },
     {
       "id": "sig:status:cloudflare:2026-11-28",
@@ -544,6 +522,23 @@
       "score": 1.99
     },
     {
+      "id": "9b4619b62eed",
+      "cat": "flights",
+      "kind": "news",
+      "title": "The impact of GPS jamming on flights – and when it can be dangerous",
+      "url": "https://inews.co.uk/news/world/impact-gps-jamming-flights-when-dangerous-4935466",
+      "source": "inews.co.uk",
+      "publishedAt": "2026-11-28T01:22:00.000Z",
+      "latestAt": "2026-11-28T09:22:28.000Z",
+      "firstSeenAt": "2026-11-28T09:33:18.208Z",
+      "outlets": 2,
+      "outletNames": [
+        "The i Paper",
+        "inews.co.uk"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "cdbafa021d88",
       "cat": "hacks",
       "kind": "news",
@@ -575,6 +570,47 @@
       "score": 3.75
     },
     {
+      "id": "15ca19645620",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Reportedly Breach US Air Force's Cloud Computing Platform: Report",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRXJUSmtmaDU5MlVsTVQydGdhQl9hRUhUMDdFVVJ0SUlzM29ZVVA5Tm5zeHNZTkJDOEdadjg4NF9HRzVQMGdBTFRTZFdZRnJGMEtFOUVlZHVaandsUXJiTUxTUWsxRjJPc2JmWFZ6cjBhWDhqRTlVcmpMNHlzM0ZHVV9SZVE4dVlWelZTamJWODdzejlDckI4M1lpZUxkcjFSYlUtTlpERlVySHRfMEk2M2ZR0gG6AUFVX3lxTE0tMVdDNnk2QTl1MC0tSHhRRFVLTnRVT1VZQUJqUFhOaTBLUlpBNmR5MWRkTDFJZkc3djEwTTlUXzlhTWNPdmN2Z1AwMzA3QjZLbjZuR0NhX2lCQ0xGVzNhb2JFYUJ4Z2hpdi1JMHpzdlduRTlEdmNyalYwVG9HdkplMndlNDhDUG8yYXZpNFg4Vmp0MW9iNGtxbmdmZ3F2NWVFeDNUaTY4cU5KektwRzl2ZGJFMjJBZHF3QQ?oc=5",
+      "source": "NDTV",
+      "publishedAt": "2026-11-27T23:01:06.000Z",
+      "latestAt": "2026-11-28T20:35:22.000Z",
+      "firstSeenAt": "2026-11-28T22:35:24.968Z",
+      "outlets": 26,
+      "outletNames": [
+        "NDTV",
+        "The Guardian",
+        "CBS News",
+        "Federal News Network",
+        "The Japan Times",
+        "Hindustan Times",
+        "Pajhwok Afghan News",
+        "India News Network",
+        "WHEC.com",
+        "LBC",
+        "Arise News",
+        "Yahoo",
+        "Herald.Wales",
+        "Tekedia",
+        "CGTN",
+        "The South Shore Press",
+        "Chronicle NG",
+        "Modern Ghana",
+        "en.bd-pratidin.com",
+        "JFeed",
+        "GV Wire",
+        "Informat.ro",
+        "Big News Network.com",
+        "The Business Standard",
+        "Vision Times",
+        "Türkiye Today"
+      ],
+      "score": 3.46
+    },
+    {
       "id": "411536834b0a",
       "cat": "hacks",
       "kind": "news",
@@ -595,25 +631,6 @@
       "score": 3.07
     },
     {
-      "id": "a20822d8e9f8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "pCloud confirms a cyberattack on its pCloud Pass password manager",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTUdub202TlY1RVRXcEJCZFBOSzBSdTNpLWVVTXQyS3JOT1Q3NnFrUWVvZjktSmV1dUN4TjFrT0RDZVItaGxIdEpkWXFxUDBRSjRHWkhCd2ZZTGFKY0RCZmRoUk9EYUFWdkJhaTNOaXpsbmtiWFk4X21tejZ0ZC1odVdHVFE1QkphQXlDOTROcw?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-11-28T01:00:36.000Z",
-      "latestAt": "2026-11-28T13:00:25.000Z",
-      "firstSeenAt": "2026-11-28T01:02:00.556Z",
-      "outlets": 4,
-      "outletNames": [
-        "MLQ.ai",
-        "Beinsure",
-        "Cyber Press",
-        "GBHackers News"
-      ],
-      "score": 3
-    },
-    {
       "id": "7dfdc8d07906",
       "cat": "earth",
       "kind": "news",
@@ -621,7 +638,7 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82dnZzaWtnaTBCRnVTMU1xSlVyZXBTTVptZHFPRXFqYU5tbVdIVjlJQWJmcTZKMXdYMEpnaUFQd3F1WGlObENQVTFwU1A4cTJwNzhpbkZpZ0RuUVFxQUc5ZzZwYlZVUlhSQmpFN2c0VzRxdXlEUEVEUURHeFI?oc=5",
       "source": "Sacramento Bee",
       "publishedAt": "2026-11-28T18:51:07.000Z",
-      "latestAt": "2026-11-28T19:59:06.000Z",
+      "latestAt": "2026-11-28T21:06:07.000Z",
       "firstSeenAt": "2026-11-28T20:35:02.731Z",
       "outlets": 3,
       "outletNames": [
@@ -715,23 +732,6 @@
         "Yahoo News UK"
       ],
       "score": 1.98
-    },
-    {
-      "id": "9b4619b62eed",
-      "cat": "flights",
-      "kind": "news",
-      "title": "The impact of GPS jamming on flights – and when it can be dangerous",
-      "url": "https://inews.co.uk/news/world/impact-gps-jamming-flights-when-dangerous-4935466",
-      "source": "inews.co.uk",
-      "publishedAt": "2026-11-28T01:22:00.000Z",
-      "latestAt": "2026-11-28T09:22:28.000Z",
-      "firstSeenAt": "2026-11-28T09:33:18.208Z",
-      "outlets": 2,
-      "outletNames": [
-        "The i Paper",
-        "inews.co.uk"
-      ],
-      "score": 1.73
     },
     {
       "id": "f61dc0909598",
@@ -862,6 +862,41 @@
       "score": 1
     },
     {
+      "id": "71c0cf5603e4",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bird flu confirmed in Coimbatore after 14 Egrets die",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2c2NmV2ZjJNWE8td0swa18yUkM2QWVRem84ZEtLbG84d1ktSEFxT1U2clhIT290bXhvV29TOWpTVjd4ZjRVQzJFYnpsWE9ldUZuWWJLY1dRNWc3WTdYLTJvTVZFQ2pkT2E4M0o0V1lLYmFDWlJOWVE5WFo3eFBtX3JXTWlBekhuNnkzOTFUTQ?oc=5",
+      "source": "Afternoon",
+      "publishedAt": "2026-11-28T11:56:54.000Z",
+      "latestAt": "2026-11-28T11:56:54.000Z",
+      "firstSeenAt": "2026-11-28T12:03:41.518Z",
+      "outlets": 1,
+      "outletNames": [
+        "Afternoon"
+      ],
+      "score": 1
+    },
+    {
+      "id": "a20822d8e9f8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "pCloud confirms a cyberattack on its pCloud Pass password manager",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTUdub202TlY1RVRXcEJCZFBOSzBSdTNpLWVVTXQyS3JOT1Q3NnFrUWVvZjktSmV1dUN4TjFrT0RDZVItaGxIdEpkWXFxUDBRSjRHWkhCd2ZZTGFKY0RCZmRoUk9EYUFWdkJhaTNOaXpsbmtiWFk4X21tejZ0ZC1odVdHVFE1QkphQXlDOTROcw?oc=5",
+      "source": "MLQ.ai",
+      "publishedAt": "2026-11-28T01:00:36.000Z",
+      "latestAt": "2026-11-28T13:00:25.000Z",
+      "firstSeenAt": "2026-11-28T01:02:00.556Z",
+      "outlets": 4,
+      "outletNames": [
+        "MLQ.ai",
+        "Beinsure",
+        "Cyber Press",
+        "GBHackers News"
+      ],
+      "score": 3
+    },
+    {
       "id": "42d688590eeb",
       "cat": "hacks",
       "kind": "news",
@@ -933,25 +968,6 @@
       "score": 2.29
     },
     {
-      "id": "593cf699d089",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants",
-      "url": "https://beinsure.com/news/hong-kongs-octopus-cyberattack-exposes-data/",
-      "source": "beinsure",
-      "publishedAt": "2026-11-27T22:28:39.000Z",
-      "latestAt": "2026-11-28T17:07:42.000Z",
-      "firstSeenAt": "2026-11-28T13:03:54.160Z",
-      "outlets": 4,
-      "outletNames": [
-        "The Standard (HK)",
-        "Beinsure",
-        "GBHackers News",
-        "Cyber Press"
-      ],
-      "score": 2.27
-    },
-    {
       "id": "a7cb43050461",
       "cat": "hacks",
       "kind": "news",
@@ -970,6 +986,40 @@
       "score": 2.15
     },
     {
+      "id": "bcd0baf0e759",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "US Air Force's Cloud One Platform Breached in Major Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUVVRhUGFzcy1UaHh2UkVYUGJHVnhtazItVmRZRzhaSXlJdWo4TWtHRWg2Tks4czJKNjFjWnhwUkNHR3ZyazRXTUtBNTVJOENtdDk3NXo3b0NPVk5LRUcxOEZReGI4QmZFc09IenRTY0RiY2JndXN3dDBIQVc?oc=5",
+      "source": "Indianweb2.com",
+      "publishedAt": "2026-11-28T06:37:00.000Z",
+      "latestAt": "2026-11-28T06:50:54.000Z",
+      "firstSeenAt": "2026-11-28T22:35:24.968Z",
+      "outlets": 2,
+      "outletNames": [
+        "Indianweb2.com",
+        "Operativ Məlumat Mərkəzi"
+      ],
+      "score": 2.05
+    },
+    {
+      "id": "2e0e259ee671",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Liquid Network Hackers Move 598.5 BTC After Months of Dormancy",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGI2cG5OcGE0WVFBLUlvYm81UTNCQ2MwM0d4YURUWUlqeEhyNzAzSVI1Q1BVcG5wTDZ1bEIxMkdVdU0yemhQSXhwc2oyZWI4RjZTcmtMU093X0o3cDF3b0ZrbURWdm1uY2tPd25hU1UtV3YtYnNhbmVJaDVMTkNsaFRScUpMTVY2Wm0tWjVOVE90S2hnZ3lMcmR6VTRNdHdBMlE?oc=5",
+      "source": "Bitcoin News",
+      "publishedAt": "2026-11-28T19:59:12.000Z",
+      "latestAt": "2026-11-28T22:21:28.000Z",
+      "firstSeenAt": "2026-11-28T20:05:00.293Z",
+      "outlets": 2,
+      "outletNames": [
+        "Bitcoin News",
+        "Cryptonews.net"
+      ],
+      "score": 2
+    },
+    {
       "id": "cb0a932bb6d9",
       "cat": "earth",
       "kind": "news",
@@ -985,6 +1035,23 @@
         "Demokratis.co.id"
       ],
       "score": 1.99
+    },
+    {
+      "id": "1e57629ca712",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack on Air Force cloud computing platform leads to new questions over what could be at risk",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWhSZHdpR2dsS2ItRzdpbEkxeGc5Z1R1dzhINkgwZDlXYjFHZEc3ZnpMUHE5NmhmajJTOXNoVDA5MVNhalYwRHpqRExDODNRb0lqeEg3QmpaeWdxd2lycmtURkFaTTFJN1J1SW4xbVpIQ19feDlFRkMycGdhSU1KXzNuTHEwOHJKeU56eE80QQ?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-11-28T21:32:22.000Z",
+      "latestAt": "2026-11-28T21:34:26.000Z",
+      "firstSeenAt": "2026-11-28T22:35:24.968Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "MS NOW"
+      ],
+      "score": 1.96
     },
     {
       "id": "59daa8fd9202",
@@ -1089,6 +1156,23 @@
       "score": 1.71
     },
     {
+      "id": "c3768ea7358d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers infiltrate Air Force systems, but it was more ‘nuisance’ than threat, source says",
+      "url": "https://www.fox13news.com/news/hackers-infiltrated-air-force-systems-was-more-nuisance-than-threat-source-says",
+      "source": "FOX 13 Tampa Bay",
+      "publishedAt": "2026-11-28T13:44:00.000Z",
+      "latestAt": "2026-11-28T21:44:18.000Z",
+      "firstSeenAt": "2026-11-28T22:35:24.968Z",
+      "outlets": 2,
+      "outletNames": [
+        "FOX 13 Tampa Bay",
+        "LiveNOW from FOX"
+      ],
+      "score": 1.7
+    },
+    {
       "id": "ae7d151f1af7",
       "cat": "hacks",
       "kind": "news",
@@ -1189,6 +1273,25 @@
       "score": 1.29
     },
     {
+      "id": "4771d7c5ff45",
+      "cat": "grid",
+      "kind": "news",
+      "title": "US battered by Thanksgiving storms: Hundreds of thousands without power as floods wreak havoc",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbkhmR21TeFZVd3l5dmV2ZXZ1V0hLZ21odHZPYjRTa2xWT2lDTFBiNkFUa09jejhHQUNGZ3dCdDdxTVNaYTRyd1BUanNIOXQ4SDdLazA5c1FKd2hwV1VFUXFNcFJkeTB6eV9jZmZQSmJiRHI5bFo0a3RVRlJIZno5LUJtWTNtNHVKY191Y19samJQRFZvZXlVRkowbDZ1VHhQRlBBanRteGxMYlh1NFVUcXBsQzRvS29qN1JKcTBkOVZhTkpkRlFTejB3SGFVWnFFOGdqLTc3emlQRjVTSUNOTzY1WjJKSUxPVlNjZ0ttVDloRl9Oc1HSAfsBQVVfeXFMUDZHcl93MU55Q01WMVpGMXJfbWhxVWYwX1NrdEFjTWprRDBrZzQySDdGY1pXZGFvMXU0TFE3cnNva1Vmejk0bmpqVjhiTHlkR0V0WWtrOXNPSkVoeS13b3pIcDRCaHFTa0JybU9ST2d0THgwNTB6RFBtQWwwZVpaWi1rSHBiNmludnZOS3E2V1A0dHJqRzFiMGV1UDItdkFkTU9fYzlOa1d2bEViV1VRWGktU2VVUVZuRnBqS3k0ZUN2S2JWWVZnZk5lOUxhUC02MjE3YnRTazVBeEFJSUYtdmMwNXBMc0gyTVVudmRSLXRuNjB6dFc5Z0IyMmM?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-11-28T00:44:00.000Z",
+      "latestAt": "2026-11-28T01:49:54.000Z",
+      "firstSeenAt": "2026-11-28T22:35:24.968Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Times of India",
+        "FlipItMoney"
+      ],
+      "score": 1.27,
+      "quiet": true,
+      "quietReason": "headline mentions floods"
+    },
+    {
       "id": "71bbe2889970",
       "cat": "hacks",
       "kind": "news",
@@ -1269,6 +1372,23 @@
       "score": 1.2
     },
     {
+      "id": "c88bc78c66ae",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Hundreds of thousands still without power after Thanksgiving storms snarl US travel",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMXhoZW5YMFd1cTZfSDRRam9ueG1aNGpYNXNjcVJDS005WUdLMzUweUQ5eWNlVjRzeGZDSE1CelZES0VneEdncUF2TmZoeWZzMTFNeGpuSGowcnJ1VGExdExnaGxGQmdJWEZZWWdWc3ByeUJQb3V5UTRvWHROWWpSREx2S1k5VldFRWJNOGdxWXcyWmEyWkdhYlhEQXVoVmNyY3VVNWZnMndEVlluWUNVMlpB?oc=5",
+      "source": "www.thetraveler.org",
+      "publishedAt": "2026-11-27T22:38:32.000Z",
+      "latestAt": "2026-11-28T02:38:00.000Z",
+      "firstSeenAt": "2026-11-28T22:35:24.968Z",
+      "outlets": 2,
+      "outletNames": [
+        "www.thetraveler.org",
+        "NBC News"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "4c624040e96b",
       "cat": "hacks",
       "kind": "news",
@@ -1283,6 +1403,22 @@
         "Independent Journal Review"
       ],
       "score": 1.15
+    },
+    {
+      "id": "c0a3b5771c57",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Organization Behind SAT, ACT Reports AI-Driven Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWxEMXpxa0Y1Y3FJdkVSZjRZbUJRV0VhMUo5NDc4Y2hiXzBoOUtiel9fVGdLXzdKUnhqN2xEUEpRVk40TVJYRExRUVVmRWhoRXFKYnBIUkI4NEtsSmlxbENUUl84TVNJbUVFamlhVEhuNnpDQjBWVUtCeGRvX01ndWNuQlRjcWNFOFNnN3dCeEo2eW01UVJqWThKcG1yVUk?oc=5",
+      "source": "Newser",
+      "publishedAt": "2026-11-28T22:20:00.000Z",
+      "latestAt": "2026-11-28T22:20:00.000Z",
+      "firstSeenAt": "2026-11-28T22:35:24.968Z",
+      "outlets": 1,
+      "outletNames": [
+        "Newser"
+      ],
+      "score": 1
     },
     {
       "id": "020dd1fd8d3b",
@@ -1345,22 +1481,6 @@
       "outlets": 1,
       "outletNames": [
         "Avi-Go"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2e0e259ee671",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Liquid Network Hackers Move 598.5 BTC After Months of Dormancy",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGI2cG5OcGE0WVFBLUlvYm81UTNCQ2MwM0d4YURUWUlqeEhyNzAzSVI1Q1BVcG5wTDZ1bEIxMkdVdU0yemhQSXhwc2oyZWI4RjZTcmtMU093X0o3cDF3b0ZrbURWdm1uY2tPd25hU1UtV3YtYnNhbmVJaDVMTkNsaFRScUpMTVY2Wm0tWjVOVE90S2hnZ3lMcmR6VTRNdHdBMlE?oc=5",
-      "source": "Bitcoin News",
-      "publishedAt": "2026-11-28T19:59:12.000Z",
-      "latestAt": "2026-11-28T19:59:12.000Z",
-      "firstSeenAt": "2026-11-28T20:05:00.293Z",
-      "outlets": 1,
-      "outletNames": [
-        "Bitcoin News"
       ],
       "score": 1
     },
@@ -1653,70 +1773,6 @@
       "score": 1
     },
     {
-      "id": "b3a6760c3b39",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Protected: Power Outage Process for a Brisbane Apartment Building",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ095WEtRU0VUR2ZFY3FWT3NFTTdfYldjbHBvZDZ4VzhMR1IxQTZXWTFjR3h2VVo5WDRka3MzVXl1eGFsTHJvN3ZDTXgtRTl5a1ItZXR5OFd1V05BR1JXbjVGT3NkTFkyU205RDFSZjl2OGFSSE9DT1h2SGszcjV2NjBTeXVxaDhtZnFUdFpVZlVQQQ?oc=5",
-      "source": "Your Neighbourhood",
-      "publishedAt": "2026-11-28T12:03:28.000Z",
-      "latestAt": "2026-11-28T12:03:28.000Z",
-      "firstSeenAt": "2026-11-28T12:18:47.372Z",
-      "outlets": 1,
-      "outletNames": [
-        "Your Neighbourhood"
-      ],
-      "score": 1
-    },
-    {
-      "id": "71c0cf5603e4",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird flu confirmed in Coimbatore after 14 Egrets die",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2c2NmV2ZjJNWE8td0swa18yUkM2QWVRem84ZEtLbG84d1ktSEFxT1U2clhIT290bXhvV29TOWpTVjd4ZjRVQzJFYnpsWE9ldUZuWWJLY1dRNWc3WTdYLTJvTVZFQ2pkT2E4M0o0V1lLYmFDWlJOWVE5WFo3eFBtX3JXTWlBekhuNnkzOTFUTQ?oc=5",
-      "source": "Afternoon",
-      "publishedAt": "2026-11-28T11:56:54.000Z",
-      "latestAt": "2026-11-28T11:56:54.000Z",
-      "firstSeenAt": "2026-11-28T12:03:41.518Z",
-      "outlets": 1,
-      "outletNames": [
-        "Afternoon"
-      ],
-      "score": 1
-    },
-    {
-      "id": "0113906ded65",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "10 popular companies that suffered recent hacking outages in US",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUnh4UVRYeVAwV2hjb0tVcnJCYzRoM1A4R2ptd1FJNFZZRElGWHlJX2FFUkgxQnJUOFVSdGFHRllnZ2FpN0FvVGY5S0FJX2JXSmItZFBLWWI0MlU2eDA3aTlnclY4TUtoTkR6SDJLUGdiNkdTZ0YxSlZONWVtdkx4UVMyb3NXVlZ4eVJaN0RCdlNRM283Y2FkY0h1RlrSAZwBQVVfeXFMT1J4eFFUWHlQMFdoY29LVXJyQmM0aDNQOEdqbXdRSTRWWURJRlh5SV9hRVJIMUJyVDhVUnRhR0ZZZ2dhaTdBb1RmOUtBSV9iV0piLWRQS1liNDJVNngwN2k5Z3JWOE1LaE5EekgyS1BnYjZHU2dGMUpWTjVlbXZMeFFTMm9zV1ZWeHlSWjdEQnZTUTNvN2NhZGNIdUZa?oc=5",
-      "source": "Tribune Online",
-      "publishedAt": "2026-11-28T11:20:58.000Z",
-      "latestAt": "2026-11-28T11:20:58.000Z",
-      "firstSeenAt": "2026-11-28T11:33:38.131Z",
-      "outlets": 1,
-      "outletNames": [
-        "Tribune Online"
-      ],
-      "score": 1
-    },
-    {
-      "id": "a335762ed794",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHZLMzk1bm5IbWlZSFMybUpkdzJnZ0FQSlJOb3dyOU1vN21wd2RqamZzd3NjaXc5SF9qNjBkM1ZBQzgyVHR2b1E0Qjc0VHlET0VRN3ZFazdOY1NqYjNsTE9ZY3hiX2ZXYjY0X2NFeEtfRlN5b2dMN3RrNFJybU1rcEZJMWZYR2JMTThlREFvWVlYclNJdmhBUmp6OFVWazdxYWhsUzBEMTNHTmxicy00Wl9UTUVKVHMwWDdyMNIBwgFBVV95cUxNb3NvN0NSVGVHX0hTNVlBZGlkak5KR0lQSFlpMnVMc1gxVWFZLXFqWlFoRlBhclpEaWVPbWtLaW54eFJvWUU0YjhCaFlHSVpNUUdoc0Q1RndJSFZncUUzaEZORG5QR2JvTWFobnZlX3otR0ZWcmhQcy1UVm85cFNnSTByZjEtQ2E5Y1NlT1pRcjZHWlpjcVhJMGh6R1RjeUNqWXYyNVdra25ESzBsRlcwZjR0VGoxbUc2Q2QtZkZXMXNqQQ?oc=5",
-      "source": "Security Affairs",
-      "publishedAt": "2026-11-28T11:17:24.000Z",
-      "latestAt": "2026-11-28T12:09:22.000Z",
-      "firstSeenAt": "2026-11-28T11:33:38.131Z",
-      "outlets": 1,
-      "outletNames": [
-        "Security Affairs"
-      ],
-      "score": 1
-    },
-    {
       "id": "32c531b42b7b",
       "cat": "internet",
       "kind": "news",
@@ -1765,22 +1821,6 @@
       "score": 1
     },
     {
-      "id": "9ae591231e22",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "November 28 tech news roundup: Jensen Huang returns as NVIDIA's CEO, Todoist and 1Password suffered data breaches, Rockstar takes down AI-ported PC versions of GTA VI",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNaG9ob0pLblRwMWhPLXZ1VVlKeWxkRW82TWZEOFpSQ1BNSnpGY05IeExhRkxFTHpTazhSQkNXeFpnT3Utd25DWERLX0R1SWZrV1hiaVlqQV9WaHhBdVYyLWIzeWtTakNNNnFrYzVybjRyWHE5WUhzSVhNTERIdk92bXhnSjhCenplQ2IyQlQ2elNUellIMXdIME9tQ0hGdE5seEUxeDNxTjdkR3R0bE5vQWQwTVpWNmxlalNMSlFWYlAxNjRPS1ZwV3djVUY5OXZaMmNzOW40UDM1Tl9uel9wSUdfNXNFdVFQYTVid1lkYU0yb2JpWkpMOU9xeTdsMUhmcE5tM0d6UU5xYjdCVkFwdUc0bDkweXF6ODQyVUVVbkZ5NFUz?oc=5",
-      "source": "FileHippo",
-      "publishedAt": "2026-11-28T04:35:38.000Z",
-      "latestAt": "2026-11-28T04:35:38.000Z",
-      "firstSeenAt": "2026-11-28T04:47:41.715Z",
-      "outlets": 1,
-      "outletNames": [
-        "FileHippo"
-      ],
-      "score": 1
-    },
-    {
       "id": "e03b6924a1ec",
       "cat": "weather",
       "kind": "news",
@@ -1809,22 +1849,6 @@
       "outlets": 1,
       "outletNames": [
         "Sequoyah County Times"
-      ],
-      "score": 1
-    },
-    {
-      "id": "ea63bd206f8c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "FIFA Cyberattack: 0 Counts, 0 Dates, 12 GB Claimed",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTjQ3WEV0VGN4em8yWHY1OFRDcE85VjlESVYwaVhDOFJsbVVRcGliSF8yRzM2Tko3Wk9wMmJuQUh1Y2dHNDBTYUZrT0Z5UEFNMEd4QjhtemkzVkl3YWZpcGgzU1U3Q0YybElydjJ6RG9NRXdHZUdPQUdDWlZEZFRVU1JtajltR1hzQ1pSbER1OXJmTWVIYlh3c2R4NTdUU0hf?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-11-28T04:00:07.000Z",
-      "latestAt": "2026-11-28T04:00:07.000Z",
-      "firstSeenAt": "2026-11-28T04:02:26.891Z",
-      "outlets": 1,
-      "outletNames": [
-        "shattered.io"
       ],
       "score": 1
     },
@@ -1863,22 +1887,6 @@
         "CoinGabbar"
       ],
       "score": 0.99
-    },
-    {
-      "id": "69f8eec0b998",
-      "cat": "markets",
-      "kind": "news",
-      "title": "DOGE Drops 3.5% Amid Broad Crypto Selloff, Derivatives Pressure",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aVkgycUs1c01jY3FiTV81YnFIQ3RLMVJ6ZlNYQzVDa3NhVk9jUGFRUzhtTW02WW54Q2NKOUwtemtCb0RDWWV0STl4eUkzVEl6REszQXdPTFg3UGJSVlR1VkdYa09HeHNaRnFuSHNTLU4?oc=5",
-      "source": "CoinMarketCap",
-      "publishedAt": "2026-11-28T11:04:33.000Z",
-      "latestAt": "2026-11-28T11:04:33.000Z",
-      "firstSeenAt": "2026-11-28T14:34:09.408Z",
-      "outlets": 1,
-      "outletNames": [
-        "CoinMarketCap"
-      ],
-      "score": 0.94
     },
     {
       "id": "1f5a858833ec",
@@ -1959,6 +1967,22 @@
         "Celestium on MSN"
       ],
       "score": 0.86
+    },
+    {
+      "id": "69f8eec0b998",
+      "cat": "markets",
+      "kind": "news",
+      "title": "DOGE Drops 3.5% Amid Broad Crypto Selloff, Derivatives Pressure",
+      "url": "https://coinmarketcap.com/top-stories/6b0ab541a4fac528ed932369/",
+      "source": "CoinMarketCap",
+      "publishedAt": "2026-11-28T03:04:00.000Z",
+      "latestAt": "2026-11-28T11:04:33.000Z",
+      "firstSeenAt": "2026-11-28T14:34:09.408Z",
+      "outlets": 1,
+      "outletNames": [
+        "CoinMarketCap"
+      ],
+      "score": 0.81
     },
     {
       "id": "2fa8398d12b5",
