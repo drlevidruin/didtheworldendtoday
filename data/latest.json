@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-29T14:07:42.444Z",
+  "buildTime": "2026-11-29T14:22:44.976Z",
   "etDate": "2026-11-29",
-  "etStamp": "2026-11-29 09:07 ET",
+  "etStamp": "2026-11-29 09:22 ET",
   "score": 48,
   "fired": [
     "flights",
@@ -35,12 +35,12 @@
     "date": "2026-11-16",
     "score": 80
   },
-  "headlinesRead": 640,
-  "lastSuccessAt": "2026-11-29T14:07:42.444Z",
+  "headlinesRead": 1028,
+  "lastSuccessAt": "2026-11-29T14:22:44.976Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 47,
-    "grid": 18,
+    "hacks": 50,
+    "grid": 15,
     "germs": 4,
     "flights": 8,
     "weather": 4,
@@ -76,7 +76,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 0,
+      "groundDelays": 1,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -165,20 +165,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 366,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 15 of 26 queries)",
-      "lastOkAt": "2026-11-29T14:07:42.444Z"
+      "count": 757,
+      "error": null,
+      "lastOkAt": "2026-11-29T14:22:44.976Z"
     },
     "bing": {
       "ok": true,
-      "count": 241,
+      "count": 236,
       "error": null,
-      "lastOkAt": "2026-11-29T14:07:42.444Z"
+      "lastOkAt": "2026-11-29T14:22:44.976Z"
     },
     "gdelt": {
       "ok": false,
@@ -190,82 +190,59 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-11-29T14:07:42.444Z"
+      "lastOkAt": "2026-11-29T14:22:44.976Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T14:07:42.444Z"
+      "lastOkAt": "2026-11-29T14:22:44.976Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T14:07:42.444Z"
+      "lastOkAt": "2026-11-29T14:22:44.976Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T14:07:42.444Z"
+      "lastOkAt": "2026-11-29T14:22:44.976Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T14:07:42.444Z"
+      "lastOkAt": "2026-11-29T14:22:44.976Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T14:07:42.444Z"
+      "lastOkAt": "2026-11-29T14:22:44.976Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T14:07:42.444Z"
+      "lastOkAt": "2026-11-29T14:07:42.444Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 28,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T14:07:42.444Z"
+      "lastOkAt": "2026-11-29T14:22:44.976Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T14:07:42.444Z"
+      "lastOkAt": "2026-11-29T14:22:44.976Z"
     }
   },
   "stories": [
-    {
-      "id": "ab9483209c95",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
-      "url": "https://www.yahoo.com/news/us/articles/college-board-hacked-cyberattack-exposes-021554987.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-11-28T16:00:00.000Z",
-      "latestAt": "2026-11-29T03:11:10.000Z",
-      "firstSeenAt": "2026-11-29T04:36:26.208Z",
-      "outlets": 9,
-      "outletNames": [
-        "Yahoo",
-        "FOX 26 Houston",
-        "Investing.com",
-        "Fox News",
-        "cedarnews.net",
-        "FOX 5 DC",
-        "FOX 13 Tampa Bay",
-        "FOX 5 New York",
-        "FOX 5 Atlanta"
-      ],
-      "score": 3.29
-    },
     {
       "id": "974c369982d0",
       "cat": "hacks",
@@ -285,24 +262,43 @@
       "score": 3.12
     },
     {
-      "id": "411536834b0a",
+      "id": "738056f119c8",
       "cat": "hacks",
       "kind": "news",
-      "title": "UK pensions department says it was targeted in cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDNpOFNadk1XYUZWczFwX2Z4dm1tMFRKOWVTUE81M3lzLTBDcVZESko3STJPMjdkUlk1MXdyYmNiYVVrOXlYZmpDUzRQTkFnM2U1RGs4bVM0N3lFSDFYOUZfaUNla29Zc1NTVi1zWFB0STNFbE94VzdVTVl2WkMxUWRlTzVTemhjMFpNQ2RyTXZjQWZCTEtKcXRrNjVwT2xlWkNQcWNGNFRqOGcxYllRb3FTUXNvUWZOLTByS3RR0gG-AUFVX3lxTE1UM2k4U1p2TVdhRlZzMXBfZnh2bW0wVEo5ZVNQTzUzeXMtMENxVkRKSjdJMk8yN2RSWTUxd3JiY2JhVWs5eVhmakNTNFBOQWczZTVEazhtUzQ3eUVIMVg5Rl9pQ2Vrb1lzU1NWLXNYUHRJM0VsT3hXN1VNWXZaQzFRZGVPNVN6aGMwWk1DZHJNdmNBZkJMS0pxdGs2NXBPbGVaQ1BxY0Y0VGo4ZzFiWVFvcVNRc29RZk4tMHJLdFE?oc=5",
-      "source": "Devdiscourse",
-      "publishedAt": "2026-11-28T16:34:44.000Z",
-      "latestAt": "2026-11-28T21:49:19.000Z",
-      "firstSeenAt": "2026-11-28T21:06:38.576Z",
-      "outlets": 5,
+      "title": "DWP Confirms Cyberattack on Pension and Benefits Systems – What Claimants Need to Know About Payments and Service Disruptions",
+      "url": "https://capitolskyline.com/dwp-confirms-cyberattack-on-pension-and-benefits/",
+      "source": "capitolskyline",
+      "publishedAt": "2026-11-28T16:00:00.000Z",
+      "latestAt": "2026-11-29T10:23:18.000Z",
+      "firstSeenAt": "2026-11-29T07:51:44.653Z",
+      "outlets": 6,
       "outletNames": [
-        "Devdiscourse",
-        "Cyprus Mail",
-        "Dubai Eye 103.8",
-        "The Jerusalem Post",
-        "The Economic Times"
+        "theopenpress.in",
+        "Anadolu Ajansı",
+        "Operativ Məlumat Mərkəzi",
+        "capitolskyline",
+        "en.milliyet.com.tr",
+        "US Muslims"
       ],
-      "score": 3.07
+      "score": 2.64
+    },
+    {
+      "id": "2e0e259ee671",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Liquid Network Hackers Move 598.5 BTC After Months of Dormancy",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGI2cG5OcGE0WVFBLUlvYm81UTNCQ2MwM0d4YURUWUlqeEhyNzAzSVI1Q1BVcG5wTDZ1bEIxMkdVdU0yemhQSXhwc2oyZWI4RjZTcmtMU093X0o3cDF3b0ZrbURWdm1uY2tPd25hU1UtV3YtYnNhbmVJaDVMTkNsaFRScUpMTVY2Wm0tWjVOVE90S2hnZ3lMcmR6VTRNdHdBMlE?oc=5",
+      "source": "Bitcoin News",
+      "publishedAt": "2026-11-28T19:59:12.000Z",
+      "latestAt": "2026-11-29T11:55:00.000Z",
+      "firstSeenAt": "2026-11-28T20:05:00.293Z",
+      "outlets": 3,
+      "outletNames": [
+        "Bitcoin News",
+        "Cryptonews.net",
+        "Hokanews"
+      ],
+      "score": 2.58
     },
     {
       "id": "986182f99320",
@@ -481,44 +477,6 @@
       "score": 1.73
     },
     {
-      "id": "2e0e259ee671",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Liquid Network Hackers Move 598.5 BTC After Months of Dormancy",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGI2cG5OcGE0WVFBLUlvYm81UTNCQ2MwM0d4YURUWUlqeEhyNzAzSVI1Q1BVcG5wTDZ1bEIxMkdVdU0yemhQSXhwc2oyZWI4RjZTcmtMU093X0o3cDF3b0ZrbURWdm1uY2tPd25hU1UtV3YtYnNhbmVJaDVMTkNsaFRScUpMTVY2Wm0tWjVOVE90S2hnZ3lMcmR6VTRNdHdBMlE?oc=5",
-      "source": "Bitcoin News",
-      "publishedAt": "2026-11-28T19:59:12.000Z",
-      "latestAt": "2026-11-29T11:55:00.000Z",
-      "firstSeenAt": "2026-11-28T20:05:00.293Z",
-      "outlets": 3,
-      "outletNames": [
-        "Bitcoin News",
-        "Cryptonews.net",
-        "Hokanews"
-      ],
-      "score": 2.58
-    },
-    {
-      "id": "738056f119c8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DWP Confirms Cyberattack on Pension and Benefits Systems – What Claimants Need to Know About Payments and Service Disruptions",
-      "url": "https://capitolskyline.com/dwp-confirms-cyberattack-on-pension-and-benefits/",
-      "source": "capitolskyline",
-      "publishedAt": "2026-11-28T16:00:00.000Z",
-      "latestAt": "2026-11-29T10:23:18.000Z",
-      "firstSeenAt": "2026-11-29T07:51:44.653Z",
-      "outlets": 5,
-      "outletNames": [
-        "theopenpress.in",
-        "Anadolu Ajansı",
-        "Operativ Məlumat Mərkəzi",
-        "capitolskyline",
-        "en.milliyet.com.tr"
-      ],
-      "score": 2.44
-    },
-    {
       "id": "34b20bb26e59",
       "cat": "hacks",
       "kind": "news",
@@ -535,6 +493,41 @@
         "Government Technology"
       ],
       "score": 2.24
+    },
+    {
+      "id": "b2553578f335",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Drain $5.7 Million From POTS Money, Sending IBS Token to Near Zero",
+      "url": "https://www.newsbtc.com/crypto-news/bnb-chain-exploit-pots-money-ibs-token/",
+      "source": "NewsBTC",
+      "publishedAt": "2026-11-29T03:53:00.000Z",
+      "latestAt": "2026-11-29T11:53:54.000Z",
+      "firstSeenAt": "2026-11-29T12:07:25.891Z",
+      "outlets": 3,
+      "outletNames": [
+        "NewsBTC",
+        "Holder.io",
+        "TradingView"
+      ],
+      "score": 2.23
+    },
+    {
+      "id": "8203cef52c77",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "FinCEN Cyberattack Disrupts America’s Financial Crime Monitoring",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdU42OVJkVmxLU2UzZmM2RE9xT21lLS1yX2kycjRrWmpWUl9oY2M2XzNCV3dNSG9UNWRrdlkySXRLWHR3cmlfaVozb25KWlZwTGQ0OFIyVEFoemZTeHM2VVRobE1DeVQ5dVpVajRkaDJBeUN3cldPSFFCRWVhT2R2c1o1ZzIwckx3Y0JOQklsOEFiRGR3d244aVk4M3hLbDZGN2xPQg?oc=5",
+      "source": "varindia",
+      "publishedAt": "2026-11-29T02:10:53.000Z",
+      "latestAt": "2026-11-29T02:40:48.000Z",
+      "firstSeenAt": "2026-11-29T02:13:08.838Z",
+      "outlets": 2,
+      "outletNames": [
+        "varindia",
+        "cedarnews.net"
+      ],
+      "score": 2
     },
     {
       "id": "eb5d15539bfd",
@@ -653,22 +646,6 @@
       "score": 1.36
     },
     {
-      "id": "57908a58d050",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Record Heat and Drought Cut Crop Yields in Germany",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcHYyM1VvXzllazdkNGd0R2lIT0h1ZnhDR1BoYnhnQjhvdzM2RG1iU3Z6ZWZLUDhWaWlpS0hRWTREU3FqdVpjWnJvbjd2UFMzOVNOQXhDTjFrOG9ldEVoYXRLSjhqekM4a0ZwTUdLWjlIcmc0azNiOTladU5HV0oxNnZGVWNGRzAyd20xenkzWkZuaHJvOEVOZDdSYUZQUdIBowFBVV95cUxQNnc3dVZSVGFRNUxLTk4tTmhiaVdNOEswb2xiSzFfOVl5RC1DVE9EYm5LNEdjZTdJZlB4RlE4b3RzOWg4VFhVaHUwZWV2U0twb1JURnJ6ZVBjdkN1NHZIQzc5elhyLVBFdGkyczY4VE9qNXFJR1BVbGkwWURZa1M4VTJOVzNoY2ZIcXJ4QzZMRUllMlBwcEJuMUpRaUZjZzlMUURj?oc=5",
-      "source": "Vinetur",
-      "publishedAt": "2026-11-28T14:20:53.000Z",
-      "latestAt": "2026-11-28T14:20:53.000Z",
-      "firstSeenAt": "2026-11-28T17:04:35.362Z",
-      "outlets": 1,
-      "outletNames": [
-        "Vinetur"
-      ],
-      "score": 1.34
-    },
-    {
       "id": "5ce7211d907f",
       "cat": "internet",
       "kind": "news",
@@ -781,39 +758,20 @@
       "score": 1
     },
     {
-      "id": "b2553578f335",
-      "cat": "hacks",
+      "id": "f98a1325a12c",
+      "cat": "sun",
       "kind": "news",
-      "title": "Hackers Drain $5.7 Million From POTS Money, Sending IBS Token to Near Zero",
-      "url": "https://www.newsbtc.com/crypto-news/bnb-chain-exploit-pots-money-ibs-token/",
-      "source": "NewsBTC",
-      "publishedAt": "2026-11-29T03:53:00.000Z",
-      "latestAt": "2026-11-29T11:53:54.000Z",
-      "firstSeenAt": "2026-11-29T12:07:25.891Z",
-      "outlets": 3,
+      "title": "Solar storm of 1859 powered telegraphs, enabling messages without batteries",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFpzMm02OFVhQ3dFN3d3dURRaWpxQy0wSGlaX0lYbUM2anlKVDlWSkZNYS16VjdDWTd6NWZvUjJEUkxXcWRQd0c2SGJiaXE5RFdxZU1tMHFkQVlzTkRsSzFVVlByaVF0YnBYMkNVOUFLU3FtdEFyOWpuT0hWb3NRSTUxb09IRFZMWXpyQVBpa0ZXeGtCTzJLdjFQTzczRDZPV0Zv?oc=5",
+      "source": "FlipItMoney",
+      "publishedAt": "2026-11-29T02:52:24.000Z",
+      "latestAt": "2026-11-29T02:52:24.000Z",
+      "firstSeenAt": "2026-11-29T03:06:12.987Z",
+      "outlets": 1,
       "outletNames": [
-        "NewsBTC",
-        "Holder.io",
-        "TradingView"
+        "FlipItMoney"
       ],
-      "score": 2.23
-    },
-    {
-      "id": "8203cef52c77",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "FinCEN Cyberattack Disrupts America’s Financial Crime Monitoring",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdU42OVJkVmxLU2UzZmM2RE9xT21lLS1yX2kycjRrWmpWUl9oY2M2XzNCV3dNSG9UNWRrdlkySXRLWHR3cmlfaVozb25KWlZwTGQ0OFIyVEFoemZTeHM2VVRobE1DeVQ5dVpVajRkaDJBeUN3cldPSFFCRWVhT2R2c1o1ZzIwckx3Y0JOQklsOEFiRGR3d244aVk4M3hLbDZGN2xPQg?oc=5",
-      "source": "varindia",
-      "publishedAt": "2026-11-29T02:10:53.000Z",
-      "latestAt": "2026-11-29T02:40:48.000Z",
-      "firstSeenAt": "2026-11-29T02:13:08.838Z",
-      "outlets": 2,
-      "outletNames": [
-        "varindia",
-        "cedarnews.net"
-      ],
-      "score": 2
+      "score": 1
     },
     {
       "id": "b9edd5aa0c73",
@@ -1225,22 +1183,6 @@
       "score": 1
     },
     {
-      "id": "f98a1325a12c",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Solar storm of 1859 powered telegraphs, enabling messages without batteries",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFpzMm02OFVhQ3dFN3d3dURRaWpxQy0wSGlaX0lYbUM2anlKVDlWSkZNYS16VjdDWTd6NWZvUjJEUkxXcWRQd0c2SGJiaXE5RFdxZU1tMHFkQVlzTkRsSzFVVlByaVF0YnBYMkNVOUFLU3FtdEFyOWpuT0hWb3NRSTUxb09IRFZMWXpyQVBpa0ZXeGtCTzJLdjFQTzczRDZPV0Zv?oc=5",
-      "source": "FlipItMoney",
-      "publishedAt": "2026-11-29T02:52:24.000Z",
-      "latestAt": "2026-11-29T02:52:24.000Z",
-      "firstSeenAt": "2026-11-29T03:06:12.987Z",
-      "outlets": 1,
-      "outletNames": [
-        "FlipItMoney"
-      ],
-      "score": 1
-    },
-    {
       "id": "2a5bb792ea71",
       "cat": "hacks",
       "kind": "news",
@@ -1577,6 +1519,54 @@
       "score": 1
     },
     {
+      "id": "df42ec13f549",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Bank of Ghana confirms cyberattack on banks; temporarily limits daily digital withdrawals",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOd2ljWTlmbVZueW0wT2xqcFRMRHBWYkdEbEFkMEFjOTJZZzBheUxlb1JKME1HV2xNSDk4SVBYcjhWR2ZvT1RORGRpYWN1clNTQmdBeFk2NkJXNzRqNXQ5dEltZUE3SlhnMjlKUWdHaWZsRDdWLV82TzdMVWhVRFRWbDRJUW93WkxVZDkxSnFsdFBPZXFXZzdMTkhFRF9HWVZpQjFqQnAwV0JpX3RrR3R2bGRDOGpLbG11eWVTYnBma2RmUWJvSkNrdGxQWWM1N0Jjb09CdzBJRldSQkVEalQ2ZzY2czZNZ2NITU0yb0tQQU5qMy1IODRNeDNybFUzbms?oc=5",
+      "source": "Graphic Online",
+      "publishedAt": "2026-11-29T13:59:25.000Z",
+      "latestAt": "2026-11-29T13:59:25.000Z",
+      "firstSeenAt": "2026-11-29T14:22:44.976Z",
+      "outlets": 1,
+      "outletNames": [
+        "Graphic Online"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "8c948f1aa978",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Lived Inside the Air Force's Cloud One Platform. They Were Found During an Upgrade",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFZlZmJnZmU5QVdvdU9DWVJnQXF2cHJHNGxfU1BpcmtOTFdVYWppN1J6eTMwMk81YTdpRmx0VExITHpHZEdZS3BGeVAyYjl6NDJrOEY0djVBZDRRYnJDdFBjdlo5WmxyMmFPLWxOdXJhRWVQOU5lbGQ4dDU2Rk5vQ0sxcFVxSThZZklJMVFsMm9YSnplVmo0eW4xbzdXS1BqYThWenIwNDhGNGtMVFpNVVFkcUtYY1J3?oc=5",
+      "source": "Vocal",
+      "publishedAt": "2026-11-29T13:58:00.000Z",
+      "latestAt": "2026-11-29T13:58:00.000Z",
+      "firstSeenAt": "2026-11-29T14:22:44.976Z",
+      "outlets": 1,
+      "outletNames": [
+        "Vocal"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "df2625e74642",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "KEPCO Data Breach: 1.52M Hit, $400 Dark Web Listing",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM05TaWl0ZFQ4Vjh1M19zalMtX2ZVZkNydzFyeUJJNG4waVp4eFpPcXFpVDhDZ1dHSVRHQ2Y3OHZjU01aTDBxZ1ZXN3ZJQkVOMkVJMWhUd2w4LTQyTzNVemNPU3l3UEp2Q0xvYkZYZGtVNXdwUUM0a0pNYTJidzFjb0tCQVk?oc=5",
+      "source": "shattered.io",
+      "publishedAt": "2026-11-29T13:40:09.000Z",
+      "latestAt": "2026-11-29T13:40:09.000Z",
+      "firstSeenAt": "2026-11-29T14:22:44.976Z",
+      "outlets": 1,
+      "outletNames": [
+        "shattered.io"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "567b47445bb7",
       "cat": "hacks",
       "kind": "news",
@@ -1675,6 +1665,22 @@
       "score": 0.99
     },
     {
+      "id": "d900c5b5a7b9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Czech Citizen Portal Offline After Cyberattack: What It Means for Residents",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWUQxRTVfdURFY2pLVE84TzhBT09UbThaRnFCNUJoZVA4aU9oZ0RlTU1jMWt3SjBjTll6WnRvNXlndWV4X3hUdEIzbkdtVGdoLUstX3dldnBzRG51a05jclljVzJNaVBoSkUwSFN2WnJjYmhnQkgwLVBXWVVZMHpaUGpMc3VCY1ZtSTZNRmpxTHY1dnJwaExxVE1oSndMWGFuLUg2NUc2NjR1dUVBUzdfTkJjZTJHZjFISlZaLVB3?oc=5",
+      "source": "Around Prague",
+      "publishedAt": "2026-11-29T13:11:28.000Z",
+      "latestAt": "2026-11-29T13:11:28.000Z",
+      "firstSeenAt": "2026-11-29T14:22:44.976Z",
+      "outlets": 1,
+      "outletNames": [
+        "Around Prague"
+      ],
+      "score": 0.98
+    },
+    {
       "id": "2195d71ffc93",
       "cat": "weather",
       "kind": "news",
@@ -1739,22 +1745,6 @@
       "score": 0.96
     },
     {
-      "id": "b82a15198752",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Thousands Remain Without Power After Thanksgiving Day Storm",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UQUE1RlFrQjluUmdHYjZHNUtGMTlHbV92WG9nZGdNYnItX1JzSjlzdXAtVVNhZ0gtWDZiZXhzQmxWUjVQUUhxbzVIaWtZcVFtdnF5NUtEaFpNT2h2MW1KemJlZ1NPaWNwS2NsUDZnQlVfTFhfTGp0T0lYT0hULUE?oc=5",
-      "source": "NewsCord",
-      "publishedAt": "2026-11-29T10:06:29.000Z",
-      "latestAt": "2026-11-29T10:06:29.000Z",
-      "firstSeenAt": "2026-11-29T12:37:30.156Z",
-      "outlets": 1,
-      "outletNames": [
-        "NewsCord"
-      ],
-      "score": 0.96
-    },
-    {
       "id": "9618ec52e108",
       "cat": "hacks",
       "kind": "news",
@@ -1769,6 +1759,22 @@
         "The Standard (HK)"
       ],
       "score": 0.96
+    },
+    {
+      "id": "5868039b73d6",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bird flu confirmed in a heron; Coimbatore district steps up precautions",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaFUxR3V1ZFhYR1Rra2V4T0FGVk9KMHBUamhHajZieE55TjhLM3prRnZKSllSZ1B4NE9sTTlkeGxtOU1JMUxOMHN1MnlORFp5cktFUVJaZkJuQm56UUoydlBMS2NPMGVyc041LW9XblNzTVV6UlN2YTBPZm5pZkVOMGw2SlNQWGpacC16YTRVRDBzTUljblVlVkdrU3dnRGtIbWZHajV2dw?oc=5",
+      "source": "NYOOOZ",
+      "publishedAt": "2026-11-29T11:01:52.000Z",
+      "latestAt": "2026-11-29T11:01:52.000Z",
+      "firstSeenAt": "2026-11-29T14:22:44.976Z",
+      "outlets": 1,
+      "outletNames": [
+        "NYOOOZ"
+      ],
+      "score": 0.94
     },
     {
       "id": "f971a24af180",
@@ -1803,6 +1809,22 @@
       "score": 0.93
     },
     {
+      "id": "f5c079c82884",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "City to conduct forensic audit to determine financial loss due to cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd3dQOXNIcThvWjlHTUd3Nm45WFJhc2t1T3JRMkxVR0RKeUIxZ1RMVW1qdFNHa2pNam00MXBJeHVPUGNuVUJRTW1kcTVKQ2NSdEZSb2FzS19wQzBvZktESXNfRi14RjFXd2lDQkR4cnBwRUtOQnhzeV9VVEhkVzl0TGVtTDNrWTZhLS0yMmJ4UnYzWDJ6SEp3NWlhMjVSX096NEh6bndpbw?oc=5",
+      "source": "Vicksburg Daily News",
+      "publishedAt": "2026-11-29T09:26:57.000Z",
+      "latestAt": "2026-11-29T09:26:57.000Z",
+      "firstSeenAt": "2026-11-29T14:22:44.976Z",
+      "outlets": 1,
+      "outletNames": [
+        "Vicksburg Daily News"
+      ],
+      "score": 0.92
+    },
+    {
       "id": "b47431671ffc",
       "cat": "grid",
       "kind": "news",
@@ -1819,52 +1841,20 @@
       "score": 0.91
     },
     {
-      "id": "b49b1b19affd",
-      "cat": "grid",
+      "id": "ef9747c5a67b",
+      "cat": "weather",
       "kind": "news",
-      "title": "Power Outage Hits Uyo, Eket, Others As TCN Begins Line Maintenance",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVklWZGdoRmxLR2poSk1LNzhVTDBWOXhVdDBkZVdBU2pSTHI0WW5ORDVTeVpjWG51SzlfellrZnJvZDgxNDAySGdLTVRVaHZjT2JzSUlaZnZGRy1hbXlHMXNERDd3VkRyN19POHdNVUZJUHBxUzZuY0JrQnJDUGdqSEVHdmNVM2d6MVFaNg?oc=5",
-      "source": "https://thefact.ng/",
-      "publishedAt": "2026-11-29T08:27:09.000Z",
-      "latestAt": "2026-11-29T08:27:09.000Z",
-      "firstSeenAt": "2026-11-29T14:07:42.444Z",
+      "title": "Dust Storm Warning issued November 28 at 3:35PM MST until November 28 at 4:15PM MST by NWS Pueblo CO",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PWDVVdmNTNm5Qd2xoQXRXcFcyenhKbWJYckYwWlU2amFKUmViM21GMHMzaGd6TFZkY2phcTlJdmZRRVJ0RDFzZ3k4V3pZRmVxS1h5em9SQXZmNVBHbDNXMW9mVnVGb00?oc=5",
+      "source": "Forth.News",
+      "publishedAt": "2026-11-28T22:37:25.000Z",
+      "latestAt": "2026-11-28T22:37:25.000Z",
+      "firstSeenAt": "2026-11-29T04:21:12.814Z",
       "outlets": 1,
       "outletNames": [
-        "https://thefact.ng/"
-      ],
-      "score": 0.91
-    },
-    {
-      "id": "d69728838086",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Met Office issues power cut warning for 34 areas on Monday - full list",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYTFqMDFjSmhtTURHNVNua1hGMXRYcGFrZjk5UWZOaW5SZDZ3bjhtNzNxdUdPVEJsS3haMDlPNkZiTW5zTXAxaEoyMFFtN3pFYmZJdEhTRlJPQVd0Sm0tQWllWThoOXMyV3F1YUxpMkVzUmc1Qms3dW12bXNYU1hsRnFrUGtDWGV5QW1EVVNB0gGOAUFVX3lxTE1hMWowMWNKaG1NREc1U25rWEYxdFhwYWtmOTlRZk5pblJkNnduOG03M3F1R09UQmxLeFowOU82RmJNbnNNcDFoSjIwUW03ekViZkl0SFNGUk9BV3RKbS1BaWVZOGg5czJXcXVhTGkyRXNSZzVCazd1bXZtc1hTWGxGcWtQa0NYZXlBbURVU0E?oc=5",
-      "source": "Daily Express",
-      "publishedAt": "2026-11-29T08:05:00.000Z",
-      "latestAt": "2026-11-29T08:05:00.000Z",
-      "firstSeenAt": "2026-11-29T14:07:42.444Z",
-      "outlets": 1,
-      "outletNames": [
-        "Daily Express"
+        "Forth.News"
       ],
       "score": 0.9
-    },
-    {
-      "id": "1a0ddab0e731",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Health report highlights bird flu, fertility concerns and vitamin D research",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdzE0dExYcGVvMlpKQkxNQzY0Rk16NUxfeE81NlIzWlgxUUVLTUk3aks4cVpQY3dKdlh4ZWFmeVBPbEpJaGRhNzlKWHZJWUdBVVV6a1YzejZYcFlJdmpzTWFLWGozTlA3bS1VNHZCNXVRRl9Ud1pGU1lDRGhOdENTNF8xVWZoTTJRZVVWUnBwcnM5REJtT3dKeXkxektpUEY1MUNHcE9Ic19ZQUJIUHd6UVM0RTExdlV4YnZTd2wxQVJmWGpzWE0tVmpXa2xvc2Q4LWMtUkZuakJHWHZ4MUl5T3lWOGk1dTQzaXc?oc=5",
-      "source": "cbs19.tv",
-      "publishedAt": "2026-11-29T05:06:12.000Z",
-      "latestAt": "2026-11-29T05:06:12.000Z",
-      "firstSeenAt": "2026-11-29T12:22:29.833Z",
-      "outlets": 1,
-      "outletNames": [
-        "cbs19.tv"
-      ],
-      "score": 0.88
     },
     {
       "id": "fd715324210e",
@@ -1874,7 +1864,7 @@
       "url": "https://nypost.com/2026/11/29/business/sam-bankman-fried-tries-to-blame-everyone-but-himself-for-ftx-crypto-crash-in-new-doc/",
       "source": "New York Post",
       "publishedAt": "2026-11-29T06:00:00.000Z",
-      "latestAt": "2026-11-29T06:00:00.000Z",
+      "latestAt": "2026-11-29T14:00:00.000Z",
       "firstSeenAt": "2026-11-29T14:07:42.444Z",
       "outlets": 1,
       "outletNames": [
