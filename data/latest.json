@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-29T17:53:17.377Z",
+  "buildTime": "2026-11-29T18:08:20.907Z",
   "etDate": "2026-11-29",
-  "etStamp": "2026-11-29 12:53 ET",
+  "etStamp": "2026-11-29 13:08 ET",
   "score": 75,
   "fired": [
     "flights",
@@ -43,18 +43,18 @@
     "date": "2026-11-16",
     "score": 80
   },
-  "headlinesRead": 996,
-  "lastSuccessAt": "2026-11-29T17:53:17.377Z",
+  "headlinesRead": 1026,
+  "lastSuccessAt": "2026-11-29T18:08:20.907Z",
   "rollingFallback": false,
   "cats": {
     "space": 1,
-    "hacks": 49,
-    "grid": 17,
+    "hacks": 51,
+    "flights": 8,
+    "grid": 14,
     "germs": 4,
     "earth": 6,
     "markets": 4,
     "weather": 4,
-    "flights": 7,
     "sun": 3,
     "internet": 4,
     "animals": 1
@@ -69,9 +69,9 @@
       "tsunami": false
     },
     "kp": {
-      "value": 3,
-      "time": "2026-11-29T12:00:00.000Z",
-      "max24": 4.67
+      "value": 2.67,
+      "time": "2026-11-29T15:00:00.000Z",
+      "max24": 3.67
     },
     "asteroid": {
       "des": "2026 WJ4",
@@ -83,7 +83,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "AUS",
+          "hub": false,
+          "reason": "WIND"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 2,
@@ -174,81 +180,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 725,
+      "count": 752,
       "error": null,
-      "lastOkAt": "2026-11-29T17:53:17.377Z"
+      "lastOkAt": "2026-11-29T18:08:20.907Z"
     },
     "bing": {
       "ok": true,
-      "count": 235,
+      "count": 239,
       "error": null,
-      "lastOkAt": "2026-11-29T17:53:17.377Z"
+      "lastOkAt": "2026-11-29T18:08:20.907Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-11-29T03:51:07.310Z"
     },
     "hn": {
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": null,
-      "lastOkAt": "2026-11-29T17:53:17.377Z"
+      "lastOkAt": "2026-11-29T18:08:20.907Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T17:53:17.377Z"
+      "lastOkAt": "2026-11-29T18:08:20.907Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T17:53:17.377Z"
+      "lastOkAt": "2026-11-29T18:08:20.907Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-29T17:53:17.377Z"
+      "lastOkAt": "2026-11-29T18:08:20.907Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-29T17:53:17.377Z"
+      "lastOkAt": "2026-11-29T18:08:20.907Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T17:53:17.377Z"
+      "lastOkAt": "2026-11-29T18:08:20.907Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T17:08:13.506Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-11-29T18:08:20.907Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T17:53:17.377Z"
+      "lastOkAt": "2026-11-29T18:08:20.907Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T17:53:17.377Z"
+      "lastOkAt": "2026-11-29T18:08:20.907Z"
     }
   },
   "stories": [
@@ -293,6 +298,29 @@
         "The Daily Caller"
       ],
       "score": 3.6
+    },
+    {
+      "id": "sig:faa-stop:AUS:2026-11-29",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at AUS (WIND)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-29T18:08:20.907Z",
+      "latestAt": "2026-11-29T18:08:20.907Z",
+      "firstSeenAt": "2026-11-29T18:08:20.907Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "AUS",
+        "hub": false,
+        "nationwide": false,
+        "reason": "WIND"
+      }
     },
     {
       "id": "986182f99320",
@@ -469,22 +497,6 @@
       "score": 1.4
     },
     {
-      "id": "7246bd4d8ec7",
-      "cat": "flights",
-      "kind": "news",
-      "title": "US flights grounded nationwide as air traffic control communications fail",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNk9RQm1zelpFaTBsQklkZy14QVR4Y2V5ZkI3NGNKbzdQenlneDNtM09XNkxSeFMtalBlOXJOckI3Yk1RMUJGWGZGOU9fWU0wSGhQVkVjUzVKbklROFE5SmxJbHFkeXFrVVUzTzktZEFNWDlIc3N4VlpJZWthaTY1MVlObTVhXy1vX2hzVXdnSXVVVllFUzZ2dkVoSVlMdzF6ODNOdFlBN1N1S2h5Zmc?oc=5",
-      "source": "Herald.Wales",
-      "publishedAt": "2026-11-29T02:22:50.000Z",
-      "latestAt": "2026-11-29T02:22:50.000Z",
-      "firstSeenAt": "2026-11-29T04:06:20.919Z",
-      "outlets": 1,
-      "outletNames": [
-        "Herald.Wales"
-      ],
-      "score": 1.36
-    },
-    {
       "id": "34b20bb26e59",
       "cat": "hacks",
       "kind": "news",
@@ -570,6 +582,22 @@
         "Herald.Wales"
       ],
       "score": 1.37
+    },
+    {
+      "id": "7246bd4d8ec7",
+      "cat": "flights",
+      "kind": "news",
+      "title": "US flights grounded nationwide as air traffic control communications fail",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNk9RQm1zelpFaTBsQklkZy14QVR4Y2V5ZkI3NGNKbzdQenlneDNtM09XNkxSeFMtalBlOXJOckI3Yk1RMUJGWGZGOU9fWU0wSGhQVkVjUzVKbklROFE5SmxJbHFkeXFrVVUzTzktZEFNWDlIc3N4VlpJZWthaTY1MVlObTVhXy1vX2hzVXdnSXVVVllFUzZ2dkVoSVlMdzF6ODNOdFlBN1N1S2h5Zmc?oc=5",
+      "source": "Herald.Wales",
+      "publishedAt": "2026-11-29T02:22:50.000Z",
+      "latestAt": "2026-11-29T02:22:50.000Z",
+      "firstSeenAt": "2026-11-29T04:06:20.919Z",
+      "outlets": 1,
+      "outletNames": [
+        "Herald.Wales"
+      ],
+      "score": 1.36
     },
     {
       "id": "9d53c469dd5d",
@@ -764,22 +792,6 @@
       "score": 1
     },
     {
-      "id": "45bab7d235cf",
-      "cat": "earth",
-      "kind": "x",
-      "title": "A significant earthquake struck off the coast near Manhattan Beach, shaking Los Angeles and shattering windows at LAX. Airport crews rushed to clear broken glass as holiday travel continued.",
-      "url": "https://x.com/Breaking911/status/2126818017107668998",
-      "source": "@Breaking911 on X",
-      "publishedAt": "2026-11-28T23:18:24.000Z",
-      "latestAt": "2026-11-28T23:18:24.000Z",
-      "firstSeenAt": "2026-11-28T23:20:34.658Z",
-      "outlets": 1,
-      "outletNames": [
-        "@Breaking911 on X"
-      ],
-      "score": 1
-    },
-    {
       "id": "8203cef52c77",
       "cat": "hacks",
       "kind": "news",
@@ -829,6 +841,23 @@
         "cedarnews.net"
       ],
       "score": 2
+    },
+    {
+      "id": "ab9b1ea8c3c8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "College Board investigating potential cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NQ1Q0WGNOeXNteDZkenFUc3J0aktLUWFiZUtMYmpVbmtKU3dzcERkU2F3UHlqSjltT2cwcEhwWDlQS0pfdjgzVlVxZk8?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-11-29T17:50:25.000Z",
+      "latestAt": "2026-11-29T18:00:00.000Z",
+      "firstSeenAt": "2026-11-29T18:08:20.907Z",
+      "outlets": 2,
+      "outletNames": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "Modern Ghana"
+      ],
+      "score": 1.99
     },
     {
       "id": "14c4dfe1c3b2",
@@ -951,6 +980,24 @@
       "score": 1.72
     },
     {
+      "id": "6841278cf43b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Air Force flagship cloud computing program hit by cyberattack: Report",
+      "url": "https://www.foxnews.com/video/6409008609112",
+      "source": "Fox News",
+      "publishedAt": "2026-11-28T18:26:00.000Z",
+      "latestAt": "2026-11-29T16:12:38.000Z",
+      "firstSeenAt": "2026-11-29T17:53:17.377Z",
+      "outlets": 3,
+      "outletNames": [
+        "Fox News",
+        "FOX One",
+        "Yahoo"
+      ],
+      "score": 1.57
+    },
+    {
       "id": "9ad84880aa54",
       "cat": "hacks",
       "kind": "news",
@@ -1016,21 +1063,20 @@
       "score": 1.33
     },
     {
-      "id": "6841278cf43b",
+      "id": "032cff9c7f7f",
       "cat": "hacks",
       "kind": "news",
-      "title": "Air Force flagship cloud computing program hit by cyberattack: Report",
-      "url": "https://www.foxnews.com/video/6409008609112",
-      "source": "Fox News",
-      "publishedAt": "2026-11-28T18:26:00.000Z",
-      "latestAt": "2026-11-29T16:12:38.000Z",
-      "firstSeenAt": "2026-11-29T17:53:17.377Z",
-      "outlets": 2,
+      "title": "Bank Regulators Seize Indiana Lender in Biggest Failure Since 2024",
+      "url": "https://www.barrons.com/articles/united-fidelity-regulators-seize-failure-38557e1c",
+      "source": "Barron's",
+      "publishedAt": "2026-11-29T09:58:00.000Z",
+      "latestAt": "2026-11-29T09:58:00.000Z",
+      "firstSeenAt": "2026-11-29T18:08:20.907Z",
+      "outlets": 1,
       "outletNames": [
-        "Fox News",
-        "FOX One"
+        "Barron's"
       ],
-      "score": 1.22
+      "score": 1.21
     },
     {
       "id": "8cd135f9648b",
@@ -1047,6 +1093,22 @@
         "Polygon"
       ],
       "score": 1.2
+    },
+    {
+      "id": "e34f34dad89c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Google warns hackers are using LLMs to weaponize freshly patched bugs",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pREpBRFNHOVhyM2xlUFl3MXpqWnN1bWY5V3VxMDRubkphd2w3NEZXOUhkXy1UT0h2c0c0TzVBOGYzZlAxeUZNdmkxdmxrcDFJYUNqSzN0VGNDQWpIOVpmNW9GYno5N09aM0ozZUdNMFo1YWVRdjZ3Q2FnMURJVGs?oc=5",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-11-29T18:05:17.000Z",
+      "latestAt": "2026-11-29T18:05:17.000Z",
+      "firstSeenAt": "2026-11-29T18:08:20.907Z",
+      "outlets": 1,
+      "outletNames": [
+        "Crypto Briefing"
+      ],
+      "score": 1
     },
     {
       "id": "fda7c0e9721c",
@@ -1433,6 +1495,22 @@
       "score": 1
     },
     {
+      "id": "45bab7d235cf",
+      "cat": "earth",
+      "kind": "x",
+      "title": "A significant earthquake struck off the coast near Manhattan Beach, shaking Los Angeles and shattering windows at LAX. Airport crews rushed to clear broken glass as holiday travel continued.",
+      "url": "https://x.com/Breaking911/status/2126818017107668998",
+      "source": "@Breaking911 on X",
+      "publishedAt": "2026-11-28T23:18:24.000Z",
+      "latestAt": "2026-11-28T23:18:24.000Z",
+      "firstSeenAt": "2026-11-28T23:20:34.658Z",
+      "outlets": 1,
+      "outletNames": [
+        "@Breaking911 on X"
+      ],
+      "score": 1
+    },
+    {
       "id": "67e580f2da09",
       "cat": "flights",
       "kind": "news",
@@ -1673,40 +1751,6 @@
       "score": 0.99
     },
     {
-      "id": "32bae6589745",
-      "cat": "grid",
-      "kind": "news",
-      "title": "High winds could cause power outages in South Texas on Sunday",
-      "url": "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php",
-      "source": "San Antonio Express-News",
-      "publishedAt": "2026-11-29T11:00:00.000Z",
-      "latestAt": "2026-11-29T13:30:00.000Z",
-      "firstSeenAt": "2026-11-29T11:37:17.995Z",
-      "outlets": 1,
-      "outletNames": [
-        "San Antonio Express-News"
-      ],
-      "trending": 2000,
-      "trendTerm": "wind advisory",
-      "score": 0.99
-    },
-    {
-      "id": "70cec7a145a9",
-      "cat": "grid",
-      "kind": "news",
-      "title": "60 mph winds, hail and dust slam Colorado, causing 11,000 power outages and I-70 closures",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdFRSZmhQUXJqS0VOMDlsNUx2X3F1MlNzWnc1Nnk5MkZQOWZFc1NzNVZNVGdHSjRDNDAxWUpZZGxRbmtqbW0xT25fSUVjdk14OHBYWnBYajZBMGJtWWUzbU9WMllKQVlIdElHb0lEM0h3LTBQRVFvaTdMXy1fTHZpcg?oc=5",
-      "source": "Rolling Out",
-      "publishedAt": "2026-11-29T10:49:18.000Z",
-      "latestAt": "2026-11-29T10:49:18.000Z",
-      "firstSeenAt": "2026-11-29T11:37:17.995Z",
-      "outlets": 1,
-      "outletNames": [
-        "Rolling Out"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "b9071f02d528",
       "cat": "animals",
       "kind": "news",
@@ -1719,22 +1763,6 @@
       "outlets": 1,
       "outletNames": [
         "The Times of India"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "a4413082aba3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YeC1JQ3R2WUVlTVh4WHVZMVpRM09xS2taVWhfMlFrcUsxTXpfd2phdzIwVHpHMmVHVVo2NTZlMEw5LVFOeGp6X3E2UDlUc3l1am40LVpZdU1wTVZZWXY1WFNOTVVjR3dpZTZXZNIBckFVX3lxTE5sZTJJc3BPVmcxT2xLXzc1amo4c0ZyR1IzeXFITUNVTi1iLXIzdjhZSUEyYUw2VUh1MzNtMnlQdVlsUmc2d3dLRl92S3cyUWppZC1hSzd2Y09vWENqNWFrUlhIOTJlT1lKbFlnZG1YZGtYdw?oc=5",
-      "source": "CyberSecurityNews",
-      "publishedAt": "2026-11-29T02:23:57.000Z",
-      "latestAt": "2026-11-29T06:19:01.000Z",
-      "firstSeenAt": "2026-11-29T03:06:12.987Z",
-      "outlets": 1,
-      "outletNames": [
-        "CyberSecurityNews"
       ],
       "score": 0.99
     },
@@ -1771,22 +1799,6 @@
       "score": 0.97
     },
     {
-      "id": "84e8a5672e75",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Friday morning power outage connected to Sentry generator room problem",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb25SUnRQUWhqdlROM3lTZG04Wi1peGdLeUF1ODZfeVFtZkFSZlM2ZWM3Q0l2Y3kzNDJBNDk4N2NhUGYxcGlYZ2xOTEJTVUlBemI0X3VVS0tqUkFVc3BRYkpNRlJZVE5kUkYzdzR2T0Iwdi04N2tFSE1YVnNvMTNFbERuSGJFRFpTbjZsR2RnRGhmbHQzbGF1TGc4bw?oc=5",
-      "source": "Point/Plover Metro Wire",
-      "publishedAt": "2026-11-29T15:11:03.000Z",
-      "latestAt": "2026-11-29T15:11:03.000Z",
-      "firstSeenAt": "2026-11-29T17:53:17.377Z",
-      "outlets": 1,
-      "outletNames": [
-        "Point/Plover Metro Wire"
-      ],
-      "score": 0.95
-    },
-    {
       "id": "5868039b73d6",
       "cat": "germs",
       "kind": "news",
@@ -1801,6 +1813,22 @@
         "NYOOOZ"
       ],
       "score": 0.94
+    },
+    {
+      "id": "b9bce3481cc7",
+      "cat": "weather",
+      "kind": "news",
+      "title": "NSW Severe Thunderstorm Warning: Large Hail, Damaging Winds",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0JKMHNfc1g5cm1YV0t0bHpIaVcyR0lzekFXOHk0VlFqS1RncFk2eFlpWWJVMC1KZ2Ruenk3eDktWURXeDNBS2xNOXVacW1Pc3ZYcUEtQ3B4NlluZE9Qd2NmbmM3WFlhai1sSUMxUlhrVDlwNTh1N1FCMjRBRmtralZ3N1lHNlZoelpicnhNWGhsUEtT?oc=5",
+      "source": "Early Warning Network",
+      "publishedAt": "2026-11-29T14:03:45.000Z",
+      "latestAt": "2026-11-29T14:03:45.000Z",
+      "firstSeenAt": "2026-11-29T18:08:20.907Z",
+      "outlets": 1,
+      "outletNames": [
+        "Early Warning Network"
+      ],
+      "score": 0.93
     },
     {
       "id": "eaf25cd126b1",
@@ -1819,22 +1847,6 @@
       "score": 0.9,
       "quiet": true,
       "quietReason": "headline mentions tornadoes"
-    },
-    {
-      "id": "ef9747c5a67b",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Dust Storm Warning issued November 28 at 3:35PM MST until November 28 at 4:15PM MST by NWS Pueblo CO",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PWDVVdmNTNm5Qd2xoQXRXcFcyenhKbWJYckYwWlU2amFKUmViM21GMHMzaGd6TFZkY2phcTlJdmZRRVJ0RDFzZ3k4V3pZRmVxS1h5em9SQXZmNVBHbDNXMW9mVnVGb00?oc=5",
-      "source": "Forth.News",
-      "publishedAt": "2026-11-28T22:37:25.000Z",
-      "latestAt": "2026-11-28T22:37:25.000Z",
-      "firstSeenAt": "2026-11-29T04:21:12.814Z",
-      "outlets": 1,
-      "outletNames": [
-        "Forth.News"
-      ],
-      "score": 0.9
     },
     {
       "id": "d6cf7b7e41d1",
