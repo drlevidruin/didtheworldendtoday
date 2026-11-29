@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-29T11:07:13.885Z",
+  "buildTime": "2026-11-29T11:22:25.549Z",
   "etDate": "2026-11-29",
-  "etStamp": "2026-11-29 06:07 ET",
+  "etStamp": "2026-11-29 06:22 ET",
   "score": 53,
   "fired": [
     "flights",
@@ -41,8 +41,8 @@
     "date": "2026-11-16",
     "score": 80
   },
-  "headlinesRead": 1008,
-  "lastSuccessAt": "2026-11-29T11:07:13.885Z",
+  "headlinesRead": 271,
+  "lastSuccessAt": "2026-11-29T11:22:25.549Z",
   "rollingFallback": false,
   "cats": {
     "earth": 11,
@@ -157,16 +157,14 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "Afghanistan school blast kills 7 students, injures up to 99"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
@@ -177,16 +175,16 @@
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 767,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "4 of 26 queries failed: HTTP 503 (gave up after 4 failures in a row)",
       "lastOkAt": "2026-11-29T11:07:13.885Z"
     },
     "bing": {
       "ok": true,
-      "count": 205,
-      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-11-29T11:07:13.885Z"
+      "count": 235,
+      "error": null,
+      "lastOkAt": "2026-11-29T11:22:25.549Z"
     },
     "gdelt": {
       "ok": false,
@@ -198,37 +196,37 @@
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-11-29T11:07:13.885Z"
+      "lastOkAt": "2026-11-29T11:22:25.549Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-29T11:07:13.885Z"
+      "lastOkAt": "2026-11-29T11:22:25.549Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T11:07:13.885Z"
+      "lastOkAt": "2026-11-29T11:22:25.549Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T11:07:13.885Z"
+      "lastOkAt": "2026-11-29T11:22:25.549Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T11:07:13.885Z"
+      "lastOkAt": "2026-11-29T11:22:25.549Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T11:07:13.885Z"
+      "lastOkAt": "2026-11-29T11:22:25.549Z"
     },
     "x": {
       "ok": true,
@@ -241,13 +239,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T11:07:13.885Z"
+      "lastOkAt": "2026-11-29T11:22:25.549Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T11:07:13.885Z"
+      "lastOkAt": "2026-11-29T11:22:25.549Z"
     }
   },
   "stories": [
@@ -514,6 +512,24 @@
       "score": 2.29
     },
     {
+      "id": "34b20bb26e59",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Wake-Up Call: Unreported Ransomware Is Surging",
+      "url": "https://www.govtech.com/blogs/lohrmann-on-cybersecurity/wake-up-call-unreported-ransomware-is-surging",
+      "source": "Government Technology",
+      "publishedAt": "2026-11-29T02:02:00.000Z",
+      "latestAt": "2026-11-29T10:33:49.000Z",
+      "firstSeenAt": "2026-11-29T10:07:11.701Z",
+      "outlets": 3,
+      "outletNames": [
+        "GovTech",
+        "Security Boulevard",
+        "Government Technology"
+      ],
+      "score": 2.24
+    },
+    {
       "id": "738056f119c8",
       "cat": "hacks",
       "kind": "news",
@@ -531,23 +547,6 @@
         "capitolskyline"
       ],
       "score": 2.21
-    },
-    {
-      "id": "34b20bb26e59",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Wake-Up Call: Unreported Ransomware Is Surging",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR3VjMWk5SzRLUW1uQXhGYm9yLWI0VDk1VmM1WDUxR1NYbG1peklobUdmNnNKelBLZUp3ZlNmS0gzRjhaTDhGb1hvYUpzVDFfRlZfNklBNnU3UGpJaEk4RUdTYTItNDFNd0hLb21VaC1xZUdzck1Hdy1mUk1UWDhWNDF4UW1pRjZvaTU2OW1ZalJYeEM1YmVsWTQtRGcwLW9ITEVj?oc=5",
-      "source": "GovTech",
-      "publishedAt": "2026-11-29T10:02:06.000Z",
-      "latestAt": "2026-11-29T10:33:49.000Z",
-      "firstSeenAt": "2026-11-29T10:07:11.701Z",
-      "outlets": 2,
-      "outletNames": [
-        "GovTech",
-        "Security Boulevard"
-      ],
-      "score": 2
     },
     {
       "id": "eb5d15539bfd",
@@ -1176,22 +1175,6 @@
         "Travel Pulse"
       ],
       "score": 1.02
-    },
-    {
-      "id": "ea621e105fc2",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Jagex confirms Runescape data breach, so change your login details for the MMORPG",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWkp6dkd3NVlaa2ZvalNkS0Z4Ny1yYm9YdkxCQ2NTc2hVbGZUcHM3MXVDZWphYXZxNU5xX0FBT281LW5FZkJnMnJ6SkhTdUZNVkRtSE9rM0xhYW5jQTNRY0cwa0xWLTlMU1dYcm5kbnplOTFlUEpmZFIxUGlPVjdsdkVn?oc=5",
-      "source": "PCGamesN",
-      "publishedAt": "2026-11-29T11:03:25.000Z",
-      "latestAt": "2026-11-29T11:03:25.000Z",
-      "firstSeenAt": "2026-11-29T11:07:13.885Z",
-      "outlets": 1,
-      "outletNames": [
-        "PCGamesN"
-      ],
-      "score": 1
     },
     {
       "id": "5d551ec69f62",
@@ -1846,6 +1829,22 @@
       "outlets": 1,
       "outletNames": [
         "The Times of India"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "a4413082aba3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YeC1JQ3R2WUVlTVh4WHVZMVpRM09xS2taVWhfMlFrcUsxTXpfd2phdzIwVHpHMmVHVVo2NTZlMEw5LVFOeGp6X3E2UDlUc3l1am40LVpZdU1wTVZZWXY1WFNOTVVjR3dpZTZXZNIBckFVX3lxTE5sZTJJc3BPVmcxT2xLXzc1amo4c0ZyR1IzeXFITUNVTi1iLXIzdjhZSUEyYUw2VUh1MzNtMnlQdVlsUmc2d3dLRl92S3cyUWppZC1hSzd2Y09vWENqNWFrUlhIOTJlT1lKbFlnZG1YZGtYdw?oc=5",
+      "source": "CyberSecurityNews",
+      "publishedAt": "2026-11-29T02:23:57.000Z",
+      "latestAt": "2026-11-29T02:56:15.000Z",
+      "firstSeenAt": "2026-11-29T03:06:12.987Z",
+      "outlets": 1,
+      "outletNames": [
+        "CyberSecurityNews"
       ],
       "score": 0.99
     },
