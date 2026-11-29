@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-29T17:38:17.944Z",
+  "buildTime": "2026-11-29T17:53:17.377Z",
   "etDate": "2026-11-29",
-  "etStamp": "2026-11-29 12:38 ET",
-  "score": 54,
+  "etStamp": "2026-11-29 12:53 ET",
+  "score": 75,
   "fired": [
     "flights",
     "hacks",
     "internet",
+    "space",
     "sun",
     "earth",
     "markets",
@@ -15,8 +16,14 @@
     "germs",
     "weather"
   ],
-  "bumps": [],
-  "change": -13,
+  "bumps": [
+    {
+      "key": "asteroid",
+      "label": "Asteroid inside 0.5 lunar distance",
+      "points": 15
+    }
+  ],
+  "change": 8,
   "yesterday": {
     "date": "2026-11-28",
     "score": 67,
@@ -36,14 +43,15 @@
     "date": "2026-11-16",
     "score": 80
   },
-  "headlinesRead": 987,
-  "lastSuccessAt": "2026-11-29T17:38:17.944Z",
+  "headlinesRead": 996,
+  "lastSuccessAt": "2026-11-29T17:53:17.377Z",
   "rollingFallback": false,
   "cats": {
+    "space": 1,
     "hacks": 49,
-    "grid": 15,
+    "grid": 17,
     "germs": 4,
-    "earth": 9,
+    "earth": 6,
     "markets": 4,
     "weather": 4,
     "flights": 7,
@@ -66,12 +74,12 @@
       "max24": 4.67
     },
     "asteroid": {
-      "des": "2025 CP1",
-      "ld": 12.821,
-      "at": "2026-11-30T17:53:00.000Z",
-      "sizeM": 6.4,
-      "size": "a bus",
-      "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2025%20CP1",
+      "des": "2026 WJ4",
+      "ld": 0.286,
+      "at": "2026-11-30T02:22:00.000Z",
+      "sizeM": 1.8,
+      "size": "a car",
+      "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20WJ4",
       "upcoming": true
     },
     "faa": {
@@ -171,15 +179,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 721,
+      "count": 725,
       "error": null,
-      "lastOkAt": "2026-11-29T17:38:17.944Z"
+      "lastOkAt": "2026-11-29T17:53:17.377Z"
     },
     "bing": {
       "ok": true,
-      "count": 230,
+      "count": 235,
       "error": null,
-      "lastOkAt": "2026-11-29T17:38:17.944Z"
+      "lastOkAt": "2026-11-29T17:53:17.377Z"
     },
     "gdelt": {
       "ok": false,
@@ -191,37 +199,37 @@
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-11-29T17:38:17.944Z"
+      "lastOkAt": "2026-11-29T17:53:17.377Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T17:38:17.944Z"
+      "lastOkAt": "2026-11-29T17:53:17.377Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T17:38:17.944Z"
+      "lastOkAt": "2026-11-29T17:53:17.377Z"
     },
     "jpl": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-29T17:38:17.944Z"
+      "lastOkAt": "2026-11-29T17:53:17.377Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T17:38:17.944Z"
+      "lastOkAt": "2026-11-29T17:53:17.377Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T17:38:17.944Z"
+      "lastOkAt": "2026-11-29T17:53:17.377Z"
     },
     "x": {
       "ok": true,
@@ -234,16 +242,40 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T17:38:17.944Z"
+      "lastOkAt": "2026-11-29T17:53:17.377Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T17:38:17.944Z"
+      "lastOkAt": "2026-11-29T17:53:17.377Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:asteroid:2026-WJ4:2026-11-29",
+      "cat": "space",
+      "kind": "signal",
+      "title": "Asteroid 2026 WJ4 passes at 0.29 lunar distances, about the size of a car",
+      "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20WJ4",
+      "source": "NASA/JPL",
+      "publishedAt": "2026-11-29T17:53:17.377Z",
+      "latestAt": "2026-11-29T17:53:17.377Z",
+      "firstSeenAt": "2026-11-29T17:53:17.377Z",
+      "outlets": 1,
+      "outletNames": [
+        "NASA/JPL"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "asteroid",
+        "des": "2026 WJ4",
+        "ld": 0.286,
+        "sizeM": 1.8,
+        "size": "a car",
+        "at": "2026-11-30T02:22:00.000Z"
+      }
+    },
     {
       "id": "974c369982d0",
       "cat": "hacks",
@@ -370,56 +402,38 @@
       "score": 1.99
     },
     {
-      "id": "73cf596f5390",
+      "id": "49b377ba4cc6",
       "cat": "earth",
       "kind": "news",
-      "title": "Large Earthquake Shakes Southern California",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMGhtak9TVTBUakhOWHRic3pCclNOb2JDbXdVelItT3dtYTJqbFBRcXBmY2F5YU5FQU45VzFja2F5SFo4Q19lWDhXU2JKWVBkUHRxZDUyOVFVa2hsVkwyelFPbEVtYTNIanQwZEYtUi1kV1FIMUFTczg5RFpnejI5c1lickw5b2p5OGF3dNIBngFBVV95cUxORjZVY0lTTktkUi1qejlBNWVTV2U1RFlObHUxT1l4dmxMNXRreFF2akVUM3pGYktEYUh3OW5YMmhNWFFtY25uY1YxVVltdE9IT21PWWJBOXcwQnhQaC0xZzRMOUdqVXF3Z3dRV0ZNejNWbWJiYS1WU1dKTHpZQ192MGJRVXFLeU50OEYwUnQ1SkFpVl9kaXVyTWhPY21fZw?oc=5",
-      "source": "Patch",
-      "publishedAt": "2026-11-28T17:38:50.000Z",
-      "latestAt": "2026-11-29T01:20:00.000Z",
-      "firstSeenAt": "2026-11-28T17:49:34.440Z",
+      "title": "Update: Nov. 28 - 2.7 magnitude earthquake reported close to Manhattan Beach, CA",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5dXp2NE5QeUVLdGRtQjFDWVppcHlMbTVJWnlyM1lmOHh1M0xzWHZMYk90eWVwbERCbWxLcExkZmkyMENZWTE0WnZOc0NYQ3ZJa2pJZUV5bmhaTm5EVWlUbjFwcXBwRWlRb1d5TUQzUGZsMHEzWEtycEMzVkE?oc=5",
+      "source": "Sacramento Bee",
+      "publishedAt": "2026-11-28T19:37:08.000Z",
+      "latestAt": "2026-11-29T00:56:06.000Z",
+      "firstSeenAt": "2026-11-29T03:06:12.987Z",
       "outlets": 2,
       "outletNames": [
-        "Patch",
-        "KTVN"
+        "Sacramento Bee",
+        "Fresno Bee"
       ],
-      "score": 1.99
+      "score": 1.75
     },
     {
-      "id": "cb0a932bb6d9",
-      "cat": "earth",
-      "kind": "news",
-      "title": "4.7 magnitude earthquake strikes Manhattan Beach area, USGS says",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ01vcUVBUGJGWFhhMTlsZjE3Q1RIVXhKUzg0SkNZN2drX0FGWFk2cnd0UlNwaFltWEY4bVdKQWVoOU82VFBnTDlXbk9zZzFpTzdOcEFSTWh1YXpUTXBJR2N2ZlBoa1pTNzVNT1R5TEZ0T3FWRE9qTE9BVjdlNk1NYmVXcWY5SGdEM2hpR0lPdjdtMTFaZGJ4TNIBngFBVV95cUxQMElISkd6LWE0bklLVFN1S1dKR3B6akZvMFJKbHJBWjRfbV85TmRjRF96VWk4bHVOdUFhTU1qWHAtYThBYnF1Z0FVOTVNaXBTNUZJOXl1Q1gyWGYwSFpLMDZuWTNMTUJhR196Z1JLTGdFc2tVRHl2R3hnOTI5YjN4SFpxUGdfMExmRmcyVld3X1k0TFJWeVVkZFpuQ19uZw?oc=5",
-      "source": "ABC7 Los Angeles",
-      "publishedAt": "2026-11-28T17:38:39.000Z",
-      "latestAt": "2026-11-28T17:58:00.000Z",
-      "firstSeenAt": "2026-11-28T17:49:34.440Z",
-      "outlets": 2,
-      "outletNames": [
-        "ABC7 Los Angeles",
-        "Demokratis.co.id"
-      ],
-      "score": 1.99
-    },
-    {
-      "id": "c66ed02c3ea2",
+      "id": "8e13e850279a",
       "cat": "grid",
       "kind": "news",
-      "title": "Long Island Power Outages Persist After Storm Downs Trees Wires In Old Westbury",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeW8wNG5Yd1g0SF9ZT0M2N2oyQ2p0b05LZEpwYkZ4WHZpLUJ5dlJxMlNjRzN0V2l4eVkwUnhzTk14aThqR1VWNzZTc3ZGYkU2aGFUQkpyOWNtN0dUdjhpb2FCam5pVzRoMk92U045UkFvcmlKc3k4aVNOZjJUbElzN1FvVVNvbEZad3dOTlQ1NklHRFM2WFVvTkZDNHFHaV8yRzUyWDNIY0RJSXBqdkpBTjFsTXo2SXV3VU9Gc1FNMWlHUXdsS1V3VlR1LUVfNHFCZ2wxek4tUTh4R1k?oc=5",
-      "source": "News12 | Long Island",
-      "publishedAt": "2026-11-28T17:42:21.000Z",
-      "latestAt": "2026-11-28T20:07:03.000Z",
-      "firstSeenAt": "2026-11-29T08:06:46.883Z",
-      "outlets": 3,
+      "title": "Thousands of BGE customers still without power days after nor’easter",
+      "url": "https://www.baltimoresun.com/2026/11/29/bge-outages-after-noreaster/",
+      "source": "The Baltimore Sun",
+      "publishedAt": "2026-11-29T08:14:00.000Z",
+      "latestAt": "2026-11-29T16:21:05.000Z",
+      "firstSeenAt": "2026-11-29T16:23:03.008Z",
+      "outlets": 2,
       "outletNames": [
-        "News12 | Long Island",
-        "News12 | New Jersey",
-        "News 12 - Hudson Valley"
+        "The Baltimore Sun",
+        "Capital Gazette"
       ],
-      "score": 1.96
+      "score": 1.73
     },
     {
       "id": "fd715324210e",
@@ -525,38 +539,21 @@
       "score": 2.02
     },
     {
-      "id": "49b377ba4cc6",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Update: Nov. 28 - 2.7 magnitude earthquake reported close to Manhattan Beach, CA",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5dXp2NE5QeUVLdGRtQjFDWVppcHlMbTVJWnlyM1lmOHh1M0xzWHZMYk90eWVwbERCbWxLcExkZmkyMENZWTE0WnZOc0NYQ3ZJa2pJZUV5bmhaTm5EVWlUbjFwcXBwRWlRb1d5TUQzUGZsMHEzWEtycEMzVkE?oc=5",
-      "source": "Sacramento Bee",
-      "publishedAt": "2026-11-28T19:37:08.000Z",
-      "latestAt": "2026-11-29T00:56:06.000Z",
-      "firstSeenAt": "2026-11-29T03:06:12.987Z",
-      "outlets": 2,
-      "outletNames": [
-        "Sacramento Bee",
-        "Fresno Bee"
-      ],
-      "score": 1.75
-    },
-    {
-      "id": "8e13e850279a",
+      "id": "524e91eacde6",
       "cat": "grid",
       "kind": "news",
-      "title": "Thousands of BGE customers still without power days after nor’easter",
-      "url": "https://www.baltimoresun.com/2026/11/29/bge-outages-after-noreaster/",
-      "source": "The Baltimore Sun",
-      "publishedAt": "2026-11-29T08:14:00.000Z",
-      "latestAt": "2026-11-29T16:21:05.000Z",
-      "firstSeenAt": "2026-11-29T16:23:03.008Z",
+      "title": "Hundreds across Central PA still dealing with power outages from Thanksgiving storm",
+      "url": "https://www.yahoo.com/news/weather-news/articles/hundreds-across-central-pa-still-160855947.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-11-29T08:08:00.000Z",
+      "latestAt": "2026-11-29T11:08:55.000Z",
+      "firstSeenAt": "2026-11-29T17:53:17.377Z",
       "outlets": 2,
       "outletNames": [
-        "The Baltimore Sun",
-        "Capital Gazette"
+        "Yahoo",
+        "ABC27"
       ],
-      "score": 1.73
+      "score": 1.67
     },
     {
       "id": "4a89ce93752e",
@@ -639,6 +636,22 @@
       "score": 1.14
     },
     {
+      "id": "5a294c2ea194",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Planned Hydro-Québec power outage will affect 6,000 customers in Dorval and Lachine",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwYlN5SE5IbXVucndtR2lmVDUwYkp1cFVvd3dEQXNaNE9HcWVJTXcyMHY0S3UyM3pLdEQ5aDdwcXhmaHViSjIzc1FTOWNfY1V1MjRSQzczUlVPWXgwc0trVkNQUENFWndmUy1ad1dIWFVzSE9RTk91c2R2RlkyNG8?oc=5",
+      "source": "Montreal Gazette",
+      "publishedAt": "2026-11-29T17:36:08.000Z",
+      "latestAt": "2026-11-29T17:36:08.000Z",
+      "firstSeenAt": "2026-11-29T17:53:17.377Z",
+      "outlets": 1,
+      "outletNames": [
+        "Montreal Gazette"
+      ],
+      "score": 1
+    },
+    {
       "id": "746dd356ac1b",
       "cat": "earth",
       "kind": "news",
@@ -651,22 +664,6 @@
       "outlets": 1,
       "outletNames": [
         "KPAX News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "7bf540153c80",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Schuylkill County Power Outages Fall to 850 Sunday Morning",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQVFzWlRoWnd6RDVWZHVNOUJQMjlTYUxvTFBRTWNCSHgwVEZBZWs5N2k3OVB2V0dkZExWbDNFeDRCSkZlb1FMUG9UamoxQWR0aEtKbUcwQmwyak1fRUZKVWF5N0tMVDZYOHVFUDMzWnBGc3Q4eWxRVlRQVDVqaDVIcTVXWU8?oc=5",
-      "source": "Skook News",
-      "publishedAt": "2026-11-29T16:01:00.000Z",
-      "latestAt": "2026-11-29T16:01:00.000Z",
-      "firstSeenAt": "2026-11-29T16:08:00.604Z",
-      "outlets": 1,
-      "outletNames": [
-        "Skook News"
       ],
       "score": 1
     },
@@ -763,6 +760,22 @@
       "outlets": 1,
       "outletNames": [
         "https://www.thetraveler.org/"
+      ],
+      "score": 1
+    },
+    {
+      "id": "45bab7d235cf",
+      "cat": "earth",
+      "kind": "x",
+      "title": "A significant earthquake struck off the coast near Manhattan Beach, shaking Los Angeles and shattering windows at LAX. Airport crews rushed to clear broken glass as holiday travel continued.",
+      "url": "https://x.com/Breaking911/status/2126818017107668998",
+      "source": "@Breaking911 on X",
+      "publishedAt": "2026-11-28T23:18:24.000Z",
+      "latestAt": "2026-11-28T23:18:24.000Z",
+      "firstSeenAt": "2026-11-28T23:20:34.658Z",
+      "outlets": 1,
+      "outletNames": [
+        "@Breaking911 on X"
       ],
       "score": 1
     },
@@ -1003,6 +1016,23 @@
       "score": 1.33
     },
     {
+      "id": "6841278cf43b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Air Force flagship cloud computing program hit by cyberattack: Report",
+      "url": "https://www.foxnews.com/video/6409008609112",
+      "source": "Fox News",
+      "publishedAt": "2026-11-28T18:26:00.000Z",
+      "latestAt": "2026-11-29T16:12:38.000Z",
+      "firstSeenAt": "2026-11-29T17:53:17.377Z",
+      "outlets": 2,
+      "outletNames": [
+        "Fox News",
+        "FOX One"
+      ],
+      "score": 1.22
+    },
+    {
       "id": "8cd135f9648b",
       "cat": "hacks",
       "kind": "news",
@@ -1017,6 +1047,22 @@
         "Polygon"
       ],
       "score": 1.2
+    },
+    {
+      "id": "fda7c0e9721c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cacti zero-day lets hackers in with 4 requests",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByQTV1YlZpTEtwYTN4eXBYc05vLWJzN0xFMUdwWkxKcHZvbE0xZ2Z3QXdQc3Z2bGJ3S1RDTTRJeWF4Q0JRQ0ZVVnpVUHpmVUpwS0JfcG1EVUxBdkVSbzk5M0NrcWNtbkdPZmtwWjFLX19yaFRFVGUzTFln?oc=5",
+      "source": "2-Spyware",
+      "publishedAt": "2026-11-29T17:43:36.000Z",
+      "latestAt": "2026-11-29T17:43:36.000Z",
+      "firstSeenAt": "2026-11-29T17:53:17.377Z",
+      "outlets": 1,
+      "outletNames": [
+        "2-Spyware"
+      ],
+      "score": 1
     },
     {
       "id": "e366269e6f65",
@@ -1047,6 +1093,22 @@
       "outlets": 1,
       "outletNames": [
         "Eurogamer.net"
+      ],
+      "score": 1
+    },
+    {
+      "id": "7bf540153c80",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Schuylkill County Power Outages Fall to 850 Sunday Morning",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQVFzWlRoWnd6RDVWZHVNOUJQMjlTYUxvTFBRTWNCSHgwVEZBZWs5N2k3OVB2V0dkZExWbDNFeDRCSkZlb1FMUG9UamoxQWR0aEtKbUcwQmwyak1fRUZKVWF5N0tMVDZYOHVFUDMzWnBGc3Q4eWxRVlRQVDVqaDVIcTVXWU8?oc=5",
+      "source": "Skook News",
+      "publishedAt": "2026-11-29T16:01:00.000Z",
+      "latestAt": "2026-11-29T16:01:00.000Z",
+      "firstSeenAt": "2026-11-29T16:08:00.604Z",
+      "outlets": 1,
+      "outletNames": [
+        "Skook News"
       ],
       "score": 1
     },
@@ -1371,22 +1433,6 @@
       "score": 1
     },
     {
-      "id": "45bab7d235cf",
-      "cat": "earth",
-      "kind": "x",
-      "title": "A significant earthquake struck off the coast near Manhattan Beach, shaking Los Angeles and shattering windows at LAX. Airport crews rushed to clear broken glass as holiday travel continued.",
-      "url": "https://x.com/Breaking911/status/2126818017107668998",
-      "source": "@Breaking911 on X",
-      "publishedAt": "2026-11-28T23:18:24.000Z",
-      "latestAt": "2026-11-28T23:18:24.000Z",
-      "firstSeenAt": "2026-11-28T23:20:34.658Z",
-      "outlets": 1,
-      "outletNames": [
-        "@Breaking911 on X"
-      ],
-      "score": 1
-    },
-    {
       "id": "67e580f2da09",
       "cat": "flights",
       "kind": "news",
@@ -1527,54 +1573,6 @@
       "outlets": 1,
       "outletNames": [
         "Facebook"
-      ],
-      "score": 1
-    },
-    {
-      "id": "297afb9fbf44",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Strong earthquake rattles SoCal",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdlRqTG9nM0d1UWE0OHlhVGh0azJ6X194T01CZ0c1a1NHSzRSXzBwYk1hUjhmYTFYNnZlYXJtTnVjaEk1Y1Y0TEdhVlhmTEhpY1BHY0hEdVA1a2RydXFJWWhhSndxTVQ4dm5CTTFJby14WW1pMU53NDl5ak5JNHZoZHdLZ2pzUENFeUZjcDR5dHFOWThlUVczQXV3?oc=5",
-      "source": "Spectrum News",
-      "publishedAt": "2026-11-28T17:53:00.000Z",
-      "latestAt": "2026-11-28T17:53:00.000Z",
-      "firstSeenAt": "2026-11-28T18:04:41.741Z",
-      "outlets": 1,
-      "outletNames": [
-        "Spectrum News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "aabb497421c2",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Got Into the Air Force's Cloud One. They Went Through the One Door That Opens Every Other Door",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbm9mY2liWG9sUWlEMGRaMUowVEFQc2lVVmpBdGZ3am93TXd6a2VwVFlmOFJaZEZ1cF9ET1NzMUdIQzBDbjNxM0RzYk02a3FINEs2TlZLeGFUcUpfSFcxOHpDX0p1UGp0aUlLSEhIcGtMU2d5ZE9IakxvVmp5Q1FMTGh5UnpIMEM0WkpaS3BOLUF1NmVBMXJCVkxac1NzZHlXb2xCMzZtUV9WLUlEejJuZXkwRmtGR1lVN0xCSjVrTHEzajNOWXhmUg?oc=5",
-      "source": "Vocal",
-      "publishedAt": "2026-11-28T17:50:56.000Z",
-      "latestAt": "2026-11-28T17:50:56.000Z",
-      "firstSeenAt": "2026-11-28T18:04:41.741Z",
-      "outlets": 1,
-      "outletNames": [
-        "Vocal"
-      ],
-      "score": 1
-    },
-    {
-      "id": "0c3e873ba983",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DWP Cyber Incident: 4 Services Down, Payments Unaffected",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc2UxUUlRRURFZmNKVmhVVGZUSUZ6SmR3QUZIR2s5V08xa2hBMFU4dUx5VWVEYWV4d2gwUHFUWWxoWjZhVUF5Tm9rSm04aW11b1hNS0FiM25uM01DY3kzVER6U1BHbDN4VU9BMmgyQ1NJS1E0Tlg3NWhzakRqWHNGY0MyZWs5bkRyR2QwbjBHT2JjVGM?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-11-28T17:50:08.000Z",
-      "latestAt": "2026-11-28T17:50:08.000Z",
-      "firstSeenAt": "2026-11-28T18:04:41.741Z",
-      "outlets": 1,
-      "outletNames": [
-        "shattered.io"
       ],
       "score": 1
     },
@@ -1771,6 +1769,22 @@
         "Digg"
       ],
       "score": 0.97
+    },
+    {
+      "id": "84e8a5672e75",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Friday morning power outage connected to Sentry generator room problem",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb25SUnRQUWhqdlROM3lTZG04Wi1peGdLeUF1ODZfeVFtZkFSZlM2ZWM3Q0l2Y3kzNDJBNDk4N2NhUGYxcGlYZ2xOTEJTVUlBemI0X3VVS0tqUkFVc3BRYkpNRlJZVE5kUkYzdzR2T0Iwdi04N2tFSE1YVnNvMTNFbERuSGJFRFpTbjZsR2RnRGhmbHQzbGF1TGc4bw?oc=5",
+      "source": "Point/Plover Metro Wire",
+      "publishedAt": "2026-11-29T15:11:03.000Z",
+      "latestAt": "2026-11-29T15:11:03.000Z",
+      "firstSeenAt": "2026-11-29T17:53:17.377Z",
+      "outlets": 1,
+      "outletNames": [
+        "Point/Plover Metro Wire"
+      ],
+      "score": 0.95
     },
     {
       "id": "5868039b73d6",
