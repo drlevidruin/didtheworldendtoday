@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-29T02:13:08.838Z",
+  "buildTime": "2026-11-29T02:35:59.057Z",
   "etDate": "2026-11-28",
-  "etStamp": "2026-11-28 21:13 ET",
+  "etStamp": "2026-11-28 21:35 ET",
   "score": 67,
   "fired": [
     "flights",
@@ -47,14 +47,14 @@
     "date": "2026-11-16",
     "score": 80
   },
-  "headlinesRead": 1025,
-  "lastSuccessAt": "2026-11-29T02:13:08.838Z",
+  "headlinesRead": 435,
+  "lastSuccessAt": "2026-11-29T02:35:59.057Z",
   "rollingFallback": false,
   "cats": {
     "earth": 13,
-    "hacks": 43,
+    "hacks": 42,
     "internet": 5,
-    "grid": 14,
+    "grid": 15,
     "sun": 3,
     "flights": 8,
     "germs": 5,
@@ -166,13 +166,12 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 2,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "Afghanistan school blast kills 7 students, injures up to 99",
-        "At least 10 reported killed across Ukraine as Russia downs near-record number of drones"
+        "Afghanistan school blast kills 7 students, injures up to 99"
       ]
     },
     "holdUntil": null,
@@ -180,20 +179,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 752,
-      "error": null,
-      "lastOkAt": "2026-11-29T02:13:08.838Z"
+      "count": 169,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 7 of 26 queries)",
+      "lastOkAt": "2026-11-29T02:35:59.057Z"
     },
     "bing": {
       "ok": true,
-      "count": 239,
+      "count": 233,
       "error": null,
-      "lastOkAt": "2026-11-29T02:13:08.838Z"
+      "lastOkAt": "2026-11-29T02:35:59.057Z"
     },
     "gdelt": {
       "ok": false,
@@ -205,56 +204,55 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-11-29T02:13:08.838Z"
+      "lastOkAt": "2026-11-29T02:35:59.057Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-29T02:13:08.838Z"
+      "lastOkAt": "2026-11-29T02:35:59.057Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T02:13:08.838Z"
+      "lastOkAt": "2026-11-29T02:35:59.057Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T02:13:08.838Z"
+      "lastOkAt": "2026-11-29T02:35:59.057Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T02:13:08.838Z"
+      "lastOkAt": "2026-11-29T02:35:59.057Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T02:13:08.838Z"
+      "lastOkAt": "2026-11-29T02:35:59.057Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T01:20:53.337Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-11-29T02:35:59.057Z"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-11-29T02:13:08.838Z"
+      "lastOkAt": "2026-11-29T02:35:59.057Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T02:13:08.838Z"
+      "lastOkAt": "2026-11-29T02:35:59.057Z"
     }
   },
   "stories": [
@@ -1124,6 +1122,24 @@
       "score": 1.66
     },
     {
+      "id": "6f3c37ba0f87",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Map Shows Where Thousands Still Without Power After Thanksgiving Storms",
+      "url": "https://www.newsweek.com/map-shows-where-thousands-still-without-power-after-thanksgiving-storms-12775509",
+      "source": "Newsweek",
+      "publishedAt": "2026-11-28T05:12:00.000Z",
+      "latestAt": "2026-11-28T09:43:00.000Z",
+      "firstSeenAt": "2026-11-29T02:35:59.057Z",
+      "outlets": 3,
+      "outletNames": [
+        "Newsweek",
+        "CBS News",
+        "Yahoo"
+      ],
+      "score": 1.66
+    },
+    {
       "id": "af05b6a0b38f",
       "cat": "hacks",
       "kind": "news",
@@ -1156,6 +1172,23 @@
         "WJLA"
       ],
       "score": 1.62
+    },
+    {
+      "id": "f702af995aff",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers breach Air Force flagship Cloud One computing platform",
+      "url": "https://gazette.com/2026/11/28/hackers-breach-air-force-flagship-cloud-one-computing-platform/",
+      "source": "The Gazette",
+      "publishedAt": "2026-11-28T11:11:00.000Z",
+      "latestAt": "2026-11-28T18:18:32.000Z",
+      "firstSeenAt": "2026-11-29T02:35:59.057Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Gazette",
+        "The Business Standard"
+      ],
+      "score": 1.49
     },
     {
       "id": "4a89ce93752e",
@@ -1221,6 +1254,23 @@
         "Dosya Haber"
       ],
       "score": 1.34
+    },
+    {
+      "id": "cdbafa021d88",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "url": "https://www.usnews.com/news/politics/articles/2026-11-28/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted",
+      "source": "U.S. News & World Report",
+      "publishedAt": "2026-11-28T04:34:00.000Z",
+      "latestAt": "2026-11-28T09:34:00.000Z",
+      "firstSeenAt": "2026-11-29T02:35:59.057Z",
+      "outlets": 2,
+      "outletNames": [
+        "U.S. News & World Report",
+        "Associated Press News"
+      ],
+      "score": 1.27
     },
     {
       "id": "71bbe2889970",
@@ -1767,22 +1817,6 @@
       "score": 1
     },
     {
-      "id": "e03b6924a1ec",
-      "cat": "weather",
-      "kind": "news",
-      "title": "NES outlines changes after January ice storm left more than 230,000 without power",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMW1seXVDVTJVYW9QT29mU3prU2twb1pGeVBwdW9pbjRySUVJRmExd0ZLYTBFUk11VjQ0WThZcGRTSGljYXdFRnUyV0V4cHVQblAxRTVTOG9ibU91ZTZJWlZ2ZVF3SmxfdFdNREpGMVpJbVNfRjIxazJLX09jaElqZ1YyQ1l6RElkWDJZOGF5LU9kOW9Xb3F3eVY3Y3h6dUNLNnZ5Y3VxaEFiX2dKMEpfWmFsMzVwMk9vaFdPbGVqSWpRM2VY?oc=5",
-      "source": "WSMV",
-      "publishedAt": "2026-11-28T04:14:00.000Z",
-      "latestAt": "2026-11-28T04:14:00.000Z",
-      "firstSeenAt": "2026-11-28T04:18:58.012Z",
-      "outlets": 1,
-      "outletNames": [
-        "WSMV"
-      ],
-      "score": 1
-    },
-    {
       "id": "e398910a6e7d",
       "cat": "germs",
       "kind": "news",
@@ -1795,54 +1829,6 @@
       "outlets": 1,
       "outletNames": [
         "Sequoyah County Times"
-      ],
-      "score": 1
-    },
-    {
-      "id": "ea63bd206f8c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "FIFA Cyberattack: 0 Counts, 0 Dates, 12 GB Claimed",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTjQ3WEV0VGN4em8yWHY1OFRDcE85VjlESVYwaVhDOFJsbVVRcGliSF8yRzM2Tko3Wk9wMmJuQUh1Y2dHNDBTYUZrT0Z5UEFNMEd4QjhtemkzVkl3YWZpcGgzU1U3Q0YybElydjJ6RG9NRXdHZUdPQUdDWlZEZFRVU1JtajltR1hzQ1pSbER1OXJmTWVIYlh3c2R4NTdUU0hf?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-11-28T04:00:07.000Z",
-      "latestAt": "2026-11-28T04:00:07.000Z",
-      "firstSeenAt": "2026-11-28T04:02:26.891Z",
-      "outlets": 1,
-      "outletNames": [
-        "shattered.io"
-      ],
-      "score": 1
-    },
-    {
-      "id": "021d418d04f9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Suspected Vietnam-linked hackers hit Southeast Asian governments, SOCRadar says",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcHhPOXZ0OW9GVU5KQm0yOTVHUWlETGdjQWJlejBBSDdOcGM0VDhTbDFuM1pMbjF4ZjFFTk1IaS1FUTh3TmU5dDVRMFRUOE0yWVJ2OHJaTnZhOWcyU09PZzBKenkyNmszd2x3b0wxQkZnZlRVUkNacWJuejJ5bVVnbGV5WXN3X3hpUHVMRGcwN0JGekRSWUtBS2lWd2NvZ1NfaWVrTEVKMHRidUMwVnc?oc=5",
-      "source": "Cryptopolitan",
-      "publishedAt": "2026-11-28T03:50:19.000Z",
-      "latestAt": "2026-11-28T03:50:19.000Z",
-      "firstSeenAt": "2026-11-28T04:02:26.891Z",
-      "outlets": 1,
-      "outletNames": [
-        "Cryptopolitan"
-      ],
-      "score": 1
-    },
-    {
-      "id": "37ad64dc0231",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "1Password data breach included some customer info, internal source code",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX2xmeVdiRGN6RnFMVFQwT3ZIWHduYnU0bWg1bWx2d3RzWi1jY2RqWm1TbktjWlo2alRrOWVkQ21LVVNpQWpUYzZpaHZGbGFpcG1IY1d1MXpNaW16ZHlicnNQazN2aGZpSy13ZHJGelQ2MC1MeUV0SGp0dGFUZVlBWkdmT2tlaFExakZvd3NZanVLX2JLT2NZZ2ZYajBaaWw2M29BNzNZWmNFaUdacWlDYnhMcVFVcjRI?oc=5",
-      "source": "CSO Online",
-      "publishedAt": "2026-11-28T03:45:00.000Z",
-      "latestAt": "2026-11-28T03:46:12.000Z",
-      "firstSeenAt": "2026-11-28T03:47:25.279Z",
-      "outlets": 1,
-      "outletNames": [
-        "CSO Online"
       ],
       "score": 1
     },
@@ -1963,6 +1949,24 @@
         "CoinMarketCap"
       ],
       "score": 0.81
+    },
+    {
+      "id": "6fefa2b7a310",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Florida golf course devastated by Hurricane Ian unveils $5.6 million transformation",
+      "url": "https://golfweek.usatoday.com/story/sports/golf/courses/2026/11/28/florida-golf-course-storm-surge-gets-5-million-overhaul/92994230007/",
+      "source": "Golfweek",
+      "publishedAt": "2026-11-28T13:01:00.000Z",
+      "latestAt": "2026-11-28T13:01:00.000Z",
+      "firstSeenAt": "2026-11-29T02:35:59.057Z",
+      "outlets": 1,
+      "outletNames": [
+        "Golfweek"
+      ],
+      "score": 0.77,
+      "quiet": true,
+      "quietReason": "headline mentions hurricane"
     },
     {
       "id": "2fa8398d12b5",
