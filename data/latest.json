@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-29T20:53:45.157Z",
+  "buildTime": "2026-11-29T21:08:47.293Z",
   "etDate": "2026-11-29",
-  "etStamp": "2026-11-29 15:53 ET",
+  "etStamp": "2026-11-29 16:08 ET",
   "score": 87,
   "fired": [
     "flights",
@@ -49,13 +49,13 @@
     "date": "2026-11-29",
     "score": 87
   },
-  "headlinesRead": 1050,
-  "lastSuccessAt": "2026-11-29T20:53:45.157Z",
+  "headlinesRead": 1044,
+  "lastSuccessAt": "2026-11-29T21:08:47.293Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 12,
+    "flights": 13,
     "space": 1,
-    "hacks": 43,
+    "hacks": 42,
     "grid": 18,
     "germs": 4,
     "markets": 3,
@@ -76,8 +76,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 2.67,
-      "time": "2026-11-29T15:00:00.000Z",
+      "value": 1.33,
+      "time": "2026-11-29T18:00:00.000Z",
       "max24": 3.67
     },
     "asteroid": {
@@ -92,9 +92,19 @@
     "faa": {
       "groundStops": [
         {
+          "airport": "EWR",
+          "hub": true,
+          "reason": "airport volume"
+        },
+        {
           "airport": "HPN",
           "hub": false,
           "reason": "airport volume"
+        },
+        {
+          "airport": "AUS",
+          "hub": false,
+          "reason": "runway construction"
         }
       ],
       "nationwide": false,
@@ -192,15 +202,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 776,
+      "count": 772,
       "error": null,
-      "lastOkAt": "2026-11-29T20:53:45.157Z"
+      "lastOkAt": "2026-11-29T21:08:47.293Z"
     },
     "bing": {
       "ok": true,
-      "count": 239,
+      "count": 237,
       "error": null,
-      "lastOkAt": "2026-11-29T20:53:45.157Z"
+      "lastOkAt": "2026-11-29T21:08:47.293Z"
     },
     "gdelt": {
       "ok": false,
@@ -212,37 +222,37 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-11-29T20:53:45.157Z"
+      "lastOkAt": "2026-11-29T21:08:47.293Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T20:53:45.157Z"
+      "lastOkAt": "2026-11-29T21:08:47.293Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T20:53:45.157Z"
+      "lastOkAt": "2026-11-29T21:08:47.293Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-29T20:53:45.157Z"
+      "lastOkAt": "2026-11-29T21:08:47.293Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-11-29T20:53:45.157Z"
+      "lastOkAt": "2026-11-29T21:08:47.293Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T20:53:45.157Z"
+      "lastOkAt": "2026-11-29T21:08:47.293Z"
     },
     "x": {
       "ok": true,
@@ -255,16 +265,39 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T20:53:45.157Z"
+      "lastOkAt": "2026-11-29T21:08:47.293Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T20:53:45.157Z"
+      "lastOkAt": "2026-11-29T21:08:47.293Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:EWR:2026-11-29",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at EWR (airport volume)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-29T21:08:47.293Z",
+      "latestAt": "2026-11-29T21:08:47.293Z",
+      "firstSeenAt": "2026-11-29T21:08:47.293Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "EWR",
+        "hub": true,
+        "nationwide": false,
+        "reason": "airport volume"
+      }
+    },
     {
       "id": "sig:faa-stop:SFO:2026-11-29",
       "cat": "flights",
@@ -348,29 +381,6 @@
       "signal": {
         "type": "faa-ground-stop",
         "airport": "HPN",
-        "hub": false,
-        "nationwide": false,
-        "reason": "airport volume"
-      }
-    },
-    {
-      "id": "sig:faa-stop:DJT:2026-11-29",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at DJT (airport volume)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-11-29T19:23:30.069Z",
-      "latestAt": "2026-11-29T19:23:30.069Z",
-      "firstSeenAt": "2026-11-29T19:23:30.069Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "DJT",
         "hub": false,
         "nationwide": false,
         "reason": "airport volume"
@@ -518,6 +528,29 @@
       "score": 1.4
     },
     {
+      "id": "sig:faa-stop:DJT:2026-11-29",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at DJT (airport volume)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-29T19:23:30.069Z",
+      "latestAt": "2026-11-29T19:23:30.069Z",
+      "firstSeenAt": "2026-11-29T19:23:30.069Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "DJT",
+        "hub": false,
+        "nationwide": false,
+        "reason": "airport volume"
+      }
+    },
+    {
       "id": "sig:faa-stop:AUS:2026-11-29",
       "cat": "flights",
       "kind": "signal",
@@ -644,22 +677,6 @@
       "score": 1.37
     },
     {
-      "id": "7246bd4d8ec7",
-      "cat": "flights",
-      "kind": "news",
-      "title": "US flights grounded nationwide as air traffic control communications fail",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNk9RQm1zelpFaTBsQklkZy14QVR4Y2V5ZkI3NGNKbzdQenlneDNtM09XNkxSeFMtalBlOXJOckI3Yk1RMUJGWGZGOU9fWU0wSGhQVkVjUzVKbklROFE5SmxJbHFkeXFrVVUzTzktZEFNWDlIc3N4VlpJZWthaTY1MVlObTVhXy1vX2hzVXdnSXVVVllFUzZ2dkVoSVlMdzF6ODNOdFlBN1N1S2h5Zmc?oc=5",
-      "source": "Herald.Wales",
-      "publishedAt": "2026-11-29T02:22:50.000Z",
-      "latestAt": "2026-11-29T02:22:50.000Z",
-      "firstSeenAt": "2026-11-29T04:06:20.919Z",
-      "outlets": 1,
-      "outletNames": [
-        "Herald.Wales"
-      ],
-      "score": 1.36
-    },
-    {
       "id": "9d53c469dd5d",
       "cat": "earth",
       "kind": "news",
@@ -690,6 +707,22 @@
         "The Daily Galaxy on MSN"
       ],
       "score": 1.2
+    },
+    {
+      "id": "4bb638eaed2f",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bird flu hits Clatsop County as Northwest cases mount: Backyard flock owners urged to take precautions; human infections remain rare",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMWczanFTcG5qV2tEUDlBMms0LWp1Y1BkU2J1aHJEYkpCRjVZTTB5ZlNXVERla21sb3hFX3l3dTNBUGhySnZOekZibW1HZ1ZBQzhBeDJHMGFYY0VRWHJzUzFzenFwUkNpVTdiaTR4UWZzdnFoRDlEOUIweHdJRDQ3bVlEbHg0UC1ESWdvR0RxSkd5Z0RnY3JZWVhUUmlSa0ZVNmFDejJ2NnJ2Zm9OWkZaZnFyd3gwSWNWclI3aVFKUVY0YWs1ZzUyZTNLdXVDZGFHS1pVdWlkenRuQ1JkLUZsaGFjcHlYQkl4Y1JiWnUycnVHSEotR3d0WV9GTk5jaTA?oc=5",
+      "source": "Chinook Observer",
+      "publishedAt": "2026-11-29T20:55:47.000Z",
+      "latestAt": "2026-11-29T20:55:47.000Z",
+      "firstSeenAt": "2026-11-29T21:08:47.293Z",
+      "outlets": 1,
+      "outletNames": [
+        "Chinook Observer"
+      ],
+      "score": 1
     },
     {
       "id": "f8607fbd18a6",
@@ -800,22 +833,6 @@
       "outlets": 1,
       "outletNames": [
         "The Korea Daily"
-      ],
-      "score": 1
-    },
-    {
-      "id": "f98a1325a12c",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Solar storm of 1859 powered telegraphs, enabling messages without batteries",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFpzMm02OFVhQ3dFN3d3dURRaWpxQy0wSGlaX0lYbUM2anlKVDlWSkZNYS16VjdDWTd6NWZvUjJEUkxXcWRQd0c2SGJiaXE5RFdxZU1tMHFkQVlzTkRsSzFVVlByaVF0YnBYMkNVOUFLU3FtdEFyOWpuT0hWb3NRSTUxb09IRFZMWXpyQVBpa0ZXeGtCTzJLdjFQTzczRDZPV0Zv?oc=5",
-      "source": "FlipItMoney",
-      "publishedAt": "2026-11-29T02:52:24.000Z",
-      "latestAt": "2026-11-29T02:52:24.000Z",
-      "firstSeenAt": "2026-11-29T03:06:12.987Z",
-      "outlets": 1,
-      "outletNames": [
-        "FlipItMoney"
       ],
       "score": 1
     },
@@ -956,39 +973,20 @@
       "score": 1.72
     },
     {
-      "id": "12b713be35cd",
-      "cat": "hacks",
+      "id": "7246bd4d8ec7",
+      "cat": "flights",
       "kind": "news",
-      "title": "College Board says cyberattack exposed some users’ basic data",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQemVMSERLb0dDWEdwWS1LV051NnFIU0JkOERfUEdyb3hieUozR3NQQjRRellTdmwza0tjRlFYdjFmSHhJV2xTOXdqdmtlRGhOY3pqblh1V2JyZ1Y1eFJXQ2xEUW55MDJ5Ul9tMlJrQWZURlBOcW5UZV9aNXhrQTd3dmEwMA?oc=5",
-      "source": "Mezha.net",
-      "publishedAt": "2026-11-28T23:14:09.000Z",
-      "latestAt": "2026-11-29T20:20:44.000Z",
-      "firstSeenAt": "2026-11-29T20:53:45.157Z",
-      "outlets": 3,
+      "title": "US flights grounded nationwide as air traffic control communications fail",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNk9RQm1zelpFaTBsQklkZy14QVR4Y2V5ZkI3NGNKbzdQenlneDNtM09XNkxSeFMtalBlOXJOckI3Yk1RMUJGWGZGOU9fWU0wSGhQVkVjUzVKbklROFE5SmxJbHFkeXFrVVUzTzktZEFNWDlIc3N4VlpJZWthaTY1MVlObTVhXy1vX2hzVXdnSXVVVllFUzZ2dkVoSVlMdzF6ODNOdFlBN1N1S2h5Zmc?oc=5",
+      "source": "Herald.Wales",
+      "publishedAt": "2026-11-29T02:22:50.000Z",
+      "latestAt": "2026-11-29T02:22:50.000Z",
+      "firstSeenAt": "2026-11-29T04:06:20.919Z",
+      "outlets": 1,
       "outletNames": [
-        "Mezha.net",
-        "Digg",
-        "cedarnews.net"
+        "Herald.Wales"
       ],
-      "score": 1.65
-    },
-    {
-      "id": "9ad84880aa54",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "How North Korea built the world’s best army of hackers",
-      "url": "https://krdo.com/news/national-world/cnn-world/2026/11/28/how-north-korea-built-the-worlds-best-army-of-hackers/",
-      "source": "KRDO",
-      "publishedAt": "2026-11-28T21:00:00.000Z",
-      "latestAt": "2026-11-29T05:00:15.000Z",
-      "firstSeenAt": "2026-11-29T12:22:29.833Z",
-      "outlets": 2,
-      "outletNames": [
-        "KRDO",
-        "CNN"
-      ],
-      "score": 1.49
+      "score": 1.36
     },
     {
       "id": "0ba9c346dff3",
@@ -1039,6 +1037,22 @@
       "score": 1.21
     },
     {
+      "id": "24209b184495",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DWP still 'working to bring services back online' after cyber attack locked out millions",
+      "url": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122",
+      "source": "Sky News",
+      "publishedAt": "2026-11-29T12:46:00.000Z",
+      "latestAt": "2026-11-29T12:46:00.000Z",
+      "firstSeenAt": "2026-11-29T21:08:47.293Z",
+      "outlets": 1,
+      "outletNames": [
+        "Sky News"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "8cd135f9648b",
       "cat": "hacks",
       "kind": "news",
@@ -1055,20 +1069,20 @@
       "score": 1.2
     },
     {
-      "id": "0339d6561712",
+      "id": "c7d2662767af",
       "cat": "hacks",
       "kind": "news",
-      "title": "Department for Work and Pensions hit by cyberattack as millions STILL unable to access benefits",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcW1qN2lWRWdvZS1kRGQ4RXRJMnFTc1pnRUw5YmtNOUJab0Y4Rzg1OEkzZ3BKb09BZFNXa2FLd2NSSjZqTXVTVjRwZ05zQnFwblhoZzd5LUtsWHFwRnB5VUxQdDhsN1JocEJYcEtoaDh3Q3l4LUgwVnl1bkdzWmlRQ1FMdFpkY2ExcmtqVS1xSlo0NFBRdlJtVnd6d0lRcEJNYzRwM0RyeHhURWY0bW1EUGNoX3NpUk5oalhveG9weHYzdw?oc=5",
-      "source": "GB News",
-      "publishedAt": "2026-11-29T10:33:33.000Z",
-      "latestAt": "2026-11-29T10:33:33.000Z",
-      "firstSeenAt": "2026-11-29T20:53:45.157Z",
+      "title": "Feds to give GovGuam back $1M stolen in cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOU1mY0lxbTdFX2hRLUhydThEWll2UzI0Y1ZDWEQ2Zm1jdjdfbkRYV0NKMXFmNXZRYVhJUnkzUFotejdnQnZhMjh2TU9TWFF6T3VrNlMtclFrOHpkR0h6UVBYa3VWS1pCNXZaYXhBaWY0c29CUFhJT1ZfZTJ3RGxxUmVNZHpGLTZ1Vmx1RzlVY2hZSmRPOFBETng4M2hTRlcyTTJQb0YtSzFSNXZkLTBzN0hqNlFldGJOQzdvdmhqWDVsQTl4TndDRw?oc=5",
+      "source": "guampdn.com",
+      "publishedAt": "2026-11-29T21:00:00.000Z",
+      "latestAt": "2026-11-29T21:00:00.000Z",
+      "firstSeenAt": "2026-11-29T21:08:47.293Z",
       "outlets": 1,
       "outletNames": [
-        "GB News"
+        "guampdn.com"
       ],
-      "score": 1.16
+      "score": 1
     },
     {
       "id": "00ad5eec152e",
@@ -1551,6 +1565,22 @@
       "score": 1
     },
     {
+      "id": "f98a1325a12c",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Solar storm of 1859 powered telegraphs, enabling messages without batteries",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFpzMm02OFVhQ3dFN3d3dURRaWpxQy0wSGlaX0lYbUM2anlKVDlWSkZNYS16VjdDWTd6NWZvUjJEUkxXcWRQd0c2SGJiaXE5RFdxZU1tMHFkQVlzTkRsSzFVVlByaVF0YnBYMkNVOUFLU3FtdEFyOWpuT0hWb3NRSTUxb09IRFZMWXpyQVBpa0ZXeGtCTzJLdjFQTzczRDZPV0Zv?oc=5",
+      "source": "FlipItMoney",
+      "publishedAt": "2026-11-29T02:52:24.000Z",
+      "latestAt": "2026-11-29T02:52:24.000Z",
+      "firstSeenAt": "2026-11-29T03:06:12.987Z",
+      "outlets": 1,
+      "outletNames": [
+        "FlipItMoney"
+      ],
+      "score": 1
+    },
+    {
       "id": "2a5bb792ea71",
       "cat": "hacks",
       "kind": "news",
@@ -1873,22 +1903,6 @@
       "score": 0.83
     },
     {
-      "id": "1a0ddab0e731",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Health report highlights bird flu, fertility concerns and vitamin D research",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdzE0dExYcGVvMlpKQkxNQzY0Rk16NUxfeE81NlIzWlgxUUVLTUk3aks4cVpQY3dKdlh4ZWFmeVBPbEpJaGRhNzlKWHZJWUdBVVV6a1YzejZYcFlJdmpzTWFLWGozTlA3bS1VNHZCNXVRRl9Ud1pGU1lDRGhOdENTNF8xVWZoTTJRZVVWUnBwcnM5REJtT3dKeXkxektpUEY1MUNHcE9Ic19ZQUJIUHd6UVM0RTExdlV4YnZTd2wxQVJmWGpzWE0tVmpXa2xvc2Q4LWMtUkZuakJHWHZ4MUl5T3lWOGk1dTQzaXc?oc=5",
-      "source": "cbs19.tv",
-      "publishedAt": "2026-11-29T05:28:39.000Z",
-      "latestAt": "2026-11-29T05:28:39.000Z",
-      "firstSeenAt": "2026-11-29T20:08:42.444Z",
-      "outlets": 1,
-      "outletNames": [
-        "cbs19.tv"
-      ],
-      "score": 0.76
-    },
-    {
       "id": "9f2e40321bb1",
       "cat": "animals",
       "kind": "news",
@@ -1896,7 +1910,7 @@
       "url": "https://www.msn.com/en-us/money/general/we-found-a-sleepy-swarm-of-bees-on-the-ground/vi-AA2iuhC4",
       "source": "YouTube on MSN",
       "publishedAt": "2026-11-29T05:00:00.000Z",
-      "latestAt": "2026-11-29T05:00:00.000Z",
+      "latestAt": "2026-11-29T13:00:00.000Z",
       "firstSeenAt": "2026-11-29T20:53:45.157Z",
       "outlets": 1,
       "outletNames": [
