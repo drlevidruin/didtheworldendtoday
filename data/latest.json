@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-29T20:23:37.509Z",
+  "buildTime": "2026-11-29T20:38:49.123Z",
   "etDate": "2026-11-29",
-  "etStamp": "2026-11-29 15:23 ET",
+  "etStamp": "2026-11-29 15:38 ET",
   "score": 81,
   "fired": [
     "flights",
@@ -48,20 +48,20 @@
     "date": "2026-11-29",
     "score": 81
   },
-  "headlinesRead": 1038,
-  "lastSuccessAt": "2026-11-29T20:23:37.509Z",
+  "headlinesRead": 1043,
+  "lastSuccessAt": "2026-11-29T20:38:49.123Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 13,
+    "flights": 12,
     "space": 1,
-    "hacks": 44,
-    "grid": 17,
+    "hacks": 41,
+    "grid": 19,
     "germs": 4,
     "markets": 3,
     "weather": 4,
     "earth": 4,
     "sun": 3,
-    "internet": 4,
+    "internet": 6,
     "animals": 2,
     "ai": 1
   },
@@ -90,6 +90,11 @@
     },
     "faa": {
       "groundStops": [
+        {
+          "airport": "HPN",
+          "hub": false,
+          "reason": "airport volume"
+        },
         {
           "airport": "SFO",
           "hub": true,
@@ -186,20 +191,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 762,
+      "count": 771,
       "error": null,
-      "lastOkAt": "2026-11-29T20:23:37.509Z"
+      "lastOkAt": "2026-11-29T20:38:49.123Z"
     },
     "bing": {
       "ok": true,
-      "count": 240,
+      "count": 237,
       "error": null,
-      "lastOkAt": "2026-11-29T20:23:37.509Z"
+      "lastOkAt": "2026-11-29T20:38:49.123Z"
     },
     "gdelt": {
       "ok": false,
@@ -211,55 +216,56 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-11-29T20:23:37.509Z"
+      "lastOkAt": "2026-11-29T20:38:49.123Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T20:23:37.509Z"
+      "lastOkAt": "2026-11-29T20:38:49.123Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T20:23:37.509Z"
+      "lastOkAt": "2026-11-29T20:38:49.123Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-29T20:23:37.509Z"
+      "lastOkAt": "2026-11-29T20:38:49.123Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-11-29T20:23:37.509Z"
+      "lastOkAt": "2026-11-29T20:38:49.123Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T20:23:37.509Z"
+      "lastOkAt": "2026-11-29T20:38:49.123Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T20:23:37.509Z"
+      "lastOkAt": "2026-11-29T20:23:37.509Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T20:23:37.509Z"
+      "lastOkAt": "2026-11-29T20:38:49.123Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T20:23:37.509Z"
+      "lastOkAt": "2026-11-29T20:38:49.123Z"
     }
   },
   "stories": [
@@ -329,6 +335,29 @@
       "score": 3.6
     },
     {
+      "id": "sig:faa-stop:HPN:2026-11-29",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at HPN (airport volume)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-29T20:38:49.123Z",
+      "latestAt": "2026-11-29T20:38:49.123Z",
+      "firstSeenAt": "2026-11-29T20:38:49.123Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "HPN",
+        "hub": false,
+        "nationwide": false,
+        "reason": "airport volume"
+      }
+    },
+    {
       "id": "sig:faa-stop:DJT:2026-11-29",
       "cat": "flights",
       "kind": "signal",
@@ -350,49 +379,6 @@
         "nationwide": false,
         "reason": "airport volume"
       }
-    },
-    {
-      "id": "sig:faa-stop:AUS:2026-11-29",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at AUS (WIND)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-11-29T18:08:20.907Z",
-      "latestAt": "2026-11-29T18:08:20.907Z",
-      "firstSeenAt": "2026-11-29T18:08:20.907Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "AUS",
-        "hub": false,
-        "nationwide": false,
-        "reason": "WIND"
-      }
-    },
-    {
-      "id": "0a9a942aadbe",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage affects 14,458 SMUD customers in South Sacramento",
-      "url": "https://www.cbsnews.com/sacramento/news/smud-power-outage-south-sacramento/",
-      "source": "CBS News",
-      "publishedAt": "2026-11-28T20:35:02.000Z",
-      "latestAt": "2026-11-29T18:23:37.000Z",
-      "firstSeenAt": "2026-11-28T20:50:03.717Z",
-      "outlets": 5,
-      "outletNames": [
-        "Hoodline",
-        "CBS News",
-        "FOX40",
-        "cedarnews.net",
-        "Yahoo"
-      ],
-      "score": 3.31
     },
     {
       "id": "986182f99320",
@@ -503,6 +489,23 @@
       "score": 1.73
     },
     {
+      "id": "524e91eacde6",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Hundreds across Central PA still dealing with power outages from Thanksgiving storm",
+      "url": "https://www.yahoo.com/news/weather-news/articles/hundreds-across-central-pa-still-160855947.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-11-29T08:08:00.000Z",
+      "latestAt": "2026-11-29T11:08:55.000Z",
+      "firstSeenAt": "2026-11-29T17:53:17.377Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "ABC27"
+      ],
+      "score": 1.67
+    },
+    {
       "id": "5650bfaa42ff",
       "cat": "weather",
       "kind": "news",
@@ -517,6 +520,29 @@
         "Expats.cz"
       ],
       "score": 1.4
+    },
+    {
+      "id": "sig:faa-stop:AUS:2026-11-29",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at AUS (WIND)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-29T18:08:20.907Z",
+      "latestAt": "2026-11-29T18:08:20.907Z",
+      "firstSeenAt": "2026-11-29T18:08:20.907Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "AUS",
+        "hub": false,
+        "nationwide": false,
+        "reason": "WIND"
+      }
     },
     {
       "id": "34b20bb26e59",
@@ -571,23 +597,6 @@
         "The Sun"
       ],
       "score": 2.02
-    },
-    {
-      "id": "524e91eacde6",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Hundreds across Central PA still dealing with power outages from Thanksgiving storm",
-      "url": "https://www.yahoo.com/news/weather-news/articles/hundreds-across-central-pa-still-160855947.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-11-29T08:08:00.000Z",
-      "latestAt": "2026-11-29T11:08:55.000Z",
-      "firstSeenAt": "2026-11-29T17:53:17.377Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "ABC27"
-      ],
-      "score": 1.67
     },
     {
       "id": "8fb286d459c9",
@@ -654,22 +663,6 @@
       "score": 1.24
     },
     {
-      "id": "f17350fb82e1",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Weather and Record Traffic, Not New FAA Outage, Driving 2026 Thanksgiving Flight Delays",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0VEb0VpU1h3N0hkZ092VlJ2UktkWi11QXluUFpzU2l1RDVERDFYRko4Z0M5OGtWM1NhZ0M2cV8zaTZWT1FocGNNb2Q5UWlSdFVwaU1PRnBxTUFzQWM3LW5jcGdCclJJWk5tTm5JQjJabUhxdU5kZEdMM2FBUkIzbEtJdC1fNHJwWGJzNzVfd042VU9rMEstRC1zZndKcTlFS0NYb1lPaXhJR2pQbUQtSUI3MW4?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-11-29T13:17:44.000Z",
-      "latestAt": "2026-11-29T13:17:44.000Z",
-      "firstSeenAt": "2026-11-29T20:23:37.509Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
-      ],
-      "score": 1.23
-    },
-    {
       "id": "c65da6427bcf",
       "cat": "sun",
       "kind": "news",
@@ -725,11 +718,27 @@
       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQTmxFcmlpYVpqVVhSQ21WV2txQWw4ZlBmMXFmLVFrSE9HZXFJclc3VmJUM0FpWFhnRkRpcExXSGp0YzJ0MzQ1Snh6MW1wUlpVU2tqYkFHR25YVXdzYTVaX0tiNkRsRW9pRGpOQUpaaXl4Ym9ub1FVS1pONzk1Z1J4TFViVmVTMC1Fd2JSRG02NlhjUnVjcWRNVjMyRE9XYWM0YTNDWm9KYnhUVHBZUWhqU1AyTklHMjE5RERSdHJxZXh2XzhXRWliSDBWTmctYW9LYlhwN2RtSnJBWi1Yb1o5SHhWQmlYN0U4UGlvSWNmenpKWE5FUlBCN2w4V3k4Z0ZnYkVpSWduUjVJQXlxaDRWSm5iYmpSTldjMFZzLWVvVGVENnV5bmxWZW1vcGjSAbICQVVfeXFMT1BpU19WMkFPRmVsckJZZEFOb3hoMFhVeW1mUWxlemJGTkFPX2p2ZHNkbklmSVRueVFHWW1uRURmQXBJODdwTnp5SGt6TzFIQWZZbnJXaENoLVBjNERXWGE0UnpvTTJMNUlCMDl3ZzJraU5Ec09GbFQwWFkzTmgwekZfOV9tTmxrYjBZZTlrak1DV2t0LWNSZUdybHFWbEFXeVhLWXk2S2RkQzdwWW45OURKUVFWbUs2OTUtOEw1UjN6QlJFbDlsVzI3TG1QdGlhNjlRUzhUVm1HaVQ4ZmZubm9oakw5cDFsRVVtQkdHelhtZ2x3UzFZdmpmdGJBZ0xSMXExcXZiaXNDdjFfQkpSdkhVMTdiSUhmdWVCaVNQNi15S1hDNV9uTFhnRHdDYmZjLURn?oc=5",
       "source": "The Sunday Guardian",
       "publishedAt": "2026-11-29T19:42:22.000Z",
-      "latestAt": "2026-11-29T19:42:22.000Z",
+      "latestAt": "2026-11-29T19:49:12.000Z",
       "firstSeenAt": "2026-11-29T19:53:32.392Z",
       "outlets": 1,
       "outletNames": [
         "The Sunday Guardian"
+      ],
+      "score": 1
+    },
+    {
+      "id": "ddd51094adcc",
+      "cat": "grid",
+      "kind": "news",
+      "title": "More than 3,800 without power in New Orleans",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNQ2xsTDhYYW5vRXkzbUhLUkQxYjh3cmZiUE5wSTVyR092VjdMQVYyX1hHVm1qMTduUHpkZ201LVplS2swbDBPZnlRMWx2Z1Z3d2FXM2pPTDdCWmZrLVRzT2dWRFlpaDNkWXN1SXpuSUVrTzd6ZVZKTll5NXNUc2d6cFJCQVNsTnpQMkowODRYSjktWGl1X1NGdE8tcmRaQ3BxSE5SR21NUjhXYmpkWTR5cXFBUEV0M2FXVFExTHl4MWRGVlZFWXhpR2xaWDBNWkNtcXVRNW4zdG9GYkk4dWlhOGZyWU5xSHpCXzlEaGJWejVaQ2ZlRElxUjVpV00xSWxRWUwtTWVkajRkTUhxRnhCa1NKT0hraWs?oc=5",
+      "source": "WWLTV.com",
+      "publishedAt": "2026-11-29T19:31:35.000Z",
+      "latestAt": "2026-11-29T19:31:35.000Z",
+      "firstSeenAt": "2026-11-29T19:38:30.999Z",
+      "outlets": 1,
+      "outletNames": [
+        "WWLTV.com"
       ],
       "score": 1
     },
@@ -882,23 +891,6 @@
       "score": 1.99
     },
     {
-      "id": "e030fd09d6d9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Binance Hackers Have Moved $600M Through THORChain: Report",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeFFIQlJZQ25qclp3bU9ueFM1empCYWtGbHFFa0dxa185YkRUcjdlb2VnRDdMX3VDa1ViVUFKSU1oakF1SXl5aHlkUW8xVlotNVRId0FMUFlKUnA1WVFJenY0T2x2WVl3YU9FU3ZkOTczZ3hySnJNajRUbHhVSkJqdFdFZTNzLXpEUVE?oc=5",
-      "source": "CryptoPotato",
-      "publishedAt": "2026-11-28T20:37:00.000Z",
-      "latestAt": "2026-11-28T23:04:40.000Z",
-      "firstSeenAt": "2026-11-28T20:50:03.717Z",
-      "outlets": 2,
-      "outletNames": [
-        "CryptoPotato",
-        "CryptoRank"
-      ],
-      "score": 1.99
-    },
-    {
       "id": "64d1fd745f8c",
       "cat": "hacks",
       "kind": "news",
@@ -931,23 +923,6 @@
         "MS NOW"
       ],
       "score": 1.96
-    },
-    {
-      "id": "1c12538ccca7",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "College Board Disables Financial Aid Services After Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56WHlIYmVlc3dGbFdFM0xycWVVcWctZWNVRGg2UjZRQy1rS3FKclVWUGkyaXRGNTdLU2ZEMFJ5aHJkdlF6Sk1VOWFqV0R3bFZJSjlzUGlrOE1oWGpFTGRseXR2M19sbm9FQVJZMnk5eDB0Mmlt?oc=5",
-      "source": "Limapagi",
-      "publishedAt": "2026-11-29T14:21:35.000Z",
-      "latestAt": "2026-11-29T14:24:19.000Z",
-      "firstSeenAt": "2026-11-29T20:23:37.509Z",
-      "outlets": 2,
-      "outletNames": [
-        "Limapagi",
-        "cwibc.co.id"
-      ],
-      "score": 1.8
     },
     {
       "id": "97313aeb0a21",
@@ -1000,22 +975,6 @@
       "score": 1.36
     },
     {
-      "id": "8f21e8f52878",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "UK Benefits Agency Takes Systems Offline After Major Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdUdmLVhSRDNkR25nUUZMYnktOGpRVUl1M0JwTjlhRnJzZDN4N3MyekNzZnBJMWoybU40bldNSEc0VzBFdTNoWnd5bjVwSzdJVlIxX1cwWHJUak1jZjAzZzRHakhzYnZ0T0VTa0RXWGpETU9MVjVNNjlKekE5NG9fcGN6U1JjNDFYTDJoR2hvNklMSHMzUkM1X00tWkVKaHc2bVRRZjdoTDNSYkk?oc=5",
-      "source": "Dosya Haber",
-      "publishedAt": "2026-11-28T20:32:15.000Z",
-      "latestAt": "2026-11-28T20:32:15.000Z",
-      "firstSeenAt": "2026-11-28T23:05:27.538Z",
-      "outlets": 1,
-      "outletNames": [
-        "Dosya Haber"
-      ],
-      "score": 1.34
-    },
-    {
       "id": "69b5da918498",
       "cat": "hacks",
       "kind": "news",
@@ -1023,30 +982,13 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUzVfODNoSzdhTzcwcW9YVVRaU09IT1NXaE01cEd1U19mRjFVbm5GNU5UcWdiSlhVVVFtdWNNbUI4SlhuYXFQRHp6ZWVyNGJsVk1vT01hLXUtbjNfb2dNVUpOODFZZmIwTmxiUzNJZzBmb0JNdWg0OS05S2prVlMwVE5FRzQ0cU1xcGJINlBpQ3RidXY0bWt5RTVaYjg3RVU5c2dWeS15alBQX1lSV0x5dzFyZndFNUNydW9lOGd0SW9nMDg?oc=5",
       "source": "The Brussels Times",
       "publishedAt": "2026-11-29T06:35:17.000Z",
-      "latestAt": "2026-11-29T06:56:15.000Z",
+      "latestAt": "2026-11-29T10:30:00.000Z",
       "firstSeenAt": "2026-11-29T09:37:02.676Z",
       "outlets": 1,
       "outletNames": [
         "The Brussels Times"
       ],
       "score": 1.33
-    },
-    {
-      "id": "12b713be35cd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "College Board says cyberattack exposed some users’ basic data",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQemVMSERLb0dDWEdwWS1LV051NnFIU0JkOERfUEdyb3hieUozR3NQQjRRellTdmwza0tjRlFYdjFmSHhJV2xTOXdqdmtlRGhOY3pqblh1V2JyZ1Y1eFJXQ2xEUW55MDJ5Ul9tMlJrQWZURlBOcW5UZV9aNXhrQTd3dmEwMA?oc=5",
-      "source": "Mezha.net",
-      "publishedAt": "2026-11-28T23:14:09.000Z",
-      "latestAt": "2026-11-29T20:13:50.000Z",
-      "firstSeenAt": "2026-11-29T20:23:37.509Z",
-      "outlets": 2,
-      "outletNames": [
-        "Mezha.net",
-        "Digg"
-      ],
-      "score": 1.29
     },
     {
       "id": "032cff9c7f7f",
@@ -1081,53 +1023,20 @@
       "score": 1.2
     },
     {
-      "id": "7487f2b7f8a3",
+      "id": "00ad5eec152e",
       "cat": "hacks",
       "kind": "news",
-      "title": "UK Confirms Department for Work and Pensions (DWP) Cyberattack As Services Remain Offline",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmVNOWtSMllqaWN2NE8zYmVvSXdLYTgxQXpMNTVsbTFkWXFlY0g0emcxTFNKQW9FUmdRRGNGUEdpMXpYeDc4cTdXeXc2eVZBb2F6Ui1GU1hSeWZyd1hxZk1tRmJ0bmlCM1c4NjZ3eXdmanROQkRhVHZWMVVsZDFzYmpXM1dRRDUtVGlsRG5n?oc=5",
-      "source": "LinkedIn",
-      "publishedAt": "2026-11-28T20:30:04.000Z",
-      "latestAt": "2026-11-29T13:39:56.000Z",
-      "firstSeenAt": "2026-11-29T20:23:37.509Z",
-      "outlets": 2,
-      "outletNames": [
-        "LinkedIn",
-        "Inshorts"
-      ],
-      "score": 1.2
-    },
-    {
-      "id": "682b5afaa106",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Nationwide FAA Ground Stop Affects CFB Teams",
-      "url": "https://news.google.com/rss/articles/CBMi-wVBVV95cUxPa2FtZEZkaVZ0RF9yS3F3aFhKNkM5cWhGRmdyUWhteUJmQ1VnU2o3UUt0cnhSUkt6MnZ5azU4bndHRVo5ejNWNk9uREpESUtvVTNHdlBvLXFvUFlzMjkyREI4MmgtV3ZPdDhDbU1SWHBmX0d0NERYS3BJNXRjblh5VXAyYWUyVWFiSUtnR0w4ODBfZjJyU0d3bUdZM2F0M2pCSWJFbG1yV3RwWkNRbktGcXU2aXlMSW1vbE1UdldKd3RvdDRtSjZHQ2RHY1JjMWg0R3dkR1h1UjlVYWI4WGVmNmpWTmg5RjFtbTJ0ajFCQUVSNGJTRVFQN3UtblhlYVYtbmEzMVhXcXdwSHBEYWZwLUF6SHBXMXNmWDBBWFEtcTEyODY3aDNMb1hUekh2R2pBUUpDTG9wRXFKTVMtekxJd3VjMHlDYS1idnlqUXd1R2xFYTZMVmtYdEJGUEJLUVVCbHk2M3AwR1BkVFhvcmJtcTdBcXJVNzljcmVJME9oLTROSEQ3bno5WWJrcmozUWJCQW92VHJhclA0RFVrNzk4d1hnU2NSTjJfaHdORTB5M3JOSVhaZGpvc2UxTXNjbUl1T1JSaDVSdkN1WFRPOHZtY1pNVGl0NlNkRVAxbDJRbkVDWU9jSmt2MUZhSmlVMS01MHJvTnNmaUJ4U0M0NjBrYWp4bUlXQjBlcEV6aVRKX0xhX1dtVHdkUVB5QXpVWXpocVlNeUU4d21lT0RxNFpmVjVwdnVlcmMtRHFxSUpqdTl1SnBFZGI5UVJWYWUtd1ZnaGVnb3pVekY0M1ZxN2djQ2xMMnQ2R0ZfTlFKT0Q2enROdlNLR3Z0NmhTakFwVWF4ZzAtVm9XUHlqeHZoNW9wTDVrR1A4bGNTeTNmR3ZqNDlkMWphLW1nMDVjN19YRHdZeUZsYjI1UXBrQkVRQlVNcTRLTHBzSWxXNnd4cmJteXlFXzRmb1NsTEJNVnYzSTR1eTJqU1pJV3c3VFFMenZjeHhpLWJ1dEd2VXpr?oc=5",
-      "source": "247Sports",
-      "publishedAt": "2026-11-28T20:28:55.000Z",
-      "latestAt": "2026-11-28T20:28:55.000Z",
-      "firstSeenAt": "2026-11-29T04:51:20.684Z",
+      "title": "SAP is dealing with a security incident after hackers reportedly used stolen staff logins to change its code",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdnFhUDhyWmtjUl90ODdMb3dYeUczNGh5U3dRejhLQzJGQkktY21xQ3J2X0psTDdqVlBfM05qU3FoUWlkTTVTeV9VXzRXX1dvOWp4UXFMUEUzczJYOGN3cVVWbDRrblRnS1ZOMmQ5bGRnMmN6NEdMWkRMd2dDbXNNTk1SNUloVlk?oc=5",
+      "source": "Techish Kenya",
+      "publishedAt": "2026-11-29T20:21:13.000Z",
+      "latestAt": "2026-11-29T20:21:13.000Z",
+      "firstSeenAt": "2026-11-29T20:38:49.123Z",
       "outlets": 1,
       "outletNames": [
-        "247Sports"
+        "Techish Kenya"
       ],
-      "score": 1.2
-    },
-    {
-      "id": "0339d6561712",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Department for Work and Pensions hit by cyberattack as millions STILL unable to access benefits",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcW1qN2lWRWdvZS1kRGQ4RXRJMnFTc1pnRUw5YmtNOUJab0Y4Rzg1OEkzZ3BKb09BZFNXa2FLd2NSSjZqTXVTVjRwZ05zQnFwblhoZzd5LUtsWHFwRnB5VUxQdDhsN1JocEJYcEtoaDh3Q3l4LUgwVnl1bkdzWmlRQ1FMdFpkY2ExcmtqVS1xSlo0NFBRdlJtVnd6d0lRcEJNYzRwM0RyeHhURWY0bW1EUGNoX3NpUk5oalhveG9weHYzdw?oc=5",
-      "source": "GB News",
-      "publishedAt": "2026-11-29T10:33:33.000Z",
-      "latestAt": "2026-11-29T10:33:33.000Z",
-      "firstSeenAt": "2026-11-29T20:23:37.509Z",
-      "outlets": 1,
-      "outletNames": [
-        "GB News"
-      ],
-      "score": 1.17
+      "score": 1
     },
     {
       "id": "5513f44b99ce",
@@ -1158,22 +1067,6 @@
       "outlets": 1,
       "outletNames": [
         "cedarnews.net"
-      ],
-      "score": 1
-    },
-    {
-      "id": "ddd51094adcc",
-      "cat": "grid",
-      "kind": "news",
-      "title": "More than 3,800 without power in New Orleans",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNQ2xsTDhYYW5vRXkzbUhLUkQxYjh3cmZiUE5wSTVyR092VjdMQVYyX1hHVm1qMTduUHpkZ201LVplS2swbDBPZnlRMWx2Z1Z3d2FXM2pPTDdCWmZrLVRzT2dWRFlpaDNkWXN1SXpuSUVrTzd6ZVZKTll5NXNUc2d6cFJCQVNsTnpQMkowODRYSjktWGl1X1NGdE8tcmRaQ3BxSE5SR21NUjhXYmpkWTR5cXFBUEV0M2FXVFExTHl4MWRGVlZFWXhpR2xaWDBNWkNtcXVRNW4zdG9GYkk4dWlhOGZyWU5xSHpCXzlEaGJWejVaQ2ZlRElxUjVpV00xSWxRWUwtTWVkajRkTUhxRnhCa1NKT0hraWs?oc=5",
-      "source": "WWLTV.com",
-      "publishedAt": "2026-11-29T19:31:35.000Z",
-      "latestAt": "2026-11-29T19:31:35.000Z",
-      "firstSeenAt": "2026-11-29T19:38:30.999Z",
-      "outlets": 1,
-      "outletNames": [
-        "WWLTV.com"
       ],
       "score": 1
     },
@@ -1754,6 +1647,70 @@
       "score": 0.99
     },
     {
+      "id": "a4413082aba3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YeC1JQ3R2WUVlTVh4WHVZMVpRM09xS2taVWhfMlFrcUsxTXpfd2phdzIwVHpHMmVHVVo2NTZlMEw5LVFOeGp6X3E2UDlUc3l1am40LVpZdU1wTVZZWXY1WFNOTVVjR3dpZTZXZNIBckFVX3lxTE5sZTJJc3BPVmcxT2xLXzc1amo4c0ZyR1IzeXFITUNVTi1iLXIzdjhZSUEyYUw2VUh1MzNtMnlQdVlsUmc2d3dLRl92S3cyUWppZC1hSzd2Y09vWENqNWFrUlhIOTJlT1lKbFlnZG1YZGtYdw?oc=5",
+      "source": "CyberSecurityNews",
+      "publishedAt": "2026-11-29T02:23:57.000Z",
+      "latestAt": "2026-11-29T06:19:01.000Z",
+      "firstSeenAt": "2026-11-29T03:06:12.987Z",
+      "outlets": 1,
+      "outletNames": [
+        "CyberSecurityNews"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "45e965d992f9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Philippine ransomware attacks more than double to 42",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUFhZ2tKX1FPaFl5NXVIUFBMVlh1aWxLNXdIaHhSSGFIcjlFeFBRQjhZelVpLXk1VGZjandtU3E3ZnE4SDViaTdZX3FpSWloTkw0d2RjOGJMVm5PU0pSaVNUWnI2Y1lZWUxJYVhlUmI4azFONDVkWGJRZkhmTEFnXzR1cmxfSFQzNWp6bVd3bmR1NDFK?oc=5",
+      "source": "Daily Guardian",
+      "publishedAt": "2026-11-29T19:43:38.000Z",
+      "latestAt": "2026-11-29T19:43:38.000Z",
+      "firstSeenAt": "2026-11-29T20:38:49.123Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Guardian"
+      ],
+      "score": 0.98
+    },
+    {
+      "id": "ebbd10e2c2d1",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Excelsior Springs asks residents to conserve water after treatment plant power outage",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUENZNzR6SVdwQm9BeUZUcjEtcXljZW96Y0lNVUR6YUJNSGhvNEs1Tksxb0xwNGVWQmtKWWJuSjAwY1hqUmNTR3pKR25SUHQ0dDhNZmdMeXdrSlFXQlprcHE4SGF1dUQzUWJ6WXFwYkVzTHREVEVSeVpBbjd1Si1hbmdIX0dJNDctYkVqZnIzMlNtUWZGWWlnNkJORm1OVDdFVWdETmpSaVVDcFZNY1J3M1pyTUFSQWvSAcsBQVVfeXFMUFNHRHRmOWZWYzY0OFVqWkhjVXVpZGZJRFNCUUtvcHBXSlRySThXVTVzVzBPTVlkQVR2MnphTTZqMlJpYmxqZy1zZFA5RU1JSGt0MEFIUTdTU3lEOERvcEZyOVJxSkFCM2Z4T3lRVmdkRnMzX3JEaUJpdTBYT2xSaVoxYlN6VlpOZDNUMU1CQXBFd1FSWjc5OGZUaDJyQ285djhNRjNLQ09PRnhnc05hM25yZnA4RTBBZzUtSXFEbnViNnduaFd4S01Ea0k?oc=5",
+      "source": "KCTV",
+      "publishedAt": "2026-11-29T19:17:00.000Z",
+      "latestAt": "2026-11-29T19:17:00.000Z",
+      "firstSeenAt": "2026-11-29T20:38:49.123Z",
+      "outlets": 1,
+      "outletNames": [
+        "KCTV"
+      ],
+      "score": 0.98
+    },
+    {
+      "id": "ebec14bdaa3f",
+      "cat": "grid",
+      "kind": "news",
+      "title": "SMUD Outage Leaves 14,462 Without Power",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjNDV1B0MHJyakhjLWVnczhNcnhJLUJpdllab19fdk5xM2JmbW04Q2NGVnNsTUZ1dkk1d0xLcFpEajVwaWRBTTlwWFdEUGhJR2psZlVUTXFYMThBVEZ3LXF5bktaa2hBZDI2dXdJNjhnWkF5SjRYY3RxNG1ZZVBITURIQ2VNbEFHTG8zb2NNejgxaEFudllZZkdydFBkOGZUUFE?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-11-29T19:09:58.000Z",
+      "latestAt": "2026-11-29T19:09:58.000Z",
+      "firstSeenAt": "2026-11-29T20:38:49.123Z",
+      "outlets": 1,
+      "outletNames": [
+        "Wisevoter"
+      ],
+      "score": 0.98
+    },
+    {
       "id": "09dde5dcc704",
       "cat": "ai",
       "kind": "news",
@@ -1786,6 +1743,22 @@
       "score": 0.98
     },
     {
+      "id": "438fbd6280c5",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outages in the Heartland 11/29",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBYzg0X0lKSXBHR1FGWTMzMVYtY1JScWFTTDFFdW5qXzFELVFlVUZ3YUp5eGRhcmYyNzZuWlFydUJFVnFEN2hxa1dOWnZoMUpUdEhxRVlvc29jSmJoZlBZMDd1OS1xemZuZ2U3Q0Jnakw?oc=5",
+      "source": "KFVS12",
+      "publishedAt": "2026-11-29T18:56:00.000Z",
+      "latestAt": "2026-11-29T18:56:00.000Z",
+      "firstSeenAt": "2026-11-29T20:38:49.123Z",
+      "outlets": 1,
+      "outletNames": [
+        "KFVS12"
+      ],
+      "score": 0.97
+    },
+    {
       "id": "54b9a29848cd",
       "cat": "markets",
       "kind": "news",
@@ -1800,6 +1773,38 @@
         "Digg"
       ],
       "score": 0.97
+    },
+    {
+      "id": "17abb773061e",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Proton VPN Outage Today: Is Proton VPN Down? Users Report VPN Connection, Login, Server, App Access and Internet Connectivity Issues | Check Latest Downdetector Status",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPTEMzdnh3a2N3eEtJNm1UNXRQX0hMN3RCbG1vNXZIV3NpT2pqTnpZNFFaeGhYcUFVVlZfRjlnVUhBeElKd3hFbHBaajlucTVqM3YtZXZFMXpYaDBBM0Rnc0djUW5iR2k4dzdNTGNTMGZUUHNvR2FjTEhSMGhDUXZIeG5Pek1NcWQ4QlpseGVJTmNjX3lJUEg3MFg1U2JIQXlyVGJOMVc4cUlwOHpReUdXV2U4Z0d5cWJTX1BiS2ZtdnpSUUlBWnhVMXRZa2lZNUJYZUhDdVo0b3FZN3dqYkVDYmJUdk5HSUwzZ3A4WlRGd2hQSXE2bmtwUzZSNUtoRFlhSHA4am9XYlV5U0YzQ0VwWG94ZmZfa25Vbm14TUpIQVVkUjJ3S01jazc0b3B1UTZDQ0HSAbcCQVVfeXFMTjJWbjVlUGdPOGh3MjAxWlhJNWlGOWRrRENKYlRVa1ZLVG5pN0JydFFQM1RPN1VKdFFDSkt3bllxY09VSWx4RlA3RDA5dkJjekdNNE83U1prMU04UmszYng3Tm1NbW1kNVMxeGEzVU13eDQyRDdGaEZ3UGVjR0VYS3Zxa1pQbXNIRklGTVRIT3U0ZG1ZRFByMGh2WW1MUVBTUWtkOFA1cGx1aW4zU2g5UERJY25QY3BheVc3cE02c0VpLWl1dTZrVE11SE9BenZIeFlDMkhPUzNOWVM4WXBoTndwbHYwbDZ2MllZQnZhR1NlZVY0WlRhVzIwdjRBLUd2aHZOTW1DTS01TWN5aHo0eFVuOW5fZmJnd2lKQk9kVjFzaHJCemlIMFpxMktPd0JYRkhJcDlfWGc?oc=5",
+      "source": "The Sunday Guardian",
+      "publishedAt": "2026-11-29T18:28:40.000Z",
+      "latestAt": "2026-11-29T18:28:40.000Z",
+      "firstSeenAt": "2026-11-29T20:38:49.123Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Sunday Guardian"
+      ],
+      "score": 0.96
+    },
+    {
+      "id": "6f17a2a08fcb",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Allstate Outage Today: Is Allstate Down in the US? Users Report Website Access, App Login, Insurance Claims, Policy Management & Payment Issues | Check Latest Downdetector Status",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNd1BRTklOU3pnaGZ4UVhyWUw5emx0eU40RlVDTExRNnBGQ3I0ZmFzTnZJRTNjTjFLMVVNNk1DZFZRMTI4ZG9kckUwOEExYjNFUkJienByZnZUdDkxWFRNMFBsUW1VMHRZQVlTMktmdnZ6YTR1RFBQUFJCc2xHeV9nQURKYTBhUmwtV2FSS2pnSDZveHZiZWs1OFdycGJpV2NTMkNjRGhhMXVETDZQTzVhc05EMjB5WmNhbVJDeFpxRjgyUkx4eXE1NG45Q0dvaHlKMUxZQXVmYjlLaDl3Y09EVWZxVHBKaFVvM1JONXhtT1pfbXBOQlQ5RE91TndTQVRDRS0yUFpldUZKbTNRbVo3NW1fM1ZBZjZSbjdTYl9naVBmQXl4NHRfZ1gzdFlQN0Vva0F3NEJNaFFXUlhCUWfSAcMCQVVfeXFMT3dCNjJHZlU0SzRkdzctYkI3QklYb2VVUGpGTl9YaEt1S1M3NkZTcHVPNlRhSlUxRTlTRXoyOFRyTEFOQlR1TmtudV9PVHY4U2wtLXdJUFBCTGRzWWdNeUhXOGJqM1l0c2pCd0RfLXBIdkxmOGRSLWw3QnpVOERxWjh3OVFKR0dxZFVPX0l2M3AzLVFycDdwNTQ1aUEwbkNQOGQ0UHAxRzc5WXdTY3FpUG1KUEwtdU5pQmpIc2Zkd0x2ZnAyMXdnMXpMMmRkYzNKWXo0LUpDbmJsMVcyQ1o3MHRfWi1yNENtdzFVTXZfSDhKbWdzOWRBTU9RYTk3U0NnRllMdXhVUFJ3Sk1CcEJlTFVQbFNNcDBoY2x0TGlFeGtTWVNMYmZpZlU5N0d6bnltTFNJeU0xTTZxWGk3aThTYTZzMTQ?oc=5",
+      "source": "The Sunday Guardian",
+      "publishedAt": "2026-11-29T18:16:22.000Z",
+      "latestAt": "2026-11-29T18:16:22.000Z",
+      "firstSeenAt": "2026-11-29T20:38:49.123Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Sunday Guardian"
+      ],
+      "score": 0.96
     },
     {
       "id": "5868039b73d6",
