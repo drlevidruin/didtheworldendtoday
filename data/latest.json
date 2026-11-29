@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-29T03:36:08.177Z",
+  "buildTime": "2026-11-29T03:51:07.310Z",
   "etDate": "2026-11-28",
-  "etStamp": "2026-11-28 22:36 ET",
+  "etStamp": "2026-11-28 22:51 ET",
   "score": 67,
   "fired": [
     "flights",
@@ -47,17 +47,17 @@
     "date": "2026-11-16",
     "score": 80
   },
-  "headlinesRead": 390,
-  "lastSuccessAt": "2026-11-29T03:36:08.177Z",
+  "headlinesRead": 253,
+  "lastSuccessAt": "2026-11-29T03:51:07.310Z",
   "rollingFallback": false,
   "cats": {
     "earth": 14,
-    "hacks": 43,
+    "hacks": 42,
     "internet": 4,
     "grid": 15,
     "sun": 3,
     "flights": 8,
-    "germs": 4,
+    "germs": 5,
     "weather": 4,
     "markets": 4,
     "animals": 1
@@ -98,8 +98,8 @@
         {
           "id": "github",
           "name": "GitHub",
-          "indicator": "minor",
-          "description": "Partially Degraded Service"
+          "indicator": "none",
+          "description": "All Systems Operational"
         },
         {
           "id": "cloudflare",
@@ -180,80 +180,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 152,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 5 of 26 queries)",
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-11-29T03:36:08.177Z"
     },
     "bing": {
       "ok": true,
-      "count": 204,
-      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-11-29T03:36:08.177Z"
+      "count": 195,
+      "error": "7 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-11-29T03:51:07.310Z"
     },
     "gdelt": {
-      "ok": false,
-      "count": 0,
-      "error": "timeout",
-      "lastOkAt": "2026-11-28T19:19:52.939Z"
+      "ok": true,
+      "count": 24,
+      "error": "rate limited (HTTP 429)",
+      "lastOkAt": "2026-11-29T03:51:07.310Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-11-29T03:36:08.177Z"
+      "lastOkAt": "2026-11-29T03:51:07.310Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-29T03:36:08.177Z"
+      "lastOkAt": "2026-11-29T03:51:07.310Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T03:36:08.177Z"
+      "lastOkAt": "2026-11-29T03:51:07.310Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T03:36:08.177Z"
+      "lastOkAt": "2026-11-29T03:51:07.310Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T03:36:08.177Z"
+      "lastOkAt": "2026-11-29T03:51:07.310Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T03:36:08.177Z"
+      "lastOkAt": "2026-11-29T03:51:07.310Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T03:36:08.177Z"
+      "lastOkAt": "2026-11-29T03:36:08.177Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T03:36:08.177Z"
+      "lastOkAt": "2026-11-29T03:51:07.310Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T03:36:08.177Z"
+      "lastOkAt": "2026-11-29T03:51:07.310Z"
     }
   },
   "stories": [
@@ -735,6 +736,23 @@
       "score": 1.71
     },
     {
+      "id": "ed488d031385",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Single battery saves 100 Tennessee customers from two six-hour blackouts during ice storm",
+      "url": "https://www.yahoo.com/news/us/articles/single-battery-saves-100-tennessee-030400407.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-11-28T16:00:00.000Z",
+      "latestAt": "2026-11-29T03:04:00.000Z",
+      "firstSeenAt": "2026-11-29T03:21:03.636Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Cool Down",
+        "Yahoo"
+      ],
+      "score": 1.62
+    },
+    {
       "id": "2c3063035351",
       "cat": "internet",
       "kind": "news",
@@ -847,22 +865,6 @@
       "score": 1.1
     },
     {
-      "id": "ed488d031385",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Single battery saves 100 Tennessee customers from two six-hour blackouts during ice storm",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQenBlcDhKaDYtSmtlbzBOUHliMTRkY09SV3QyMUdkT25uRk04YkZQYVEtb19DMmxvNHl0dDdvNmkySTVuVlZzNm5UYzY2T244V3hIcjBwMDdURXFtaGIzRTNMaGZxLW9nZlhYR1k2SW16WnBpR09jTzdHek0xREU0d2FhU2tELTV6WDVoMFJCNXdXQQ?oc=5",
-      "source": "The Cool Down",
-      "publishedAt": "2026-11-29T03:04:00.000Z",
-      "latestAt": "2026-11-29T03:04:00.000Z",
-      "firstSeenAt": "2026-11-29T03:21:03.636Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Cool Down"
-      ],
-      "score": 1
-    },
-    {
       "id": "cb4259de16b0",
       "cat": "hacks",
       "kind": "news",
@@ -880,6 +882,26 @@
         "Associated Press News"
       ],
       "score": 3.04
+    },
+    {
+      "id": "ab9483209c95",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
+      "url": "https://www.msn.com/en-us/news/other/college-board-hacked-as-cyberattack-exposes-user-data-disrupts-financial-aid-service/ar-AA2irDpp",
+      "source": "Fox News on MSN",
+      "publishedAt": "2026-11-28T18:15:00.000Z",
+      "latestAt": "2026-11-29T02:27:46.000Z",
+      "firstSeenAt": "2026-11-29T03:06:12.987Z",
+      "outlets": 5,
+      "outletNames": [
+        "Fox News on MSN",
+        "Investing.com",
+        "cedarnews.net",
+        "LiveNOW from FOX",
+        "FOX 26 Houston"
+      ],
+      "score": 2.83
     },
     {
       "id": "974c369982d0",
@@ -917,25 +939,6 @@
         "UrduPoint"
       ],
       "score": 2.62
-    },
-    {
-      "id": "ab9483209c95",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
-      "url": "https://www.msn.com/en-us/news/other/college-board-hacked-as-cyberattack-exposes-user-data-disrupts-financial-aid-service/ar-AA2irDpp",
-      "source": "Fox News on MSN",
-      "publishedAt": "2026-11-28T18:15:54.000Z",
-      "latestAt": "2026-11-29T02:27:46.000Z",
-      "firstSeenAt": "2026-11-29T03:06:12.987Z",
-      "outlets": 4,
-      "outletNames": [
-        "Fox News on MSN",
-        "Investing.com",
-        "cedarnews.net",
-        "LiveNOW from FOX"
-      ],
-      "score": 2.56
     },
     {
       "id": "c3768ea7358d",
@@ -1203,7 +1206,7 @@
       "title": "Map Shows Where Thousands Still Without Power After Thanksgiving Storms",
       "url": "https://www.newsweek.com/map-shows-where-thousands-still-without-power-after-thanksgiving-storms-12775509",
       "source": "Newsweek",
-      "publishedAt": "2026-11-28T05:12:00.000Z",
+      "publishedAt": "2026-11-28T04:47:00.000Z",
       "latestAt": "2026-11-28T12:47:00.000Z",
       "firstSeenAt": "2026-11-29T02:35:59.057Z",
       "outlets": 3,
@@ -1212,7 +1215,7 @@
         "CBS News",
         "Yahoo"
       ],
-      "score": 1.66
+      "score": 1.65
     },
     {
       "id": "af05b6a0b38f",
@@ -1391,22 +1394,6 @@
       "outlets": 1,
       "outletNames": [
         "Mashable"
-      ],
-      "score": 1.2
-    },
-    {
-      "id": "344a83803236",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Korea Post Hacked as Personal Data of over 100,000 users Exposed in Major Cyberattack",
-      "url": "https://pakobserver.net/korea-post-hacked-as-personal-data-of-over-100000-users-exposed-in-major-cyberattack/",
-      "source": "Pakistan Observer",
-      "publishedAt": "2026-11-28T03:41:00.000Z",
-      "latestAt": "2026-11-28T03:41:00.000Z",
-      "firstSeenAt": "2026-11-28T12:18:47.372Z",
-      "outlets": 1,
-      "outletNames": [
-        "Pakistan Observer"
       ],
       "score": 1.2
     },
@@ -1919,6 +1906,22 @@
       "outlets": 1,
       "outletNames": [
         "WSMV"
+      ],
+      "score": 1
+    },
+    {
+      "id": "e398910a6e7d",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bird flu confirmed in dairy herd",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkpzdXcxdHRSVC1adVlzMHdBNXpZczhGeGk0aUp1aU16cnB0bE9tRnQ2S1NiaklfM1FTVFdxX2N0cmhqajRIZFRVZnZqUmZ4dF9zeXZ3OXpLbFMxVi00aGxaS3MwWG5fX2tSREtzUTZ2OS1GSjYwbjlyQTJaRWFtci1FQ250Rkkz?oc=5",
+      "source": "Sequoyah County Times",
+      "publishedAt": "2026-11-28T04:03:42.000Z",
+      "latestAt": "2026-11-28T04:03:42.000Z",
+      "firstSeenAt": "2026-11-28T04:17:34.288Z",
+      "outlets": 1,
+      "outletNames": [
+        "Sequoyah County Times"
       ],
       "score": 1
     },
