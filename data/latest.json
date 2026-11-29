@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-29T18:08:20.907Z",
+  "buildTime": "2026-11-29T18:23:22.176Z",
   "etDate": "2026-11-29",
-  "etStamp": "2026-11-29 13:08 ET",
+  "etStamp": "2026-11-29 13:23 ET",
   "score": 75,
   "fired": [
     "flights",
@@ -43,21 +43,21 @@
     "date": "2026-11-16",
     "score": 80
   },
-  "headlinesRead": 1026,
-  "lastSuccessAt": "2026-11-29T18:08:20.907Z",
+  "headlinesRead": 1061,
+  "lastSuccessAt": "2026-11-29T18:23:22.176Z",
   "rollingFallback": false,
   "cats": {
     "space": 1,
-    "hacks": 51,
-    "flights": 8,
-    "grid": 14,
+    "hacks": 48,
+    "flights": 9,
+    "grid": 15,
     "germs": 4,
     "earth": 6,
     "markets": 4,
     "weather": 4,
     "sun": 3,
-    "internet": 4,
-    "animals": 1
+    "animals": 2,
+    "internet": 4
   },
   "vital": {
     "quake": {
@@ -87,7 +87,7 @@
         {
           "airport": "AUS",
           "hub": false,
-          "reason": "WIND"
+          "reason": "wind"
         }
       ],
       "nationwide": false,
@@ -180,80 +180,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 752,
+      "count": 788,
       "error": null,
-      "lastOkAt": "2026-11-29T18:08:20.907Z"
+      "lastOkAt": "2026-11-29T18:23:22.176Z"
     },
     "bing": {
       "ok": true,
-      "count": 239,
+      "count": 238,
       "error": null,
-      "lastOkAt": "2026-11-29T18:08:20.907Z"
+      "lastOkAt": "2026-11-29T18:23:22.176Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-11-29T03:51:07.310Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-11-29T18:08:20.907Z"
+      "lastOkAt": "2026-11-29T18:23:22.176Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T18:08:20.907Z"
+      "lastOkAt": "2026-11-29T18:23:22.176Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T18:08:20.907Z"
+      "lastOkAt": "2026-11-29T18:23:22.176Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-29T18:08:20.907Z"
+      "lastOkAt": "2026-11-29T18:23:22.176Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-29T18:08:20.907Z"
+      "lastOkAt": "2026-11-29T18:23:22.176Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T18:08:20.907Z"
+      "lastOkAt": "2026-11-29T18:23:22.176Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T18:08:20.907Z"
+      "lastOkAt": "2026-11-29T18:08:20.907Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T18:08:20.907Z"
+      "lastOkAt": "2026-11-29T18:23:22.176Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T18:08:20.907Z"
+      "lastOkAt": "2026-11-29T18:23:22.176Z"
     }
   },
   "stories": [
@@ -342,6 +343,25 @@
       "score": 2.93
     },
     {
+      "id": "bc3ec18da00c",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Sixth bird flu case confirmed this month",
+      "url": "https://www.bbc.co.uk/news/articles/cmj4ryjwdqzpo",
+      "source": "BBC",
+      "publishedAt": "2026-11-29T02:54:00.000Z",
+      "latestAt": "2026-11-29T10:54:13.000Z",
+      "firstSeenAt": "2026-11-29T11:07:13.885Z",
+      "outlets": 4,
+      "outletNames": [
+        "BBC",
+        "Yahoo",
+        "Yahoo News Canada",
+        "AOL"
+      ],
+      "score": 2.59
+    },
+    {
       "id": "2e0e259ee671",
       "cat": "hacks",
       "kind": "news",
@@ -360,40 +380,40 @@
       "score": 2.58
     },
     {
-      "id": "5a6c9ff42363",
-      "cat": "hacks",
+      "id": "0a9a942aadbe",
+      "cat": "grid",
       "kind": "news",
-      "title": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
-      "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
-      "source": "Eurogamer",
-      "publishedAt": "2026-11-29T08:17:00.000Z",
-      "latestAt": "2026-11-29T16:24:40.000Z",
-      "firstSeenAt": "2026-11-29T16:23:03.008Z",
+      "title": "Power outage affects 14,458 SMUD customers in South Sacramento",
+      "url": "https://www.cbsnews.com/sacramento/news/smud-power-outage-south-sacramento/",
+      "source": "CBS News",
+      "publishedAt": "2026-11-28T20:35:02.000Z",
+      "latestAt": "2026-11-29T18:08:53.000Z",
+      "firstSeenAt": "2026-11-28T20:50:03.717Z",
       "outlets": 3,
       "outletNames": [
-        "Gamereactor UK",
-        "Eurogamer",
-        "Mezha.net"
+        "Hoodline",
+        "CBS News",
+        "FOX40"
       ],
-      "score": 2.24
+      "score": 2.57
     },
     {
-      "id": "bc3ec18da00c",
-      "cat": "germs",
+      "id": "ab9b1ea8c3c8",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Sixth bird flu case confirmed this month",
-      "url": "https://www.bbc.co.uk/news/articles/cmj4ryjwdqzpo",
-      "source": "BBC",
-      "publishedAt": "2026-11-29T02:54:00.000Z",
-      "latestAt": "2026-11-29T10:54:13.000Z",
-      "firstSeenAt": "2026-11-29T11:07:13.885Z",
+      "title": "College Board investigating potential cyberattack",
+      "url": "https://www.msn.com/en-us/money/general/college-board-investigating-potential-cyberattack/vi-AA2iu1wR",
+      "source": "ABC News on MSN",
+      "publishedAt": "2026-11-29T10:04:20.000Z",
+      "latestAt": "2026-11-29T18:00:00.000Z",
+      "firstSeenAt": "2026-11-29T18:08:20.907Z",
       "outlets": 3,
       "outletNames": [
-        "BBC",
-        "Yahoo",
-        "Yahoo News Canada"
+        "ABC News - Breaking News, Latest News and Videos",
+        "Modern Ghana",
+        "ABC News on MSN"
       ],
-      "score": 2.23
+      "score": 2.24
     },
     {
       "id": "eb5d15539bfd",
@@ -447,23 +467,6 @@
       "score": 1.75
     },
     {
-      "id": "8e13e850279a",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Thousands of BGE customers still without power days after nor’easter",
-      "url": "https://www.baltimoresun.com/2026/11/29/bge-outages-after-noreaster/",
-      "source": "The Baltimore Sun",
-      "publishedAt": "2026-11-29T08:14:00.000Z",
-      "latestAt": "2026-11-29T16:21:05.000Z",
-      "firstSeenAt": "2026-11-29T16:23:03.008Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Baltimore Sun",
-        "Capital Gazette"
-      ],
-      "score": 1.73
-    },
-    {
       "id": "fd715324210e",
       "cat": "markets",
       "kind": "news",
@@ -495,6 +498,24 @@
         "Expats.cz"
       ],
       "score": 1.4
+    },
+    {
+      "id": "5a6c9ff42363",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
+      "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
+      "source": "Eurogamer",
+      "publishedAt": "2026-11-29T08:17:00.000Z",
+      "latestAt": "2026-11-29T16:24:40.000Z",
+      "firstSeenAt": "2026-11-29T16:23:03.008Z",
+      "outlets": 3,
+      "outletNames": [
+        "Gamereactor UK",
+        "Eurogamer",
+        "Mezha.net"
+      ],
+      "score": 2.24
     },
     {
       "id": "34b20bb26e59",
@@ -533,22 +554,21 @@
       "score": 2.23
     },
     {
-      "id": "89573ce6c829",
-      "cat": "hacks",
+      "id": "8e13e850279a",
+      "cat": "grid",
       "kind": "news",
-      "title": "US Air Force ‘not only target of hackers’ after system ‘exposing US readiness & plans’ was infiltrated MONTHS ago",
-      "url": "https://www.the-sun.com/news/17375418/air-force-hack-military-cyberattack-cloud-one-expert/",
-      "source": "The US Sun",
-      "publishedAt": "2026-11-29T04:05:00.000Z",
-      "latestAt": "2026-11-29T17:10:10.000Z",
-      "firstSeenAt": "2026-11-29T17:08:13.506Z",
-      "outlets": 3,
+      "title": "Thousands of BGE customers still without power days after nor’easter",
+      "url": "https://www.baltimoresun.com/2026/11/29/bge-outages-after-noreaster/",
+      "source": "The Baltimore Sun",
+      "publishedAt": "2026-11-29T08:14:00.000Z",
+      "latestAt": "2026-11-29T16:21:05.000Z",
+      "firstSeenAt": "2026-11-29T16:23:03.008Z",
+      "outlets": 2,
       "outletNames": [
-        "The Irish Sun",
-        "The US Sun",
-        "The Sun"
+        "The Baltimore Sun",
+        "Capital Gazette"
       ],
-      "score": 2.02
+      "score": 1.73
     },
     {
       "id": "524e91eacde6",
@@ -664,18 +684,18 @@
       "score": 1.14
     },
     {
-      "id": "5a294c2ea194",
-      "cat": "grid",
+      "id": "b54ed4b2162d",
+      "cat": "animals",
       "kind": "news",
-      "title": "Planned Hydro-Québec power outage will affect 6,000 customers in Dorval and Lachine",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwYlN5SE5IbXVucndtR2lmVDUwYkp1cFVvd3dEQXNaNE9HcWVJTXcyMHY0S3UyM3pLdEQ5aDdwcXhmaHViSjIzc1FTOWNfY1V1MjRSQzczUlVPWXgwc0trVkNQUENFWndmUy1ad1dIWFVzSE9RTk91c2R2RlkyNG8?oc=5",
-      "source": "Montreal Gazette",
-      "publishedAt": "2026-11-29T17:36:08.000Z",
-      "latestAt": "2026-11-29T17:36:08.000Z",
-      "firstSeenAt": "2026-11-29T17:53:17.377Z",
+      "title": "A kangaroo got loose in rural Iowa and kept crossing the highway. Deputies brought it home with a Taser",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBZHJQZGpuOXNtQVNudHN1S05tUmpGaFV2NFE4ajM5eVRCTDlMUENHVXZxM2VBRm43OVB3NDlqQmFwNVczOVBTU0F6R1JMbUZoMHNxRDZOeGZvLVRLUlhaWkhEMA?oc=5",
+      "source": "A-Z Animals",
+      "publishedAt": "2026-11-29T18:17:00.000Z",
+      "latestAt": "2026-11-29T18:17:00.000Z",
+      "firstSeenAt": "2026-11-29T18:23:22.176Z",
       "outlets": 1,
       "outletNames": [
-        "Montreal Gazette"
+        "A-Z Animals"
       ],
       "score": 1
     },
@@ -776,20 +796,22 @@
       "score": 1
     },
     {
-      "id": "c1e4eac9a1b2",
-      "cat": "flights",
+      "id": "89573ce6c829",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Weather, Crowded Skies, Not New FAA Failures, Driving 2026 Thanksgiving Flight Delays",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdTFJemdtZm5uWHBqc185Nk55Z1FLbENWZGxTdUNPdDhyV1VEcjgwSnd2VThiaDdJZWJoQjNGRTNzaTlnN3BpZnAwbFB0aE9STnlKMFFhOHI5djMzaWlrUG80Z1JvMnZWTkhTVDJ2aVJ6VGtKTV9fTDBHSzE5M0kxWlMxZFhPQjZwMDBGeDNNd01ydHI4UVZ0V0l6aUZBaF9Tb1dHbEliS01OcEJiSGVWTg?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-11-28T23:52:39.000Z",
-      "latestAt": "2026-11-29T14:37:44.000Z",
-      "firstSeenAt": "2026-11-29T00:05:39.955Z",
-      "outlets": 1,
+      "title": "US Air Force ‘not only target of hackers’ after system ‘exposing US readiness & plans’ was infiltrated MONTHS ago",
+      "url": "https://www.the-sun.com/news/17375418/air-force-hack-military-cyberattack-cloud-one-expert/",
+      "source": "The US Sun",
+      "publishedAt": "2026-11-29T04:05:00.000Z",
+      "latestAt": "2026-11-29T17:10:10.000Z",
+      "firstSeenAt": "2026-11-29T17:08:13.506Z",
+      "outlets": 3,
       "outletNames": [
-        "https://www.thetraveler.org/"
+        "The Irish Sun",
+        "The US Sun",
+        "The Sun"
       ],
-      "score": 1
+      "score": 2.02
     },
     {
       "id": "8203cef52c77",
@@ -841,23 +863,6 @@
         "cedarnews.net"
       ],
       "score": 2
-    },
-    {
-      "id": "ab9b1ea8c3c8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "College Board investigating potential cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NQ1Q0WGNOeXNteDZkenFUc3J0aktLUWFiZUtMYmpVbmtKU3dzcERkU2F3UHlqSjltT2cwcEhwWDlQS0pfdjgzVlVxZk8?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-11-29T17:50:25.000Z",
-      "latestAt": "2026-11-29T18:00:00.000Z",
-      "firstSeenAt": "2026-11-29T18:08:20.907Z",
-      "outlets": 2,
-      "outletNames": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "Modern Ghana"
-      ],
-      "score": 1.99
     },
     {
       "id": "14c4dfe1c3b2",
@@ -926,6 +931,23 @@
         "MS NOW"
       ],
       "score": 1.96
+    },
+    {
+      "id": "1c12538ccca7",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "College Board Disables Financial Aid Services After Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56WHlIYmVlc3dGbFdFM0xycWVVcWctZWNVRGg2UjZRQy1rS3FKclVWUGkyaXRGNTdLU2ZEMFJ5aHJkdlF6Sk1VOWFqV0R3bFZJSjlzUGlrOE1oWGpFTGRseXR2M19sbm9FQVJZMnk5eDB0Mmlt?oc=5",
+      "source": "Limapagi",
+      "publishedAt": "2026-11-29T14:21:35.000Z",
+      "latestAt": "2026-11-29T14:24:19.000Z",
+      "firstSeenAt": "2026-11-29T18:23:22.176Z",
+      "outlets": 2,
+      "outletNames": [
+        "Limapagi",
+        "cwibc.co.id"
+      ],
+      "score": 1.87
     },
     {
       "id": "c9c80c6c590c",
@@ -1095,6 +1117,23 @@
       "score": 1.2
     },
     {
+      "id": "c66ed02c3ea2",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Long Island power outages persist after storm downs trees, wires in Old Westbury",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS0xPQTFLbjEzWXdhUTFsbzNKeVVsaEgwMmtnMTMtUGxmQWVWQmNXM3E3YXFKUEtOYVNCRjlwQWR5Vm1weHdiY01FU0FQeXppSkpNR0dUakFlcE5ULXJYUkRvbVpETDdLeENTekE4aXlYRWFHVVl3UjVCOHhKSWQ1MzhoQWlTS0Z5UkZxMFNZcTBBN21fZ0lDTWwtdlpNb3lDM0RaVWJHYWFtSkFIV1NNZm9DWnZCRmtNMDg5eDVibXJwVnR6cm1kMDJWNTEzeUsz?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-11-28T18:29:27.000Z",
+      "latestAt": "2026-11-28T20:07:03.000Z",
+      "firstSeenAt": "2026-11-29T18:23:22.176Z",
+      "outlets": 2,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts",
+        "News12 | New Jersey"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "e34f34dad89c",
       "cat": "hacks",
       "kind": "news",
@@ -1123,6 +1162,22 @@
       "outlets": 1,
       "outletNames": [
         "2-Spyware"
+      ],
+      "score": 1
+    },
+    {
+      "id": "5a294c2ea194",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Planned Hydro-Québec power outage will affect 6,000 customers in Dorval and Lachine",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwYlN5SE5IbXVucndtR2lmVDUwYkp1cFVvd3dEQXNaNE9HcWVJTXcyMHY0S3UyM3pLdEQ5aDdwcXhmaHViSjIzc1FTOWNfY1V1MjRSQzczUlVPWXgwc0trVkNQUENFWndmUy1ad1dIWFVzSE9RTk91c2R2RlkyNG8?oc=5",
+      "source": "Montreal Gazette",
+      "publishedAt": "2026-11-29T17:36:08.000Z",
+      "latestAt": "2026-11-29T17:36:08.000Z",
+      "firstSeenAt": "2026-11-29T17:53:17.377Z",
+      "outlets": 1,
+      "outletNames": [
+        "Montreal Gazette"
       ],
       "score": 1
     },
@@ -1479,6 +1534,22 @@
       "score": 1
     },
     {
+      "id": "c1e4eac9a1b2",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Weather, Crowded Skies, Not New FAA Failures, Driving 2026 Thanksgiving Flight Delays",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdTFJemdtZm5uWHBqc185Nk55Z1FLbENWZGxTdUNPdDhyV1VEcjgwSnd2VThiaDdJZWJoQjNGRTNzaTlnN3BpZnAwbFB0aE9STnlKMFFhOHI5djMzaWlrUG80Z1JvMnZWTkhTVDJ2aVJ6VGtKTV9fTDBHSzE5M0kxWlMxZFhPQjZwMDBGeDNNd01ydHI4UVZ0V0l6aUZBaF9Tb1dHbEliS01OcEJiSGVWTg?oc=5",
+      "source": "https://www.thetraveler.org/",
+      "publishedAt": "2026-11-28T23:52:39.000Z",
+      "latestAt": "2026-11-29T14:37:44.000Z",
+      "firstSeenAt": "2026-11-29T00:05:39.955Z",
+      "outlets": 1,
+      "outletNames": [
+        "https://www.thetraveler.org/"
+      ],
+      "score": 1
+    },
+    {
       "id": "095e60c4ff1e",
       "cat": "grid",
       "kind": "news",
@@ -1555,22 +1626,6 @@
       "outlets": 1,
       "outletNames": [
         "Newser"
-      ],
-      "score": 1
-    },
-    {
-      "id": "0a9a942aadbe",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power Outage Affects 3,271 Customers",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qTFE3WHNkaTRjM0tPWU9xQVNtMDQzd01EazZDOHVhdXg1d1V3OGh1VUFlRFJCMXZBb0ZVdjFOZTFaTFBTenExb2lOaHNEVXZ6Umd2NTBsT3Mza1RjY3N5cnN5VzFRQlc1eHh0ZFFfOXZ0Ykk3?oc=5",
-      "source": "Hoodline",
-      "publishedAt": "2026-11-28T20:35:02.000Z",
-      "latestAt": "2026-11-28T20:35:02.000Z",
-      "firstSeenAt": "2026-11-28T20:50:03.717Z",
-      "outlets": 1,
-      "outletNames": [
-        "Hoodline"
       ],
       "score": 1
     },
@@ -1655,6 +1710,22 @@
       "score": 1
     },
     {
+      "id": "8d081ea39558",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Three Delta pilots call in fatigued after weight-system outage",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNelp0OGJGZFNkZFRvWjdpaG95aEpLZjZuSkpYQllzNktNRkxVSFpYZDlxbFRwUEFId3k3YWdxSmtVYmNXSHVYZHVtOXZjMlVMWi1renFmRFgzZk5yLVVScWpaT1ZIUlZERU1BUHBIQ2dXcnc2d2NuN1ZGdEs3a0MyRTdwQU11enpuN1JycVlkOURVSkFvd1E?oc=5",
+      "source": "https://www.thetraveler.org/",
+      "publishedAt": "2026-11-29T18:02:44.000Z",
+      "latestAt": "2026-11-29T18:02:44.000Z",
+      "firstSeenAt": "2026-11-29T18:23:22.176Z",
+      "outlets": 1,
+      "outletNames": [
+        "https://www.thetraveler.org/"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "1f2a66236a39",
       "cat": "hacks",
       "kind": "news",
@@ -1683,70 +1754,6 @@
       "outlets": 1,
       "outletNames": [
         "Graphic Online"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "8c948f1aa978",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Lived Inside the Air Force's Cloud One Platform. They Were Found During an Upgrade",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFZlZmJnZmU5QVdvdU9DWVJnQXF2cHJHNGxfU1BpcmtOTFdVYWppN1J6eTMwMk81YTdpRmx0VExITHpHZEdZS3BGeVAyYjl6NDJrOEY0djVBZDRRYnJDdFBjdlo5WmxyMmFPLWxOdXJhRWVQOU5lbGQ4dDU2Rk5vQ0sxcFVxSThZZklJMVFsMm9YSnplVmo0eW4xbzdXS1BqYThWenIwNDhGNGtMVFpNVVFkcUtYY1J3?oc=5",
-      "source": "Vocal",
-      "publishedAt": "2026-11-29T13:58:00.000Z",
-      "latestAt": "2026-11-29T13:58:00.000Z",
-      "firstSeenAt": "2026-11-29T14:22:44.976Z",
-      "outlets": 1,
-      "outletNames": [
-        "Vocal"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "df2625e74642",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "KEPCO Data Breach: 1.52M Hit, $400 Dark Web Listing",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM05TaWl0ZFQ4Vjh1M19zalMtX2ZVZkNydzFyeUJJNG4waVp4eFpPcXFpVDhDZ1dHSVRHQ2Y3OHZjU01aTDBxZ1ZXN3ZJQkVOMkVJMWhUd2w4LTQyTzNVemNPU3l3UEp2Q0xvYkZYZGtVNXdwUUM0a0pNYTJidzFjb0tCQVk?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-11-29T13:40:09.000Z",
-      "latestAt": "2026-11-29T13:40:09.000Z",
-      "firstSeenAt": "2026-11-29T14:22:44.976Z",
-      "outlets": 1,
-      "outletNames": [
-        "shattered.io"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "567b47445bb7",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "SafePal Discloses 37,500 Customer Order Records in Data Breach",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vZzVHVnFMYmlHY0ZzTFl3T1h2LVJtRHo4Mldqd2RTbkw2bmJFWjhoR21HTWpTSDhlem1Gem9TeHVwYUo5cFNjZWpJdG5TUGx2WFRXVFhwcGFnelE?oc=5",
-      "source": "www.tokenpost.com",
-      "publishedAt": "2026-11-29T11:53:56.000Z",
-      "latestAt": "2026-11-29T11:53:56.000Z",
-      "firstSeenAt": "2026-11-29T12:22:29.833Z",
-      "outlets": 1,
-      "outletNames": [
-        "www.tokenpost.com"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "fc166c89ed8e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "SAP Investigates Cyberattack Targeting Its GitHub Source Code",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BTzRKV1NrSmEzbmhPOHowVE1DZURSUmphZVFZQnh3dFkyQTZsN2hoUElmSnRXRWdpMVBfREVNbEFTOEtDQ0lWVS1fSW03cnRvQ3FWdWhMQUJ5U0dwUVBpam1ub2hqUGpmbGhYbHNzVQ?oc=5",
-      "source": "Demokratis.co.id",
-      "publishedAt": "2026-11-29T11:00:39.000Z",
-      "latestAt": "2026-11-29T11:03:01.000Z",
-      "firstSeenAt": "2026-11-29T11:37:17.995Z",
-      "outlets": 1,
-      "outletNames": [
-        "Demokratis.co.id"
       ],
       "score": 0.99
     },
@@ -1815,22 +1822,6 @@
       "score": 0.94
     },
     {
-      "id": "b9bce3481cc7",
-      "cat": "weather",
-      "kind": "news",
-      "title": "NSW Severe Thunderstorm Warning: Large Hail, Damaging Winds",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0JKMHNfc1g5cm1YV0t0bHpIaVcyR0lzekFXOHk0VlFqS1RncFk2eFlpWWJVMC1KZ2Ruenk3eDktWURXeDNBS2xNOXVacW1Pc3ZYcUEtQ3B4NlluZE9Qd2NmbmM3WFlhai1sSUMxUlhrVDlwNTh1N1FCMjRBRmtralZ3N1lHNlZoelpicnhNWGhsUEtT?oc=5",
-      "source": "Early Warning Network",
-      "publishedAt": "2026-11-29T14:03:45.000Z",
-      "latestAt": "2026-11-29T14:03:45.000Z",
-      "firstSeenAt": "2026-11-29T18:08:20.907Z",
-      "outlets": 1,
-      "outletNames": [
-        "Early Warning Network"
-      ],
-      "score": 0.93
-    },
-    {
       "id": "eaf25cd126b1",
       "cat": "weather",
       "kind": "news",
@@ -1847,6 +1838,22 @@
       "score": 0.9,
       "quiet": true,
       "quietReason": "headline mentions tornadoes"
+    },
+    {
+      "id": "ef9747c5a67b",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Dust Storm Warning issued November 28 at 3:35PM MST until November 28 at 4:15PM MST by NWS Pueblo CO",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PWDVVdmNTNm5Qd2xoQXRXcFcyenhKbWJYckYwWlU2amFKUmViM21GMHMzaGd6TFZkY2phcTlJdmZRRVJ0RDFzZ3k4V3pZRmVxS1h5em9SQXZmNVBHbDNXMW9mVnVGb00?oc=5",
+      "source": "Forth.News",
+      "publishedAt": "2026-11-28T22:37:25.000Z",
+      "latestAt": "2026-11-28T22:37:25.000Z",
+      "firstSeenAt": "2026-11-29T04:21:12.814Z",
+      "outlets": 1,
+      "outletNames": [
+        "Forth.News"
+      ],
+      "score": 0.9
     },
     {
       "id": "d6cf7b7e41d1",
