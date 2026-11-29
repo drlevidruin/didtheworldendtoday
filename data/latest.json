@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-29T19:38:30.999Z",
+  "buildTime": "2026-11-29T19:53:32.392Z",
   "etDate": "2026-11-29",
-  "etStamp": "2026-11-29 14:38 ET",
-  "score": 75,
+  "etStamp": "2026-11-29 14:53 ET",
+  "score": 81,
   "fired": [
     "flights",
     "hacks",
@@ -21,9 +21,14 @@
       "key": "asteroid",
       "label": "Asteroid inside 0.5 lunar distance",
       "points": 15
+    },
+    {
+      "key": "faa",
+      "label": "Ground stop at a major hub",
+      "points": 6
     }
   ],
-  "change": 8,
+  "change": 14,
   "yesterday": {
     "date": "2026-11-28",
     "score": 67,
@@ -40,24 +45,24 @@
     ]
   },
   "record": {
-    "date": "2026-11-16",
-    "score": 80
+    "date": "2026-11-29",
+    "score": 81
   },
-  "headlinesRead": 1054,
-  "lastSuccessAt": "2026-11-29T19:38:30.999Z",
+  "headlinesRead": 1080,
+  "lastSuccessAt": "2026-11-29T19:53:32.392Z",
   "rollingFallback": false,
   "cats": {
+    "flights": 12,
     "space": 1,
-    "hacks": 45,
-    "flights": 11,
+    "hacks": 44,
     "grid": 18,
     "germs": 4,
     "earth": 4,
     "markets": 3,
     "weather": 4,
     "sun": 3,
-    "animals": 2,
     "internet": 4,
+    "animals": 2,
     "ai": 1
   },
   "vital": {
@@ -89,6 +94,11 @@
           "airport": "DJT",
           "hub": false,
           "reason": "airport volume"
+        },
+        {
+          "airport": "SFO",
+          "hub": true,
+          "reason": "wind"
         }
       ],
       "nationwide": false,
@@ -186,15 +196,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 780,
+      "count": 805,
       "error": null,
-      "lastOkAt": "2026-11-29T19:38:30.999Z"
+      "lastOkAt": "2026-11-29T19:53:32.392Z"
     },
     "bing": {
       "ok": true,
-      "count": 239,
+      "count": 240,
       "error": null,
-      "lastOkAt": "2026-11-29T19:38:30.999Z"
+      "lastOkAt": "2026-11-29T19:53:32.392Z"
     },
     "gdelt": {
       "ok": false,
@@ -206,37 +216,37 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-11-29T19:38:30.999Z"
+      "lastOkAt": "2026-11-29T19:53:32.392Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T19:38:30.999Z"
+      "lastOkAt": "2026-11-29T19:53:32.392Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T19:38:30.999Z"
+      "lastOkAt": "2026-11-29T19:53:32.392Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-29T19:38:30.999Z"
+      "lastOkAt": "2026-11-29T19:53:32.392Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-11-29T19:38:30.999Z"
+      "lastOkAt": "2026-11-29T19:53:32.392Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-29T19:38:30.999Z"
+      "lastOkAt": "2026-11-29T19:53:32.392Z"
     },
     "x": {
       "ok": true,
@@ -249,16 +259,39 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T19:38:30.999Z"
+      "lastOkAt": "2026-11-29T19:53:32.392Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-29T19:38:30.999Z"
+      "lastOkAt": "2026-11-29T19:53:32.392Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:SFO:2026-11-29",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SFO (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-29T19:53:32.392Z",
+      "latestAt": "2026-11-29T19:53:32.392Z",
+      "firstSeenAt": "2026-11-29T19:53:32.392Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SFO",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
     {
       "id": "sig:asteroid:2026-WJ4:2026-11-29",
       "cat": "space",
@@ -493,22 +526,6 @@
       "score": 1.73
     },
     {
-      "id": "5650bfaa42ff",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Czechia wakes to record cold as temperatures plunge to minus 24.2°C",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV19iUzdyUUFMeExoRlNCQ3hCRWVKbmpwQ04tTGJHRWZjbGNoYWdILU1ZZVNOc1VTZVhhOG5Fc0VaNG1SNHRzelNEeE9FaUozMzQyaGdtekRXRDAzZUxWWG9uLVRYaTBaWVQ4WTRPX0NWa3NjVjBVcGJhZUpycGRuT0x2ekJEMGFrLUIxLXczamJGVWxmR3ZRNHpXLU45bVdwMEE0cHcyR1JJZl9xY0IwemZhTXEyaGc?oc=5",
-      "source": "Expats.cz",
-      "publishedAt": "2026-11-29T08:55:00.000Z",
-      "latestAt": "2026-11-29T08:55:00.000Z",
-      "firstSeenAt": "2026-11-29T09:06:57.671Z",
-      "outlets": 1,
-      "outletNames": [
-        "Expats.cz"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "5a6c9ff42363",
       "cat": "hacks",
       "kind": "news",
@@ -595,6 +612,22 @@
         "ABC27"
       ],
       "score": 1.67
+    },
+    {
+      "id": "5650bfaa42ff",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Czechia wakes to record cold as temperatures plunge to minus 24.2°C",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV19iUzdyUUFMeExoRlNCQ3hCRWVKbmpwQ04tTGJHRWZjbGNoYWdILU1ZZVNOc1VTZVhhOG5Fc0VaNG1SNHRzelNEeE9FaUozMzQyaGdtekRXRDAzZUxWWG9uLVRYaTBaWVQ4WTRPX0NWa3NjVjBVcGJhZUpycGRuT0x2ekJEMGFrLUIxLXczamJGVWxmR3ZRNHpXLU45bVdwMEE0cHcyR1JJZl9xY0IwemZhTXEyaGc?oc=5",
+      "source": "Expats.cz",
+      "publishedAt": "2026-11-29T08:55:00.000Z",
+      "latestAt": "2026-11-29T08:55:00.000Z",
+      "firstSeenAt": "2026-11-29T09:06:57.671Z",
+      "outlets": 1,
+      "outletNames": [
+        "Expats.cz"
+      ],
+      "score": 1.4
     },
     {
       "id": "8fb286d459c9",
@@ -693,6 +726,38 @@
       "score": 1.2
     },
     {
+      "id": "e2351f587110",
+      "cat": "internet",
+      "kind": "news",
+      "title": "NFL Network Outage Today: Is NFL Network Down in the US? Users Report Live Streaming, TV Broadcast, App Access, Login & Video Playback Issues | Check Latest Downdetector Status",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPS1poR2h3X1JNTExfSDlpZkRMWVhzWnExTmRaV0NtdmM1NEFKMnhWYkpPUDNWYVRSTmhWZHdsbUVIR3ctYkhScFgzSEtCYlpPZ29uTEJYdG9ydktkR3BOdUloazBZT2dGaFIxRmpxNC1xcHBadVVrMjd3WkpNMHFqcFVmbGpucUtoUFZhMWN2bUhtaTROX0M3WjdrNU93UnpjYlFpb1hJd1JnZE02emc2NjY2aFk2aVV3ZFZaaE13cHBUZ0Y5eUJHUVpKMWZkd1liZDVLRlJwamRqS0J1NkdxU1FOa0Y5a29tMEdzUDgtb2E5M0FXSl9VUmxlUFhDTlo1UXlldEdDcnhqdUU0R2tHaUpGM0lfaUxEVmM3WjI4S1NFSkQtMG1sWnBXZzFta1lJOUtJUHpMS09FTGfSAcACQVVfeXFMTnJGR2lLZmZCTGlNcVJRc1NRb3pvRWN1a01TcE9WY0tKYzhLeE8xMHF1NjJVV2tXaHNnM01UbXlSUmVhNVZnSk8wUTdpVjBPVGI3MDk4Qm1sNGc0UkdNRExJZnlRMDBWbXFqdUZKaUFjMER0dm0zNEFTbDhLTjFXSzdUN2NRVG9jLUhfcU1UbUNsN1JyQkNhNDJjOXZ2MkJvSEYxYzVHSnV5bklRRDJoQzUwSzMxYmpDUE5YVEQ3NmNEN3l2ekdPN0xZb192TFB2dVdFX0ZWMUFtb0l3N1Zrc1Jrdktkdno0NHZ1ekQyYjFiaVdHdWdveFpSaVotaWREVy04cERWdlFtSDFFQWZ1a2hwYl9DT2dTMm1kWDlkcG00Vy1RNUgwOTFKanZnbVg5S1ZwLWJGdk5wT2NrdEZPdFU?oc=5",
+      "source": "The Sunday Guardian",
+      "publishedAt": "2026-11-29T19:42:24.000Z",
+      "latestAt": "2026-11-29T19:42:25.000Z",
+      "firstSeenAt": "2026-11-29T19:53:32.392Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Sunday Guardian"
+      ],
+      "score": 1
+    },
+    {
+      "id": "e881417a7734",
+      "cat": "internet",
+      "kind": "news",
+      "title": "World of Warcraft Outage Today: Is WoW Down? Players Report Server Connection, Login, Game Launch, Gameplay & Disconnection Issues | Check Latest Downdetector Status",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQTmxFcmlpYVpqVVhSQ21WV2txQWw4ZlBmMXFmLVFrSE9HZXFJclc3VmJUM0FpWFhnRkRpcExXSGp0YzJ0MzQ1Snh6MW1wUlpVU2tqYkFHR25YVXdzYTVaX0tiNkRsRW9pRGpOQUpaaXl4Ym9ub1FVS1pONzk1Z1J4TFViVmVTMC1Fd2JSRG02NlhjUnVjcWRNVjMyRE9XYWM0YTNDWm9KYnhUVHBZUWhqU1AyTklHMjE5RERSdHJxZXh2XzhXRWliSDBWTmctYW9LYlhwN2RtSnJBWi1Yb1o5SHhWQmlYN0U4UGlvSWNmenpKWE5FUlBCN2w4V3k4Z0ZnYkVpSWduUjVJQXlxaDRWSm5iYmpSTldjMFZzLWVvVGVENnV5bmxWZW1vcGjSAbICQVVfeXFMT1BpU19WMkFPRmVsckJZZEFOb3hoMFhVeW1mUWxlemJGTkFPX2p2ZHNkbklmSVRueVFHWW1uRURmQXBJODdwTnp5SGt6TzFIQWZZbnJXaENoLVBjNERXWGE0UnpvTTJMNUlCMDl3ZzJraU5Ec09GbFQwWFkzTmgwekZfOV9tTmxrYjBZZTlrak1DV2t0LWNSZUdybHFWbEFXeVhLWXk2S2RkQzdwWW45OURKUVFWbUs2OTUtOEw1UjN6QlJFbDlsVzI3TG1QdGlhNjlRUzhUVm1HaVQ4ZmZubm9oakw5cDFsRVVtQkdHelhtZ2x3UzFZdmpmdGJBZ0xSMXExcXZiaXNDdjFfQkpSdkhVMTdiSUhmdWVCaVNQNi15S1hDNV9uTFhnRHdDYmZjLURn?oc=5",
+      "source": "The Sunday Guardian",
+      "publishedAt": "2026-11-29T19:42:22.000Z",
+      "latestAt": "2026-11-29T19:42:22.000Z",
+      "firstSeenAt": "2026-11-29T19:53:32.392Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Sunday Guardian"
+      ],
+      "score": 1
+    },
+    {
       "id": "b54ed4b2162d",
       "cat": "animals",
       "kind": "news",
@@ -725,22 +790,6 @@
       "score": 1
     },
     {
-      "id": "37748d7e0f63",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Delta Flights Stabilize After Atlanta Tech Outage Before Thanksgiving",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0JrRGMxazRmdlc2LW9pMVEtb21Ic3BpS2tKd2VNb2o4V3hEN3AtX2U5WkY0SWRNeVJ3bi0yZjUxY1dybW13QUZYN1M1X1VqSVJEV2ZrejczeFdoYlp2dHhCQVY2ckgza3hBWUVnXzBhcU5xamNaZWFNelNMZVczcFZZa3FUb0ZsOThFazRQN1lqUVk2VWVBTnkxZ1BvU3M?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-11-29T15:17:44.000Z",
-      "latestAt": "2026-11-29T16:17:44.000Z",
-      "firstSeenAt": "2026-11-29T15:22:52.707Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
-      ],
-      "score": 1
-    },
-    {
       "id": "24037a5a4497",
       "cat": "internet",
       "kind": "x",
@@ -769,38 +818,6 @@
       "outlets": 1,
       "outletNames": [
         "The Korea Daily"
-      ],
-      "score": 1
-    },
-    {
-      "id": "f98a1325a12c",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Solar storm of 1859 powered telegraphs, enabling messages without batteries",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFpzMm02OFVhQ3dFN3d3dURRaWpxQy0wSGlaX0lYbUM2anlKVDlWSkZNYS16VjdDWTd6NWZvUjJEUkxXcWRQd0c2SGJiaXE5RFdxZU1tMHFkQVlzTkRsSzFVVlByaVF0YnBYMkNVOUFLU3FtdEFyOWpuT0hWb3NRSTUxb09IRFZMWXpyQVBpa0ZXeGtCTzJLdjFQTzczRDZPV0Zv?oc=5",
-      "source": "FlipItMoney",
-      "publishedAt": "2026-11-29T02:52:24.000Z",
-      "latestAt": "2026-11-29T02:52:24.000Z",
-      "firstSeenAt": "2026-11-29T03:06:12.987Z",
-      "outlets": 1,
-      "outletNames": [
-        "FlipItMoney"
-      ],
-      "score": 1
-    },
-    {
-      "id": "45bab7d235cf",
-      "cat": "earth",
-      "kind": "x",
-      "title": "A significant earthquake struck off the coast near Manhattan Beach, shaking Los Angeles and shattering windows at LAX. Airport crews rushed to clear broken glass as holiday travel continued.",
-      "url": "https://x.com/Breaking911/status/2126818017107668998",
-      "source": "@Breaking911 on X",
-      "publishedAt": "2026-11-28T23:18:24.000Z",
-      "latestAt": "2026-11-28T23:18:24.000Z",
-      "firstSeenAt": "2026-11-28T23:20:34.658Z",
-      "outlets": 1,
-      "outletNames": [
-        "@Breaking911 on X"
       ],
       "score": 1
     },
@@ -1108,6 +1125,38 @@
       "score": 1.2
     },
     {
+      "id": "a9daaffdacda",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Islamabad to face power outage today: November 30",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NTmM2ZmYxTldqUU9lUk5hTzJuV2l5SHFVUHJnQ3h5b0lHYkQ5ZThKVzlfV214Q29IYnh4MUFaU1pfSlp6dzN6d1Z6ek9MZGo0ZW9yUEVNY1RGZDFYMlZ3d1hKLUFjcDdCUXAtMzR3dDRnM0ZU?oc=5",
+      "source": "Pakistan Connect",
+      "publishedAt": "2026-11-29T19:49:05.000Z",
+      "latestAt": "2026-11-29T19:49:05.000Z",
+      "firstSeenAt": "2026-11-29T19:53:32.392Z",
+      "outlets": 1,
+      "outletNames": [
+        "Pakistan Connect"
+      ],
+      "score": 1
+    },
+    {
+      "id": "7469599a1e05",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA issues ground stop for some flights to West Palm Beach, Florida",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnIyWHNhVGV3dkRKaDVmTlh5RnFWZnA1U1k4YXBuSGpIcE5obTB1MURFV0tDWUQtWnd5UU9NeHhqVXRKT2xraHA5NTlpMU1oSjkyQ2ZIWXFkLURVdFdITlNFaUdLZV9xRFhNYXdhYk95MjRSYmVTcTV3c2Fwa1ZWaE5GcnRkYl9SaHFDRjJwUHFxakMzS1lEUHZPYTJhZmc0ZkNZVmRsaVhqOTg?oc=5",
+      "source": "cedarnews.net",
+      "publishedAt": "2026-11-29T19:37:55.000Z",
+      "latestAt": "2026-11-29T19:37:55.000Z",
+      "firstSeenAt": "2026-11-29T19:53:32.392Z",
+      "outlets": 1,
+      "outletNames": [
+        "cedarnews.net"
+      ],
+      "score": 1
+    },
+    {
       "id": "ddd51094adcc",
       "cat": "grid",
       "kind": "news",
@@ -1248,6 +1297,22 @@
       "outlets": 1,
       "outletNames": [
         "Citizens Journal"
+      ],
+      "score": 1
+    },
+    {
+      "id": "37748d7e0f63",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Delta Flights Stabilize After Atlanta Tech Outage Before Thanksgiving",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0JrRGMxazRmdlc2LW9pMVEtb21Ic3BpS2tKd2VNb2o4V3hEN3AtX2U5WkY0SWRNeVJ3bi0yZjUxY1dybW13QUZYN1M1X1VqSVJEV2ZrejczeFdoYlp2dHhCQVY2ckgza3hBWUVnXzBhcU5xamNaZWFNelNMZVczcFZZa3FUb0ZsOThFazRQN1lqUVk2VWVBTnkxZ1BvU3M?oc=5",
+      "source": "https://www.thetraveler.org/",
+      "publishedAt": "2026-11-29T15:17:44.000Z",
+      "latestAt": "2026-11-29T16:17:44.000Z",
+      "firstSeenAt": "2026-11-29T15:22:52.707Z",
+      "outlets": 1,
+      "outletNames": [
+        "https://www.thetraveler.org/"
       ],
       "score": 1
     },
@@ -1508,6 +1573,22 @@
       "score": 1
     },
     {
+      "id": "f98a1325a12c",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Solar storm of 1859 powered telegraphs, enabling messages without batteries",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFpzMm02OFVhQ3dFN3d3dURRaWpxQy0wSGlaX0lYbUM2anlKVDlWSkZNYS16VjdDWTd6NWZvUjJEUkxXcWRQd0c2SGJiaXE5RFdxZU1tMHFkQVlzTkRsSzFVVlByaVF0YnBYMkNVOUFLU3FtdEFyOWpuT0hWb3NRSTUxb09IRFZMWXpyQVBpa0ZXeGtCTzJLdjFQTzczRDZPV0Zv?oc=5",
+      "source": "FlipItMoney",
+      "publishedAt": "2026-11-29T02:52:24.000Z",
+      "latestAt": "2026-11-29T02:52:24.000Z",
+      "firstSeenAt": "2026-11-29T03:06:12.987Z",
+      "outlets": 1,
+      "outletNames": [
+        "FlipItMoney"
+      ],
+      "score": 1
+    },
+    {
       "id": "2a5bb792ea71",
       "cat": "hacks",
       "kind": "news",
@@ -1584,6 +1665,22 @@
       "outlets": 1,
       "outletNames": [
         "Denver7"
+      ],
+      "score": 1
+    },
+    {
+      "id": "45bab7d235cf",
+      "cat": "earth",
+      "kind": "x",
+      "title": "A significant earthquake struck off the coast near Manhattan Beach, shaking Los Angeles and shattering windows at LAX. Airport crews rushed to clear broken glass as holiday travel continued.",
+      "url": "https://x.com/Breaking911/status/2126818017107668998",
+      "source": "@Breaking911 on X",
+      "publishedAt": "2026-11-28T23:18:24.000Z",
+      "latestAt": "2026-11-28T23:18:24.000Z",
+      "firstSeenAt": "2026-11-28T23:20:34.658Z",
+      "outlets": 1,
+      "outletNames": [
+        "@Breaking911 on X"
       ],
       "score": 1
     },
@@ -1684,54 +1781,6 @@
       "score": 0.99
     },
     {
-      "id": "438fbd6280c5",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outages in the Heartland 11/29",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBYzg0X0lKSXBHR1FGWTMzMVYtY1JScWFTTDFFdW5qXzFELVFlVUZ3YUp5eGRhcmYyNzZuWlFydUJFVnFEN2hxa1dOWnZoMUpUdEhxRVlvc29jSmJoZlBZMDd1OS1xemZuZ2U3Q0Jnakw?oc=5",
-      "source": "KFVS12",
-      "publishedAt": "2026-11-29T18:56:00.000Z",
-      "latestAt": "2026-11-29T18:56:00.000Z",
-      "firstSeenAt": "2026-11-29T19:23:30.069Z",
-      "outlets": 1,
-      "outletNames": [
-        "KFVS12"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "8d081ea39558",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Three Delta pilots call in fatigued after weight-system outage",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNelp0OGJGZFNkZFRvWjdpaG95aEpLZjZuSkpYQllzNktNRkxVSFpYZDlxbFRwUEFId3k3YWdxSmtVYmNXSHVYZHVtOXZjMlVMWi1renFmRFgzZk5yLVVScWpaT1ZIUlZERU1BUHBIQ2dXcnc2d2NuN1ZGdEs3a0MyRTdwQU11enpuN1JycVlkOURVSkFvd1E?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-11-29T18:02:44.000Z",
-      "latestAt": "2026-11-29T18:02:44.000Z",
-      "firstSeenAt": "2026-11-29T18:23:22.176Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "1f2a66236a39",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI Hackers Hit College Board, Freezing Financial Aid Forms And New Sign-Ups",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEU2SW1JYmJSdFBvOUl3T1JYbTBWU3l4b1d0dVVzblZFRVBOWWFPNUE2M1JlY2NqQ2RBR3pxNUg1dEd0cUtNUXpvejBNTU9qSEdUTlQ1Ni1fWmUzVDdlYVV6Tm5pQVN0Mk0xUVJWeDRsNWRINnI3RTNfMFB2NEtxMDVIa0VpRlJFckEyZnA5MVpobGFnMkVlOUd5aWg1d3lZ?oc=5",
-      "source": "Tampa Free Press",
-      "publishedAt": "2026-11-29T15:22:55.000Z",
-      "latestAt": "2026-11-29T15:22:55.000Z",
-      "firstSeenAt": "2026-11-29T16:08:00.604Z",
-      "outlets": 1,
-      "outletNames": [
-        "Tampa Free Press"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "b9071f02d528",
       "cat": "animals",
       "kind": "news",
@@ -1746,38 +1795,6 @@
         "The Times of India"
       ],
       "score": 0.99
-    },
-    {
-      "id": "17abb773061e",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Proton VPN Outage Today: Is Proton VPN Down? Users Report VPN Connection, Login, Server, App Access and Internet Connectivity Issues | Check Latest Downdetector Status",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPTEMzdnh3a2N3eEtJNm1UNXRQX0hMN3RCbG1vNXZIV3NpT2pqTnpZNFFaeGhYcUFVVlZfRjlnVUhBeElKd3hFbHBaajlucTVqM3YtZXZFMXpYaDBBM0Rnc0djUW5iR2k4dzdNTGNTMGZUUHNvR2FjTEhSMGhDUXZIeG5Pek1NcWQ4QlpseGVJTmNjX3lJUEg3MFg1U2JIQXlyVGJOMVc4cUlwOHpReUdXV2U4Z0d5cWJTX1BiS2ZtdnpSUUlBWnhVMXRZa2lZNUJYZUhDdVo0b3FZN3dqYkVDYmJUdk5HSUwzZ3A4WlRGd2hQSXE2bmtwUzZSNUtoRFlhSHA4am9XYlV5U0YzQ0VwWG94ZmZfa25Vbm14TUpIQVVkUjJ3S01jazc0b3B1UTZDQ0HSAbcCQVVfeXFMTjJWbjVlUGdPOGh3MjAxWlhJNWlGOWRrRENKYlRVa1ZLVG5pN0JydFFQM1RPN1VKdFFDSkt3bllxY09VSWx4RlA3RDA5dkJjekdNNE83U1prMU04UmszYng3Tm1NbW1kNVMxeGEzVU13eDQyRDdGaEZ3UGVjR0VYS3Zxa1pQbXNIRklGTVRIT3U0ZG1ZRFByMGh2WW1MUVBTUWtkOFA1cGx1aW4zU2g5UERJY25QY3BheVc3cE02c0VpLWl1dTZrVE11SE9BenZIeFlDMkhPUzNOWVM4WXBoTndwbHYwbDZ2MllZQnZhR1NlZVY0WlRhVzIwdjRBLUd2aHZOTW1DTS01TWN5aHo0eFVuOW5fZmJnd2lKQk9kVjFzaHJCemlIMFpxMktPd0JYRkhJcDlfWGc?oc=5",
-      "source": "The Sunday Guardian",
-      "publishedAt": "2026-11-29T18:28:40.000Z",
-      "latestAt": "2026-11-29T18:28:40.000Z",
-      "firstSeenAt": "2026-11-29T19:23:30.069Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Sunday Guardian"
-      ],
-      "score": 0.98
-    },
-    {
-      "id": "6f17a2a08fcb",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Allstate Outage Today: Is Allstate Down in the US? Users Report Website Access, App Login, Insurance Claims, Policy Management & Payment Issues | Check Latest Downdetector Status",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNd1BRTklOU3pnaGZ4UVhyWUw5emx0eU40RlVDTExRNnBGQ3I0ZmFzTnZJRTNjTjFLMVVNNk1DZFZRMTI4ZG9kckUwOEExYjNFUkJienByZnZUdDkxWFRNMFBsUW1VMHRZQVlTMktmdnZ6YTR1RFBQUFJCc2xHeV9nQURKYTBhUmwtV2FSS2pnSDZveHZiZWs1OFdycGJpV2NTMkNjRGhhMXVETDZQTzVhc05EMjB5WmNhbVJDeFpxRjgyUkx4eXE1NG45Q0dvaHlKMUxZQXVmYjlLaDl3Y09EVWZxVHBKaFVvM1JONXhtT1pfbXBOQlQ5RE91TndTQVRDRS0yUFpldUZKbTNRbVo3NW1fM1ZBZjZSbjdTYl9naVBmQXl4NHRfZ1gzdFlQN0Vva0F3NEJNaFFXUlhCUWfSAcMCQVVfeXFMT3dCNjJHZlU0SzRkdzctYkI3QklYb2VVUGpGTl9YaEt1S1M3NkZTcHVPNlRhSlUxRTlTRXoyOFRyTEFOQlR1TmtudV9PVHY4U2wtLXdJUFBCTGRzWWdNeUhXOGJqM1l0c2pCd0RfLXBIdkxmOGRSLWw3QnpVOERxWjh3OVFKR0dxZFVPX0l2M3AzLVFycDdwNTQ1aUEwbkNQOGQ0UHAxRzc5WXdTY3FpUG1KUEwtdU5pQmpIc2Zkd0x2ZnAyMXdnMXpMMmRkYzNKWXo0LUpDbmJsMVcyQ1o3MHRfWi1yNENtdzFVTXZfSDhKbWdzOWRBTU9RYTk3U0NnRllMdXhVUFJ3Sk1CcEJlTFVQbFNNcDBoY2x0TGlFeGtTWVNMYmZpZlU5N0d6bnltTFNJeU0xTTZxWGk3aThTYTZzMTQ?oc=5",
-      "source": "The Sunday Guardian",
-      "publishedAt": "2026-11-29T18:16:22.000Z",
-      "latestAt": "2026-11-29T18:16:22.000Z",
-      "firstSeenAt": "2026-11-29T19:23:30.069Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Sunday Guardian"
-      ],
-      "score": 0.98
     },
     {
       "id": "09dde5dcc704",
@@ -1844,22 +1861,6 @@
       "score": 0.94
     },
     {
-      "id": "b9bce3481cc7",
-      "cat": "weather",
-      "kind": "news",
-      "title": "NSW Severe Thunderstorm Warning: Large Hail, Damaging Winds",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0JKMHNfc1g5cm1YV0t0bHpIaVcyR0lzekFXOHk0VlFqS1RncFk2eFlpWWJVMC1KZ2Ruenk3eDktWURXeDNBS2xNOXVacW1Pc3ZYcUEtQ3B4NlluZE9Qd2NmbmM3WFlhai1sSUMxUlhrVDlwNTh1N1FCMjRBRmtralZ3N1lHNlZoelpicnhNWGhsUEtT?oc=5",
-      "source": "Early Warning Network",
-      "publishedAt": "2026-11-29T14:03:45.000Z",
-      "latestAt": "2026-11-29T14:03:45.000Z",
-      "firstSeenAt": "2026-11-29T18:38:24.634Z",
-      "outlets": 1,
-      "outletNames": [
-        "Early Warning Network"
-      ],
-      "score": 0.92
-    },
-    {
       "id": "eaf25cd126b1",
       "cat": "weather",
       "kind": "news",
@@ -1876,6 +1877,22 @@
       "score": 0.9,
       "quiet": true,
       "quietReason": "headline mentions tornadoes"
+    },
+    {
+      "id": "ef9747c5a67b",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Dust Storm Warning issued November 28 at 3:35PM MST until November 28 at 4:15PM MST by NWS Pueblo CO",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PWDVVdmNTNm5Qd2xoQXRXcFcyenhKbWJYckYwWlU2amFKUmViM21GMHMzaGd6TFZkY2phcTlJdmZRRVJ0RDFzZ3k4V3pZRmVxS1h5em9SQXZmNVBHbDNXMW9mVnVGb00?oc=5",
+      "source": "Forth.News",
+      "publishedAt": "2026-11-28T22:37:25.000Z",
+      "latestAt": "2026-11-28T22:37:25.000Z",
+      "firstSeenAt": "2026-11-29T04:21:12.814Z",
+      "outlets": 1,
+      "outletNames": [
+        "Forth.News"
+      ],
+      "score": 0.9
     },
     {
       "id": "d6cf7b7e41d1",
