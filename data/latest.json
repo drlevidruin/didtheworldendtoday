@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-30T04:09:51.046Z",
+  "buildTime": "2026-11-30T04:24:52.088Z",
   "etDate": "2026-11-29",
-  "etStamp": "2026-11-29 23:09 ET",
+  "etStamp": "2026-11-29 23:24 ET",
   "score": 93,
   "fired": [
     "flights",
@@ -53,17 +53,17 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1025,
-  "lastSuccessAt": "2026-11-30T04:09:51.046Z",
+  "headlinesRead": 937,
+  "lastSuccessAt": "2026-11-30T04:24:52.088Z",
   "rollingFallback": false,
   "cats": {
     "earth": 12,
-    "flights": 15,
+    "flights": 14,
     "space": 2,
-    "grid": 18,
-    "hacks": 31,
+    "grid": 17,
+    "hacks": 32,
     "internet": 4,
-    "markets": 3,
+    "markets": 4,
     "germs": 4,
     "weather": 4,
     "sun": 2,
@@ -190,57 +190,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 758,
+      "count": 757,
       "error": null,
-      "lastOkAt": "2026-11-30T04:09:51.046Z"
+      "lastOkAt": "2026-11-30T04:24:52.088Z"
     },
     "bing": {
       "ok": true,
-      "count": 233,
-      "error": null,
-      "lastOkAt": "2026-11-30T04:09:51.046Z"
+      "count": 148,
+      "error": "10 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-11-30T04:24:52.088Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-11-30T03:09:42.342Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-11-30T04:09:51.046Z"
+      "lastOkAt": "2026-11-30T04:24:52.088Z"
     },
     "usgs": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-11-30T04:09:51.046Z"
+      "lastOkAt": "2026-11-30T04:24:52.088Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T04:09:51.046Z"
+      "lastOkAt": "2026-11-30T04:24:52.088Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-30T04:09:51.046Z"
+      "lastOkAt": "2026-11-30T04:24:52.088Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T04:09:51.046Z"
+      "lastOkAt": "2026-11-30T04:24:52.088Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T04:09:51.046Z"
+      "lastOkAt": "2026-11-30T04:24:52.088Z"
     },
     "x": {
       "ok": true,
@@ -251,15 +251,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-11-30T04:09:51.046Z"
+      "lastOkAt": "2026-11-30T04:24:52.088Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-30T04:09:51.046Z"
+      "lastOkAt": "2026-11-30T04:24:52.088Z"
     }
   },
   "stories": [
@@ -359,6 +359,36 @@
       }
     },
     {
+      "id": "6ad26b689b41",
+      "cat": "earth",
+      "kind": "news",
+      "title": "A preliminary magnitude 7.4 earthquake shakes southwestern Alaska, prompting a tsunami warning",
+      "url": "https://www.yahoo.com/news/weather-news/articles/preliminary-magnitude-7-4-earthquake-035336703.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "latestAt": "2026-11-30T04:14:00.000Z",
+      "firstSeenAt": "2026-11-30T04:09:51.046Z",
+      "outlets": 13,
+      "outletNames": [
+        "Yahoo",
+        "10tv.com",
+        "WFTV",
+        "Newsday",
+        "WWLTV.com",
+        "Associated Press News",
+        "KIRO 7 News Seattle",
+        "Star Beacon",
+        "WFMZ.com",
+        "WINK News - Southwest Florida",
+        "Washington Times",
+        "KING5.com",
+        "WNDU"
+      ],
+      "score": 3.75,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "sig:quake:us6000uee7",
       "cat": "earth",
       "kind": "signal",
@@ -377,29 +407,6 @@
         "type": "quake",
         "mag": 6,
         "place": "287 km ESE of Attu Station, Alaska",
-        "pager": null,
-        "tsunami": false
-      }
-    },
-    {
-      "id": "sig:quake:aka2026xrhsko",
-      "cat": "earth",
-      "kind": "signal",
-      "title": "M 6.0 - 286 km ESE of Attu Station, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrhsko",
-      "source": "USGS",
-      "publishedAt": "2026-11-30T03:12:49.865Z",
-      "latestAt": "2026-11-30T03:12:49.865Z",
-      "firstSeenAt": "2026-11-30T03:39:42.798Z",
-      "outlets": 1,
-      "outletNames": [
-        "USGS"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "quake",
-        "mag": 6,
-        "place": "286 km ESE of Attu Station, Alaska",
         "pager": null,
         "tsunami": false
       }
@@ -536,6 +543,29 @@
       "score": 2
     },
     {
+      "id": "sig:quake:aka2026xrhsko",
+      "cat": "earth",
+      "kind": "signal",
+      "title": "M 6.0 - 286 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrhsko",
+      "source": "USGS",
+      "publishedAt": "2026-11-30T03:12:49.865Z",
+      "latestAt": "2026-11-30T03:12:49.865Z",
+      "firstSeenAt": "2026-11-30T03:39:42.798Z",
+      "outlets": 1,
+      "outletNames": [
+        "USGS"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "quake",
+        "mag": 6,
+        "place": "286 km ESE of Attu Station, Alaska",
+        "pager": null,
+        "tsunami": false
+      }
+    },
+    {
       "id": "sig:faa-stop:HPN:2026-11-29",
       "cat": "flights",
       "kind": "signal",
@@ -605,26 +635,21 @@
       }
     },
     {
-      "id": "6ad26b689b41",
-      "cat": "earth",
+      "id": "59eee45cded3",
+      "cat": "hacks",
       "kind": "news",
-      "title": "A preliminary magnitude 7.4 earthquake shakes southwestern Alaska, prompting a tsunami warning",
-      "url": "https://www.yahoo.com/news/weather-news/articles/preliminary-magnitude-7-4-earthquake-035336703.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "latestAt": "2026-11-30T04:01:24.000Z",
+      "title": "Turnitin Cyberattack: 7 Days On, No Data Findings",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSDlPOXgydXB6a0N2ajU4ZFg2OWxMV0s0N2NhbmctUl9GdGpiTG1EV0JDYnlMLXRFWEh0MzR4YS1QaWN3QUR5VWR6RXZmRU5VN3ZmU1UzUHRfa3M3Zy1FXzZzZkM1STU1bHVUdndoSzhHeDhlMnhxX0g1YmNtc2xKejdrRnYweWlxYjB1Z2I5UDBKUXBvU3NUb1YxM2Z0cENOeENJ?oc=5",
+      "source": "shattered.io",
+      "publishedAt": "2026-11-30T04:08:20.000Z",
+      "latestAt": "2026-11-30T04:10:42.000Z",
       "firstSeenAt": "2026-11-30T04:09:51.046Z",
-      "outlets": 5,
+      "outlets": 2,
       "outletNames": [
-        "Yahoo",
-        "10tv.com",
-        "WFTV",
-        "Newsday",
-        "WWLTV.com"
+        "shattered.io",
+        "cedarnews.net"
       ],
-      "score": 2.65,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
+      "score": 2
     },
     {
       "id": "7bf540153c80",
@@ -651,7 +676,7 @@
       "url": "https://www.usnews.com/news/us/articles/2026-11-29/earthquake-of-magnitude-7-5-strikes-near-alaskas-attu-station-usgs-says",
       "source": "U.S. News & World Report",
       "publishedAt": "2026-11-29T14:22:00.000Z",
-      "latestAt": "2026-11-30T03:33:06.000Z",
+      "latestAt": "2026-11-30T03:50:00.000Z",
       "firstSeenAt": "2026-11-30T03:54:47.996Z",
       "outlets": 3,
       "outletNames": [
@@ -732,23 +757,6 @@
         "cedarnews.net"
       ],
       "score": 1.98
-    },
-    {
-      "id": "32d755785af3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "College Board says cyberattack exposed some users’ basic info and put CSS Profile on hold",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWTRTZ1FQVzFhUVBHSGc4UVpwUHU2aWNLYU1YS3N2Rm1rR1JrUmwtNTlrOWpTQ203UWlTTTFZU08tbTYzTzFoYmlVNWdjLWRJVEE?oc=5",
-      "source": "Digg",
-      "publishedAt": "2026-11-29T20:13:50.000Z",
-      "latestAt": "2026-11-29T20:20:44.000Z",
-      "firstSeenAt": "2026-11-29T23:54:08.505Z",
-      "outlets": 2,
-      "outletNames": [
-        "Digg",
-        "cedarnews.net"
-      ],
-      "score": 1.88
     },
     {
       "id": "e2351f587110",
@@ -875,14 +883,33 @@
       "url": "https://nypost.com/2026/11/29/us-news/california-airports-see-ground-stop-delays-amid-thanksgiving-travel/",
       "source": "New York Post",
       "publishedAt": "2026-11-29T13:45:00.000Z",
-      "latestAt": "2026-11-29T21:45:19.000Z",
+      "latestAt": "2026-11-30T04:10:00.000Z",
       "firstSeenAt": "2026-11-29T21:53:51.249Z",
       "outlets": 2,
       "outletNames": [
         "New York Post",
         "Yahoo"
       ],
+      "trending": 500,
+      "trendTerm": "air travel",
       "score": 2.42
+    },
+    {
+      "id": "32d755785af3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "College Board says cyberattack exposed some users’ basic info and put CSS Profile on hold",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWTRTZ1FQVzFhUVBHSGc4UVpwUHU2aWNLYU1YS3N2Rm1rR1JrUmwtNTlrOWpTQ203UWlTTTFZU08tbTYzTzFoYmlVNWdjLWRJVEE?oc=5",
+      "source": "Digg",
+      "publishedAt": "2026-11-29T20:13:50.000Z",
+      "latestAt": "2026-11-29T20:20:44.000Z",
+      "firstSeenAt": "2026-11-29T23:54:08.505Z",
+      "outlets": 2,
+      "outletNames": [
+        "Digg",
+        "cedarnews.net"
+      ],
+      "score": 1.88
     },
     {
       "id": "b2553578f335",
@@ -901,6 +928,23 @@
         "CryptoRank"
       ],
       "score": 1.88
+    },
+    {
+      "id": "3acdb680c727",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/articleshow/136281269.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-11-29T20:11:00.000Z",
+      "latestAt": "2026-11-30T04:11:00.000Z",
+      "firstSeenAt": "2026-11-30T04:24:52.088Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Times of India",
+        "www.tokenpost.com"
+      ],
+      "score": 1.73
     },
     {
       "id": "1c12538ccca7",
@@ -980,7 +1024,7 @@
       "url": "https://www.yahoo.com/news/articles/atlanta-business-robbed-during-power-020629180.html",
       "source": "Yahoo",
       "publishedAt": "2026-11-29T16:00:00.000Z",
-      "latestAt": "2026-11-30T02:06:00.000Z",
+      "latestAt": "2026-11-30T04:18:51.000Z",
       "firstSeenAt": "2026-11-30T02:24:33.864Z",
       "outlets": 2,
       "outletNames": [
@@ -1071,6 +1115,22 @@
         "SFGATE"
       ],
       "score": 1.4
+    },
+    {
+      "id": "829aa3dbfc64",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "eCitizen dismisses claims of massive data breach allegedly affecting 32 million Kenyans",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOTRDSmRGcHN2OFRNNDhncGpnVWIyR2hWQzdYQm8wTTVxbHBNV3E0a1BXVW5BdF8zbVdza0FlODg2YjdMQTNyaVNFU0NiTFlqUERZeHRVUTBrdF9MU0xXSTZKMDlNeEZYZVluRUJDUUQzRk9mQ3hCRkNLTTgxQWtNbzZidldUVVJfa193V19pLVNCeHNwdTU1SWlSM0VOdjVhQThjTzhJVk1KVkRxeVVST2NLMjV1NGVzLWhwNg?oc=5",
+      "source": "Education News",
+      "publishedAt": "2026-11-30T04:10:06.000Z",
+      "latestAt": "2026-11-30T04:10:06.000Z",
+      "firstSeenAt": "2026-11-30T04:24:52.088Z",
+      "outlets": 1,
+      "outletNames": [
+        "Education News"
+      ],
+      "score": 1.39
     },
     {
       "id": "e219cdcf64c8",
@@ -1236,34 +1296,66 @@
       "score": 1.19
     },
     {
-      "id": "59eee45cded3",
-      "cat": "hacks",
+      "id": "97c349bca976",
+      "cat": "markets",
       "kind": "news",
-      "title": "Turnitin Cyberattack: 7 Days On, No Data Findings",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSDlPOXgydXB6a0N2ajU4ZFg2OWxMV0s0N2NhbmctUl9GdGpiTG1EV0JDYnlMLXRFWEh0MzR4YS1QaWN3QUR5VWR6RXZmRU5VN3ZmU1UzUHRfa3M3Zy1FXzZzZkM1STU1bHVUdndoSzhHeDhlMnhxX0g1YmNtc2xKejdrRnYweWlxYjB1Z2I5UDBKUXBvU3NUb1YxM2Z0cENOeENJ?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-11-30T04:08:20.000Z",
-      "latestAt": "2026-11-30T04:08:20.000Z",
-      "firstSeenAt": "2026-11-30T04:09:51.046Z",
+      "title": "Copper Rises As Equities Regain Footing After Bruising AI Driven Market Selloff By Kedia Advisory",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXV5MUJTZllTYkxmZGlLazd6eGl2VDlYeHBuUDh6TDQyN3F5WWlnRkZLRV9kSWlhdUZOZlIyTmI1UGxkcG1fS1lFSUxvUU96U2ZZSUV3b3lpc0VuMVR2OVktbXVBekNLdnlfNjFmdnRkWTZtd1V6U2t4dGtBTWw1Z0dMUkFKamEtSldUM1JOZ2ZmRkljV3h6X3FVdWk0ZkxPVzV0QXNzZEZET2xhazRmWGpEYWJ2S01nbVRmQmxxRjlVdHpRTDNqZmpNWkV5NXM?oc=5",
+      "source": "Investing.com India",
+      "publishedAt": "2026-11-30T04:17:23.000Z",
+      "latestAt": "2026-11-30T04:17:23.000Z",
+      "firstSeenAt": "2026-11-30T04:24:52.088Z",
       "outlets": 1,
       "outletNames": [
-        "shattered.io"
+        "Investing.com India"
       ],
       "score": 1
     },
     {
-      "id": "2bd37ea4f0c5",
+      "id": "999c2200b5f0",
       "cat": "hacks",
       "kind": "news",
-      "title": "Rajya Sabha data breach reported, hackers allegedly put sensitive info online",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVzRiRk9ZVFpIa0FFU0c4S3VzSGt4ZWZhX1pocV9hWlFVYWNNdjJuR2MwYXZMa0YyeFV3ZE1POGhjWUVqWkF6dUFZNjBVRnl2WEEwQmh4emIyaUwwWWZrMTFkQTZJVEVZSDU4c2FFVWZ0OThVYUlBMHJLdEdUUGljX2dyWGRNZ3lHLVJLbzc4dU85N3R5OWIyNlVFVlB3VVlrbHlBcGJMeXMtdllkSmhyMTZUZ3hmaUR4cVRmNWh1S0lqaDBZVUdNcjBiOGdjWlBrYU1TRW54djlGZ3PSAeABQVVfeXFMTWxPSzM0aUU4NU5uYllQOUl2RDNhMS1iZjlfRy1FT2phYS04Ui02ak5CcjBlbDFETTdEQVQ1V1l1MnBIQm40WWo5dlN1bERHTnhLZWdZaG5BMHdLSWN2UjBqR2VITnFnSFlRTEtpVTJLN1hYREljZ3M0QUFRTE5UNC1EZUtRU3hZZi1EMGNpOThtVjVVd1ZuSnhVbDZPeEhkWUpqM2x0UUxfTEcwT2xYaDc3SUo5LXFTRzVCZndMYXoyOTZrelZSNmI1MVJDU1NkSktVa2tKUWEtRkU5V0xSUXE?oc=5",
-      "source": "India Today",
-      "publishedAt": "2026-11-30T04:03:27.000Z",
-      "latestAt": "2026-11-30T04:03:27.000Z",
-      "firstSeenAt": "2026-11-30T04:09:51.046Z",
+      "title": "Buda crypto exchange discloses data breach affecting nearly 190,000 people",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWnJWeF9MN1FvaEJ6RGRDWUNXTDdDdmZ0Z0lsZTlLOVpfcEhTU2VwR2ppa0lONENLNFg3WU5MdnZBLVkteGNDVmpKaDI4UTYtaUtiUXU4MU1XY0UyRUFqbGo3YmQ3SlNMcmRVdHRRYkt1Q0FXdHpSMHFHemhpZ2c1TGlIY3B4ZGpPRHpBQVR1T19xd3pCRkZtWDBB?oc=5",
+      "source": "Crypto News",
+      "publishedAt": "2026-11-30T04:17:00.000Z",
+      "latestAt": "2026-11-30T04:17:00.000Z",
+      "firstSeenAt": "2026-11-30T04:24:52.088Z",
       "outlets": 1,
       "outletNames": [
-        "India Today"
+        "Crypto News"
+      ],
+      "score": 1
+    },
+    {
+      "id": "605c86b54e1f",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Fabrizio's Italian Restaurant helps community members warm up after power outage woes",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR3lneEI1NERsZTlINUVkY0hGblh6LWxfOG0xYVdBUXNKMXFvX1hTcmZOdURHREUtbUhHaXlMTGFMRHdzS1JZWHpkbGlfWGw3YlZUWnExcXR0ZFlJVGpPaE5ielo5cDVEZkNjUlIzd2FTeDNNRkdqSld0OE5IRUt5S1NiZlNSejdPY1dfY25zRjZNazNCVkEzRzVwUTdTTlo5Z2ZmXzlUWHNPMWxDM0RybWdEN012SG90RFA1VjBSMEdPOW5EWlZ6WXpsMS1sODlTbmF0TWhWMnM2N2lmd3EwMnBTamtiWml3cU0wZUZQSGYxT19UYWtrbDB5Vk5wNGRSZkRjRFp1ZUk5VnlOYXc?oc=5",
+      "source": "WNEP",
+      "publishedAt": "2026-11-30T04:09:00.000Z",
+      "latestAt": "2026-11-30T04:09:00.000Z",
+      "firstSeenAt": "2026-11-30T04:24:52.088Z",
+      "outlets": 1,
+      "outletNames": [
+        "WNEP"
+      ],
+      "score": 1
+    },
+    {
+      "id": "9862f3225aab",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "46,000 SIA booking records illegally accessed in Amadeus data breach",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zYVRuVmw3M1A5ZHo2Nm9KaVYtUWp2X0R0MUw1WDluX3U3MXA3dnVpSXNTWWNYNUtaTTBrUGd5SFhOcjZMNzh0U2FOT05vWVpPa2RHQtIBWkFVX3lxTE90bWRTZWFySHBiUm80enpXc2pXekdFelViUWcwRGxxVkFINVpBbF9EYW4tRHNKNVBSbEZrSzlzYTJNMHJPR1pPM1pNWjVVYml3SFdMLTd4dzlvUQ?oc=5",
+      "source": "Must Share News",
+      "publishedAt": "2026-11-30T04:08:50.000Z",
+      "latestAt": "2026-11-30T04:08:50.000Z",
+      "firstSeenAt": "2026-11-30T04:24:52.088Z",
+      "outlets": 1,
+      "outletNames": [
+        "Must Share News"
       ],
       "score": 1
     },
@@ -1670,54 +1762,6 @@
       "score": 1
     },
     {
-      "id": "7469599a1e05",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA issues ground stop for some flights to West Palm Beach, Florida",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnIyWHNhVGV3dkRKaDVmTlh5RnFWZnA1U1k4YXBuSGpIcE5obTB1MURFV0tDWUQtWnd5UU9NeHhqVXRKT2xraHA5NTlpMU1oSjkyQ2ZIWXFkLURVdFdITlNFaUdLZV9xRFhNYXdhYk95MjRSYmVTcTV3c2Fwa1ZWaE5GcnRkYl9SaHFDRjJwUHFxakMzS1lEUHZPYTJhZmc0ZkNZVmRsaVhqOTg?oc=5",
-      "source": "cedarnews.net",
-      "publishedAt": "2026-11-29T19:37:55.000Z",
-      "latestAt": "2026-11-29T19:37:55.000Z",
-      "firstSeenAt": "2026-11-29T19:53:32.392Z",
-      "outlets": 1,
-      "outletNames": [
-        "cedarnews.net"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2a247c5e6a2a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers breach CIA system to access unclassified information",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CVWw5YkJsNWN2eVZPblBuMF9uM202UnFhQzB5ZkkzbWpHYlVnTXNscG5vLXFsb2xsY1BQeUxabHlkV1RHMXBmTUQ2eTl4elJQTEdJQTd2OA?oc=5",
-      "source": "Asia Insurance Post",
-      "publishedAt": "2026-11-29T19:28:40.000Z",
-      "latestAt": "2026-11-29T19:28:40.000Z",
-      "firstSeenAt": "2026-11-29T19:38:30.999Z",
-      "outlets": 1,
-      "outletNames": [
-        "Asia Insurance Post"
-      ],
-      "score": 1
-    },
-    {
-      "id": "bf0aad09ff2d",
-      "cat": "grid",
-      "kind": "news",
-      "title": "SMUD Power Outage Hits South Sacramento Sunday Morning",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRmI3cWV2aTBsQU40R0RjeXhCd1ZCcWdWU1JXc0J4ejByYjBqY2JrNDlIQ3FYSHk4QktiZVRPcEFDekFBSHFfUzIzQlVJSDBDZzZURk5XOVh0ZUl0MWE5Q3lmVXZuWVpYS3Q3SFhYeGJFdk1KZDhIclRKU0Z1blZ2d0VCZGNfRUY3RnVqZ1FhRllOWGY1R3c4Y21vcDEzaVlNeGpycUZkMUdQUnliMDJkU1YtLU4?oc=5",
-      "source": "Hoodline",
-      "publishedAt": "2026-11-29T19:27:40.000Z",
-      "latestAt": "2026-11-29T19:27:40.000Z",
-      "firstSeenAt": "2026-11-29T19:38:30.999Z",
-      "outlets": 1,
-      "outletNames": [
-        "Hoodline"
-      ],
-      "score": 1
-    },
-    {
       "id": "b54ed4b2162d",
       "cat": "animals",
       "kind": "news",
@@ -1730,38 +1774,6 @@
       "outlets": 1,
       "outletNames": [
         "A-Z Animals"
-      ],
-      "score": 1
-    },
-    {
-      "id": "fda7c0e9721c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cacti zero-day lets hackers in with 4 requests",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByQTV1YlZpTEtwYTN4eXBYc05vLWJzN0xFMUdwWkxKcHZvbE0xZ2Z3QXdQc3Z2bGJ3S1RDTTRJeWF4Q0JRQ0ZVVnpVUHpmVUpwS0JfcG1EVUxBdkVSbzk5M0NrcWNtbkdPZmtwWjFLX19yaFRFVGUzTFln?oc=5",
-      "source": "2-Spyware",
-      "publishedAt": "2026-11-29T17:43:36.000Z",
-      "latestAt": "2026-11-29T17:43:36.000Z",
-      "firstSeenAt": "2026-11-29T17:53:17.377Z",
-      "outlets": 1,
-      "outletNames": [
-        "2-Spyware"
-      ],
-      "score": 1
-    },
-    {
-      "id": "5a294c2ea194",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Planned Hydro-Québec power outage will affect 6,000 customers in Dorval and Lachine",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwYlN5SE5IbXVucndtR2lmVDUwYkp1cFVvd3dEQXNaNE9HcWVJTXcyMHY0S3UyM3pLdEQ5aDdwcXhmaHViSjIzc1FTOWNfY1V1MjRSQzczUlVPWXgwc0trVkNQUENFWndmUy1ad1dIWFVzSE9RTk91c2R2RlkyNG8?oc=5",
-      "source": "Montreal Gazette",
-      "publishedAt": "2026-11-29T17:36:08.000Z",
-      "latestAt": "2026-11-29T17:36:08.000Z",
-      "firstSeenAt": "2026-11-29T17:53:17.377Z",
-      "outlets": 1,
-      "outletNames": [
-        "Montreal Gazette"
       ],
       "score": 1
     },
