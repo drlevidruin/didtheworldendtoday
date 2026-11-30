@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-30T16:42:07.174Z",
+  "buildTime": "2026-11-30T16:56:59.286Z",
   "etDate": "2026-11-30",
-  "etStamp": "2026-11-30 11:42 ET",
+  "etStamp": "2026-11-30 11:56 ET",
   "score": 93,
   "fired": [
     "flights",
@@ -54,14 +54,14 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1130,
-  "lastSuccessAt": "2026-11-30T16:42:07.174Z",
+  "headlinesRead": 345,
+  "lastSuccessAt": "2026-11-30T16:56:59.286Z",
   "rollingFallback": false,
   "cats": {
-    "earth": 18,
-    "flights": 10,
+    "earth": 20,
+    "flights": 9,
     "space": 2,
-    "hacks": 34,
+    "hacks": 33,
     "germs": 4,
     "grid": 15,
     "animals": 1,
@@ -192,20 +192,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 843,
-      "error": null,
-      "lastOkAt": "2026-11-30T16:42:07.174Z"
+      "count": 59,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 4 of 26 queries)",
+      "lastOkAt": "2026-11-30T16:56:59.286Z"
     },
     "bing": {
       "ok": true,
-      "count": 253,
+      "count": 255,
       "error": null,
-      "lastOkAt": "2026-11-30T16:42:07.174Z"
+      "lastOkAt": "2026-11-30T16:56:59.286Z"
     },
     "gdelt": {
       "ok": false,
@@ -217,55 +217,56 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-30T16:42:07.174Z"
+      "lastOkAt": "2026-11-30T16:56:59.286Z"
     },
     "usgs": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-11-30T16:42:07.174Z"
+      "lastOkAt": "2026-11-30T16:56:59.286Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T16:42:07.174Z"
+      "lastOkAt": "2026-11-30T16:56:59.286Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-30T16:42:07.174Z"
+      "lastOkAt": "2026-11-30T16:56:59.286Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-30T16:42:07.174Z"
+      "lastOkAt": "2026-11-30T16:56:59.286Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T16:42:07.174Z"
+      "lastOkAt": "2026-11-30T16:56:59.286Z"
     },
     "x": {
       "ok": true,
-      "count": 3,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T16:42:07.174Z"
+      "lastOkAt": "2026-11-30T16:42:07.174Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-30T16:42:07.174Z"
+      "lastOkAt": "2026-11-30T16:56:59.286Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-30T16:42:07.174Z"
+      "lastOkAt": "2026-11-30T16:56:59.286Z"
     }
   },
   "stories": [
@@ -341,7 +342,7 @@
       "score": 5.15
     },
     {
-      "id": "a7c5f443c6fa",
+      "id": "d214e35719e3",
       "cat": "earth",
       "kind": "news",
       "title": "Magnitude 7.4 earthquake near Alaska triggers tsunami warning",
@@ -505,6 +506,26 @@
       "score": 3.31
     },
     {
+      "id": "fc3b7c00c4f8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "College Board, which administers the SAT, says it was hit with an AI cyberattack",
+      "url": "https://www.13wmaz.com/article/news/nation-world/college-board-hacked-ai-cyberattack/507-3b387a15-3db1-43f1-b67f-08d6ffb2aecd",
+      "source": "13WMAZ",
+      "publishedAt": "2026-11-30T07:57:00.000Z",
+      "latestAt": "2026-11-30T15:57:00.000Z",
+      "firstSeenAt": "2026-11-30T16:12:02.533Z",
+      "outlets": 5,
+      "outletNames": [
+        "13WMAZ",
+        "KHOU",
+        "wtsp.com",
+        "WFAA",
+        "NEWS CENTER Maine"
+      ],
+      "score": 2.87
+    },
+    {
       "id": "2bff4a8e56ab",
       "cat": "hacks",
       "kind": "news",
@@ -520,25 +541,6 @@
         "Telecom Review Africa"
       ],
       "score": 2.79
-    },
-    {
-      "id": "fc3b7c00c4f8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "College Board, which administers the SAT, says it was hit with an AI cyberattack",
-      "url": "https://www.13wmaz.com/article/news/nation-world/college-board-hacked-ai-cyberattack/507-3b387a15-3db1-43f1-b67f-08d6ffb2aecd",
-      "source": "13WMAZ",
-      "publishedAt": "2026-11-30T07:57:00.000Z",
-      "latestAt": "2026-11-30T15:57:00.000Z",
-      "firstSeenAt": "2026-11-30T16:12:02.533Z",
-      "outlets": 4,
-      "outletNames": [
-        "13WMAZ",
-        "KHOU",
-        "wtsp.com",
-        "WFAA"
-      ],
-      "score": 2.59
     },
     {
       "id": "dd52cebfe34b",
@@ -1016,6 +1018,29 @@
       "quietReason": "quake M6.5 or more"
     },
     {
+      "id": "79b766e8ffff",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Powerful 6.8 magnitude earthquake rocks southern Mexico, with no immediate damage reported",
+      "url": "https://www.bostonherald.com/2026/11/30/southern-mexico-earthquake/",
+      "source": "Boston Herald",
+      "publishedAt": "2026-11-30T01:59:00.000Z",
+      "latestAt": "2026-11-30T08:13:13.000Z",
+      "firstSeenAt": "2026-11-30T16:56:59.286Z",
+      "outlets": 6,
+      "outletNames": [
+        "Boston Herald",
+        "CNN on MSN",
+        "Chicago Tribune",
+        "Orlando Sentinel",
+        "AccuWeather",
+        "USA TODAY on MSN"
+      ],
+      "score": 2.69,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "1e178f18770a",
       "cat": "earth",
       "kind": "news",
@@ -1035,6 +1060,24 @@
       "quietReason": "headline mentions tsunami"
     },
     {
+      "id": "44806d4a3e4a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "HSBC down: Banking app not working on payday",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYWkhUaE5kX0YtQzdnaEJMN2JNdU5sSU94Wkp0aTZod0daZGkyTnVqdTFLVkttU3hpempHV19vcmhJSUktYWRzTFg1X2NlNDByTnBSdDRtZGZ6STRTR3hUSm1aVnhIMHA5RlhaVFJKdjNSQ1JmZmE0dzlPVQ?oc=5",
+      "source": "AOL.co.uk",
+      "publishedAt": "2026-11-30T10:45:42.000Z",
+      "latestAt": "2026-11-30T10:45:42.000Z",
+      "firstSeenAt": "2026-11-30T12:41:18.911Z",
+      "outlets": 3,
+      "outletNames": [
+        "AOL.co.uk",
+        "Newswav",
+        "Yahoo Finance UK"
+      ],
+      "score": 2.5
+    },
+    {
       "id": "dcac5b231278",
       "cat": "hacks",
       "kind": "news",
@@ -1050,6 +1093,27 @@
         "Yahoo"
       ],
       "score": 2.42
+    },
+    {
+      "id": "7acb0665d43b",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Strong quake hits southern Mexico, no immediate reports of damage",
+      "url": "https://www.straitstimes.com/world/magnitude-6-8-quake-hits-southern-mexico-triggering-seismic-alarm-in-capital",
+      "source": "The Straits Times",
+      "publishedAt": "2026-11-30T00:42:00.000Z",
+      "latestAt": "2026-11-30T14:39:43.000Z",
+      "firstSeenAt": "2026-11-30T14:56:37.886Z",
+      "outlets": 4,
+      "outletNames": [
+        "The Straits Times",
+        "Reuters",
+        "Yahoo",
+        "U.S. News & World Report"
+      ],
+      "trending": 5000,
+      "trendTerm": "mexico earthquake",
+      "score": 2.29
     },
     {
       "id": "305d368117cd",
@@ -1155,26 +1219,6 @@
       "score": 1.99
     },
     {
-      "id": "7acb0665d43b",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Strong quake hits southern Mexico, no immediate reports of damage",
-      "url": "https://www.straitstimes.com/world/magnitude-6-8-quake-hits-southern-mexico-triggering-seismic-alarm-in-capital",
-      "source": "The Straits Times",
-      "publishedAt": "2026-11-30T00:42:00.000Z",
-      "latestAt": "2026-11-30T14:39:43.000Z",
-      "firstSeenAt": "2026-11-30T14:56:37.886Z",
-      "outlets": 3,
-      "outletNames": [
-        "The Straits Times",
-        "Reuters",
-        "Yahoo"
-      ],
-      "trending": 5000,
-      "trendTerm": "mexico earthquake",
-      "score": 1.97
-    },
-    {
       "id": "e593d355c65e",
       "cat": "hacks",
       "kind": "news",
@@ -1188,23 +1232,6 @@
       "outletNames": [
         "The Times",
         "Washington Examiner"
-      ],
-      "score": 1.94
-    },
-    {
-      "id": "44806d4a3e4a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "HSBC down: Banking app not working on payday",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYWkhUaE5kX0YtQzdnaEJMN2JNdU5sSU94Wkp0aTZod0daZGkyTnVqdTFLVkttU3hpempHV19vcmhJSUktYWRzTFg1X2NlNDByTnBSdDRtZGZ6STRTR3hUSm1aVnhIMHA5RlhaVFJKdjNSQ1JmZmE0dzlPVQ?oc=5",
-      "source": "AOL.co.uk",
-      "publishedAt": "2026-11-30T10:45:42.000Z",
-      "latestAt": "2026-11-30T10:45:42.000Z",
-      "firstSeenAt": "2026-11-30T12:41:18.911Z",
-      "outlets": 2,
-      "outletNames": [
-        "AOL.co.uk",
-        "Newswav"
       ],
       "score": 1.94
     },
@@ -1775,6 +1802,25 @@
       "score": 1.4
     },
     {
+      "id": "553026ae2090",
+      "cat": "earth",
+      "kind": "news",
+      "title": "7.4 magnitude earthquake strikes Alaska coast",
+      "url": "https://www.foxnews.com/video/6409042327112",
+      "source": "Fox News",
+      "publishedAt": "2026-11-29T23:04:00.000Z",
+      "latestAt": "2026-11-30T03:29:56.000Z",
+      "firstSeenAt": "2026-11-30T16:56:59.286Z",
+      "outlets": 2,
+      "outletNames": [
+        "Fox News",
+        "OFFGRID Survival"
+      ],
+      "score": 1.4,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "97cada3e1b95",
       "cat": "grid",
       "kind": "news",
@@ -1839,39 +1885,6 @@
         "Education News"
       ],
       "score": 1.37
-    },
-    {
-      "id": "8fb286d459c9",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Major airline grounds all flights and cancels all operations",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWEcwSXVQVVVFZFYtRG0yUTY4Xy1nd2s5U2lxbTcxdE9zSVZ6bEh2V3B0UjJidXlxWm5ucUlhRnBQSjdSNExvSUQzSFZCZDJvRUlFTjFXem5kbnROdTg2Uzk1aFZEaXp0YVUyWV9ZSVFZcXVOTjVXMFhhWXZjS1AxVHJMYlRYVWdVb2VEd1lmT2V5cXk2Qkp5LTFHczI3YkhZYkl2V19BRjVIV012cldzVHRZQnlnSzBLalBtbmsydm16MWwxa1psOThaalpxN3hvSlRubTlGbC0zZjFqdmdVdXN4dnhuYW9z?oc=5",
-      "source": "The Nightly",
-      "publishedAt": "2026-11-29T17:12:24.000Z",
-      "latestAt": "2026-11-29T17:12:24.000Z",
-      "firstSeenAt": "2026-11-29T18:38:24.634Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Nightly"
-      ],
-      "score": 1.37
-    },
-    {
-      "id": "88c076d8eb70",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack targeting UK pensions, benefits system 'enabled using AI,' says premier",
-      "url": "https://www.aa.com.tr/en/europe/cyberattack-targeting-uk-pensions-benefits-system-enabled-using-ai-says-premier/4143115",
-      "source": "Anadolu Agency",
-      "publishedAt": "2026-11-29T20:20:00.000Z",
-      "latestAt": "2026-11-30T15:22:24.000Z",
-      "firstSeenAt": "2026-11-30T15:26:44.268Z",
-      "outlets": 2,
-      "outletNames": [
-        "Anadolu Agency",
-        "Anadolu Ajansı"
-      ],
-      "score": 1.36
     },
     {
       "id": "d3b44d2067a5",
