@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-30T20:42:44.290Z",
+  "buildTime": "2026-11-30T20:57:48.953Z",
   "etDate": "2026-11-30",
-  "etStamp": "2026-11-30 15:42 ET",
-  "score": 72,
+  "etStamp": "2026-11-30 15:57 ET",
+  "score": 80,
   "fired": [
     "flights",
     "hacks",
@@ -25,9 +25,14 @@
       "key": "faa",
       "label": "Ground stop at a major hub",
       "points": 6
+    },
+    {
+      "key": "status",
+      "label": "Big status page in major outage",
+      "points": 8
     }
   ],
-  "change": -21,
+  "change": -13,
   "yesterday": {
     "date": "2026-11-29",
     "score": 93,
@@ -48,17 +53,17 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1216,
-  "lastSuccessAt": "2026-11-30T20:42:44.290Z",
+  "headlinesRead": 1117,
+  "lastSuccessAt": "2026-11-30T20:57:48.953Z",
   "rollingFallback": false,
   "cats": {
-    "earth": 19,
+    "earth": 18,
     "flights": 8,
-    "hacks": 32,
+    "hacks": 33,
+    "internet": 4,
     "germs": 4,
     "grid": 18,
     "weather": 4,
-    "internet": 4,
     "sun": 4,
     "markets": 4,
     "space": 1,
@@ -95,7 +100,7 @@
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
-      "worst": "minor",
+      "worst": "major",
       "pages": [
         {
           "id": "github",
@@ -112,14 +117,14 @@
         {
           "id": "openai",
           "name": "OpenAI",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "major",
+          "description": "Partial System Outage"
         },
         {
           "id": "claude",
           "name": "Claude",
-          "indicator": "minor",
-          "description": "Partially Degraded Service"
+          "indicator": "none",
+          "description": "All Systems Operational"
         },
         {
           "id": "discord",
@@ -179,20 +184,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 925,
+      "count": 829,
       "error": null,
-      "lastOkAt": "2026-11-30T20:42:44.290Z"
+      "lastOkAt": "2026-11-30T20:57:48.953Z"
     },
     "bing": {
       "ok": true,
-      "count": 259,
+      "count": 257,
       "error": null,
-      "lastOkAt": "2026-11-30T20:42:44.290Z"
+      "lastOkAt": "2026-11-30T20:57:48.953Z"
     },
     "gdelt": {
       "ok": false,
@@ -204,55 +209,56 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-30T20:42:44.290Z"
+      "lastOkAt": "2026-11-30T20:57:48.953Z"
     },
     "usgs": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-11-30T20:42:44.290Z"
+      "lastOkAt": "2026-11-30T20:57:48.953Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T20:42:44.290Z"
+      "lastOkAt": "2026-11-30T20:57:48.953Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-30T20:42:44.290Z"
+      "lastOkAt": "2026-11-30T20:57:48.953Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T20:42:44.290Z"
+      "lastOkAt": "2026-11-30T20:57:48.953Z"
     },
     "status": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-30T20:42:44.290Z"
+      "lastOkAt": "2026-11-30T20:57:48.953Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T20:42:44.290Z"
+      "lastOkAt": "2026-11-30T20:42:44.290Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-30T20:42:44.290Z"
+      "lastOkAt": "2026-11-30T20:57:48.953Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-30T20:42:44.290Z"
+      "lastOkAt": "2026-11-30T20:57:48.953Z"
     }
   },
   "stories": [
@@ -336,7 +342,7 @@
       "url": "https://www.mlive.com/news/2026/11/74-magnitude-earthquake-hits-near-alaska-triggers-tsunami-warning.html",
       "source": "mlive",
       "publishedAt": "2026-11-29T22:44:00.000Z",
-      "latestAt": "2026-11-30T19:11:56.000Z",
+      "latestAt": "2026-11-30T19:43:41.000Z",
       "firstSeenAt": "2026-11-30T04:54:56.277Z",
       "outlets": 23,
       "outletNames": [
@@ -493,6 +499,28 @@
       "score": 3.7
     },
     {
+      "id": "sig:status:openai:2026-11-30",
+      "cat": "internet",
+      "kind": "signal",
+      "title": "OpenAI reports a major outage on its status page",
+      "url": "https://status.openai.com/",
+      "source": "OpenAI status",
+      "publishedAt": "2026-11-30T20:57:48.953Z",
+      "latestAt": "2026-11-30T20:57:48.953Z",
+      "firstSeenAt": "2026-11-30T20:57:48.953Z",
+      "outlets": 1,
+      "outletNames": [
+        "OpenAI status"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "status",
+        "indicator": "major",
+        "page": "openai",
+        "description": "Partial System Outage"
+      }
+    },
+    {
       "id": "d83a6245ef96",
       "cat": "hacks",
       "kind": "news",
@@ -567,24 +595,6 @@
         "cedarnews.net"
       ],
       "score": 2.23
-    },
-    {
-      "id": "136872cbd132",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Penn State York opening late following power outage",
-      "url": "https://www.msn.com/en-us/news/other/penn-state-york-opening-late-following-power-outage/ar-AA2iy7Dd",
-      "source": "WPMT FOX43 on MSN",
-      "publishedAt": "2026-11-30T04:57:00.000Z",
-      "latestAt": "2026-11-30T12:57:57.000Z",
-      "firstSeenAt": "2026-11-30T13:26:18.594Z",
-      "outlets": 3,
-      "outletNames": [
-        "WPMT FOX43 on MSN",
-        "FOX43",
-        "Yahoo"
-      ],
-      "score": 2.22
     },
     {
       "id": "sig:faa-stop:TEB:2026-11-30",
@@ -767,6 +777,24 @@
       "score": 2.75
     },
     {
+      "id": "136872cbd132",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Penn State York opening late following power outage",
+      "url": "https://www.msn.com/en-us/news/other/penn-state-york-opening-late-following-power-outage/ar-AA2iy7Dd",
+      "source": "WPMT FOX43 on MSN",
+      "publishedAt": "2026-11-30T04:57:00.000Z",
+      "latestAt": "2026-11-30T12:57:57.000Z",
+      "firstSeenAt": "2026-11-30T13:26:18.594Z",
+      "outlets": 3,
+      "outletNames": [
+        "WPMT FOX43 on MSN",
+        "FOX43",
+        "Yahoo"
+      ],
+      "score": 2.22
+    },
+    {
       "id": "a01ecd66905f",
       "cat": "grid",
       "kind": "news",
@@ -921,22 +949,6 @@
         "Wisevoter"
       ],
       "score": 1.39
-    },
-    {
-      "id": "af63fa591549",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Warning: Major Magnetic Storms Expected",
-      "url": "https://auroranews.am/en/news/2026-11-30-warning-major-magnetic-storms-expected",
-      "source": "auroranews",
-      "publishedAt": "2026-11-30T04:51:00.000Z",
-      "latestAt": "2026-11-30T04:51:00.000Z",
-      "firstSeenAt": "2026-11-30T17:26:59.876Z",
-      "outlets": 1,
-      "outletNames": [
-        "auroranews"
-      ],
-      "score": 1.11
     },
     {
       "id": "2464e2977d5b",
@@ -1393,7 +1405,7 @@
       "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/newfoundland-power-outage-9.7441970",
       "source": "CBC.ca",
       "publishedAt": "2026-11-30T09:42:00.000Z",
-      "latestAt": "2026-11-30T18:13:39.000Z",
+      "latestAt": "2026-11-30T19:44:57.000Z",
       "firstSeenAt": "2026-11-30T17:57:10.081Z",
       "outlets": 2,
       "outletNames": [
@@ -1662,25 +1674,6 @@
       "score": 1.56
     },
     {
-      "id": "4278769c85a8",
-      "cat": "earth",
-      "kind": "news",
-      "title": "No tsunami threat to Hawaii after magnitude 7.4 earthquake hits off Alaska",
-      "url": "https://www.yahoo.com/news/weather-news/articles/no-tsunami-threat-hawaii-magnitude-045100905.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-11-29T20:51:00.000Z",
-      "latestAt": "2026-11-30T04:00:30.000Z",
-      "firstSeenAt": "2026-11-30T10:40:52.274Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "Honolulu Star-Advertiser"
-      ],
-      "score": 1.54,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
-    },
-    {
       "id": "beff01418aba",
       "cat": "hacks",
       "kind": "news",
@@ -1862,6 +1855,38 @@
       "score": 1.31
     },
     {
+      "id": "689e16f8d9b4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers set up fake Bangladesh government websites in global spying campaign, cyber agency warns",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON25JdDlOR2Zic2l3aGdIOFZsVU5tNVFSX1RaZllZZDZkOWViWFNzWXhCN3YwZ1dNblFhMVJ6bjFCUEhNVmVIa1V4bm9KaUZaVWpTSHFGNWtMQ081LXIxUU92VExBVktqQVV5czNhaVVoUm1henBlTWdjTkxrdFVVMm9JcUFLR01PemNlQm13YUY4VUM3ME5Ia3g5aHFxZW03Z1hLNlVwNk84Sk5vZkpRWDBHVktEcVpkVzYtY0sxX2U3MkZ0aTlPMHo1R3pHVS1qTUVNV0tYWQ?oc=5",
+      "source": "The Daily Star",
+      "publishedAt": "2026-11-30T13:35:07.000Z",
+      "latestAt": "2026-11-30T13:35:07.000Z",
+      "firstSeenAt": "2026-11-30T20:57:48.953Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Daily Star"
+      ],
+      "score": 1.23
+    },
+    {
+      "id": "af63fa591549",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Warning: Major Magnetic Storms Expected",
+      "url": "https://auroranews.am/en/news/2026-11-30-warning-major-magnetic-storms-expected",
+      "source": "auroranews",
+      "publishedAt": "2026-11-30T04:51:00.000Z",
+      "latestAt": "2026-11-30T04:51:00.000Z",
+      "firstSeenAt": "2026-11-30T17:26:59.876Z",
+      "outlets": 1,
+      "outletNames": [
+        "auroranews"
+      ],
+      "score": 1.11
+    },
+    {
       "id": "9a0fb3a1c974",
       "cat": "internet",
       "kind": "x",
@@ -1885,27 +1910,11 @@
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOam1wNkhDXzV3VVFRNEZJeHl3Nl9kcURfNURnNTNBenU1OXBpZ0ZLZFBHN1I3MU4tY2lVRkRYb2dZdGU4ZGpoZlV0VmR0bEpMVU1RYlNmUkNadW5XTlR5dVVnaEVyU2xZZDVMeGZ0eU9lY1lhSWRyMGJuOFlqa1FoZDV1TElaZmFJR0tmUW1ISU1DM0VZYXgxMjlURGRaU1ItQWJ4RllzWHpZLW81WVJSaTBRRWVJc2ZkTS1zOUVYaVo4YnFtUENvTllhZUg3Zzc2N1RYT3VZalFranEtWF9WUHBEWXJMZ0NZTG5NNdIB8gFBVV95cUxNS1BvZHlUQnlZRjdod0lLM0pDUklxbDcycWY0N3dyRVg0U2FLZ05tblZCNGp2NnlIaFliUzVRdGNlR0lyeTRYM1Y5YVphSWFqNmhRLWNPaGR5Zm1Eei1BTmNOREVJR0dXd3dHS0N0Ql9PbjQyVHdYbTI5akYwRVRnQVhXZEZ6OHpSemVvUGFKbHBYZGtXOXF3NjVkakRLUmE5V2NXcEdveVdWcDJUdGJreV9wanNKWUMxdFhuUUlJNXc3ci1IVy1OVWtvMUVNSXg1ai0tbVQ4SllLNG8tbXZBQXF6a2IwRTdmZU5jSXJVQ0V0UQ?oc=5",
       "source": "The Economic Times",
       "publishedAt": "2026-11-30T19:11:42.000Z",
-      "latestAt": "2026-11-30T19:11:42.000Z",
+      "latestAt": "2026-11-30T20:37:44.000Z",
       "firstSeenAt": "2026-11-30T19:27:30.134Z",
       "outlets": 1,
       "outletNames": [
         "The Economic Times"
-      ],
-      "score": 1
-    },
-    {
-      "id": "72aa360e5b1d",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with since 1:10 PM EST.",
-      "url": "https://x.com/downdetector/status/2127468892213666296",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-11-30T18:24:45.000Z",
-      "latestAt": "2026-11-30T18:24:45.000Z",
-      "firstSeenAt": "2026-11-30T18:42:24.258Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
       ],
       "score": 1
     },
@@ -2038,6 +2047,22 @@
       "score": 0.97
     },
     {
+      "id": "610497f743dc",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+      "source": "Decrypt",
+      "publishedAt": "2026-11-30T12:26:00.000Z",
+      "latestAt": "2026-11-30T12:26:00.000Z",
+      "firstSeenAt": "2026-11-30T20:57:48.953Z",
+      "outlets": 1,
+      "outletNames": [
+        "Decrypt"
+      ],
+      "score": 0.86
+    },
+    {
       "id": "2bc9070d449d",
       "cat": "ai",
       "kind": "news",
@@ -2050,22 +2075,6 @@
       "outlets": 1,
       "outletNames": [
         "LADbible on MSN"
-      ],
-      "score": 0.86
-    },
-    {
-      "id": "99ab6c3ba6b5",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Oracle’s $664 Billion AI Backlog Is Now Double Its Market Cap—Why I’m Buying the 57% Crash at $107",
-      "url": "https://finance.yahoo.com/technology/ai/articles/oracle-664-billion-ai-backlog-174548254.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-11-30T09:45:00.000Z",
-      "latestAt": "2026-11-30T09:45:00.000Z",
-      "firstSeenAt": "2026-11-30T18:12:11.480Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo Finance"
       ],
       "score": 0.86
     },
