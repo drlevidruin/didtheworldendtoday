@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-30T15:56:48.072Z",
+  "buildTime": "2026-11-30T16:12:02.533Z",
   "etDate": "2026-11-30",
-  "etStamp": "2026-11-30 10:56 ET",
-  "score": 99,
+  "etStamp": "2026-11-30 11:12 ET",
+  "score": 87,
   "fired": [
     "flights",
     "hacks",
@@ -11,11 +11,9 @@
     "space",
     "earth",
     "markets",
-    "ai",
     "grid",
     "germs",
-    "weather",
-    "animals"
+    "weather"
   ],
   "bumps": [
     {
@@ -34,7 +32,7 @@
       "points": 6
     }
   ],
-  "change": 6,
+  "change": -6,
   "yesterday": {
     "date": "2026-11-29",
     "score": 93,
@@ -52,24 +50,24 @@
     ]
   },
   "record": {
-    "date": "2026-11-30",
-    "score": 99
+    "date": "2026-11-29",
+    "score": 93
   },
-  "headlinesRead": 1097,
-  "lastSuccessAt": "2026-11-30T15:56:48.072Z",
+  "headlinesRead": 456,
+  "lastSuccessAt": "2026-11-30T16:12:02.533Z",
   "rollingFallback": false,
   "cats": {
     "earth": 19,
-    "flights": 11,
-    "space": 3,
-    "hacks": 31,
-    "grid": 15,
+    "flights": 12,
+    "space": 2,
+    "hacks": 35,
+    "grid": 13,
     "germs": 4,
-    "animals": 2,
+    "animals": 1,
     "internet": 4,
     "weather": 4,
     "markets": 3,
-    "ai": 3,
+    "ai": 2,
     "sun": 1
   },
   "vital": {
@@ -96,7 +94,13 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "IAD",
+          "hub": true,
+          "reason": "wind"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 2,
@@ -192,15 +196,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 888,
-      "error": null,
-      "lastOkAt": "2026-11-30T15:56:48.072Z"
+      "count": 171,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 8 of 26 queries)",
+      "lastOkAt": "2026-11-30T16:12:02.533Z"
     },
     "bing": {
       "ok": true,
-      "count": 178,
-      "error": "7 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-11-30T15:56:48.072Z"
+      "count": 254,
+      "error": null,
+      "lastOkAt": "2026-11-30T16:12:02.533Z"
     },
     "gdelt": {
       "ok": false,
@@ -212,37 +216,37 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-30T15:56:48.072Z"
+      "lastOkAt": "2026-11-30T16:12:02.533Z"
     },
     "usgs": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-11-30T15:56:48.072Z"
+      "lastOkAt": "2026-11-30T16:12:02.533Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T15:56:48.072Z"
+      "lastOkAt": "2026-11-30T16:12:02.533Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-30T15:56:48.072Z"
+      "lastOkAt": "2026-11-30T16:12:02.533Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-30T15:56:48.072Z"
+      "lastOkAt": "2026-11-30T16:12:02.533Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T15:56:48.072Z"
+      "lastOkAt": "2026-11-30T16:12:02.533Z"
     },
     "x": {
       "ok": true,
@@ -255,13 +259,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-30T15:56:48.072Z"
+      "lastOkAt": "2026-11-30T16:12:02.533Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-30T15:56:48.072Z"
+      "lastOkAt": "2026-11-30T16:12:02.533Z"
     }
   },
   "stories": [
@@ -337,7 +341,7 @@
       "score": 5.15
     },
     {
-      "id": "a7c5f443c6fa",
+      "id": "d214e35719e3",
       "cat": "earth",
       "kind": "news",
       "title": "Magnitude 7.4 earthquake near Alaska triggers tsunami warning",
@@ -386,6 +390,29 @@
       "quietReason": "quake M6.5 or more"
     },
     {
+      "id": "sig:faa-stop:IAD:2026-11-30",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at IAD (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-30T16:12:02.533Z",
+      "latestAt": "2026-11-30T16:12:02.533Z",
+      "firstSeenAt": "2026-11-30T16:12:02.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "IAD",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
+    {
       "id": "sig:quake:us6000uei4",
       "cat": "earth",
       "kind": "signal",
@@ -431,29 +458,6 @@
         "hub": true,
         "nationwide": false,
         "reason": "airport volume"
-      }
-    },
-    {
-      "id": "sig:faa-stop:SFO:2026-11-29",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SFO (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-11-29T19:53:32.392Z",
-      "latestAt": "2026-11-29T19:53:32.392Z",
-      "firstSeenAt": "2026-11-29T19:53:32.392Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SFO",
-        "hub": true,
-        "nationwide": false,
-        "reason": "wind"
       }
     },
     {
@@ -557,25 +561,6 @@
       "score": 2.57
     },
     {
-      "id": "924d91689645",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Atlanta business robbed during power outage",
-      "url": "https://www.yahoo.com/news/articles/atlanta-business-robbed-during-power-020629180.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "latestAt": "2026-11-30T05:15:00.000Z",
-      "firstSeenAt": "2026-11-30T02:24:33.864Z",
-      "outlets": 4,
-      "outletNames": [
-        "Yahoo",
-        "WSB-TV",
-        "London School of Business and Research (LSBR)",
-        "WSB-TV Channel 2"
-      ],
-      "score": 2.48
-    },
-    {
       "id": "f873123426c9",
       "cat": "grid",
       "kind": "news",
@@ -592,6 +577,47 @@
         "cedarnews.net"
       ],
       "score": 2.23
+    },
+    {
+      "id": "136872cbd132",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Penn State York opening late following power outage",
+      "url": "https://www.msn.com/en-us/news/other/penn-state-york-opening-late-following-power-outage/ar-AA2iy7Dd",
+      "source": "WPMT FOX43 on MSN",
+      "publishedAt": "2026-11-30T04:57:00.000Z",
+      "latestAt": "2026-11-30T12:57:00.000Z",
+      "firstSeenAt": "2026-11-30T13:26:18.594Z",
+      "outlets": 3,
+      "outletNames": [
+        "WPMT FOX43 on MSN",
+        "FOX43",
+        "Yahoo"
+      ],
+      "score": 2.22
+    },
+    {
+      "id": "sig:faa-stop:SFO:2026-11-29",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SFO (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-29T19:53:32.392Z",
+      "latestAt": "2026-11-29T19:53:32.392Z",
+      "firstSeenAt": "2026-11-29T19:53:32.392Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SFO",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
     },
     {
       "id": "sig:quake:us6000uee7",
@@ -686,46 +712,25 @@
       }
     },
     {
-      "id": "sig:faa-stop:DJT:2026-11-29",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at DJT (airport volume)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-11-29T19:23:30.069Z",
-      "latestAt": "2026-11-29T19:23:30.069Z",
-      "firstSeenAt": "2026-11-29T19:23:30.069Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "DJT",
-        "hub": false,
-        "nationwide": false,
-        "reason": "airport volume"
-      }
-    },
-    {
-      "id": "2464e2977d5b",
+      "id": "3be721c2ee73",
       "cat": "earth",
       "kind": "news",
-      "title": "Earthquake of magnitude 7.5 strikes near Alaska's Attu Station, USGS says",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbUVNZzlCNll0S3NLY0xvRXRKeTFVYjkzaGREc3V0Um1DWnpkbWVXSllfbTRWcmJGRy1QX3ZwWTV1b1B2cS02SS0wbl9BT2tNcU1Rd3YzTlBCc2RZMzVJU1o4eE5uYUZ5SFRYUkRpaDdqalU5M2MxRTZkRHc1UzdvdmxhREFlX0tFbUYxX3hVUXdvSUxSeC1NLUlnM2FkUkhLRGhfNU1yU2tpTE5ualp3UDZPY1RETjlnYXIxa29nQ1BjM0dZQ0M5RF91d0tKUdIBzgFBVV95cUxQbUVNZzlCNll0S3NLY0xvRXRKeTFVYjkzaGREc3V0Um1DWnpkbWVXSllfbTRWcmJGRy1QX3ZwWTV1b1B2cS02SS0wbl9BT2tNcU1Rd3YzTlBCc2RZMzVJU1o4eE5uYUZ5SFRYUkRpaDdqalU5M2MxRTZkRHc1UzdvdmxhREFlX0tFbUYxX3hVUXdvSUxSeC1NLUlnM2FkUkhLRGhfNU1yU2tpTE5ualp3UDZPY1RETjlnYXIxa29nQ1BjM0dZQ0M5RF91d0tKUQ?oc=5",
-      "source": "Devdiscourse",
-      "publishedAt": "2026-11-30T03:21:58.000Z",
-      "latestAt": "2026-11-30T06:29:38.000Z",
-      "firstSeenAt": "2026-11-30T05:24:59.673Z",
-      "outlets": 4,
+      "title": "6.8-magnitude earthquake strikes southern Mexico",
+      "url": "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl",
+      "source": "CNN",
+      "publishedAt": "2026-11-30T05:55:00.000Z",
+      "latestAt": "2026-11-30T07:12:00.000Z",
+      "firstSeenAt": "2026-11-30T16:12:02.533Z",
+      "outlets": 6,
       "outletNames": [
-        "Devdiscourse",
-        "StreetInsider",
-        "Investing.com",
-        "A News"
+        "CNN",
+        "NBC News",
+        "USA TODAY on MSN",
+        "Chicago Tribune",
+        "Yahoo",
+        "Orlando Sentinel"
       ],
-      "score": 2.9,
+      "score": 2.97,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
     },
@@ -748,6 +753,30 @@
       "score": 2.58
     },
     {
+      "id": "614480c78caa",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers break into Air Force’s computing platform",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUI1eU5lODVLaEhnME5wNWQ1SzRMcW5sUzBQQllvTWdwTjBMVDFXT256cGJ1ay1rdDRkTXUyZk5UZGxZY084NXkzN05zLWhPSVBoSnE0dlQxMkQzdkQzdFFLMnNmZlBtV045d0tvcWExY2FEVGZvVVhTNzI3RUxZc2ZfaGhmWXlTWm9XaTdoUWpKNUxQejlld0dTZXlpM0Fq?oc=5",
+      "source": "NBC News",
+      "publishedAt": "2026-11-29T16:28:03.000Z",
+      "latestAt": "2026-11-30T14:34:01.000Z",
+      "firstSeenAt": "2026-11-30T16:12:02.533Z",
+      "outlets": 9,
+      "outletNames": [
+        "NBC News",
+        "iTnews",
+        "Big News Network.com",
+        "Herald.Wales",
+        "Red Lake Nation News",
+        "Minute Mirror",
+        "Global Village Space",
+        "Technology Org",
+        "SC Media"
+      ],
+      "score": 2.52
+    },
+    {
       "id": "dcac5b231278",
       "cat": "hacks",
       "kind": "news",
@@ -763,43 +792,6 @@
         "Yahoo"
       ],
       "score": 2.42
-    },
-    {
-      "id": "6bbe4c7fa233",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "EasyEquities Begins Phased Comeback After CyberAttack",
-      "url": "https://www.2oceansvibe.com/technology/easyequities-phased-recovery-client-access-november-2026/",
-      "source": "2oceansvibe",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "latestAt": "2026-11-30T06:39:54.000Z",
-      "firstSeenAt": "2026-11-30T05:55:07.537Z",
-      "outlets": 4,
-      "outletNames": [
-        "TechCentral",
-        "2oceansvibe",
-        "2oceansvibe News",
-        "Moneyweb"
-      ],
-      "score": 2.3
-    },
-    {
-      "id": "136872cbd132",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Penn State York opening late following power outage",
-      "url": "https://www.msn.com/en-us/news/other/penn-state-york-opening-late-following-power-outage/ar-AA2iy7Dd",
-      "source": "WPMT FOX43 on MSN",
-      "publishedAt": "2026-11-30T04:57:00.000Z",
-      "latestAt": "2026-11-30T12:57:00.000Z",
-      "firstSeenAt": "2026-11-30T13:26:18.594Z",
-      "outlets": 3,
-      "outletNames": [
-        "WPMT FOX43 on MSN",
-        "FOX43",
-        "Yahoo"
-      ],
-      "score": 2.22
     },
     {
       "id": "dd52cebfe34b",
@@ -850,6 +842,23 @@
       "outletNames": [
         "PennLive",
         "ABC27",
+        "Yahoo"
+      ],
+      "score": 2
+    },
+    {
+      "id": "ddd51094adcc",
+      "cat": "grid",
+      "kind": "news",
+      "title": "More than 3,800 without power in New Orleans",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNQ2xsTDhYYW5vRXkzbUhLUkQxYjh3cmZiUE5wSTVyR092VjdMQVYyX1hHVm1qMTduUHpkZ201LVplS2swbDBPZnlRMWx2Z1Z3d2FXM2pPTDdCWmZrLVRzT2dWRFlpaDNkWXN1SXpuSUVrTzd6ZVZKTll5NXNUc2d6cFJCQVNsTnpQMkowODRYSjktWGl1X1NGdE8tcmRaQ3BxSE5SR21NUjhXYmpkWTR5cXFBUEV0M2FXVFExTHl4MWRGVlZFWXhpR2xaWDBNWkNtcXVRNW4zdG9GYkk4dWlhOGZyWU5xSHpCXzlEaGJWejVaQ2ZlRElxUjVpV00xSWxRWUwtTWVkajRkTUhxRnhCa1NKT0hraWs?oc=5",
+      "source": "WWLTV.com",
+      "publishedAt": "2026-11-29T19:30:30.000Z",
+      "latestAt": "2026-11-29T19:31:35.000Z",
+      "firstSeenAt": "2026-11-29T19:38:30.999Z",
+      "outlets": 2,
+      "outletNames": [
+        "WWLTV.com",
         "Yahoo"
       ],
       "score": 2
@@ -906,23 +915,6 @@
       "score": 1.7
     },
     {
-      "id": "485f9ec967e1",
-      "cat": "internet",
-      "kind": "news",
-      "title": "SA switched on to revive R12.5bn undersea cable link to Asia",
-      "url": "https://www.businessday.co.za/news/2026-11-30-sa-switched-on-to-revive-r125bn-undersea-cable-link-to-asia/",
-      "source": "Sasfin Bank",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "latestAt": "2026-11-30T03:00:00.000Z",
-      "firstSeenAt": "2026-11-30T03:09:42.342Z",
-      "outlets": 2,
-      "outletNames": [
-        "Business Day",
-        "Sasfin Bank"
-      ],
-      "score": 1.63
-    },
-    {
       "id": "506f2ff9b7e6",
       "cat": "internet",
       "kind": "news",
@@ -938,6 +930,45 @@
         "BusinessLine"
       ],
       "score": 1.5
+    },
+    {
+      "id": "d3f76282cd34",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft 365 Outage Disrupts Outlook, Teams Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3NTZG4zSVRjNDFERUhTeEMwQnJfb3IwaHNxRFhyRUJvX1g3bzVPOEluTzd1dkllSU5oT3lkR2pvdjNycXJDWWxDU1RWTWxkTkNqQ1ptY3k2QzRYVHZGT3hNTzhvaUlEV2c1enU2dWJEdFhOYTRQUjc3Y2xPMDdzaUQyWjNCRjNKVXc?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-11-30T15:09:46.000Z",
+      "latestAt": "2026-11-30T15:09:46.000Z",
+      "firstSeenAt": "2026-11-30T15:26:44.268Z",
+      "outlets": 1,
+      "outletNames": [
+        "Wisevoter"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "sig:faa-stop:DJT:2026-11-29",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at DJT (airport volume)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-29T19:23:30.069Z",
+      "latestAt": "2026-11-29T19:23:30.069Z",
+      "firstSeenAt": "2026-11-29T19:23:30.069Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "DJT",
+        "hub": false,
+        "nationwide": false,
+        "reason": "airport volume"
+      }
     },
     {
       "id": "sig:faa-stop:AUS:2026-11-29",
@@ -961,6 +992,27 @@
         "nationwide": false,
         "reason": "WIND"
       }
+    },
+    {
+      "id": "2464e2977d5b",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Earthquake of magnitude 7.5 strikes near Alaska's Attu Station, USGS says",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbUVNZzlCNll0S3NLY0xvRXRKeTFVYjkzaGREc3V0Um1DWnpkbWVXSllfbTRWcmJGRy1QX3ZwWTV1b1B2cS02SS0wbl9BT2tNcU1Rd3YzTlBCc2RZMzVJU1o4eE5uYUZ5SFRYUkRpaDdqalU5M2MxRTZkRHc1UzdvdmxhREFlX0tFbUYxX3hVUXdvSUxSeC1NLUlnM2FkUkhLRGhfNU1yU2tpTE5ualp3UDZPY1RETjlnYXIxa29nQ1BjM0dZQ0M5RF91d0tKUdIBzgFBVV95cUxQbUVNZzlCNll0S3NLY0xvRXRKeTFVYjkzaGREc3V0Um1DWnpkbWVXSllfbTRWcmJGRy1QX3ZwWTV1b1B2cS02SS0wbl9BT2tNcU1Rd3YzTlBCc2RZMzVJU1o4eE5uYUZ5SFRYUkRpaDdqalU5M2MxRTZkRHc1UzdvdmxhREFlX0tFbUYxX3hVUXdvSUxSeC1NLUlnM2FkUkhLRGhfNU1yU2tpTE5ualp3UDZPY1RETjlnYXIxa29nQ1BjM0dZQ0M5RF91d0tKUQ?oc=5",
+      "source": "Devdiscourse",
+      "publishedAt": "2026-11-30T03:21:58.000Z",
+      "latestAt": "2026-11-30T06:29:38.000Z",
+      "firstSeenAt": "2026-11-30T05:24:59.673Z",
+      "outlets": 4,
+      "outletNames": [
+        "Devdiscourse",
+        "StreetInsider",
+        "Investing.com",
+        "A News"
+      ],
+      "score": 2.9,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "b8bfbafcff27",
@@ -1022,6 +1074,27 @@
       "score": 2.23
     },
     {
+      "id": "553026ae2090",
+      "cat": "earth",
+      "kind": "news",
+      "title": "7.4 magnitude earthquake strikes Alaska coast",
+      "url": "https://www.foxnews.com/video/6409042327112",
+      "source": "Fox News",
+      "publishedAt": "2026-11-29T23:04:00.000Z",
+      "latestAt": "2026-11-30T03:29:56.000Z",
+      "firstSeenAt": "2026-11-30T16:12:02.533Z",
+      "outlets": 4,
+      "outletNames": [
+        "Fox News",
+        "NBC News",
+        "The Yeshiva World",
+        "OFFGRID Survival"
+      ],
+      "score": 2.14,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "59eee45cded3",
       "cat": "hacks",
       "kind": "news",
@@ -1052,40 +1125,6 @@
       "outletNames": [
         "Cyber Daily",
         "MLQ.ai"
-      ],
-      "score": 2
-    },
-    {
-      "id": "ddd51094adcc",
-      "cat": "grid",
-      "kind": "news",
-      "title": "More than 3,800 without power in New Orleans",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNQ2xsTDhYYW5vRXkzbUhLUkQxYjh3cmZiUE5wSTVyR092VjdMQVYyX1hHVm1qMTduUHpkZ201LVplS2swbDBPZnlRMWx2Z1Z3d2FXM2pPTDdCWmZrLVRzT2dWRFlpaDNkWXN1SXpuSUVrTzd6ZVZKTll5NXNUc2d6cFJCQVNsTnpQMkowODRYSjktWGl1X1NGdE8tcmRaQ3BxSE5SR21NUjhXYmpkWTR5cXFBUEV0M2FXVFExTHl4MWRGVlZFWXhpR2xaWDBNWkNtcXVRNW4zdG9GYkk4dWlhOGZyWU5xSHpCXzlEaGJWejVaQ2ZlRElxUjVpV00xSWxRWUwtTWVkajRkTUhxRnhCa1NKT0hraWs?oc=5",
-      "source": "WWLTV.com",
-      "publishedAt": "2026-11-29T19:30:30.000Z",
-      "latestAt": "2026-11-29T19:31:35.000Z",
-      "firstSeenAt": "2026-11-29T19:38:30.999Z",
-      "outlets": 2,
-      "outletNames": [
-        "WWLTV.com",
-        "Yahoo"
-      ],
-      "score": 2
-    },
-    {
-      "id": "7bf540153c80",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Schuylkill County Power Outages Fall to 850 Sunday Morning",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQVFzWlRoWnd6RDVWZHVNOUJQMjlTYUxvTFBRTWNCSHgwVEZBZWs5N2k3OVB2V0dkZExWbDNFeDRCSkZlb1FMUG9UamoxQWR0aEtKbUcwQmwyak1fRUZKVWF5N0tMVDZYOHVFUDMzWnBGc3Q4eWxRVlRQVDVqaDVIcTVXWU8?oc=5",
-      "source": "Skook News",
-      "publishedAt": "2026-11-29T16:01:00.000Z",
-      "latestAt": "2026-11-29T16:36:12.000Z",
-      "firstSeenAt": "2026-11-29T16:08:00.604Z",
-      "outlets": 2,
-      "outletNames": [
-        "Skook News",
-        "NewsBreak: Local News & Alerts"
       ],
       "score": 2
     },
@@ -1353,6 +1392,23 @@
       "score": 1.73
     },
     {
+      "id": "fc3b7c00c4f8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "College Board, which administers the SAT, says it was hit with an AI cyberattack",
+      "url": "https://www.13wmaz.com/article/news/nation-world/college-board-hacked-ai-cyberattack/507-3b387a15-3db1-43f1-b67f-08d6ffb2aecd",
+      "source": "13WMAZ",
+      "publishedAt": "2026-11-30T07:57:00.000Z",
+      "latestAt": "2026-11-30T07:57:00.000Z",
+      "firstSeenAt": "2026-11-30T16:12:02.533Z",
+      "outlets": 2,
+      "outletNames": [
+        "13WMAZ",
+        "KHOU"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "8b830fca8ee5",
       "cat": "hacks",
       "kind": "news",
@@ -1472,25 +1528,6 @@
       "score": 1.68
     },
     {
-      "id": "d6c00e3c15d9",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
-      "url": "https://www.yahoo.com/news/weather-news/articles/earthquakes-continue-shake-los-angeles-011108576.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "latestAt": "2026-11-30T05:20:00.000Z",
-      "firstSeenAt": "2026-11-30T02:09:38.429Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "KTLA"
-      ],
-      "trending": 10000,
-      "trendTerm": "tsunami warning",
-      "score": 1.66
-    },
-    {
       "id": "71ffe0abd60f",
       "cat": "earth",
       "kind": "news",
@@ -1580,25 +1617,6 @@
       "score": 1.41
     },
     {
-      "id": "83f0a6129f7d",
-      "cat": "earth",
-      "kind": "news",
-      "title": "No tsunami threat to Hawaii following M7.5 earthquake near Alaska",
-      "url": "https://www.hawaiinewsnow.com/2026/11/30/no-tsunami-threat-hawaii-following-m75-earthquake-near-alaska/",
-      "source": "Hawaii News Now",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "latestAt": "2026-11-30T03:47:00.000Z",
-      "firstSeenAt": "2026-11-30T09:40:43.416Z",
-      "outlets": 2,
-      "outletNames": [
-        "Maui Now",
-        "Hawaii News Now"
-      ],
-      "score": 1.41,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
-    },
-    {
       "id": "f5c272f02447",
       "cat": "hacks",
       "kind": "news",
@@ -1679,22 +1697,6 @@
       "score": 1.4
     },
     {
-      "id": "d3f76282cd34",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft 365 Outage Disrupts Outlook, Teams Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3NTZG4zSVRjNDFERUhTeEMwQnJfb3IwaHNxRFhyRUJvX1g3bzVPOEluTzd1dkllSU5oT3lkR2pvdjNycXJDWWxDU1RWTWxkTkNqQ1ptY3k2QzRYVHZGT3hNTzhvaUlEV2c1enU2dWJEdFhOYTRQUjc3Y2xPMDdzaUQyWjNCRjNKVXc?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "2026-11-30T15:09:46.000Z",
-      "latestAt": "2026-11-30T15:09:46.000Z",
-      "firstSeenAt": "2026-11-30T15:26:44.268Z",
-      "outlets": 1,
-      "outletNames": [
-        "Wisevoter"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "97cada3e1b95",
       "cat": "grid",
       "kind": "news",
@@ -1743,23 +1745,6 @@
       "score": 1.38,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
-    },
-    {
-      "id": "46ed6aa37b02",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Undersea cable project clears another hurdle",
-      "url": "https://www.westhawaiitoday.com/2026/11/30/hawaii-news/undersea-cable-project-clears-another-hurdle/",
-      "source": "West Hawaii Today",
-      "publishedAt": "2026-11-29T16:05:00.000Z",
-      "latestAt": "2026-11-30T10:07:00.000Z",
-      "firstSeenAt": "2026-11-30T10:40:52.274Z",
-      "outlets": 2,
-      "outletNames": [
-        "West Hawaii Today",
-        "Hawaii Tribune-Herald"
-      ],
-      "score": 1.38
     },
     {
       "id": "829aa3dbfc64",
@@ -1859,21 +1844,20 @@
       "score": 1.34
     },
     {
-      "id": "07672bf888bf",
-      "cat": "animals",
+      "id": "694c3cf14e84",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Rare orcas swim right past tour boat off the California coast",
-      "url": "https://www.msn.com/en-us/news/other/rare-orcas-swim-right-past-tour-boat-off-the-california-coast/vi-AA2ixGC1",
-      "source": "KameraOne USA on MSN",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "latestAt": "2026-11-30T06:42:42.000Z",
-      "firstSeenAt": "2026-11-30T14:11:28.195Z",
-      "outlets": 2,
+      "title": "Cathie Wood Calls Bitcoin Anti-Fragile Against AI Hackers; Record Theft Year Says Otherwise",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZG8xZGVCck1vb1dJWVBrQjQ5UzlBRjNWWFo5YXJ6dE1zTHp3R191N2tVLWlBZjZXLXhwVmVibUxyaXE1emRWbU1IQkRRdmY1VC02RDFLTHQwNXJYYUNYcEVZc1pkWDkzODhXUExHTE5yY2VFWHdJemYzOFhFTEdVSm1SVkx6OEZ2U3Rub3RPLWlnUXNPTTN5OGJDVk0?oc=5",
+      "source": "The Crypto Times",
+      "publishedAt": "2026-11-30T09:58:52.000Z",
+      "latestAt": "2026-11-30T09:58:52.000Z",
+      "firstSeenAt": "2026-11-30T16:12:02.533Z",
+      "outlets": 1,
       "outletNames": [
-        "KameraOne USA on MSN",
-        "MSN"
+        "The Crypto Times"
       ],
-      "score": 1.26
+      "score": 1.25
     },
     {
       "id": "40c1cce6b10d",
@@ -1890,6 +1874,22 @@
         "Digg"
       ],
       "score": 1.25
+    },
+    {
+      "id": "4ca4ecaead33",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Could Exploit Critical RabbitMQ Flaw to Gain Admin Access, Then Read or Modify Messages",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ISlpYak5UczdWOWN1RWZaQTNtY3dhOThJMXVwTjFIblR6dWNkczlfLUtocVBndV8wNm00aUI2U2JYZ1JKcjFIeW1xLUppQzc4d29pcWwyeGc4N3huazh0LUpsRkM5OHZBdzQyNWtFWUo4czc2MVJ0ONIBfkFVX3lxTE9OREV6YW9yVmtPcHNKMV9xZlVVWkg1a2lydkdnaUkwZERmZFJoamRoRWR3LXNuU1ZXaThkSG1Qb0VDYnVVWWREM1dobWRjOW1fQTI2WmtIa0V6endjdGltTVlUU2tlU1VGdGVzT1loZzF4RC1ORVNGNHFkTWp4Zw?oc=5",
+      "source": "CyberSecurityNews",
+      "publishedAt": "2026-11-30T16:03:59.000Z",
+      "latestAt": "2026-11-30T16:03:59.000Z",
+      "firstSeenAt": "2026-11-30T16:12:02.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "CyberSecurityNews"
+      ],
+      "score": 1
     },
     {
       "id": "dea567af6d56",
@@ -1940,6 +1940,22 @@
       "score": 1
     },
     {
+      "id": "6b7470869d01",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Rajya Sabha Data Breach: Hackers Allegedly Leak MPs' Personal Details And Health Records",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVGQ1NGU5SFBVVjRQTzlJWEs5TFlCNEtRSXB1NG9HWXM4eGFyWlhENVdPQUNSdDE0SkpITE9ELTktdEI4YjAxRXRxZ3ZpenhTald5a0drdlZ3cldnUmNLanJFRmNzbXpnc3VWdzlXdWNvZlRQSzl4RlJuRXB6YlZvOTlXek9VOHBfV3ZsbHNpTTBoMU9XNnVxd2RGLUl0dUtJSk54a1phZXdEMkhhMzF0X3VrSjZwU1Vjd2l2UlZGd29rZmpKUFZUbHV6YWd6X0J4dVdub1BDbnp6Wjg1c1JvSko1WndtcEXSAewBQVVfeXFMTzdsc0RSa1IyNWNyWElvVEhEaVJXSWlkcjZScndHSGozaUJKbHFySmJBSVltM01VV2c3ZzhhWmUxMjIwaFFkRWhqekRweWNXRV85aVU1SFRvNkw5NXZRZ2Q5X245UlRqdlVLeFk2VlhtclpiNnNrdmxoc19Ga1M4LW5NUFpLV3lDNm5QN1QzSUQwbjdreUhiekpMb0ZFSmlhYS0yM3VGUW91TG50WUY3TzRXZEJjWkx6WkxzZWRIdXBUNXRFX3R1RFZ4SzE1VFdGckwtQ0wwQno4b3pPaVQzSVdTMmVFS3prSTd6dXo?oc=5",
+      "source": "Times Now",
+      "publishedAt": "2026-11-30T04:44:54.000Z",
+      "latestAt": "2026-11-30T04:44:54.000Z",
+      "firstSeenAt": "2026-11-30T04:54:56.277Z",
+      "outlets": 1,
+      "outletNames": [
+        "Times Now"
+      ],
+      "score": 1
+    },
+    {
       "id": "97c349bca976",
       "cat": "markets",
       "kind": "news",
@@ -1954,6 +1970,38 @@
         "Investing.com India"
       ],
       "score": 1
+    },
+    {
+      "id": "e881417a7734",
+      "cat": "internet",
+      "kind": "news",
+      "title": "World of Warcraft Outage Today: Is WoW Down? Players Report Server Connection, Login, Game Launch, Gameplay & Disconnection Issues | Check Latest Downdetector Status",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQTmxFcmlpYVpqVVhSQ21WV2txQWw4ZlBmMXFmLVFrSE9HZXFJclc3VmJUM0FpWFhnRkRpcExXSGp0YzJ0MzQ1Snh6MW1wUlpVU2tqYkFHR25YVXdzYTVaX0tiNkRsRW9pRGpOQUpaaXl4Ym9ub1FVS1pONzk1Z1J4TFViVmVTMC1Fd2JSRG02NlhjUnVjcWRNVjMyRE9XYWM0YTNDWm9KYnhUVHBZUWhqU1AyTklHMjE5RERSdHJxZXh2XzhXRWliSDBWTmctYW9LYlhwN2RtSnJBWi1Yb1o5SHhWQmlYN0U4UGlvSWNmenpKWE5FUlBCN2w4V3k4Z0ZnYkVpSWduUjVJQXlxaDRWSm5iYmpSTldjMFZzLWVvVGVENnV5bmxWZW1vcGjSAbICQVVfeXFMT1BpU19WMkFPRmVsckJZZEFOb3hoMFhVeW1mUWxlemJGTkFPX2p2ZHNkbklmSVRueVFHWW1uRURmQXBJODdwTnp5SGt6TzFIQWZZbnJXaENoLVBjNERXWGE0UnpvTTJMNUlCMDl3ZzJraU5Ec09GbFQwWFkzTmgwekZfOV9tTmxrYjBZZTlrak1DV2t0LWNSZUdybHFWbEFXeVhLWXk2S2RkQzdwWW45OURKUVFWbUs2OTUtOEw1UjN6QlJFbDlsVzI3TG1QdGlhNjlRUzhUVm1HaVQ4ZmZubm9oakw5cDFsRVVtQkdHelhtZ2x3UzFZdmpmdGJBZ0xSMXExcXZiaXNDdjFfQkpSdkhVMTdiSUhmdWVCaVNQNi15S1hDNV9uTFhnRHdDYmZjLURn?oc=5",
+      "source": "The Sunday Guardian",
+      "publishedAt": "2026-11-29T19:42:22.000Z",
+      "latestAt": "2026-11-29T19:49:12.000Z",
+      "firstSeenAt": "2026-11-29T19:53:32.392Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Sunday Guardian"
+      ],
+      "score": 1
+    },
+    {
+      "id": "b97bc69b3b5e",
+      "cat": "internet",
+      "kind": "news",
+      "title": "India Pushes Wider Undersea Cable Infrastructure Network",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43djQ0RWxLMEo2UFZkTHBma1l3MHJyMVc5Tkg4MWFFRWNNTE5vQmVyMTdJbm5QZlFVNmxFU2w3ZVM4OXJTdlVOcGNrenVURzNNa0lzMnZsLXZoRFkwZ2k2czRXUThlNjl0ZS1ybUNpZ1h3UU8xMXZyRC1R?oc=5",
+      "source": "Urban Acres",
+      "publishedAt": "2026-11-30T15:23:58.000Z",
+      "latestAt": "2026-11-30T15:23:58.000Z",
+      "firstSeenAt": "2026-11-30T16:12:02.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "Urban Acres"
+      ],
+      "score": 0.99
     },
     {
       "id": "d4c1f00ac768",
@@ -2072,22 +2120,6 @@
       "score": 0.83
     },
     {
-      "id": "3f99b2a2a3e3",
-      "cat": "ai",
-      "kind": "news",
-      "title": "Is ChatGPT down right now?",
-      "url": "https://www.jkn.co.kr/editions/english/status/chatgpt",
-      "source": "JKN",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "latestAt": "2026-11-30T07:01:00.000Z",
-      "firstSeenAt": "2026-11-30T05:10:01.107Z",
-      "outlets": 1,
-      "outletNames": [
-        "JKN"
-      ],
-      "score": 0.78
-    },
-    {
       "id": "867f1ed8770c",
       "cat": "markets",
       "kind": "news",
@@ -2102,22 +2134,6 @@
         "Coinpaper"
       ],
       "score": 0.67
-    },
-    {
-      "id": "b33ce89da40a",
-      "cat": "space",
-      "kind": "news",
-      "title": "Asteroid DW Chances Of Impacting The Earth In 2046",
-      "url": "https://www.msn.com/en-us/science/astronomy/asteroid-dw-chances-of-impacting-the-earth-in-2046/vi-AA2iuJGG",
-      "source": "Dailymotion on MSN",
-      "publishedAt": "2026-11-29T16:02:07.000Z",
-      "latestAt": "2026-11-29T16:02:07.000Z",
-      "firstSeenAt": "2026-11-30T15:26:44.268Z",
-      "outlets": 1,
-      "outletNames": [
-        "Dailymotion on MSN"
-      ],
-      "score": 0.61
     }
   ]
 }
