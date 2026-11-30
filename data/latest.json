@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-30T03:24:42.837Z",
+  "buildTime": "2026-11-30T03:39:42.798Z",
   "etDate": "2026-11-29",
-  "etStamp": "2026-11-29 22:24 ET",
+  "etStamp": "2026-11-29 22:39 ET",
   "score": 93,
   "fired": [
     "flights",
@@ -53,17 +53,17 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 985,
-  "lastSuccessAt": "2026-11-30T03:24:42.837Z",
+  "headlinesRead": 1003,
+  "lastSuccessAt": "2026-11-30T03:39:42.798Z",
   "rollingFallback": false,
   "cats": {
-    "earth": 7,
-    "flights": 17,
+    "earth": 12,
+    "flights": 16,
     "space": 2,
-    "grid": 21,
-    "hacks": 31,
-    "internet": 5,
-    "markets": 2,
+    "grid": 20,
+    "hacks": 28,
+    "internet": 4,
+    "markets": 3,
     "weather": 4,
     "sun": 2,
     "germs": 4,
@@ -76,7 +76,7 @@
       "place": "295 km ESE of Attu Station, Alaska",
       "time": "2026-11-30T03:07:41.480Z",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
-      "pager": null,
+      "pager": "green",
       "tsunami": true
     },
     "kp": {
@@ -185,81 +185,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 724,
+      "count": 738,
       "error": null,
-      "lastOkAt": "2026-11-30T03:24:42.837Z"
+      "lastOkAt": "2026-11-30T03:39:42.798Z"
     },
     "bing": {
       "ok": true,
-      "count": 227,
+      "count": 228,
       "error": null,
-      "lastOkAt": "2026-11-30T03:24:42.837Z"
+      "lastOkAt": "2026-11-30T03:39:42.798Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-11-30T03:09:42.342Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-11-30T03:24:42.837Z"
+      "lastOkAt": "2026-11-30T03:39:42.798Z"
     },
     "usgs": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-11-30T03:24:42.837Z"
+      "lastOkAt": "2026-11-30T03:39:42.798Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T03:24:42.837Z"
+      "lastOkAt": "2026-11-30T03:39:42.798Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-30T03:24:42.837Z"
+      "lastOkAt": "2026-11-30T03:39:42.798Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T03:24:42.837Z"
+      "lastOkAt": "2026-11-30T03:39:42.798Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T03:24:42.837Z"
+      "lastOkAt": "2026-11-30T03:39:42.798Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-11-30T02:39:32.580Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-11-30T03:39:42.798Z"
     },
     "trends": {
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2026-11-30T03:24:42.837Z"
+      "lastOkAt": "2026-11-30T03:39:42.798Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-30T03:24:42.837Z"
+      "lastOkAt": "2026-11-30T03:39:42.798Z"
     }
   },
   "stories": [
@@ -359,6 +358,29 @@
       }
     },
     {
+      "id": "sig:quake:aka2026xrhsko",
+      "cat": "earth",
+      "kind": "signal",
+      "title": "M 6.0 - 286 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrhsko",
+      "source": "USGS",
+      "publishedAt": "2026-11-30T03:12:49.865Z",
+      "latestAt": "2026-11-30T03:12:49.865Z",
+      "firstSeenAt": "2026-11-30T03:39:42.798Z",
+      "outlets": 1,
+      "outletNames": [
+        "USGS"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "quake",
+        "mag": 6,
+        "place": "286 km ESE of Attu Station, Alaska",
+        "pager": null,
+        "tsunami": false
+      }
+    },
+    {
       "id": "sig:faa-stop:YYZ:2026-11-29",
       "cat": "flights",
       "kind": "signal",
@@ -399,6 +421,25 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 2.93
+    },
+    {
+      "id": "3e09b87b7f2f",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Massive 7.4 Magnitude Earthquake Strikes Alaska, Tsunami Warning Issued",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1RxdlczTDZkZFp1OER3ckVlX0ZPeDk2ZXVQZFRrcnA4R00xazFKdlViV191bVUzd3lwcjNIaFEtSnJNTU9TSWYyTDdId1FRaDJKV0ZQd3hfRXFEeVo2NU5ReUh5c1JVc2ZtRk53MHkzRmliX3BWY1V1VHZrTjJucWNsNy1TNDQyczZnRXctdHNTbE0zeVZwNDNNLW9SQ0Fn?oc=5",
+      "source": "OFFGRID Survival",
+      "publishedAt": "2026-11-30T03:29:56.000Z",
+      "latestAt": "2026-11-30T03:31:45.000Z",
+      "firstSeenAt": "2026-11-30T03:39:42.798Z",
+      "outlets": 2,
+      "outletNames": [
+        "OFFGRID Survival",
+        "The Indian Express"
+      ],
+      "score": 2.79,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "5a6c9ff42363",
@@ -492,40 +533,6 @@
       "score": 2
     },
     {
-      "id": "e2351f587110",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Hulu Outage Today: Is Hulu Down in the US? Users Report Streaming, App Login, Video Playback & Connection Issues | Check Latest Downdetector Status",
-      "url": "https://www.msn.com/en-in/news/other/hulu-outage-today-is-hulu-down-in-the-us-users-report-streaming-app-login-video-playback-connection-issues-check-latest-downdetector-status/ar-AA2iux55",
-      "source": "The Sunday Guardian Live on MSN",
-      "publishedAt": "2026-11-29T14:14:00.000Z",
-      "latestAt": "2026-11-29T20:55:30.000Z",
-      "firstSeenAt": "2026-11-29T19:53:32.392Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Sunday Guardian",
-        "The Sunday Guardian Live on MSN"
-      ],
-      "score": 1.81
-    },
-    {
-      "id": "fd715324210e",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Sam Bankman-Fried tries to blame everyone but himself for FTX crypto-crash in new doc",
-      "url": "https://nypost.com/2026/11/29/business/sam-bankman-fried-tries-to-blame-everyone-but-himself-for-ftx-crypto-crash-in-new-doc/",
-      "source": "New York Post",
-      "publishedAt": "2026-11-29T06:00:00.000Z",
-      "latestAt": "2026-11-29T14:00:00.000Z",
-      "firstSeenAt": "2026-11-29T14:07:42.444Z",
-      "outlets": 2,
-      "outletNames": [
-        "New York Post",
-        "Yahoo"
-      ],
-      "score": 1.73
-    },
-    {
       "id": "sig:faa-stop:HPN:2026-11-29",
       "cat": "flights",
       "kind": "signal",
@@ -593,6 +600,28 @@
         "nationwide": false,
         "reason": "WIND"
       }
+    },
+    {
+      "id": "cafb296ca493",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Magnitude 7.5 earthquake near Attu Station triggers tsunami warning",
+      "url": "https://www.dimsumdaily.hk/magnitude-7-5-earthquake-near-attu-station-triggers-tsunami-warning/",
+      "source": "dimsumdaily",
+      "publishedAt": "2026-11-29T13:36:00.000Z",
+      "latestAt": "2026-11-30T03:38:15.000Z",
+      "firstSeenAt": "2026-11-30T03:39:42.798Z",
+      "outlets": 4,
+      "outletNames": [
+        "dimsumdaily",
+        "@BNONews on X",
+        "@Breaking911 on X",
+        "Whatcom News"
+      ],
+      "xUrl": "https://x.com/BNONews/status/2127241074825744395",
+      "score": 2.3,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "633c663c9a2f",
@@ -698,6 +727,40 @@
       "score": 1.99
     },
     {
+      "id": "e2351f587110",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Hulu Outage Today: Is Hulu Down in the US? Users Report Streaming, App Login, Video Playback & Connection Issues | Check Latest Downdetector Status",
+      "url": "https://www.msn.com/en-in/news/other/hulu-outage-today-is-hulu-down-in-the-us-users-report-streaming-app-login-video-playback-connection-issues-check-latest-downdetector-status/ar-AA2iux55",
+      "source": "The Sunday Guardian Live on MSN",
+      "publishedAt": "2026-11-29T14:14:00.000Z",
+      "latestAt": "2026-11-29T20:55:30.000Z",
+      "firstSeenAt": "2026-11-29T19:53:32.392Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Sunday Guardian",
+        "The Sunday Guardian Live on MSN"
+      ],
+      "score": 1.81
+    },
+    {
+      "id": "fd715324210e",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Sam Bankman-Fried tries to blame everyone but himself for FTX crypto-crash in new doc",
+      "url": "https://nypost.com/2026/11/29/business/sam-bankman-fried-tries-to-blame-everyone-but-himself-for-ftx-crypto-crash-in-new-doc/",
+      "source": "New York Post",
+      "publishedAt": "2026-11-29T06:00:00.000Z",
+      "latestAt": "2026-11-29T14:00:00.000Z",
+      "firstSeenAt": "2026-11-29T14:07:42.444Z",
+      "outlets": 2,
+      "outletNames": [
+        "New York Post",
+        "Yahoo"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "88a0ad40530a",
       "cat": "earth",
       "kind": "news",
@@ -722,13 +785,15 @@
       "url": "https://www.yahoo.com/news/weather-news/articles/earthquakes-continue-shake-los-angeles-011108576.html",
       "source": "Yahoo",
       "publishedAt": "2026-11-29T16:00:00.000Z",
-      "latestAt": "2026-11-30T01:11:08.000Z",
+      "latestAt": "2026-11-30T03:20:00.000Z",
       "firstSeenAt": "2026-11-30T02:09:38.429Z",
       "outlets": 2,
       "outletNames": [
         "Yahoo",
         "KTLA"
       ],
+      "trending": 10000,
+      "trendTerm": "tsunami warning",
       "score": 1.66
     },
     {
@@ -749,23 +814,6 @@
       "score": 1.63
     },
     {
-      "id": "9cbca09399b1",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Evidence of deepest explosive volcanic eruption found in Pacific trench",
-      "url": "https://bdnews24.com/science/yha2oveijl",
-      "source": "bdnews24.com",
-      "publishedAt": "2026-11-29T10:25:00.000Z",
-      "latestAt": "2026-11-29T12:48:00.000Z",
-      "firstSeenAt": "2026-11-29T23:09:09.092Z",
-      "outlets": 2,
-      "outletNames": [
-        "bdnews24.com",
-        "Philstar Life"
-      ],
-      "score": 1.58
-    },
-    {
       "id": "5650bfaa42ff",
       "cat": "weather",
       "kind": "news",
@@ -782,22 +830,6 @@
       "score": 1.4
     },
     {
-      "id": "9d53c469dd5d",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Major quake impacts Los Angeles Saturday morning",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnFSNlB1aUoxMnN5NWZscC1MX2VCSVN1WUNHbDV1YkFkTnhDSFNCd2VMQ0drWU5fWkp0cHdIMXhia1JsUEZLdmVKcWlmZ0VydXV5QllRVDlKRGRCVXJOR1Z6R0lFWEFIQWJsbENjZmVrYjVLTGlnRFA1OE5NWXFRUVdLR21iSWxXZlZveDcybXhsbWNSRlBObHJYZWp5TTJaN1E?oc=5",
-      "source": "AccuWeather",
-      "publishedAt": "2026-11-29T10:42:38.000Z",
-      "latestAt": "2026-11-29T10:42:38.000Z",
-      "firstSeenAt": "2026-11-29T17:23:13.300Z",
-      "outlets": 1,
-      "outletNames": [
-        "AccuWeather"
-      ],
-      "score": 1.24
-    },
-    {
       "id": "c65da6427bcf",
       "cat": "sun",
       "kind": "news",
@@ -812,22 +844,6 @@
         "The Daily Galaxy on MSN"
       ],
       "score": 1.2
-    },
-    {
-      "id": "da2645f037e5",
-      "cat": "earth",
-      "kind": "news",
-      "title": "3.6-Magnitude Quake Rattles SoCal Late Sunday As Seismic Activity Continues",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmtDdjlRbWZTRDNBbVZ1UkVzYll4Qk9PMTJRVVgwR0hmUk1ma2k4dTVoR3Z2ODJTNjJrekV3U0JpY3laX2JZcEJZSVJwQi1Fdkp0N0FqMGVPcEx1SEVfTmZ6Vm9YS1dWVmZ2LTJxd2d5NURFc2VfSGNROGpZcjExQmQteWFqSFJTZzJ5dWN6S1VQYVVOY1M0bjVZMk81alFYYUZCQ2pFalNxSU4wNUhYdm5BWDPSAcoBQVVfeXFMTjFUa0M1TWliM1Z3SjJtTHZQSmlsZ2dvdDBmOFdkdk53c0RCZU5abTBmUGJta3JSSk4xNVFvNmJ4UzkwSXhSdzJ1M3JvWG5LM251UWo0RGNWVDQ2OXdSdnlyWFZUbHItdW83NlZfeC1aaEpyeE1kZGw5RjNHM2VpdWxGaE1tSFB3WTJRVC1FanU4bjRfU1llU2RRMklHejIwY0FZNE1TQkFvUnN2YlZndkl5aUtGeEstemFaRTF2RVlvSzV2NzhnR1dwQQ?oc=5",
-      "source": "Patch",
-      "publishedAt": "2026-11-30T01:37:00.000Z",
-      "latestAt": "2026-11-30T01:37:00.000Z",
-      "firstSeenAt": "2026-11-30T01:54:39.081Z",
-      "outlets": 1,
-      "outletNames": [
-        "Patch"
-      ],
-      "score": 1
     },
     {
       "id": "4bb638eaed2f",
@@ -965,6 +981,23 @@
       "score": 1.65
     },
     {
+      "id": "9cbca09399b1",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Evidence of deepest explosive volcanic eruption found in Pacific trench",
+      "url": "https://bdnews24.com/science/yha2oveijl",
+      "source": "bdnews24.com",
+      "publishedAt": "2026-11-29T10:25:00.000Z",
+      "latestAt": "2026-11-29T12:48:00.000Z",
+      "firstSeenAt": "2026-11-29T23:09:09.092Z",
+      "outlets": 2,
+      "outletNames": [
+        "bdnews24.com",
+        "Philstar Life"
+      ],
+      "score": 1.58
+    },
+    {
       "id": "652c5823c89e",
       "cat": "flights",
       "kind": "news",
@@ -1096,6 +1129,22 @@
       "score": 1.25
     },
     {
+      "id": "9d53c469dd5d",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Major quake impacts Los Angeles Saturday morning",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnFSNlB1aUoxMnN5NWZscC1MX2VCSVN1WUNHbDV1YkFkTnhDSFNCd2VMQ0drWU5fWkp0cHdIMXhia1JsUEZLdmVKcWlmZ0VydXV5QllRVDlKRGRCVXJOR1Z6R0lFWEFIQWJsbENjZmVrYjVLTGlnRFA1OE5NWXFRUVdLR21iSWxXZlZveDcybXhsbWNSRlBObHJYZWp5TTJaN1E?oc=5",
+      "source": "AccuWeather",
+      "publishedAt": "2026-11-29T10:42:38.000Z",
+      "latestAt": "2026-11-29T10:42:38.000Z",
+      "firstSeenAt": "2026-11-29T17:23:13.300Z",
+      "outlets": 1,
+      "outletNames": [
+        "AccuWeather"
+      ],
+      "score": 1.24
+    },
+    {
       "id": "8e3789a8669a",
       "cat": "hacks",
       "kind": "news",
@@ -1160,6 +1209,42 @@
       "score": 1.19
     },
     {
+      "id": "d57b80b5f58a",
+      "cat": "earth",
+      "kind": "x",
+      "title": "7.5 magnitude quake on Alaska islands, with tsunami warnings issued.",
+      "url": "https://x.com/spectatorindex/status/2127246024968401047",
+      "source": "@spectatorindex on X",
+      "publishedAt": "2026-11-30T03:39:09.000Z",
+      "latestAt": "2026-11-30T03:39:09.000Z",
+      "firstSeenAt": "2026-11-30T03:39:42.798Z",
+      "outlets": 1,
+      "outletNames": [
+        "@spectatorindex on X"
+      ],
+      "score": 1,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
+      "id": "2be52d81d122",
+      "cat": "earth",
+      "kind": "news",
+      "title": "7.5 Magnitude earthquake strikes Rat Islands; Tsunami threat to Hawaiʻi under evaluation",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUk3X3F5bW1lZE9RZFhTbmVPWXMwR0xFTktfb1hRSDVhTlJKTWxxUm5OUk1OZnNMS1ZwMGxxT05aUWhYVlBCSDR5VFNuLXVYQWxUeU14eDBELW1MLVFJdlYwY1IxaWRRVGljbmpxdzZDUUR6aTBmRkJHaUVNa1plTEtRM1c2cFRsVlFxSzF5MFFSdDl3NGgzRW1xQmhuV0N6UGJwZHFIRkxZWXdQVnVuZFFha2djTnpMMmVtTlpPUUJDdw?oc=5",
+      "source": "Maui Now",
+      "publishedAt": "2026-11-30T03:27:51.000Z",
+      "latestAt": "2026-11-30T03:27:51.000Z",
+      "firstSeenAt": "2026-11-30T03:39:42.798Z",
+      "outlets": 1,
+      "outletNames": [
+        "Maui Now"
+      ],
+      "score": 1,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "520377dfdf08",
       "cat": "hacks",
       "kind": "news",
@@ -1220,6 +1305,22 @@
       "outlets": 1,
       "outletNames": [
         "Neowin"
+      ],
+      "score": 1
+    },
+    {
+      "id": "da2645f037e5",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.6-Magnitude Quake Rattles SoCal Late Sunday As Seismic Activity Continues",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmtDdjlRbWZTRDNBbVZ1UkVzYll4Qk9PMTJRVVgwR0hmUk1ma2k4dTVoR3Z2ODJTNjJrekV3U0JpY3laX2JZcEJZSVJwQi1Fdkp0N0FqMGVPcEx1SEVfTmZ6Vm9YS1dWVmZ2LTJxd2d5NURFc2VfSGNROGpZcjExQmQteWFqSFJTZzJ5dWN6S1VQYVVOY1M0bjVZMk81alFYYUZCQ2pFalNxSU4wNUhYdm5BWDPSAcoBQVVfeXFMTjFUa0M1TWliM1Z3SjJtTHZQSmlsZ2dvdDBmOFdkdk53c0RCZU5abTBmUGJta3JSSk4xNVFvNmJ4UzkwSXhSdzJ1M3JvWG5LM251UWo0RGNWVDQ2OXdSdnlyWFZUbHItdW83NlZfeC1aaEpyeE1kZGw5RjNHM2VpdWxGaE1tSFB3WTJRVC1FanU4bjRfU1llU2RRMklHejIwY0FZNE1TQkFvUnN2YlZndkl5aUtGeEstemFaRTF2RVlvSzV2NzhnR1dwQQ?oc=5",
+      "source": "Patch",
+      "publishedAt": "2026-11-30T01:37:00.000Z",
+      "latestAt": "2026-11-30T01:37:00.000Z",
+      "firstSeenAt": "2026-11-30T01:54:39.081Z",
+      "outlets": 1,
+      "outletNames": [
+        "Patch"
       ],
       "score": 1
     },
@@ -1640,86 +1741,6 @@
       "score": 1
     },
     {
-      "id": "e4b9b092ffb9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Czech government portal taken offline after attempted cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVUt0MFRacmJmaEQxRHRURHlTTVpqUTR2Zk9TMTFzVUJsaGhEc21EaktnUXJZS1VOMUs5NGVDMll0bnlVUjZBcWRteXdyelRjWUZJYjgxX2dfZDZuZFN3QkZQWVVyZ0VsaUZobEFJcXoyYkh0SWhyQUVKRmVFaTI3ZmhuWXdwaXluSGFhLUJ2ejVFWmVIMkxaRjhUMk9BSTZlMWxTendKeXhuZw?oc=5",
-      "source": "Expats.cz",
-      "publishedAt": "2026-11-29T14:53:00.000Z",
-      "latestAt": "2026-11-29T14:53:00.000Z",
-      "firstSeenAt": "2026-11-29T15:07:51.798Z",
-      "outlets": 1,
-      "outletNames": [
-        "Expats.cz"
-      ],
-      "score": 1
-    },
-    {
-      "id": "5d551ec69f62",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Dumsor: ECG announces 6-day power cuts in parts of Ghana from Nov 29 to Dec 4",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbklXbjNXSnJzMjVSVU9oVm5IVnZuNWlWN2tfOWJXZzdVVzJBNFNwV01zUml5TEpoLVd1TjNUdm1xbWJUaTk0bjRJMXdJX25GVVVEYnR6OTlRYW52RjNjbmRJSFgwd0F4RHZtaldsbGxsQ3lTcjg3SzNSMWdJLWM3MFRhT2dBQVExQXBmQi1hd25veXowY0FWUnJUVldBZ01iNk91TmxDREE?oc=5",
-      "source": "Yen News",
-      "publishedAt": "2026-11-29T10:48:26.000Z",
-      "latestAt": "2026-11-29T10:48:26.000Z",
-      "firstSeenAt": "2026-11-29T10:52:13.692Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yen News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "aea6767506dc",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "South Korea Postal Service Hit by Cyberattack, Personal Data of 1.13 Lakh Customers Exposed",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0xDQ045X2paN04zWWpsWTktR3dQLVB6dXlSdjhzLTdzN2EzWTFMLVRDRkgtaENHWktXVk4zVThjdnFmbDctSmtsTFAwem1qX3dINTlfSmwxTWNpS05KbTZUVmdETzFVRm5ReWRvZmYxSGpJdFlEc1Qzc3ppWnJfNTh6RE1tVzB4RXhvbWJnZjJLekFCSEdVUGNOTUtGQWZyTGVmeng4RklKbUc2Z193NHZFN2dIdW1HRUZ4cEEtNkxBQS02T2c?oc=5",
-      "source": "Dainik Jagran MP CG",
-      "publishedAt": "2026-11-29T09:39:21.000Z",
-      "latestAt": "2026-11-29T09:39:21.000Z",
-      "firstSeenAt": "2026-11-29T09:52:06.124Z",
-      "outlets": 1,
-      "outletNames": [
-        "Dainik Jagran MP CG"
-      ],
-      "score": 1
-    },
-    {
-      "id": "aae38df20728",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "North Korea Crypto Heist: $13 Billion Stolen by Hackers",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MQURFLVJoYnBTUjh3aDBwWFptRE02RWxIZEpaNmpmQk9MWTZzcDZDWmp5R0oxWTFWZ0hPSFlEdG9EOGtTc3NTdnExNkdCZTU2YTAzalJOXzVPMERFV01Hejh3Y1pNS0xpWEpueEdZNA?oc=5",
-      "source": "JFeed",
-      "publishedAt": "2026-11-29T09:36:00.000Z",
-      "latestAt": "2026-11-29T09:36:00.000Z",
-      "firstSeenAt": "2026-11-29T09:52:06.124Z",
-      "outlets": 1,
-      "outletNames": [
-        "JFeed"
-      ],
-      "score": 1
-    },
-    {
-      "id": "74356c7c17bc",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Delta Tech Outage Eases As Thanksgiving Flight Schedules Recover",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdkptYmgyYjAzWWt6Z3Rzc2VhM0NKSnc0Zjc3Mks2SVBNZE1YdE43YXk3TnN0eUlTQkZNNWtPQ2MwZEMzTjR6QU5MUldxZGUxbmZDQ0JGQ2RkV2dWVDg5ZjFETUpRLXlzSGkxd3BkdjRKU2NldUtKaUJibGRHSEk3UzFvdFROb0MxUDBVOFh4aXRVeG5PMzhJZg?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-11-29T08:57:42.000Z",
-      "latestAt": "2026-11-29T08:57:42.000Z",
-      "firstSeenAt": "2026-11-29T09:06:57.671Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
-      ],
-      "score": 1
-    },
-    {
       "id": "24037a5a4497",
       "cat": "internet",
       "kind": "x",
@@ -1732,22 +1753,6 @@
       "outlets": 1,
       "outletNames": [
         "@downdetector on X"
-      ],
-      "score": 1
-    },
-    {
-      "id": "7f6568b79b15",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Maryland bridge closure — Emergency Alert Error Directs Callers to Adult Hotline",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EaVlVWXRrbnRvZE9mWlFlRk9ERl8ybmVpOUJVZWlKSURFRVlBdkZ2ZjJTRjE1VHVzUzMwbGhIdGkyUE0wTm1pRnY3clktN2tURDhucTF3VU96UlVoZFRzOUh1aVFCbURnNE1ybjE4Zm02cGlkWEs3am13?oc=5",
-      "source": "The Korea Daily",
-      "publishedAt": "2026-11-29T05:11:38.000Z",
-      "latestAt": "2026-11-29T05:11:38.000Z",
-      "firstSeenAt": "2026-11-29T05:21:22.650Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Korea Daily"
       ],
       "score": 1
     },
@@ -1928,6 +1933,22 @@
         "New York Post"
       ],
       "score": 0.83
+    },
+    {
+      "id": "0ddf89fa8120",
+      "cat": "markets",
+      "kind": "news",
+      "title": "KOSPI surges over 4% on expectations for securities stabilization fund… Buy-side sidecar (futures market circuit breaker) triggered",
+      "url": "https://www.mt.co.kr/en/stock/2026/11/30/2026113012285671332",
+      "source": "Money Today",
+      "publishedAt": "2026-11-29T14:34:00.000Z",
+      "latestAt": "2026-11-29T14:34:00.000Z",
+      "firstSeenAt": "2026-11-30T03:39:42.798Z",
+      "outlets": 1,
+      "outletNames": [
+        "Money Today"
+      ],
+      "score": 0.78
     },
     {
       "id": "af7444082351",
