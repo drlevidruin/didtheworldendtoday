@@ -1,15 +1,14 @@
 {
   "schema": 1,
-  "buildTime": "2026-11-30T02:39:32.580Z",
+  "buildTime": "2026-11-30T02:54:38.021Z",
   "etDate": "2026-11-29",
-  "etStamp": "2026-11-29 21:39 ET",
-  "score": 87,
+  "etStamp": "2026-11-29 21:54 ET",
+  "score": 81,
   "fired": [
     "flights",
     "hacks",
     "internet",
     "space",
-    "sun",
     "earth",
     "markets",
     "grid",
@@ -29,7 +28,7 @@
       "points": 6
     }
   ],
-  "change": 20,
+  "change": 14,
   "yesterday": {
     "date": "2026-11-28",
     "score": 67,
@@ -47,22 +46,22 @@
   },
   "record": {
     "date": "2026-11-29",
-    "score": 87
+    "score": 81
   },
-  "headlinesRead": 1071,
-  "lastSuccessAt": "2026-11-30T02:39:32.580Z",
+  "headlinesRead": 805,
+  "lastSuccessAt": "2026-11-30T02:54:38.021Z",
   "rollingFallback": false,
   "cats": {
     "flights": 17,
     "space": 2,
     "grid": 21,
-    "hacks": 32,
-    "germs": 4,
+    "hacks": 33,
     "internet": 4,
     "markets": 2,
-    "earth": 6,
+    "earth": 7,
     "weather": 4,
-    "sun": 3,
+    "sun": 2,
+    "germs": 3,
     "animals": 3,
     "ai": 2
   },
@@ -181,20 +180,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 809,
-      "error": null,
-      "lastOkAt": "2026-11-30T02:39:32.580Z"
+      "count": 620,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 24 of 26 queries)",
+      "lastOkAt": "2026-11-30T02:54:38.021Z"
     },
     "bing": {
       "ok": true,
-      "count": 227,
-      "error": null,
-      "lastOkAt": "2026-11-30T02:39:32.580Z"
+      "count": 152,
+      "error": "8 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-11-30T02:54:38.021Z"
     },
     "gdelt": {
       "ok": false,
@@ -206,55 +205,56 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-11-30T02:39:32.580Z"
+      "lastOkAt": "2026-11-30T02:54:38.021Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T02:39:32.580Z"
+      "lastOkAt": "2026-11-30T02:54:38.021Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T02:39:32.580Z"
+      "lastOkAt": "2026-11-30T02:54:38.021Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-11-30T02:39:32.580Z"
+      "lastOkAt": "2026-11-30T02:54:38.021Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T02:39:32.580Z"
+      "lastOkAt": "2026-11-30T02:54:38.021Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T02:39:32.580Z"
+      "lastOkAt": "2026-11-30T02:54:38.021Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-11-30T02:39:32.580Z"
+      "lastOkAt": "2026-11-30T02:39:32.580Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-11-30T02:39:32.580Z"
+      "lastOkAt": "2026-11-30T02:54:38.021Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-11-30T02:39:32.580Z"
+      "lastOkAt": "2026-11-30T02:54:38.021Z"
     }
   },
   "stories": [
@@ -409,25 +409,6 @@
       "score": 2.59
     },
     {
-      "id": "bc3ec18da00c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Sixth bird flu case confirmed this month",
-      "url": "https://www.bbc.co.uk/news/articles/cmj4ryjwdqzpo",
-      "source": "BBC",
-      "publishedAt": "2026-11-29T02:54:00.000Z",
-      "latestAt": "2026-11-29T10:54:13.000Z",
-      "firstSeenAt": "2026-11-29T11:07:13.885Z",
-      "outlets": 4,
-      "outletNames": [
-        "BBC",
-        "Yahoo",
-        "Yahoo News Canada",
-        "AOL"
-      ],
-      "score": 2.59
-    },
-    {
       "id": "e366269e6f65",
       "cat": "hacks",
       "kind": "news",
@@ -513,6 +494,23 @@
         "Yahoo"
       ],
       "score": 1.73
+    },
+    {
+      "id": "88a0ad40530a",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Breaking: Los Angeles rattled by earthquake for second day in a row as 3.6 magnitude quake strikes",
+      "url": "https://www.msn.com/en-us/news/other/breaking-los-angeles-rattled-by-earthquake-for-second-day-in-a-row-as-36-magnitude-quake-strikes/ar-AA2ivjpy",
+      "source": "The Mirror US on MSN",
+      "publishedAt": "2026-11-29T17:37:58.000Z",
+      "latestAt": "2026-11-30T01:46:00.000Z",
+      "firstSeenAt": "2026-11-30T01:54:39.081Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Mirror US on MSN",
+        "AOL.com"
+      ],
+      "score": 1.72
     },
     {
       "id": "sig:faa-stop:HPN:2026-11-29",
@@ -687,23 +685,6 @@
       "score": 1.99
     },
     {
-      "id": "88a0ad40530a",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Breaking: Los Angeles rattled by earthquake for second day in a row as 3.6 magnitude quake strikes",
-      "url": "https://www.msn.com/en-us/news/other/breaking-los-angeles-rattled-by-earthquake-for-second-day-in-a-row-as-36-magnitude-quake-strikes/ar-AA2ivjpy",
-      "source": "The Mirror US on MSN",
-      "publishedAt": "2026-11-29T17:37:58.000Z",
-      "latestAt": "2026-11-30T01:46:00.000Z",
-      "firstSeenAt": "2026-11-30T01:54:39.081Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Mirror US on MSN",
-        "AOL.com"
-      ],
-      "score": 1.72
-    },
-    {
       "id": "d6c00e3c15d9",
       "cat": "earth",
       "kind": "news",
@@ -830,6 +811,22 @@
       "outlets": 1,
       "outletNames": [
         "The Sunday Guardian"
+      ],
+      "score": 1
+    },
+    {
+      "id": "b54ed4b2162d",
+      "cat": "animals",
+      "kind": "news",
+      "title": "A kangaroo got loose in rural Iowa and kept crossing the highway. Deputies brought it home with a Taser",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBZHJQZGpuOXNtQVNudHN1S05tUmpGaFV2NFE4ajM5eVRCTDlMUENHVXZxM2VBRm43OVB3NDlqQmFwNVczOVBTU0F6R1JMbUZoMHNxRDZOeGZvLVRLUlhaWkhEMA?oc=5",
+      "source": "A-Z Animals",
+      "publishedAt": "2026-11-29T18:17:00.000Z",
+      "latestAt": "2026-11-29T18:17:00.000Z",
+      "firstSeenAt": "2026-11-29T18:23:22.176Z",
+      "outlets": 1,
+      "outletNames": [
+        "A-Z Animals"
       ],
       "score": 1
     },
@@ -1147,20 +1144,20 @@
       "score": 1.19
     },
     {
-      "id": "0339d6561712",
+      "id": "520377dfdf08",
       "cat": "hacks",
       "kind": "news",
-      "title": "Department for Work and Pensions hit by cyberattack as millions STILL unable to access benefits",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcW1qN2lWRWdvZS1kRGQ4RXRJMnFTc1pnRUw5YmtNOUJab0Y4Rzg1OEkzZ3BKb09BZFNXa2FLd2NSSjZqTXVTVjRwZ05zQnFwblhoZzd5LUtsWHFwRnB5VUxQdDhsN1JocEJYcEtoaDh3Q3l4LUgwVnl1bkdzWmlRQ1FMdFpkY2ExcmtqVS1xSlo0NFBRdlJtVnd6d0lRcEJNYzRwM0RyeHhURWY0bW1EUGNoX3NpUk5oalhveG9weHYzdw?oc=5",
-      "source": "GB News",
-      "publishedAt": "2026-11-29T10:33:33.000Z",
-      "latestAt": "2026-11-29T10:33:33.000Z",
-      "firstSeenAt": "2026-11-30T02:39:32.580Z",
+      "title": "Ransomware Attacks Double in Philippines as Hackers Turn to AI",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pWURtbHVST0RaVWZvb3Y4V3B1bllyRzRLcGVGbWwzQWZsSjFfRUZ5YmZubkozT1hRY0kydVZvbmdfMFdTS1k1SmxDODR1ZkVodWkxUTV3Vmt0NV8yUEszTnduaWlsbmNSUVFDM3VxeGU?oc=5",
+      "source": "The420",
+      "publishedAt": "2026-11-30T02:44:59.000Z",
+      "latestAt": "2026-11-30T02:44:59.000Z",
+      "firstSeenAt": "2026-11-30T02:54:38.021Z",
       "outlets": 1,
       "outletNames": [
-        "GB News"
+        "The420"
       ],
-      "score": 1.02
+      "score": 1
     },
     {
       "id": "ca65dd0d840c",
@@ -1467,22 +1464,6 @@
       "score": 1
     },
     {
-      "id": "b54ed4b2162d",
-      "cat": "animals",
-      "kind": "news",
-      "title": "A kangaroo got loose in rural Iowa and kept crossing the highway. Deputies brought it home with a Taser",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBZHJQZGpuOXNtQVNudHN1S05tUmpGaFV2NFE4ajM5eVRCTDlMUENHVXZxM2VBRm43OVB3NDlqQmFwNVczOVBTU0F6R1JMbUZoMHNxRDZOeGZvLVRLUlhaWkhEMA?oc=5",
-      "source": "A-Z Animals",
-      "publishedAt": "2026-11-29T18:17:00.000Z",
-      "latestAt": "2026-11-29T18:17:00.000Z",
-      "firstSeenAt": "2026-11-29T18:23:22.176Z",
-      "outlets": 1,
-      "outletNames": [
-        "A-Z Animals"
-      ],
-      "score": 1
-    },
-    {
       "id": "fda7c0e9721c",
       "cat": "hacks",
       "kind": "news",
@@ -1739,22 +1720,6 @@
       "score": 1
     },
     {
-      "id": "f98a1325a12c",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Solar storm of 1859 powered telegraphs, enabling messages without batteries",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFpzMm02OFVhQ3dFN3d3dURRaWpxQy0wSGlaX0lYbUM2anlKVDlWSkZNYS16VjdDWTd6NWZvUjJEUkxXcWRQd0c2SGJiaXE5RFdxZU1tMHFkQVlzTkRsSzFVVlByaVF0YnBYMkNVOUFLU3FtdEFyOWpuT0hWb3NRSTUxb09IRFZMWXpyQVBpa0ZXeGtCTzJLdjFQTzczRDZPV0Zv?oc=5",
-      "source": "FlipItMoney",
-      "publishedAt": "2026-11-29T02:52:24.000Z",
-      "latestAt": "2026-11-29T02:52:24.000Z",
-      "firstSeenAt": "2026-11-29T03:06:12.987Z",
-      "outlets": 1,
-      "outletNames": [
-        "FlipItMoney"
-      ],
-      "score": 1
-    },
-    {
       "id": "d4c1f00ac768",
       "cat": "weather",
       "kind": "news",
@@ -1817,6 +1782,38 @@
         "Northern Transmissions"
       ],
       "score": 0.98
+    },
+    {
+      "id": "9ee811bca958",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Buda Cyberattack Exposes Personal Data of About 190,000 Users",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zeHd4ZWJXYzF1SVFzeGxaUmJqZzJPT3hTZ1F5REF0UWJXVkhoNWkzcW4tREFYOXJidjd2LVh6RTZEQ2MzRVlCR1kxWlVtbEJEbnFrZDBzUWJUMkE?oc=5",
+      "source": "www.tokenpost.com",
+      "publishedAt": "2026-11-30T01:15:00.000Z",
+      "latestAt": "2026-11-30T01:15:00.000Z",
+      "firstSeenAt": "2026-11-30T02:54:38.021Z",
+      "outlets": 1,
+      "outletNames": [
+        "www.tokenpost.com"
+      ],
+      "score": 0.97
+    },
+    {
+      "id": "58255c54b165",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.6-magnitude earthquake reported in Los Angeles a day after magnitude 5.0 near Manhattan Beach",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSkdBX2s4UEp4eGQ1UVZSbkVPZWJlMDZDQ2lxT2YtN2w0UlN1ZUViQVB6NHhRT0dDZS1vYTQwTGZZbjhFYzN5ZDNURkVYNmxzYU5aV1I1cWtGTmVBa3ppRHJpQkdWeEUyblNTc0ZVVm8tTjZ3YnVoVTBlb3o1LThUZjd4TWVSNWFfT3RfclYwTmhqWWlZLWlTcDNaRzh2cEZuanFzWVBJOXFmUQ?oc=5",
+      "source": "FOX 9 Minneapolis-St. Paul",
+      "publishedAt": "2026-11-30T00:58:44.000Z",
+      "latestAt": "2026-11-30T00:58:44.000Z",
+      "firstSeenAt": "2026-11-30T02:54:38.021Z",
+      "outlets": 1,
+      "outletNames": [
+        "FOX 9 Minneapolis-St. Paul"
+      ],
+      "score": 0.97
     },
     {
       "id": "54b9a29848cd",
