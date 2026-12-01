@@ -27,31 +27,6 @@
   "change": -5,
   "stories": [
     {
-      "id": "dabee4db415a",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Root cause of hourslong nationwide ground stop in November revealed",
-      "url": "https://www.kgw.com/article/news/nation-world/root-cause-nationwide-ground-stop-november-revealed/507-64b555bb-a730-40bc-968e-a70311c6fb33",
-      "source": "KGW",
-      "publishedAt": "2026-11-30T18:47:00.000Z",
-      "latestAt": "2026-12-01T02:56:22.000Z",
-      "firstSeenAt": "2026-12-01T02:58:45.406Z",
-      "outlets": 10,
-      "outletNames": [
-        "KGW",
-        "cbs8.com",
-        "kare11.com",
-        "WFAA",
-        "WKYC",
-        "WCNC",
-        "KSDK",
-        "WTHR",
-        "WUSA9",
-        "WBIR"
-      ],
-      "score": 5.22
-    },
-    {
       "id": "sig:faa-stop:SAN:2026-11-30",
       "cat": "flights",
       "kind": "signal",
@@ -116,7 +91,7 @@
       "publishedAt": "2026-12-01T02:39:00.000Z",
       "latestAt": "2026-12-01T16:01:08.000Z",
       "firstSeenAt": "2026-12-01T15:46:03.278Z",
-      "outlets": 15,
+      "outlets": 17,
       "outletNames": [
         "Associated Press News",
         "WTOP News",
@@ -132,9 +107,11 @@
         "Greeley Tribune",
         "WPRI.com",
         "The Fort Morgan Times",
-        "Estes Park Trail-Gazette"
+        "Estes Park Trail-Gazette",
+        "Herald Bulletin",
+        "The Globe and Mail"
       ],
-      "score": 3.83
+      "score": 3.98
     },
     {
       "id": "cf1bb29f6625",
@@ -196,6 +173,48 @@
       }
     },
     {
+      "id": "sig:faa-stop:TEB:2026-11-30",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TEB (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-30T19:12:29.643Z",
+      "latestAt": "2026-11-30T19:12:29.643Z",
+      "firstSeenAt": "2026-11-30T19:12:29.643Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TEB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
+    {
+      "id": "152de4e2cc51",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage affects more than 2,000 in Lauderdale County",
+      "url": "https://www.msn.com/en-us/news/other/power-outage-affects-more-than-2000-in-lauderdale-county/ar-AA2iDyaG",
+      "source": "WAFF 48 on MSN",
+      "publishedAt": "2026-12-01T09:11:27.000Z",
+      "latestAt": "2026-12-01T18:11:00.000Z",
+      "firstSeenAt": "2026-12-01T17:46:23.896Z",
+      "outlets": 4,
+      "outletNames": [
+        "WAFF 48 on MSN",
+        "WAFF",
+        "cedarnews.net",
+        "KTTC"
+      ],
+      "score": 2.57
+    },
+    {
       "id": "41aca44bd4f8",
       "cat": "earth",
       "kind": "news",
@@ -233,24 +252,6 @@
       "quietReason": "headline mentions fire"
     },
     {
-      "id": "152de4e2cc51",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage affects more than 2,000 in Lauderdale County",
-      "url": "https://www.msn.com/en-us/news/other/power-outage-affects-more-than-2000-in-lauderdale-county/ar-AA2iDyaG",
-      "source": "WAFF 48 on MSN",
-      "publishedAt": "2026-12-01T09:11:27.000Z",
-      "latestAt": "2026-12-01T17:30:44.000Z",
-      "firstSeenAt": "2026-12-01T17:46:23.896Z",
-      "outlets": 3,
-      "outletNames": [
-        "WAFF 48 on MSN",
-        "WAFF",
-        "cedarnews.net"
-      ],
-      "score": 2.22
-    },
-    {
       "id": "283642babc7e",
       "cat": "grid",
       "kind": "news",
@@ -258,7 +259,7 @@
       "url": "https://www.yahoo.com/news/us/articles/delta-experiences-power-outage-msp-133817375.html",
       "source": "Yahoo",
       "publishedAt": "2026-12-01T05:37:00.000Z",
-      "latestAt": "2026-12-01T16:33:00.000Z",
+      "latestAt": "2026-12-01T17:42:53.000Z",
       "firstSeenAt": "2026-12-01T16:31:13.144Z",
       "outlets": 3,
       "outletNames": [
@@ -303,27 +304,22 @@
       "score": 1.8
     },
     {
-      "id": "sig:faa-stop:TEB:2026-11-30",
+      "id": "db08b6dabbcf",
       "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TEB (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-11-30T19:12:29.643Z",
-      "latestAt": "2026-11-30T19:12:29.643Z",
-      "firstSeenAt": "2026-11-30T19:12:29.643Z",
-      "outlets": 1,
+      "kind": "news",
+      "title": "FAA administrator testifies on new air traffic control system, nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03by1IQjQtU3VIYjFZZUpyMUdTaERteUZEOVE5b3A5UlhUNFlYZlp4VGNBNlBiTXRCZVgxUUtXeHhhQXBUR0pES1ItM0V2dzRaeTRubW9vRkZlaklDQnRF0gFcQVVfeXFMT3Q1YkFGeUU3TUhxUXB5akZmRUxOZmh0RWJ4bUhGZE9ZdVgyWnFOS2F5VUtyV21kbWYzb3FwQzNSVGFyUVNmMk16SklGSHYzREc3MnBfUWx0RURseFU?oc=5",
+      "source": "Modern Ghana",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "latestAt": "2026-12-01T16:13:45.000Z",
+      "firstSeenAt": "2026-12-01T18:16:29.398Z",
+      "outlets": 3,
       "outletNames": [
-        "FAA"
+        "Modern Ghana",
+        "ABC News - Breaking News, Latest News and Videos",
+        "WKNO FM"
       ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TEB",
-        "hub": false,
-        "nationwide": false,
-        "reason": "wind"
-      }
+      "score": 3.42
     },
     {
       "id": "e8f47dd69fef",
@@ -545,20 +541,21 @@
       "score": 1.39
     },
     {
-      "id": "e07093decc43",
+      "id": "fa4a358a2352",
       "cat": "earth",
       "kind": "news",
-      "title": "Magnitude 6.8 quake shakes southern Mexico a day after major Alaska tremor",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoSlBwX0NZWUppbDg0eERXYzlNR1FHWEtuWlA5c1ZER1RidUJsNVJiODVkeGs2MTA3ME9CaG5KY0t5Z1JsZXljeVhNdEhBNGNQSTY1NUFXalhISV9FdGUyQXFsSnBFRXBzckZTU2sxNlBsd29hRTE0U1poS0RJUQ?oc=5",
-      "source": "PressReader",
-      "publishedAt": "2026-12-01T15:49:51.000Z",
-      "latestAt": "2026-12-01T15:49:51.000Z",
-      "firstSeenAt": "2026-12-01T17:46:23.896Z",
-      "outlets": 1,
+      "title": "7.4 magnitude earthquake hits near Alaska, triggers tsunami warning",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWW5sNlM1MXBNSEoyVEdwVkF6WXA3bEVvNlFuYmpIby1xa0JPTlpjc2w3TXVnY2FYUUZ6QllyTEVVNVlNN1dEcl9fbFd1eERQQlMzaW9wUy1XMTJMd09NTm9BYkZQT2VhVUlBQVc2VXNLbU9jMnVKc2xwUzUzSWpLR2x4VnN6bWhnQ2wydzU0NlZseWdHY2V4TXdqTXpQamVUb3RhLTc1ZU55V1NSN0hDVw?oc=5",
+      "source": "Syracuse.com",
+      "publishedAt": "2026-11-30T20:54:00.000Z",
+      "latestAt": "2026-11-30T21:50:00.000Z",
+      "firstSeenAt": "2026-12-01T18:16:29.398Z",
+      "outlets": 2,
       "outletNames": [
-        "PressReader"
+        "Syracuse.com",
+        "USA Today"
       ],
-      "score": 1.35,
+      "score": 1.29,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
     },
@@ -580,22 +577,6 @@
       "score": 1.23,
       "quiet": true,
       "quietReason": "headline mentions tsunami"
-    },
-    {
-      "id": "1cb401c416ce",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft Apologises for Global Outage Affecting Millions of Customers and Partners",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE5LWl82NVczbFVZSnhyS0ZzcDlLcmZzNGJRclJLV1NvdE5Jel95WXFPRGppNVRoSVJzQ0RGUHBJby1SS0JkbEJ3TVE1VW80SHBxNzdwamJrQVllZlMzemM4WEljbjZ5VDBCanMtd29QVnBhX19jZFotZG5kVlVXSzduUUtycGpDTUZNdFNXa1hyVXRxd3d5enFZSm9iUzU1WmNvYy0tX1N5RTBFZ0E?oc=5",
-      "source": "DD News",
-      "publishedAt": "2026-11-30T18:15:28.000Z",
-      "latestAt": "2026-11-30T18:15:28.000Z",
-      "firstSeenAt": "2026-12-01T03:58:51.553Z",
-      "outlets": 1,
-      "outletNames": [
-        "DD News"
-      ],
-      "score": 1.17
     },
     {
       "id": "4a89ce93752e",
@@ -628,6 +609,43 @@
         "Yahoo"
       ],
       "score": 1.13
+    },
+    {
+      "id": "49d817ec9c34",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Cal-Maine Confirms Bird Flu at Florida Facility",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWm9jSGthNEt6YXFjS0FQTWtkM2EyOEFIZXBpMVE4bGxIczY1cjBXMzdJSGQ1aXk5TFZwZVpwWnE3ZXh4dUl1THZ4Mk4xdWtoY09OeWZKOFpQMk1haVFfaDdCVl9yRThvMHJvWDlfTDJ2cFFlRTNsenFpelppRTdrZWNRNG9ERkUwVThlSEVJZGlLMVFm?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-01T05:19:40.000Z",
+      "latestAt": "2026-12-01T05:19:40.000Z",
+      "firstSeenAt": "2026-12-01T05:29:06.904Z",
+      "outlets": 1,
+      "outletNames": [
+        "Wisevoter"
+      ],
+      "score": 1
+    },
+    {
+      "id": "3d79f3901ef5",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada's government hacked in suspected AI cyberattack, Carney confirms data compromised",
+      "url": "https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx",
+      "source": "Insurance Business America",
+      "publishedAt": "2026-12-01T03:32:00.000Z",
+      "latestAt": "2026-12-01T16:33:24.000Z",
+      "firstSeenAt": "2026-12-01T15:00:56.728Z",
+      "outlets": 6,
+      "outletNames": [
+        "Anadolu Ajansı",
+        "The Globe and Mail",
+        "Global News",
+        "Insurance Business America",
+        "Insurance Business",
+        "CBC"
+      ],
+      "score": 2.9
     },
     {
       "id": "73c0e3be58a3",
@@ -670,26 +688,6 @@
         "The Economic Times"
       ],
       "score": 2.87
-    },
-    {
-      "id": "3d79f3901ef5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada's government hacked in suspected AI cyberattack, Carney confirms data compromised",
-      "url": "https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx",
-      "source": "Insurance Business America",
-      "publishedAt": "2026-12-01T03:32:00.000Z",
-      "latestAt": "2026-12-01T16:33:24.000Z",
-      "firstSeenAt": "2026-12-01T15:00:56.728Z",
-      "outlets": 5,
-      "outletNames": [
-        "Anadolu Ajansı",
-        "The Globe and Mail",
-        "Global News",
-        "Insurance Business America",
-        "Insurance Business"
-      ],
-      "score": 2.69
     },
     {
       "id": "b77594454272",
@@ -784,21 +782,21 @@
       "score": 2.48
     },
     {
-      "id": "0059dfe61d42",
+      "id": "0006faec0554",
       "cat": "flights",
       "kind": "news",
-      "title": "FAA leader says nationwide ground stop was caused by bad installation of a new router with a flaw in a fiber optic line",
-      "url": "https://www.sun-sentinel.com/2026/12/01/faa-leader-says-nationwide-ground-stop-was-caused-by-bad-installation-of-a-new-router-with-a-flaw-in-a-fiber-optic-line/",
-      "source": "Sun Sentinel",
-      "publishedAt": "2026-12-01T08:06:00.000Z",
-      "latestAt": "2026-12-01T09:14:00.000Z",
-      "firstSeenAt": "2026-12-01T18:01:25.183Z",
+      "title": "FAA Upgrade Called ‘Absolute Failure’ During Nationwide Ground Stop Hearing",
+      "url": "https://www.newsweek.com/faa-upgrade-called-absolute-failure-during-nationwide-ground-stop-hearing-12783286",
+      "source": "Newsweek",
+      "publishedAt": "2026-12-01T09:07:00.000Z",
+      "latestAt": "2026-12-01T17:10:08.000Z",
+      "firstSeenAt": "2026-12-01T17:16:21.372Z",
       "outlets": 2,
       "outletNames": [
-        "Sun Sentinel",
-        "Los Angeles Times on MSN"
+        "Newsweek",
+        "Yahoo"
       ],
-      "score": 2.34
+      "score": 2.42
     },
     {
       "id": "1aa34d54d2ba",
@@ -1015,23 +1013,6 @@
       "score": 1.71
     },
     {
-      "id": "067ece1e4a60",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "College Board says cyberattack hit financial aid application system",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMGxsa1FwTi1TNUJmS0hTRzZrQmFSOEUtbVNkZVh3WkhXMlctY3RzN0Y3ZjV0ZzJHdlJjWkJNZktLSTZxdjgyczhvd0ttZHctX3NZRUZLTkpCeHRQaUZFdHBXai1XVWxOalZLeHNtaGdfVDFzSjV3cFVOWVotZ3c1aGRMVW1FeW0ybThKcDNHWll5dzk4Sm1TVFViZnFVQUZSSk01a2xQaTBDZGk1bTVOZzZkM2I2QWN3dEpxSHhucEdjdVdZSVViSDZHcDdBc3B0TE1aUkx0M1JnRXRIbXAweENPYm1lMVpD?oc=5",
-      "source": "NonStop Local KHQ",
-      "publishedAt": "2026-11-30T18:25:46.000Z",
-      "latestAt": "2026-11-30T22:26:01.000Z",
-      "firstSeenAt": "2026-12-01T03:58:51.553Z",
-      "outlets": 2,
-      "outletNames": [
-        "NonStop Local KHQ",
-        "KHOU"
-      ],
-      "score": 1.68
-    },
-    {
       "id": "b40ddd115ac4",
       "cat": "flights",
       "kind": "news",
@@ -1148,6 +1129,38 @@
         "Cryptonews.net"
       ],
       "score": 1.4
+    },
+    {
+      "id": "ba8cb854c93f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA reveals how botched router upgrade cascaded into nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVlJYdDVLZnlRd24wdUx2M2JNYUhmdWFXWS02M2R1YkM2YnZ4eGMyWUdGSTgzR0Fpd3J5Vjc3TmZCV2hmNGFacnIxUm5FQjU0RjBFUEJiMHhlakZQdGFKUnhTRFdiMkV0Q0tUU3d0aGxaNlNUT0ctYWg5Q01TRUxSMGhEa0N3ZTdmU0xGcGVCTnpkTlRLSWRvd1c3YTktY2pqWlZrMg?oc=5",
+      "source": "Washington Examiner",
+      "publishedAt": "2026-12-01T17:49:30.000Z",
+      "latestAt": "2026-12-01T17:49:30.000Z",
+      "firstSeenAt": "2026-12-01T18:16:29.398Z",
+      "outlets": 1,
+      "outletNames": [
+        "Washington Examiner"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "edbbc59a5d22",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA shares more details of what led to nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGpqMU9XNW9wSVBsZGk0Rm1fb2JwdzdIREJYWnBaZGxRVnM1b2s1NzFFLVhLWnlhVmUyLVpRVWJwUmNCZG8tSG15LWl4OEZLNy1rcVg1anNwTnQzbXZBV1o1cjZaaVhRaUgwUXM4UTJFelhWTThhUXh4LWdwc3J0VE9RZFpZN2VicE1oUFFPa3ltNzNLdW42MGJNbFlxVHRyeFNESFdwUlZzNFRZQ3lOcWFB?oc=5",
+      "source": "The Seattle Times",
+      "publishedAt": "2026-12-01T17:40:27.000Z",
+      "latestAt": "2026-12-01T17:40:27.000Z",
+      "firstSeenAt": "2026-12-01T18:16:29.398Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Seattle Times"
+      ],
+      "score": 1.39
     },
     {
       "id": "7f936e41b239",
@@ -1280,6 +1293,38 @@
         "Facebook"
       ],
       "score": 1.39
+    },
+    {
+      "id": "fcf53d0dc85d",
+      "cat": "flights",
+      "kind": "news",
+      "title": "L3Harris explains what caused nationwide ground stop – RochesterFirst",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMUVHVnJzeWI2OXlwNi1oR2Zvb1lHOER4clZsYVlrSExCMVV6TjB2bTl0NGJFam9FeDRvV2xwR3k5aEgyWWVPSkg0bXB3VUNCQWJxRmhrMzJKVkpWemtYZ2tyWkRLTGw3bE5waXVPTlBtTDRENDhMVXpIb05BRk05UkVjWlducUhjNWxLbUQxOTZycHV2d1FmZ2RBdVlLeHZO?oc=5",
+      "source": "RochesterFirst",
+      "publishedAt": "2026-12-01T17:37:33.000Z",
+      "latestAt": "2026-12-01T17:37:33.000Z",
+      "firstSeenAt": "2026-12-01T18:16:29.398Z",
+      "outlets": 1,
+      "outletNames": [
+        "RochesterFirst"
+      ],
+      "score": 1.38
+    },
+    {
+      "id": "ceb878655f13",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Chief Reveals What Failed During Nationwide Ground Stop",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQanpxUEtleTlzSXRtMVFMRXNMVTRGSmJ1N2VkYTZwQ1N0LXl3U2hHbjJFNUszNUpMQ0NLV0VtbVdjN20wSGIzZW11aTZlOE9fT0hPNWlKUXNwendOTXBtNHZ1clIzbklyWmVBbDEyTWdMLWlMbHhFMkRDczBzRXU2N2VKRk9DRHN3empzQ1FtWF9uaEpTQ1VlVC1uNmJLYmlXb1F1WmFxTFlUYzNVam8yeUZTeF9kNHU3elE?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-01T17:12:45.000Z",
+      "latestAt": "2026-12-01T17:12:45.000Z",
+      "firstSeenAt": "2026-12-01T18:16:29.398Z",
+      "outlets": 1,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 1.38
     },
     {
       "id": "f9689b03cee7",
@@ -1442,22 +1487,6 @@
       "score": 1.3
     },
     {
-      "id": "0006faec0554",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA Upgrade Called ‘Absolute Failure’ During Nationwide Ground Stop Hearing",
-      "url": "https://www.newsweek.com/faa-upgrade-called-absolute-failure-during-nationwide-ground-stop-hearing-12783286",
-      "source": "Newsweek",
-      "publishedAt": "2026-12-01T09:07:00.000Z",
-      "latestAt": "2026-12-01T17:08:00.000Z",
-      "firstSeenAt": "2026-12-01T17:16:21.372Z",
-      "outlets": 1,
-      "outletNames": [
-        "Newsweek"
-      ],
-      "score": 1.21
-    },
-    {
       "id": "6262ec2439dd",
       "cat": "flights",
       "kind": "news",
@@ -1490,22 +1519,6 @@
       "score": 1.2
     },
     {
-      "id": "c879a94c8dd9",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA contractor says routers' incompatibility led to nationwide ground stop",
-      "url": "https://www.msn.com/en-us/news/other/faa-contractor-says-routers-incompatibility-led-to-nationwide-ground-stop/ar-AA2iAGpw",
-      "source": "The Washington Post on MSN",
-      "publishedAt": "2026-12-01T08:56:15.000Z",
-      "latestAt": "2026-12-01T08:56:15.000Z",
-      "firstSeenAt": "2026-12-01T18:01:25.183Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Washington Post on MSN"
-      ],
-      "score": 1.19
-    },
-    {
       "id": "9cb69398fd06",
       "cat": "grid",
       "kind": "news",
@@ -1520,22 +1533,6 @@
         "The US Sun"
       ],
       "score": 1.1
-    },
-    {
-      "id": "4d5f9d384b78",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says",
-      "url": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-01T03:13:00.000Z",
-      "latestAt": "2026-12-01T03:13:00.000Z",
-      "firstSeenAt": "2026-12-01T18:01:25.183Z",
-      "outlets": 1,
-      "outletNames": [
-        "The New York Times"
-      ],
-      "score": 1.05
     },
     {
       "id": "ab765c7e6741",
@@ -1554,15 +1551,15 @@
       "score": 1.02
     },
     {
-      "id": "71f6d0c0b714",
+      "id": "efee3eef6d63",
       "cat": "hacks",
       "kind": "news",
-      "title": "Gaytan & Leevan Data Breach Exposes Personal and Financial Information",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzVUlqSXpxYlo4b09uX0h0dm1yckN4WktEUUh4dWFUTnlxZ25rclNiWjBTbVFUMVhpT3JFRFBNRS1iMVhQQ3VZRjVFcHJTWnZZX09UV0ZSUkNoWFBIVVppdHd3aEVISm9aT19Dejk2Sm45dw?oc=5",
+      "title": "Fenway Health Data Breach: Social Security Numbers Exposed",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11V3dUc2M5UEFINWVyRG5zTzNmQ3NvOUtNa2VXaW5WeGM1OWVJYjZITlRzcjRDX21QNzBFLXVMVUgxcnBiUDFrLUwzZnFQRlR0NzZDT084VGlfYjBRWlA0R1RqQlVVdlcyb1RKYQ?oc=5",
       "source": "Claim Depot",
-      "publishedAt": "2026-12-01T17:43:21.000Z",
-      "latestAt": "2026-12-01T17:43:21.000Z",
-      "firstSeenAt": "2026-12-01T17:46:23.896Z",
+      "publishedAt": "2026-12-01T18:11:46.000Z",
+      "latestAt": "2026-12-01T18:11:46.000Z",
+      "firstSeenAt": "2026-12-01T18:16:29.398Z",
       "outlets": 1,
       "outletNames": [
         "Claim Depot"
@@ -1570,51 +1567,53 @@
       "score": 1
     },
     {
-      "id": "a03517901c84",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA Boss Gives First Full Breakdown of ‘Bad Installation’ Behind Ground Stop",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVTdBX2tNLVFhVHIxbkdvVVduMGRIY2xtUFo5cFd6eVVkc3RxRGRoQzRYaExpODdzQkpSN1lpb1VTclZydm5tcVBQQ0VIWjdOdUxSOXpVR0hzZ3h5SURTS0MzanBpZzBKVUtoSmVRdHZaT1VnOVlDY2tpUERkOGxodkFtejN5ekFIeUxSaThGQldTaDJGNUpnR0ktVUZPbUJMYnU3cnc3TFFUY3o1VFlFemo5MEw1MU5SZDJ3S3dYZzlmU3R1NFE?oc=5",
-      "source": "NOTUS",
-      "publishedAt": "2026-12-01T17:38:15.000Z",
-      "latestAt": "2026-12-01T17:38:15.000Z",
-      "firstSeenAt": "2026-12-01T17:46:23.896Z",
-      "outlets": 1,
-      "outletNames": [
-        "NOTUS"
-      ],
-      "score": 1
-    },
-    {
-      "id": "313779b0461e",
+      "id": "3c9899badff2",
       "cat": "hacks",
       "kind": "news",
-      "title": "Hackers stole over 50,000 credentials in AI-assisted campaign, CloudSEK says",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRl9sR1J1VEM3MGwtcGFtdVZKc011S2xDX2E1cjdWbGV3b1ZlclA1UmJzQlNMUWI0RFJkZktlMnhVR1ViR1dTajlWalFlWVB3XzVzdkNMSWh6WW9PSU5lSXdSYVZqcEp0U09VcGJBOXJNUWxGWWY3TzVtbEdPMVlQemc0ejlqZWE1UTVqcFdMYW83U3E1eWxnM296c1h3ZnFFQlJGcndocVk0MmVUVmc?oc=5",
-      "source": "Superpower Daily",
-      "publishedAt": "2026-12-01T17:34:25.000Z",
-      "latestAt": "2026-12-01T17:34:25.000Z",
-      "firstSeenAt": "2026-12-01T17:46:23.896Z",
+      "title": "Hackers stole at least 125,000 files from sensitive government military export system",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ2VKb3hPdDh4X0xtbG4wRWtCVlUwSU44Q3JQYy10THpZd0ZKUGtKcmxXYkVpa2F0TXNBNmUweUNiemFaUVg3R1JlUHhRQ2xJOHRnZXpoSXB0TmlNU3JncXFaWk9HdnRENWZFZ2EwcG1tcUhrMXlLaHlpYXY1SWZPaldQWGdaU1U3cTlzSnBuS2JHTTI5MnVUREZWUzlxM0ZfOXItRl9wVTFUeVByQUtHUUt1cm5XVGg3ZE5JWlMzeFZMbUJGWVcxRjdhVVcydw?oc=5",
+      "source": "National Post",
+      "publishedAt": "2026-12-01T18:11:02.000Z",
+      "latestAt": "2026-12-01T18:11:02.000Z",
+      "firstSeenAt": "2026-12-01T18:16:29.398Z",
       "outlets": 1,
       "outletNames": [
-        "Superpower Daily"
+        "National Post"
       ],
       "score": 1
     },
     {
-      "id": "49d817ec9c34",
-      "cat": "germs",
+      "id": "392bbea3eb3c",
+      "cat": "grid",
       "kind": "news",
-      "title": "Cal-Maine Confirms Bird Flu at Florida Facility",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWm9jSGthNEt6YXFjS0FQTWtkM2EyOEFIZXBpMVE4bGxIczY1cjBXMzdJSGQ1aXk5TFZwZVpwWnE3ZXh4dUl1THZ4Mk4xdWtoY09OeWZKOFpQMk1haVFfaDdCVl9yRThvMHJvWDlfTDJ2cFFlRTNsenFpelppRTdrZWNRNG9ERkUwVThlSEVJZGlLMVFm?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "2026-12-01T05:19:40.000Z",
-      "latestAt": "2026-12-01T05:19:40.000Z",
-      "firstSeenAt": "2026-12-01T05:29:06.904Z",
+      "title": "Power outage affects nearly 2,000 customers in Henderson",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUUMzWGVjVkozYjdKVEVLdDM0UGJiT0FwVDlMMFhEdmxEa1lWVU00ZlZKVGVVU0hLOFZvbko5RnJDWXMxaHJ2dGF5QkNfSlBlUjcxQjRKTWlGWERSd1I2N3BPRlRBOXd1eVRaODY4U3JuTUhidG5lVzZQZ0Y4Wm9BXzV2VHhIdURBeVFiVm5CTnRJb3dB0gGoAUFVX3lxTE9PcldsNjdvaGZMaFI3Um40aDM2eWNZclhVYmpycy1YQkk3M21LY2FSX0h6cU1QWk9sQkZXYm5EZmlGM3pmaVNYR0hweUtCT09aZ3BRZl9JSzJGcEt4a0dNd2RnaS1lNjlhc2huZUtzN3Z4SWYyNGNvQWJvOEJhamVFV19pV1BlTkNYZ3NZT0FqSjNZVEp6azhKRjJqVkNnWUxnNnYtY0VZSw?oc=5",
+      "source": "FOX5 Vegas",
+      "publishedAt": "2026-12-01T18:06:00.000Z",
+      "latestAt": "2026-12-01T18:06:00.000Z",
+      "firstSeenAt": "2026-12-01T18:16:29.398Z",
       "outlets": 1,
       "outletNames": [
-        "Wisevoter"
+        "FOX5 Vegas"
       ],
+      "score": 1
+    },
+    {
+      "id": "71538f9f2393",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Apple Reports Apple Cash Issue",
+      "url": "https://www.technobezz.com/news/apple-service-incident-37e0dd04",
+      "source": "Technobezz",
+      "publishedAt": "2026-12-01T02:30:00.000Z",
+      "latestAt": "2026-12-01T02:30:00.000Z",
+      "firstSeenAt": "2026-12-01T02:43:38.043Z",
+      "outlets": 1,
+      "outletNames": [
+        "Technobezz"
+      ],
+      "trending": 2000,
+      "trendTerm": "apple pay down",
       "score": 1
     },
     {
@@ -1798,5 +1797,5 @@
       "score": 0.82
     }
   ],
-  "updatedAt": "2026-12-01T18:01:25.183Z"
+  "updatedAt": "2026-12-01T18:16:29.398Z"
 }
