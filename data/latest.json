@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-01T10:00:03.569Z",
+  "buildTime": "2026-12-01T10:15:03.429Z",
   "etDate": "2026-12-01",
-  "etStamp": "2026-12-01 05:00 ET",
-  "score": 73,
+  "etStamp": "2026-12-01 05:15 ET",
+  "score": 79,
   "fired": [
     "flights",
     "hacks",
     "internet",
+    "sun",
     "earth",
     "markets",
     "ai",
@@ -32,7 +33,7 @@
       "points": 8
     }
   ],
-  "change": 0,
+  "change": 6,
   "yesterday": {
     "date": "2026-11-30",
     "score": 73,
@@ -52,19 +53,19 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1188,
-  "lastSuccessAt": "2026-12-01T10:00:03.569Z",
+  "headlinesRead": 575,
+  "lastSuccessAt": "2026-12-01T10:15:03.429Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 39,
     "flights": 17,
     "earth": 5,
     "internet": 4,
-    "grid": 17,
+    "grid": 16,
     "germs": 4,
     "weather": 4,
     "markets": 4,
-    "sun": 2,
+    "sun": 3,
     "space": 1,
     "ai": 3
   },
@@ -183,20 +184,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 904,
-      "error": null,
-      "lastOkAt": "2026-12-01T10:00:03.569Z"
+      "count": 292,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 9 of 26 queries)",
+      "lastOkAt": "2026-12-01T10:15:03.429Z"
     },
     "bing": {
       "ok": true,
-      "count": 252,
+      "count": 251,
       "error": null,
-      "lastOkAt": "2026-12-01T10:00:03.569Z"
+      "lastOkAt": "2026-12-01T10:15:03.429Z"
     },
     "gdelt": {
       "ok": false,
@@ -208,55 +209,56 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-01T10:00:03.569Z"
+      "lastOkAt": "2026-12-01T10:15:03.429Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-01T10:00:03.569Z"
+      "lastOkAt": "2026-12-01T10:15:03.429Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T10:00:03.569Z"
+      "lastOkAt": "2026-12-01T10:15:03.429Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T10:00:03.569Z"
+      "lastOkAt": "2026-12-01T10:15:03.429Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T10:00:03.569Z"
+      "lastOkAt": "2026-12-01T10:15:03.429Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T10:00:03.569Z"
+      "lastOkAt": "2026-12-01T10:15:03.429Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T10:00:03.569Z"
+      "lastOkAt": "2026-12-01T10:00:03.569Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T10:00:03.569Z"
+      "lastOkAt": "2026-12-01T10:15:03.429Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T10:00:03.569Z"
+      "lastOkAt": "2026-12-01T10:15:03.429Z"
     }
   },
   "stories": [
@@ -447,7 +449,7 @@
       "title": "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline",
       "url": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37",
       "source": "Associated Press News",
-      "publishedAt": "2026-11-30T10:25:00.000Z",
+      "publishedAt": "2026-11-30T10:19:00.000Z",
       "latestAt": "2026-12-01T07:41:30.000Z",
       "firstSeenAt": "2026-12-01T02:28:39.905Z",
       "outlets": 32,
@@ -488,7 +490,7 @@
       "xUrl": "https://x.com/AP/status/2127590324671308101",
       "trending": 200,
       "trendTerm": "cyber attack canada",
-      "score": 4.39
+      "score": 4.38
     },
     {
       "id": "sig:status:openai:2026-11-30",
@@ -569,22 +571,24 @@
       "score": 2.31
     },
     {
-      "id": "a01ecd66905f",
-      "cat": "grid",
+      "id": "0569825af8bd",
+      "cat": "earth",
       "kind": "news",
-      "title": "Businesses forced to shut after city-wide power cut",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg271dzrnqo",
-      "source": "BBC",
-      "publishedAt": "2026-11-30T10:04:00.000Z",
-      "latestAt": "2026-11-30T18:14:29.000Z",
-      "firstSeenAt": "2026-11-30T18:42:24.258Z",
+      "title": "6.8 magnitude earthquake rocks Mexico following tremors and aftershocks in Los Angeles, Alaska",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRmw4RTN6SUJjQjVjcm9ab0FjdmpsSk1ZVWRzb1hDTHBtXzJQZC14TS0yUS1HUGNMU0tUWi1OTE9GT0c3TG5lNE1JX0otZ21qdndMWnRaelZkSVhMWFRZazE2UlJQcmZUcUNjd1FSSjZ3bUtqWXZ5a1VVMC1zb2d3U0F2Ync5b0pHVUUwc0FmX1NlVVNGUGhyaUd6dElxbHFtZDBQZWw3Si1VNExMMkU1MEtqaHlDaUh2cW9CVUNKMlFfWFd1VmhZbXkya1kxTVpBZW5CQzRTem9UYnN1bU15X0Fn?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-11-30T19:47:57.000Z",
+      "latestAt": "2026-11-30T22:01:31.000Z",
+      "firstSeenAt": "2026-12-01T10:15:03.429Z",
       "outlets": 3,
       "outletNames": [
-        "BBC",
-        "Yahoo News New Zealand",
-        "Yahoo News Singapore"
+        "Yahoo",
+        "KCTV",
+        "AccuWeather"
       ],
-      "score": 2.21
+      "score": 1.96,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "9af25fe572fa",
@@ -709,6 +713,25 @@
       }
     },
     {
+      "id": "44806d4a3e4a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "HSBC down: Banking app not working on payday",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYWkhUaE5kX0YtQzdnaEJMN2JNdU5sSU94Wkp0aTZod0daZGkyTnVqdTFLVkttU3hpempHV19vcmhJSUktYWRzTFg1X2NlNDByTnBSdDRtZGZ6STRTR3hUSm1aVnhIMHA5RlhaVFJKdjNSQ1JmZmE0dzlPVQ?oc=5",
+      "source": "AOL.co.uk",
+      "publishedAt": "2026-11-30T10:45:42.000Z",
+      "latestAt": "2026-11-30T10:45:42.000Z",
+      "firstSeenAt": "2026-11-30T12:41:18.911Z",
+      "outlets": 4,
+      "outletNames": [
+        "AOL.co.uk",
+        "Newswav",
+        "Yahoo Finance UK",
+        "Yahoo Finance Singapore"
+      ],
+      "score": 2.9
+    },
+    {
       "id": "2755d0ef8c09",
       "cat": "hacks",
       "kind": "news",
@@ -727,50 +750,6 @@
         "The Economic Times"
       ],
       "score": 2.87
-    },
-    {
-      "id": "db16d7117731",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Breached the US Air Force’s Cloud One Platform, Sources Say",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdko4ZXBoajhuQ3lfNUpUbllwTGJuN29KbU82SndOcHZPMmtPT2lJTTNqQ2s3c0o2YjF0dVQyTmxiQlhZT3dYNWdjaUtreTlwT3laQTFrclAwN183b0Zpa1RnVEp3c3dzLTNxWGVoVUV4TDNxcDdjUmVGelo1SlR2Nm5sTHJIVXZyZnBuMEVBSjB5bDBC?oc=5",
-      "source": "Technology Org",
-      "publishedAt": "2026-11-30T10:04:00.000Z",
-      "latestAt": "2026-11-30T23:50:00.000Z",
-      "firstSeenAt": "2026-12-01T10:00:03.569Z",
-      "outlets": 10,
-      "outletNames": [
-        "Technology Org",
-        "SC Media",
-        "Yahoo",
-        "Envanter Medya",
-        "International Business Times",
-        "The Business Standard",
-        "CDO Magazine",
-        "ABC News - Breaking News, Latest News and Videos",
-        "CBS News",
-        "Modern Ghana"
-      ],
-      "score": 2.6
-    },
-    {
-      "id": "6d0c142c1c4a",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Major magnitude 7.4 earthquake shakes southwestern Alaska, triggering brief Tsunami Warning",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb0p6cjJKcV90Y0d6NkNQWHAzSlVRZEtwUUZFQk91T1U3bDJja3pHYjdUeFlIV2l6djNTUHgyN3NnWXM3SWdONzRxWV9oSlJ6b29YNndxeDZWWTN4OGVqcHpiNkdLdXZCYU1fZVdjd3hOTDdfd2tHbVlxd2FuaHo4ZFdDOWVSTVc2Vk4xaExBNVkxcHc1dkJNUEdEMUNPYmxWQkpGZ25jLVo0UHBmNHlZaGRJMzZJU29GN1N2bUxJalJwNUxITTZUaERlTQ?oc=5",
-      "source": "FOX Weather",
-      "publishedAt": "2026-11-30T11:55:52.000Z",
-      "latestAt": "2026-11-30T13:35:30.000Z",
-      "firstSeenAt": "2026-12-01T09:44:49.187Z",
-      "outlets": 2,
-      "outletNames": [
-        "FOX Weather",
-        "Yahoo"
-      ],
-      "score": 1.78,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "9c4724c3b75f",
@@ -820,6 +799,23 @@
       "outletNames": [
         "The Baltimore Sun",
         "Capital Gazette"
+      ],
+      "score": 1.72
+    },
+    {
+      "id": "cb344ff4ad35",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Ameren pledges better outage updates after Thanksgiving storm leaves thousands in the dark",
+      "url": "https://www.stltoday.com/news/local/business/article_b591e925-b9fb-4f67-9faa-413efea26ea7.html",
+      "source": "St. Louis Post-Dispatch",
+      "publishedAt": "2026-11-30T14:00:00.000Z",
+      "latestAt": "2026-11-30T22:00:00.000Z",
+      "firstSeenAt": "2026-11-30T22:27:54.649Z",
+      "outlets": 2,
+      "outletNames": [
+        "St. Louis Post-Dispatch",
+        "STLtoday.com"
       ],
       "score": 1.72
     },
@@ -1244,23 +1240,6 @@
       "outletNames": [
         "Newsweek",
         "AOL.com"
-      ],
-      "score": 1.72
-    },
-    {
-      "id": "cb344ff4ad35",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Ameren pledges better outage updates after Thanksgiving storm leaves thousands in the dark",
-      "url": "https://www.stltoday.com/news/local/business/article_b591e925-b9fb-4f67-9faa-413efea26ea7.html",
-      "source": "St. Louis Post-Dispatch",
-      "publishedAt": "2026-11-30T14:00:00.000Z",
-      "latestAt": "2026-11-30T22:00:00.000Z",
-      "firstSeenAt": "2026-11-30T22:27:54.649Z",
-      "outlets": 2,
-      "outletNames": [
-        "St. Louis Post-Dispatch",
-        "STLtoday.com"
       ],
       "score": 1.72
     },
@@ -2072,6 +2051,22 @@
         "LADbible on MSN"
       ],
       "score": 0.86
+    },
+    {
+      "id": "7f979a8e37f1",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Magnetic Storms in December 2026: Dates to Watch Out For",
+      "url": "https://ua.news/en/ukraine/magnitni-buri-u-grudni-2026-dati-koli-varto-buti-oberezhnimi",
+      "source": "UA.NEWS",
+      "publishedAt": "2026-11-30T23:45:00.000Z",
+      "latestAt": "2026-12-01T06:02:11.000Z",
+      "firstSeenAt": "2026-12-01T10:15:03.429Z",
+      "outlets": 1,
+      "outletNames": [
+        "UA.NEWS"
+      ],
+      "score": 0.82
     },
     {
       "id": "01b459af0ace",
