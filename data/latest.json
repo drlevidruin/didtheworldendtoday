@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-01T17:01:35.507Z",
+  "buildTime": "2026-12-01T17:16:21.372Z",
   "etDate": "2026-12-01",
-  "etStamp": "2026-12-01 12:01 ET",
+  "etStamp": "2026-12-01 12:16 ET",
   "score": 68,
   "fired": [
     "flights",
@@ -47,13 +47,13 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 540,
-  "lastSuccessAt": "2026-12-01T17:01:35.507Z",
+  "headlinesRead": 1266,
+  "lastSuccessAt": "2026-12-01T17:16:21.372Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 24,
-    "hacks": 43,
-    "internet": 6,
+    "flights": 25,
+    "hacks": 41,
+    "internet": 7,
     "earth": 4,
     "grid": 7,
     "ai": 3,
@@ -163,9 +163,9 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
-      "headlines": 30,
+      "headlines": 29,
       "matched": 0,
       "tripAt": 3,
       "tripped": false,
@@ -177,111 +177,83 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 250,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 4 of 26 queries)",
-      "lastOkAt": "2026-12-01T17:01:35.507Z"
+      "count": 967,
+      "error": null,
+      "lastOkAt": "2026-12-01T17:16:21.372Z"
     },
     "bing": {
       "ok": true,
-      "count": 258,
+      "count": 265,
       "error": null,
-      "lastOkAt": "2026-12-01T17:01:35.507Z"
+      "lastOkAt": "2026-12-01T17:16:21.372Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-01T03:28:58.272Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-01T17:01:35.507Z"
+      "lastOkAt": "2026-12-01T17:16:21.372Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T17:01:35.507Z"
+      "lastOkAt": "2026-12-01T17:16:21.372Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T17:01:35.507Z"
+      "lastOkAt": "2026-12-01T17:16:21.372Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T17:01:35.507Z"
+      "lastOkAt": "2026-12-01T17:16:21.372Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T17:01:35.507Z"
+      "lastOkAt": "2026-12-01T17:16:21.372Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T17:01:35.507Z"
+      "lastOkAt": "2026-12-01T17:16:21.372Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-01T16:16:07.936Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-01T17:16:21.372Z"
     },
     "trends": {
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-01T17:01:35.507Z"
+      "lastOkAt": "2026-12-01T17:16:21.372Z"
     },
     "topstories": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-01T17:01:35.507Z"
+      "lastOkAt": "2026-12-01T17:16:21.372Z"
     }
   },
   "stories": [
-    {
-      "id": "dabee4db415a",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Root cause of hourslong nationwide ground stop in November revealed",
-      "url": "https://www.kgw.com/article/news/nation-world/root-cause-nationwide-ground-stop-november-revealed/507-64b555bb-a730-40bc-968e-a70311c6fb33",
-      "source": "KGW",
-      "publishedAt": "2026-11-30T18:47:00.000Z",
-      "latestAt": "2026-12-01T13:25:00.000Z",
-      "firstSeenAt": "2026-12-01T02:58:45.406Z",
-      "outlets": 12,
-      "outletNames": [
-        "KGW",
-        "cbs8.com",
-        "kare11.com",
-        "WFAA",
-        "WKYC",
-        "WCNC",
-        "KSDK",
-        "WTHR",
-        "WUSA9",
-        "WBIR",
-        "9News",
-        "WKBN.com"
-      ],
-      "score": 5.54
-    },
     {
       "id": "sig:faa-stop:SAN:2026-11-30",
       "cat": "flights",
@@ -375,6 +347,33 @@
       "score": 3.6
     },
     {
+      "id": "30e8e3aaf918",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Carney says data compromised in Canadian cyberattack, warns of growing AI national security threat",
+      "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c",
+      "source": "Associated Press News",
+      "publishedAt": "2026-12-01T02:39:00.000Z",
+      "latestAt": "2026-12-01T16:01:08.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
+      "outlets": 12,
+      "outletNames": [
+        "Associated Press News",
+        "WTOP News",
+        "U.S. News & World Report",
+        "Eagle-Tribune",
+        "The Batesville Daily Guard",
+        "Oskaloosa Herald",
+        "Ottumwa Courier",
+        "ABC News - Breaking News, Latest News and Videos",
+        "Goshen News",
+        "Longmont Times-Call",
+        "Capital Gazette",
+        "Greeley Tribune"
+      ],
+      "score": 3.58
+    },
+    {
       "id": "sig:status:openai:2026-11-30",
       "cat": "internet",
       "kind": "signal",
@@ -397,28 +396,27 @@
       }
     },
     {
-      "id": "30e8e3aaf918",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Carney says data compromised in Canadian cyberattack, warns of growing AI national security threat",
-      "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c",
-      "source": "Associated Press News",
-      "publishedAt": "2026-12-01T02:39:00.000Z",
-      "latestAt": "2026-12-01T16:01:08.000Z",
-      "firstSeenAt": "2026-12-01T15:46:03.278Z",
-      "outlets": 9,
+      "id": "sig:faa-stop:TEB:2026-11-30",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TEB (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-30T19:12:29.643Z",
+      "latestAt": "2026-11-30T19:12:29.643Z",
+      "firstSeenAt": "2026-11-30T19:12:29.643Z",
+      "outlets": 1,
       "outletNames": [
-        "Associated Press News",
-        "WTOP News",
-        "U.S. News & World Report",
-        "Eagle-Tribune",
-        "The Batesville Daily Guard",
-        "Oskaloosa Herald",
-        "Ottumwa Courier",
-        "ABC News - Breaking News, Latest News and Videos",
-        "Goshen News"
+        "FAA"
       ],
-      "score": 3.26
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TEB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "wind"
+      }
     },
     {
       "id": "41aca44bd4f8",
@@ -465,7 +463,7 @@
       "url": "https://www.yahoo.com/news/us/articles/delta-experiences-power-outage-msp-133817375.html",
       "source": "Yahoo",
       "publishedAt": "2026-12-01T05:37:00.000Z",
-      "latestAt": "2026-12-01T14:31:06.000Z",
+      "latestAt": "2026-12-01T16:33:00.000Z",
       "firstSeenAt": "2026-12-01T16:31:13.144Z",
       "outlets": 3,
       "outletNames": [
@@ -525,29 +523,6 @@
         "qwer.ro"
       ],
       "score": 1.8
-    },
-    {
-      "id": "sig:faa-stop:TEB:2026-11-30",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TEB (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-11-30T19:12:29.643Z",
-      "latestAt": "2026-11-30T19:12:29.643Z",
-      "firstSeenAt": "2026-11-30T19:12:29.643Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TEB",
-        "hub": false,
-        "nationwide": false,
-        "reason": "wind"
-      }
     },
     {
       "id": "717daf8602fc",
@@ -627,21 +602,40 @@
       "score": 2.74
     },
     {
-      "id": "e8f47dd69fef",
+      "id": "4dffbee2af17",
       "cat": "flights",
       "kind": "news",
-      "title": "Officials Reveal What Caused the Nationwide Ground Stop That Halted All Flights Across the U.S.",
-      "url": "https://www.yahoo.com/news/us/articles/officials-reveal-caused-nationwide-ground-161654421.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-01T08:16:00.000Z",
-      "latestAt": "2026-12-01T16:16:54.000Z",
-      "firstSeenAt": "2026-12-01T16:31:13.144Z",
-      "outlets": 2,
+      "title": "FAA warns of ‘failure’ without more money for air traffic revamp",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfS0sxVkl1SVMzZGtyTmM4U3dYVWJ5VXplYV9ZRnZrNUNvR3prcHNTb2s4dndxSFBrMnYxZnFXQTFjYVh3MUY2RnBFSDdXMF9paWZCY1FYOGtLbGwwajE2UkFUM2Rhb1hUVjhvTFlzLUktMnJsRVh6Qi05WmY?oc=5",
+      "source": "Crain's Cleveland",
+      "publishedAt": "2026-12-01T14:50:00.000Z",
+      "latestAt": "2026-12-01T16:53:13.000Z",
+      "firstSeenAt": "2026-12-01T17:16:21.372Z",
+      "outlets": 3,
       "outletNames": [
-        "People.com",
-        "Yahoo"
+        "Crain's Cleveland",
+        "Claims Journal",
+        "Bloomberg.com"
       ],
-      "score": 2.41
+      "score": 2.48
+    },
+    {
+      "id": "5ed3226ea4ce",
+      "cat": "flights",
+      "kind": "news",
+      "title": "WATCH LIVE: FAA administrator testifies on national ground stop, new air traffic control system",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzFMSkdoRlhMVndXSFBtMlM0RDFmV0ZMRzBjN2JHM0RzVEUxS1p6TTBxUFh6NDNjRHpNVWZxbEJpdXVDdXdXQ2ZRN3E1ZWVOcDlmanhfVEtRNWNkR0V1cm1aSHVyUlJ2b3ljSEtLVFJqNnAzSlJNVDlUT1NlSWdXQzRQb3B3Ynh1RXFubHhZSzJ4NUVMUnJsQjRvRXZTSGtfSTMwc1lhMUpnV0RtYXhDRzZRR3hkWWt4NDVKNThvYmsxa25pZjAySjdjcw?oc=5",
+      "source": "PBS",
+      "publishedAt": "2026-12-01T14:39:25.000Z",
+      "latestAt": "2026-12-01T16:13:45.000Z",
+      "firstSeenAt": "2026-12-01T17:16:21.372Z",
+      "outlets": 3,
+      "outletNames": [
+        "PBS",
+        "Modern Ghana",
+        "WKNO FM"
+      ],
+      "score": 2.47
     },
     {
       "id": "f8e1a8141321",
@@ -745,6 +739,25 @@
       "score": 1.39
     },
     {
+      "id": "fa4a358a2352",
+      "cat": "earth",
+      "kind": "news",
+      "title": "7.4 magnitude earthquake hits near Alaska, triggers tsunami warning",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWW5sNlM1MXBNSEoyVEdwVkF6WXA3bEVvNlFuYmpIby1xa0JPTlpjc2w3TXVnY2FYUUZ6QllyTEVVNVlNN1dEcl9fbFd1eERQQlMzaW9wUy1XMTJMd09NTm9BYkZQT2VhVUlBQVc2VXNLbU9jMnVKc2xwUzUzSWpLR2x4VnN6bWhnQ2wydzU0NlZseWdHY2V4TXdqTXpQamVUb3RhLTc1ZU55V1NSN0hDVw?oc=5",
+      "source": "Syracuse.com",
+      "publishedAt": "2026-11-30T20:54:00.000Z",
+      "latestAt": "2026-11-30T21:50:00.000Z",
+      "firstSeenAt": "2026-12-01T17:16:21.372Z",
+      "outlets": 2,
+      "outletNames": [
+        "Syracuse.com",
+        "USA Today"
+      ],
+      "score": 1.32,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "6d6ca37d3eea",
       "cat": "earth",
       "kind": "news",
@@ -828,20 +841,45 @@
       "score": 1.1
     },
     {
-      "id": "7f3293bd198b",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with World of Warcraft since 10:38 AM EST.",
-      "url": "https://x.com/downdetector/status/2127796207816765670",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-12-01T16:05:23.000Z",
-      "latestAt": "2026-12-01T16:05:23.000Z",
-      "firstSeenAt": "2026-12-01T16:16:07.936Z",
-      "outlets": 1,
+      "id": "4e622b0fd75a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Greek Agency Says Chinese Group May Be Behind Cyberattack on Government Ministries",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-01/greek-agency-says-chinese-group-may-be-behind-cyberattack-on-government-ministries",
+      "source": "U.S. News & World Report",
+      "publishedAt": "2026-11-30T21:30:00.000Z",
+      "latestAt": "2026-12-01T10:46:32.000Z",
+      "firstSeenAt": "2026-12-01T11:15:05.503Z",
+      "outlets": 6,
       "outletNames": [
-        "@downdetector on X"
+        "U.S. News & World Report",
+        "Internazionale",
+        "The Straits Times",
+        "Kansas City Star",
+        "Reuters",
+        "Idaho Statesman"
       ],
-      "score": 1
+      "score": 2.76
+    },
+    {
+      "id": "3d79f3901ef5",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada's government hacked in suspected AI cyberattack, Carney confirms data compromised",
+      "url": "https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx",
+      "source": "Insurance Business America",
+      "publishedAt": "2026-12-01T03:32:00.000Z",
+      "latestAt": "2026-12-01T16:33:24.000Z",
+      "firstSeenAt": "2026-12-01T15:00:56.728Z",
+      "outlets": 5,
+      "outletNames": [
+        "Anadolu Ajansı",
+        "The Globe and Mail",
+        "Global News",
+        "Insurance Business America",
+        "Insurance Business"
+      ],
+      "score": 2.69
     },
     {
       "id": "b77594454272",
@@ -900,26 +938,6 @@
       "score": 2.58
     },
     {
-      "id": "4e622b0fd75a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Greek Agency Says Chinese Group May Be Behind Cyberattack on Government Ministries",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-01/greek-agency-says-chinese-group-may-be-behind-cyberattack-on-government-ministries",
-      "source": "U.S. News & World Report",
-      "publishedAt": "2026-11-30T21:30:00.000Z",
-      "latestAt": "2026-12-01T10:46:32.000Z",
-      "firstSeenAt": "2026-12-01T11:15:05.503Z",
-      "outlets": 5,
-      "outletNames": [
-        "U.S. News & World Report",
-        "Internazionale",
-        "The Straits Times",
-        "Kansas City Star",
-        "Reuters"
-      ],
-      "score": 2.56
-    },
-    {
       "id": "87037c3b15b6",
       "cat": "hacks",
       "kind": "news",
@@ -938,23 +956,21 @@
       "score": 2.51
     },
     {
-      "id": "3d79f3901ef5",
-      "cat": "hacks",
+      "id": "e8f47dd69fef",
+      "cat": "flights",
       "kind": "news",
-      "title": "Canada's government hacked in suspected AI cyberattack, Carney confirms data compromised",
-      "url": "https://www.insurancebusinessmag.com/ca/news/cyber/canadas-government-hacked-in-suspected-ai-cyberattack-carney-confirms-data-compromised-599471.aspx",
-      "source": "Insurance Business America",
-      "publishedAt": "2026-12-01T03:32:00.000Z",
-      "latestAt": "2026-12-01T15:51:04.000Z",
-      "firstSeenAt": "2026-12-01T15:00:56.728Z",
-      "outlets": 4,
+      "title": "Officials Reveal What Caused the Nationwide Ground Stop That Halted All Flights Across the U.S.",
+      "url": "https://www.yahoo.com/news/us/articles/officials-reveal-caused-nationwide-ground-161654421.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-01T08:16:00.000Z",
+      "latestAt": "2026-12-01T16:16:54.000Z",
+      "firstSeenAt": "2026-12-01T16:31:13.144Z",
+      "outlets": 2,
       "outletNames": [
-        "Anadolu Ajansı",
-        "The Globe and Mail",
-        "Global News",
-        "Insurance Business America"
+        "People.com",
+        "Yahoo"
       ],
-      "score": 2.43
+      "score": 2.41
     },
     {
       "id": "749ac7d0b6f4",
@@ -993,6 +1009,23 @@
         "Yahoo"
       ],
       "score": 2.19
+    },
+    {
+      "id": "73c0e3be58a3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeFQ2NGlCb0Y1OEZKeW1sLVBYSkV3NnNnMmF0VmFHejJFUnRmQnItN1ZCNURabjBXaU9wMWxBVkFqYWZqOFd2ZXRwQjEyTERzTmpCeWxodjMzX1lUNXE2SWVmeE40ZVRQU0V6LWNydmNHYnotUnhLbFM5b2VPMUhoSFFoQ2t3d2s0ajFQZUwwQUpRYU5jTEdPbkJiUENhZjQ0VDBveFY3clIzQ3Y4YzlZN3RsWFFpelJSMlVfVVV0SUhGRHJuYkRHWGFoU0o1VFc4bHdvMXhONXdtNzRyLXF1S1p3UmFIeVZBT0dNRldDSWU0OXhBMHR1S2s0UnU1QzIwS0E?oc=5",
+      "source": "The Killeen Daily Herald",
+      "publishedAt": "2026-12-01T16:59:04.000Z",
+      "latestAt": "2026-12-01T16:59:04.000Z",
+      "firstSeenAt": "2026-12-01T17:16:21.372Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Killeen Daily Herald",
+        "dailyrecordnews.com"
+      ],
+      "score": 1.99
     },
     {
       "id": "ba4581546190",
@@ -1150,23 +1183,6 @@
       "score": 1.71
     },
     {
-      "id": "067ece1e4a60",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "College Board says cyberattack hit financial aid application system",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMGxsa1FwTi1TNUJmS0hTRzZrQmFSOEUtbVNkZVh3WkhXMlctY3RzN0Y3ZjV0ZzJHdlJjWkJNZktLSTZxdjgyczhvd0ttZHctX3NZRUZLTkpCeHRQaUZFdHBXai1XVWxOalZLeHNtaGdfVDFzSjV3cFVOWVotZ3c1aGRMVW1FeW0ybThKcDNHWll5dzk4Sm1TVFViZnFVQUZSSk01a2xQaTBDZGk1bTVOZzZkM2I2QWN3dEpxSHhucEdjdVdZSVViSDZHcDdBc3B0TE1aUkx0M1JnRXRIbXAweENPYm1lMVpD?oc=5",
-      "source": "NonStop Local KHQ",
-      "publishedAt": "2026-11-30T18:25:46.000Z",
-      "latestAt": "2026-11-30T22:26:01.000Z",
-      "firstSeenAt": "2026-12-01T03:58:51.553Z",
-      "outlets": 2,
-      "outletNames": [
-        "NonStop Local KHQ",
-        "KHOU"
-      ],
-      "score": 1.68
-    },
-    {
       "id": "b40ddd115ac4",
       "cat": "flights",
       "kind": "news",
@@ -1197,24 +1213,6 @@
       "outletNames": [
         "YAHOO!",
         "Popular Mechanics"
-      ],
-      "score": 1.64
-    },
-    {
-      "id": "2be0ab2e3da1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Breached US Air Force Cloud One Platform Hosting Air Defence Radar Data, Reuters Reports",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNek01aUNTSHAwQndkUUI1MzdjY3Jtb0R5ZktJSmpOMGdHaVBhUEwzYlh6NUlGQWJGMUEzWTB1T3NBbERjaWJxUlFoV2ZYODN1VWpqVGFIZEI0OS10cHpjNFp0VUl2ZTVOaWhGaU9MUkdXVThUbW8xZnFEdlVyeWlzMXkwMWZXQVRkZnN6ZEhBNUc?oc=5",
-      "source": "Envanter Medya",
-      "publishedAt": "2026-11-30T17:07:32.000Z",
-      "latestAt": "2026-11-30T23:50:00.000Z",
-      "firstSeenAt": "2026-12-01T15:00:56.728Z",
-      "outlets": 3,
-      "outletNames": [
-        "Envanter Medya",
-        "CBS News",
-        "Modern Ghana"
       ],
       "score": 1.64
     },
@@ -1251,23 +1249,6 @@
         "Big News Network.com"
       ],
       "score": 1.59
-    },
-    {
-      "id": "7b609a0072a4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Rajya Sabha Secretariat rejects hacker group's data breach claims, says no intrusion found",
-      "url": "https://www.telegraphindia.com/india/rajya-sabha-secretariat-rejects-hacker-groups-data-breach-claims-says-no-intrusion-found/cid/2192168",
-      "source": "Telegraph India",
-      "publishedAt": "2026-11-30T17:12:00.000Z",
-      "latestAt": "2026-12-01T05:50:09.000Z",
-      "firstSeenAt": "2026-12-01T06:29:18.936Z",
-      "outlets": 2,
-      "outletNames": [
-        "Telegraph India",
-        "India Today"
-      ],
-      "score": 1.56
     },
     {
       "id": "41fa440b673a",
@@ -1318,6 +1299,22 @@
         "Cryptonews.net"
       ],
       "score": 1.4
+    },
+    {
+      "id": "92e455b3cbe8",
+      "cat": "flights",
+      "kind": "news",
+      "title": "'Immediate measures' taken to prevent another nationwide ground stop linked to Amarillo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNektCRWhIbHRnMk8xVEswNnQtNndtVUdSTVdEckJleEtwVFc2NTJ5UDhYLUNUVWEwV1l3U0Q1VklRSFcxdVRSMEQyMGNndFVEMlVuRUMtWjhXQlplUWFnckJ4bmwyQUNtZGpnM1I5UURGOWFTaXdJdVdpQmF0WGJjQW9TTkVCeHFsTU5Ob3dRdlIzN0ZPMHViamhjZHMtejhjUnRlOTNzdlhyZm4xdFJHeFJ3WGVXMFZYb2FGOVZLUFZWZ1lSSzFqTQ?oc=5",
+      "source": "KVII",
+      "publishedAt": "2026-12-01T16:47:31.000Z",
+      "latestAt": "2026-12-01T16:47:31.000Z",
+      "firstSeenAt": "2026-12-01T17:16:21.372Z",
+      "outlets": 1,
+      "outletNames": [
+        "KVII"
+      ],
+      "score": 1.39
     },
     {
       "id": "c3bc1b69847b",
@@ -1418,6 +1415,22 @@
         "Facebook"
       ],
       "score": 1.39
+    },
+    {
+      "id": "f9689b03cee7",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Contractor identifies cause of massive airline \"ground stop\"",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd21uVWlMNklsaWNRazJUNVYtZjBybG9QSDFTWDBpMWVTR19kaGJod090SFJ0d0dwdUp2RXBucTVyMnd1TmE1LTBydGU0RTdtMTRLYXF1am9XMHZnVGRSSkhwcXdyUHNJSlFuS3psdXZUdmdrY0dLMFJPNzhESGc2T3VPYThYTFR2MlgtRjRmQVE3MTYxRXVPbA?oc=5",
+      "source": "Oklahoma Energy Today",
+      "publishedAt": "2026-12-01T16:20:46.000Z",
+      "latestAt": "2026-12-01T16:20:46.000Z",
+      "firstSeenAt": "2026-12-01T17:16:21.372Z",
+      "outlets": 1,
+      "outletNames": [
+        "Oklahoma Energy Today"
+      ],
+      "score": 1.38
     },
     {
       "id": "2bbf17af6fea",
@@ -1564,6 +1577,22 @@
       "score": 1.3
     },
     {
+      "id": "0006faec0554",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Upgrade Called ‘Absolute Failure’ During Nationwide Ground Stop Hearing",
+      "url": "https://www.newsweek.com/faa-upgrade-called-absolute-failure-during-nationwide-ground-stop-hearing-12783286",
+      "source": "Newsweek",
+      "publishedAt": "2026-12-01T09:07:00.000Z",
+      "latestAt": "2026-12-01T09:07:00.000Z",
+      "firstSeenAt": "2026-12-01T17:16:21.372Z",
+      "outlets": 1,
+      "outletNames": [
+        "Newsweek"
+      ],
+      "score": 1.21
+    },
+    {
       "id": "6262ec2439dd",
       "cat": "flights",
       "kind": "news",
@@ -1596,20 +1625,36 @@
       "score": 1.2
     },
     {
-      "id": "0059dfe61d42",
-      "cat": "flights",
+      "id": "eacbd7827240",
+      "cat": "internet",
       "kind": "news",
-      "title": "FAA leader says nationwide ground stop was caused by bad installation of a new router with a flaw in a fiber optic line",
-      "url": "https://www.sun-sentinel.com/2026/12/01/faa-leader-says-nationwide-ground-stop-was-caused-by-bad-installation-of-a-new-router-with-a-flaw-in-a-fiber-optic-line/",
-      "source": "Sun Sentinel",
-      "publishedAt": "2026-12-01T08:06:00.000Z",
-      "latestAt": "2026-12-01T08:06:00.000Z",
-      "firstSeenAt": "2026-12-01T17:01:35.507Z",
+      "title": "Downdetector Flags World of Warcraft Connection Problems",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXT256MDJTYUhnYzdPa1BfRzh4eGFOaWFKYnBXdmdYSzVZNFpRMUJqZnlaSlFJVUdiMXdzWlRVQ3AyWWJkcXBHM242a2E2amZTOEF5NzVoRVQzQ1hIcVdwaVRyc3JmOHZZYzNTb1pxSU5mZw?oc=5",
+      "source": "Demokratis.co.id",
+      "publishedAt": "2026-12-01T17:00:00.000Z",
+      "latestAt": "2026-12-01T17:00:00.000Z",
+      "firstSeenAt": "2026-12-01T17:16:21.372Z",
       "outlets": 1,
       "outletNames": [
-        "Sun Sentinel"
+        "Demokratis.co.id"
       ],
-      "score": 1.19
+      "score": 1
+    },
+    {
+      "id": "17577f58d3b4",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Large power outage affecting Lauderdale County customers",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50bl9SM3Zwby1CMEsxX09oQ0xDRzlzdFdfemFzMHd2SWRmSVdEcjliR3FXWVUyTzg3TjdhSG5wQWVqN0g0TUZKTXdMcHZFczNjSWk2Rndtb1I1TUVwWkttZXBlWW5uc0EyNFVpWFFmbnh4enhhMXUyNXU1ONIBgAFBVV95cUxPbmhjRmJjUjN5cjc5X1VIcjJCbGxJX20yUTVfZmFLNlhlbjBxZ3dZQnZEWGQtcHdRay04eFJzZTk0Tzlnc1FBam1YZURzZk9OdEdiTE5Remp0aWNVTHBERFpJbGJCaHd6X0d5aGlKZ0xsU21rMEpYMjAxWm9GOUtncg?oc=5",
+      "source": "WHNT.com",
+      "publishedAt": "2026-12-01T16:59:32.000Z",
+      "latestAt": "2026-12-01T16:59:32.000Z",
+      "firstSeenAt": "2026-12-01T17:16:21.372Z",
+      "outlets": 1,
+      "outletNames": [
+        "WHNT.com"
+      ],
+      "score": 1
     },
     {
       "id": "303d8754d5ef",
@@ -1624,6 +1669,22 @@
       "outlets": 1,
       "outletNames": [
         "Howl.Link"
+      ],
+      "score": 1
+    },
+    {
+      "id": "7f3293bd198b",
+      "cat": "internet",
+      "kind": "x",
+      "title": "User reports indicate problems with World of Warcraft since 10:38 AM EST.",
+      "url": "https://x.com/downdetector/status/2127796207816765670",
+      "source": "@downdetector on X",
+      "publishedAt": "2026-12-01T16:05:23.000Z",
+      "latestAt": "2026-12-01T16:05:23.000Z",
+      "firstSeenAt": "2026-12-01T16:16:07.936Z",
+      "outlets": 1,
+      "outletNames": [
+        "@downdetector on X"
       ],
       "score": 1
     },
@@ -1756,54 +1817,6 @@
       "score": 1
     },
     {
-      "id": "15690df03931",
-      "cat": "flights",
-      "kind": "news",
-      "title": "L3Harris says mismatched routers caused the Nov. 13 FAA ground stop",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSEo2OW5ZM3F4b2g1azJoVU5ySjFhLTR3ZEliOTgwXzVVeDlpTHJSRnpTdkdTNzFtaUxVOGR6RE5fV05BbTQtWkdaZzlrdHE4Um9EVjNySW90TkxwSU5tcnJwNmV4YVBXMzl0eFp6dWlyUFVzazdlVnBCLWJtVlU4MEtwM1FibjR5U0FuZFhpU0I?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-01T04:41:27.000Z",
-      "latestAt": "2026-12-01T04:41:27.000Z",
-      "firstSeenAt": "2026-12-01T04:44:00.001Z",
-      "outlets": 1,
-      "outletNames": [
-        "MLQ.ai"
-      ],
-      "score": 1
-    },
-    {
-      "id": "c12d0384566a",
-      "cat": "grid",
-      "kind": "news",
-      "title": "High winds leave more than 10,000 without power in Puget Sound",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMTFmS002QnRrQ0xTOGU4YzBETzBQQkxibFRjUjlvREhVUW5sVHVDMWRfRzdCR2FJb01IU1BhZ3dwTGd2eWNINTVkUzd2T3l4czdjdUVLZk5FN0w1ZzVSQ083UGRyQVF0RXdZMC16cm9yY0I0anZQU0lrdm5lYjJ3cVp2dnVfRFRzQ3pHVklPQVF3SDBiRjJsQlRvQVk?oc=5",
-      "source": "KOMO",
-      "publishedAt": "2026-12-01T04:41:15.000Z",
-      "latestAt": "2026-12-01T04:41:15.000Z",
-      "firstSeenAt": "2026-12-01T04:59:06.205Z",
-      "outlets": 1,
-      "outletNames": [
-        "KOMO"
-      ],
-      "score": 1
-    },
-    {
-      "id": "f853f1a981ad",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA Faces Scrutiny After Router Failure Halts US Flights",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4MlFFc095MmpsaHZyTzFHcFhTMzhlQW9CLWloOVV0eGVfRER2a3gwM21wck90czRiZDd6YmNuVklZS2dWaUZTclI5dGRIaTlvS2Z6R3Z2WUFkNlhvZ1hKNU9mcUZ2cU5IMU04YkNYS043bjBpQURpTQ?oc=5",
-      "source": "BeritaJejaring.co.id",
-      "publishedAt": "2026-12-01T04:37:39.000Z",
-      "latestAt": "2026-12-01T04:37:39.000Z",
-      "firstSeenAt": "2026-12-01T04:44:00.001Z",
-      "outlets": 1,
-      "outletNames": [
-        "BeritaJejaring.co.id"
-      ],
-      "score": 1
-    },
-    {
       "id": "c00f558d3725",
       "cat": "germs",
       "kind": "news",
@@ -1918,22 +1931,6 @@
         "BeritaJejaring.co.id"
       ],
       "score": 0.99
-    },
-    {
-      "id": "5e06c1cdfd17",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Map: Strong Earthquake Shakes Southern Mexico",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWJPYXEya3hwQWZCOWxYbGtqekg5dXdESUFRUHdIUHlabTFuYVY2UFFibC1pU3dsekE1bXFMRTkyek9uc2F0aEJocGkxOE9ETXYxNG5mQllsLTNFWTlrRXF4UzExdXVjZjJ0MkZNZjBHb2M2U0Nfb3Y3aTlXSk9NSGlRckhaVTJick44RA?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-01T14:41:41.000Z",
-      "latestAt": "2026-12-01T14:41:41.000Z",
-      "firstSeenAt": "2026-12-01T16:46:20.148Z",
-      "outlets": 1,
-      "outletNames": [
-        "The New York Times"
-      ],
-      "score": 0.97
     },
     {
       "id": "6828e52e6fa0",
