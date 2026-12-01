@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-01T15:30:59.306Z",
+  "buildTime": "2026-12-01T15:46:03.278Z",
   "etDate": "2026-12-01",
-  "etStamp": "2026-12-01 10:30 ET",
-  "score": 68,
+  "etStamp": "2026-12-01 10:46 ET",
+  "score": 74,
   "fired": [
     "flights",
     "hacks",
@@ -11,6 +11,7 @@
     "sun",
     "earth",
     "markets",
+    "ai",
     "grid",
     "germs",
     "weather"
@@ -27,7 +28,7 @@
       "points": 8
     }
   ],
-  "change": -5,
+  "change": 1,
   "yesterday": {
     "date": "2026-11-30",
     "score": 73,
@@ -47,20 +48,20 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 909,
-  "lastSuccessAt": "2026-12-01T15:30:59.306Z",
+  "headlinesRead": 580,
+  "lastSuccessAt": "2026-12-01T15:46:03.278Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 23,
-    "hacks": 44,
+    "flights": 25,
+    "hacks": 43,
     "internet": 5,
     "earth": 4,
-    "grid": 7,
-    "weather": 4,
+    "grid": 6,
+    "weather": 3,
     "germs": 4,
     "markets": 4,
     "sun": 3,
-    "ai": 2
+    "ai": 3
   },
   "vital": {
     "quake": {
@@ -182,15 +183,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 629,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 12 of 26 queries)",
-      "lastOkAt": "2026-12-01T15:30:59.306Z"
+      "count": 339,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 11 of 26 queries)",
+      "lastOkAt": "2026-12-01T15:46:03.278Z"
     },
     "bing": {
       "ok": true,
-      "count": 246,
-      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-01T15:30:59.306Z"
+      "count": 207,
+      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-01T15:46:03.278Z"
     },
     "gdelt": {
       "ok": false,
@@ -202,37 +203,37 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-01T15:30:59.306Z"
+      "lastOkAt": "2026-12-01T15:46:03.278Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T15:30:59.306Z"
+      "lastOkAt": "2026-12-01T15:46:03.278Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T15:30:59.306Z"
+      "lastOkAt": "2026-12-01T15:46:03.278Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T15:30:59.306Z"
+      "lastOkAt": "2026-12-01T15:46:03.278Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T15:30:59.306Z"
+      "lastOkAt": "2026-12-01T15:46:03.278Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T15:30:59.306Z"
+      "lastOkAt": "2026-12-01T15:46:03.278Z"
     },
     "x": {
       "ok": true,
@@ -245,13 +246,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T15:30:59.306Z"
+      "lastOkAt": "2026-12-01T15:46:03.278Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T15:30:59.306Z"
+      "lastOkAt": "2026-12-01T15:46:03.278Z"
     }
   },
   "stories": [
@@ -287,6 +288,33 @@
       "score": 6.04
     },
     {
+      "id": "1b8ccd04fccb",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Cause of FAA systems failure that grounded flights nationwide identified, contractor says",
+      "url": "https://www.msn.com/en-us/news/other/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/ar-AA2iAeb5",
+      "source": "CNN on MSN",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "latestAt": "2026-12-01T15:14:00.000Z",
+      "firstSeenAt": "2026-12-01T01:58:44.465Z",
+      "outlets": 10,
+      "outletNames": [
+        "CNN on MSN",
+        "KRDO",
+        "Yahoo",
+        "The Washington Post",
+        "MEAWW News",
+        "KIRO 7 News Seattle",
+        "Boston 25 News",
+        "WPSD Local 6",
+        "KVUE",
+        "MassLive"
+      ],
+      "trending": 5000,
+      "trendTerm": "faa",
+      "score": 5.04
+    },
+    {
       "id": "sig:faa-stop:SAN:2026-11-30",
       "cat": "flights",
       "kind": "signal",
@@ -307,29 +335,6 @@
         "hub": true,
         "nationwide": false,
         "reason": "airport volume"
-      }
-    },
-    {
-      "id": "sig:faa-stop:IAD:2026-11-30",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at IAD (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-11-30T16:12:02.533Z",
-      "latestAt": "2026-11-30T16:12:02.533Z",
-      "firstSeenAt": "2026-11-30T16:12:02.533Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "IAD",
-        "hub": true,
-        "nationwide": false,
-        "reason": "wind"
       }
     },
     {
@@ -484,24 +489,6 @@
       "quietReason": "headline mentions fire"
     },
     {
-      "id": "a891cb0d18bb",
-      "cat": "grid",
-      "kind": "news",
-      "title": "South Nashville residents concerned after repeated power outages",
-      "url": "https://www.wsmv.com/2026/11/30/south-nashville-residents-concerned-after-repeated-power-outages/",
-      "source": "WSMV",
-      "publishedAt": "2026-11-30T15:36:00.000Z",
-      "latestAt": "2026-11-30T23:36:00.000Z",
-      "firstSeenAt": "2026-11-30T21:57:51.749Z",
-      "outlets": 3,
-      "outletNames": [
-        "WKRN News 2",
-        "News Channel 5 Nashville",
-        "WSMV"
-      ],
-      "score": 2.31
-    },
-    {
       "id": "3d5c1f1e1ed8",
       "cat": "earth",
       "kind": "news",
@@ -537,6 +524,46 @@
         "cedarnews.net"
       ],
       "score": 1.99
+    },
+    {
+      "id": "f2c812e3d4b3",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Met Office issues updated 45 hour power cut warning for seven areas - full list",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNtdXVUajl3ZGhGQW5nbm4wMzQyQTF5ekxLZndqUEpMSUdzOFIwcmszVFJJcDFEY0pncl91Z3lZa0tOUjVJOFRxNHVrc2x5WjdvYkEzT0dhODhnbGFibEdoRUlSaEtYdmppWW50cTdDUzdHTUYwekhfSm9NMkYyQWxmem53dTFudUNKc1kwc0s3UdIBkgFBVV95cUxPRTNtdXVUajl3ZGhGQW5nbm4wMzQyQTF5ekxLZndqUEpMSUdzOFIwcmszVFJJcDFEY0pncl91Z3lZa0tOUjVJOFRxNHVrc2x5WjdvYkEzT0dhODhnbGFibEdoRUlSaEtYdmppWW50cTdDUzdHTUYwekhfSm9NMkYyQWxmem53dTFudUNKc1kwc0s3UQ?oc=5",
+      "source": "Daily Express",
+      "publishedAt": "2026-12-01T10:11:00.000Z",
+      "latestAt": "2026-12-01T10:28:00.000Z",
+      "firstSeenAt": "2026-12-01T13:30:39.952Z",
+      "outlets": 2,
+      "outletNames": [
+        "Daily Express",
+        "Yorkshire Live"
+      ],
+      "score": 1.89
+    },
+    {
+      "id": "sig:faa-stop:IAD:2026-11-30",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at IAD (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-30T16:12:02.533Z",
+      "latestAt": "2026-11-30T16:12:02.533Z",
+      "firstSeenAt": "2026-11-30T16:12:02.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "IAD",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
     },
     {
       "id": "cf1bb29f6625",
@@ -601,77 +628,39 @@
       "score": 2.87
     },
     {
-      "id": "4bfa6294c0b6",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Cause of FAA outage identified by L3Harris",
-      "url": "https://www.westernmassnews.com/2026/12/01/cause-faa-outage-identified-by-l3harris/",
-      "source": "Western Mass News",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "latestAt": "2026-12-01T14:37:34.000Z",
-      "firstSeenAt": "2026-12-01T03:58:51.553Z",
-      "outlets": 5,
-      "outletNames": [
-        "Western Mass News",
-        "cedarnews.net",
-        "KXLY.com",
-        "THV11",
-        "AVweb"
-      ],
-      "score": 2.66
-    },
-    {
-      "id": "a4f9f53fee1a",
+      "id": "6483ea19ef0d",
       "cat": "hacks",
       "kind": "news",
-      "title": "NH Investment & Securities hit by cyberattack; data of some 5,100 employees, clients leaked",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IT2Z3c1lfNjQ2U3FsNlVGRE1rT3IwYktTN2V4MzB6OG8yTnRqbmNhMUlRblNGbmlzVEllcUYtSklic1k5STVZSVhlcXdRU2I2cmlzQ3UxbWlkdw?oc=5",
-      "source": "Yonhap News Agency",
-      "publishedAt": "2026-12-01T04:32:35.000Z",
-      "latestAt": "2026-12-01T08:17:28.000Z",
-      "firstSeenAt": "2026-12-01T04:44:00.001Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yonhap News Agency",
-        "The Korea Times",
-        "The Korea Herald"
-      ],
-      "score": 2.58
-    },
-    {
-      "id": "e26b24d0a90c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada says AI-enabled hackers breached federal networks, warns public websites may go offline",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTFNiWTczTDBOSWZPWFZUZE9abVBadXVUMEtMbzd1ajg5Z2JkWDZCeVBVS3dJY3RtZ0t4N2Z0ZVdiNVlvLW1lRG1DUnlEcVlkUkpwTm16R2JuWThCazc0ZTh0REY4Y2V5dUtlM1NNLXlmWER6bzVaV2poYXhMSFN4enJOVVgzM0VZY2NnT1ItcEFNb3o4UG1heWZkMWhmYy1aODNVQ0xFVV9UbElNOWwxeTY0aFZ6NUF3U0JOcExBTjA4cVRfZ0E?oc=5",
-      "source": "Dealroom",
-      "publishedAt": "2026-12-01T04:24:20.000Z",
-      "latestAt": "2026-12-01T10:29:55.000Z",
-      "firstSeenAt": "2026-12-01T04:28:54.627Z",
-      "outlets": 3,
-      "outletNames": [
-        "Dealroom",
-        "Howl.Link",
-        "Help Net Security"
-      ],
-      "score": 2.58
-    },
-    {
-      "id": "f2c812e3d4b3",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Met Office issues updated 45 hour power cut warning for seven areas - full list",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNtdXVUajl3ZGhGQW5nbm4wMzQyQTF5ekxLZndqUEpMSUdzOFIwcmszVFJJcDFEY0pncl91Z3lZa0tOUjVJOFRxNHVrc2x5WjdvYkEzT0dhODhnbGFibEdoRUlSaEtYdmppWW50cTdDUzdHTUYwekhfSm9NMkYyQWxmem53dTFudUNKc1kwc0s3UdIBkgFBVV95cUxPRTNtdXVUajl3ZGhGQW5nbm4wMzQyQTF5ekxLZndqUEpMSUdzOFIwcmszVFJJcDFEY0pncl91Z3lZa0tOUjVJOFRxNHVrc2x5WjdvYkEzT0dhODhnbGFibEdoRUlSaEtYdmppWW50cTdDUzdHTUYwekhfSm9NMkYyQWxmem53dTFudUNKc1kwc0s3UQ?oc=5",
-      "source": "Daily Express",
-      "publishedAt": "2026-12-01T10:11:00.000Z",
-      "latestAt": "2026-12-01T10:28:00.000Z",
-      "firstSeenAt": "2026-12-01T13:30:39.952Z",
+      "title": "Global Markets: Federal government websites under cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFkta2dudUdydFF1eUtQZFV5X3pFZkNhb1lWRnpIbXExNV9KQVoxRkotSUpBRlowMm9qRGJobVdWQmtoaFBLb2pZalBrNks3d21FamplcDRHREZnUGRKdUxpcm9kYnJOeGpvdUJqSGtpbDhwbE9tdEt6eXJMRzZ5VHRCNDhOU2xDV2dEUzlKUGFTU2dGR0JuUUJEb0djc3dC?oc=5",
+      "source": "Grainews",
+      "publishedAt": "2026-12-01T14:24:13.000Z",
+      "latestAt": "2026-12-01T14:24:15.000Z",
+      "firstSeenAt": "2026-12-01T14:45:48.991Z",
       "outlets": 2,
       "outletNames": [
-        "Daily Express",
-        "Yorkshire Live"
+        "Grainews",
+        "The Western Producer"
       ],
-      "score": 1.89
+      "score": 2.78
+    },
+    {
+      "id": "3d79f3901ef5",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada’s Carney says some data compromised in cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUNDNDVxZ1BzMHZJNXU4cDhlcFJHSEVhSm5sMXFIdHZEVkFXbVhlTVBuOTJrRHBtRDl5dXZ3LVRnRW9YVmFON3BXQlA5YUg1c3dDeGEtT1lQQW1UVDRmUFhFZkd6aEQwdnJBRWJyYTZmVmZURVMzTUU1cEFDU2kwdTBsS3FGMENEVjctSWkxbU5Md0xnVl9jazVsTkllTFJ3TEE?oc=5",
+      "source": "Anadolu Ajansı",
+      "publishedAt": "2026-12-01T14:57:05.000Z",
+      "latestAt": "2026-12-01T15:32:05.000Z",
+      "firstSeenAt": "2026-12-01T15:00:56.728Z",
+      "outlets": 3,
+      "outletNames": [
+        "Anadolu Ajansı",
+        "The Globe and Mail",
+        "Global News"
+      ],
+      "score": 2.58
     },
     {
       "id": "f8e1a8141321",
@@ -706,23 +695,6 @@
         "qwer.ro"
       ],
       "score": 1.8
-    },
-    {
-      "id": "01b459af0ace",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be",
-      "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html",
-      "source": "The New York Times",
-      "publishedAt": "2026-11-30T15:35:00.000Z",
-      "latestAt": "2026-12-01T03:52:00.000Z",
-      "firstSeenAt": "2026-12-01T02:43:38.043Z",
-      "outlets": 2,
-      "outletNames": [
-        "The New York Times",
-        "The Philadelphia Inquirer"
-      ],
-      "score": 1.63
     },
     {
       "id": "4a31471a8cff",
@@ -843,6 +815,22 @@
       "score": 1.17
     },
     {
+      "id": "4a89ce93752e",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Inside the ‘Black Sky’ plans for a nationwide blackout",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+      "source": "Herald.Wales",
+      "publishedAt": "2026-12-01T02:28:16.000Z",
+      "latestAt": "2026-12-01T02:28:16.000Z",
+      "firstSeenAt": "2026-12-01T13:45:33.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "Herald.Wales"
+      ],
+      "score": 1.14
+    },
+    {
       "id": "07d957e64991",
       "cat": "internet",
       "kind": "news",
@@ -857,6 +845,78 @@
         "Yahoo"
       ],
       "score": 1.13
+    },
+    {
+      "id": "49d817ec9c34",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Cal-Maine Confirms Bird Flu at Florida Facility",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWm9jSGthNEt6YXFjS0FQTWtkM2EyOEFIZXBpMVE4bGxIczY1cjBXMzdJSGQ1aXk5TFZwZVpwWnE3ZXh4dUl1THZ4Mk4xdWtoY09OeWZKOFpQMk1haVFfaDdCVl9yRThvMHJvWDlfTDJ2cFFlRTNsenFpelppRTdrZWNRNG9ERkUwVThlSEVJZGlLMVFm?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-01T05:19:40.000Z",
+      "latestAt": "2026-12-01T05:19:40.000Z",
+      "firstSeenAt": "2026-12-01T05:29:06.904Z",
+      "outlets": 1,
+      "outletNames": [
+        "Wisevoter"
+      ],
+      "score": 1
+    },
+    {
+      "id": "4bfa6294c0b6",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Cause of FAA outage identified by L3Harris",
+      "url": "https://www.westernmassnews.com/2026/12/01/cause-faa-outage-identified-by-l3harris/",
+      "source": "Western Mass News",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "latestAt": "2026-12-01T14:37:34.000Z",
+      "firstSeenAt": "2026-12-01T03:58:51.553Z",
+      "outlets": 5,
+      "outletNames": [
+        "Western Mass News",
+        "cedarnews.net",
+        "KXLY.com",
+        "THV11",
+        "AVweb"
+      ],
+      "score": 2.66
+    },
+    {
+      "id": "a4f9f53fee1a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "NH Investment & Securities hit by cyberattack; data of some 5,100 employees, clients leaked",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IT2Z3c1lfNjQ2U3FsNlVGRE1rT3IwYktTN2V4MzB6OG8yTnRqbmNhMUlRblNGbmlzVEllcUYtSklic1k5STVZSVhlcXdRU2I2cmlzQ3UxbWlkdw?oc=5",
+      "source": "Yonhap News Agency",
+      "publishedAt": "2026-12-01T04:32:35.000Z",
+      "latestAt": "2026-12-01T08:17:28.000Z",
+      "firstSeenAt": "2026-12-01T04:44:00.001Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yonhap News Agency",
+        "The Korea Times",
+        "The Korea Herald"
+      ],
+      "score": 2.58
+    },
+    {
+      "id": "e26b24d0a90c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada says AI-enabled hackers breached federal networks, warns public websites may go offline",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTFNiWTczTDBOSWZPWFZUZE9abVBadXVUMEtMbzd1ajg5Z2JkWDZCeVBVS3dJY3RtZ0t4N2Z0ZVdiNVlvLW1lRG1DUnlEcVlkUkpwTm16R2JuWThCazc0ZTh0REY4Y2V5dUtlM1NNLXlmWER6bzVaV2poYXhMSFN4enJOVVgzM0VZY2NnT1ItcEFNb3o4UG1heWZkMWhmYy1aODNVQ0xFVV9UbElNOWwxeTY0aFZ6NUF3U0JOcExBTjA4cVRfZ0E?oc=5",
+      "source": "Dealroom",
+      "publishedAt": "2026-12-01T04:24:20.000Z",
+      "latestAt": "2026-12-01T10:29:55.000Z",
+      "firstSeenAt": "2026-12-01T04:28:54.627Z",
+      "outlets": 3,
+      "outletNames": [
+        "Dealroom",
+        "Howl.Link",
+        "Help Net Security"
+      ],
+      "score": 2.58
     },
     {
       "id": "4e622b0fd75a",
@@ -972,22 +1032,22 @@
       "score": 2.19
     },
     {
-      "id": "067ece1e4a60",
+      "id": "b77594454272",
       "cat": "hacks",
       "kind": "news",
-      "title": "College Board says cyberattack hit financial aid application system",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMGxsa1FwTi1TNUJmS0hTRzZrQmFSOEUtbVNkZVh3WkhXMlctY3RzN0Y3ZjV0ZzJHdlJjWkJNZktLSTZxdjgyczhvd0ttZHctX3NZRUZLTkpCeHRQaUZFdHBXai1XVWxOalZLeHNtaGdfVDFzSjV3cFVOWVotZ3c1aGRMVW1FeW0ybThKcDNHWll5dzk4Sm1TVFViZnFVQUZSSk01a2xQaTBDZGk1bTVOZzZkM2I2QWN3dEpxSHhucEdjdVdZSVViSDZHcDdBc3B0TE1aUkx0M1JnRXRIbXAweENPYm1lMVpD?oc=5",
-      "source": "NonStop Local KHQ",
-      "publishedAt": "2026-11-30T18:25:46.000Z",
-      "latestAt": "2026-12-01T11:48:21.000Z",
-      "firstSeenAt": "2026-12-01T03:58:51.553Z",
+      "title": "Federal government says it has detected suspected AI-assisted cyberattack, may take some services offline",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnBQODh4YXhkRnZvYVR5THlabnBQQkthZ0JONEpvbEhmVHEzVE9fOGI3YmFQUU5vR1ltd0d3OFE0d1NGcGJIX1BtblhJVXJGdTFJcnl1dnp5T3ctQ0l4dGtyWGxVdWNyWXY5MTJDQXRMc0F1X1lRNHNpTXdDcl9MNUdHbTFhMUt3MjBJWQ?oc=5",
+      "source": "CBC",
+      "publishedAt": "2026-12-01T02:38:00.000Z",
+      "latestAt": "2026-12-01T14:17:25.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
       "outlets": 3,
       "outletNames": [
-        "NonStop Local KHQ",
-        "KHOU",
-        "cbs19.tv"
+        "CBC",
+        "Escudo Digital",
+        "CityNews Ottawa"
       ],
-      "score": 2.17
+      "score": 2.02
     },
     {
       "id": "5ed3226ea4ce",
@@ -1022,6 +1082,23 @@
         "Malaysia-China Insight"
       ],
       "score": 1.96
+    },
+    {
+      "id": "f6f08a5c4521",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "GoDaddy investigates claims of data breach by Inception threat group",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbVl3OFFrZ19aYUs5aDZmR3Z0WW9rbl9iSDU4OFRtdUJkdm9iV1RYT3JQUHMyejJmUE9JS2h6UjBaNnlhQ09HTy1kdm5PbjhvYlRfQkt5bGtNQ194Z29PZUx5X2pFT3pQdHoybTR2R0daNzdwN1ZJMlpiend2c0REUTJvLXdEc3hSNDJQemI1Q2wySUdnR3ZyTHhHNy16dDA?oc=5",
+      "source": "SC Media",
+      "publishedAt": "2026-12-01T13:31:48.000Z",
+      "latestAt": "2026-12-01T15:27:55.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
+      "outlets": 2,
+      "outletNames": [
+        "SC Media",
+        "Cybersecurity Insiders"
+      ],
+      "score": 1.93
     },
     {
       "id": "280d88ac8e42",
@@ -1147,6 +1224,23 @@
       "score": 1.75
     },
     {
+      "id": "30e8e3aaf918",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Carney says data compromised in Canadian cyberattack, warns of growing AI national security threat",
+      "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c",
+      "source": "Associated Press News",
+      "publishedAt": "2026-12-01T07:40:00.000Z",
+      "latestAt": "2026-12-01T15:41:07.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
+      "outlets": 2,
+      "outletNames": [
+        "Associated Press News",
+        "WTOP News"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "7d909dbc4ec1",
       "cat": "flights",
       "kind": "news",
@@ -1162,6 +1256,23 @@
         "Yahoo"
       ],
       "score": 1.71
+    },
+    {
+      "id": "79703db23f56",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Scientists Just Found 413 New Ways Hackers Could Break Into Your Car",
+      "url": "https://autos.yahoo.com/policy-and-environment/articles/scientists-just-found-413-ways-130000422.html",
+      "source": "YAHOO!",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "latestAt": "2026-12-01T13:00:00.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
+      "outlets": 2,
+      "outletNames": [
+        "YAHOO!",
+        "Popular Mechanics"
+      ],
+      "score": 1.64
     },
     {
       "id": "2be0ab2e3da1",
@@ -1257,7 +1368,7 @@
       "url": "https://www.yahoo.com/news/world/articles/canada-ai-cyberattack-warning-means-073132677.html",
       "source": "Yahoo",
       "publishedAt": "2026-11-30T23:31:00.000Z",
-      "latestAt": "2026-12-01T07:31:00.000Z",
+      "latestAt": "2026-12-01T07:33:06.000Z",
       "firstSeenAt": "2026-12-01T14:15:40.525Z",
       "outlets": 2,
       "outletNames": [
@@ -1329,22 +1440,6 @@
       "outlets": 1,
       "outletNames": [
         "Modern Ghana"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "6483ea19ef0d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Global Markets: Federal government websites under cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFkta2dudUdydFF1eUtQZFV5X3pFZkNhb1lWRnpIbXExNV9KQVoxRkotSUpBRlowMm9qRGJobVdWQmtoaFBLb2pZalBrNks3d21FamplcDRHREZnUGRKdUxpcm9kYnJOeGpvdUJqSGtpbDhwbE9tdEt6eXJMRzZ5VHRCNDhOU2xDV2dEUzlKUGFTU2dGR0JuUUJEb0djc3dC?oc=5",
-      "source": "Grainews",
-      "publishedAt": "2026-12-01T14:24:13.000Z",
-      "latestAt": "2026-12-01T14:24:13.000Z",
-      "firstSeenAt": "2026-12-01T14:45:48.991Z",
-      "outlets": 1,
-      "outletNames": [
-        "Grainews"
       ],
       "score": 1.39
     },
@@ -1561,6 +1656,22 @@
       "score": 1.3
     },
     {
+      "id": "4d5f9d384b78",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGxyVUJCTjZocExUSTY1cUNUcjhzOTd0NGYwQmJuT0RMQmpHUXBFWExiVk5sQ2NrZEUxX2JERUVsdEhjaDRmREo4R3ZfVUtGWWIzUzA4ZXlzNnpnd2NQU0J4amJDQjBjM3Y0SDg4RGFQYWd1ZzNWanFpUXQ4REUzSVpuMA?oc=5",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-01T11:14:08.000Z",
+      "latestAt": "2026-12-01T11:14:08.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
+      "outlets": 1,
+      "outletNames": [
+        "The New York Times"
+      ],
+      "score": 1.29
+    },
+    {
       "id": "63f3e69e3827",
       "cat": "flights",
       "kind": "news",
@@ -1625,20 +1736,68 @@
       "score": 1.21
     },
     {
-      "id": "4a89ce93752e",
-      "cat": "grid",
+      "id": "06b9e8c22951",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Inside the ‘Black Sky’ plans for a nationwide blackout",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
-      "source": "Herald.Wales",
-      "publishedAt": "2026-12-01T02:28:16.000Z",
-      "latestAt": "2026-12-01T02:28:16.000Z",
-      "firstSeenAt": "2026-12-01T13:45:33.533Z",
+      "title": "Czechs Can’t Use the eDoklady ID App After a Cyberattack on the Citizen Portal",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV0V4dS0tc0tPakZvcjlzMUhQNGR3Y1ZEWG5LbS1lM1o1TUVZUE9feDZ0MHl5LXBYMmNQb21mc09OdnJ2QkRHZnZKZU9PZTA3UjdhMDdOVE1BVmgtM1o3UWFqT1BuZnA1TnM5U19oSHdWSEM3WnlpWXlWQUotU1QzeEZyRC05RmxjeFNZbFVsYTkwZFk0eFppWE1rWmQyRUx4bEVVM3NR?oc=5",
+      "source": "Mobile ID World",
+      "publishedAt": "2026-12-01T15:39:12.000Z",
+      "latestAt": "2026-12-01T15:39:12.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
       "outlets": 1,
       "outletNames": [
-        "Herald.Wales"
+        "Mobile ID World"
       ],
-      "score": 1.14
+      "score": 1
+    },
+    {
+      "id": "2e35f4362632",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kenyans Are Told to Change eCitizen Passwords as Hackers Leak Records That Reportedly Include Fingerprints",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2Z4eHBSR3lyVG5RUUFMaFo4MzBNNmdXWDB1VGFyRmswczF5R3B1cEU4aDYwcWhOdWFDbGNSdGM2TVlOVkR0TFRnd0Ntb2laWElZVTNtcTJ2VTRvZWlHQVo1cU9sSXFzRFNyQVc1ajl5cjQyRVJmdmQzS2tybnRvT0s4ZUZUaXJVaUwzRmRBcXlhbGJMZ3VMSW8xNDF3Y096ejB6bDNGTGZ5V2tfSFFwbnVrV1BRZmwtRHYwMlVnU254VjRPN3FTeG1HeTU?oc=5",
+      "source": "Mobile ID World",
+      "publishedAt": "2026-12-01T15:39:12.000Z",
+      "latestAt": "2026-12-01T15:39:12.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
+      "outlets": 1,
+      "outletNames": [
+        "Mobile ID World"
+      ],
+      "score": 1
+    },
+    {
+      "id": "0631f20cc2aa",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada Cyberattack Alert: Hackers Using AI Tools Breach Military Export Permit Portal, Warning More Federal Sites May Go Offline",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdnU0RDFmd1M1U3VUVE1hUnhVczFUZ1RJRWY0dVVjcjVuMVp0ZXQxZzJOb0NnMmdRUXh2dXZ5MlNieW1TV3hBbVFtM0hCX2FoWTZqY3d3WkxScTVRN3JfNE9xaFk2amJfRlVPRGx5cEZYbkZIemNacWdNQU1UWkoyWGRR?oc=5",
+      "source": "theoptimist.news",
+      "publishedAt": "2026-12-01T15:32:14.000Z",
+      "latestAt": "2026-12-01T15:32:14.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
+      "outlets": 1,
+      "outletNames": [
+        "theoptimist.news"
+      ],
+      "score": 1
+    },
+    {
+      "id": "5578f8fdb921",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Central Banks Warn of Payments Systems Failure Risk",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2U0dTgxNzhzVVVSdGNfTWxjTHVXMzBWRDhqVWk4MWdMVmNrOW5jZHY0U2RqRUR2bktuamhoUC1tX0NrYXFjVXFndXVfVUJ4bzc0UWdPVldEaDJ1aC1YNUJ1TVZxWUJuV3BjNTdUY19GUXEwVmVRUVZUZWt0a2RiMklJTXRPc1lMeU9oNnFR?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-01T15:29:56.000Z",
+      "latestAt": "2026-12-01T15:29:56.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
+      "outlets": 1,
+      "outletNames": [
+        "Wisevoter"
+      ],
+      "score": 1
     },
     {
       "id": "593a6629e418",
@@ -1653,166 +1812,6 @@
       "outlets": 1,
       "outletNames": [
         "TMCnet"
-      ],
-      "score": 1
-    },
-    {
-      "id": "5b3849bbf4b3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI-assisted cyberattack appears to have breached Canada’s military export system, government says",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjlmT1llRW1QeEV5c3k5bGp4ajdDNlpGNkNrUVBRa2xaRFJYSXY0WXRPYnJxVmYxd2xvMFI3QXdaWDV4bTQ4NlF1blVsWHozTUFMOGdDOFpNeXFFRzZBRmZMMFBHcWdyZHZXc2xQZ3NEM3hDeWFGcm5kZFo1Ynd3aklNblZJbVJsbTdpZHNVTHZiR1lJc0hqNzdVeXdtb041MDBZRS02bTMwM1BfVG5oVWRybXFVOUE?oc=5",
-      "source": "BetaKit",
-      "publishedAt": "2026-12-01T15:19:31.000Z",
-      "latestAt": "2026-12-01T15:19:31.000Z",
-      "firstSeenAt": "2026-12-01T15:30:59.306Z",
-      "outlets": 1,
-      "outletNames": [
-        "BetaKit"
-      ],
-      "score": 1
-    },
-    {
-      "id": "c629ca425591",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Anti-plagiarism website Turnitin.com reports cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQkFhTWxZaE05YkRrSVVXVFFTZm8yd2VsQkdzVGxINVZvWFc0Rm1DWHVWUTRsNlFnRjhFWGhGenpBX3VCM2Vfck54TlhJcUc3ZGM4LUVLV1dzLVV5eGZhQVRFakd1QWZ2WXZyMHpGTXJtcEJNMUJHZjZiS2RIN0Vnb0ZzZ0VkNUlyd1ROMzNHUlZUTDdibVgydnlkX1huLU5OYXZxNm42QQ?oc=5",
-      "source": "Washington Times",
-      "publishedAt": "2026-12-01T15:15:00.000Z",
-      "latestAt": "2026-12-01T15:15:00.000Z",
-      "firstSeenAt": "2026-12-01T15:30:59.306Z",
-      "outlets": 1,
-      "outletNames": [
-        "Washington Times"
-      ],
-      "score": 1
-    },
-    {
-      "id": "0a1baebc5981",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Exposed Rhysida Server Provides Detailed Insights into Healthcare Ransomware Attacks",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVA2dHcwdTY0NTgwMjVBMVEwYnhKRFZwLU1mYW5xemRlUHBjZUFGM21vZ2hNZkJobUNIYVB1OWc2UzlUNVBET25VVEQyRU9YcnpJejFNSzdnU2xhaEJyQ2J3VjY5QnBPNWVILUZ1aWlROVM2dHR6V0h6UlVJdHNBU2E3ai0xcVl0ZlRlTkJMcHJPMHZEa2c?oc=5",
-      "source": "The HIPAA Journal",
-      "publishedAt": "2026-12-01T14:58:18.000Z",
-      "latestAt": "2026-12-01T14:58:18.000Z",
-      "firstSeenAt": "2026-12-01T15:00:56.728Z",
-      "outlets": 1,
-      "outletNames": [
-        "The HIPAA Journal"
-      ],
-      "score": 1
-    },
-    {
-      "id": "3d79f3901ef5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada’s Carney says some data compromised in cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUNDNDVxZ1BzMHZJNXU4cDhlcFJHSEVhSm5sMXFIdHZEVkFXbVhlTVBuOTJrRHBtRDl5dXZ3LVRnRW9YVmFON3BXQlA5YUg1c3dDeGEtT1lQQW1UVDRmUFhFZkd6aEQwdnJBRWJyYTZmVmZURVMzTUU1cEFDU2kwdTBsS3FGMENEVjctSWkxbU5Md0xnVl9jazVsTkllTFJ3TEE?oc=5",
-      "source": "Anadolu Ajansı",
-      "publishedAt": "2026-12-01T14:57:05.000Z",
-      "latestAt": "2026-12-01T14:57:21.000Z",
-      "firstSeenAt": "2026-12-01T15:00:56.728Z",
-      "outlets": 1,
-      "outletNames": [
-        "Anadolu Ajansı"
-      ],
-      "score": 1
-    },
-    {
-      "id": "177f4666715c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "How Hackers Use AI in Cyberattacks: Key Threats",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XMTd2ZXVxM0ZMNDhGbTFMSUVkODhEUm9VU0toeTdVdXNYdTJ3Ul9QbWZrakZ5eVEwdGU0Q21fczZ6NHpQMmp5Sl9vLVIwVDNHVjdCclpzZlJLb25wNjhhVUFkSmlRTUxlRW1veVp1N25oc3c?oc=5",
-      "source": "Reporteri.net",
-      "publishedAt": "2026-12-01T14:55:51.000Z",
-      "latestAt": "2026-12-01T14:55:51.000Z",
-      "firstSeenAt": "2026-12-01T15:00:56.728Z",
-      "outlets": 1,
-      "outletNames": [
-        "Reporteri.net"
-      ],
-      "score": 1
-    },
-    {
-      "id": "c2b8ff88fc7e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "BC's largest health benefits provider hit by cyberattack affecting 1.7 million members",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSWNhVFV4bUQ2YS1Pcmt2RFIwRUMyZEE3WjNCUlBwTE1falowS2JqUVlBd3owVUN2cUQzbHRNOE5ualdkMUdwa3FDZ2VIYXp1a3lILXIwUXhrQU1oa2pGckRwM2lIQ0Mxa2w2X0lNbHVsVWdBMVNXSlJQczN5M2lyT2RveU9ERGhTWUJUZWktZFhxc0NwdVV5UzJteTRSeE1TTUxjNU5lRmkydDBTd1phb0g4eWxJY0k5M2ZPZ3E3SzZQeG5jS1BaN1VHVVNmUzdSa2tObWJEWWM5VWtmeHQzSWUzaURmY3ZPZjRxSQ?oc=5",
-      "source": "Benefits and Pensions Monitor",
-      "publishedAt": "2026-12-01T14:49:52.000Z",
-      "latestAt": "2026-12-01T14:49:52.000Z",
-      "firstSeenAt": "2026-12-01T15:00:56.728Z",
-      "outlets": 1,
-      "outletNames": [
-        "Benefits and Pensions Monitor"
-      ],
-      "score": 1
-    },
-    {
-      "id": "fda4b2732efe",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Japan's JERA reports data breach, says power operations unaffected",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRkc1cmR2MGotOHg4Z0FUcDZmXy1vMU10WC1HV0luTU55UU5nMHpBQzJoMFRTWHlPVHlyWXBZZERhWTRHcEJmdzhzWFRVQnpIVkw4eHVic04yNm41ZUl4UDJtbXd1ZG5XWU92S1pUV1Q4NFdwaVJrOS1TbklxMlJIVUFPRVk0Zw?oc=5",
-      "source": "Mezha.net",
-      "publishedAt": "2026-12-01T14:32:43.000Z",
-      "latestAt": "2026-12-01T14:32:43.000Z",
-      "firstSeenAt": "2026-12-01T14:45:48.991Z",
-      "outlets": 1,
-      "outletNames": [
-        "Mezha.net"
-      ],
-      "score": 1
-    },
-    {
-      "id": "49d817ec9c34",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Cal-Maine Confirms Bird Flu at Florida Facility",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWm9jSGthNEt6YXFjS0FQTWtkM2EyOEFIZXBpMVE4bGxIczY1cjBXMzdJSGQ1aXk5TFZwZVpwWnE3ZXh4dUl1THZ4Mk4xdWtoY09OeWZKOFpQMk1haVFfaDdCVl9yRThvMHJvWDlfTDJ2cFFlRTNsenFpelppRTdrZWNRNG9ERkUwVThlSEVJZGlLMVFm?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "2026-12-01T05:19:40.000Z",
-      "latestAt": "2026-12-01T05:19:40.000Z",
-      "firstSeenAt": "2026-12-01T05:29:06.904Z",
-      "outlets": 1,
-      "outletNames": [
-        "Wisevoter"
-      ],
-      "score": 1
-    },
-    {
-      "id": "600a24abd6a6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canadian Government Hit by Suspected AI Cyberattack, Warns Public Websites and Services May Go Offline",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUnpFLTk2SDNGZHpQMzFkMC1iWW9INkxEa1dGcC1hbUxjRDJVbVB4YjlqcmNMd3pxRUp5UHV5UjRBTWloM2NLV19OZ0tQeG1EX3l5cWg1dFhhQQ?oc=5",
-      "source": "OFFGRID Survival",
-      "publishedAt": "2026-12-01T04:52:09.000Z",
-      "latestAt": "2026-12-01T04:52:09.000Z",
-      "firstSeenAt": "2026-12-01T04:59:06.205Z",
-      "outlets": 1,
-      "outletNames": [
-        "OFFGRID Survival"
-      ],
-      "score": 1
-    },
-    {
-      "id": "ff920499f346",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada’s suspected AI-assisted cyberattack: permit portal restored, more shutdowns possible",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9IZ0U2WVFveEVCQ0ktMWRGR0VvRHpWYkdPcm9pY1hWMWZUb2RhdW9mSnE2bk9sak1JTmpN?oc=5",
-      "source": "Howl.Link",
-      "publishedAt": "2026-12-01T04:46:12.000Z",
-      "latestAt": "2026-12-01T04:46:12.000Z",
-      "firstSeenAt": "2026-12-01T04:59:06.205Z",
-      "outlets": 1,
-      "outletNames": [
-        "Howl.Link"
       ],
       "score": 1
     },
@@ -1947,22 +1946,6 @@
       "score": 0.98
     },
     {
-      "id": "30be66da5e6b",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Crypto Crash Is NOT What You Think... Ethereum Has Only Done This 4 Times (All 4 Were BOTTOMS)",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9iNmN0RVBBYXhPQW9ZS2hnU0tMZ2doNmRZa2dSRXlHalR5Z3hISmFHNy1XT2t5VWxfcFFN?oc=5",
-      "source": "Howl.Link",
-      "publishedAt": "2026-11-30T15:38:39.000Z",
-      "latestAt": "2026-11-30T15:38:39.000Z",
-      "firstSeenAt": "2026-11-30T17:11:59.221Z",
-      "outlets": 1,
-      "outletNames": [
-        "Howl.Link"
-      ],
-      "score": 0.97
-    },
-    {
       "id": "6828e52e6fa0",
       "cat": "ai",
       "kind": "news",
@@ -1995,6 +1978,22 @@
       "score": 0.86
     },
     {
+      "id": "95de59237765",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Türkiye's bourse brings back upward circuit breaker after 6 years",
+      "url": "https://www.dailysabah.com/business/economy/turkiyes-bourse-brings-back-upward-circuit-breaker-after-6-years",
+      "source": "Daily Sabah",
+      "publishedAt": "2026-12-01T05:01:00.000Z",
+      "latestAt": "2026-12-01T05:01:00.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Sabah"
+      ],
+      "score": 0.82
+    },
+    {
       "id": "7f979a8e37f1",
       "cat": "sun",
       "kind": "news",
@@ -2009,6 +2008,22 @@
         "UA.NEWS"
       ],
       "score": 0.82
+    },
+    {
+      "id": "03f339bddd1b",
+      "cat": "ai",
+      "kind": "news",
+      "title": "Is ChatGPT Down? OpenAI Outage Hits Conversations and Codex as User Reports Spike for Second Straight Day",
+      "url": "https://www.ibtimes.com.au/chatgpt-codex-second-day-openai-errors-1879666",
+      "source": "International Business Times AU",
+      "publishedAt": "2026-12-01T04:08:00.000Z",
+      "latestAt": "2026-12-01T04:08:00.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
+      "outlets": 1,
+      "outletNames": [
+        "International Business Times AU"
+      ],
+      "score": 0.81
     }
   ]
 }
