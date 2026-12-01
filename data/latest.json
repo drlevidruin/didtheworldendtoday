@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-01T13:30:39.952Z",
+  "buildTime": "2026-12-01T13:45:33.533Z",
   "etDate": "2026-12-01",
-  "etStamp": "2026-12-01 08:30 ET",
-  "score": 73,
+  "etStamp": "2026-12-01 08:45 ET",
+  "score": 68,
   "fired": [
     "flights",
     "hacks",
@@ -17,11 +17,6 @@
   ],
   "bumps": [
     {
-      "key": "quake",
-      "label": "Quake M6 or more",
-      "points": 5
-    },
-    {
       "key": "faa",
       "label": "Ground stop at a major hub",
       "points": 6
@@ -32,7 +27,7 @@
       "points": 8
     }
   ],
-  "change": 0,
+  "change": -5,
   "yesterday": {
     "date": "2026-11-30",
     "score": 73,
@@ -52,15 +47,15 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1255,
-  "lastSuccessAt": "2026-12-01T13:30:39.952Z",
+  "headlinesRead": 896,
+  "lastSuccessAt": "2026-12-01T13:45:33.533Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 22,
-    "earth": 6,
-    "hacks": 42,
+    "flights": 25,
+    "hacks": 39,
     "internet": 6,
-    "grid": 7,
+    "earth": 4,
+    "grid": 9,
     "weather": 4,
     "germs": 4,
     "markets": 4,
@@ -69,12 +64,12 @@
   },
   "vital": {
     "quake": {
-      "mag": 6.8,
-      "place": "4 km ESE of Nueva Palestina, Mexico",
-      "time": "2026-11-30T13:36:01.024Z",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+      "mag": 5.2,
+      "place": "269 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T20:24:18.219Z",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueli",
       "pager": "green",
-      "tsunami": true
+      "tsunami": false
     },
     "kp": {
       "value": 0.33,
@@ -93,7 +88,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 0,
+      "groundDelays": 1,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -187,15 +182,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 965,
-      "error": null,
-      "lastOkAt": "2026-12-01T13:30:39.952Z"
+      "count": 601,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 17 of 26 queries)",
+      "lastOkAt": "2026-12-01T13:45:33.533Z"
     },
     "bing": {
       "ok": true,
-      "count": 257,
+      "count": 262,
       "error": null,
-      "lastOkAt": "2026-12-01T13:30:39.952Z"
+      "lastOkAt": "2026-12-01T13:45:33.533Z"
     },
     "gdelt": {
       "ok": false,
@@ -207,37 +202,37 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-01T13:30:39.952Z"
+      "lastOkAt": "2026-12-01T13:45:33.533Z"
     },
     "usgs": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T13:30:39.952Z"
+      "lastOkAt": "2026-12-01T13:45:33.533Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T13:30:39.952Z"
+      "lastOkAt": "2026-12-01T13:45:33.533Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T13:30:39.952Z"
+      "lastOkAt": "2026-12-01T13:45:33.533Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T13:30:39.952Z"
+      "lastOkAt": "2026-12-01T13:45:33.533Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T13:30:39.952Z"
+      "lastOkAt": "2026-12-01T13:45:33.533Z"
     },
     "x": {
       "ok": true,
@@ -250,13 +245,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T13:30:39.952Z"
+      "lastOkAt": "2026-12-01T13:45:33.533Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T13:30:39.952Z"
+      "lastOkAt": "2026-12-01T13:45:33.533Z"
     }
   },
   "stories": [
@@ -335,31 +330,6 @@
         "nationwide": false,
         "reason": "wind"
       }
-    },
-    {
-      "id": "sig:quake:us6000uei4",
-      "cat": "earth",
-      "kind": "signal",
-      "title": "M 6.8 - 8 km WNW of Nuevo México, Mexico",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
-      "source": "USGS",
-      "publishedAt": "2026-11-30T13:36:01.024Z",
-      "latestAt": "2026-11-30T13:36:01.024Z",
-      "firstSeenAt": "2026-11-30T13:56:24.835Z",
-      "outlets": 1,
-      "outletNames": [
-        "USGS"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "quake",
-        "mag": 6.8,
-        "place": "8 km WNW of Nuevo México, Mexico",
-        "pager": null,
-        "tsunami": true
-      },
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "4e3954a3a08f",
@@ -530,21 +500,42 @@
       "score": 2.31
     },
     {
-      "id": "f2c812e3d4b3",
+      "id": "f69ae5eeb117",
       "cat": "grid",
       "kind": "news",
-      "title": "Met Office issues updated 45 hour power cut warning for seven areas - full list",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNtdXVUajl3ZGhGQW5nbm4wMzQyQTF5ekxLZndqUEpMSUdzOFIwcmszVFJJcDFEY0pncl91Z3lZa0tOUjVJOFRxNHVrc2x5WjdvYkEzT0dhODhnbGFibEdoRUlSaEtYdmppWW50cTdDUzdHTUYwekhfSm9NMkYyQWxmem53dTFudUNKc1kwc0s3UdIBkgFBVV95cUxPRTNtdXVUajl3ZGhGQW5nbm4wMzQyQTF5ekxLZndqUEpMSUdzOFIwcmszVFJJcDFEY0pncl91Z3lZa0tOUjVJOFRxNHVrc2x5WjdvYkEzT0dhODhnbGFibEdoRUlSaEtYdmppWW50cTdDUzdHTUYwekhfSm9NMkYyQWxmem53dTFudUNKc1kwc0s3UQ?oc=5",
-      "source": "Daily Express",
-      "publishedAt": "2026-12-01T10:11:00.000Z",
-      "latestAt": "2026-12-01T10:28:00.000Z",
-      "firstSeenAt": "2026-12-01T13:30:39.952Z",
-      "outlets": 2,
+      "title": "More than 9,000 Tacoma customers lose power as 50+ mph winds hit Puget Sound",
+      "url": "https://www.msn.com/en-us/news/other/more-than-9000-tacoma-customers-lose-power-as-50-mph-winds-hit-puget-sound/ar-AA2izNUx",
+      "source": "KIRO 7 News Seattle on MSN",
+      "publishedAt": "2026-11-30T14:43:15.000Z",
+      "latestAt": "2026-12-01T13:00:52.000Z",
+      "firstSeenAt": "2026-11-30T23:13:03.766Z",
+      "outlets": 3,
       "outletNames": [
-        "Daily Express",
-        "Yorkshire Live"
+        "KIRO 7 News Seattle on MSN",
+        "MyNorthwest.com",
+        "Wisevoter"
       ],
-      "score": 1.89
+      "score": 2.22
+    },
+    {
+      "id": "3d5c1f1e1ed8",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Washington’s quake risk is not raised after Alaska’s magnitude 7.4 earthquake",
+      "url": "https://www.yahoo.com/news/science/articles/washington-quake-risk-not-raised-024110450.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "latestAt": "2026-12-01T02:41:00.000Z",
+      "firstSeenAt": "2026-12-01T03:58:51.553Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "KING5.com",
+        "KGW"
+      ],
+      "score": 2.07,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "1b8ccd04fccb",
@@ -671,24 +662,21 @@
       "score": 2.58
     },
     {
-      "id": "3d5c1f1e1ed8",
-      "cat": "earth",
+      "id": "f2c812e3d4b3",
+      "cat": "grid",
       "kind": "news",
-      "title": "Washington’s quake risk is not raised after Alaska’s magnitude 7.4 earthquake",
-      "url": "https://www.yahoo.com/news/science/articles/washington-quake-risk-not-raised-024110450.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "latestAt": "2026-12-01T02:41:00.000Z",
-      "firstSeenAt": "2026-12-01T03:58:51.553Z",
-      "outlets": 3,
+      "title": "Met Office issues updated 45 hour power cut warning for seven areas - full list",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNtdXVUajl3ZGhGQW5nbm4wMzQyQTF5ekxLZndqUEpMSUdzOFIwcmszVFJJcDFEY0pncl91Z3lZa0tOUjVJOFRxNHVrc2x5WjdvYkEzT0dhODhnbGFibEdoRUlSaEtYdmppWW50cTdDUzdHTUYwekhfSm9NMkYyQWxmem53dTFudUNKc1kwc0s3UdIBkgFBVV95cUxPRTNtdXVUajl3ZGhGQW5nbm4wMzQyQTF5ekxLZndqUEpMSUdzOFIwcmszVFJJcDFEY0pncl91Z3lZa0tOUjVJOFRxNHVrc2x5WjdvYkEzT0dhODhnbGFibEdoRUlSaEtYdmppWW50cTdDUzdHTUYwekhfSm9NMkYyQWxmem53dTFudUNKc1kwc0s3UQ?oc=5",
+      "source": "Daily Express",
+      "publishedAt": "2026-12-01T10:11:00.000Z",
+      "latestAt": "2026-12-01T10:28:00.000Z",
+      "firstSeenAt": "2026-12-01T13:30:39.952Z",
+      "outlets": 2,
       "outletNames": [
-        "Yahoo",
-        "KING5.com",
-        "KGW"
+        "Daily Express",
+        "Yorkshire Live"
       ],
-      "score": 2.07,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
+      "score": 1.89
     },
     {
       "id": "b8bfbafcff27",
@@ -711,6 +699,23 @@
       "quietReason": "quake M6.5 or more"
     },
     {
+      "id": "f8e1a8141321",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Pretoria court hearings halted by transformer power outage",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDk2QWtZWFVvRnJBVlV5VUR5RjdGakkxWE4zRVlXcFpjQUw2X3BRaWNZdTZycTU1RXhOUktCb21WTHUySTVWM2ItR1NfSExfWlR5SXpsdTRPZmJpSVJDYk9SRW9HclEzd1lIOFBycExPcnI5U0Z6bTAwTzZ1RGh0S05mNGx6V0xueEhFQXpyUHFDZ0gwYXlfMkxsUFg1ZU1DNzJF?oc=5",
+      "source": "Sowetan",
+      "publishedAt": "2026-12-01T08:56:44.000Z",
+      "latestAt": "2026-12-01T08:56:44.000Z",
+      "firstSeenAt": "2026-12-01T13:45:33.533Z",
+      "outlets": 2,
+      "outletNames": [
+        "Sowetan",
+        "TimesLIVE"
+      ],
+      "score": 1.84
+    },
+    {
       "id": "9af25fe572fa",
       "cat": "internet",
       "kind": "news",
@@ -728,23 +733,6 @@
       "score": 1.8
     },
     {
-      "id": "f69ae5eeb117",
-      "cat": "grid",
-      "kind": "news",
-      "title": "More than 9,000 Tacoma customers lose power as 50+ mph winds hit Puget Sound",
-      "url": "https://www.msn.com/en-us/news/other/more-than-9000-tacoma-customers-lose-power-as-50-mph-winds-hit-puget-sound/ar-AA2izNUx",
-      "source": "KIRO 7 News Seattle on MSN",
-      "publishedAt": "2026-11-30T14:43:15.000Z",
-      "latestAt": "2026-11-30T22:43:15.000Z",
-      "firstSeenAt": "2026-11-30T23:13:03.766Z",
-      "outlets": 2,
-      "outletNames": [
-        "KIRO 7 News Seattle on MSN",
-        "MyNorthwest.com"
-      ],
-      "score": 1.72
-    },
-    {
       "id": "25b923b84d41",
       "cat": "grid",
       "kind": "news",
@@ -760,43 +748,6 @@
         "Capital Gazette"
       ],
       "score": 1.72
-    },
-    {
-      "id": "cb344ff4ad35",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Ameren pledges better outage updates after Thanksgiving storm leaves thousands in the dark",
-      "url": "https://www.stltoday.com/news/local/business/article_b591e925-b9fb-4f67-9faa-413efea26ea7.html",
-      "source": "St. Louis Post-Dispatch",
-      "publishedAt": "2026-11-30T14:00:00.000Z",
-      "latestAt": "2026-11-30T22:00:00.000Z",
-      "firstSeenAt": "2026-11-30T22:27:54.649Z",
-      "outlets": 2,
-      "outletNames": [
-        "St. Louis Post-Dispatch",
-        "STLtoday.com"
-      ],
-      "score": 1.72
-    },
-    {
-      "id": "0569825af8bd",
-      "cat": "earth",
-      "kind": "news",
-      "title": "6.8 magnitude earthquake rocks Mexico following tremors and aftershocks in Los Angeles, Alaska. Experts say they aren't directly linked.",
-      "url": "https://www.yahoo.com/news/world/article/68-magnitude-earthquake-rocks-mexico-following-tremors-and-aftershocks-in-los-angeles-alaska-143045669.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-11-30T16:08:00.000Z",
-      "latestAt": "2026-12-01T10:14:06.000Z",
-      "firstSeenAt": "2026-12-01T13:30:39.952Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "KCTV",
-        "AccuWeather"
-      ],
-      "score": 1.66,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "01b459af0ace",
@@ -883,6 +834,38 @@
       "score": 1.39
     },
     {
+      "id": "d3f76282cd34",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft 365 Outage Disrupts Outlook, Teams Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3NTZG4zSVRjNDFERUhTeEMwQnJfb3IwaHNxRFhyRUJvX1g3bzVPOEluTzd1dkllSU5oT3lkR2pvdjNycXJDWWxDU1RWTWxkTkNqQ1ptY3k2QzRYVHZGT3hNTzhvaUlEV2c1enU2dWJEdFhOYTRQUjc3Y2xPMDdzaUQyWjNCRjNKVXc?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-11-30T15:09:46.000Z",
+      "latestAt": "2026-11-30T15:09:46.000Z",
+      "firstSeenAt": "2026-11-30T15:26:44.268Z",
+      "outlets": 1,
+      "outletNames": [
+        "Wisevoter"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "1cb401c416ce",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft Apologises for Global Outage Affecting Millions of Customers and Partners",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE5LWl82NVczbFVZSnhyS0ZzcDlLcmZzNGJRclJLV1NvdE5Jel95WXFPRGppNVRoSVJzQ0RGUHBJby1SS0JkbEJ3TVE1VW80SHBxNzdwamJrQVllZlMzemM4WEljbjZ5VDBCanMtd29QVnBhX19jZFotZG5kVlVXSzduUUtycGpDTUZNdFNXa1hyVXRxd3d5enFZSm9iUzU1WmNvYy0tX1N5RTBFZ0E?oc=5",
+      "source": "DD News",
+      "publishedAt": "2026-11-30T18:15:28.000Z",
+      "latestAt": "2026-11-30T18:15:28.000Z",
+      "firstSeenAt": "2026-12-01T03:58:51.553Z",
+      "outlets": 1,
+      "outletNames": [
+        "DD News"
+      ],
+      "score": 1.17
+    },
+    {
       "id": "e26b24d0a90c",
       "cat": "hacks",
       "kind": "news",
@@ -918,26 +901,6 @@
         "PBS"
       ],
       "score": 2.54
-    },
-    {
-      "id": "64603a455c3e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "India second worst hit as hackers steal over 50,000 digital keys",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWWJ1WXZBNDJBXzJ1d3l6WEpvNzMxUy1MX29KS0VLV054VE1BWHh1N1RLbzMxUmJoUHdfUHBYeTVjSGZlczAtVlg5NDgtSFk0dVRhcHBtejZZdmZyMUhpTXkyYjByQTBaZGc4UnU5UDJzYmlpNWJhU3Y1MzNaZmJnOWhnUTRIUEFSQmJjTDFtTC1sUU1aX3dyNmZKSlB1WjByU29iNUtLaTlzMVVOODdDNm55ekY3aWxYSTNjY0wyTTd1S3JZOTQyenB0ak5MOWRnWWZ4YjUwSzJrcWt4S3RhR1Z3Y9IB6AFBVV95cUxNd0NYX3NmV2JwdkJVWURWSW1QQ2dXM2pxYTI4Y0N6RFRCUmdNdGpUbklHYVI3aWpLNm95WFRmMmFzdi1DQ3RJSXZNdHdBNEpfWUdpeDQ3ZVRoUXdVd2F6MmdVcDRMdXVkUHhabFRxTlA4MWt4YzdLVEZXc2M3NHNmcHpiY1lBb20yVjFYT01KQ2F0UjVVb3FRN2xlOUQ2RVJEYVRZVXNoQ0h0Q3ZCdEdSdFJScVdQc3lWNXVPUHlCQlBmZTJRYTVDS2VNZFJjbWQ0UEdGd3RJZmpzV0NCbWc5V3ZnVWU1THdl?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-11-30T13:35:10.000Z",
-      "latestAt": "2026-12-01T04:33:06.000Z",
-      "firstSeenAt": "2026-12-01T04:59:06.205Z",
-      "outlets": 5,
-      "outletNames": [
-        "The Times of India",
-        "theoptimist.news",
-        "ET Datacenters",
-        "The Week",
-        "Livemint"
-      ],
-      "score": 2.47
     },
     {
       "id": "6bd58880c5e5",
@@ -1187,6 +1150,23 @@
       "score": 1.75
     },
     {
+      "id": "cb344ff4ad35",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Ameren pledges better outage updates after Thanksgiving storm leaves thousands in the dark",
+      "url": "https://www.stltoday.com/news/local/business/article_b591e925-b9fb-4f67-9faa-413efea26ea7.html",
+      "source": "St. Louis Post-Dispatch",
+      "publishedAt": "2026-11-30T14:00:00.000Z",
+      "latestAt": "2026-11-30T22:00:00.000Z",
+      "firstSeenAt": "2026-11-30T22:27:54.649Z",
+      "outlets": 2,
+      "outletNames": [
+        "St. Louis Post-Dispatch",
+        "STLtoday.com"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "1920b8b44e36",
       "cat": "hacks",
       "kind": "news",
@@ -1404,22 +1384,6 @@
       "score": 1.39
     },
     {
-      "id": "d3f76282cd34",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft 365 Outage Disrupts Outlook, Teams Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3NTZG4zSVRjNDFERUhTeEMwQnJfb3IwaHNxRFhyRUJvX1g3bzVPOEluTzd1dkllSU5oT3lkR2pvdjNycXJDWWxDU1RWTWxkTkNqQ1ptY3k2QzRYVHZGT3hNTzhvaUlEV2c1enU2dWJEdFhOYTRQUjc3Y2xPMDdzaUQyWjNCRjNKVXc?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "2026-11-30T15:09:46.000Z",
-      "latestAt": "2026-11-30T15:09:46.000Z",
-      "firstSeenAt": "2026-11-30T15:26:44.268Z",
-      "outlets": 1,
-      "outletNames": [
-        "Wisevoter"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "2bbf17af6fea",
       "cat": "flights",
       "kind": "news",
@@ -1564,6 +1528,38 @@
       "score": 1.24
     },
     {
+      "id": "e694145d138f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Massive Nationwide Ground Stop Cause Revealed After Flight Chaos",
+      "url": "https://www.tmz.com/2026/12/01/routers-incompatibility-caused-faa-nationwide-ground-stop/",
+      "source": "TMZ",
+      "publishedAt": "2026-12-01T05:39:00.000Z",
+      "latestAt": "2026-12-01T05:39:00.000Z",
+      "firstSeenAt": "2026-12-01T13:45:33.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "TMZ"
+      ],
+      "score": 1.21
+    },
+    {
+      "id": "23c896493c8d",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA contractor confirms cause of nationwide ground stop",
+      "url": "https://www.foxbusiness.com/technology/faa-contractor-confirms-cause-nationwide-ground-stop",
+      "source": "Fox Business",
+      "publishedAt": "2026-12-01T05:28:00.000Z",
+      "latestAt": "2026-12-01T05:28:00.000Z",
+      "firstSeenAt": "2026-12-01T13:45:33.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "Fox Business"
+      ],
+      "score": 1.21
+    },
+    {
       "id": "6262ec2439dd",
       "cat": "flights",
       "kind": "news",
@@ -1580,36 +1576,20 @@
       "score": 1.21
     },
     {
-      "id": "1cb401c416ce",
-      "cat": "internet",
+      "id": "4a89ce93752e",
+      "cat": "grid",
       "kind": "news",
-      "title": "Microsoft Apologises for Global Outage Affecting Millions of Customers and Partners",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE5LWl82NVczbFVZSnhyS0ZzcDlLcmZzNGJRclJLV1NvdE5Jel95WXFPRGppNVRoSVJzQ0RGUHBJby1SS0JkbEJ3TVE1VW80SHBxNzdwamJrQVllZlMzemM4WEljbjZ5VDBCanMtd29QVnBhX19jZFotZG5kVlVXSzduUUtycGpDTUZNdFNXa1hyVXRxd3d5enFZSm9iUzU1WmNvYy0tX1N5RTBFZ0E?oc=5",
-      "source": "DD News",
-      "publishedAt": "2026-11-30T18:15:28.000Z",
-      "latestAt": "2026-11-30T18:15:28.000Z",
-      "firstSeenAt": "2026-12-01T03:58:51.553Z",
+      "title": "Inside the ‘Black Sky’ plans for a nationwide blackout",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+      "source": "Herald.Wales",
+      "publishedAt": "2026-12-01T02:28:16.000Z",
+      "latestAt": "2026-12-01T02:28:16.000Z",
+      "firstSeenAt": "2026-12-01T13:45:33.533Z",
       "outlets": 1,
       "outletNames": [
-        "DD News"
+        "Herald.Wales"
       ],
-      "score": 1.17
-    },
-    {
-      "id": "689e16f8d9b4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers set up fake Bangladesh government websites in global spying campaign, cyber agency warns",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON25JdDlOR2Zic2l3aGdIOFZsVU5tNVFSX1RaZllZZDZkOWViWFNzWXhCN3YwZ1dNblFhMVJ6bjFCUEhNVmVIa1V4bm9KaUZaVWpTSHFGNWtMQ081LXIxUU92VExBVktqQVV5czNhaVVoUm1henBlTWdjTkxrdFVVMm9JcUFLR01PemNlQm13YUY4VUM3ME5Ia3g5aHFxZW03Z1hLNlVwNk84Sk5vZkpRWDBHVktEcVpkVzYtY0sxX2U3MkZ0aTlPMHo1R3pHVS1qTUVNV0tYWQ?oc=5",
-      "source": "The Daily Star",
-      "publishedAt": "2026-11-30T13:35:07.000Z",
-      "latestAt": "2026-11-30T13:35:07.000Z",
-      "firstSeenAt": "2026-11-30T23:58:09.435Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Daily Star"
-      ],
-      "score": 1.16
+      "score": 1.14
     },
     {
       "id": "07d957e64991",
@@ -1626,6 +1606,38 @@
         "Yahoo"
       ],
       "score": 1.13
+    },
+    {
+      "id": "4d5f9d384b78",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says",
+      "url": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-01T01:14:00.000Z",
+      "latestAt": "2026-12-01T01:14:00.000Z",
+      "firstSeenAt": "2026-12-01T13:45:33.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "The New York Times"
+      ],
+      "score": 1.11
+    },
+    {
+      "id": "63b4ac4c73f4",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Delta experiences power outage at MSP Airport",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTVuX0ZyNm42SkJCcVB2ejhDcXZDU0tmZW56U1poeHBibUlXQ0Z6U203ZmxIY0xXdmZ5aUp3T3lYZUhmTVVLQW1VbWFfMWE4bWN3aDBTRG5tM2xFUkQ5MUFpS3ZIOUp2ZGdlTG1aNXBRNXhSbGZlMFU2c2NhcnpBaHQ3MHlyeC1NQi1zS25UZDlQNzAxMnRCdVN1MW5PcVpDQnNrTkUtYXhIWW4zN2FneUcxSXBzX1lUN05uODJjbFFKc3RJNmc?oc=5",
+      "source": "kare11.com",
+      "publishedAt": "2026-12-01T13:39:08.000Z",
+      "latestAt": "2026-12-01T13:39:08.000Z",
+      "firstSeenAt": "2026-12-01T13:45:33.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "kare11.com"
+      ],
+      "score": 1
     },
     {
       "id": "182c5c80017f",
@@ -1790,38 +1802,6 @@
       "score": 1
     },
     {
-      "id": "2f72ea97dc0b",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA Ground Stop Blamed on 2 Clashing Routers Before Hearing",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vS2w4MDdGZXBlbWZjSEpQNEFfejBsN0VFU3RmNEVkY0w0ZTJOUE8tbWhrRURkanluTE1DWHB0S3JpN2hfYlpfX2p0U0l0S3JhY0VGaFpMUUxKZ2pnbU44?oc=5",
-      "source": "SNJ Today",
-      "publishedAt": "2026-12-01T12:22:15.000Z",
-      "latestAt": "2026-12-01T12:22:15.000Z",
-      "firstSeenAt": "2026-12-01T12:30:20.857Z",
-      "outlets": 1,
-      "outletNames": [
-        "SNJ Today"
-      ],
-      "score": 1
-    },
-    {
-      "id": "6623c8089b98",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "The Ransomware That Attack Came Through A Printer",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LblN0UlczWmlueHl3YWpreFFRdlRTbGdoTG90X3VuVkhyZ2E2VHNzenlvY2RaYUl4NURTQzdzZTQxWk1WX3ItenVnR0lYWUUyclFuUWEtWkxYd2FCRmJvcDlxNjBKUFp5RHo3SHdEeURsMHl3?oc=5",
-      "source": "CIO Africa",
-      "publishedAt": "2026-12-01T12:13:36.000Z",
-      "latestAt": "2026-12-01T12:13:36.000Z",
-      "firstSeenAt": "2026-12-01T12:30:20.857Z",
-      "outlets": 1,
-      "outletNames": [
-        "CIO Africa"
-      ],
-      "score": 1
-    },
-    {
       "id": "49d817ec9c34",
       "cat": "germs",
       "kind": "news",
@@ -1886,6 +1866,22 @@
       "score": 1
     },
     {
+      "id": "824d40a7de12",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Slow bird flu season offers relief for Europe’s poultry sector",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSTE4R1MydElsTWN3dWFTMm5KQnlNY0dBWVR1ZHhXSFQ5ZzhBanB5SVpfcXBQX2VGMXBDQko0SnczTFpoYVMzcFpnSEp0eFlGcndETnJBM2xMSXZuMkJSUmkyTHBDNEpqRUMtU0xlZHAzdEpwQmhNSHJfZExVc1FJcW1WQmhCeFh5QnFnUg?oc=5",
+      "source": "97.5 Glory FM",
+      "publishedAt": "2026-12-01T13:16:49.000Z",
+      "latestAt": "2026-12-01T13:16:49.000Z",
+      "firstSeenAt": "2026-12-01T13:45:33.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "97.5 Glory FM"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "b35022c7b788",
       "cat": "germs",
       "kind": "news",
@@ -1917,22 +1913,6 @@
       ],
       "trending": 100,
       "trendTerm": "nifty 50",
-      "score": 0.99
-    },
-    {
-      "id": "890087057695",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Poultry housing made compulsory as bird flu threat grows",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzBLTm9hUEdkaklpbHRvdVJWbjZhTVFpQjBILVpzT1huSnQ1bnBRRVJHNWN6LVRTQWw5MG5icUFKV3kwelNuRmtjOUxsblNTVzVHT2dmRzA2UEJVTTJJY1ctbUNlRllPeHY2TUNrU05jcTd1bzJGV2ozQTdBQkZFVkx1dkhaTGFIbm9pU25rb3pKYXh0bnA0OVJCRHpiNEdWa3I2R0xRbmFLYklk?oc=5",
-      "source": "Cambrian News",
-      "publishedAt": "2026-12-01T10:40:34.000Z",
-      "latestAt": "2026-12-01T11:14:46.000Z",
-      "firstSeenAt": "2026-12-01T11:15:05.503Z",
-      "outlets": 1,
-      "outletNames": [
-        "Cambrian News"
-      ],
       "score": 0.99
     },
     {
