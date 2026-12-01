@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-01T03:28:58.272Z",
+  "buildTime": "2026-12-01T03:43:51.782Z",
   "etDate": "2026-11-30",
-  "etStamp": "2026-11-30 22:28 ET",
+  "etStamp": "2026-11-30 22:43 ET",
   "score": 79,
   "fired": [
     "flights",
@@ -54,17 +54,17 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 424,
-  "lastSuccessAt": "2026-12-01T03:28:58.272Z",
+  "headlinesRead": 1219,
+  "lastSuccessAt": "2026-12-01T03:43:51.782Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 35,
-    "flights": 14,
+    "hacks": 33,
+    "flights": 15,
     "earth": 11,
     "internet": 4,
     "grid": 18,
-    "germs": 3,
     "weather": 4,
+    "germs": 4,
     "ai": 3,
     "sun": 3,
     "markets": 4,
@@ -148,8 +148,8 @@
         {
           "id": "zoom",
           "name": "Zoom",
-          "indicator": "maintenance",
-          "description": "Service Under Maintenance"
+          "indicator": "minor",
+          "description": "Partially Degraded Service"
         },
         {
           "id": "coinbase",
@@ -196,57 +196,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 124,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
-      "lastOkAt": "2026-12-01T03:28:58.272Z"
+      "count": 920,
+      "error": null,
+      "lastOkAt": "2026-12-01T03:43:51.782Z"
     },
     "bing": {
       "ok": true,
-      "count": 269,
+      "count": 268,
       "error": null,
-      "lastOkAt": "2026-12-01T03:28:58.272Z"
+      "lastOkAt": "2026-12-01T03:43:51.782Z"
     },
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-01T03:28:58.272Z"
     },
     "hn": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-01T03:28:58.272Z"
+      "lastOkAt": "2026-12-01T03:43:51.782Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-01T03:28:58.272Z"
+      "lastOkAt": "2026-12-01T03:43:51.782Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T03:28:58.272Z"
+      "lastOkAt": "2026-12-01T03:43:51.782Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T03:28:58.272Z"
+      "lastOkAt": "2026-12-01T03:43:51.782Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-01T03:28:58.272Z"
+      "lastOkAt": "2026-12-01T03:43:51.782Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T03:28:58.272Z"
+      "lastOkAt": "2026-12-01T03:43:51.782Z"
     },
     "x": {
       "ok": true,
@@ -259,13 +259,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T03:28:58.272Z"
+      "lastOkAt": "2026-12-01T03:43:51.782Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T03:28:58.272Z"
+      "lastOkAt": "2026-12-01T03:43:51.782Z"
     }
   },
   "stories": [
@@ -353,7 +353,7 @@
       "publishedAt": "2026-11-30T18:47:00.000Z",
       "latestAt": "2026-12-01T02:56:22.000Z",
       "firstSeenAt": "2026-12-01T02:58:45.406Z",
-      "outlets": 7,
+      "outlets": 9,
       "outletNames": [
         "KGW",
         "cbs8.com",
@@ -361,9 +361,79 @@
         "WFAA",
         "WKYC",
         "WCNC",
-        "KSDK"
+        "KSDK",
+        "WTHR",
+        "WUSA9"
       ],
-      "score": 4.6
+      "score": 5.04
+    },
+    {
+      "id": "041a7915a310",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers steal 50,000+ digital keys worldwide in 10 days",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWVhBSVhxRm43TDdET2ZQMXlTbHRZWGd3XzZ2NmhFZ0lFaTJ5cFBxdmFqeFFwNlJXSEY1dnAxZXhKTG9ZeXVEY3NiSTMxZVp0X3BCT1RWN2Z6dHBRQUV6S0hFRnp4TzU3cEllVDhoV0szR1hqRlVWVHE2NDlla2xVdF9NWnhhQ1FNZFRFaFVPamNvNllNN2lVOV9VOUw4bFdydlE?oc=5",
+      "source": "NewsBytes",
+      "publishedAt": "2026-11-30T13:24:23.000Z",
+      "latestAt": "2026-12-01T02:11:11.000Z",
+      "firstSeenAt": "2026-11-30T21:27:45.509Z",
+      "outlets": 7,
+      "outletNames": [
+        "NewsBytes",
+        "Livemint",
+        "News9live",
+        "theoptimist.news",
+        "The Times of India",
+        "The Week",
+        "ET Datacenters"
+      ],
+      "score": 4.61
+    },
+    {
+      "id": "e4c3cf7268e9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline",
+      "url": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37",
+      "source": "Associated Press News",
+      "publishedAt": "2026-11-30T13:18:00.000Z",
+      "latestAt": "2026-12-01T03:13:38.000Z",
+      "firstSeenAt": "2026-12-01T02:28:39.905Z",
+      "outlets": 30,
+      "outletNames": [
+        "The Seattle Times",
+        "Associated Press News",
+        "WYFF",
+        "Ottumwa Courier",
+        "The Sun Chronicle",
+        "WINK News",
+        "Chicago Tribune",
+        "WBAL-TV",
+        "The Joplin Globe",
+        "WYFF News 4",
+        "AP News",
+        "WTOP News",
+        "Temple Daily Telegram",
+        "Herald Bulletin",
+        "@AP on X",
+        "The Batesville Daily Guard",
+        "Traverse City Record-Eagle",
+        "WISN",
+        "U.S. News & World Report",
+        "Hindustan Times on MSN",
+        "morning-times.com",
+        "The Killeen Daily Herald",
+        "chronicleonline.com",
+        "Superpower Daily",
+        "The Northern Daily Leader",
+        "KCCI 8 News",
+        "WPXI",
+        "WFMZ.com",
+        "Goshen News",
+        "The Globe and Mail"
+      ],
+      "xUrl": "https://x.com/AP/status/2127590324671308101",
+      "score": 4.61
     },
     {
       "id": "sig:faa-stop:SAN:2026-11-30",
@@ -414,6 +484,142 @@
       "quietReason": "quake M6.5 or more"
     },
     {
+      "id": "sig:status:openai:2026-11-30",
+      "cat": "internet",
+      "kind": "signal",
+      "title": "OpenAI reports a major outage on its status page",
+      "url": "https://status.openai.com/",
+      "source": "OpenAI status",
+      "publishedAt": "2026-11-30T20:57:48.953Z",
+      "latestAt": "2026-11-30T20:57:48.953Z",
+      "firstSeenAt": "2026-11-30T20:57:48.953Z",
+      "outlets": 1,
+      "outletNames": [
+        "OpenAI status"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "status",
+        "indicator": "major",
+        "page": "openai",
+        "description": "Partial System Outage"
+      }
+    },
+    {
+      "id": "1e178f18770a",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Tsunami warning issued after major earthquake hits Aleutians",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVmdLaWdjakkwUVo2bE1QcHlpQjVRWERKMjlkaE1qdTlKcjE3enVnNzNtcUlMRG94TFRHaHNRT2FnSzhGMTVvSm4zLVE1MDlxZDhoZHBNZ0FwVEIzbmRIZWpxd05wN0FOeDhRak5qVmJlZ01kM3RFMDNYc01lcHdLUTFlSkJHcUF1NGloemtXX2U4cnNGQWxkcDVuUUJOZ251MWlDeTFNRVpZb1hYbVVWYThPNnlOZGUzWHJSTA?oc=5",
+      "source": "WFTV",
+      "publishedAt": "2026-11-30T03:55:00.000Z",
+      "latestAt": "2026-11-30T03:55:00.000Z",
+      "firstSeenAt": "2026-11-30T07:40:24.237Z",
+      "outlets": 2,
+      "outletNames": [
+        "WFTV",
+        "Yahoo"
+      ],
+      "score": 2.62,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
+    },
+    {
+      "id": "41aca44bd4f8",
+      "cat": "earth",
+      "kind": "news",
+      "title": "4.8-magnitude earthquake hits near Fallon, Nevada",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rUUJHUVJKVlc5SUdpLVJrU192NkpFT2RQa0hDTzM3Qm1uRjhNOXh6Y2tLeG9JTmFUTlJKTGR5ZTNvOUhIUFhPTlJlQWVldGhuZlN1VElmV2xrWG5IU1hWWG1POGk?oc=5",
+      "source": "The Olympian",
+      "publishedAt": "2026-11-30T18:53:00.000Z",
+      "latestAt": "2026-11-30T18:53:09.000Z",
+      "firstSeenAt": "2026-11-30T19:27:30.134Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Olympian",
+        "Reno Gazette Journal",
+        "Elko Daily Free Press"
+      ],
+      "score": 2.56
+    },
+    {
+      "id": "a891cb0d18bb",
+      "cat": "grid",
+      "kind": "news",
+      "title": "South Nashville residents concerned after repeated power outages",
+      "url": "https://www.wsmv.com/2026/11/30/south-nashville-residents-concerned-after-repeated-power-outages/",
+      "source": "WSMV",
+      "publishedAt": "2026-11-30T15:36:00.000Z",
+      "latestAt": "2026-11-30T23:36:00.000Z",
+      "firstSeenAt": "2026-11-30T21:57:51.749Z",
+      "outlets": 3,
+      "outletNames": [
+        "WKRN News 2",
+        "News Channel 5 Nashville",
+        "WSMV"
+      ],
+      "score": 2.31
+    },
+    {
+      "id": "f873123426c9",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Penn State regional campus opening delayed due to reported power outage",
+      "url": "https://www.msn.com/en-us/news/other/penn-state-regional-campus-opening-delayed-due-to-reported-power-outage/ar-AA2ixJ2T",
+      "source": "WHP CBS 21 on MSN",
+      "publishedAt": "2026-11-30T05:26:03.000Z",
+      "latestAt": "2026-12-01T01:07:38.000Z",
+      "firstSeenAt": "2026-11-30T13:41:22.905Z",
+      "outlets": 3,
+      "outletNames": [
+        "WHP CBS 21 on MSN",
+        "WHP Harrisburg",
+        "cedarnews.net"
+      ],
+      "score": 2.23
+    },
+    {
+      "id": "136872cbd132",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Penn State York opening late following power outage",
+      "url": "https://www.msn.com/en-us/news/other/penn-state-york-opening-late-following-power-outage/ar-AA2iy7Dd",
+      "source": "WPMT FOX43 on MSN",
+      "publishedAt": "2026-11-30T04:57:00.000Z",
+      "latestAt": "2026-11-30T12:57:57.000Z",
+      "firstSeenAt": "2026-11-30T13:26:18.594Z",
+      "outlets": 3,
+      "outletNames": [
+        "WPMT FOX43 on MSN",
+        "FOX43",
+        "Yahoo"
+      ],
+      "score": 2.22
+    },
+    {
+      "id": "sig:faa-stop:IAD:2026-11-30",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at IAD (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-30T16:12:02.533Z",
+      "latestAt": "2026-11-30T16:12:02.533Z",
+      "firstSeenAt": "2026-11-30T16:12:02.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "IAD",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
+    {
       "id": "fc3b7c00c4f8",
       "cat": "hacks",
       "kind": "news",
@@ -445,208 +651,6 @@
         "WUSA9"
       ],
       "score": 4.46
-    },
-    {
-      "id": "e4c3cf7268e9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline",
-      "url": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37",
-      "source": "Associated Press News",
-      "publishedAt": "2026-11-30T13:18:00.000Z",
-      "latestAt": "2026-12-01T03:07:00.000Z",
-      "firstSeenAt": "2026-12-01T02:28:39.905Z",
-      "outlets": 26,
-      "outletNames": [
-        "The Seattle Times",
-        "Associated Press News",
-        "WYFF",
-        "Ottumwa Courier",
-        "The Sun Chronicle",
-        "WINK News",
-        "Chicago Tribune",
-        "WBAL-TV",
-        "The Joplin Globe",
-        "WYFF News 4",
-        "AP News",
-        "WTOP News",
-        "Temple Daily Telegram",
-        "Herald Bulletin",
-        "@AP on X",
-        "The Batesville Daily Guard",
-        "Traverse City Record-Eagle",
-        "WISN",
-        "U.S. News & World Report",
-        "Hindustan Times on MSN",
-        "morning-times.com",
-        "The Killeen Daily Herald",
-        "chronicleonline.com",
-        "Superpower Daily",
-        "The Northern Daily Leader",
-        "KCCI 8 News"
-      ],
-      "xUrl": "https://x.com/AP/status/2127590324671308101",
-      "score": 4.45
-    },
-    {
-      "id": "sig:status:openai:2026-11-30",
-      "cat": "internet",
-      "kind": "signal",
-      "title": "OpenAI reports a major outage on its status page",
-      "url": "https://status.openai.com/",
-      "source": "OpenAI status",
-      "publishedAt": "2026-11-30T20:57:48.953Z",
-      "latestAt": "2026-11-30T20:57:48.953Z",
-      "firstSeenAt": "2026-11-30T20:57:48.953Z",
-      "outlets": 1,
-      "outletNames": [
-        "OpenAI status"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "status",
-        "indicator": "major",
-        "page": "openai",
-        "description": "Partial System Outage"
-      }
-    },
-    {
-      "id": "0c2fc58ce6c1",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Powerful 6.8 magnitude earthquake rocks southern Mexico, with no major damage reported",
-      "url": "https://www.ksat.com/news/world/2026/11/30/powerful-68-magnitude-earthquake-rocks-southern-mexico-with-no-immediate-damage-reported/",
-      "source": "KSAT",
-      "publishedAt": "2026-11-30T07:42:00.000Z",
-      "latestAt": "2026-11-30T13:49:00.000Z",
-      "firstSeenAt": "2026-12-01T03:28:58.272Z",
-      "outlets": 4,
-      "outletNames": [
-        "KSAT",
-        "UPI on MSN",
-        "Hawaii News Now",
-        "The Cincinnati Enquirer"
-      ],
-      "score": 2.82,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
-    },
-    {
-      "id": "1e178f18770a",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Tsunami warning issued after major earthquake hits Aleutians",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVmdLaWdjakkwUVo2bE1QcHlpQjVRWERKMjlkaE1qdTlKcjE3enVnNzNtcUlMRG94TFRHaHNRT2FnSzhGMTVvSm4zLVE1MDlxZDhoZHBNZ0FwVEIzbmRIZWpxd05wN0FOeDhRak5qVmJlZ01kM3RFMDNYc01lcHdLUTFlSkJHcUF1NGloemtXX2U4cnNGQWxkcDVuUUJOZ251MWlDeTFNRVpZb1hYbVVWYThPNnlOZGUzWHJSTA?oc=5",
-      "source": "WFTV",
-      "publishedAt": "2026-11-30T03:55:00.000Z",
-      "latestAt": "2026-11-30T03:55:00.000Z",
-      "firstSeenAt": "2026-11-30T07:40:24.237Z",
-      "outlets": 2,
-      "outletNames": [
-        "WFTV",
-        "Yahoo"
-      ],
-      "score": 2.62,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
-    },
-    {
-      "id": "a891cb0d18bb",
-      "cat": "grid",
-      "kind": "news",
-      "title": "South Nashville residents concerned after repeated power outages",
-      "url": "https://www.wsmv.com/2026/11/30/south-nashville-residents-concerned-after-repeated-power-outages/",
-      "source": "WSMV",
-      "publishedAt": "2026-11-30T15:36:00.000Z",
-      "latestAt": "2026-11-30T23:36:00.000Z",
-      "firstSeenAt": "2026-11-30T21:57:51.749Z",
-      "outlets": 3,
-      "outletNames": [
-        "WKRN News 2",
-        "News Channel 5 Nashville",
-        "WSMV"
-      ],
-      "score": 2.31
-    },
-    {
-      "id": "95421c9c9b2a",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Two more bird flu cases confirmed on Isle of Man",
-      "url": "https://www.msn.com/en-us/news/other/two-more-bird-flu-cases-confirmed-on-isle-of-man/ar-AA2ixgDR",
-      "source": "BBC on MSN",
-      "publishedAt": "2026-11-30T03:39:00.000Z",
-      "latestAt": "2026-11-30T17:43:52.000Z",
-      "firstSeenAt": "2026-11-30T11:40:59.675Z",
-      "outlets": 3,
-      "outletNames": [
-        "BBC",
-        "Yahoo",
-        "Nature World News"
-      ],
-      "score": 2.24
-    },
-    {
-      "id": "f873123426c9",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Penn State regional campus opening delayed due to reported power outage",
-      "url": "https://www.msn.com/en-us/news/other/penn-state-regional-campus-opening-delayed-due-to-reported-power-outage/ar-AA2ixJ2T",
-      "source": "WHP CBS 21 on MSN",
-      "publishedAt": "2026-11-30T05:26:03.000Z",
-      "latestAt": "2026-12-01T01:07:38.000Z",
-      "firstSeenAt": "2026-11-30T13:41:22.905Z",
-      "outlets": 3,
-      "outletNames": [
-        "WHP CBS 21 on MSN",
-        "WHP Harrisburg",
-        "cedarnews.net"
-      ],
-      "score": 2.23
-    },
-    {
-      "id": "sig:faa-stop:IAD:2026-11-30",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at IAD (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-11-30T16:12:02.533Z",
-      "latestAt": "2026-11-30T16:12:02.533Z",
-      "firstSeenAt": "2026-11-30T16:12:02.533Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "IAD",
-        "hub": true,
-        "nationwide": false,
-        "reason": "wind"
-      }
-    },
-    {
-      "id": "041a7915a310",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers steal 50,000+ digital keys worldwide in 10 days",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWVhBSVhxRm43TDdET2ZQMXlTbHRZWGd3XzZ2NmhFZ0lFaTJ5cFBxdmFqeFFwNlJXSEY1dnAxZXhKTG9ZeXVEY3NiSTMxZVp0X3BCT1RWN2Z6dHBRQUV6S0hFRnp4TzU3cEllVDhoV0szR1hqRlVWVHE2NDlla2xVdF9NWnhhQ1FNZFRFaFVPamNvNllNN2lVOV9VOUw4bFdydlE?oc=5",
-      "source": "NewsBytes",
-      "publishedAt": "2026-11-30T13:24:23.000Z",
-      "latestAt": "2026-11-30T20:19:40.000Z",
-      "firstSeenAt": "2026-11-30T21:27:45.509Z",
-      "outlets": 6,
-      "outletNames": [
-        "NewsBytes",
-        "Livemint",
-        "News9live",
-        "theoptimist.news",
-        "The Times of India",
-        "The Week"
-      ],
-      "score": 4.35
     },
     {
       "id": "fbd787a9ecca",
@@ -727,58 +731,29 @@
       }
     },
     {
-      "id": "1b8ccd04fccb",
+      "id": "33660acfb5dd",
       "cat": "flights",
       "kind": "news",
-      "title": "Cause of FAA systems failure that grounded flights nationwide identified, contractor says",
-      "url": "https://www.msn.com/en-us/news/other/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/ar-AA2iAeb5",
-      "source": "CNN on MSN",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "latestAt": "2026-12-01T02:24:18.000Z",
+      "title": "L3Harris blames router 'incompatibility' in US ground stop",
+      "url": "https://www.reuters.com/business/aerospace-defense/l3harris-blames-router-incompatibility-us-ground-stop-2026-12-01/",
+      "source": "Reuters",
+      "publishedAt": "2026-11-30T12:46:00.000Z",
+      "latestAt": "2026-12-01T03:40:00.000Z",
       "firstSeenAt": "2026-12-01T01:58:44.465Z",
-      "outlets": 3,
+      "outlets": 10,
       "outletNames": [
-        "CNN on MSN",
-        "KRDO",
-        "Yahoo"
+        "Reuters",
+        "Yahoo! Finance Canada",
+        "Investing.com",
+        "WKZO",
+        "marketscreener.com",
+        "Yahoo",
+        "WHTC",
+        "SRN News",
+        "TradingView",
+        "The Straits Times"
       ],
-      "score": 3.02
-    },
-    {
-      "id": "41aca44bd4f8",
-      "cat": "earth",
-      "kind": "news",
-      "title": "4.8-magnitude earthquake hits near Fallon, Nevada",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rUUJHUVJKVlc5SUdpLVJrU192NkpFT2RQa0hDTzM3Qm1uRjhNOXh6Y2tLeG9JTmFUTlJKTGR5ZTNvOUhIUFhPTlJlQWVldGhuZlN1VElmV2xrWG5IU1hWWG1POGk?oc=5",
-      "source": "The Olympian",
-      "publishedAt": "2026-11-30T18:53:00.000Z",
-      "latestAt": "2026-11-30T18:53:09.000Z",
-      "firstSeenAt": "2026-11-30T19:27:30.134Z",
-      "outlets": 3,
-      "outletNames": [
-        "The Olympian",
-        "Reno Gazette Journal",
-        "Elko Daily Free Press"
-      ],
-      "score": 2.56
-    },
-    {
-      "id": "136872cbd132",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Penn State York opening late following power outage",
-      "url": "https://www.msn.com/en-us/news/other/penn-state-york-opening-late-following-power-outage/ar-AA2iy7Dd",
-      "source": "WPMT FOX43 on MSN",
-      "publishedAt": "2026-11-30T04:57:00.000Z",
-      "latestAt": "2026-11-30T12:57:57.000Z",
-      "firstSeenAt": "2026-11-30T13:26:18.594Z",
-      "outlets": 3,
-      "outletNames": [
-        "WPMT FOX43 on MSN",
-        "FOX43",
-        "Yahoo"
-      ],
-      "score": 2.22
+      "score": 3.37
     },
     {
       "id": "a01ecd66905f",
@@ -872,6 +847,25 @@
       "quietReason": "headline mentions tsunami"
     },
     {
+      "id": "59ed5d385516",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Strong 6.8 earthquake strikes Mexico after California and Alaska chaos",
+      "url": "https://www.msn.com/en-au/news/other/strong-68-earthquake-strikes-mexico-after-california-and-alaska-chaos/ar-AA2ixDOA",
+      "source": "The Independent on MSN",
+      "publishedAt": "2026-11-30T06:31:02.000Z",
+      "latestAt": "2026-11-30T14:22:35.000Z",
+      "firstSeenAt": "2026-11-30T14:41:38.402Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Independent on MSN",
+        "TodayPress.tv"
+      ],
+      "score": 1.73,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "03bead6837a3",
       "cat": "weather",
       "kind": "news",
@@ -959,6 +953,23 @@
       "score": 1.39
     },
     {
+      "id": "9859809d84d3",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Two more cases of bird flu confirmed at sites near Driffield in East Yorkshire",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtUGpUUy1JUHNVT2hUdmhUSy1wMjRVbXdDa2dTQ0tuSm85cWxVX21VT1NOQ1lBZ1kxamtrTl9OY2txcHBvVHhtQUNmTmdsNDd2YndTcXRZLURKdTg?oc=5",
+      "source": "BBC",
+      "publishedAt": "2026-11-30T09:03:04.000Z",
+      "latestAt": "2026-11-30T09:03:08.000Z",
+      "firstSeenAt": "2026-12-01T03:43:51.782Z",
+      "outlets": 2,
+      "outletNames": [
+        "BBC",
+        "Yahoo News Australia"
+      ],
+      "score": 1.38
+    },
+    {
       "id": "d83a6245ef96",
       "cat": "hacks",
       "kind": "news",
@@ -980,6 +991,26 @@
       "score": 3.11
     },
     {
+      "id": "1b8ccd04fccb",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Cause of FAA systems failure that grounded flights nationwide identified, contractor says",
+      "url": "https://www.msn.com/en-us/news/other/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/ar-AA2iAeb5",
+      "source": "CNN on MSN",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "latestAt": "2026-12-01T03:30:00.000Z",
+      "firstSeenAt": "2026-12-01T01:58:44.465Z",
+      "outlets": 3,
+      "outletNames": [
+        "CNN on MSN",
+        "KRDO",
+        "Yahoo"
+      ],
+      "trending": 1000,
+      "trendTerm": "faa",
+      "score": 3.02
+    },
+    {
       "id": "44806d4a3e4a",
       "cat": "hacks",
       "kind": "news",
@@ -997,27 +1028,6 @@
         "Yahoo Finance Singapore"
       ],
       "score": 2.9
-    },
-    {
-      "id": "33660acfb5dd",
-      "cat": "flights",
-      "kind": "news",
-      "title": "L3Harris blames router 'incompatibility' in US ground stop",
-      "url": "https://www.reuters.com/business/aerospace-defense/l3harris-blames-router-incompatibility-us-ground-stop-2026-12-01/",
-      "source": "Reuters",
-      "publishedAt": "2026-11-30T12:46:00.000Z",
-      "latestAt": "2026-12-01T02:49:00.000Z",
-      "firstSeenAt": "2026-12-01T01:58:44.465Z",
-      "outlets": 6,
-      "outletNames": [
-        "Reuters",
-        "Yahoo! Finance Canada",
-        "Investing.com",
-        "WKZO",
-        "marketscreener.com",
-        "Yahoo"
-      ],
-      "score": 2.8
     },
     {
       "id": "2bff4a8e56ab",
@@ -1179,24 +1189,6 @@
       "score": 2.13
     },
     {
-      "id": "64603a455c3e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "India second worst hit as hackers steal over 50,000 digital keys",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWWJ1WXZBNDJBXzJ1d3l6WEpvNzMxUy1MX29KS0VLV054VE1BWHh1N1RLbzMxUmJoUHdfUHBYeTVjSGZlczAtVlg5NDgtSFk0dVRhcHBtejZZdmZyMUhpTXkyYjByQTBaZGc4UnU5UDJzYmlpNWJhU3Y1MzNaZmJnOWhnUTRIUEFSQmJjTDFtTC1sUU1aX3dyNmZKSlB1WjByU29iNUtLaTlzMVVOODdDNm55ekY3aWxYSTNjY0wyTTd1S3JZOTQyenB0ak5MOWRnWWZ4YjUwSzJrcWt4S3RhR1Z3Y9IB6AFBVV95cUxNd0NYX3NmV2JwdkJVWURWSW1QQ2dXM2pxYTI4Y0N6RFRCUmdNdGpUbklHYVI3aWpLNm95WFRmMmFzdi1DQ3RJSXZNdHdBNEpfWUdpeDQ3ZVRoUXdVd2F6MmdVcDRMdXVkUHhabFRxTlA4MWt4YzdLVEZXc2M3NHNmcHpiY1lBb20yVjFYT01KQ2F0UjVVb3FRN2xlOUQ2RVJEYVRZVXNoQ0h0Q3ZCdEdSdFJScVdQc3lWNXVPUHlCQlBmZTJRYTVDS2VNZFJjbWQ0UEdGd3RJZmpzV0NCbWc5V3ZnVWU1THdl?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-11-30T14:53:00.000Z",
-      "latestAt": "2026-12-01T02:11:11.000Z",
-      "firstSeenAt": "2026-12-01T03:13:46.126Z",
-      "outlets": 3,
-      "outletNames": [
-        "The Times of India",
-        "theoptimist.news",
-        "ET Datacenters"
-      ],
-      "score": 2.05
-    },
-    {
       "id": "59eee45cded3",
       "cat": "hacks",
       "kind": "news",
@@ -1282,23 +1274,6 @@
       "score": 1.82
     },
     {
-      "id": "24ec5d888ae2",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "College Board probes suspected AI cyberattack that exposed some user data",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNSGZmNF9nS1JuV1I2TUJkX2drVUNjOEhSa3VzckR5eHFzYVY1clU2MF8yWjZKNmRxTmZrVWFnS2pVT3h0NnVlWHJTRGRnRTdaWkN2Qzc1dnlJVkZLYllKQzI1dkkyRVpZcmJtQ1N5TWVua3dpNWlrT2JPZFhuT1B1RkN5UHdjOHF4ZUFpY2pEOWVnTHRhcURYOGt6N3gtMUtZVHNGVTdRYUFhank1cHppd1lzUE5UVnBqVEdpWlkybkVLRU9xRm94dFFEaEh1UkdKbVB4dDc3bkJxaTE0UVN6RFB3R2Z6UTdERmNHRFhwVWFQcFhHcDlOZDYyb045R2VrSWRxUkdDTHV5SjZQU0pCQzcyM3VPRy02cDZOT0lZY1ppbDEyM2lmalBDYVFUUFVFYUhCbVpnMGE2RXhfMFFaSEZhRGFiT0xzTHk0b2t6aG1laEZ2dDRTcnVlVGJUZXBF?oc=5",
-      "source": "FOX 8 TV",
-      "publishedAt": "2026-11-30T20:14:22.000Z",
-      "latestAt": "2026-11-30T22:27:42.000Z",
-      "firstSeenAt": "2026-12-01T03:13:46.126Z",
-      "outlets": 2,
-      "outletNames": [
-        "FOX 8 TV",
-        "wtvcfox"
-      ],
-      "score": 1.77
-    },
-    {
       "id": "9c4724c3b75f",
       "cat": "grid",
       "kind": "news",
@@ -1314,25 +1289,6 @@
         "Audacy"
       ],
       "score": 1.75
-    },
-    {
-      "id": "59ed5d385516",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Strong 6.8 earthquake strikes Mexico after California and Alaska chaos",
-      "url": "https://www.msn.com/en-au/news/other/strong-68-earthquake-strikes-mexico-after-california-and-alaska-chaos/ar-AA2ixDOA",
-      "source": "The Independent on MSN",
-      "publishedAt": "2026-11-30T06:31:02.000Z",
-      "latestAt": "2026-11-30T14:22:35.000Z",
-      "firstSeenAt": "2026-11-30T14:41:38.402Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Independent on MSN",
-        "TodayPress.tv"
-      ],
-      "score": 1.73,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "f69ae5eeb117",
@@ -1520,23 +1476,6 @@
         "ACHR News"
       ],
       "score": 1.68
-    },
-    {
-      "id": "a48615c41c06",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nonprofit College Board investigating possible AI cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzdqWHZFZDJrOWtEcFRhaUZ0ckUzNTdBX0hIRXo3SXVpTjQ5OG9xclhwN3BqN0ZtUVhvWFhNckdyQnR4Q0xTcl84cTJOMHU2VEl3Z3JMUEJ2Qnh6NnZwZVZuejhtZ196WGEzc0pLYnk0U1M3dzJtYmgwVC1VM2J4Mm1uMG9fdENCOTJQTmJVb2tITmlmbGNlMF9YR0lfVDdMOXg5bWxMZlBnbU00NGpWZDBmNXRfZVdHLWfSAb8BQVVfeXFMTS1yQUtremxfbE9JbEhsVnN2TTRFVE5mN28wZTM2bXR4QWk4MTRRai1UUjEyZ1VPQkhkelBvblhxR1c3TWFpdVhtZURQRzVYLWxUOXd0aDhtUE1QeWdFUFgzQ2tuMVB5UllTcFJPeG9JWU80RGdkM0VZREtIU2F5M2dVZEN5aXY0RENZWDJNTHQ2NE1qNmUzXzJZLVlxc0RBa3JoOVdKeG1KU2Y0T2x0NkpZM0U4SnE4bXUydFdMczA?oc=5",
-      "source": "upi",
-      "publishedAt": "2026-11-30T16:58:28.000Z",
-      "latestAt": "2026-11-30T18:18:09.000Z",
-      "firstSeenAt": "2026-12-01T03:13:46.126Z",
-      "outlets": 2,
-      "outletNames": [
-        "upi",
-        "ABC News - Breaking News, Latest News and Videos"
-      ],
-      "score": 1.66
     },
     {
       "id": "ca7f9dc69a4b",
@@ -1781,12 +1720,14 @@
       "url": "https://www.msn.com/en-us/news/other/faa-contractor-says-routers-incompatibility-led-to-nationwide-ground-stop/ar-AA2iAGpw",
       "source": "The Washington Post on MSN",
       "publishedAt": "2026-11-30T19:10:43.000Z",
-      "latestAt": "2026-12-01T03:13:13.000Z",
+      "latestAt": "2026-12-01T03:30:00.000Z",
       "firstSeenAt": "2026-12-01T03:13:46.126Z",
       "outlets": 1,
       "outletNames": [
         "The Washington Post"
       ],
+      "trending": 1000,
+      "trendTerm": "faa",
       "score": 1.21
     },
     {
@@ -1884,6 +1825,38 @@
         "The Nightly"
       ],
       "score": 1.04
+    },
+    {
+      "id": "a6aded5a2d60",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada says hackers using AI tools got into federal networks over several weeks",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZDJabWFTeHBmbk94Z3phQlJnQ01NSW1WZi02VzlNNHJReUdhY2JoMWhwbUN0bUU2cmVfQjltSFdXbHhiem9QdThIdnVKU1hIZGItT1ZoMFFQTGdVVGtWNjVPMnhsXzNzNklCVmNmNlFTaEg4V3ltTXQtWHotSE4xV1ByNTNiTjB2eS1sczFaRFRfUXNpRm9ULVdDczNKYjFjcUE?oc=5",
+      "source": "MLQ.ai",
+      "publishedAt": "2026-12-01T03:43:17.000Z",
+      "latestAt": "2026-12-01T03:43:17.000Z",
+      "firstSeenAt": "2026-12-01T03:43:51.782Z",
+      "outlets": 1,
+      "outletNames": [
+        "MLQ.ai"
+      ],
+      "score": 1
+    },
+    {
+      "id": "a1a85b167d04",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Contractor Blames Router Conflict for FAA Ground Stop",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wbHVCSERzMWk2WFZZRmhHMnhUbFF0REJCT2NMQnhiR3NHZHp6aWFObUdVWFItLXpseG01OXdwMVpKRlJWbi1QZ0YwZFpvUGpGVHBKWndsS3J3YkYwRzhqbjJzV0VUdEFEeTdjY3pjWTcxaDR6ek1MQVltYS1zUQ?oc=5",
+      "source": "Newsmax",
+      "publishedAt": "2026-12-01T03:26:25.000Z",
+      "latestAt": "2026-12-01T03:26:25.000Z",
+      "firstSeenAt": "2026-12-01T03:43:51.782Z",
+      "outlets": 1,
+      "outletNames": [
+        "Newsmax"
+      ],
+      "score": 1
     },
     {
       "id": "71538f9f2393",
@@ -2018,6 +1991,24 @@
       "score": 1
     },
     {
+      "id": "ddd52b91675c",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Oregon officials monitoring Alaska earthquake, say no tsunami threat to state",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTXhhZndWLWYyNFBlMlM3ZWMwaEtjcWVsbGxUVTE0YUxOSF9hTUtseWRaNHFrWXVzSkJqTU5xUkNmSVBydUZKbjJqWlFNcVNyNlg3VVFaYnlBellXZF9HUWduWGRhYWl4SWVuWDctLTNIN0luTW4yLUt1Ri1GYUFjSWo1c2diYVRhVVcxVDRJNkJKWVpEbzN1TGoyTW1BcTVHWUc1ZFJTQURRVGVKZHFSM3NqejRJWmMwWTg3REpDSnNrbmNpMHhzU25YUkM4MkNlVDcwWHFFV1BMa1dRb0ZtSGpxSm5HXzJwWFFVQ0VzWU5PWmlCem13cg?oc=5",
+      "source": "KGW",
+      "publishedAt": "2026-11-30T04:22:00.000Z",
+      "latestAt": "2026-11-30T04:22:00.000Z",
+      "firstSeenAt": "2026-11-30T04:39:58.887Z",
+      "outlets": 1,
+      "outletNames": [
+        "KGW"
+      ],
+      "score": 1,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
+    },
+    {
       "id": "97c349bca976",
       "cat": "markets",
       "kind": "news",
@@ -2128,6 +2119,22 @@
         "The New York Times"
       ],
       "score": 0.81
+    },
+    {
+      "id": "744922310dc5",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bird flu has affected over 208 million birds. Bioxytran's compound showed lab activity against the virus.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFZwN0tkX1lPZTRseTljWmw1TkdXbVdTcC1DejdnT21mVHhmOGI5MG9teFd6MUxpeVRXaHk0NG1KdjhWX1JpTjhjcVJlR3lSR2h6bWt2dDVrNEp0dWZJTmljaDQzRUxJaEZQZ2Q0M3hPWEtuUENzMXdDN213cjFBTWhfc3MwUHRYTGVuZ0pTbmZsNVM2bWRxZnltVGx2ZlNhc1h1bGwtU0hnMXRUUDVNNzVuQVVZaWx6dGtZRjlBZw?oc=5",
+      "source": "Stock Titan",
+      "publishedAt": "2026-11-30T13:00:00.000Z",
+      "latestAt": "2026-11-30T13:00:00.000Z",
+      "firstSeenAt": "2026-12-01T03:43:51.782Z",
+      "outlets": 1,
+      "outletNames": [
+        "Stock Titan"
+      ],
+      "score": 0.75
     }
   ]
 }
