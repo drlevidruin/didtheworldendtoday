@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-01T07:14:21.532Z",
+  "buildTime": "2026-12-01T07:29:29.119Z",
   "etDate": "2026-12-01",
-  "etStamp": "2026-12-01 02:14 ET",
+  "etStamp": "2026-12-01 02:29 ET",
   "score": 79,
   "fired": [
     "flights",
@@ -53,12 +53,12 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1226,
-  "lastSuccessAt": "2026-12-01T07:14:21.532Z",
+  "headlinesRead": 1107,
+  "lastSuccessAt": "2026-12-01T07:29:29.119Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 38,
-    "flights": 15,
+    "hacks": 39,
+    "flights": 14,
     "earth": 7,
     "internet": 4,
     "grid": 17,
@@ -141,8 +141,8 @@
         {
           "id": "zoom",
           "name": "Zoom",
-          "indicator": "maintenance",
-          "description": "Service Under Maintenance"
+          "indicator": "minor",
+          "description": "Partially Degraded Service"
         },
         {
           "id": "coinbase",
@@ -189,15 +189,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 934,
-      "error": null,
-      "lastOkAt": "2026-12-01T07:14:21.532Z"
+      "count": 808,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 23 of 26 queries)",
+      "lastOkAt": "2026-12-01T07:29:29.119Z"
     },
     "bing": {
       "ok": true,
-      "count": 261,
+      "count": 268,
       "error": null,
-      "lastOkAt": "2026-12-01T07:14:21.532Z"
+      "lastOkAt": "2026-12-01T07:29:29.119Z"
     },
     "gdelt": {
       "ok": false,
@@ -209,37 +209,37 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-01T07:14:21.532Z"
+      "lastOkAt": "2026-12-01T07:29:29.119Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-01T07:14:21.532Z"
+      "lastOkAt": "2026-12-01T07:29:29.119Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T07:14:21.532Z"
+      "lastOkAt": "2026-12-01T07:29:29.119Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T07:14:21.532Z"
+      "lastOkAt": "2026-12-01T07:29:29.119Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T07:14:21.532Z"
+      "lastOkAt": "2026-12-01T07:29:29.119Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T07:14:21.532Z"
+      "lastOkAt": "2026-12-01T07:29:29.119Z"
     },
     "x": {
       "ok": true,
@@ -252,13 +252,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T07:14:21.532Z"
+      "lastOkAt": "2026-12-01T07:29:29.119Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T07:14:21.532Z"
+      "lastOkAt": "2026-12-01T07:29:29.119Z"
     }
   },
   "stories": [
@@ -651,9 +651,9 @@
       "url": "https://www.reuters.com/business/aerospace-defense/l3harris-blames-router-incompatibility-us-ground-stop-2026-12-01/",
       "source": "Reuters",
       "publishedAt": "2026-11-30T12:46:00.000Z",
-      "latestAt": "2026-12-01T06:10:00.000Z",
+      "latestAt": "2026-12-01T07:28:07.000Z",
       "firstSeenAt": "2026-12-01T01:58:44.465Z",
-      "outlets": 21,
+      "outlets": 23,
       "outletNames": [
         "Reuters",
         "Yahoo! Finance Canada",
@@ -675,12 +675,14 @@
         "cwibc.co.id",
         "@Reuters on X",
         "Limapagi",
-        "The Lufkin Daily News"
+        "The Lufkin Daily News",
+        "Benzinga",
+        "Digg"
       ],
       "xUrl": "https://x.com/Reuters/status/2127625006712594855",
       "trending": 5000,
       "trendTerm": "faa",
-      "score": 4.2
+      "score": 4.31
     },
     {
       "id": "42d02897fe87",
@@ -692,7 +694,7 @@
       "publishedAt": "2026-11-30T12:51:29.000Z",
       "latestAt": "2026-11-30T15:33:38.000Z",
       "firstSeenAt": "2026-12-01T05:14:09.463Z",
-      "outlets": 15,
+      "outlets": 16,
       "outletNames": [
         "BBC",
         "Yahoo",
@@ -708,9 +710,10 @@
         "cedarnews.net",
         "RTE.ie",
         "Edinburgh News",
-        "The Mirror"
+        "The Mirror",
+        "Ireland Live News"
       ],
-      "score": 3.57
+      "score": 3.64
     },
     {
       "id": "sig:faa-stop:TEB:2026-11-30",
@@ -766,6 +769,24 @@
         "Global Village Space"
       ],
       "score": 3.29
+    },
+    {
+      "id": "1ff817951ef4",
+      "cat": "grid",
+      "kind": "news",
+      "title": "\"It's Very Unsettling\": Troy Aikman Makes Honest Admission About Power Outage During ESPN Broadcast Amid Joe Buck Feud",
+      "url": "https://sports.yahoo.com/nfl/articles/very-unsettling-troy-aikman-makes-041912561.html",
+      "source": "Yahoo Sports",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "latestAt": "2026-12-01T06:30:00.000Z",
+      "firstSeenAt": "2026-12-01T07:14:21.532Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo Sports",
+        "NewsBreak: Local News & Alerts",
+        "AOL.com"
+      ],
+      "score": 1.93
     },
     {
       "id": "96d2a919ebd7",
@@ -835,23 +856,6 @@
         "Audacy"
       ],
       "score": 1.75
-    },
-    {
-      "id": "f69ae5eeb117",
-      "cat": "grid",
-      "kind": "news",
-      "title": "More than 9,000 Tacoma customers lose power as 50+ mph winds hit Puget Sound",
-      "url": "https://www.msn.com/en-us/news/other/more-than-9000-tacoma-customers-lose-power-as-50-mph-winds-hit-puget-sound/ar-AA2izNUx",
-      "source": "KIRO 7 News Seattle on MSN",
-      "publishedAt": "2026-11-30T14:43:15.000Z",
-      "latestAt": "2026-11-30T22:43:15.000Z",
-      "firstSeenAt": "2026-11-30T23:13:03.766Z",
-      "outlets": 2,
-      "outletNames": [
-        "KIRO 7 News Seattle on MSN",
-        "MyNorthwest.com"
-      ],
-      "score": 1.72
     },
     {
       "id": "639dfc28d690",
@@ -1075,6 +1079,25 @@
       "score": 2.79
     },
     {
+      "id": "2755d0ef8c09",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Sensational claims false: Rajya Sabha Secretariat sources dismiss reports of data breach",
+      "url": "https://www.msn.com/en-in/news/other/sensational-claims-false-rajya-sabha-secretariat-sources-dismiss-reports-of-data-breach/ar-AA2iBB5z",
+      "source": "Press Trust of India on MSN",
+      "publishedAt": "2026-11-30T23:09:00.000Z",
+      "latestAt": "2026-12-01T07:01:32.000Z",
+      "firstSeenAt": "2026-12-01T07:14:21.532Z",
+      "outlets": 4,
+      "outletNames": [
+        "The New Indian Express",
+        "Deccan Herald",
+        "Press Trust of India on MSN",
+        "ThePrint"
+      ],
+      "score": 2.6
+    },
+    {
       "id": "9bfd18c8b1fd",
       "cat": "hacks",
       "kind": "news",
@@ -1255,23 +1278,6 @@
       "score": 1.99
     },
     {
-      "id": "2755d0ef8c09",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "'Sensational claims false': Rajya Sabha Secretariat dismisses reports of data breach",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMEJ5NDlRdXZOcFJTYVNuNEZwdEl3OGRkN2N6LUlxN1ZWcmpBUTlsazFWazRDN2UyVkI3SmFuejd4NkNNRkQtR0hUMHNWY1NaOGJnSmNJODlPa0MyRzNHdXV3OXFTUG41Q3phQy1EblAtUDlSSDQyb0tQQjJiR3I5a19pLUVFNnlZclprQVNrQk56UFFNNThLSXRVS1F6SGNKOGtNY3N3dFRHVDdKZDZVSmxqWTk3eURyb0xpclZIMUpVVktiTWdYSEpjSDVTMUnSAdwBQVVfeXFMTjFna0N4MUdVZUlIc3lMQlJQQzYxdzlacVY3bWhSWW1LN3JvQUVJdExFTnFnT25yR3ZaZ2dMeTdRZnpneG5wZlRubWd5cmRDU3BENDZGMjJadnB2eGNZdkI2c2kyUDNaaVZfYVd2QTdfaHRUWnFXREp0WUpRS2F4ZnN3dlVIUU1PQXI0WktxNDAwWTV3enVrOURBTEpZRFE2WVlPQ1Z2MS1ZT1g2Rm52QWRINnZDWWVaekVpZ1dKblktSUpIOC1yOE0zQTdOZEo4c0t0WG5DRzRlNEdZMg?oc=5",
-      "source": "The New Indian Express",
-      "publishedAt": "2026-12-01T05:35:25.000Z",
-      "latestAt": "2026-12-01T07:01:32.000Z",
-      "firstSeenAt": "2026-12-01T07:14:21.532Z",
-      "outlets": 2,
-      "outletNames": [
-        "The New Indian Express",
-        "Deccan Herald"
-      ],
-      "score": 1.95
-    },
-    {
       "id": "280d88ac8e42",
       "cat": "hacks",
       "kind": "news",
@@ -1306,25 +1312,6 @@
       "score": 1.93
     },
     {
-      "id": "4d7c6ff96089",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "College Board investigating possible AI cyberattack that exposed user data",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOEQ1OG9XZXE0QzRyMkRVRGw4eXV2a1JFcDR5c3dlZHAzTjBxWGlLeU1CazctV2JneXFCMUllMVIteVB6TVpPYndyVS1HUjVucl9JazF2WUpxWl9mcEc2RkJPdy1KckFvM1dESmZpNjQwb29qRkZyTG41Z19BMFZ0VGdnVzZ4UVJPOVdkM2FtVTVwNlZ0UDR4VjVxR1BxSUE0?oc=5",
-      "source": "WWAYTV3",
-      "publishedAt": "2026-11-30T07:27:07.000Z",
-      "latestAt": "2026-11-30T22:27:42.000Z",
-      "firstSeenAt": "2026-12-01T05:14:09.463Z",
-      "outlets": 4,
-      "outletNames": [
-        "WWAYTV3",
-        "wtvcfox",
-        "USA Today",
-        "ABC7 Chicago"
-      ],
-      "score": 1.91
-    },
-    {
       "id": "e52e0addd411",
       "cat": "hacks",
       "kind": "news",
@@ -1340,6 +1327,23 @@
         "Reuters"
       ],
       "score": 1.82
+    },
+    {
+      "id": "f69ae5eeb117",
+      "cat": "grid",
+      "kind": "news",
+      "title": "More than 9,000 Tacoma customers lose power as 50+ mph winds hit Puget Sound",
+      "url": "https://www.msn.com/en-us/news/other/more-than-9000-tacoma-customers-lose-power-as-50-mph-winds-hit-puget-sound/ar-AA2izNUx",
+      "source": "KIRO 7 News Seattle on MSN",
+      "publishedAt": "2026-11-30T14:43:15.000Z",
+      "latestAt": "2026-11-30T22:43:15.000Z",
+      "firstSeenAt": "2026-11-30T23:13:03.766Z",
+      "outlets": 2,
+      "outletNames": [
+        "KIRO 7 News Seattle on MSN",
+        "MyNorthwest.com"
+      ],
+      "score": 1.72
     },
     {
       "id": "25b923b84d41",
@@ -1512,23 +1516,6 @@
       "score": 1.55
     },
     {
-      "id": "1ff817951ef4",
-      "cat": "grid",
-      "kind": "news",
-      "title": "\"It's Very Unsettling\": Troy Aikman Makes Honest Admission About Power Outage During ESPN Broadcast Amid Joe Buck Feud",
-      "url": "https://sports.yahoo.com/nfl/articles/very-unsettling-troy-aikman-makes-041912561.html",
-      "source": "Yahoo Sports",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "latestAt": "2026-12-01T05:04:58.000Z",
-      "firstSeenAt": "2026-12-01T07:14:21.532Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Sports",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.49
-    },
-    {
       "id": "b8bfbafcff27",
       "cat": "earth",
       "kind": "news",
@@ -1546,22 +1533,6 @@
       "score": 1.45,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
-    },
-    {
-      "id": "fe35212dafe5",
-      "cat": "flights",
-      "kind": "news",
-      "title": "L3Harris Identifies Glitch Behind Nationwide FAA Ground Stop That Disrupted 18,000 Flights, Flags ‘Incomp",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNUFVxTzQwb2hfUGloWmd6TUZxM0xaQTI3VmRkdHFzV1l5OFNodEctbndMdXdmSWc4MDFQMHdIV3dLOVNqRWRXeWxMWVlfYnJ3d3JZclQxcWI3Z1FwYXE1U3VYOHZhVXBSWXY5Sm56QmtHWnR1TTIzNjBsa0xBRnVSMERwc0JIS2NIeDREQlhVR3R3cGdLTEZScWJaUDFDNWVLUnpqVTlDMTN5elI3czZGU2lpMTkwTFAzTW5ONlVEc2VVTDVqNGZYZUJxbnZ0ZFpfWl9YWGRwTkdjN2czYkF4eVN1elVUUWVtYWZoZkMxNHZacUpVV2JDTzhzeEhBMXhhY2dSSVpMOHFrUHZUN3hZQzg0QW9HWjRsMjJrZEcxNW1CX0VRdFBncld3?oc=5",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-01T05:20:46.000Z",
-      "latestAt": "2026-12-01T05:20:46.000Z",
-      "firstSeenAt": "2026-12-01T05:29:06.904Z",
-      "outlets": 1,
-      "outletNames": [
-        "Benzinga"
-      ],
-      "score": 1.4
     },
     {
       "id": "915a1e986c16",
@@ -1789,6 +1760,22 @@
       "score": 1.01
     },
     {
+      "id": "5c3bb66c0f51",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hong Kong Plans Data-Breach Fines as Hacking Incidents Surge",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMGN0dUFDd3V4N3ZVZjBWTzZHQkdrWGtRa0VBbnlxWjRCREEwb2xBZ2k5V1lPVDBSUWlnd0EyUHVpUVFWbDZpbWl4NWVCY25tcFBjTlduT0puNDdxN0lQUFp1dTI1bkMydDl0WTdOb3oyNFFzWlZkVlRGaUhDbFctdjJISXJqTVNUaXBvT2FTNWlSNTZRbGZnWjlpWi11bnE0SC1qVUx6WWRtWV9Sckh2cG03b3ZTUQ?oc=5",
+      "source": "Caixin Global",
+      "publishedAt": "2026-12-01T07:13:00.000Z",
+      "latestAt": "2026-12-01T07:13:00.000Z",
+      "firstSeenAt": "2026-12-01T07:29:29.119Z",
+      "outlets": 1,
+      "outletNames": [
+        "Caixin Global"
+      ],
+      "score": 1
+    },
+    {
       "id": "ba4581546190",
       "cat": "hacks",
       "kind": "news",
@@ -1897,6 +1884,22 @@
       "outlets": 1,
       "outletNames": [
         "OFFGRID Survival"
+      ],
+      "score": 1
+    },
+    {
+      "id": "ff920499f346",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada’s suspected AI-assisted cyberattack: permit portal restored, more shutdowns possible",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9IZ0U2WVFveEVCQ0ktMWRGR0VvRHpWYkdPcm9pY1hWMWZUb2RhdW9mSnE2bk9sak1JTmpN?oc=5",
+      "source": "Howl.Link",
+      "publishedAt": "2026-12-01T04:46:12.000Z",
+      "latestAt": "2026-12-01T04:46:12.000Z",
+      "firstSeenAt": "2026-12-01T04:59:06.205Z",
+      "outlets": 1,
+      "outletNames": [
+        "Howl.Link"
       ],
       "score": 1
     },
