@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-01T15:46:03.278Z",
+  "buildTime": "2026-12-01T16:01:09.931Z",
   "etDate": "2026-12-01",
-  "etStamp": "2026-12-01 10:46 ET",
+  "etStamp": "2026-12-01 11:01 ET",
   "score": 74,
   "fired": [
     "flights",
@@ -48,14 +48,14 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 580,
-  "lastSuccessAt": "2026-12-01T15:46:03.278Z",
+  "headlinesRead": 296,
+  "lastSuccessAt": "2026-12-01T16:01:09.931Z",
   "rollingFallback": false,
   "cats": {
     "flights": 25,
-    "hacks": 43,
+    "hacks": 44,
     "internet": 5,
-    "earth": 4,
+    "earth": 3,
     "grid": 6,
     "weather": 3,
     "germs": 4,
@@ -164,9 +164,9 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
-      "headlines": 30,
+      "headlines": 29,
       "matched": 0,
       "tripAt": 3,
       "tripped": false,
@@ -182,16 +182,16 @@
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 339,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 11 of 26 queries)",
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-01T15:46:03.278Z"
     },
     "bing": {
       "ok": true,
-      "count": 207,
-      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-01T15:46:03.278Z"
+      "count": 264,
+      "error": null,
+      "lastOkAt": "2026-12-01T16:01:09.931Z"
     },
     "gdelt": {
       "ok": false,
@@ -203,37 +203,37 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-01T15:46:03.278Z"
+      "lastOkAt": "2026-12-01T16:01:09.931Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T15:46:03.278Z"
+      "lastOkAt": "2026-12-01T16:01:09.931Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T15:46:03.278Z"
+      "lastOkAt": "2026-12-01T16:01:09.931Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T15:46:03.278Z"
+      "lastOkAt": "2026-12-01T16:01:09.931Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T15:46:03.278Z"
+      "lastOkAt": "2026-12-01T16:01:09.931Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T15:46:03.278Z"
+      "lastOkAt": "2026-12-01T16:01:09.931Z"
     },
     "x": {
       "ok": true,
@@ -244,15 +244,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-01T15:46:03.278Z"
+      "lastOkAt": "2026-12-01T16:01:09.931Z"
     },
     "topstories": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-01T15:46:03.278Z"
+      "lastOkAt": "2026-12-01T16:01:09.931Z"
     }
   },
   "stories": [
@@ -288,33 +288,6 @@
       "score": 6.04
     },
     {
-      "id": "1b8ccd04fccb",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Cause of FAA systems failure that grounded flights nationwide identified, contractor says",
-      "url": "https://www.msn.com/en-us/news/other/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/ar-AA2iAeb5",
-      "source": "CNN on MSN",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "latestAt": "2026-12-01T15:14:00.000Z",
-      "firstSeenAt": "2026-12-01T01:58:44.465Z",
-      "outlets": 10,
-      "outletNames": [
-        "CNN on MSN",
-        "KRDO",
-        "Yahoo",
-        "The Washington Post",
-        "MEAWW News",
-        "KIRO 7 News Seattle",
-        "Boston 25 News",
-        "WPSD Local 6",
-        "KVUE",
-        "MassLive"
-      ],
-      "trending": 5000,
-      "trendTerm": "faa",
-      "score": 5.04
-    },
-    {
       "id": "sig:faa-stop:SAN:2026-11-30",
       "cat": "flights",
       "kind": "signal",
@@ -335,6 +308,29 @@
         "hub": true,
         "nationwide": false,
         "reason": "airport volume"
+      }
+    },
+    {
+      "id": "sig:faa-stop:IAD:2026-11-30",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at IAD (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-11-30T16:12:02.533Z",
+      "latestAt": "2026-11-30T16:12:02.533Z",
+      "firstSeenAt": "2026-11-30T16:12:02.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "IAD",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
       }
     },
     {
@@ -450,26 +446,6 @@
       "score": 2.56
     },
     {
-      "id": "1ff817951ef4",
-      "cat": "grid",
-      "kind": "news",
-      "title": "\"It's Very Unsettling\": Troy Aikman Makes Honest Admission About Power Outage During ESPN Broadcast Amid Joe Buck Feud",
-      "url": "https://sports.yahoo.com/nfl/articles/very-unsettling-troy-aikman-makes-041912561.html",
-      "source": "Yahoo Sports",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "latestAt": "2026-12-01T07:41:03.000Z",
-      "firstSeenAt": "2026-12-01T07:14:21.532Z",
-      "outlets": 5,
-      "outletNames": [
-        "Yahoo Sports",
-        "NewsBreak: Local News & Alerts",
-        "AOL.com",
-        "EssentiallySports",
-        "Yardbarker"
-      ],
-      "score": 2.48
-    },
-    {
       "id": "034b129742db",
       "cat": "earth",
       "kind": "news",
@@ -487,26 +463,6 @@
       "score": 2.41,
       "quiet": true,
       "quietReason": "headline mentions fire"
-    },
-    {
-      "id": "3d5c1f1e1ed8",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Washington’s quake risk is not raised after Alaska’s magnitude 7.4 earthquake",
-      "url": "https://www.yahoo.com/news/science/articles/washington-quake-risk-not-raised-024110450.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "latestAt": "2026-12-01T02:41:00.000Z",
-      "firstSeenAt": "2026-12-01T03:58:51.553Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "KING5.com",
-        "KGW"
-      ],
-      "score": 2.07,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "11ff7cdfb552",
@@ -543,27 +499,38 @@
       "score": 1.89
     },
     {
-      "id": "sig:faa-stop:IAD:2026-11-30",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at IAD (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-11-30T16:12:02.533Z",
-      "latestAt": "2026-11-30T16:12:02.533Z",
-      "firstSeenAt": "2026-11-30T16:12:02.533Z",
-      "outlets": 1,
+      "id": "f8e1a8141321",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Pretoria court hearings halted by transformer power outage",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDk2QWtZWFVvRnJBVlV5VUR5RjdGakkxWE4zRVlXcFpjQUw2X3BRaWNZdTZycTU1RXhOUktCb21WTHUySTVWM2ItR1NfSExfWlR5SXpsdTRPZmJpSVJDYk9SRW9HclEzd1lIOFBycExPcnI5U0Z6bTAwTzZ1RGh0S05mNGx6V0xueEhFQXpyUHFDZ0gwYXlfMkxsUFg1ZU1DNzJF?oc=5",
+      "source": "Sowetan",
+      "publishedAt": "2026-12-01T08:56:44.000Z",
+      "latestAt": "2026-12-01T08:56:44.000Z",
+      "firstSeenAt": "2026-12-01T13:45:33.533Z",
+      "outlets": 2,
       "outletNames": [
-        "FAA"
+        "Sowetan",
+        "TimesLIVE"
       ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "IAD",
-        "hub": true,
-        "nationwide": false,
-        "reason": "wind"
-      }
+      "score": 1.84
+    },
+    {
+      "id": "9af25fe572fa",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Apple Pay Goes Down for Thousands, Downdetector Shows",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV1pxN1o4MWNmczFCdTNmOVF4RTdnMHVBM2dmdmt1bGxQMGFQN0FwSUliUGlDVkhQOUR3VlBLMExHLXQ4MmpoLXYya2Z6Skp4S044OUZOYlRhZnA5MS16NHRRcFpEdFlIbWhrX2FjVW1nS2EzUGdLbEItM3ZBd01MY0J3c2NfaWp5eEgw?oc=5",
+      "source": "GV Wire",
+      "publishedAt": "2026-12-01T00:56:00.000Z",
+      "latestAt": "2026-12-01T05:49:38.000Z",
+      "firstSeenAt": "2026-12-01T06:59:23.304Z",
+      "outlets": 2,
+      "outletNames": [
+        "GV Wire",
+        "qwer.ro"
+      ],
+      "score": 1.8
     },
     {
       "id": "cf1bb29f6625",
@@ -663,38 +630,21 @@
       "score": 2.58
     },
     {
-      "id": "f8e1a8141321",
-      "cat": "grid",
+      "id": "4d5f9d384b78",
+      "cat": "flights",
       "kind": "news",
-      "title": "Pretoria court hearings halted by transformer power outage",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDk2QWtZWFVvRnJBVlV5VUR5RjdGakkxWE4zRVlXcFpjQUw2X3BRaWNZdTZycTU1RXhOUktCb21WTHUySTVWM2ItR1NfSExfWlR5SXpsdTRPZmJpSVJDYk9SRW9HclEzd1lIOFBycExPcnI5U0Z6bTAwTzZ1RGh0S05mNGx6V0xueEhFQXpyUHFDZ0gwYXlfMkxsUFg1ZU1DNzJF?oc=5",
-      "source": "Sowetan",
-      "publishedAt": "2026-12-01T08:56:44.000Z",
-      "latestAt": "2026-12-01T08:56:44.000Z",
-      "firstSeenAt": "2026-12-01T13:45:33.533Z",
+      "title": "Router ‘incompatibility’ caused rare nationwide ground stop, FAA contractor says",
+      "url": "https://nypost.com/2026/12/01/us-news/router-incompatibility-caused-rare-nationwide-ground-stop-faa-contractor-says/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-01T03:59:00.000Z",
+      "latestAt": "2026-12-01T11:14:08.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
       "outlets": 2,
       "outletNames": [
-        "Sowetan",
-        "TimesLIVE"
+        "The New York Times",
+        "New York Post"
       ],
-      "score": 1.84
-    },
-    {
-      "id": "9af25fe572fa",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Apple Pay Goes Down for Thousands, Downdetector Shows",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV1pxN1o4MWNmczFCdTNmOVF4RTdnMHVBM2dmdmt1bGxQMGFQN0FwSUliUGlDVkhQOUR3VlBLMExHLXQ4MmpoLXYya2Z6Skp4S044OUZOYlRhZnA5MS16NHRRcFpEdFlIbWhrX2FjVW1nS2EzUGdLbEItM3ZBd01MY0J3c2NfaWp5eEgw?oc=5",
-      "source": "GV Wire",
-      "publishedAt": "2026-12-01T00:56:00.000Z",
-      "latestAt": "2026-12-01T05:49:38.000Z",
-      "firstSeenAt": "2026-12-01T06:59:23.304Z",
-      "outlets": 2,
-      "outletNames": [
-        "GV Wire",
-        "qwer.ro"
-      ],
-      "score": 1.8
+      "score": 2.25
     },
     {
       "id": "4a31471a8cff",
@@ -863,24 +813,36 @@
       "score": 1
     },
     {
-      "id": "4bfa6294c0b6",
-      "cat": "flights",
+      "id": "c12d0384566a",
+      "cat": "grid",
       "kind": "news",
-      "title": "Cause of FAA outage identified by L3Harris",
-      "url": "https://www.westernmassnews.com/2026/12/01/cause-faa-outage-identified-by-l3harris/",
-      "source": "Western Mass News",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "latestAt": "2026-12-01T14:37:34.000Z",
-      "firstSeenAt": "2026-12-01T03:58:51.553Z",
-      "outlets": 5,
+      "title": "High winds leave more than 10,000 without power in Puget Sound",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMTFmS002QnRrQ0xTOGU4YzBETzBQQkxibFRjUjlvREhVUW5sVHVDMWRfRzdCR2FJb01IU1BhZ3dwTGd2eWNINTVkUzd2T3l4czdjdUVLZk5FN0w1ZzVSQ083UGRyQVF0RXdZMC16cm9yY0I0anZQU0lrdm5lYjJ3cVp2dnVfRFRzQ3pHVklPQVF3SDBiRjJsQlRvQVk?oc=5",
+      "source": "KOMO",
+      "publishedAt": "2026-12-01T04:41:15.000Z",
+      "latestAt": "2026-12-01T04:41:15.000Z",
+      "firstSeenAt": "2026-12-01T04:59:06.205Z",
+      "outlets": 1,
       "outletNames": [
-        "Western Mass News",
-        "cedarnews.net",
-        "KXLY.com",
-        "THV11",
-        "AVweb"
+        "KOMO"
       ],
-      "score": 2.66
+      "score": 1
+    },
+    {
+      "id": "c00f558d3725",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Surrender backyard country chickens to curb bird flu spread: Animal Husbandry dept",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcHpxNVBHTFJhNDNEMmFDZVlRNzNmWTZjZjN4U1BUa0w1dmc2aHIwUTRQcXlWci1zN3d4Z2lBamlucXJZX3dqMHdoWmVLc2dlMUhKM005TVFwU05GZ0pHZWx1V081a2FvREV1UGhmYS1lUjBrUzQzZUo4b2NpOFpraThFTXZ0bzFqU2NxV2xBakMyUGl6UEF2VWREdGxSRHZDb25taV93MkNmcFJ2aHVQbmpoTHlWYy1SQlRKeDRGWGRVM0RtZTJBN3hZWVFLMTRqMFY5aGs5SF9TSl9OVlN3dko3SjdsQk1ZcnBXNdIB8gFBVV95cUxPVUNqb2l1NVFXX2FMU0F4MEdfR0gwU20yVkI5aEh6dk9RZnNtRld3TldrNEZIOER4R3N2TllqNWZLS3BtVkJYQVpHRk5tRmhFQ1hqZTJiN3dNX0RqR0FHQnJRNVdXTF9yRGVXUTlsVjZfaVlia2V1M05YSlVSaHhReUpHd2FGc2ROTHd5VWpmbjZjR0V1OXJzbHlpSE5zLUJqSVoybDJCZE5EUUotbmw0MVFVQ2gtZjJKS1h4UF9oTFJHM3dlazZhTDNuWXVfaHJmMmdBeDJPRUI3Vm5iUzY5NDAzNXY2alE4UVJqaXItZDNrdw?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-11-30T21:58:00.000Z",
+      "latestAt": "2026-11-30T21:58:00.000Z",
+      "firstSeenAt": "2026-11-30T22:12:52.689Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Times of India"
+      ],
+      "score": 1
     },
     {
       "id": "a4f9f53fee1a",
@@ -937,25 +899,6 @@
         "Reuters"
       ],
       "score": 2.56
-    },
-    {
-      "id": "9bfd18c8b1fd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "News Wrap: College Board investigating 'sophisticated AI' cyberattack",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-college-board-investigating-sophisticated-ai-cyberattack",
-      "source": "Public Broadcasting Service (PBS)",
-      "publishedAt": "2026-11-30T15:50:00.000Z",
-      "latestAt": "2026-12-01T03:06:26.000Z",
-      "firstSeenAt": "2026-12-01T00:58:20.882Z",
-      "outlets": 4,
-      "outletNames": [
-        "Public Broadcasting Service (PBS)",
-        "THIRTEEN - New York Public Media",
-        "Cascade PBS",
-        "PBS"
-      ],
-      "score": 2.54
     },
     {
       "id": "87037c3b15b6",
@@ -1032,6 +975,23 @@
       "score": 2.19
     },
     {
+      "id": "8d1b15b37e8c",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA contractor reveals likely cause of system failure before nationwide ground stop",
+      "url": "https://www.masslive.com/news/2026/12/faa-contractor-reveals-likely-cause-of-system-failure-before-nationwide-ground-stop.html",
+      "source": "MassLive",
+      "publishedAt": "2026-12-01T02:14:00.000Z",
+      "latestAt": "2026-12-01T05:28:00.000Z",
+      "firstSeenAt": "2026-12-01T16:01:09.931Z",
+      "outlets": 2,
+      "outletNames": [
+        "MassLive",
+        "Yahoo"
+      ],
+      "score": 2.16
+    },
+    {
       "id": "b77594454272",
       "cat": "hacks",
       "kind": "news",
@@ -1048,23 +1008,6 @@
         "CityNews Ottawa"
       ],
       "score": 2.02
-    },
-    {
-      "id": "5ed3226ea4ce",
-      "cat": "flights",
-      "kind": "news",
-      "title": "WATCH LIVE: FAA administrator testifies on national ground stop, new air traffic control system",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzFMSkdoRlhMVndXSFBtMlM0RDFmV0ZMRzBjN2JHM0RzVEUxS1p6TTBxUFh6NDNjRHpNVWZxbEJpdXVDdXdXQ2ZRN3E1ZWVOcDlmanhfVEtRNWNkR0V1cm1aSHVyUlJ2b3ljSEtLVFJqNnAzSlJNVDlUT1NlSWdXQzRQb3B3Ynh1RXFubHhZSzJ4NUVMUnJsQjRvRXZTSGtfSTMwc1lhMUpnV0RtYXhDRzZRR3hkWWt4NDVKNThvYmsxa25pZjAySjdjcw?oc=5",
-      "source": "PBS",
-      "publishedAt": "2026-12-01T14:39:25.000Z",
-      "latestAt": "2026-12-01T15:00:00.000Z",
-      "firstSeenAt": "2026-12-01T14:45:48.991Z",
-      "outlets": 2,
-      "outletNames": [
-        "PBS",
-        "Modern Ghana"
-      ],
-      "score": 2
     },
     {
       "id": "ba4581546190",
@@ -1258,6 +1201,23 @@
       "score": 1.71
     },
     {
+      "id": "067ece1e4a60",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "College Board says cyberattack hit financial aid application system",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMGxsa1FwTi1TNUJmS0hTRzZrQmFSOEUtbVNkZVh3WkhXMlctY3RzN0Y3ZjV0ZzJHdlJjWkJNZktLSTZxdjgyczhvd0ttZHctX3NZRUZLTkpCeHRQaUZFdHBXai1XVWxOalZLeHNtaGdfVDFzSjV3cFVOWVotZ3c1aGRMVW1FeW0ybThKcDNHWll5dzk4Sm1TVFViZnFVQUZSSk01a2xQaTBDZGk1bTVOZzZkM2I2QWN3dEpxSHhucEdjdVdZSVViSDZHcDdBc3B0TE1aUkx0M1JnRXRIbXAweENPYm1lMVpD?oc=5",
+      "source": "NonStop Local KHQ",
+      "publishedAt": "2026-11-30T18:25:46.000Z",
+      "latestAt": "2026-11-30T22:26:01.000Z",
+      "firstSeenAt": "2026-12-01T03:58:51.553Z",
+      "outlets": 2,
+      "outletNames": [
+        "NonStop Local KHQ",
+        "KHOU"
+      ],
+      "score": 1.68
+    },
+    {
       "id": "79703db23f56",
       "cat": "hacks",
       "kind": "news",
@@ -1342,23 +1302,6 @@
         "India Today"
       ],
       "score": 1.56
-    },
-    {
-      "id": "905274f272a4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack hit USDA, impacting payment systems",
-      "url": "https://www.yahoo.com/news/us/articles/cyberattack-hit-usda-impacting-payment-050031629.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "latestAt": "2026-12-01T05:00:00.000Z",
-      "firstSeenAt": "2026-12-01T05:29:06.904Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "AOL.com"
-      ],
-      "score": 1.55
     },
     {
       "id": "41fa440b673a",
@@ -1656,22 +1599,6 @@
       "score": 1.3
     },
     {
-      "id": "4d5f9d384b78",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGxyVUJCTjZocExUSTY1cUNUcjhzOTd0NGYwQmJuT0RMQmpHUXBFWExiVk5sQ2NrZEUxX2JERUVsdEhjaDRmREo4R3ZfVUtGWWIzUzA4ZXlzNnpnd2NQU0J4amJDQjBjM3Y0SDg4RGFQYWd1ZzNWanFpUXQ4REUzSVpuMA?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-01T11:14:08.000Z",
-      "latestAt": "2026-12-01T11:14:08.000Z",
-      "firstSeenAt": "2026-12-01T15:46:03.278Z",
-      "outlets": 1,
-      "outletNames": [
-        "The New York Times"
-      ],
-      "score": 1.29
-    },
-    {
       "id": "63f3e69e3827",
       "cat": "flights",
       "kind": "news",
@@ -1816,18 +1743,66 @@
       "score": 1
     },
     {
-      "id": "c00f558d3725",
-      "cat": "germs",
+      "id": "600a24abd6a6",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Surrender backyard country chickens to curb bird flu spread: Animal Husbandry dept",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcHpxNVBHTFJhNDNEMmFDZVlRNzNmWTZjZjN4U1BUa0w1dmc2aHIwUTRQcXlWci1zN3d4Z2lBamlucXJZX3dqMHdoWmVLc2dlMUhKM005TVFwU05GZ0pHZWx1V081a2FvREV1UGhmYS1lUjBrUzQzZUo4b2NpOFpraThFTXZ0bzFqU2NxV2xBakMyUGl6UEF2VWREdGxSRHZDb25taV93MkNmcFJ2aHVQbmpoTHlWYy1SQlRKeDRGWGRVM0RtZTJBN3hZWVFLMTRqMFY5aGs5SF9TSl9OVlN3dko3SjdsQk1ZcnBXNdIB8gFBVV95cUxPVUNqb2l1NVFXX2FMU0F4MEdfR0gwU20yVkI5aEh6dk9RZnNtRld3TldrNEZIOER4R3N2TllqNWZLS3BtVkJYQVpHRk5tRmhFQ1hqZTJiN3dNX0RqR0FHQnJRNVdXTF9yRGVXUTlsVjZfaVlia2V1M05YSlVSaHhReUpHd2FGc2ROTHd5VWpmbjZjR0V1OXJzbHlpSE5zLUJqSVoybDJCZE5EUUotbmw0MVFVQ2gtZjJKS1h4UF9oTFJHM3dlazZhTDNuWXVfaHJmMmdBeDJPRUI3Vm5iUzY5NDAzNXY2alE4UVJqaXItZDNrdw?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-11-30T21:58:00.000Z",
-      "latestAt": "2026-11-30T21:58:00.000Z",
-      "firstSeenAt": "2026-11-30T22:12:52.689Z",
+      "title": "Canadian Government Hit by Suspected AI Cyberattack, Warns Public Websites and Services May Go Offline",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUnpFLTk2SDNGZHpQMzFkMC1iWW9INkxEa1dGcC1hbUxjRDJVbVB4YjlqcmNMd3pxRUp5UHV5UjRBTWloM2NLV19OZ0tQeG1EX3l5cWg1dFhhQQ?oc=5",
+      "source": "OFFGRID Survival",
+      "publishedAt": "2026-12-01T04:52:09.000Z",
+      "latestAt": "2026-12-01T04:52:09.000Z",
+      "firstSeenAt": "2026-12-01T04:59:06.205Z",
       "outlets": 1,
       "outletNames": [
-        "The Times of India"
+        "OFFGRID Survival"
+      ],
+      "score": 1
+    },
+    {
+      "id": "ff920499f346",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada’s suspected AI-assisted cyberattack: permit portal restored, more shutdowns possible",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9IZ0U2WVFveEVCQ0ktMWRGR0VvRHpWYkdPcm9pY1hWMWZUb2RhdW9mSnE2bk9sak1JTmpN?oc=5",
+      "source": "Howl.Link",
+      "publishedAt": "2026-12-01T04:46:12.000Z",
+      "latestAt": "2026-12-01T04:46:12.000Z",
+      "firstSeenAt": "2026-12-01T04:59:06.205Z",
+      "outlets": 1,
+      "outletNames": [
+        "Howl.Link"
+      ],
+      "score": 1
+    },
+    {
+      "id": "15690df03931",
+      "cat": "flights",
+      "kind": "news",
+      "title": "L3Harris says mismatched routers caused the Nov. 13 FAA ground stop",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSEo2OW5ZM3F4b2g1azJoVU5ySjFhLTR3ZEliOTgwXzVVeDlpTHJSRnpTdkdTNzFtaUxVOGR6RE5fV05BbTQtWkdaZzlrdHE4Um9EVjNySW90TkxwSU5tcnJwNmV4YVBXMzl0eFp6dWlyUFVzazdlVnBCLWJtVlU4MEtwM1FibjR5U0FuZFhpU0I?oc=5",
+      "source": "MLQ.ai",
+      "publishedAt": "2026-12-01T04:41:27.000Z",
+      "latestAt": "2026-12-01T04:41:27.000Z",
+      "firstSeenAt": "2026-12-01T04:44:00.001Z",
+      "outlets": 1,
+      "outletNames": [
+        "MLQ.ai"
+      ],
+      "score": 1
+    },
+    {
+      "id": "f853f1a981ad",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Faces Scrutiny After Router Failure Halts US Flights",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4MlFFc095MmpsaHZyTzFHcFhTMzhlQW9CLWloOVV0eGVfRER2a3gwM21wck90czRiZDd6YmNuVklZS2dWaUZTclI5dGRIaTlvS2Z6R3Z2WUFkNlhvZ1hKNU9mcUZ2cU5IMU04YkNYS043bjBpQURpTQ?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "publishedAt": "2026-12-01T04:37:39.000Z",
+      "latestAt": "2026-12-01T04:37:39.000Z",
+      "firstSeenAt": "2026-12-01T04:44:00.001Z",
+      "outlets": 1,
+      "outletNames": [
+        "BeritaJejaring.co.id"
       ],
       "score": 1
     },
