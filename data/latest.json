@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-01T07:59:33.356Z",
+  "buildTime": "2026-12-01T08:14:33.359Z",
   "etDate": "2026-12-01",
-  "etStamp": "2026-12-01 02:59 ET",
+  "etStamp": "2026-12-01 03:14 ET",
   "score": 79,
   "fired": [
     "flights",
@@ -53,8 +53,8 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1184,
-  "lastSuccessAt": "2026-12-01T07:59:33.356Z",
+  "headlinesRead": 1172,
+  "lastSuccessAt": "2026-12-01T08:14:33.359Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 37,
@@ -141,8 +141,8 @@
         {
           "id": "zoom",
           "name": "Zoom",
-          "indicator": "minor",
-          "description": "Partially Degraded Service"
+          "indicator": "maintenance",
+          "description": "Service Under Maintenance"
         },
         {
           "id": "coinbase",
@@ -184,20 +184,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 889,
+      "count": 973,
       "error": null,
-      "lastOkAt": "2026-12-01T07:59:33.356Z"
+      "lastOkAt": "2026-12-01T08:14:33.359Z"
     },
     "bing": {
       "ok": true,
-      "count": 264,
-      "error": null,
-      "lastOkAt": "2026-12-01T07:59:33.356Z"
+      "count": 168,
+      "error": "9 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-01T08:14:33.359Z"
     },
     "gdelt": {
       "ok": false,
@@ -209,55 +209,56 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-01T07:59:33.356Z"
+      "lastOkAt": "2026-12-01T08:14:33.359Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-01T07:59:33.356Z"
+      "lastOkAt": "2026-12-01T08:14:33.359Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T07:59:33.356Z"
+      "lastOkAt": "2026-12-01T08:14:33.359Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T07:59:33.356Z"
+      "lastOkAt": "2026-12-01T08:14:33.359Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T07:59:33.356Z"
+      "lastOkAt": "2026-12-01T08:14:33.359Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T07:59:33.356Z"
+      "lastOkAt": "2026-12-01T08:14:33.359Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T07:59:33.356Z"
+      "lastOkAt": "2026-12-01T07:59:33.356Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T07:59:33.356Z"
+      "lastOkAt": "2026-12-01T08:14:33.359Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T07:59:33.356Z"
+      "lastOkAt": "2026-12-01T08:14:33.359Z"
     }
   },
   "stories": [
@@ -329,7 +330,7 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWVhBSVhxRm43TDdET2ZQMXlTbHRZWGd3XzZ2NmhFZ0lFaTJ5cFBxdmFqeFFwNlJXSEY1dnAxZXhKTG9ZeXVEY3NiSTMxZVp0X3BCT1RWN2Z6dHBRQUV6S0hFRnp4TzU3cEllVDhoV0szR1hqRlVWVHE2NDlla2xVdF9NWnhhQ1FNZFRFaFVPamNvNllNN2lVOV9VOUw4bFdydlE?oc=5",
       "source": "NewsBytes",
       "publishedAt": "2026-11-30T13:24:23.000Z",
-      "latestAt": "2026-12-01T02:19:24.000Z",
+      "latestAt": "2026-12-01T04:33:06.000Z",
       "firstSeenAt": "2026-11-30T21:27:45.509Z",
       "outlets": 7,
       "outletNames": [
@@ -706,38 +707,6 @@
       }
     },
     {
-      "id": "cff0e85f8e40",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "US Air Force Cloud System Breached By Hackers",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXM1N1MV9HNERYT2Q1VUlqanZsUUdRcmpIR3dWU1lOVTlvWnYtdG1kR1F1dXE1VWE4alh0ZVlQTnQ0enBRQlppQWN1b0thLUNaUHBFOVJLdzV1d29BbWJPc2kyX0dBc1g1TGFaam9wUjcyZw?oc=5",
-      "source": "Silicon UK",
-      "publishedAt": "2026-11-30T08:00:34.000Z",
-      "latestAt": "2026-12-01T05:25:01.000Z",
-      "firstSeenAt": "2026-12-01T05:14:09.463Z",
-      "outlets": 17,
-      "outletNames": [
-        "Silicon UK",
-        "Technology Org",
-        "SC Media",
-        "Tri City Record",
-        "Yahoo",
-        "Envanter Medya",
-        "International Business Times",
-        "The Business Standard",
-        "Sentinel Colorado",
-        "CDO Magazine",
-        "N2K CyberWire",
-        "ABC News - Breaking News, Latest News and Videos",
-        "CBS News",
-        "Social News XYZ",
-        "Modern Ghana",
-        "Inquisitr",
-        "Global Village Space"
-      ],
-      "score": 3.29
-    },
-    {
       "id": "4e3954a3a08f",
       "cat": "hacks",
       "kind": "news",
@@ -745,9 +714,9 @@
       "url": "https://www.msn.com/en-nz/news/other/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack/ar-AA2iAz0I",
       "source": "Euronews on MSN",
       "publishedAt": "2026-11-30T20:02:49.000Z",
-      "latestAt": "2026-12-01T05:41:12.000Z",
+      "latestAt": "2026-12-01T07:13:21.000Z",
       "firstSeenAt": "2026-12-01T04:28:54.627Z",
-      "outlets": 7,
+      "outlets": 8,
       "outletNames": [
         "Euronews on MSN",
         "The Times of Israel",
@@ -755,11 +724,33 @@
         "The Times of India",
         "Yahoo News UK",
         "NBC News",
-        "Free Malaysia Today"
+        "Free Malaysia Today",
+        "Winnipeg Sun"
       ],
       "trending": 200,
       "trendTerm": "cyber attack canada",
-      "score": 3.27
+      "score": 3.44
+    },
+    {
+      "id": "d83a6245ef96",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Retirement Systems of Alabama targeted in cyberattack",
+      "url": "https://www.yahoo.com/news/articles/retirement-systems-alabama-targeted-cyberattack-172755022.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-11-30T09:27:00.000Z",
+      "latestAt": "2026-11-30T21:59:34.000Z",
+      "firstSeenAt": "2026-11-30T17:26:59.876Z",
+      "outlets": 6,
+      "outletNames": [
+        "Yellowhammer News",
+        "rocketcitynow.com",
+        "Alabama Reflector",
+        "WAFF",
+        "WHNT.com",
+        "Yahoo"
+      ],
+      "score": 3.11
     },
     {
       "id": "b0d550f7ca31",
@@ -1008,27 +999,6 @@
       "score": 3.12
     },
     {
-      "id": "d83a6245ef96",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Retirement Systems of Alabama targeted in cyberattack",
-      "url": "https://www.yahoo.com/news/articles/retirement-systems-alabama-targeted-cyberattack-172755022.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-11-30T09:27:00.000Z",
-      "latestAt": "2026-11-30T21:59:34.000Z",
-      "firstSeenAt": "2026-11-30T17:26:59.876Z",
-      "outlets": 6,
-      "outletNames": [
-        "Yellowhammer News",
-        "rocketcitynow.com",
-        "Alabama Reflector",
-        "WAFF",
-        "WHNT.com",
-        "Yahoo"
-      ],
-      "score": 3.11
-    },
-    {
       "id": "2755d0ef8c09",
       "cat": "hacks",
       "kind": "news",
@@ -1083,26 +1053,6 @@
         "Carroll County Mirror-Democrat"
       ],
       "score": 2.51
-    },
-    {
-      "id": "64603a455c3e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "India second worst hit as hackers steal over 50,000 digital keys",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWWJ1WXZBNDJBXzJ1d3l6WEpvNzMxUy1MX29KS0VLV054VE1BWHh1N1RLbzMxUmJoUHdfUHBYeTVjSGZlczAtVlg5NDgtSFk0dVRhcHBtejZZdmZyMUhpTXkyYjByQTBaZGc4UnU5UDJzYmlpNWJhU3Y1MzNaZmJnOWhnUTRIUEFSQmJjTDFtTC1sUU1aX3dyNmZKSlB1WjByU29iNUtLaTlzMVVOODdDNm55ekY3aWxYSTNjY0wyTTd1S3JZOTQyenB0ak5MOWRnWWZ4YjUwSzJrcWt4S3RhR1Z3Y9IB6AFBVV95cUxNd0NYX3NmV2JwdkJVWURWSW1QQ2dXM2pxYTI4Y0N6RFRCUmdNdGpUbklHYVI3aWpLNm95WFRmMmFzdi1DQ3RJSXZNdHdBNEpfWUdpeDQ3ZVRoUXdVd2F6MmdVcDRMdXVkUHhabFRxTlA4MWt4YzdLVEZXc2M3NHNmcHpiY1lBb20yVjFYT01KQ2F0UjVVb3FRN2xlOUQ2RVJEYVRZVXNoQ0h0Q3ZCdEdSdFJScVdQc3lWNXVPUHlCQlBmZTJRYTVDS2VNZFJjbWQ0UEdGd3RJZmpzV0NCbWc5V3ZnVWU1THdl?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-11-30T13:35:10.000Z",
-      "latestAt": "2026-12-01T04:33:06.000Z",
-      "firstSeenAt": "2026-12-01T04:59:06.205Z",
-      "outlets": 5,
-      "outletNames": [
-        "The Times of India",
-        "theoptimist.news",
-        "ET Datacenters",
-        "Livemint",
-        "The Week"
-      ],
-      "score": 2.47
     },
     {
       "id": "6bd58880c5e5",
@@ -1688,6 +1638,38 @@
         "Herald.Wales"
       ],
       "score": 1.01
+    },
+    {
+      "id": "4f31280b2335",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Burnham Links AI to UK Pension Agency Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50Mjk3VVVGVlctNjRtWm9Sb3JZX2hqd21wM3g4Rl9qUWk4bFFPMXlIZG9NTjVQbzlwcmdRbm5KbWU0RmQ0ZXBaTEZiZ3BYWXE3ay1xdnJtM1V3OU9xSmhDTFRhVlZ2NndL?oc=5",
+      "source": "cwibc.co.id",
+      "publishedAt": "2026-12-01T08:04:19.000Z",
+      "latestAt": "2026-12-01T08:04:19.000Z",
+      "firstSeenAt": "2026-12-01T08:14:33.359Z",
+      "outlets": 1,
+      "outletNames": [
+        "cwibc.co.id"
+      ],
+      "score": 1
+    },
+    {
+      "id": "1920b8b44e36",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Expert on the outages at Microsoft, the FAA, and Chase: 'I do not think this is simply a coincidence'",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzNxdlJieUxtSmstbTBqc3N3SWlxV1EweE9ZRUhDaW9KdE4weTdEeHpsQlNwcEFVcmt5YmVLYVNwZ2tRSWR2eU9wdnltOVUzNkZpOHNyb3YzMzFLMlRhNVF1Tk5uUEdycjJUVm9ESFRmeUNJNVJuQk1HNGpqMGxRTTNhTWkwdXp2bENyN3ln?oc=5",
+      "source": "Fortune",
+      "publishedAt": "2026-12-01T08:01:00.000Z",
+      "latestAt": "2026-12-01T08:01:00.000Z",
+      "firstSeenAt": "2026-12-01T08:14:33.359Z",
+      "outlets": 1,
+      "outletNames": [
+        "Fortune"
+      ],
+      "score": 1
     },
     {
       "id": "f78f7270bb48",
