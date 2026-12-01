@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-01T21:32:09.164Z",
+  "buildTime": "2026-12-01T21:47:06.905Z",
   "etDate": "2026-12-01",
-  "etStamp": "2026-12-01 16:32 ET",
+  "etStamp": "2026-12-01 16:47 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -42,12 +42,12 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1301,
-  "lastSuccessAt": "2026-12-01T21:32:09.164Z",
+  "headlinesRead": 1266,
+  "lastSuccessAt": "2026-12-01T21:47:06.905Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 34,
-    "flights": 32,
+    "hacks": 35,
+    "flights": 31,
     "grid": 9,
     "earth": 4,
     "internet": 4,
@@ -172,13 +172,11 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "A Gun Ban Born After the Sandy Hook Massacre Faces a Crucial Test"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
@@ -190,57 +188,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 998,
+      "count": 993,
       "error": null,
-      "lastOkAt": "2026-12-01T21:32:09.164Z"
+      "lastOkAt": "2026-12-01T21:47:06.905Z"
     },
     "bing": {
       "ok": true,
-      "count": 271,
-      "error": null,
-      "lastOkAt": "2026-12-01T21:32:09.164Z"
+      "count": 242,
+      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-01T21:47:06.905Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-01T03:28:58.272Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-01T21:32:09.164Z"
+      "lastOkAt": "2026-12-01T21:47:06.905Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T21:32:09.164Z"
+      "lastOkAt": "2026-12-01T21:47:06.905Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T21:32:09.164Z"
+      "lastOkAt": "2026-12-01T21:47:06.905Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T21:32:09.164Z"
+      "lastOkAt": "2026-12-01T21:47:06.905Z"
     },
     "faa": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-01T21:32:09.164Z"
+      "lastOkAt": "2026-12-01T21:47:06.905Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T21:32:09.164Z"
+      "lastOkAt": "2026-12-01T21:47:06.905Z"
     },
     "x": {
       "ok": true,
@@ -251,15 +249,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-01T21:32:09.164Z"
+      "lastOkAt": "2026-12-01T21:47:06.905Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T21:32:09.164Z"
+      "lastOkAt": "2026-12-01T21:47:06.905Z"
     }
   },
   "stories": [
@@ -366,7 +364,7 @@
       "publishedAt": "2026-12-01T04:43:00.000Z",
       "latestAt": "2026-12-01T18:17:41.000Z",
       "firstSeenAt": "2026-12-01T18:46:39.632Z",
-      "outlets": 18,
+      "outlets": 19,
       "outletNames": [
         "Post Register",
         "Corsicana Daily Sun",
@@ -385,9 +383,10 @@
         "Dayton Daily News",
         "WXYZ Channel 7",
         "FOX 13 News Utah",
-        "News Channel 5 Nashville"
+        "News Channel 5 Nashville",
+        "KBZK News"
       ],
-      "score": 3.96
+      "score": 4.02
     },
     {
       "id": "6483ea19ef0d",
@@ -505,28 +504,6 @@
       "score": 2.2
     },
     {
-      "id": "d214e35719e3",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Magnitude 7.4 earthquake near Alaska triggers tsunami warning",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2ZMbWl0WEREOHFTMC14MHdrSENQNUNzLUE4WVgxNjJ1UWNQeEEzaVNfYmt2ZFQxN1ZoLTRVNXBwYjJRYzJBV3g1Y2JiN1I1OTNWcGNnb0QtdnlSdEJvVlJyXzJQTE80d3hvdWNUZUFwajZJV2VqUV9wcEFTT0dFUGE2Vng1c29QTHU4UmhfWW1SOG5WSk9kQ0tmRnNyQ05uZlE?oc=5",
-      "source": "USA Today",
-      "publishedAt": "2026-11-30T21:50:00.000Z",
-      "latestAt": "2026-12-01T15:41:00.000Z",
-      "firstSeenAt": "2026-12-01T21:17:14.306Z",
-      "outlets": 5,
-      "outletNames": [
-        "USA Today",
-        "AccuWeather",
-        "Aktualita.co",
-        "Dimsum Daily",
-        "Yahoo"
-      ],
-      "score": 2.02,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
-    },
-    {
       "id": "9af25fe572fa",
       "cat": "internet",
       "kind": "news",
@@ -559,6 +536,23 @@
         "FourStatesHomepage.com"
       ],
       "score": 1.7
+    },
+    {
+      "id": "03f339bddd1b",
+      "cat": "ai",
+      "kind": "news",
+      "title": "Is ChatGPT Down? OpenAI Outage Hits Conversations and Codex as User Reports Spike for Second Straight Day",
+      "url": "https://www.ibtimes.com.au/chatgpt-codex-second-day-openai-errors-1879666",
+      "source": "International Business Times AU",
+      "publishedAt": "2026-12-01T04:08:00.000Z",
+      "latestAt": "2026-12-01T15:08:49.000Z",
+      "firstSeenAt": "2026-12-01T15:46:03.278Z",
+      "outlets": 2,
+      "outletNames": [
+        "International Business Times AU",
+        "International Business Times Australia"
+      ],
+      "score": 1.61
     },
     {
       "id": "e8f47dd69fef",
@@ -727,23 +721,6 @@
       "score": 1.89
     },
     {
-      "id": "03f339bddd1b",
-      "cat": "ai",
-      "kind": "news",
-      "title": "Is ChatGPT Down? OpenAI Outage Hits Conversations and Codex as User Reports Spike for Second Straight Day",
-      "url": "https://www.ibtimes.com.au/chatgpt-codex-second-day-openai-errors-1879666",
-      "source": "International Business Times AU",
-      "publishedAt": "2026-12-01T04:08:00.000Z",
-      "latestAt": "2026-12-01T15:08:49.000Z",
-      "firstSeenAt": "2026-12-01T15:46:03.278Z",
-      "outlets": 2,
-      "outletNames": [
-        "International Business Times AU",
-        "International Business Times Australia"
-      ],
-      "score": 1.61
-    },
-    {
       "id": "4a31471a8cff",
       "cat": "weather",
       "kind": "news",
@@ -880,6 +857,22 @@
         "Yahoo"
       ],
       "score": 1.13
+    },
+    {
+      "id": "49d817ec9c34",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Cal-Maine Confirms Bird Flu at Florida Facility",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWm9jSGthNEt6YXFjS0FQTWtkM2EyOEFIZXBpMVE4bGxIczY1cjBXMzdJSGQ1aXk5TFZwZVpwWnE3ZXh4dUl1THZ4Mk4xdWtoY09OeWZKOFpQMk1haVFfaDdCVl9yRThvMHJvWDlfTDJ2cFFlRTNsenFpelppRTdrZWNRNG9ERkUwVThlSEVJZGlLMVFm?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-01T05:19:40.000Z",
+      "latestAt": "2026-12-01T05:19:40.000Z",
+      "firstSeenAt": "2026-12-01T05:29:06.904Z",
+      "outlets": 1,
+      "outletNames": [
+        "Wisevoter"
+      ],
+      "score": 1
     },
     {
       "id": "2755d0ef8c09",
@@ -1103,6 +1096,24 @@
       "score": 2.19
     },
     {
+      "id": "5641417d5247",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Cause of FAA national ground stop revealed",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNmwyVFJ2WkY2T1hldXd0blpobFRCVW9uY3JwdWtGZTFCa1g1RUFMUFJUdUljVFBVSDdsVlZERDlfSm1OOWxxMkZLYWtPQ1M1emx1VGhMQjh2cURDREVrOHRubDU0ODNtVjVaRVZGQUhIbHVNQ05iRUNsRjVUZUxfMnN0bjI?oc=5",
+      "source": "WSMV",
+      "publishedAt": "2026-12-01T12:11:11.000Z",
+      "latestAt": "2026-12-01T21:34:44.000Z",
+      "firstSeenAt": "2026-12-01T21:32:09.164Z",
+      "outlets": 3,
+      "outletNames": [
+        "WSMV",
+        "Washington Times",
+        "Wide Open Country"
+      ],
+      "score": 2.18
+    },
+    {
       "id": "bea74a8a114c",
       "cat": "hacks",
       "kind": "news",
@@ -1251,7 +1262,7 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGNfc05JaVdPcFZIU1VYbzNOSnVNNTFBQjZmT2Nyeng0MUdaTzBQV2kwMmdTbHRsaFdJdzlyT0U1NTM4NElwbWZBVDZYRmc2cEh3SFhUWVJVeXVtRjZ6UTdia09IRFJoUHo5MmxsWm56SldFVGl5YkFsNkhWR1hORl83SXFlOWFYVmpuMFRfb1VfUUtsVlpkN1BwZ2lHT0dPWUxDYXptTld1aW1fTUF5WFd0TDBTdw?oc=5",
       "source": "Top Class Actions",
       "publishedAt": "2026-12-01T18:02:11.000Z",
-      "latestAt": "2026-12-01T20:00:00.000Z",
+      "latestAt": "2026-12-01T21:30:02.000Z",
       "firstSeenAt": "2026-12-01T20:31:54.144Z",
       "outlets": 2,
       "outletNames": [
@@ -1468,21 +1479,21 @@
       "score": 1.71
     },
     {
-      "id": "5641417d5247",
-      "cat": "flights",
+      "id": "bf3afb7f4a57",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Cause of FAA national ground stop revealed",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNmwyVFJ2WkY2T1hldXd0blpobFRCVW9uY3JwdWtGZTFCa1g1RUFMUFJUdUljVFBVSDdsVlZERDlfSm1OOWxxMkZLYWtPQ1M1emx1VGhMQjh2cURDREVrOHRubDU0ODNtVjVaRVZGQUhIbHVNQ05iRUNsRjVUZUxfMnN0bjI?oc=5",
-      "source": "WSMV",
-      "publishedAt": "2026-12-01T12:11:11.000Z",
-      "latestAt": "2026-12-01T14:21:11.000Z",
-      "firstSeenAt": "2026-12-01T21:32:09.164Z",
+      "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
+      "url": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-01T11:36:00.000Z",
+      "latestAt": "2026-12-01T13:16:00.000Z",
+      "firstSeenAt": "2026-12-01T21:47:06.905Z",
       "outlets": 2,
       "outletNames": [
-        "WSMV",
-        "Washington Times"
+        "Decrypt",
+        "Yahoo"
       ],
-      "score": 1.69
+      "score": 1.66
     },
     {
       "id": "edba2310ec24",
@@ -1601,6 +1612,38 @@
         "Cryptonews.net"
       ],
       "score": 1.4
+    },
+    {
+      "id": "8714ea65ae9d",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA chief pressed over cause of nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZGljd3lraWdFMG82M2tUR0pFTVY5dHNkcU1qcVpxejBmcU9Cb0VYc0NvWmVJaC1PeHhMQUFDNEdFZ0RLb05oN2VRWEI1U2VQdmtJS2VDX1h4d2ZOaXZKYnhtOV9hUDZOam9DXzNVQ0lXQ1AtelA3VVJMWnh3S2dPWi03TFlHOEdZUDRtNmVvbUVqa3VjbmVZalpnMXJVYnNnclVobHp2YjZXWVZjSUJHcXpRQVZlQ3NMTkpDb2N5XzMzMEttbmhqRE50WjFoZzVhNWtFVmhySHRpZw?oc=5",
+      "source": "WHAS11",
+      "publishedAt": "2026-12-01T21:29:00.000Z",
+      "latestAt": "2026-12-01T21:29:00.000Z",
+      "firstSeenAt": "2026-12-01T21:47:06.905Z",
+      "outlets": 1,
+      "outletNames": [
+        "WHAS11"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "bde363d5d103",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA says it has preliminary culprits for nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMk5HMmgtRnAxZ3AtbEx5OUpuSnVDNmt0TllwM3RuRmZNQk5JQUtJRHFVZzd0Z3FQRy12LXlETW9jQ1R0bGdTQTYyOTBwSWhXQWhxQjlZUDRrM1ozcTBoZUVaTG45cjVEVDZIc2hleXVhLVcybjl2UUJFSGZILVJ5RTREcWV0ektrNjFMLVB6UC1LT21lbkZDZDR6VEJzeDRITnE0MC1YeU1OUzBCYlo0d096dUtPYWZRYWF4VE1CSW1NVGV1VTJZ?oc=5",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-01T21:13:13.000Z",
+      "latestAt": "2026-12-01T21:13:13.000Z",
+      "firstSeenAt": "2026-12-01T21:47:06.905Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Washington Post"
+      ],
+      "score": 1.39
     },
     {
       "id": "67d605bcc58e",
@@ -1767,22 +1810,6 @@
       "score": 1.39
     },
     {
-      "id": "0ef6744d127b",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Contractor, Configuration Errors Led to Nationwide Ground Stop, F.A.A. Chief Says",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGxyVUJCTjZocExUSTY1cUNUcjhzOTd0NGYwQmJuT0RMQmpHUXBFWExiVk5sQ2NrZEUxX2JERUVsdEhjaDRmREo4R3ZfVUtGWWIzUzA4ZXlzNnpnd2NQU0J4amJDQjBjM3Y0SDg4RGFQYWd1ZzNWanFpUXQ4REUzSVpuMA?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-01T20:31:56.000Z",
-      "latestAt": "2026-12-01T20:31:56.000Z",
-      "firstSeenAt": "2026-12-01T21:32:09.164Z",
-      "outlets": 1,
-      "outletNames": [
-        "The New York Times"
-      ],
-      "score": 1.38
-    },
-    {
       "id": "3a9443241bc6",
       "cat": "flights",
       "kind": "news",
@@ -1829,54 +1856,6 @@
         "Yahoo"
       ],
       "score": 1.38
-    },
-    {
-      "id": "880948a4b7c5",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA Leader Explains What Led to Massive Ground Stop",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzJMbWJ3QTFZclNGRUl5aDJyYzdRQWNWNUNidHJFNFNHMVZxRDA1RlNaamhuempKMVRSZmEtRnR6OWJFWVhZYnZ3MEtZbUNRRDhUR2RzR3pXcjlrUGlCejhGeUlZWWpldmdKbnQ3THBvUVJEQlFvOWlTSXF3M0RqNzhlUk5jWkRWNTBwT0dhVl9CZDZleFdkZHlKOA?oc=5",
-      "source": "Newser",
-      "publishedAt": "2026-12-01T19:58:00.000Z",
-      "latestAt": "2026-12-01T19:58:00.000Z",
-      "firstSeenAt": "2026-12-01T21:17:14.306Z",
-      "outlets": 1,
-      "outletNames": [
-        "Newser"
-      ],
-      "score": 1.37
-    },
-    {
-      "id": "7db1240ae18c",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA Urges $50 Billion Boost for Air‑Traffic Control After Nationwide Ground Stop",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54SzZPOTRXS2Q1Uks3WmxmdHdFOEFWb0ZGejZOSEh2R29SWTAxaXRTNnNXLTZtTFpXdXBCUFpQNXFET3lSX1RRS2R1ZjFvdHUwRFc2UFdiSWptRERxd0xpNnZB?oc=5",
-      "source": "Forth.News",
-      "publishedAt": "2026-12-01T14:53:43.000Z",
-      "latestAt": "2026-12-01T14:53:43.000Z",
-      "firstSeenAt": "2026-12-01T16:46:20.148Z",
-      "outlets": 1,
-      "outletNames": [
-        "Forth.News"
-      ],
-      "score": 1.36
-    },
-    {
-      "id": "49d817ec9c34",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Cal-Maine Confirms Bird Flu at Florida Facility",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWm9jSGthNEt6YXFjS0FQTWtkM2EyOEFIZXBpMVE4bGxIczY1cjBXMzdJSGQ1aXk5TFZwZVpwWnE3ZXh4dUl1THZ4Mk4xdWtoY09OeWZKOFpQMk1haVFfaDdCVl9yRThvMHJvWDlfTDJ2cFFlRTNsenFpelppRTdrZWNRNG9ERkUwVThlSEVJZGlLMVFm?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "2026-12-01T05:19:40.000Z",
-      "latestAt": "2026-12-01T05:19:40.000Z",
-      "firstSeenAt": "2026-12-01T05:29:06.904Z",
-      "outlets": 1,
-      "outletNames": [
-        "Wisevoter"
-      ],
-      "score": 1
     },
     {
       "id": "71538f9f2393",
@@ -2009,6 +1988,24 @@
         "Neowin"
       ],
       "score": 0.96
+    },
+    {
+      "id": "8ee1259dc032",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Powerful 7.4 earthquake near Alaska triggers tsunami alerts",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EdUppSk8zTkFHd3hxWmJyOWszV183RnBJQnlaWHlXRElmeHVER1VwT1Z2LWxBcUhhSF9tdEQ1VUJwYjEteFBPUzRpWjFVeHRSMUJpUXBZV21ET2NMRGNid3VkU3dZTEU1SWZtemxtbFJCN0VPTzlEWkJKT0Z6dw?oc=5",
+      "source": "Rolling Out",
+      "publishedAt": "2026-12-01T16:26:00.000Z",
+      "latestAt": "2026-12-01T16:26:00.000Z",
+      "firstSeenAt": "2026-12-01T21:47:06.905Z",
+      "outlets": 1,
+      "outletNames": [
+        "Rolling Out"
+      ],
+      "score": 0.91,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "cd5537c3ed31",
