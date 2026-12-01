@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-01T10:30:05.688Z",
+  "buildTime": "2026-12-01T10:45:07.244Z",
   "etDate": "2026-12-01",
-  "etStamp": "2026-12-01 05:30 ET",
+  "etStamp": "2026-12-01 05:45 ET",
   "score": 79,
   "fired": [
     "flights",
@@ -53,8 +53,8 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1224,
-  "lastSuccessAt": "2026-12-01T10:30:05.688Z",
+  "headlinesRead": 459,
+  "lastSuccessAt": "2026-12-01T10:45:07.244Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 40,
@@ -170,7 +170,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -189,15 +189,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 926,
-      "error": null,
-      "lastOkAt": "2026-12-01T10:30:05.688Z"
+      "count": 206,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 3 of 26 queries)",
+      "lastOkAt": "2026-12-01T10:45:07.244Z"
     },
     "bing": {
       "ok": true,
-      "count": 266,
-      "error": null,
-      "lastOkAt": "2026-12-01T10:30:05.688Z"
+      "count": 221,
+      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-01T10:45:07.244Z"
     },
     "gdelt": {
       "ok": false,
@@ -209,37 +209,37 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-01T10:30:05.688Z"
+      "lastOkAt": "2026-12-01T10:45:07.244Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-01T10:30:05.688Z"
+      "lastOkAt": "2026-12-01T10:45:07.244Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T10:30:05.688Z"
+      "lastOkAt": "2026-12-01T10:45:07.244Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T10:30:05.688Z"
+      "lastOkAt": "2026-12-01T10:45:07.244Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T10:30:05.688Z"
+      "lastOkAt": "2026-12-01T10:45:07.244Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T10:30:05.688Z"
+      "lastOkAt": "2026-12-01T10:45:07.244Z"
     },
     "x": {
       "ok": true,
@@ -252,13 +252,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T10:30:05.688Z"
+      "lastOkAt": "2026-12-01T10:45:07.244Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T10:30:05.688Z"
+      "lastOkAt": "2026-12-01T10:45:07.244Z"
     }
   },
   "stories": [
@@ -986,6 +986,24 @@
       "score": 2.58
     },
     {
+      "id": "e26b24d0a90c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada says AI-enabled hackers breached federal networks, warns public websites may go offline",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTFNiWTczTDBOSWZPWFZUZE9abVBadXVUMEtMbzd1ajg5Z2JkWDZCeVBVS3dJY3RtZ0t4N2Z0ZVdiNVlvLW1lRG1DUnlEcVlkUkpwTm16R2JuWThCazc0ZTh0REY4Y2V5dUtlM1NNLXlmWER6bzVaV2poYXhMSFN4enJOVVgzM0VZY2NnT1ItcEFNb3o4UG1heWZkMWhmYy1aODNVQ0xFVV9UbElNOWwxeTY0aFZ6NUF3U0JOcExBTjA4cVRfZ0E?oc=5",
+      "source": "Dealroom",
+      "publishedAt": "2026-12-01T04:24:20.000Z",
+      "latestAt": "2026-12-01T10:29:55.000Z",
+      "firstSeenAt": "2026-12-01T04:28:54.627Z",
+      "outlets": 3,
+      "outletNames": [
+        "Dealroom",
+        "Howl.Link",
+        "Help Net Security"
+      ],
+      "score": 2.58
+    },
+    {
       "id": "9bfd18c8b1fd",
       "cat": "hacks",
       "kind": "news",
@@ -1098,23 +1116,6 @@
         "KXLY.com"
       ],
       "score": 2.07
-    },
-    {
-      "id": "e26b24d0a90c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada says AI-enabled hackers breached federal networks, warns public websites may go offline",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTFNiWTczTDBOSWZPWFZUZE9abVBadXVUMEtMbzd1ajg5Z2JkWDZCeVBVS3dJY3RtZ0t4N2Z0ZVdiNVlvLW1lRG1DUnlEcVlkUkpwTm16R2JuWThCazc0ZTh0REY4Y2V5dUtlM1NNLXlmWER6bzVaV2poYXhMSFN4enJOVVgzM0VZY2NnT1ItcEFNb3o4UG1heWZkMWhmYy1aODNVQ0xFVV9UbElNOWwxeTY0aFZ6NUF3U0JOcExBTjA4cVRfZ0E?oc=5",
-      "source": "Dealroom",
-      "publishedAt": "2026-12-01T04:24:20.000Z",
-      "latestAt": "2026-12-01T05:25:27.000Z",
-      "firstSeenAt": "2026-12-01T04:28:54.627Z",
-      "outlets": 2,
-      "outletNames": [
-        "Dealroom",
-        "Howl.Link"
-      ],
-      "score": 2
     },
     {
       "id": "ba4581546190",
@@ -1611,6 +1612,54 @@
       "score": 1.01
     },
     {
+      "id": "9f9c790312ab",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Bendigo Bank fined A$8m over accountability failures linked to cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHpjOEVwTnBiR0NsTU9hSFoxd01QYURveHJZRzY3Q2xvaV9hYURza1dlcXpCWWxPaUJoajBwd25ud1VDaWY5S1lkanlzTlNvOW50ZFRoMUltc2NmblFlb1lxTHd3MkpEUzVtdm5KdW1TYTE5M1ItSVJSQmFkOG9XLWVHZ2x4eGRfSElvMklPLVpXbG9tM1pwTGZweEtzMVhpNlRtQUdMcmtWZk5q?oc=5",
+      "source": "Pinsent Masons",
+      "publishedAt": "2026-12-01T10:39:21.000Z",
+      "latestAt": "2026-12-01T10:39:21.000Z",
+      "firstSeenAt": "2026-12-01T10:45:07.244Z",
+      "outlets": 1,
+      "outletNames": [
+        "Pinsent Masons"
+      ],
+      "score": 1
+    },
+    {
+      "id": "46475294457a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DWP cyberattack puts AI safety in focus as Burnham, OpenAI and Anthropic urge limits | ETIH EdTech News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc3p5YUhiR2hEd1Y0S2RhNXdhTzU0dzhPTktwZTJ5TzlFVHo1bTZMVEZSVzVpSTlHMXA4YVdDcUhwZWZyYTJ4bTNFbTZlTWl2Nk1IRkZoOXZwalRfckVqa0prRFcyb0NDSlc3Z1hpMklGVXJRSUVUODRTdURQVzFyTG5EZkJ1TmtzVGZSYkJ2aFB3X1lCQUNWLV95cE52T24yQkw5Z2JXNWE4UXEwWHhOc1I4MjZhT0RYcS1oWWNxNV9tQi1TV0Y2RXJEb1NXUQ?oc=5",
+      "source": "EdTech Innovation Hub",
+      "publishedAt": "2026-12-01T10:33:42.000Z",
+      "latestAt": "2026-12-01T10:33:42.000Z",
+      "firstSeenAt": "2026-12-01T10:45:07.244Z",
+      "outlets": 1,
+      "outletNames": [
+        "EdTech Innovation Hub"
+      ],
+      "score": 1
+    },
+    {
+      "id": "f6728fce686a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AI-enabled hackers breach Canada’s govt networks, export permit system",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYklKZzFmQzFHWF9acl9ENTd6NUVaOW92WXBVdERVZFNKLUNrR01rOTBKRVhtOTQ5bXdyUmhtX2JhenRUc2xoWGVzcG1GMGJVLU1KY1RWd0JWYmJCZzN6UzBxTjFqSjVmOE5mWUJic3BwMWZaWXJ1T1VZcmg2RjdrSURLc21RMER2cHFBVlV3VlpBemRSUy0tT01VZFBkMkhJVXd4aElWN3YzMkJMNEhJOQ?oc=5",
+      "source": "Türkiye Today",
+      "publishedAt": "2026-12-01T10:27:58.000Z",
+      "latestAt": "2026-12-01T10:27:58.000Z",
+      "firstSeenAt": "2026-12-01T10:45:07.244Z",
+      "outlets": 1,
+      "outletNames": [
+        "Türkiye Today"
+      ],
+      "score": 1
+    },
+    {
       "id": "e7e11f8488b7",
       "cat": "weather",
       "kind": "news",
@@ -1805,22 +1854,6 @@
       "score": 1
     },
     {
-      "id": "89ab9f79b183",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Foxconn faces $15 million ransomware claim",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHdfcml5RndXV1dGYkZUSVZXa2NZSTkzOVBSRGRqVjBWSHEzdU5zTi1QaWdrSEc4U1B6a3RfTXg5ZklUWG43RkJzUDNqelNSMEFHQUo2b21BRTJpeU5WbDFKd0RnSEVjdkJRazk3WkNVd1l5YjVoS295azZpRTlBMzRSNVkwSEpCSjFFWUgyN05QNHFGY3huTEp2RTNRdnM3LXd3M24zMXhhYWIza1NZM1lkRUdRVXY3WnJTaV9iWDJmSms?oc=5",
-      "source": "grafa.com",
-      "publishedAt": "2026-12-01T06:55:52.000Z",
-      "latestAt": "2026-12-01T06:55:52.000Z",
-      "firstSeenAt": "2026-12-01T06:59:23.304Z",
-      "outlets": 1,
-      "outletNames": [
-        "grafa.com"
-      ],
-      "score": 1
-    },
-    {
       "id": "49d817ec9c34",
       "cat": "germs",
       "kind": "news",
@@ -1833,38 +1866,6 @@
       "outlets": 1,
       "outletNames": [
         "Wisevoter"
-      ],
-      "score": 1
-    },
-    {
-      "id": "600a24abd6a6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canadian Government Hit by Suspected AI Cyberattack, Warns Public Websites and Services May Go Offline",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUnpFLTk2SDNGZHpQMzFkMC1iWW9INkxEa1dGcC1hbUxjRDJVbVB4YjlqcmNMd3pxRUp5UHV5UjRBTWloM2NLV19OZ0tQeG1EX3l5cWg1dFhhQQ?oc=5",
-      "source": "OFFGRID Survival",
-      "publishedAt": "2026-12-01T04:52:09.000Z",
-      "latestAt": "2026-12-01T04:52:09.000Z",
-      "firstSeenAt": "2026-12-01T04:59:06.205Z",
-      "outlets": 1,
-      "outletNames": [
-        "OFFGRID Survival"
-      ],
-      "score": 1
-    },
-    {
-      "id": "ff920499f346",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada’s suspected AI-assisted cyberattack: permit portal restored, more shutdowns possible",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9IZ0U2WVFveEVCQ0ktMWRGR0VvRHpWYkdPcm9pY1hWMWZUb2RhdW9mSnE2bk9sak1JTmpN?oc=5",
-      "source": "Howl.Link",
-      "publishedAt": "2026-12-01T04:46:12.000Z",
-      "latestAt": "2026-12-01T04:46:12.000Z",
-      "firstSeenAt": "2026-12-01T04:59:06.205Z",
-      "outlets": 1,
-      "outletNames": [
-        "Howl.Link"
       ],
       "score": 1
     },
