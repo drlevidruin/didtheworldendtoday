@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-01T16:46:20.148Z",
+  "buildTime": "2026-12-01T17:01:35.507Z",
   "etDate": "2026-12-01",
-  "etStamp": "2026-12-01 11:46 ET",
+  "etStamp": "2026-12-01 12:01 ET",
   "score": 68,
   "fired": [
     "flights",
@@ -47,12 +47,12 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1112,
-  "lastSuccessAt": "2026-12-01T16:46:20.148Z",
+  "headlinesRead": 540,
+  "lastSuccessAt": "2026-12-01T17:01:35.507Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 23,
-    "hacks": 44,
+    "flights": 24,
+    "hacks": 43,
     "internet": 6,
     "earth": 4,
     "grid": 7,
@@ -182,57 +182,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 831,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 19 of 26 queries)",
-      "lastOkAt": "2026-12-01T16:46:20.148Z"
+      "count": 250,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 4 of 26 queries)",
+      "lastOkAt": "2026-12-01T17:01:35.507Z"
     },
     "bing": {
       "ok": true,
-      "count": 248,
-      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-01T16:46:20.148Z"
+      "count": 258,
+      "error": null,
+      "lastOkAt": "2026-12-01T17:01:35.507Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-01T03:28:58.272Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-01T16:46:20.148Z"
+      "lastOkAt": "2026-12-01T17:01:35.507Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T16:46:20.148Z"
+      "lastOkAt": "2026-12-01T17:01:35.507Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T16:46:20.148Z"
+      "lastOkAt": "2026-12-01T17:01:35.507Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T16:46:20.148Z"
+      "lastOkAt": "2026-12-01T17:01:35.507Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T16:46:20.148Z"
+      "lastOkAt": "2026-12-01T17:01:35.507Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-01T16:46:20.148Z"
+      "lastOkAt": "2026-12-01T17:01:35.507Z"
     },
     "x": {
       "ok": true,
@@ -243,15 +243,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-01T16:46:20.148Z"
+      "lastOkAt": "2026-12-01T17:01:35.507Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-01T16:46:20.148Z"
+      "lastOkAt": "2026-12-01T17:01:35.507Z"
     }
   },
   "stories": [
@@ -458,6 +458,24 @@
       "quietReason": "headline mentions fire"
     },
     {
+      "id": "283642babc7e",
+      "cat": "grid",
+      "kind": "news",
+      "title": "MSP experiences power outage Tuesday morning",
+      "url": "https://www.yahoo.com/news/us/articles/delta-experiences-power-outage-msp-133817375.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-01T05:37:00.000Z",
+      "latestAt": "2026-12-01T14:31:06.000Z",
+      "firstSeenAt": "2026-12-01T16:31:13.144Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "kare11.com",
+        "Valley News Live on MSN"
+      ],
+      "score": 2.12
+    },
+    {
       "id": "11ff7cdfb552",
       "cat": "grid",
       "kind": "news",
@@ -490,23 +508,6 @@
         "Yorkshire Live"
       ],
       "score": 1.89
-    },
-    {
-      "id": "f8e1a8141321",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Pretoria court hearings halted by transformer power outage",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDk2QWtZWFVvRnJBVlV5VUR5RjdGakkxWE4zRVlXcFpjQUw2X3BRaWNZdTZycTU1RXhOUktCb21WTHUySTVWM2ItR1NfSExfWlR5SXpsdTRPZmJpSVJDYk9SRW9HclEzd1lIOFBycExPcnI5U0Z6bTAwTzZ1RGh0S05mNGx6V0xueEhFQXpyUHFDZ0gwYXlfMkxsUFg1ZU1DNzJF?oc=5",
-      "source": "Sowetan",
-      "publishedAt": "2026-12-01T08:56:44.000Z",
-      "latestAt": "2026-12-01T08:56:44.000Z",
-      "firstSeenAt": "2026-12-01T13:45:33.533Z",
-      "outlets": 2,
-      "outletNames": [
-        "Sowetan",
-        "TimesLIVE"
-      ],
-      "score": 1.84
     },
     {
       "id": "9af25fe572fa",
@@ -626,39 +627,38 @@
       "score": 2.74
     },
     {
-      "id": "5ed3226ea4ce",
+      "id": "e8f47dd69fef",
       "cat": "flights",
       "kind": "news",
-      "title": "WATCH LIVE: FAA administrator testifies on national ground stop, new air traffic control system",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzFMSkdoRlhMVndXSFBtMlM0RDFmV0ZMRzBjN2JHM0RzVEUxS1p6TTBxUFh6NDNjRHpNVWZxbEJpdXVDdXdXQ2ZRN3E1ZWVOcDlmanhfVEtRNWNkR0V1cm1aSHVyUlJ2b3ljSEtLVFJqNnAzSlJNVDlUT1NlSWdXQzRQb3B3Ynh1RXFubHhZSzJ4NUVMUnJsQjRvRXZTSGtfSTMwc1lhMUpnV0RtYXhDRzZRR3hkWWt4NDVKNThvYmsxa25pZjAySjdjcw?oc=5",
-      "source": "PBS",
-      "publishedAt": "2026-12-01T14:39:25.000Z",
-      "latestAt": "2026-12-01T16:13:45.000Z",
-      "firstSeenAt": "2026-12-01T16:31:13.144Z",
-      "outlets": 3,
-      "outletNames": [
-        "PBS",
-        "Modern Ghana",
-        "WKNO FM"
-      ],
-      "score": 2.5
-    },
-    {
-      "id": "283642babc7e",
-      "cat": "grid",
-      "kind": "news",
-      "title": "MSP experiences power outage Tuesday morning",
-      "url": "https://www.yahoo.com/news/us/articles/delta-experiences-power-outage-msp-133817375.html",
+      "title": "Officials Reveal What Caused the Nationwide Ground Stop That Halted All Flights Across the U.S.",
+      "url": "https://www.yahoo.com/news/us/articles/officials-reveal-caused-nationwide-ground-161654421.html",
       "source": "Yahoo",
-      "publishedAt": "2026-12-01T05:37:00.000Z",
-      "latestAt": "2026-12-01T14:31:06.000Z",
+      "publishedAt": "2026-12-01T08:16:00.000Z",
+      "latestAt": "2026-12-01T16:16:54.000Z",
       "firstSeenAt": "2026-12-01T16:31:13.144Z",
       "outlets": 2,
       "outletNames": [
-        "Yahoo",
-        "kare11.com"
+        "People.com",
+        "Yahoo"
       ],
-      "score": 1.64
+      "score": 2.41
+    },
+    {
+      "id": "f8e1a8141321",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Pretoria court hearings halted by transformer power outage",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDk2QWtZWFVvRnJBVlV5VUR5RjdGakkxWE4zRVlXcFpjQUw2X3BRaWNZdTZycTU1RXhOUktCb21WTHUySTVWM2ItR1NfSExfWlR5SXpsdTRPZmJpSVJDYk9SRW9HclEzd1lIOFBycExPcnI5U0Z6bTAwTzZ1RGh0S05mNGx6V0xueEhFQXpyUHFDZ0gwYXlfMkxsUFg1ZU1DNzJF?oc=5",
+      "source": "Sowetan",
+      "publishedAt": "2026-12-01T08:56:44.000Z",
+      "latestAt": "2026-12-01T08:56:44.000Z",
+      "firstSeenAt": "2026-12-01T13:45:33.533Z",
+      "outlets": 2,
+      "outletNames": [
+        "Sowetan",
+        "TimesLIVE"
+      ],
+      "score": 1.84
     },
     {
       "id": "03f339bddd1b",
@@ -957,41 +957,6 @@
       "score": 2.43
     },
     {
-      "id": "6bd58880c5e5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmtzOTRRTkZvdDlPeVllbWVrdzVVZXdFa1FDSnBKbUxxSnZCbDVjUEZ6U1NHOEF6TXJudVhMYm1YbVFLQThSWS1qMF9oT0s1NWxtUWlJcTFCV0w5RjdnNVNFRlpHZUVTanNRUE9sQ01TWHQxM1FQMks2bi1RUmMxUFRXZ1ptRVdwQTVVcnZ2QzRtdHM2dnBRTVBDU0E0UElHd2pSMGNENkctV0V2VWk0?oc=5",
-      "source": "Euronews.com",
-      "publishedAt": "2026-11-30T16:56:02.000Z",
-      "latestAt": "2026-11-30T17:57:05.000Z",
-      "firstSeenAt": "2026-11-30T20:42:44.290Z",
-      "outlets": 3,
-      "outletNames": [
-        "Euronews.com",
-        "Yahoo News Singapore",
-        "Yahoo"
-      ],
-      "score": 2.42
-    },
-    {
-      "id": "e8f47dd69fef",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Officials Reveal What Caused the Nationwide Ground Stop That Halted All Flights Across the U.S.",
-      "url": "https://www.yahoo.com/news/us/articles/officials-reveal-caused-nationwide-ground-161654421.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-01T08:16:00.000Z",
-      "latestAt": "2026-12-01T16:16:54.000Z",
-      "firstSeenAt": "2026-12-01T16:31:13.144Z",
-      "outlets": 2,
-      "outletNames": [
-        "People.com",
-        "Yahoo"
-      ],
-      "score": 2.41
-    },
-    {
       "id": "749ac7d0b6f4",
       "cat": "flights",
       "kind": "news",
@@ -1117,25 +1082,6 @@
       "score": 1.9
     },
     {
-      "id": "21ced08b0ccd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers breach U.S. Air Force Cloud One platform, putting sensitive data at risk",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY3VOOGNTcUdrQzFqWVJNRHZzT2FWbUNEdnRUeThsNW1CcDUtVWJjd1dGVVFEcU9rNHY5QUdDSkR1VEh5N0lCeFRfMFZCTExIQzFoQTJHN2FjdjNUdnZzdXlGYnI1cnB6V1JobnlpaHpCS2dDbEJYXzkyMVhUUmtZdTZ5Yl9IZTg?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "latestAt": "2026-12-01T11:34:47.000Z",
-      "firstSeenAt": "2026-12-01T15:00:56.728Z",
-      "outlets": 4,
-      "outletNames": [
-        "Yahoo",
-        "The Business Standard",
-        "ABC News - Breaking News, Latest News and Videos",
-        "WhoWhatWhy"
-      ],
-      "score": 1.9
-    },
-    {
       "id": "01042f3930ba",
       "cat": "hacks",
       "kind": "news",
@@ -1202,6 +1148,23 @@
         "Yahoo"
       ],
       "score": 1.71
+    },
+    {
+      "id": "067ece1e4a60",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "College Board says cyberattack hit financial aid application system",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMGxsa1FwTi1TNUJmS0hTRzZrQmFSOEUtbVNkZVh3WkhXMlctY3RzN0Y3ZjV0ZzJHdlJjWkJNZktLSTZxdjgyczhvd0ttZHctX3NZRUZLTkpCeHRQaUZFdHBXai1XVWxOalZLeHNtaGdfVDFzSjV3cFVOWVotZ3c1aGRMVW1FeW0ybThKcDNHWll5dzk4Sm1TVFViZnFVQUZSSk01a2xQaTBDZGk1bTVOZzZkM2I2QWN3dEpxSHhucEdjdVdZSVViSDZHcDdBc3B0TE1aUkx0M1JnRXRIbXAweENPYm1lMVpD?oc=5",
+      "source": "NonStop Local KHQ",
+      "publishedAt": "2026-11-30T18:25:46.000Z",
+      "latestAt": "2026-11-30T22:26:01.000Z",
+      "firstSeenAt": "2026-12-01T03:58:51.553Z",
+      "outlets": 2,
+      "outletNames": [
+        "NonStop Local KHQ",
+        "KHOU"
+      ],
+      "score": 1.68
     },
     {
       "id": "b40ddd115ac4",
@@ -1633,6 +1596,22 @@
       "score": 1.2
     },
     {
+      "id": "0059dfe61d42",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA leader says nationwide ground stop was caused by bad installation of a new router with a flaw in a fiber optic line",
+      "url": "https://www.sun-sentinel.com/2026/12/01/faa-leader-says-nationwide-ground-stop-was-caused-by-bad-installation-of-a-new-router-with-a-flaw-in-a-fiber-optic-line/",
+      "source": "Sun Sentinel",
+      "publishedAt": "2026-12-01T08:06:00.000Z",
+      "latestAt": "2026-12-01T08:06:00.000Z",
+      "firstSeenAt": "2026-12-01T17:01:35.507Z",
+      "outlets": 1,
+      "outletNames": [
+        "Sun Sentinel"
+      ],
+      "score": 1.19
+    },
+    {
       "id": "303d8754d5ef",
       "cat": "hacks",
       "kind": "news",
@@ -1773,6 +1752,22 @@
       "outlets": 1,
       "outletNames": [
         "Howl.Link"
+      ],
+      "score": 1
+    },
+    {
+      "id": "15690df03931",
+      "cat": "flights",
+      "kind": "news",
+      "title": "L3Harris says mismatched routers caused the Nov. 13 FAA ground stop",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSEo2OW5ZM3F4b2g1azJoVU5ySjFhLTR3ZEliOTgwXzVVeDlpTHJSRnpTdkdTNzFtaUxVOGR6RE5fV05BbTQtWkdaZzlrdHE4Um9EVjNySW90TkxwSU5tcnJwNmV4YVBXMzl0eFp6dWlyUFVzazdlVnBCLWJtVlU4MEtwM1FibjR5U0FuZFhpU0I?oc=5",
+      "source": "MLQ.ai",
+      "publishedAt": "2026-12-01T04:41:27.000Z",
+      "latestAt": "2026-12-01T04:41:27.000Z",
+      "firstSeenAt": "2026-12-01T04:44:00.001Z",
+      "outlets": 1,
+      "outletNames": [
+        "MLQ.ai"
       ],
       "score": 1
     },
