@@ -1,38 +1,38 @@
 {
   "google": {
-    "ok": true,
-    "count": 964,
-    "error": null,
-    "lastTryAt": "2026-12-02T14:10:04.871Z",
+    "ok": false,
+    "count": 0,
+    "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
+    "lastTryAt": "2026-12-02T14:25:09.073Z",
     "lastOkAt": "2026-12-02T14:10:04.871Z"
   },
   "bing": {
     "ok": true,
-    "count": 136,
-    "error": "9 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
-    "lastTryAt": "2026-12-02T14:10:04.871Z",
-    "lastOkAt": "2026-12-02T14:10:04.871Z"
+    "count": 275,
+    "error": null,
+    "lastTryAt": "2026-12-02T14:25:09.073Z",
+    "lastOkAt": "2026-12-02T14:25:09.073Z"
   },
   "gdelt": {
     "ok": false,
     "count": 0,
     "error": "network error: UND_ERR_CONNECT_TIMEOUT",
-    "lastTryAt": "2026-12-02T14:10:04.871Z",
+    "lastTryAt": "2026-12-02T14:25:09.073Z",
     "lastOkAt": "2026-12-02T10:34:21.975Z"
   },
   "hn": {
     "ok": true,
-    "count": 4,
+    "count": 3,
     "error": null,
-    "lastTryAt": "2026-12-02T14:10:04.871Z",
-    "lastOkAt": "2026-12-02T14:10:04.871Z"
+    "lastTryAt": "2026-12-02T14:25:09.073Z",
+    "lastOkAt": "2026-12-02T14:25:09.073Z"
   },
   "usgs": {
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-02T14:10:04.871Z",
-    "lastOkAt": "2026-12-02T14:10:04.871Z",
+    "lastTryAt": "2026-12-02T14:25:09.073Z",
+    "lastOkAt": "2026-12-02T14:25:09.073Z",
     "vital": {
       "quake": {
         "mag": 5.3,
@@ -48,8 +48,8 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-02T14:10:04.871Z",
-    "lastOkAt": "2026-12-02T14:10:04.871Z",
+    "lastTryAt": "2026-12-02T14:25:09.073Z",
+    "lastOkAt": "2026-12-02T14:25:09.073Z",
     "vital": {
       "kp": {
         "value": 1,
@@ -59,10 +59,10 @@
     }
   },
   "jpl": {
-    "ok": true,
+    "ok": false,
     "count": 0,
-    "error": null,
-    "lastTryAt": "2026-12-02T14:10:04.871Z",
+    "error": "HTTP 500",
+    "lastTryAt": "2026-12-02T14:25:09.073Z",
     "lastOkAt": "2026-12-02T14:10:04.871Z",
     "vital": {
       "asteroid": {
@@ -78,13 +78,19 @@
   },
   "faa": {
     "ok": true,
-    "count": 0,
+    "count": 1,
     "error": null,
-    "lastTryAt": "2026-12-02T14:10:04.871Z",
-    "lastOkAt": "2026-12-02T14:10:04.871Z",
+    "lastTryAt": "2026-12-02T14:25:09.073Z",
+    "lastOkAt": "2026-12-02T14:25:09.073Z",
     "vital": {
       "faa": {
-        "groundStops": [],
+        "groundStops": [
+          {
+            "airport": "AUS",
+            "hub": false,
+            "reason": "low ceilings"
+          }
+        ],
         "nationwide": false,
         "groundDelays": 1,
         "closures": 2,
@@ -96,8 +102,8 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-02T14:10:04.871Z",
-    "lastOkAt": "2026-12-02T14:10:04.871Z",
+    "lastTryAt": "2026-12-02T14:25:09.073Z",
+    "lastOkAt": "2026-12-02T14:25:09.073Z",
     "vital": {
       "status": {
         "worst": "minor",
@@ -159,21 +165,21 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-02T14:10:04.871Z",
+    "lastTryAt": "2026-12-02T14:25:09.073Z",
     "lastOkAt": "2026-12-02T13:40:00.647Z"
   },
   "trends": {
     "ok": true,
     "count": 30,
     "error": null,
-    "lastTryAt": "2026-12-02T14:10:04.871Z",
-    "lastOkAt": "2026-12-02T14:10:04.871Z"
+    "lastTryAt": "2026-12-02T14:25:09.073Z",
+    "lastOkAt": "2026-12-02T14:25:09.073Z"
   },
   "topstories": {
     "ok": true,
     "count": 30,
     "error": null,
-    "lastTryAt": "2026-12-02T14:10:04.871Z",
-    "lastOkAt": "2026-12-02T14:10:04.871Z"
+    "lastTryAt": "2026-12-02T14:25:09.073Z",
+    "lastOkAt": "2026-12-02T14:25:09.073Z"
   }
 }
