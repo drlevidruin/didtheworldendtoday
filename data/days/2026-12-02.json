@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "score": 80,
+  "score": 74,
   "fired": [
     "flights",
     "hacks",
@@ -16,17 +16,12 @@
   ],
   "bumps": [
     {
-      "key": "faa",
-      "label": "Ground stop at a major hub",
-      "points": 6
-    },
-    {
       "key": "status",
       "label": "Big status page in major outage",
       "points": 8
     }
   ],
-  "change": 20,
+  "change": 14,
   "stories": [
     {
       "id": "66ac87b1dd82",
@@ -70,9 +65,9 @@
       "url": "https://apnews.com/article/november-heat-climate-change-warming-el-nino-f5329672cbf8c7b881f7ec31d4137597",
       "source": "Associated Press",
       "publishedAt": "2026-12-02T04:01:00.000Z",
-      "latestAt": "2026-12-02T21:00:25.000Z",
+      "latestAt": "2026-12-02T21:35:53.000Z",
       "firstSeenAt": "2026-12-02T20:11:20.135Z",
-      "outlets": 13,
+      "outlets": 15,
       "outletNames": [
         "ClickOnDetroit | WDIV Local 4",
         "Oskaloosa Herald",
@@ -86,32 +81,11 @@
         "The Boston Globe",
         "reflector.com",
         "Herald Bulletin",
-        "NBC 7 San Diego"
+        "NBC 7 San Diego",
+        "NBC News",
+        "PinalCentral.com"
       ],
-      "score": 4.81
-    },
-    {
-      "id": "sig:faa-stop:LAS:2026-12-01",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at LAS (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-01T21:32:09.164Z",
-      "latestAt": "2026-12-01T21:32:09.164Z",
-      "firstSeenAt": "2026-12-01T21:32:09.164Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "LAS",
-        "hub": true,
-        "nationwide": false,
-        "reason": "low ceilings"
-      }
+      "score": 5.02
     },
     {
       "id": "0a228811d281",
@@ -146,7 +120,7 @@
       "publishedAt": "2026-12-02T03:40:00.000Z",
       "latestAt": "2026-12-02T21:02:26.000Z",
       "firstSeenAt": "2026-12-02T16:55:46.044Z",
-      "outlets": 12,
+      "outlets": 13,
       "outletNames": [
         "Yahoo",
         "marketscreener.com",
@@ -159,9 +133,34 @@
         "WHTC",
         "WKZO",
         "The Straits Times",
-        "BNN Bloomberg"
+        "BNN Bloomberg",
+        "@Reuters on X"
       ],
-      "score": 3.57
+      "xUrl": "https://x.com/Reuters/status/2128230274483839172",
+      "score": 3.66
+    },
+    {
+      "id": "sig:faa-stop:SDL:2026-12-02",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SDL (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-02T18:26:08.053Z",
+      "latestAt": "2026-12-02T18:26:08.053Z",
+      "firstSeenAt": "2026-12-02T18:26:08.053Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SDL",
+        "hub": false,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
     },
     {
       "id": "sig:status:github:2026-12-02",
@@ -253,26 +252,24 @@
       "score": 2.95
     },
     {
-      "id": "4d9e74ab5ba9",
+      "id": "da3be71467d3",
       "cat": "hacks",
       "kind": "news",
-      "title": "McGuinty says it's difficult to ascribe motive for apparent cyberattack",
-      "url": "https://www.msn.com/en-ca/news/other/mcguinty-says-its-difficult-to-ascribe-motive-for-apparent-cyberattack/ar-AA2iIxqy",
-      "source": "The Canadian Press on MSN",
-      "publishedAt": "2026-12-02T01:22:00.000Z",
-      "latestAt": "2026-12-02T20:22:31.000Z",
-      "firstSeenAt": "2026-12-02T16:25:32.662Z",
-      "outlets": 7,
+      "title": "Telehealth platform LifeStance Health discloses data breach",
+      "url": "https://www.reuters.com/legal/litigation/telehealth-platform-lifestance-health-discloses-data-breach-2026-12-02/",
+      "source": "Reuters",
+      "publishedAt": "2026-12-02T12:06:00.000Z",
+      "latestAt": "2026-12-02T21:40:30.000Z",
+      "firstSeenAt": "2026-12-02T20:11:20.135Z",
+      "outlets": 5,
       "outletNames": [
-        "The Canadian Press on MSN",
-        "Toronto Star",
-        "The Star",
-        "CTV News",
-        "Castanet.net",
-        "Yahoo News Canada",
-        "980 CJME"
+        "www.marketscreener.com",
+        "StreetInsider",
+        "Reuters",
+        "CNA",
+        "SRN News"
       ],
-      "score": 2.85
+      "score": 2.87
     },
     {
       "id": "5ffa73d9c943",
@@ -330,29 +327,6 @@
       "score": 2.17
     },
     {
-      "id": "sig:faa-stop:SDL:2026-12-02",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SDL (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-02T18:26:08.053Z",
-      "latestAt": "2026-12-02T18:26:08.053Z",
-      "firstSeenAt": "2026-12-02T18:26:08.053Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SDL",
-        "hub": false,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
       "id": "sig:faa-stop:AUS:2026-12-02",
       "cat": "flights",
       "kind": "signal",
@@ -399,6 +373,51 @@
       }
     },
     {
+      "id": "6d7f0b4c2d0c",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Florida TODAY: National Weather Service, Florida rain, FAA ground stop",
+      "url": "https://www.palmbeachpost.com/story/news/state/2026/12/02/florida-today-national-weather-service-florida-rain-faa-ground-stop/93024112007/",
+      "source": "The Palm Beach Post",
+      "publishedAt": "2026-12-02T02:06:00.000Z",
+      "latestAt": "2026-12-02T14:25:33.000Z",
+      "firstSeenAt": "2026-12-02T10:19:18.010Z",
+      "outlets": 8,
+      "outletNames": [
+        "The Palm Beach Post",
+        "Treasure Coast News",
+        "AOL.com",
+        "Naples Daily News",
+        "FL Times-Union",
+        "Florida Today",
+        "Bradenton Herald",
+        "Miramar News"
+      ],
+      "score": 3.45
+    },
+    {
+      "id": "4d9e74ab5ba9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "McGuinty says it's difficult to ascribe motive for apparent cyberattack",
+      "url": "https://www.msn.com/en-ca/news/other/mcguinty-says-its-difficult-to-ascribe-motive-for-apparent-cyberattack/ar-AA2iIxqy",
+      "source": "The Canadian Press on MSN",
+      "publishedAt": "2026-12-02T01:22:00.000Z",
+      "latestAt": "2026-12-02T20:22:31.000Z",
+      "firstSeenAt": "2026-12-02T16:25:32.662Z",
+      "outlets": 7,
+      "outletNames": [
+        "The Canadian Press on MSN",
+        "Toronto Star",
+        "The Star",
+        "CTV News",
+        "Castanet.net",
+        "Yahoo News Canada",
+        "980 CJME"
+      ],
+      "score": 2.85
+    },
+    {
       "id": "e35077c1ef81",
       "cat": "hacks",
       "kind": "news",
@@ -435,23 +454,6 @@
         "Investing.com Canada"
       ],
       "score": 2.58
-    },
-    {
-      "id": "d80f64b8e502",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "More than 125,000 files compromised in Global Affairs cyberattack: Anand",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPakVHTWxxVDJpMVVqQWZKTFgxaVFDdHAwbk1VeHpCQ0ROZEowWHlEbGtDWENDUV9aczczUXJ6ck5ESks5WWtnMWlYWFowMG5YdWd4OTBVNGd6VHZwcHlVWUVsU0xBWUQ0Z21SdVJEOTA5WnpuX3ZaOFVGenFQc0hxbGpuak80OTdmckNBX19NY3BNYXVwRWI0MjJ4SnZjUElWRlVLT05GbkFHTmRP?oc=5",
-      "source": "CTV News",
-      "publishedAt": "2026-12-01T23:26:28.000Z",
-      "latestAt": "2026-12-01T23:33:14.000Z",
-      "firstSeenAt": "2026-12-02T04:48:15.316Z",
-      "outlets": 2,
-      "outletNames": [
-        "CTV News",
-        "BNN Bloomberg"
-      ],
-      "score": 2.55
     },
     {
       "id": "188c804c9baf",
@@ -655,29 +657,6 @@
       "score": 1.39
     },
     {
-      "id": "6d7f0b4c2d0c",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Florida TODAY: National Weather Service, Florida rain, FAA ground stop",
-      "url": "https://www.palmbeachpost.com/story/news/state/2026/12/02/florida-today-national-weather-service-florida-rain-faa-ground-stop/93024112007/",
-      "source": "The Palm Beach Post",
-      "publishedAt": "2026-12-02T02:06:00.000Z",
-      "latestAt": "2026-12-02T14:25:33.000Z",
-      "firstSeenAt": "2026-12-02T10:19:18.010Z",
-      "outlets": 8,
-      "outletNames": [
-        "The Palm Beach Post",
-        "Treasure Coast News",
-        "AOL.com",
-        "Naples Daily News",
-        "FL Times-Union",
-        "Florida Today",
-        "Bradenton Herald",
-        "Miramar News"
-      ],
-      "score": 3.45
-    },
-    {
       "id": "7d4e270f48e2",
       "cat": "flights",
       "kind": "news",
@@ -693,6 +672,23 @@
         "TravelPulse"
       ],
       "score": 2.79
+    },
+    {
+      "id": "d80f64b8e502",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "More than 125,000 files compromised in Global Affairs cyberattack: Anand",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPakVHTWxxVDJpMVVqQWZKTFgxaVFDdHAwbk1VeHpCQ0ROZEowWHlEbGtDWENDUV9aczczUXJ6ck5ESks5WWtnMWlYWFowMG5YdWd4OTBVNGd6VHZwcHlVWUVsU0xBWUQ0Z21SdVJEOTA5WnpuX3ZaOFVGenFQc0hxbGpuak80OTdmckNBX19NY3BNYXVwRWI0MjJ4SnZjUElWRlVLT05GbkFHTmRP?oc=5",
+      "source": "CTV News",
+      "publishedAt": "2026-12-01T23:26:28.000Z",
+      "latestAt": "2026-12-01T23:33:14.000Z",
+      "firstSeenAt": "2026-12-02T04:48:15.316Z",
+      "outlets": 2,
+      "outletNames": [
+        "CTV News",
+        "BNN Bloomberg"
+      ],
+      "score": 2.55
     },
     {
       "id": "644e8f6034e9",
@@ -732,25 +728,6 @@
       "score": 2.41
     },
     {
-      "id": "01402ffea1f5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "UK pensions department says online platform for key benefit service back online after cyberattack",
-      "url": "https://www.reuters.com/business/media-telecom/uk-pensions-department-says-online-platform-key-benefit-service-back-online-2026-12-02/",
-      "source": "Reuters",
-      "publishedAt": "2026-12-01T21:39:00.000Z",
-      "latestAt": "2026-12-02T11:55:53.000Z",
-      "firstSeenAt": "2026-12-02T12:04:34.176Z",
-      "outlets": 4,
-      "outletNames": [
-        "Reuters",
-        "The Mighty 790 KFGO",
-        "KELO-AM",
-        "AOL"
-      ],
-      "score": 2.28
-    },
-    {
       "id": "73fc2f688469",
       "cat": "hacks",
       "kind": "news",
@@ -767,26 +744,6 @@
         "CNA"
       ],
       "score": 2.23
-    },
-    {
-      "id": "7cb6a5a939b8",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA chief: Forced router install caused $2B ground stop",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQno2eEF5QjBYMnFBOHJtZ1RKUnVyZmtuT0V3V2pYUG5wMXBkTVZ2LTh2cmJITnIxb2p3eFMwRmRlM1AtMkdIdXAzZUVubTBJcjVXUURfek16eWEtcTF6cG1lUmxpdUh4MXZNMHBfYzZOcjRGUmtmLWQ3bDE0NTZkVEJfcWtlZTNTX25wcTlZdUM5Qk1kNWc?oc=5",
-      "source": "Breaking AC News",
-      "publishedAt": "2026-12-01T21:41:00.000Z",
-      "latestAt": "2026-12-02T20:13:22.000Z",
-      "firstSeenAt": "2026-12-02T18:56:06.923Z",
-      "outlets": 5,
-      "outletNames": [
-        "Breaking AC News",
-        "The Black Chronicle",
-        "Carolina Coast Online",
-        "Heartlander News",
-        "The Defiant"
-      ],
-      "score": 2.15
     },
     {
       "id": "604b6359f918",
@@ -840,23 +797,6 @@
         "News12 | Connecticut"
       ],
       "score": 2.03
-    },
-    {
-      "id": "da3be71467d3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Telehealth platform LifeStance Health discloses data breach",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWlxa0RNV0M3Skhqd3JFcjFOTmxPcG1LSWQ2aVgzWmZ2TUN5V29HWXEzQzJRaTUzR1ExX1RzQnhFZEk1Z0h3OGMxUzh5Z2Z2Y09RUU9ndXp3c2Z6M2lLY04yMTNTQ3pZRzVNNDNRUFBVY3ZvMjVpMzMtcXRHSEtRS2s2TXQ4dEV5TlkyU1BCQUN3NnRaSTg2Yi1pQWM4N01uaWlSSHo4YXVJdGpCd3JDSWtR?oc=5",
-      "source": "www.marketscreener.com",
-      "publishedAt": "2026-12-02T20:05:12.000Z",
-      "latestAt": "2026-12-02T20:09:15.000Z",
-      "firstSeenAt": "2026-12-02T20:11:20.135Z",
-      "outlets": 2,
-      "outletNames": [
-        "www.marketscreener.com",
-        "StreetInsider"
-      ],
-      "score": 2
     },
     {
       "id": "b8454d85ff57",
@@ -940,23 +880,6 @@
       "outletNames": [
         "WABI",
         "WMTW"
-      ],
-      "score": 1.74
-    },
-    {
-      "id": "6b0c1df441b4",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA reveals what triggered the Nationwide ground stop, grilled over system failure",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNODJIaDlRTGN2a0ExLUVxcFdrZ0x6a2JqYmdRNmJQSFJYRG5hZ3p6M2Z2aUk1eUhoNXZiWDQxVEpjVnNEVUdyaFJESXhCRVlIWjRYUUlxQmUtZnZUWUpHT016UjdBQnVXM1FZZTBwMG85ZnZHbTl2V1ZtTVRiOEJBYUw1VTZwWFE5ZmFFbzZURjgzVjdsN3Q2VDNiaTgxUktxS1dYNW5NSEhGbDd0Y3N4aVlJdnhKdVBlMlo2R0NITkxsaUo5OC1ULXB5OXNOZzVvS0tHZWx4aWJLRG83UzBfbXRUY3pSNmpfb2E1QnhKY2Y3UU1HQXc?oc=5",
-      "source": "WTHR",
-      "publishedAt": "2026-12-01T21:40:00.000Z",
-      "latestAt": "2026-12-02T04:19:18.000Z",
-      "firstSeenAt": "2026-12-02T20:26:20.980Z",
-      "outlets": 2,
-      "outletNames": [
-        "WTHR",
-        "kcentv.com"
       ],
       "score": 1.74
     },
@@ -1530,6 +1453,86 @@
       "score": 1.17
     },
     {
+      "id": "b3fd4d5c2a76",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft UK boss insists AI ‘played no part’ in global outage",
+      "url": "https://www.cityam.com/microsoft-uk-boss-insists-ai-played-no-part-in-global-outage/",
+      "source": "City A.M.",
+      "publishedAt": "2026-12-02T08:06:00.000Z",
+      "latestAt": "2026-12-02T16:06:58.000Z",
+      "firstSeenAt": "2026-12-02T21:41:44.430Z",
+      "outlets": 1,
+      "outletNames": [
+        "City A.M."
+      ],
+      "score": 1.08
+    },
+    {
+      "id": "24fcd94a71ff",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Router Glitch Caused Nationwide Ground Stop, FAA Contractor Says",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX1JSRlhuZDBacnhURW92ZThFanFSWWFwd1ZKd2owWmVRcnpkd0VlWXgwVG5tMlN0R19hQ2dFU19lTUNOWGpNZlFLTTVOTkpKS2F4THJSMWlXTWxUQ0hOM2dfcG14X2JVX1Joel9mMkVrekdiNnhTRE52Nm1YQ0ZRNm1rNUZ3LTEzNXpOSTJ0OHEzUkp1OE5lSzNKRUlHZ1BGS1JiY1V4UU9aVmpmWFJkUy02Nm1HQ20wVzBxWHYybVR5MGJ4djJCQQ?oc=5",
+      "source": "GV Wire",
+      "publishedAt": "2026-12-02T06:59:35.000Z",
+      "latestAt": "2026-12-02T06:59:35.000Z",
+      "firstSeenAt": "2026-12-02T21:41:44.430Z",
+      "outlets": 1,
+      "outletNames": [
+        "GV Wire"
+      ],
+      "score": 1.06
+    },
+    {
+      "id": "04d56bdb2ee5",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Central Banks Warn Global Financial System Faces Growing Cyberattack Threat",
+      "url": "https://blockonomi.com/central-banks-warn-global-financial-system-faces-growing-cyberattack-threat/",
+      "source": "Blockonomi",
+      "publishedAt": "2026-12-02T05:54:00.000Z",
+      "latestAt": "2026-12-02T13:54:11.000Z",
+      "firstSeenAt": "2026-12-02T21:41:44.430Z",
+      "outlets": 1,
+      "outletNames": [
+        "Blockonomi"
+      ],
+      "score": 1.03
+    },
+    {
+      "id": "62c13f0b7a0d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Foxconn and Accenture confirm breaches after ransomware gangs post claims",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0poSncxUVduellxNkZrazFGVGg5bHItaHFSSFZNVzY1dGk1MnlGODVSWXpYWGpjcGxJOXMzYjlZaGFyWDZqMmYxOWVWTW5ORVE1M1UyT0YzUFl2Zlhja2JROFU5S0JCTXFqbUhKdEs2YXdZRDRmM3BfYXp3cjNPYk5HNkFPYTBWX3dRdGRRV2RUeEV5cWFqS1RB?oc=5",
+      "source": "MLQ.ai",
+      "publishedAt": "2026-12-02T21:30:04.000Z",
+      "latestAt": "2026-12-02T21:30:04.000Z",
+      "firstSeenAt": "2026-12-02T21:41:44.430Z",
+      "outlets": 1,
+      "outletNames": [
+        "MLQ.ai"
+      ],
+      "score": 1
+    },
+    {
+      "id": "abe4b6fa091d",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Costco recalls Kirkland Signature whipped cream over contamination concerns",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeXpkVm5keTVpTU9ZSENkZV9STzN5RUdKUkVMOF9wV1lvTEpCd3J1WWUzd0Z4eW5PcDUtYkJXWGFyME44M3UwWHFYUzIza0JQZFBxdW56VjkzdC0weGlRX2FPQ3djMWFBYVRnY3VuQlVvc2ZOa2hHLWI1dmEwLWh0ajVOckxBd09fQ0J6anNUdVZzUjYzQ3JTTml2UnctMWMwdHhxMGI5SndvTUFKeTRhR05hdkNNOW13bnhLbmU2eG10a1pmc25EUWFVcDYyWkFwcElv?oc=5",
+      "source": "Top Class Actions",
+      "publishedAt": "2026-12-02T21:27:28.000Z",
+      "latestAt": "2026-12-02T21:27:28.000Z",
+      "firstSeenAt": "2026-12-02T21:41:44.430Z",
+      "outlets": 1,
+      "outletNames": [
+        "Top Class Actions"
+      ],
+      "score": 1
+    },
+    {
       "id": "8f63a42d161d",
       "cat": "germs",
       "kind": "news",
@@ -1678,22 +1681,6 @@
       "quietReason": "quake M6.5 or more"
     },
     {
-      "id": "b6cb8e2e0994",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Two veterinary officials face action over sale of 10,000 chickens from avian flu-hit farm near Cuddalore",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNWdUOTRSVTl2U2hxbk1jaExFZHpXNXJxYnVld3ZyVWNvdE5fZ0F6V0x5cmhSTzVwaFRfaS1kLWRoVms3TDBSaHdNeGZHOERqNF9OWjZhZURncjlZYVc1SERXR0tfcTVJdWU3dG9zcFNqZFd4VmNrMWdmd0FHd3l1cl9CSVEyYkxqaEtqRlYzQm5lWm9EaTlFaWFqSVZvV2hjTGlZVVRXQTdUeExRNWJOa1ZDRWlNQ0lKMWVpZ2dkazZzVzFOMVVhOHhIV2ZScl9vMnAtWlRXMF9kakY5d2Q2YXJzWHVSZXZ5aVBQMEREeU5ISUxkcEZDWjN30gGHAkFVX3lxTE1ESjJXeUVmRWlFX0NLcnFqWFdYNzlwNmhoYzNZVmJGZUxkdUljY0VHbjg0TWlWTUdudEtmeWUzdFdhbm9vV1E2YUViRmwwNFFEaWVhdnczUFZPU3JWUjQyQm9ncC1samMxdWgzUmVNQnlTc21jZFV3NWNpVmt6REVueVo1eTN4UUgxLU5LTWVIeHJMcFdyaVBGVVlsSlJmQWlUalN4R0VIOEFlUUo4WFRxVGowWmsyWkZfMVlrRTd5NVpZSjR1dWg2SGpVenY1NWJtYzhYbzNoODZhcExvZVE2dkZDSWFFMl81NnQ4bm1PbzhtNi1UR3VvQWk0WVYtOHJPUVVjTWZF?oc=5",
-      "source": "The New Indian Express",
-      "publishedAt": "2026-12-02T03:00:12.000Z",
-      "latestAt": "2026-12-02T03:00:12.000Z",
-      "firstSeenAt": "2026-12-02T03:33:04.091Z",
-      "outlets": 1,
-      "outletNames": [
-        "The New Indian Express"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "aba4a28b3c38",
       "cat": "space",
       "kind": "news",
@@ -1812,5 +1799,5 @@
       "score": 0.78
     }
   ],
-  "updatedAt": "2026-12-02T21:26:35.520Z"
+  "updatedAt": "2026-12-02T21:41:44.430Z"
 }
