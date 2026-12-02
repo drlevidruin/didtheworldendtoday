@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-02T04:33:18.963Z",
+  "buildTime": "2026-12-02T04:48:15.316Z",
   "etDate": "2026-12-01",
-  "etStamp": "2026-12-01 23:33 ET",
+  "etStamp": "2026-12-01 23:48 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -42,17 +42,17 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1266,
-  "lastSuccessAt": "2026-12-02T04:33:18.963Z",
+  "headlinesRead": 1288,
+  "lastSuccessAt": "2026-12-02T04:48:15.316Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 33,
-    "hacks": 29,
+    "flights": 32,
+    "hacks": 30,
     "internet": 4,
     "grid": 10,
+    "earth": 4,
     "germs": 4,
     "ai": 4,
-    "earth": 4,
     "weather": 4,
     "markets": 4,
     "space": 2,
@@ -174,80 +174,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 957,
+      "count": 987,
       "error": null,
-      "lastOkAt": "2026-12-02T04:33:18.963Z"
+      "lastOkAt": "2026-12-02T04:48:15.316Z"
     },
     "bing": {
       "ok": true,
-      "count": 277,
+      "count": 269,
       "error": null,
-      "lastOkAt": "2026-12-02T04:33:18.963Z"
+      "lastOkAt": "2026-12-02T04:48:15.316Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "timeout",
       "lastOkAt": "2026-12-02T00:47:35.827Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-02T04:33:18.963Z"
+      "lastOkAt": "2026-12-02T04:48:15.316Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T04:33:18.963Z"
+      "lastOkAt": "2026-12-02T04:48:15.316Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T04:33:18.963Z"
+      "lastOkAt": "2026-12-02T04:48:15.316Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T04:33:18.963Z"
+      "lastOkAt": "2026-12-02T04:48:15.316Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T04:33:18.963Z"
+      "lastOkAt": "2026-12-02T04:48:15.316Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T04:33:18.963Z"
+      "lastOkAt": "2026-12-02T04:48:15.316Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T04:33:18.963Z"
+      "lastOkAt": "2026-12-02T04:33:18.963Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T04:33:18.963Z"
+      "lastOkAt": "2026-12-02T04:48:15.316Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T04:33:18.963Z"
+      "lastOkAt": "2026-12-02T04:48:15.316Z"
     }
   },
   "stories": [
@@ -273,28 +274,6 @@
         "nationwide": false,
         "reason": "low ceilings"
       }
-    },
-    {
-      "id": "15690df03931",
-      "cat": "flights",
-      "kind": "news",
-      "title": "L3Harris says mismatched routers caused the Nov. 13 FAA ground stop",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSEo2OW5ZM3F4b2g1azJoVU5ySjFhLTR3ZEliOTgwXzVVeDlpTHJSRnpTdkdTNzFtaUxVOGR6RE5fV05BbTQtWkdaZzlrdHE4Um9EVjNySW90TkxwSU5tcnJwNmV4YVBXMzl0eFp6dWlyUFVzazdlVnBCLWJtVlU4MEtwM1FibjR5U0FuZFhpU0I?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-01T04:41:27.000Z",
-      "latestAt": "2026-12-01T23:11:00.000Z",
-      "firstSeenAt": "2026-12-01T04:44:00.001Z",
-      "outlets": 7,
-      "outletNames": [
-        "MLQ.ai",
-        "marketscreener.com",
-        "The Hill",
-        "KATU",
-        "CRN",
-        "weareiowa.com",
-        "13WHAM-TV"
-      ],
-      "score": 3.8
     },
     {
       "id": "6483ea19ef0d",
@@ -359,6 +338,29 @@
       }
     },
     {
+      "id": "sig:faa-stop:RSW:2026-12-01",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at RSW (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-01T20:16:51.616Z",
+      "latestAt": "2026-12-01T20:16:51.616Z",
+      "firstSeenAt": "2026-12-01T20:16:51.616Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "RSW",
+        "hub": false,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
       "id": "f5b2b4033ef8",
       "cat": "hacks",
       "kind": "news",
@@ -399,6 +401,30 @@
         "FOX Carolina News"
       ],
       "score": 2.85
+    },
+    {
+      "id": "e3bb0b30defb",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Powerful Earthquake Strikes Southern Mexico, Pemex Suspends Some Refinery Operations",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSzlZOTZLbWl5SjNEd3g2VjNMU05MaURtbTh0Q1Q1UVA5ZENrSm05amhaUmFBdC1yMy1RVTVWMEplTkFkOE8xazJreWdfX2dsT3hWN3ZaUmJhbDJ4S1J4MFF6eU91OEc4ZXhGcVdRV2E5REMxT3lRWTNQZ0ExYWR4ZXBPV0hJeTJWV1o4VFpIblRUaVRGcm90TXRPRW5uRzJkLXYzdGU1Y0U?oc=5",
+      "source": "Arise News",
+      "publishedAt": "2026-12-01T07:51:06.000Z",
+      "latestAt": "2026-12-02T03:55:33.000Z",
+      "firstSeenAt": "2026-12-02T04:48:15.316Z",
+      "outlets": 9,
+      "outletNames": [
+        "Arise News",
+        "BeritaJejaring.co.id",
+        "GBC Ghana Online",
+        "KHOU",
+        "The New York Times",
+        "FOX 13 Seattle",
+        "Manila Bulletin",
+        "JournalArta",
+        "Qatar Tribune"
+      ],
+      "score": 2.71
     },
     {
       "id": "87037c3b15b6",
@@ -489,48 +515,6 @@
       "score": 1.55
     },
     {
-      "id": "af135e104ff1",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Alaska quake prompts brief tsunami warning",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUHZIZk1pRFhwb0VaUGVXelV3TEowVVo3Uno2UkF3YnRESHV2Z1lGVGxGSnc4czBZc1NHb18tVTRZRU9pUkJ5eENwSEotNnZ5cURZSVhnZkxHRGJrMnZ5b0V1VXk3b3FZT3ZyLUdhU3FHTmVUTmQwU3pBb0hJQmJSV194cGxJV1BGd1RMLTh1UkVGei1RWF8xRTZ5ekRXaWNreHRMSXNYQ093OGVyUlRxMA?oc=5",
-      "source": "Insurance Business",
-      "publishedAt": "2026-12-01T10:16:46.000Z",
-      "latestAt": "2026-12-02T02:57:10.000Z",
-      "firstSeenAt": "2026-12-02T03:48:08.535Z",
-      "outlets": 2,
-      "outletNames": [
-        "Insurance Business",
-        "The Cliff News"
-      ],
-      "score": 1.42,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
-    },
-    {
-      "id": "sig:faa-stop:RSW:2026-12-01",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at RSW (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-01T20:16:51.616Z",
-      "latestAt": "2026-12-01T20:16:51.616Z",
-      "firstSeenAt": "2026-12-01T20:16:51.616Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "RSW",
-        "hub": false,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
       "id": "e8f47dd69fef",
       "cat": "flights",
       "kind": "news",
@@ -564,6 +548,25 @@
         "TravelPulse Canada"
       ],
       "score": 2.74
+    },
+    {
+      "id": "a21ab0e7047f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA chief faults L3Harris installation in ground stop",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHpFVEJVRjZ0WGNueFVwTld0eHZ1dnZCS3JlcXFpaHlLZm1ray01V2lfbUJDTE9wQnd3aGtjZmpXdmJBTVVOSEUycUFzem5obWFWQ2wzaTczRThtMExXbDEyd29ENnBIbDRsRGh2bFNxQ3czREFqOHFJS1ZtWTNTcG9SREhraktrVGd3TGZDdEpXd3FZVkxpY3dJVHVHUEt0V0dtUnNFV3VlTEVQQVZuODlSdHhaQQ?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-01T19:40:15.000Z",
+      "latestAt": "2026-12-01T20:56:51.000Z",
+      "firstSeenAt": "2026-12-02T04:18:12.601Z",
+      "outlets": 4,
+      "outletNames": [
+        "Reuters",
+        "The Spokesman-Review",
+        "Investing.com",
+        "Merced Sun-Star"
+      ],
+      "score": 2.57
     },
     {
       "id": "30e8e3aaf918",
@@ -675,6 +678,25 @@
         "Valley News Live on MSN"
       ],
       "score": 2.12
+    },
+    {
+      "id": "af135e104ff1",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Alaska quake prompts brief tsunami warning",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUHZIZk1pRFhwb0VaUGVXelV3TEowVVo3Uno2UkF3YnRESHV2Z1lGVGxGSnc4czBZc1NHb18tVTRZRU9pUkJ5eENwSEotNnZ5cURZSVhnZkxHRGJrMnZ5b0V1VXk3b3FZT3ZyLUdhU3FHTmVUTmQwU3pBb0hJQmJSV194cGxJV1BGd1RMLTh1UkVGei1RWF8xRTZ5ekRXaWNreHRMSXNYQ093OGVyUlRxMA?oc=5",
+      "source": "Insurance Business",
+      "publishedAt": "2026-12-01T10:16:46.000Z",
+      "latestAt": "2026-12-02T02:57:10.000Z",
+      "firstSeenAt": "2026-12-02T03:48:08.535Z",
+      "outlets": 2,
+      "outletNames": [
+        "Insurance Business",
+        "The Cliff News"
+      ],
+      "score": 1.42,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "f157fccb5d3f",
@@ -810,39 +832,6 @@
       "score": 1.08
     },
     {
-      "id": "49d817ec9c34",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Cal-Maine Confirms Bird Flu at Florida Facility",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWm9jSGthNEt6YXFjS0FQTWtkM2EyOEFIZXBpMVE4bGxIczY1cjBXMzdJSGQ1aXk5TFZwZVpwWnE3ZXh4dUl1THZ4Mk4xdWtoY09OeWZKOFpQMk1haVFfaDdCVl9yRThvMHJvWDlfTDJ2cFFlRTNsenFpelppRTdrZWNRNG9ERkUwVThlSEVJZGlLMVFm?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "2026-12-01T05:19:40.000Z",
-      "latestAt": "2026-12-01T05:19:40.000Z",
-      "firstSeenAt": "2026-12-01T05:29:06.904Z",
-      "outlets": 1,
-      "outletNames": [
-        "Wisevoter"
-      ],
-      "score": 1
-    },
-    {
-      "id": "5c8a1db228f0",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA head faces questions over November's nationwide ground stop",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUJ1MXhQZER2SUVCN2NkTUttZWxjVUtTTXA4c1dNdEYzdkpsRmVQb1AydURaV0VoZmNHdlFHYi1FNk5URVgwUUtrNWJtclVLSUpENWVCWkVqc3BZbndGbE9Kc0FSMUE4bUtoem9vSXhGWS1aLVc0RzJzTXZkTEt3T1hRZW02bmF0cXhmblhubzY1aENTUWVkSUVDU2JrZFVJX3NJ?oc=5",
-      "source": "CBS News",
-      "publishedAt": "2026-12-01T22:33:00.000Z",
-      "latestAt": "2026-12-01T23:47:39.000Z",
-      "firstSeenAt": "2026-12-02T04:33:18.963Z",
-      "outlets": 2,
-      "outletNames": [
-        "CBS News",
-        "WPLG Local 10"
-      ],
-      "score": 2.52
-    },
-    {
       "id": "b9bd8ac04d52",
       "cat": "flights",
       "kind": "news",
@@ -947,24 +936,6 @@
         "PCMag Australia"
       ],
       "score": 2.23
-    },
-    {
-      "id": "a21ab0e7047f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA chief faults L3Harris installation in ground stop",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHpFVEJVRjZ0WGNueFVwTld0eHZ1dnZCS3JlcXFpaHlLZm1ray01V2lfbUJDTE9wQnd3aGtjZmpXdmJBTVVOSEUycUFzem5obWFWQ2wzaTczRThtMExXbDEyd29ENnBIbDRsRGh2bFNxQ3czREFqOHFJS1ZtWTNTcG9SREhraktrVGd3TGZDdEpXd3FZVkxpY3dJVHVHUEt0V0dtUnNFV3VlTEVQQVZuODlSdHhaQQ?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-01T19:40:15.000Z",
-      "latestAt": "2026-12-01T20:56:51.000Z",
-      "firstSeenAt": "2026-12-02T04:18:12.601Z",
-      "outlets": 3,
-      "outletNames": [
-        "Reuters",
-        "The Spokesman-Review",
-        "Investing.com"
-      ],
-      "score": 2.21
     },
     {
       "id": "bea74a8a114c",
@@ -1164,7 +1135,7 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGNfc05JaVdPcFZIU1VYbzNOSnVNNTFBQjZmT2Nyeng0MUdaTzBQV2kwMmdTbHRsaFdJdzlyT0U1NTM4NElwbWZBVDZYRmc2cEh3SFhUWVJVeXVtRjZ6UTdia09IRFJoUHo5MmxsWm56SldFVGl5YkFsNkhWR1hORl83SXFlOWFYVmpuMFRfb1VfUUtsVlpkN1BwZ2lHT0dPWUxDYXptTld1aW1fTUF5WFd0TDBTdw?oc=5",
       "source": "Top Class Actions",
       "publishedAt": "2026-12-01T18:02:11.000Z",
-      "latestAt": "2026-12-02T01:07:16.000Z",
+      "latestAt": "2026-12-02T04:10:05.000Z",
       "firstSeenAt": "2026-12-01T20:31:54.144Z",
       "outlets": 2,
       "outletNames": [
@@ -1643,6 +1614,22 @@
       "score": 1.32
     },
     {
+      "id": "d80f64b8e502",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "More than 125,000 files compromised in Global Affairs cyberattack: Anand",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPakVHTWxxVDJpMVVqQWZKTFgxaVFDdHAwbk1VeHpCQ0ROZEowWHlEbGtDWENDUV9aczczUXJ6ck5ESks5WWtnMWlYWFowMG5YdWd4OTBVNGd6VHZwcHlVWUVsU0xBWUQ0Z21SdVJEOTA5WnpuX3ZaOFVGenFQc0hxbGpuak80OTdmckNBX19NY3BNYXVwRWI0MjJ4SnZjUElWRlVLT05GbkFHTmRP?oc=5",
+      "source": "CTV News",
+      "publishedAt": "2026-12-01T23:26:28.000Z",
+      "latestAt": "2026-12-01T23:26:28.000Z",
+      "firstSeenAt": "2026-12-02T04:48:15.316Z",
+      "outlets": 1,
+      "outletNames": [
+        "CTV News"
+      ],
+      "score": 1.27
+    },
+    {
       "id": "b7d3147f1b8b",
       "cat": "flights",
       "kind": "news",
@@ -1707,22 +1694,6 @@
       "score": 1.2
     },
     {
-      "id": "82218d53aaad",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Timeline of the FAA nationwide ground stop: How it developed",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGtmU3BzdllUMng4SXBOQzk1TWdnOFRTLUZQNkJManhIb1RQNXFNRWh3b3JNZnlhcVhydlNUa1VCWDc2Z01Lem5vOVZ3eFhKRUt0ZmdjLV9rbTFjRUNjLVJOSTBycmlGbVRZMjRodUhWWVpfaEt1Ny1jUWQybW5kd0U4MVZEYUdZa3dhT0d0NlfSAZYBQVVfeXFMTzhqZl81M2hodnN2dl8xYjFWay01bXNZRnF1aWdTejdKZUxGZ2lWa3pNWldIdlAwMC1YVjhZSUFHaTNHdnozUmZ0YkI0OHZJOFNmRVYtU1BneldYTHZTclZ4d0NZR1ZSdlhMbnJrY3VFd0pGUXNBdEw2T05relZIbFRDbkJ3UGYyNDhwTS1naEt3WDBTR1h3?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-01T19:36:19.000Z",
-      "latestAt": "2026-12-01T19:36:19.000Z",
-      "firstSeenAt": "2026-12-02T04:33:18.963Z",
-      "outlets": 1,
-      "outletNames": [
-        "ABC News - Breaking News, Latest News and Videos"
-      ],
-      "score": 1.19
-    },
-    {
       "id": "edcba7d246d9",
       "cat": "flights",
       "kind": "news",
@@ -1737,6 +1708,54 @@
         "The State Times"
       ],
       "score": 1.16
+    },
+    {
+      "id": "82218d53aaad",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Timeline of the FAA nationwide ground stop: How it developed",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGtmU3BzdllUMng4SXBOQzk1TWdnOFRTLUZQNkJManhIb1RQNXFNRWh3b3JNZnlhcVhydlNUa1VCWDc2Z01Lem5vOVZ3eFhKRUt0ZmdjLV9rbTFjRUNjLVJOSTBycmlGbVRZMjRodUhWWVpfaEt1Ny1jUWQybW5kd0U4MVZEYUdZa3dhT0d0NlfSAZYBQVVfeXFMTzhqZl81M2hodnN2dl8xYjFWay01bXNZRnF1aWdTejdKZUxGZ2lWa3pNWldIdlAwMC1YVjhZSUFHaTNHdnozUmZ0YkI0OHZJOFNmRVYtU1BneldYTHZTclZ4d0NZR1ZSdlhMbnJrY3VFd0pGUXNBdEw2T05relZIbFRDbkJ3UGYyNDhwTS1naEt3WDBTR1h3?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-01T16:38:02.000Z",
+      "latestAt": "2026-12-01T19:36:19.000Z",
+      "firstSeenAt": "2026-12-02T04:33:18.963Z",
+      "outlets": 1,
+      "outletNames": [
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      "score": 1.12
+    },
+    {
+      "id": "f9689b03cee7",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Contractor identifies cause of massive airline \"ground stop\"",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd21uVWlMNklsaWNRazJUNVYtZjBybG9QSDFTWDBpMWVTR19kaGJod090SFJ0d0dwdUp2RXBucTVyMnd1TmE1LTBydGU0RTdtMTRLYXF1am9XMHZnVGRSSkhwcXdyUHNJSlFuS3psdXZUdmdrY0dLMFJPNzhESGc2T3VPYThYTFR2MlgtRjRmQVE3MTYxRXVPbA?oc=5",
+      "source": "Oklahoma Energy Today",
+      "publishedAt": "2026-12-01T16:20:46.000Z",
+      "latestAt": "2026-12-01T16:20:46.000Z",
+      "firstSeenAt": "2026-12-02T04:48:15.316Z",
+      "outlets": 1,
+      "outletNames": [
+        "Oklahoma Energy Today"
+      ],
+      "score": 1.11
+    },
+    {
+      "id": "49d817ec9c34",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Cal-Maine Confirms Bird Flu at Florida Facility",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWm9jSGthNEt6YXFjS0FQTWtkM2EyOEFIZXBpMVE4bGxIczY1cjBXMzdJSGQ1aXk5TFZwZVpwWnE3ZXh4dUl1THZ4Mk4xdWtoY09OeWZKOFpQMk1haVFfaDdCVl9yRThvMHJvWDlfTDJ2cFFlRTNsenFpelppRTdrZWNRNG9ERkUwVThlSEVJZGlLMVFm?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-01T05:19:40.000Z",
+      "latestAt": "2026-12-01T05:19:40.000Z",
+      "firstSeenAt": "2026-12-01T05:29:06.904Z",
+      "outlets": 1,
+      "outletNames": [
+        "Wisevoter"
+      ],
+      "score": 1
     },
     {
       "id": "132ea7024874",
@@ -1925,24 +1944,6 @@
       "score": 0.99
     },
     {
-      "id": "9f3e51a8659e",
-      "cat": "earth",
-      "kind": "news",
-      "title": "7.4 earthquake near Attu could have devastated populated areas",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTTUzd1FOVV81eVM2cmZhUmxkRG9YakRvc2hORlZoZkVBQ09tcm1MZWNYV3N4QWthTGNTZzRsRlVobkJBaFY0cW9sM2RsbnNGa1ZDaGh5VHBObTIzYldRNGYyTW4yWU5JUXJTTE42M3JxNG03WGc0OFBIYjV1eGdZWVByTkxNQTZfWnl0eUJHTHl0cnV2cXRyb1FVYnN1VUNtcDM1THNpcVYzb01FSXlBbC1WeFpTdFR2anlYME9pNDltYUM3WTE4SVc1VkdmNW9JV09ZTg?oc=5",
-      "source": "Fairbanks Daily News-Miner",
-      "publishedAt": "2026-12-02T02:37:00.000Z",
-      "latestAt": "2026-12-02T02:37:00.000Z",
-      "firstSeenAt": "2026-12-02T04:33:18.963Z",
-      "outlets": 1,
-      "outletNames": [
-        "Fairbanks Daily News-Miner"
-      ],
-      "score": 0.97,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
-    },
-    {
       "id": "ef0438b8a625",
       "cat": "sun",
       "kind": "news",
@@ -1975,20 +1976,20 @@
       "score": 0.96
     },
     {
-      "id": "5abaa61145f5",
+      "id": "941ae96927f2",
       "cat": "internet",
       "kind": "news",
-      "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, Login, Inbox Loading, Sending and Receiving Messages and Calendar Issues | Check Latest Downdetector Status",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQR0hoU1FrSEplbmtQWmtBWk1RMTZpTVQxQk15ckVOSThBQUtFdVE2Y2tTZ0N2V3lOd1NyQVl6U0k5QXBsSkRrNktJZ3ZyZDdTQWt0azVwcjZZOURSS294Q0tOcmlUS19RbFlfX3lWNU5JbGNUMGwyM2kzNEhuWjdNZk1LS0hkMEdSeUdISHZ5Z0dNYmxaSFp1S2JuUHZ2ZngyOFNRRC1uRHZyMDVmbGVMTXJYdzFHbzdzZk9EXzlXZFFvNVhtbkFHbEVLS0pkZ3FIRG9HWVY4NnBXenJGSkJqQ3EwbV8wN1NiZHJOTVFmV3gybzRFRzJFbXc2SC10MzZiZ0ZsbFNiS1hId1lOZDNJRGVXSE85M0lzOWl1ZVZFR1ZfUWM2Yi1DWHdxRE1KakZrdE1tUWI2T2M1ckV0d0lYRHJHaHd3Zmdyc19LdTFONThENm1LVmY40gHcAkFVX3lxTE9lZTJMSjNIVkNDSHlGUi1ZMnJpa0tLdjZyT3ptT1JXeFpvWUNEVnc4UTBRSDVPWjVhNUhqaVBFOTdsQ1NfOUM0RmVUZnRXbTdJZ3dhR01ESFhFMmliSGNMTk5SUnJNa2JXcnV0WUlyeFlRU2ZiYXZ3VnZtRnpBZUJjVmplRGo2cjI4S1JuSG81aXJ6bmZzY3pOMHN6MGd3UWFaR1kwdG9ZUXY3b3E5SFlzcmJrRF9fT29qNlF4N0d6cU12NFN5cDc5b0Zkel9wU3VUc3I0VklXV2FvRXBGVl9qWm5yVWoxVEs0MlNVUnEtLTN0SFcxY2luS2J4TGFZcThZSE5uSUR3a2lrQ1Q5V2tKV0tEWWlEQ2s1WGlNSFJUZWlVVjYyYXgzU1B6bXlOSjJ6UHZkbFdUMTU1LUFTYm1vaTZqNUV3T1lLQ0FoS0w3NHFBOVVFZTk5eGZyaA?oc=5",
-      "source": "The Sunday Guardian",
-      "publishedAt": "2026-12-01T21:56:52.000Z",
-      "latestAt": "2026-12-01T21:56:53.000Z",
-      "firstSeenAt": "2026-12-02T04:33:18.963Z",
+      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcm8tTjk0dm96cmh0bDZjd05fRGRCLTJmQmlCc2FRMFVlaEN5dGIyVWNmZUpTSWdyMlFPQWIzUXlwWkdXbFRIOW1LcEZjTWFPbllScWtPOUF2YkYyLThLUDJESU85bWFvRlh0bmd0YVJvR0xhTC1qZm96Q0NzVkdOdDZn0gGHAUFVX3lxTE90d1h1clM0bGp1UzM5djZjRXRaYVB2WGlJMU1fbHh4NnVzNS1VQXU5TnRwenBrMWFLVkJQbTRqbDR0Vm5fWURKQWRXaUhsNlpKaVJtY3RmajNkRmRydkRkUG44dm1La29CVThDZFIzd014WG55ZWtEdlRLV1J4Y1Y5ajlkdGpUaw?oc=5",
+      "source": "CNBC",
+      "publishedAt": "2026-12-01T22:37:56.000Z",
+      "latestAt": "2026-12-01T22:37:56.000Z",
+      "firstSeenAt": "2026-12-02T04:48:15.316Z",
       "outlets": 1,
       "outletNames": [
-        "The Sunday Guardian"
+        "CNBC"
       ],
-      "score": 0.89
+      "score": 0.9
     }
   ]
 }
