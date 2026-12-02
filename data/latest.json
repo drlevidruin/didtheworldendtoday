@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-02T23:42:02.043Z",
+  "buildTime": "2026-12-02T23:57:03.811Z",
   "etDate": "2026-12-02",
-  "etStamp": "2026-12-02 18:42 ET",
+  "etStamp": "2026-12-02 18:57 ET",
   "score": 74,
   "fired": [
     "flights",
@@ -44,16 +44,16 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 442,
-  "lastSuccessAt": "2026-12-02T23:42:02.043Z",
+  "headlinesRead": 470,
+  "lastSuccessAt": "2026-12-02T23:57:03.811Z",
   "rollingFallback": false,
   "cats": {
     "weather": 5,
-    "flights": 30,
-    "hacks": 25,
+    "flights": 28,
+    "hacks": 26,
     "internet": 8,
     "grid": 9,
-    "earth": 4,
+    "earth": 5,
     "ai": 2,
     "markets": 4,
     "germs": 4,
@@ -176,80 +176,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 138,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
-      "lastOkAt": "2026-12-02T23:42:02.043Z"
+      "count": 165,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 6 of 26 queries)",
+      "lastOkAt": "2026-12-02T23:57:03.811Z"
     },
     "bing": {
       "ok": true,
-      "count": 268,
+      "count": 270,
       "error": null,
-      "lastOkAt": "2026-12-02T23:42:02.043Z"
+      "lastOkAt": "2026-12-02T23:57:03.811Z"
     },
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-02T23:42:02.043Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-02T23:42:02.043Z"
+      "lastOkAt": "2026-12-02T23:57:03.811Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T23:42:02.043Z"
+      "lastOkAt": "2026-12-02T23:57:03.811Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T23:42:02.043Z"
+      "lastOkAt": "2026-12-02T23:57:03.811Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T23:42:02.043Z"
+      "lastOkAt": "2026-12-02T23:57:03.811Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T23:42:02.043Z"
+      "lastOkAt": "2026-12-02T23:57:03.811Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T23:42:02.043Z"
+      "lastOkAt": "2026-12-02T23:57:03.811Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T23:42:02.043Z"
+      "lastOkAt": "2026-12-02T23:42:02.043Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T23:42:02.043Z"
+      "lastOkAt": "2026-12-02T23:57:03.811Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T23:42:02.043Z"
+      "lastOkAt": "2026-12-02T23:57:03.811Z"
     }
   },
   "stories": [
@@ -947,24 +948,6 @@
       "score": 2.23
     },
     {
-      "id": "604b6359f918",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA orders ground stop at Harry Reid airport over low ceilings",
-      "url": "https://cedarnews.net/newstasks/1223653/faa-orders-ground-stop-harry-reid-airport/",
-      "source": "cedarnews.net",
-      "publishedAt": "2026-12-01T23:46:49.000Z",
-      "latestAt": "2026-12-02T05:31:43.000Z",
-      "firstSeenAt": "2026-12-02T10:34:21.975Z",
-      "outlets": 3,
-      "outletNames": [
-        "cedarnews.net",
-        "news3lv.com",
-        "KSNV"
-      ],
-      "score": 2.12
-    },
-    {
       "id": "54786083d4c4",
       "cat": "hacks",
       "kind": "news",
@@ -1539,6 +1522,22 @@
       "score": 1.27
     },
     {
+      "id": "d6cb8f68fb05",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Accenture probes security breach after ransomware group claims major data theft",
+      "url": "https://www.hindustantimes.com/world-news/us-news/accenture-probes-security-breach-after-ransomware-group-claims-major-data-theft-101796247593243.html",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-02T15:40:00.000Z",
+      "latestAt": "2026-12-02T15:40:00.000Z",
+      "firstSeenAt": "2026-12-02T23:57:03.811Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hindustan Times"
+      ],
+      "score": 1.21
+    },
+    {
       "id": "55d02f30d6f0",
       "cat": "internet",
       "kind": "news",
@@ -1681,22 +1680,6 @@
         "International Business Times AU"
       ],
       "score": 1.02
-    },
-    {
-      "id": "30c7c2ad346f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Ground stop shows need for transit tech investment, experts say",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGg0bE1tY2pibnBiRjU3RUNTM3Z6T2xiYUk1NUR0cldrcWFGeG9zVTg5MjY0ZkNQb21OanFwU1NjbkdyVVJ2R2lYc012UnUxb1hhNHk1bTZ0aFNEMnBXRjZJYnQwbGNLWDlzSFpaczdLSWhqbHV6Z056Q1RXRHBCaDVZdTJ2eFhnZFNreDE3NHRwZkpReEw4cktJcnIzNnM5WjhFRXd6WFlkbUdRYkd4aVd3Q1VmVjJuZmZEVWdGZ0VpN3JYWlFKeURxWF9xQUFBNGc?oc=5",
-      "source": "Government Executive",
-      "publishedAt": "2026-12-02T23:30:40.000Z",
-      "latestAt": "2026-12-02T23:30:40.000Z",
-      "firstSeenAt": "2026-12-02T23:42:02.043Z",
-      "outlets": 1,
-      "outletNames": [
-        "Government Executive"
-      ],
-      "score": 1
     },
     {
       "id": "abe4b6fa091d",
@@ -1861,6 +1844,24 @@
       "score": 0.99,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
+    },
+    {
+      "id": "132ea7024874",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Alaska Earthquake Warning Lifted After No Tsunami Found",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQThXeWlWS1ZOOGpNeER3YXFRU1NzcUVaQ1h2bURRQVJWcll1cW0zOHpTeHBqbFRoZDY2LWdOTlhVdFRPNUNyd3k0Ql9DOHJpZjFKOHYwUHJSX1liSFhmZWNaUXNPUXYzTTBXSHJNMDJfb3ppanZENnlfN3Y1LS1KRW5mQnFiQQ?oc=5",
+      "source": "JournalArta",
+      "publishedAt": "2026-12-02T03:42:00.000Z",
+      "latestAt": "2026-12-02T03:51:38.000Z",
+      "firstSeenAt": "2026-12-02T04:33:18.963Z",
+      "outlets": 1,
+      "outletNames": [
+        "JournalArta"
+      ],
+      "score": 0.99,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "b6cb8e2e0994",
