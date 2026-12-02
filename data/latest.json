@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-02T08:34:01.802Z",
+  "buildTime": "2026-12-02T08:49:00.820Z",
   "etDate": "2026-12-02",
-  "etStamp": "2026-12-02 03:34 ET",
+  "etStamp": "2026-12-02 03:49 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -42,8 +42,8 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1359,
-  "lastSuccessAt": "2026-12-02T08:34:01.802Z",
+  "headlinesRead": 1290,
+  "lastSuccessAt": "2026-12-02T08:49:00.820Z",
   "rollingFallback": false,
   "cats": {
     "flights": 33,
@@ -174,80 +174,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1044,
+      "count": 978,
       "error": null,
-      "lastOkAt": "2026-12-02T08:34:01.802Z"
+      "lastOkAt": "2026-12-02T08:49:00.820Z"
     },
     "bing": {
       "ok": true,
-      "count": 284,
+      "count": 281,
       "error": null,
-      "lastOkAt": "2026-12-02T08:34:01.802Z"
+      "lastOkAt": "2026-12-02T08:49:00.820Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "timeout",
       "lastOkAt": "2026-12-02T00:47:35.827Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-02T08:34:01.802Z"
+      "lastOkAt": "2026-12-02T08:49:00.820Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T08:34:01.802Z"
+      "lastOkAt": "2026-12-02T08:49:00.820Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T08:34:01.802Z"
+      "lastOkAt": "2026-12-02T08:49:00.820Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T08:34:01.802Z"
+      "lastOkAt": "2026-12-02T08:49:00.820Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T08:34:01.802Z"
+      "lastOkAt": "2026-12-02T08:49:00.820Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T08:34:01.802Z"
+      "lastOkAt": "2026-12-02T08:49:00.820Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T08:34:01.802Z"
+      "lastOkAt": "2026-12-02T08:34:01.802Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-02T08:34:01.802Z"
+      "lastOkAt": "2026-12-02T08:49:00.820Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T08:34:01.802Z"
+      "lastOkAt": "2026-12-02T08:49:00.820Z"
     }
   },
   "stories": [
@@ -273,6 +274,29 @@
         "nationwide": false,
         "reason": "low ceilings"
       }
+    },
+    {
+      "id": "9918d0d57375",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Administrator addresses nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWVhEZ09adnBwX0ZUZXJ2UmJMNjhldy1wSzNtNTJid2dtN2hNOFk0Mlg1WXk1MFI3QUwxY2RCWDY1dGgzLWRLWUlqTm1BX2ZBdXJCYng0Tk9URElQT0xMdGFQaEltWWdJMnY4MHZ2SndaU2pudGxUOFpNTVo3cERWOS0yUmptUEhmU0NsTFoyaXl5ODIyRDdKcERuTVc1OUZPR1QyRjQzQ2ZRU2ZWQjJ3N3djT2FzNEttTERJSmY5MmctNGRYZFo4SDBBN3VCZw?oc=5",
+      "source": "KING5.com",
+      "publishedAt": "2026-12-01T20:17:00.000Z",
+      "latestAt": "2026-12-02T06:28:41.000Z",
+      "firstSeenAt": "2026-12-02T08:49:00.820Z",
+      "outlets": 8,
+      "outletNames": [
+        "KING5.com",
+        "FedScoop",
+        "KJCT News 8",
+        "KKTV",
+        "NewsCord",
+        "KTVN",
+        "WDRB",
+        "KSHB 41 Kansas City"
+      ],
+      "score": 4.43
     },
     {
       "id": "b6c872a62908",
@@ -337,29 +361,6 @@
         "hub": false,
         "nationwide": false,
         "reason": "wind"
-      }
-    },
-    {
-      "id": "sig:faa-stop:RSW:2026-12-01",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at RSW (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-01T20:16:51.616Z",
-      "latestAt": "2026-12-01T20:16:51.616Z",
-      "firstSeenAt": "2026-12-01T20:16:51.616Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "RSW",
-        "hub": false,
-        "nationwide": false,
-        "reason": "thunderstorms"
       }
     },
     {
@@ -517,6 +518,29 @@
       "score": 2.19
     },
     {
+      "id": "sig:faa-stop:RSW:2026-12-01",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at RSW (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-01T20:16:51.616Z",
+      "latestAt": "2026-12-01T20:16:51.616Z",
+      "firstSeenAt": "2026-12-01T20:16:51.616Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "RSW",
+        "hub": false,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
       "id": "704758bada21",
       "cat": "flights",
       "kind": "news",
@@ -565,24 +589,6 @@
       "outletNames": [
         "CBS News",
         "WPLG Local 10"
-      ],
-      "score": 2.5
-    },
-    {
-      "id": "b9bd8ac04d52",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Network update contributed to FAA ground stop, investigation reveals",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNHdXd3hwa3Z4aTNQMzRVTno5YktWYm0yTHdkOTlFY0Zqd3MxXzVtdjhiRmw4VEVkS0w2NlMybEE4ZTZEenhkdHZWQWlTdzNZRTdYdy1zVXo1X2hZM2phU3NpSHlQTmdZZHhyR1hSY2hTeks2bVhKTkNLTGdyQjVmVi1hdW9MQmdGMTFlOWdwRkU1WDQ?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-01T16:26:27.000Z",
-      "latestAt": "2026-12-01T16:26:29.000Z",
-      "firstSeenAt": "2026-12-01T18:31:33.240Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "AOL.com",
-        "PIX11"
       ],
       "score": 2.5
     },
@@ -826,6 +832,24 @@
       "score": 1.39
     },
     {
+      "id": "b9bd8ac04d52",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Network update contributed to FAA ground stop, investigation reveals",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNHdXd3hwa3Z4aTNQMzRVTno5YktWYm0yTHdkOTlFY0Zqd3MxXzVtdjhiRmw4VEVkS0w2NlMybEE4ZTZEenhkdHZWQWlTdzNZRTdYdy1zVXo1X2hZM2phU3NpSHlQTmdZZHhyR1hSY2hTeks2bVhKTkNLTGdyQjVmVi1hdW9MQmdGMTFlOWdwRkU1WDQ?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-01T16:26:27.000Z",
+      "latestAt": "2026-12-01T16:26:29.000Z",
+      "firstSeenAt": "2026-12-01T18:31:33.240Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "AOL.com",
+        "PIX11"
+      ],
+      "score": 2.5
+    },
+    {
       "id": "4dffbee2af17",
       "cat": "flights",
       "kind": "news",
@@ -933,40 +957,23 @@
       "score": 2.23
     },
     {
-      "id": "bea74a8a114c",
-      "cat": "hacks",
+      "id": "51e393e3a1bc",
+      "cat": "flights",
       "kind": "news",
-      "title": "Hackers are using AI to launch so many attacks that even they can barely keep up",
-      "url": "https://tech.yahoo.com/cybersecurity/articles/hackers-using-ai-launch-many-163914329.html",
-      "source": "YAHOO!",
-      "publishedAt": "2026-12-01T08:39:00.000Z",
-      "latestAt": "2026-12-01T16:39:14.000Z",
-      "firstSeenAt": "2026-12-01T19:46:46.818Z",
-      "outlets": 3,
+      "title": "FAA head details causes behind November national ground stop",
+      "url": "https://www.kasu.org/2026-12-01/faa-head-details-causes-behind-november-national-ground-stop",
+      "source": "KASU",
+      "publishedAt": "2026-12-01T09:05:00.000Z",
+      "latestAt": "2026-12-02T00:05:37.000Z",
+      "firstSeenAt": "2026-12-02T01:32:45.988Z",
+      "outlets": 4,
       "outletNames": [
-        "YAHOO!",
-        "Yahoo Tech",
-        "TechRadar on MSN"
+        "KASU",
+        "NPR",
+        "Boise State Public Radio",
+        "WUKY"
       ],
-      "score": 2.11
-    },
-    {
-      "id": "bf3afb7f4a57",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
-      "url": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-01T08:47:00.000Z",
-      "latestAt": "2026-12-01T13:16:00.000Z",
-      "firstSeenAt": "2026-12-01T21:47:06.905Z",
-      "outlets": 3,
-      "outletNames": [
-        "Decrypt",
-        "Yahoo",
-        "Independent Journal Review"
-      ],
-      "score": 2.02
+      "score": 2.18
     },
     {
       "id": "9ad22a922377",
@@ -1108,24 +1115,6 @@
       "score": 1.9
     },
     {
-      "id": "51e393e3a1bc",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA head details causes behind November national ground stop",
-      "url": "https://www.kasu.org/2026-12-01/faa-head-details-causes-behind-november-national-ground-stop",
-      "source": "KASU",
-      "publishedAt": "2026-12-01T09:05:00.000Z",
-      "latestAt": "2026-12-02T00:05:37.000Z",
-      "firstSeenAt": "2026-12-02T01:32:45.988Z",
-      "outlets": 3,
-      "outletNames": [
-        "KASU",
-        "NPR",
-        "Boise State Public Radio"
-      ],
-      "score": 1.88
-    },
-    {
       "id": "f8e1a8141321",
       "cat": "grid",
       "kind": "news",
@@ -1160,6 +1149,23 @@
       "score": 1.73
     },
     {
+      "id": "73fc2f688469",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Swiss regulator warns of rising cyberattack risk for financial sector",
+      "url": "https://www.reuters.com/legal/government/swiss-regulator-warns-rising-cyberattack-risk-financial-sector-2026-12-02/",
+      "source": "Reuters",
+      "publishedAt": "2026-12-02T00:33:00.000Z",
+      "latestAt": "2026-12-02T08:34:41.000Z",
+      "firstSeenAt": "2026-12-02T08:49:00.820Z",
+      "outlets": 2,
+      "outletNames": [
+        "Reuters",
+        "www.marketscreener.com"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "f6728fce686a",
       "cat": "hacks",
       "kind": "news",
@@ -1175,6 +1181,23 @@
         "BankInfoSecurity"
       ],
       "score": 1.71
+    },
+    {
+      "id": "fc7c853eddea",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+      "source": "SecurityWeek",
+      "publishedAt": "2026-12-01T22:53:38.000Z",
+      "latestAt": "2026-12-02T08:15:56.000Z",
+      "firstSeenAt": "2026-12-02T08:49:00.820Z",
+      "outlets": 2,
+      "outletNames": [
+        "Claim Depot",
+        "SecurityWeek"
+      ],
+      "score": 1.67
     },
     {
       "id": "5bf21295143b",
@@ -1753,22 +1776,6 @@
       "score": 1.11
     },
     {
-      "id": "f9689b03cee7",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Contractor identifies cause of massive airline \"ground stop\"",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd21uVWlMNklsaWNRazJUNVYtZjBybG9QSDFTWDBpMWVTR19kaGJod090SFJ0d0dwdUp2RXBucTVyMnd1TmE1LTBydGU0RTdtMTRLYXF1am9XMHZnVGRSSkhwcXdyUHNJSlFuS3psdXZUdmdrY0dLMFJPNzhESGc2T3VPYThYTFR2MlgtRjRmQVE3MTYxRXVPbA?oc=5",
-      "source": "Oklahoma Energy Today",
-      "publishedAt": "2026-12-01T16:20:46.000Z",
-      "latestAt": "2026-12-01T16:20:46.000Z",
-      "firstSeenAt": "2026-12-02T04:48:15.316Z",
-      "outlets": 1,
-      "outletNames": [
-        "Oklahoma Energy Today"
-      ],
-      "score": 1.11
-    },
-    {
       "id": "7d9aa052f6d8",
       "cat": "markets",
       "kind": "news",
@@ -1785,22 +1792,22 @@
       "score": 1.08
     },
     {
-      "id": "e07093decc43",
+      "id": "132ea7024874",
       "cat": "earth",
       "kind": "news",
-      "title": "Magnitude 6.8 quake shakes southern Mexico a day after major Alaska tremor",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoSlBwX0NZWUppbDg0eERXYzlNR1FHWEtuWlA5c1ZER1RidUJsNVJiODVkeGs2MTA3ME9CaG5KY0t5Z1JsZXljeVhNdEhBNGNQSTY1NUFXalhISV9FdGUyQXFsSnBFRXBzckZTU2sxNlBsd29hRTE0U1poS0RJUQ?oc=5",
-      "source": "PressReader",
-      "publishedAt": "2026-12-01T15:49:51.000Z",
-      "latestAt": "2026-12-01T15:49:51.000Z",
-      "firstSeenAt": "2026-12-02T08:03:52.426Z",
+      "title": "Alaska Earthquake Warning Lifted After No Tsunami Found",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQThXeWlWS1ZOOGpNeER3YXFRU1NzcUVaQ1h2bURRQVJWcll1cW0zOHpTeHBqbFRoZDY2LWdOTlhVdFRPNUNyd3k0Ql9DOHJpZjFKOHYwUHJSX1liSFhmZWNaUXNPUXYzTTBXSHJNMDJfb3ppanZENnlfN3Y1LS1KRW5mQnFiQQ?oc=5",
+      "source": "JournalArta",
+      "publishedAt": "2026-12-02T03:42:00.000Z",
+      "latestAt": "2026-12-02T03:42:00.000Z",
+      "firstSeenAt": "2026-12-02T04:33:18.963Z",
       "outlets": 1,
       "outletNames": [
-        "PressReader"
+        "JournalArta"
       ],
-      "score": 1.02,
+      "score": 0.99,
       "quiet": true,
-      "quietReason": "quake M6.5 or more"
+      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "b6cb8e2e0994",
