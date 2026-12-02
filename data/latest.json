@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-02T16:40:34.240Z",
+  "buildTime": "2026-12-02T16:55:46.044Z",
   "etDate": "2026-12-02",
-  "etStamp": "2026-12-02 11:40 ET",
-  "score": 72,
+  "etStamp": "2026-12-02 11:55 ET",
+  "score": 80,
   "fired": [
     "flights",
     "hacks",
@@ -22,9 +22,14 @@
       "key": "faa",
       "label": "Ground stop at a major hub",
       "points": 6
+    },
+    {
+      "key": "status",
+      "label": "Big status page in major outage",
+      "points": 8
     }
   ],
-  "change": 12,
+  "change": 20,
   "yesterday": {
     "date": "2026-12-01",
     "score": 60,
@@ -44,13 +49,13 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1308,
-  "lastSuccessAt": "2026-12-02T16:40:34.240Z",
+  "headlinesRead": 1134,
+  "lastSuccessAt": "2026-12-02T16:55:46.044Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 9,
+    "internet": 8,
     "flights": 32,
-    "hacks": 24,
+    "hacks": 25,
     "earth": 4,
     "grid": 7,
     "germs": 4,
@@ -92,13 +97,13 @@
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
-      "worst": "minor",
+      "worst": "major",
       "pages": [
         {
           "id": "github",
           "name": "GitHub",
-          "indicator": "minor",
-          "description": "Minor Service Outage"
+          "indicator": "major",
+          "description": "Partial System Outage"
         },
         {
           "id": "cloudflare",
@@ -176,20 +181,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 996,
-      "error": null,
-      "lastOkAt": "2026-12-02T16:40:34.240Z"
+      "count": 821,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 20 of 26 queries)",
+      "lastOkAt": "2026-12-02T16:55:46.044Z"
     },
     "bing": {
       "ok": true,
-      "count": 280,
+      "count": 281,
       "error": null,
-      "lastOkAt": "2026-12-02T16:40:34.240Z"
+      "lastOkAt": "2026-12-02T16:55:46.044Z"
     },
     "gdelt": {
       "ok": false,
@@ -201,55 +206,56 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-02T16:40:34.240Z"
+      "lastOkAt": "2026-12-02T16:55:46.044Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T16:40:34.240Z"
+      "lastOkAt": "2026-12-02T16:55:46.044Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T16:40:34.240Z"
+      "lastOkAt": "2026-12-02T16:55:46.044Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T16:40:34.240Z"
+      "lastOkAt": "2026-12-02T16:55:46.044Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T16:40:34.240Z"
+      "lastOkAt": "2026-12-02T16:55:46.044Z"
     },
     "status": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-02T16:40:34.240Z"
+      "lastOkAt": "2026-12-02T16:55:46.044Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T16:40:34.240Z"
+      "lastOkAt": "2026-12-02T16:40:34.240Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T16:40:34.240Z"
+      "lastOkAt": "2026-12-02T16:55:46.044Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T16:40:34.240Z"
+      "lastOkAt": "2026-12-02T16:55:46.044Z"
     }
   },
   "stories": [
@@ -295,16 +301,17 @@
       "publishedAt": "2026-12-01T17:40:27.000Z",
       "latestAt": "2026-12-02T16:00:12.000Z",
       "firstSeenAt": "2026-12-01T18:16:29.398Z",
-      "outlets": 6,
+      "outlets": 7,
       "outletNames": [
         "The Seattle Times",
         "KOAT Channel 7",
         "WCVB",
         "WLKY",
         "WBAL-TV",
-        "WPBF"
+        "WPBF",
+        "WISN"
       ],
-      "score": 4.97
+      "score": 5.28
     },
     {
       "id": "sig:faa-stop:LAS:2026-12-01",
@@ -328,6 +335,35 @@
         "nationwide": false,
         "reason": "low ceilings"
       }
+    },
+    {
+      "id": "283b3660e271",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA chief blames 'bad installation' of router for the nationwide ground stop that canceled 18,000 flights",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbVZkODhhbDREMGRFekROYm5saTlsMmdya0V6N1luLUJ3bjU5RDE1TFhYRFp6a2ZrSmt4RFhoOHNnOHFLaFdpZlpQYndkcVRNeVUweUREclo3UmQ0aFVrcGdzbUdKRFF4UzVrQXhXbnV6S3JEaWlTNFpjVzhKN0hzYUJUMW9tUlR0QUpyOTFncDVYeDVaSVg1cUJ2QUliN3VtNTB6RHRjdHFZa3k4ZDNvVjlCTEJ1Ni1RWHRSajZIOUtDRXJKQ0RoS2MyQ3Bjek1HRXBaUHc5UktVVlFfMjFfdmFiSkF1QzVZeUw0?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-01T18:36:00.000Z",
+      "latestAt": "2026-12-02T16:36:03.000Z",
+      "firstSeenAt": "2026-12-02T16:40:34.240Z",
+      "outlets": 14,
+      "outletNames": [
+        "Yahoo",
+        "ABC News - Breaking News, Latest News and Videos",
+        "KPTH",
+        "The Guardian",
+        "Baltimore Sun",
+        "Federal News Network",
+        "The Center Square",
+        "CBS News",
+        "Rural Radio Network",
+        "GV Wire",
+        "huntingdondailynews.com",
+        "The Black Chronicle",
+        "Carolina Coast Online",
+        "Heartlander News"
+      ],
+      "score": 4.25
     },
     {
       "id": "3c9899badff2",
@@ -377,26 +413,25 @@
       "quietReason": "headline mentions tsunami"
     },
     {
-      "id": "sig:faa-stop:AUS:2026-12-02",
-      "cat": "flights",
+      "id": "sig:status:github:2026-12-02",
+      "cat": "internet",
       "kind": "signal",
-      "title": "FAA ground stop at AUS (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-02T14:25:09.073Z",
-      "latestAt": "2026-12-02T14:25:09.073Z",
-      "firstSeenAt": "2026-12-02T14:25:09.073Z",
+      "title": "GitHub reports a major outage on its status page",
+      "url": "https://www.githubstatus.com/",
+      "source": "GitHub status",
+      "publishedAt": "2026-12-02T16:55:46.044Z",
+      "latestAt": "2026-12-02T16:55:46.044Z",
+      "firstSeenAt": "2026-12-02T16:55:46.044Z",
       "outlets": 1,
       "outletNames": [
-        "FAA"
+        "GitHub status"
       ],
       "score": 3.5,
       "signal": {
-        "type": "faa-ground-stop",
-        "airport": "AUS",
-        "hub": false,
-        "nationwide": false,
-        "reason": "low ceilings"
+        "type": "status",
+        "indicator": "major",
+        "page": "github",
+        "description": "Partial System Outage"
       }
     },
     {
@@ -421,6 +456,30 @@
         "1470 & 100.3 WMBD"
       ],
       "score": 3.46
+    },
+    {
+      "id": "a239b52a2960",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage delays departing flights at Portland International Jetport",
+      "url": "https://www.wabi.tv/2026/12/02/power-outage-portland-jetport-causing-flight-delays/",
+      "source": "WABI-TV",
+      "publishedAt": "2026-12-02T04:34:00.000Z",
+      "latestAt": "2026-12-02T16:29:51.000Z",
+      "firstSeenAt": "2026-12-02T16:55:46.044Z",
+      "outlets": 9,
+      "outletNames": [
+        "WABI-TV",
+        "cedarnews.net",
+        "newscentermaine.com",
+        "WGME",
+        "WABI",
+        "Yahoo",
+        "NBC Boston",
+        "The Portland Press Herald",
+        "Wisevoter"
+      ],
+      "score": 3.31
     },
     {
       "id": "61cd1e540440",
@@ -497,40 +556,27 @@
       "score": 2.22
     },
     {
-      "id": "c4ef0c7347fa",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird Flu Detected in Yakima County Wastewater Sample, Health Officials Say",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQVVTYkp6bDZ1cUY1OEgzYjZUT0hLZUdnR3NMamp1OURfeGhERFE2MDFMSzJPOGozX0w0N1JlVHlGRHRsMUVGcFdBUWZsREhQbEJPNERfYjdWUHVQLXo5cTJ0S0RKMXVDVUtqRzVUMGFTazVyWW9TTEo4bC1jaUsydEZ4SzA0V2hSX3ptNkZFUDdrSUI2XzJFQWlHSXQwblpNdWFYQUt5eWpGLWpsWTNkZlBmSkRlbWlpakRObElYOFFSLWdGNHJSamRfakRoSzRiSVRka0gxMGRMajkxdS1KSTZ5dkVWLVg4aXBF?oc=5",
-      "source": "TriYakNews.com",
-      "publishedAt": "2026-12-01T20:30:00.000Z",
-      "latestAt": "2026-12-02T07:19:47.000Z",
-      "firstSeenAt": "2026-12-02T05:33:26.912Z",
-      "outlets": 3,
+      "id": "sig:faa-stop:AUS:2026-12-02",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at AUS (low ceilings)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-02T14:25:09.073Z",
+      "latestAt": "2026-12-02T14:25:09.073Z",
+      "firstSeenAt": "2026-12-02T14:25:09.073Z",
+      "outlets": 1,
       "outletNames": [
-        "TriYakNews.com",
-        "AppleValleyNewsNow.com",
-        "News Talk KIT"
+        "FAA"
       ],
-      "score": 2.19
-    },
-    {
-      "id": "775d3c64423b",
-      "cat": "ai",
-      "kind": "news",
-      "title": "Woman behind ‘AI Emma’ speaks after viral chatbot glitch",
-      "url": "https://www.newsnationnow.com/business/tech/ai/ai-emma-nuance-labs-slopaganda/",
-      "source": "NewsNation",
-      "publishedAt": "2026-12-02T02:43:00.000Z",
-      "latestAt": "2026-12-02T14:32:29.000Z",
-      "firstSeenAt": "2026-12-02T12:19:43.828Z",
-      "outlets": 3,
-      "outletNames": [
-        "NewsNation",
-        "AOL.co.uk",
-        "YAHOO!"
-      ],
-      "score": 2.17
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "AUS",
+        "hub": false,
+        "nationwide": false,
+        "reason": "low ceilings"
+      }
     },
     {
       "id": "sig:faa-stop:SNA:2026-12-01",
@@ -579,48 +625,6 @@
       }
     },
     {
-      "id": "6d7f0b4c2d0c",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Florida TODAY: National Weather Service, Florida rain, FAA ground stop",
-      "url": "https://www.palmbeachpost.com/story/news/state/2026/12/02/florida-today-national-weather-service-florida-rain-faa-ground-stop/93024112007/",
-      "source": "The Palm Beach Post",
-      "publishedAt": "2026-12-02T02:06:00.000Z",
-      "latestAt": "2026-12-02T14:25:33.000Z",
-      "firstSeenAt": "2026-12-02T10:19:18.010Z",
-      "outlets": 8,
-      "outletNames": [
-        "The Palm Beach Post",
-        "Treasure Coast News",
-        "AOL.com",
-        "Naples Daily News",
-        "FL Times-Union",
-        "Florida Today",
-        "Bradenton Herald",
-        "Miramar News"
-      ],
-      "score": 3.45
-    },
-    {
-      "id": "4d9e74ab5ba9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "McGuinty says it's difficult to ascribe motive for apparent cyberattack",
-      "url": "https://www.msn.com/en-ca/news/other/mcguinty-says-its-difficult-to-ascribe-motive-for-apparent-cyberattack/ar-AA2iIxqy",
-      "source": "The Canadian Press on MSN",
-      "publishedAt": "2026-12-02T08:06:00.000Z",
-      "latestAt": "2026-12-02T16:14:36.000Z",
-      "firstSeenAt": "2026-12-02T16:25:32.662Z",
-      "outlets": 4,
-      "outletNames": [
-        "The Canadian Press on MSN",
-        "Toronto Star",
-        "The Star",
-        "CTV News"
-      ],
-      "score": 2.58
-    },
-    {
       "id": "d80f64b8e502",
       "cat": "hacks",
       "kind": "news",
@@ -636,6 +640,26 @@
         "BNN Bloomberg"
       ],
       "score": 2.55
+    },
+    {
+      "id": "4d9e74ab5ba9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "McGuinty says it's difficult to ascribe motive for apparent cyberattack",
+      "url": "https://www.msn.com/en-ca/news/other/mcguinty-says-its-difficult-to-ascribe-motive-for-apparent-cyberattack/ar-AA2iIxqy",
+      "source": "The Canadian Press on MSN",
+      "publishedAt": "2026-12-02T01:22:00.000Z",
+      "latestAt": "2026-12-02T16:14:36.000Z",
+      "firstSeenAt": "2026-12-02T16:25:32.662Z",
+      "outlets": 5,
+      "outletNames": [
+        "The Canadian Press on MSN",
+        "Toronto Star",
+        "The Star",
+        "CTV News",
+        "Castanet.net"
+      ],
+      "score": 2.49
     },
     {
       "id": "c2b90c0330d1",
@@ -654,6 +678,42 @@
         "shattered.io"
       ],
       "score": 2.48
+    },
+    {
+      "id": "c4ef0c7347fa",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bird Flu Detected in Yakima County Wastewater Sample, Health Officials Say",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQVVTYkp6bDZ1cUY1OEgzYjZUT0hLZUdnR3NMamp1OURfeGhERFE2MDFMSzJPOGozX0w0N1JlVHlGRHRsMUVGcFdBUWZsREhQbEJPNERfYjdWUHVQLXo5cTJ0S0RKMXVDVUtqRzVUMGFTazVyWW9TTEo4bC1jaUsydEZ4SzA0V2hSX3ptNkZFUDdrSUI2XzJFQWlHSXQwblpNdWFYQUt5eWpGLWpsWTNkZlBmSkRlbWlpakRObElYOFFSLWdGNHJSamRfakRoSzRiSVRka0gxMGRMajkxdS1KSTZ5dkVWLVg4aXBF?oc=5",
+      "source": "TriYakNews.com",
+      "publishedAt": "2026-12-01T20:30:00.000Z",
+      "latestAt": "2026-12-02T07:19:47.000Z",
+      "firstSeenAt": "2026-12-02T05:33:26.912Z",
+      "outlets": 3,
+      "outletNames": [
+        "TriYakNews.com",
+        "AppleValleyNewsNow.com",
+        "News Talk KIT"
+      ],
+      "score": 2.19
+    },
+    {
+      "id": "775d3c64423b",
+      "cat": "ai",
+      "kind": "news",
+      "title": "Woman behind ‘AI Emma’ speaks after viral chatbot glitch",
+      "url": "https://www.newsnationnow.com/business/tech/ai/ai-emma-nuance-labs-slopaganda/",
+      "source": "NewsNation",
+      "publishedAt": "2026-12-02T02:43:00.000Z",
+      "latestAt": "2026-12-02T14:32:29.000Z",
+      "firstSeenAt": "2026-12-02T12:19:43.828Z",
+      "outlets": 3,
+      "outletNames": [
+        "NewsNation",
+        "AOL.co.uk",
+        "YAHOO!"
+      ],
+      "score": 2.17
     },
     {
       "id": "aab215759bea",
@@ -741,23 +801,6 @@
       "score": 1.67
     },
     {
-      "id": "e2e02790d0ec",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Washoe County Sheriff's Office shares video of transformer explosion, appears to tie it to power outage",
-      "url": "https://www.2news.com/news/local/washoe-county-sheriffs-office-shares-video-of-transformer-explosion-appears-to-tie-it-to-power/article_54b22b94-197b-4c9e-8917-92ca45a4577f.html",
-      "source": "2 News KTVN",
-      "publishedAt": "2026-12-01T16:53:00.000Z",
-      "latestAt": "2026-12-02T00:53:00.000Z",
-      "firstSeenAt": "2026-12-02T04:18:12.601Z",
-      "outlets": 2,
-      "outletNames": [
-        "2 News KTVN",
-        "KTVN"
-      ],
-      "score": 1.62
-    },
-    {
       "id": "a16423070980",
       "cat": "weather",
       "kind": "news",
@@ -838,21 +881,27 @@
       "score": 1.39
     },
     {
-      "id": "9fc5810c9765",
-      "cat": "internet",
+      "id": "6d7f0b4c2d0c",
+      "cat": "flights",
       "kind": "news",
-      "title": "Outlook and Teams Down Today? Check the Status and Keep Working",
-      "url": "https://thedroidguy.com/outlook-and-teams-down-today-check-status-keep-working-1304159",
-      "source": "The Droid Guy",
-      "publishedAt": "2026-12-01T16:51:00.000Z",
-      "latestAt": "2026-12-01T20:39:00.000Z",
-      "firstSeenAt": "2026-12-02T13:04:47.091Z",
-      "outlets": 2,
+      "title": "Florida TODAY: National Weather Service, Florida rain, FAA ground stop",
+      "url": "https://www.palmbeachpost.com/story/news/state/2026/12/02/florida-today-national-weather-service-florida-rain-faa-ground-stop/93024112007/",
+      "source": "The Palm Beach Post",
+      "publishedAt": "2026-12-02T02:06:00.000Z",
+      "latestAt": "2026-12-02T14:25:33.000Z",
+      "firstSeenAt": "2026-12-02T10:19:18.010Z",
+      "outlets": 8,
       "outletNames": [
-        "The Droid Guy",
-        "The Sunday Guardian"
+        "The Palm Beach Post",
+        "Treasure Coast News",
+        "AOL.com",
+        "Naples Daily News",
+        "FL Times-Union",
+        "Florida Today",
+        "Bradenton Herald",
+        "Miramar News"
       ],
-      "score": 1.33
+      "score": 3.45
     },
     {
       "id": "0a228811d281",
@@ -930,24 +979,6 @@
       "score": 2.41
     },
     {
-      "id": "283b3660e271",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA chief blames 'bad installation' of router for the nationwide ground stop that canceled 18,000 flights",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbVZkODhhbDREMGRFekROYm5saTlsMmdya0V6N1luLUJ3bjU5RDE1TFhYRFp6a2ZrSmt4RFhoOHNnOHFLaFdpZlpQYndkcVRNeVUweUREclo3UmQ0aFVrcGdzbUdKRFF4UzVrQXhXbnV6S3JEaWlTNFpjVzhKN0hzYUJUMW9tUlR0QUpyOTFncDVYeDVaSVg1cUJ2QUliN3VtNTB6RHRjdHFZa3k4ZDNvVjlCTEJ1Ni1RWHRSajZIOUtDRXJKQ0RoS2MyQ3Bjek1HRXBaUHc5UktVVlFfMjFfdmFiSkF1QzVZeUw0?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-01T18:45:44.000Z",
-      "latestAt": "2026-12-02T07:13:29.000Z",
-      "firstSeenAt": "2026-12-02T16:40:34.240Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "ABC News - Breaking News, Latest News and Videos",
-        "KPTH"
-      ],
-      "score": 2.3
-    },
-    {
       "id": "3affcdba41a1",
       "cat": "flights",
       "kind": "news",
@@ -964,6 +995,24 @@
         "news8000.com"
       ],
       "score": 2.26
+    },
+    {
+      "id": "e2b506f3dc35",
+      "cat": "flights",
+      "kind": "news",
+      "title": "L3Harris refuses to turn over logs from November ground stop issue, US says",
+      "url": "https://www.yahoo.com/news/us/articles/l3harris-refuses-turn-over-logs-164024636.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-02T08:40:00.000Z",
+      "latestAt": "2026-12-02T16:45:57.000Z",
+      "firstSeenAt": "2026-12-02T16:55:46.044Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "marketscreener.com",
+        "Reuters"
+      ],
+      "score": 2.23
     },
     {
       "id": "73fc2f688469",
@@ -1037,6 +1086,24 @@
       "score": 2.03
     },
     {
+      "id": "8c4d8d15d453",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA administrator testifies about tech issues that caused ground stop",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOVVhOFV0eHhiRVFnMlpodTdLemNxQzJBbEYxNkhZUWFqT2FMRTFxR2FCSFNtX0RJWlNkX19fVFpYSTFFLU5rb2FNYnRuSWtzdDZHbC1UUGVlUmRULXlsNV9BWXVMc3VkcTI0X0NBTkIwbGhmWVNfMFhYMWpXYm4yaWtaN2FCMkRwdjBKV2FINmNiT0JqcklMMVo5SHJRX2tjelBYeXk5TQ?oc=5",
+      "source": "KJCT News 8",
+      "publishedAt": "2026-12-01T22:49:08.000Z",
+      "latestAt": "2026-12-02T16:34:58.000Z",
+      "firstSeenAt": "2026-12-02T11:49:32.766Z",
+      "outlets": 3,
+      "outletNames": [
+        "KJCT News 8",
+        "KKTV",
+        "2 News Oklahoma KJRH Tulsa"
+      ],
+      "score": 2.02
+    },
+    {
       "id": "7395dcfdc7c6",
       "cat": "hacks",
       "kind": "news",
@@ -1104,23 +1171,6 @@
         "Yahoo News Canada"
       ],
       "score": 1.94
-    },
-    {
-      "id": "ee703c9ea2d2",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Contractor and Configuration Errors Led to Nationwide Ground Stop, F.A.A. Chief Says",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGxyVUJCTjZocExUSTY1cUNUcjhzOTd0NGYwQmJuT0RMQmpHUXBFWExiVk5sQ2NrZEUxX2JERUVsdEhjaDRmREo4R3ZfVUtGWWIzUzA4ZXlzNnpnd2NQU0J4amJDQjBjM3Y0SDg4RGFQYWd1ZzNWanFpUXQ4REUzSVpuMA?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-01T22:05:30.000Z",
-      "latestAt": "2026-12-02T12:11:21.000Z",
-      "firstSeenAt": "2026-12-02T16:40:34.240Z",
-      "outlets": 2,
-      "outletNames": [
-        "The New York Times",
-        "Benton Institute for Broadband & Society"
-      ],
-      "score": 1.93
     },
     {
       "id": "05fe78e75ec1",
@@ -1245,23 +1295,6 @@
       "score": 1.6
     },
     {
-      "id": "8c4d8d15d453",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA administrator testifies about tech issues that caused ground stop",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOVVhOFV0eHhiRVFnMlpodTdLemNxQzJBbEYxNkhZUWFqT2FMRTFxR2FCSFNtX0RJWlNkX19fVFpYSTFFLU5rb2FNYnRuSWtzdDZHbC1UUGVlUmRULXlsNV9BWXVMc3VkcTI0X0NBTkIwbGhmWVNfMFhYMWpXYm4yaWtaN2FCMkRwdjBKV2FINmNiT0JqcklMMVo5SHJRX2tjelBYeXk5TQ?oc=5",
-      "source": "KJCT News 8",
-      "publishedAt": "2026-12-01T22:49:08.000Z",
-      "latestAt": "2026-12-01T22:49:08.000Z",
-      "firstSeenAt": "2026-12-02T11:49:32.766Z",
-      "outlets": 2,
-      "outletNames": [
-        "KJCT News 8",
-        "KKTV"
-      ],
-      "score": 1.57
-    },
-    {
       "id": "a06f9b5bdd59",
       "cat": "hacks",
       "kind": "news",
@@ -1277,6 +1310,22 @@
         "SC Media"
       ],
       "score": 1.49
+    },
+    {
+      "id": "8d60d1caebaf",
+      "cat": "flights",
+      "kind": "news",
+      "title": "L3Harris Refuses to Provide Logs Over Nationwide Ground Stop, FAA Calls for Oversight",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yaHJtTHc2MExudS16VzY3MXUxY21idmpiVEVrajhXUUlEWDhrQi1KQkxGMjBSVnZLUWpMVGEwZzZ3ZEtJWFlDd19wR25uc3Q2bEJfOGFjWktaOUlkTGk2RGt3?oc=5",
+      "source": "Forth.News",
+      "publishedAt": "2026-12-02T16:43:19.000Z",
+      "latestAt": "2026-12-02T16:43:19.000Z",
+      "firstSeenAt": "2026-12-02T16:55:46.044Z",
+      "outlets": 1,
+      "outletNames": [
+        "Forth.News"
+      ],
+      "score": 1.4
     },
     {
       "id": "3d22436f5752",
@@ -1309,6 +1358,22 @@
         "AeroXplorer"
       ],
       "score": 1.4
+    },
+    {
+      "id": "40c447b3d4bc",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "4,600 people and groups hit in Global Affairs Canada cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xeVI5QXYyQzh2eU8zWEdvUTd4V2lWUFh4WmZDNldDOHNkMXQ3eHFvTDZoc2ZkS3FPT3ZSUHlEWEdEMVN3OUo1NjYtT3lvdGhOQ2FPUUxXRXI1eERaaDdzTmJPX19rMmxQNmMyWmFzcw?oc=5",
+      "source": "Daily Hive",
+      "publishedAt": "2026-12-02T16:40:00.000Z",
+      "latestAt": "2026-12-02T16:40:00.000Z",
+      "firstSeenAt": "2026-12-02T16:55:46.044Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Hive"
+      ],
+      "score": 1.39
     },
     {
       "id": "a972e490b8eb",
@@ -1391,22 +1456,6 @@
       "score": 1.39
     },
     {
-      "id": "92e455b3cbe8",
-      "cat": "flights",
-      "kind": "news",
-      "title": "'Immediate measures' taken to prevent another nationwide ground stop linked to Amarillo",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNektCRWhIbHRnMk8xVEswNnQtNndtVUdSTVdEckJleEtwVFc2NTJ5UDhYLUNUVWEwV1l3U0Q1VklRSFcxdVRSMEQyMGNndFVEMlVuRUMtWjhXQlplUWFnckJ4bmwyQUNtZGpnM1I5UURGOWFTaXdJdVdpQmF0WGJjQW9TTkVCeHFsTU5Ob3dRdlIzN0ZPMHViamhjZHMtejhjUnRlOTNzdlhyZm4xdFJHeFJ3WGVXMFZYb2FGOVZLUFZWZ1lSSzFqTQ?oc=5",
-      "source": "KVII",
-      "publishedAt": "2026-12-01T16:47:31.000Z",
-      "latestAt": "2026-12-01T17:31:43.000Z",
-      "firstSeenAt": "2026-12-01T17:16:21.372Z",
-      "outlets": 1,
-      "outletNames": [
-        "KVII"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "45beba2786a1",
       "cat": "flights",
       "kind": "news",
@@ -1453,6 +1502,22 @@
         "Newswav"
       ],
       "score": 1.3
+    },
+    {
+      "id": "869f0f692152",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA gives first detailed explanation for what caused nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQem1zTkFNVEpaSE5DcjZ3bjFMWVlsYmdJZ0ZBdjR6Q1J0SGFxblg5QmhHMkIwWkdzNGJyN3pCZVE0SFFYYVNQSDlzckFwbTRfZ0NCeGJpd2w0VnFFZWhiakdFUHVQLWRJQkZVTWRWdjNrLVJ1NERWZ1R5ZW9KRUZTa2p0S1ZwUVFjZEplWGtaRUVFdW1aWWJkYUk0cjU4NE5Da3lTZnNaTDVfSTBXdWtXSGJZRkhHUVBJVV9BS3AxWW42T2J6b3p0LXFIaldWY2gxM3JrS29sVUk2emtuYjktMHRFRi1KVTZJSW43bWJR?oc=5",
+      "source": "KHOU",
+      "publishedAt": "2026-12-02T11:14:57.000Z",
+      "latestAt": "2026-12-02T11:14:57.000Z",
+      "firstSeenAt": "2026-12-02T16:55:46.044Z",
+      "outlets": 1,
+      "outletNames": [
+        "KHOU"
+      ],
+      "score": 1.27
     },
     {
       "id": "b7d3147f1b8b",
@@ -1644,38 +1709,6 @@
       "outlets": 1,
       "outletNames": [
         "Yahoo"
-      ],
-      "score": 1.2
-    },
-    {
-      "id": "0f13d83eb2cd",
-      "cat": "internet",
-      "kind": "news",
-      "title": "“Biggest Load of Garbage You Could Possibly Dump”: Josh Pate Destroys Hunter Yurachek for Huge Failure During Live CFP Explanation",
-      "url": "https://sports.yahoo.com/college-football/articles/biggest-load-garbage-could-possibly-075706969.html",
-      "source": "Yahoo Sports",
-      "publishedAt": "2026-12-01T23:57:00.000Z",
-      "latestAt": "2026-12-01T23:57:00.000Z",
-      "firstSeenAt": "2026-12-02T08:18:56.987Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo Sports"
-      ],
-      "score": 1.2
-    },
-    {
-      "id": "6eef308abe26",
-      "cat": "flights",
-      "kind": "news",
-      "title": "WA Rep. Larsen questions FAA’s $50 billion request as agency explains nationwide ground stop",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fTTRHZFB1RGlfcVRrNHBnMV9ReVFlMnI2WnhhVFlBanVNVldkaGRxbTRCNkQzTndSbk52ZWttYm9jNzlCNHFEbGlDc0Z6ZVZQSmhGVjFTVkp1eEE4UWRhXzl2Qm5raUN4RTNfZzNGSjVpOEk?oc=5",
-      "source": "MyNorthwest.com",
-      "publishedAt": "2026-12-01T19:22:43.000Z",
-      "latestAt": "2026-12-01T19:22:43.000Z",
-      "firstSeenAt": "2026-12-02T04:03:25.847Z",
-      "outlets": 1,
-      "outletNames": [
-        "MyNorthwest.com"
       ],
       "score": 1.2
     },
