@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-02T14:25:09.073Z",
+  "buildTime": "2026-12-02T14:40:13.187Z",
   "etDate": "2026-12-02",
-  "etStamp": "2026-12-02 09:25 ET",
+  "etStamp": "2026-12-02 09:40 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -44,15 +44,15 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 308,
-  "lastSuccessAt": "2026-12-02T14:25:09.073Z",
+  "headlinesRead": 590,
+  "lastSuccessAt": "2026-12-02T14:40:13.187Z",
   "rollingFallback": false,
   "cats": {
     "internet": 9,
-    "flights": 37,
+    "flights": 36,
     "hacks": 19,
     "earth": 4,
-    "grid": 8,
+    "grid": 9,
     "weather": 4,
     "germs": 4,
     "ai": 4,
@@ -82,9 +82,7 @@
       "sizeM": 11.3,
       "size": "a bus",
       "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20WY4",
-      "upcoming": true,
-      "stale": true,
-      "staleSince": "2026-12-02T14:10:04.871Z"
+      "upcoming": true
     },
     "faa": {
       "groundStops": [
@@ -184,20 +182,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
-      "lastOkAt": "2026-12-02T14:10:04.871Z"
+      "ok": true,
+      "count": 380,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 11 of 26 queries)",
+      "lastOkAt": "2026-12-02T14:40:13.187Z"
     },
     "bing": {
       "ok": true,
-      "count": 275,
-      "error": null,
-      "lastOkAt": "2026-12-02T14:25:09.073Z"
+      "count": 177,
+      "error": "9 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-02T14:40:13.187Z"
     },
     "gdelt": {
       "ok": false,
@@ -209,56 +207,55 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-02T14:25:09.073Z"
+      "lastOkAt": "2026-12-02T14:40:13.187Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T14:25:09.073Z"
+      "lastOkAt": "2026-12-02T14:40:13.187Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T14:25:09.073Z"
+      "lastOkAt": "2026-12-02T14:40:13.187Z"
     },
     "jpl": {
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTP 500",
-      "lastOkAt": "2026-12-02T14:10:04.871Z"
+      "error": null,
+      "lastOkAt": "2026-12-02T14:40:13.187Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-02T14:25:09.073Z"
+      "lastOkAt": "2026-12-02T14:40:13.187Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T14:25:09.073Z"
+      "lastOkAt": "2026-12-02T14:40:13.187Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T13:40:00.647Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-02T14:40:13.187Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T14:25:09.073Z"
+      "lastOkAt": "2026-12-02T14:40:13.187Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T14:25:09.073Z"
+      "lastOkAt": "2026-12-02T14:40:13.187Z"
     }
   },
   "stories": [
@@ -755,6 +752,23 @@
       "score": 1.72
     },
     {
+      "id": "2268253187a8",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Overnight power outage in Bonne Bay stretches on, as warming centre sets up in Gros Morne",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/bonne-bay-nl-hydro-9.7444575",
+      "source": "CBC.ca",
+      "publishedAt": "2026-12-02T05:49:00.000Z",
+      "latestAt": "2026-12-02T13:49:31.000Z",
+      "firstSeenAt": "2026-12-02T14:40:13.187Z",
+      "outlets": 2,
+      "outletNames": [
+        "CBC.ca",
+        "Yahoo News Canada"
+      ],
+      "score": 1.7
+    },
+    {
       "id": "c22e12a2dcc3",
       "cat": "grid",
       "kind": "news",
@@ -787,23 +801,6 @@
         "cedarnews.net"
       ],
       "score": 1.65
-    },
-    {
-      "id": "e2e02790d0ec",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Washoe County Sheriff's Office shares video of transformer explosion, appears to tie it to power outage",
-      "url": "https://www.2news.com/news/local/washoe-county-sheriffs-office-shares-video-of-transformer-explosion-appears-to-tie-it-to-power/article_54b22b94-197b-4c9e-8917-92ca45a4577f.html",
-      "source": "2 News KTVN",
-      "publishedAt": "2026-12-01T16:53:00.000Z",
-      "latestAt": "2026-12-02T00:53:00.000Z",
-      "firstSeenAt": "2026-12-02T04:18:12.601Z",
-      "outlets": 2,
-      "outletNames": [
-        "2 News KTVN",
-        "KTVN"
-      ],
-      "score": 1.62
     },
     {
       "id": "03f339bddd1b",
@@ -889,24 +886,6 @@
         "FL Times-Union"
       ],
       "score": 2.87
-    },
-    {
-      "id": "5c8a1db228f0",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA head faces questions over November's nationwide ground stop",
-      "url": "https://www.yahoo.com/news/videos/faa-head-faces-questions-over-223300362.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-01T14:33:00.000Z",
-      "latestAt": "2026-12-01T23:47:39.000Z",
-      "firstSeenAt": "2026-12-02T05:03:22.083Z",
-      "outlets": 3,
-      "outletNames": [
-        "CBS News",
-        "WPLG Local 10",
-        "Yahoo"
-      ],
-      "score": 2.74
     },
     {
       "id": "b9bd8ac04d52",
@@ -1018,6 +997,24 @@
         "KSNV"
       ],
       "score": 2.15
+    },
+    {
+      "id": "644e8f6034e9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada warns some websites could go dark after suspected AI cyberattack",
+      "url": "https://www.mlive.com/news/2026/12/canada-warns-some-websites-could-go-dark-after-suspected-ai-cyberattack.html",
+      "source": "mlive",
+      "publishedAt": "2026-12-02T01:00:00.000Z",
+      "latestAt": "2026-12-02T14:00:00.000Z",
+      "firstSeenAt": "2026-12-02T14:10:04.871Z",
+      "outlets": 3,
+      "outletNames": [
+        "mlive",
+        "Cleveland.com",
+        "NJ.com"
+      ],
+      "score": 2.02
     },
     {
       "id": "9ad22a922377",
@@ -1140,6 +1137,23 @@
       "score": 1.67
     },
     {
+      "id": "e2e02790d0ec",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Washoe County Sheriff's Office shares video of transformer explosion, appears to tie it to power outage",
+      "url": "https://www.2news.com/news/local/washoe-county-sheriffs-office-shares-video-of-transformer-explosion-appears-to-tie-it-to-power/article_54b22b94-197b-4c9e-8917-92ca45a4577f.html",
+      "source": "2 News KTVN",
+      "publishedAt": "2026-12-01T16:53:00.000Z",
+      "latestAt": "2026-12-02T00:53:00.000Z",
+      "firstSeenAt": "2026-12-02T04:18:12.601Z",
+      "outlets": 2,
+      "outletNames": [
+        "2 News KTVN",
+        "KTVN"
+      ],
+      "score": 1.62
+    },
+    {
       "id": "8c4d8d15d453",
       "cat": "flights",
       "kind": "news",
@@ -1155,23 +1169,6 @@
         "KKTV"
       ],
       "score": 1.57
-    },
-    {
-      "id": "644e8f6034e9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada warns some websites could go dark after suspected AI cyberattack",
-      "url": "https://www.mlive.com/news/2026/12/canada-warns-some-websites-could-go-dark-after-suspected-ai-cyberattack.html",
-      "source": "mlive",
-      "publishedAt": "2026-12-02T01:00:00.000Z",
-      "latestAt": "2026-12-02T14:00:00.000Z",
-      "firstSeenAt": "2026-12-02T14:10:04.871Z",
-      "outlets": 2,
-      "outletNames": [
-        "mlive",
-        "Cleveland.com"
-      ],
-      "score": 1.56
     },
     {
       "id": "4dcba0f72585",
@@ -1450,6 +1447,22 @@
       "score": 1.29
     },
     {
+      "id": "b7d3147f1b8b",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA’s root cause analysis of nationwide ground stop may neglect bigger problem",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXRNUEJvM3gxMTh0c0pteUJ5NmFid3pfVUZZaTl6YnhlZHBYLTNlRDRzdzF0bF9TWU9LOF9ld0sxWFJyQmNBX0p2VERtTHZvdTU2aHFsNnFoTjUyVEZzX3FVX3FqdXRLZE9jQ0ZnTUlwbEU3RFZ5SWY3dHRkdVJKLWlnMW9nM3ZoZllROEtzbUxiTUw2bG5ldUxvaExaTGdCSGEySHQ5WTJrTHpFUFBaZ3FXWmpQUEtQMTJ3?oc=5",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-01T22:51:08.000Z",
+      "latestAt": "2026-12-01T22:51:08.000Z",
+      "firstSeenAt": "2026-12-02T04:33:18.963Z",
+      "outlets": 1,
+      "outletNames": [
+        "Ars Technica"
+      ],
+      "score": 1.27
+    },
+    {
       "id": "d127ff4e5b25",
       "cat": "flights",
       "kind": "news",
@@ -1704,22 +1717,6 @@
         "NewsCord"
       ],
       "score": 1.09
-    },
-    {
-      "id": "ee703c9ea2d2",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Contractor and Configuration Errors Led to Nationwide Ground Stop, F.A.A. Chief Says",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGxyVUJCTjZocExUSTY1cUNUcjhzOTd0NGYwQmJuT0RMQmpHUXBFWExiVk5sQ2NrZEUxX2JERUVsdEhjaDRmREo4R3ZfVUtGWWIzUzA4ZXlzNnpnd2NQU0J4amJDQjBjM3Y0SDg4RGFQYWd1ZzNWanFpUXQ4REUzSVpuMA?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-01T22:05:30.000Z",
-      "latestAt": "2026-12-01T22:05:30.000Z",
-      "firstSeenAt": "2026-12-02T12:04:34.176Z",
-      "outlets": 1,
-      "outletNames": [
-        "The New York Times"
-      ],
-      "score": 1.07
     },
     {
       "id": "251b86f98aff",
