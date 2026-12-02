@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-02T22:41:53.320Z",
+  "buildTime": "2026-12-02T22:56:52.371Z",
   "etDate": "2026-12-02",
-  "etStamp": "2026-12-02 17:41 ET",
+  "etStamp": "2026-12-02 17:56 ET",
   "score": 74,
   "fired": [
     "flights",
@@ -44,13 +44,13 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1011,
-  "lastSuccessAt": "2026-12-02T22:41:53.320Z",
+  "headlinesRead": 1188,
+  "lastSuccessAt": "2026-12-02T22:56:52.371Z",
   "rollingFallback": false,
   "cats": {
     "weather": 4,
-    "flights": 28,
-    "hacks": 30,
+    "flights": 29,
+    "hacks": 29,
     "internet": 7,
     "grid": 8,
     "earth": 4,
@@ -176,80 +176,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
       "count": 942,
       "error": null,
-      "lastOkAt": "2026-12-02T22:41:53.320Z"
+      "lastOkAt": "2026-12-02T22:56:52.371Z"
     },
     "bing": {
       "ok": true,
-      "count": 35,
-      "error": "7 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
-      "lastOkAt": "2026-12-02T22:41:53.320Z"
+      "count": 211,
+      "error": "5 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-02T22:56:52.371Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-02T15:55:27.322Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-02T22:41:53.320Z"
+      "lastOkAt": "2026-12-02T22:56:52.371Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T22:41:53.320Z"
+      "lastOkAt": "2026-12-02T22:56:52.371Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T22:41:53.320Z"
+      "lastOkAt": "2026-12-02T22:56:52.371Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T22:41:53.320Z"
+      "lastOkAt": "2026-12-02T22:56:52.371Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T22:41:53.320Z"
+      "lastOkAt": "2026-12-02T22:56:52.371Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T22:41:53.320Z"
+      "lastOkAt": "2026-12-02T22:56:52.371Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T22:41:53.320Z"
+      "lastOkAt": "2026-12-02T22:41:53.320Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T22:41:53.320Z"
+      "lastOkAt": "2026-12-02T22:56:52.371Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T22:41:53.320Z"
+      "lastOkAt": "2026-12-02T22:56:52.371Z"
     }
   },
   "stories": [
@@ -1131,23 +1132,6 @@
       "score": 1.71
     },
     {
-      "id": "fc7c853eddea",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-      "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-01T22:53:38.000Z",
-      "latestAt": "2026-12-02T08:15:56.000Z",
-      "firstSeenAt": "2026-12-02T08:49:00.820Z",
-      "outlets": 2,
-      "outletNames": [
-        "Claim Depot",
-        "SecurityWeek"
-      ],
-      "score": 1.67
-    },
-    {
       "id": "450e2f51d32f",
       "cat": "hacks",
       "kind": "news",
@@ -1199,6 +1183,22 @@
       "score": 1.6
     },
     {
+      "id": "65fcc092b1d5",
+      "cat": "flights",
+      "kind": "news",
+      "title": "DOT secretary says federal contractor won't turn over nationwide ground stop records",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXBDdHpxcjltOWxzT290N29FTTh2SmpEUlJCLVNxdExGeV9XYjY0LXhHUTVCUGFKNGg0R1Fid0FXVXkwa3F2Z3QtY1dOSE5fLTRIYW94V3oydksxWVdxRnNGbmZrUlVMaHI0YjU5bFJybXZXZS1GeXJpbFdHZHFUX3R6MzhMS0k?oc=5",
+      "source": "WISN",
+      "publishedAt": "2026-12-02T22:49:49.000Z",
+      "latestAt": "2026-12-02T22:49:49.000Z",
+      "firstSeenAt": "2026-12-02T22:56:52.371Z",
+      "outlets": 1,
+      "outletNames": [
+        "WISN"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "af1b1e80c2c4",
       "cat": "flights",
       "kind": "news",
@@ -1206,7 +1206,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcFllM3ZGYnNpZzFXR1Y2alpXLXg0eGVOSkd4NXFuTjVmdnhGa2RXR252Q0JrSXc5SGY3X3kzdWFVdDlWNXl0MnlXTnVjdGVDLVd6YjVUYktpYUQ5TTBKVC10cUY1YW5vQ19OSnJJZHJqR1l4LTB4aTJHU1RPZnBrbkhXcVhaaWxPTnpKVXF4SC1iYnAwclVVQlBKMTJNOHRZZ2RTc3g2X3ZzbnQ5QXc?oc=5",
       "source": "Courthouse News",
       "publishedAt": "2026-12-02T22:31:55.000Z",
-      "latestAt": "2026-12-02T22:31:55.000Z",
+      "latestAt": "2026-12-02T22:44:22.000Z",
       "firstSeenAt": "2026-12-02T22:41:53.320Z",
       "outlets": 1,
       "outletNames": [
@@ -1254,7 +1254,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yaHJtTHc2MExudS16VzY3MXUxY21idmpiVEVrajhXUUlEWDhrQi1KQkxGMjBSVnZLUWpMVGEwZzZ3ZEtJWFlDd19wR25uc3Q2bEJfOGFjWktaOUlkTGk2RGt3?oc=5",
       "source": "Forth.News",
       "publishedAt": "2026-12-02T16:43:19.000Z",
-      "latestAt": "2026-12-02T16:43:45.000Z",
+      "latestAt": "2026-12-02T16:44:11.000Z",
       "firstSeenAt": "2026-12-02T16:55:46.044Z",
       "outlets": 1,
       "outletNames": [
@@ -1487,23 +1487,6 @@
       "score": 1.34
     },
     {
-      "id": "73c0e3be58a3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNLZTZxT0pKd3J2T0R1bVMybF9HYWt0RllmMmRsM0lFTi05ZUZqSF92TlhSWkt6dmZTTzFYQThTa2NmczhPRkNPNU14cVdhY0E0NHpCWXVwTDdTb3BJVjFaakhrRmV4YXBuWExYcGZ0ZFE4ck5URU0tRFZLdWZFRnFMczJsdTJJNEU0Y2llcWh5cU01RkRXNV9aRkdLRWJ0WXV0cXVpSEZ4Y21URTNfRWJXa01IYllISXExTzVqTXFzR1dVU0pFcA?oc=5",
-      "source": "AP News",
-      "publishedAt": "2026-12-01T22:46:00.000Z",
-      "latestAt": "2026-12-01T22:46:52.000Z",
-      "firstSeenAt": "2026-12-02T18:26:08.053Z",
-      "outlets": 2,
-      "outletNames": [
-        "AP News",
-        "Daily Sitka Sentinel"
-      ],
-      "score": 1.34
-    },
-    {
       "id": "744e0a8335e8",
       "cat": "hacks",
       "kind": "news",
@@ -1617,22 +1600,6 @@
       "score": 1.27
     },
     {
-      "id": "b7d3147f1b8b",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA’s root cause analysis of nationwide ground stop may neglect bigger problem",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXRNUEJvM3gxMTh0c0pteUJ5NmFid3pfVUZZaTl6YnhlZHBYLTNlRDRzdzF0bF9TWU9LOF9ld0sxWFJyQmNBX0p2VERtTHZvdTU2aHFsNnFoTjUyVEZzX3FVX3FqdXRLZE9jQ0ZnTUlwbEU3RFZ5SWY3dHRkdVJKLWlnMW9nM3ZoZllROEtzbUxiTUw2bG5ldUxvaExaTGdCSGEySHQ5WTJrTHpFUFBaZ3FXWmpQUEtQMTJ3?oc=5",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-01T22:51:08.000Z",
-      "latestAt": "2026-12-01T22:51:08.000Z",
-      "firstSeenAt": "2026-12-02T04:33:18.963Z",
-      "outlets": 1,
-      "outletNames": [
-        "Ars Technica"
-      ],
-      "score": 1.27
-    },
-    {
       "id": "55d02f30d6f0",
       "cat": "internet",
       "kind": "news",
@@ -1727,6 +1694,22 @@
         "City A.M."
       ],
       "score": 1.08
+    },
+    {
+      "id": "24fcd94a71ff",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Router Glitch Caused Nationwide Ground Stop, FAA Contractor Says",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX1JSRlhuZDBacnhURW92ZThFanFSWWFwd1ZKd2owWmVRcnpkd0VlWXgwVG5tMlN0R19hQ2dFU19lTUNOWGpNZlFLTTVOTkpKS2F4THJSMWlXTWxUQ0hOM2dfcG14X2JVX1Joel9mMkVrekdiNnhTRE52Nm1YQ0ZRNm1rNUZ3LTEzNXpOSTJ0OHEzUkp1OE5lSzNKRUlHZ1BGS1JiY1V4UU9aVmpmWFJkUy02Nm1HQ20wVzBxWHYybVR5MGJ4djJCQQ?oc=5",
+      "source": "GV Wire",
+      "publishedAt": "2026-12-02T06:59:35.000Z",
+      "latestAt": "2026-12-02T06:59:35.000Z",
+      "firstSeenAt": "2026-12-02T22:56:52.371Z",
+      "outlets": 1,
+      "outletNames": [
+        "GV Wire"
+      ],
+      "score": 1.03
     },
     {
       "id": "abe4b6fa091d",
@@ -1857,6 +1840,22 @@
         "CASRAI"
       ],
       "score": 1
+    },
+    {
+      "id": "4930c9296beb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Mike Luckovich: Rudolph under cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYVJZclVnYUY3eGsxNHVFNm9oS2RDWUdzWE9OYzZhNldPSVpTbUVPTTE3MVllSkFRSUxVajZrT1BFbW51enpXMU1SWnZ5N0pSZThYMTFIbkgzRUhBcFlYcGt6N1g0X2JiQWZ3U3JxUGJmSE1LUEkzNXRpVXNBd2pjMDN1WQ?oc=5",
+      "source": "The Atlanta Journal-Constitution",
+      "publishedAt": "2026-12-02T22:19:43.000Z",
+      "latestAt": "2026-12-02T22:19:43.000Z",
+      "firstSeenAt": "2026-12-02T22:56:52.371Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Atlanta Journal-Constitution"
+      ],
+      "score": 0.99
     },
     {
       "id": "a7c5f443c6fa",
