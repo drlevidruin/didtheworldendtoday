@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-02T20:56:34.063Z",
+  "buildTime": "2026-12-02T21:11:39.303Z",
   "etDate": "2026-12-02",
-  "etStamp": "2026-12-02 15:56 ET",
+  "etStamp": "2026-12-02 16:11 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -49,13 +49,13 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1243,
-  "lastSuccessAt": "2026-12-02T20:56:34.063Z",
+  "headlinesRead": 304,
+  "lastSuccessAt": "2026-12-02T21:11:39.303Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 7,
+    "internet": 8,
+    "flights": 30,
     "weather": 4,
-    "flights": 31,
     "hacks": 29,
     "grid": 6,
     "earth": 4,
@@ -76,8 +76,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 1.33,
-      "time": "2026-12-02T15:00:00.000Z",
+      "value": 0.67,
+      "time": "2026-12-02T18:00:00.000Z",
       "max24": 2
     },
     "asteroid": {
@@ -167,14 +167,16 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
-      "headlines": 30,
-      "matched": 0,
+      "headlines": 28,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say"
+      ]
     },
     "holdUntil": null,
     "reason": null
@@ -185,16 +187,16 @@
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 936,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-02T20:56:34.063Z"
     },
     "bing": {
       "ok": true,
-      "count": 273,
+      "count": 270,
       "error": null,
-      "lastOkAt": "2026-12-02T20:56:34.063Z"
+      "lastOkAt": "2026-12-02T21:11:39.303Z"
     },
     "gdelt": {
       "ok": false,
@@ -206,37 +208,37 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-02T20:56:34.063Z"
+      "lastOkAt": "2026-12-02T21:11:39.303Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T20:56:34.063Z"
+      "lastOkAt": "2026-12-02T21:11:39.303Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T20:56:34.063Z"
+      "lastOkAt": "2026-12-02T21:11:39.303Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T20:56:34.063Z"
+      "lastOkAt": "2026-12-02T21:11:39.303Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T20:56:34.063Z"
+      "lastOkAt": "2026-12-02T21:11:39.303Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T20:56:34.063Z"
+      "lastOkAt": "2026-12-02T21:11:39.303Z"
     },
     "x": {
       "ok": true,
@@ -249,13 +251,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T20:56:34.063Z"
+      "lastOkAt": "2026-12-02T21:11:39.303Z"
     },
     "topstories": {
       "ok": true,
-      "count": 30,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-02T20:56:34.063Z"
+      "lastOkAt": "2026-12-02T21:11:39.303Z"
     }
   },
   "stories": [
@@ -290,29 +292,6 @@
         "TipRanks"
       ],
       "score": 6.98
-    },
-    {
-      "id": "7b38d88940cb",
-      "cat": "weather",
-      "kind": "news",
-      "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
-      "url": "https://apnews.com/article/november-heat-climate-change-warming-el-nino-f5329672cbf8c7b881f7ec31d4137597",
-      "source": "Associated Press",
-      "publishedAt": "2026-12-02T12:04:00.000Z",
-      "latestAt": "2026-12-02T20:35:00.000Z",
-      "firstSeenAt": "2026-12-02T20:11:20.135Z",
-      "outlets": 8,
-      "outletNames": [
-        "ClickOnDetroit | WDIV Local 4",
-        "Oskaloosa Herald",
-        "Bozeman Daily Chronicle",
-        "The Spec",
-        "Associated Press",
-        "Ottumwa Courier",
-        "KCRA Channel 3",
-        "WESH"
-      ],
-      "score": 4.84
     },
     {
       "id": "sig:faa-stop:LAS:2026-12-01",
@@ -361,6 +340,30 @@
       "score": 4.37
     },
     {
+      "id": "7b38d88940cb",
+      "cat": "weather",
+      "kind": "news",
+      "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
+      "url": "https://apnews.com/article/november-heat-climate-change-warming-el-nino-f5329672cbf8c7b881f7ec31d4137597",
+      "source": "Associated Press",
+      "publishedAt": "2026-12-02T04:01:00.000Z",
+      "latestAt": "2026-12-02T20:35:00.000Z",
+      "firstSeenAt": "2026-12-02T20:11:20.135Z",
+      "outlets": 9,
+      "outletNames": [
+        "ClickOnDetroit | WDIV Local 4",
+        "Oskaloosa Herald",
+        "Bozeman Daily Chronicle",
+        "The Spec",
+        "Associated Press",
+        "Ottumwa Courier",
+        "KCRA Channel 3",
+        "WESH",
+        "Bangor Daily News"
+      ],
+      "score": 4.26
+    },
+    {
       "id": "e2b506f3dc35",
       "cat": "flights",
       "kind": "news",
@@ -386,6 +389,27 @@
         "BNN Bloomberg"
       ],
       "score": 3.57
+    },
+    {
+      "id": "b6c872a62908",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft Outlook Outage Could Cut 365 Cloud Revenue by Nearly $500 Million",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QN2RsV1dfWkdFamNuejJRZHI2RFFVQ29mX1lkVUNTMTU4LTltVXRiLXR6Tmlad3JCRnpWSldhQWhCSWRyYWpTWm9waHgxdl9aMElyVG0wOHA?oc=5",
+      "source": "www.tokenpost.com",
+      "publishedAt": "2026-12-01T22:37:56.000Z",
+      "latestAt": "2026-12-02T00:36:00.000Z",
+      "firstSeenAt": "2026-12-01T23:47:26.760Z",
+      "outlets": 6,
+      "outletNames": [
+        "www.tokenpost.com",
+        "MLQ.ai",
+        "Wisevoter",
+        "CNBC",
+        "UA.NEWS",
+        "finance.biggo.com"
+      ],
+      "score": 3.52
     },
     {
       "id": "sig:status:github:2026-12-02",
@@ -499,24 +523,6 @@
       "score": 2.85
     },
     {
-      "id": "5ffa73d9c943",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Power restored in Lawrenceville after major outage Wednesday morning",
-      "url": "https://www.yahoo.com/news/articles/power-restored-lawrenceville-major-outage-135011080.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-02T05:50:00.000Z",
-      "latestAt": "2026-12-02T14:01:06.000Z",
-      "firstSeenAt": "2026-12-02T18:56:06.923Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "FOX 5 Atlanta",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 2.83
-    },
-    {
       "id": "5eef887cef2f",
       "cat": "earth",
       "kind": "news",
@@ -621,6 +627,24 @@
         "nationwide": false,
         "reason": "wind"
       }
+    },
+    {
+      "id": "5ffa73d9c943",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Power restored in Lawrenceville after major outage Wednesday morning",
+      "url": "https://www.yahoo.com/news/articles/power-restored-lawrenceville-major-outage-135011080.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-02T05:50:00.000Z",
+      "latestAt": "2026-12-02T14:01:06.000Z",
+      "firstSeenAt": "2026-12-02T18:56:06.923Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "FOX 5 Atlanta",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 2.83
     },
     {
       "id": "e35077c1ef81",
@@ -861,22 +885,6 @@
         "Yahoo News Australia"
       ],
       "score": 1.4
-    },
-    {
-      "id": "ef2444cbeaf9",
-      "cat": "grid",
-      "kind": "news",
-      "title": "DStv Down: DStv Streaming Across Africa Hit by Massive Service Blackout",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdE4tVUNHRlY1R3lDNUhlTHJpUGhYRmxiajU4ZGlWdEFoRm91cWtiV2hJdjJHV2R3ejRFZDMzSG1HN1JfVlNmZG05WEF2OFZUNmpick5ha3M1TTlhXzA1ZFczZGROVUctRjJYU3NmMmNMMW1FU29UbUhBekRPZERPSjZNUjVhZw?oc=5",
-      "source": "TV with Thinus",
-      "publishedAt": "2026-12-02T18:22:00.000Z",
-      "latestAt": "2026-12-02T18:22:00.000Z",
-      "firstSeenAt": "2026-12-02T18:56:06.923Z",
-      "outlets": 1,
-      "outletNames": [
-        "TV with Thinus"
-      ],
-      "score": 1.39
     },
     {
       "id": "6d7f0b4c2d0c",
@@ -1418,6 +1426,22 @@
       "score": 1.39
     },
     {
+      "id": "ef2444cbeaf9",
+      "cat": "grid",
+      "kind": "news",
+      "title": "DStv Down: DStv Streaming Across Africa Hit by Massive Service Blackout",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdE4tVUNHRlY1R3lDNUhlTHJpUGhYRmxiajU4ZGlWdEFoRm91cWtiV2hJdjJHV2R3ejRFZDMzSG1HN1JfVlNmZG05WEF2OFZUNmpick5ha3M1TTlhXzA1ZFczZGROVUctRjJYU3NmMmNMMW1FU29UbUhBekRPZERPSjZNUjVhZw?oc=5",
+      "source": "TV with Thinus",
+      "publishedAt": "2026-12-02T18:22:00.000Z",
+      "latestAt": "2026-12-02T18:22:00.000Z",
+      "firstSeenAt": "2026-12-02T18:56:06.923Z",
+      "outlets": 1,
+      "outletNames": [
+        "TV with Thinus"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "d93271b63d4c",
       "cat": "weather",
       "kind": "news",
@@ -1737,22 +1761,6 @@
         "Times Now"
       ],
       "score": 1.21
-    },
-    {
-      "id": "ef6b3a3ac21a",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Nationwide Ground Stop Traced to Faulty Router in Arkansas",
-      "url": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579726/nationwide-ground-stop-traced-to-faulty-router-in-arkansas",
-      "source": "SupplyChainBrain",
-      "publishedAt": "2026-12-02T11:34:00.000Z",
-      "latestAt": "2026-12-02T11:34:00.000Z",
-      "firstSeenAt": "2026-12-02T20:56:34.063Z",
-      "outlets": 1,
-      "outletNames": [
-        "SupplyChainBrain"
-      ],
-      "score": 1.18
     },
     {
       "id": "8f63a42d161d",
