@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-02T14:40:13.187Z",
+  "buildTime": "2026-12-02T14:55:15.443Z",
   "etDate": "2026-12-02",
-  "etStamp": "2026-12-02 09:40 ET",
+  "etStamp": "2026-12-02 09:55 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -44,15 +44,15 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 590,
-  "lastSuccessAt": "2026-12-02T14:40:13.187Z",
+  "headlinesRead": 1197,
+  "lastSuccessAt": "2026-12-02T14:55:15.443Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 9,
+    "internet": 8,
     "flights": 36,
-    "hacks": 19,
+    "hacks": 21,
     "earth": 4,
-    "grid": 9,
+    "grid": 8,
     "weather": 4,
     "germs": 4,
     "ai": 4,
@@ -85,13 +85,7 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "AUS",
-          "hub": false,
-          "reason": "low ceilings"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 2,
@@ -182,80 +176,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 380,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 11 of 26 queries)",
-      "lastOkAt": "2026-12-02T14:40:13.187Z"
+      "count": 962,
+      "error": null,
+      "lastOkAt": "2026-12-02T14:55:15.443Z"
     },
     "bing": {
       "ok": true,
-      "count": 177,
-      "error": "9 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-02T14:40:13.187Z"
+      "count": 202,
+      "error": "7 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-02T14:55:15.443Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-02T10:34:21.975Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-02T14:40:13.187Z"
+      "lastOkAt": "2026-12-02T14:55:15.443Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T14:40:13.187Z"
+      "lastOkAt": "2026-12-02T14:55:15.443Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T14:40:13.187Z"
+      "lastOkAt": "2026-12-02T14:55:15.443Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T14:40:13.187Z"
+      "lastOkAt": "2026-12-02T14:55:15.443Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T14:40:13.187Z"
+      "lastOkAt": "2026-12-02T14:55:15.443Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T14:40:13.187Z"
+      "lastOkAt": "2026-12-02T14:55:15.443Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T14:40:13.187Z"
+      "lastOkAt": "2026-12-02T14:40:13.187Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T14:40:13.187Z"
+      "lastOkAt": "2026-12-02T14:55:15.443Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T14:40:13.187Z"
+      "lastOkAt": "2026-12-02T14:55:15.443Z"
     }
   },
   "stories": [
@@ -267,9 +262,9 @@
       "url": "https://lapaasvoice.com/microsoft-faces-nearly-500-million-revenue-hit-from-outlook-outage-that-disrupted-global-businesses/",
       "source": "lapaasvoice.com",
       "publishedAt": "2026-12-01T22:37:56.000Z",
-      "latestAt": "2026-12-02T13:39:38.000Z",
+      "latestAt": "2026-12-02T14:45:46.000Z",
       "firstSeenAt": "2026-12-01T23:47:26.760Z",
-      "outlets": 15,
+      "outlets": 16,
       "outletNames": [
         "www.tokenpost.com",
         "MLQ.ai",
@@ -285,9 +280,10 @@
         "Mezha",
         "Martin Cid Magazine",
         "Quartz",
-        "Jagonews24"
+        "Jagonews24",
+        "Newsmax"
       ],
-      "score": 6.74
+      "score": 6.86
     },
     {
       "id": "sig:faa-stop:LAS:2026-12-01",
@@ -311,33 +307,6 @@
         "nationwide": false,
         "reason": "low ceilings"
       }
-    },
-    {
-      "id": "be8bca5b5376",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQmVnWXc3NVBMWjdiMlJSU3dFdjZ5bW56UlBHa3VzbHNPelhUS2pTMjNfcVFhVGJwdTJMVzdUcDlsWDJLUjlycnFsOW9jSXZmc1phZE1TRTRTUGhQa3FiZmczWGFIaFFPY3hZaVhFX1VRYjlJMVZteS1zWXhyRWFrMldmM0M?oc=5",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-01T18:36:00.000Z",
-      "latestAt": "2026-12-02T13:45:09.000Z",
-      "firstSeenAt": "2026-12-02T14:10:04.871Z",
-      "outlets": 12,
-      "outletNames": [
-        "The Guardian",
-        "Yahoo",
-        "Baltimore Sun",
-        "ABC News - Breaking News, Latest News and Videos",
-        "The Center Square",
-        "WSMV",
-        "The San Joaquin Valley Sun",
-        "Rural Radio Network",
-        "GV Wire",
-        "WTGS",
-        "huntingdondailynews.com",
-        "The Black Chronicle"
-      ],
-      "score": 4.33
     },
     {
       "id": "3c9899badff2",
@@ -385,27 +354,6 @@
       "quietReason": "headline mentions tsunami"
     },
     {
-      "id": "b6c872a62908",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft Outlook Outage Could Cut 365 Cloud Revenue by Nearly $500 Million",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QN2RsV1dfWkdFamNuejJRZHI2RFFVQ29mX1lkVUNTMTU4LTltVXRiLXR6Tmlad3JCRnpWSldhQWhCSWRyYWpTWm9waHgxdl9aMElyVG0wOHA?oc=5",
-      "source": "www.tokenpost.com",
-      "publishedAt": "2026-12-01T22:37:56.000Z",
-      "latestAt": "2026-12-02T00:36:00.000Z",
-      "firstSeenAt": "2026-12-01T23:47:26.760Z",
-      "outlets": 6,
-      "outletNames": [
-        "www.tokenpost.com",
-        "MLQ.ai",
-        "Wisevoter",
-        "CNBC",
-        "UA.NEWS",
-        "finance.biggo.com"
-      ],
-      "score": 3.52
-    },
-    {
       "id": "sig:faa-stop:AUS:2026-12-02",
       "cat": "flights",
       "kind": "signal",
@@ -429,6 +377,29 @@
       }
     },
     {
+      "id": "sig:faa-stop:SNA:2026-12-01",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SNA (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-02T01:32:45.988Z",
+      "latestAt": "2026-12-02T01:32:45.988Z",
+      "firstSeenAt": "2026-12-02T01:32:45.988Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SNA",
+        "hub": false,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
+    {
       "id": "926923c6bf76",
       "cat": "grid",
       "kind": "news",
@@ -438,7 +409,7 @@
       "publishedAt": "2026-12-01T16:31:00.000Z",
       "latestAt": "2026-12-02T13:33:22.000Z",
       "firstSeenAt": "2026-12-02T10:34:21.975Z",
-      "outlets": 9,
+      "outlets": 10,
       "outletNames": [
         "WMTW",
         "cedarnews.net",
@@ -448,9 +419,33 @@
         "WGME",
         "fox23maine.com",
         "WABI",
-        "WABI-TV"
+        "WABI-TV",
+        "NBC Boston"
       ],
-      "score": 2.92
+      "score": 3.02
+    },
+    {
+      "id": "06b217bf3704",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada confirms government data stolen in cyberattack; Carney warns of AI threat",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGZwNWVkc1hhYy03SkZILXpQZE9KX0pmdHFncUpZaFRNVmlHb1hxcThuV3dzdlN5bENBbVF6NzhLRm9kc0ZLeFQtazNzeURvNzBuSEpTSHhSZXlrV2xCUVFZZ2tKdHlZME5zNmptMGk4Q1U2blBQTDNGTy1nams1M3JPTW81bUdEN1lnMmczcU9TQjA5YkMxU2JtWE02aXBONk9RRVQ5Ql9MRk83SUNOMEN4cEg?oc=5",
+      "source": "KJCT News 8",
+      "publishedAt": "2026-12-01T18:09:19.000Z",
+      "latestAt": "2026-12-02T06:00:00.000Z",
+      "firstSeenAt": "2026-12-02T14:10:04.871Z",
+      "outlets": 8,
+      "outletNames": [
+        "KJCT News 8",
+        "KKTV",
+        "News-Press NOW",
+        "AP News",
+        "timesdaily.com",
+        "KBZK News",
+        "KZTV10",
+        "KMVT"
+      ],
+      "score": 2.67
     },
     {
       "id": "40ca29edfe17",
@@ -469,26 +464,6 @@
         "KameraOne on MSN"
       ],
       "score": 2.67
-    },
-    {
-      "id": "3d79f3901ef5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada’s Carney says some data compromised in cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeFYyaDllMGhwUGNYWnZ0cGFFQmdHNU43RTk2cXJ0ZnpZeko1d0pzUW1kTmNMTEpfUXFXUTlyUU1LVVMyQlZDYjNlSUdkZkN1RGJZOGhSMC01bjNoZmpIU1RoeHAxU3J0YjFqOXAxNUp6cUhMR3luRmhxREVEY19xZDNxTTZYaER0TTRUYUpOSTM3LXRraUhucEZKTUNGRDQtbHUyQktCYm1kd9IBqgFBVV95cUxNeFYyaDllMGhwUGNYWnZ0cGFFQmdHNU43RTk2cXJ0ZnpZeko1d0pzUW1kTmNMTEpfUXFXUTlyUU1LVVMyQlZDYjNlSUdkZkN1RGJZOGhSMC01bjNoZmpIU1RoeHAxU3J0YjFqOXAxNUp6cUhMR3luRmhxREVEY19xZDNxTTZYaER0TTRUYUpOSTM3LXRraUhucEZKTUNGRDQtbHUyQktCYm1kdw?oc=5",
-      "source": "US Muslims",
-      "publishedAt": "2026-12-01T14:55:15.000Z",
-      "latestAt": "2026-12-02T04:22:39.000Z",
-      "firstSeenAt": "2026-12-02T03:48:08.535Z",
-      "outlets": 5,
-      "outletNames": [
-        "US Muslims",
-        "Insurance Business",
-        "Yellowknifer",
-        "Anadolu Ajansı",
-        "CBC"
-      ],
-      "score": 2.61
     },
     {
       "id": "d80f64b8e502",
@@ -545,27 +520,22 @@
       "quietReason": "quake M6.5 or more"
     },
     {
-      "id": "sig:faa-stop:SNA:2026-12-01",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SNA (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-02T01:32:45.988Z",
-      "latestAt": "2026-12-02T01:32:45.988Z",
+      "id": "fccbdd959fe1",
+      "cat": "grid",
+      "kind": "news",
+      "title": "More than 3,000 without power in Reno",
+      "url": "https://www.msn.com/en-us/news/news/more-than-3-000-without-power-in-reno/ar-AA2iFith",
+      "source": "KOLO-TV on MSN",
+      "publishedAt": "2026-12-01T17:04:23.000Z",
+      "latestAt": "2026-12-02T01:04:00.000Z",
       "firstSeenAt": "2026-12-02T01:32:45.988Z",
-      "outlets": 1,
+      "outlets": 3,
       "outletNames": [
-        "FAA"
+        "KOLO-TV on MSN",
+        "KOLO | 8 News Now",
+        "KTVN"
       ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SNA",
-        "hub": false,
-        "nationwide": false,
-        "reason": "wind"
-      }
+      "score": 2.22
     },
     {
       "id": "sig:faa-stop:RSW:2026-12-01",
@@ -608,6 +578,26 @@
         "Plataforma Media"
       ],
       "score": 3.28
+    },
+    {
+      "id": "6d7f0b4c2d0c",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Florida TODAY: National Weather Service, Florida rain, FAA ground stop",
+      "url": "https://www.palmbeachpost.com/story/news/state/2026/12/02/florida-today-national-weather-service-florida-rain-faa-ground-stop/93024112007/",
+      "source": "The Palm Beach Post",
+      "publishedAt": "2026-12-02T02:06:00.000Z",
+      "latestAt": "2026-12-02T10:08:34.000Z",
+      "firstSeenAt": "2026-12-02T10:19:18.010Z",
+      "outlets": 5,
+      "outletNames": [
+        "The Palm Beach Post",
+        "Treasure Coast News",
+        "AOL.com",
+        "Naples Daily News",
+        "FL Times-Union"
+      ],
+      "score": 2.87
     },
     {
       "id": "61cd1e540440",
@@ -662,24 +652,6 @@
         "CNA"
       ],
       "score": 2.23
-    },
-    {
-      "id": "fccbdd959fe1",
-      "cat": "grid",
-      "kind": "news",
-      "title": "More than 3,000 without power in Reno",
-      "url": "https://www.msn.com/en-us/news/news/more-than-3-000-without-power-in-reno/ar-AA2iFith",
-      "source": "KOLO-TV on MSN",
-      "publishedAt": "2026-12-01T17:04:23.000Z",
-      "latestAt": "2026-12-02T01:04:00.000Z",
-      "firstSeenAt": "2026-12-02T01:32:45.988Z",
-      "outlets": 3,
-      "outletNames": [
-        "KOLO-TV on MSN",
-        "KOLO | 8 News Now",
-        "KTVN"
-      ],
-      "score": 2.22
     },
     {
       "id": "c4ef0c7347fa",
@@ -786,21 +758,21 @@
       "score": 1.67
     },
     {
-      "id": "11ff7cdfb552",
+      "id": "e2e02790d0ec",
       "cat": "grid",
       "kind": "news",
-      "title": "Power outage affects early morning operations at Twin Cities airport",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV1drWW0zSGZJeHBldWFscHR1djhFTUpPMG9wd2s1elR4bXktOEhKVWxabUh4N01KOGJxQXRQQ1BIeDg1bHpLaGRWZk9fd2pYU1JwWGNBelBKc0laSDNldnBDV1VKZU5BVF9xSE9oRGp4b01hcHJlaENfTFZjdmZ4ek1qZEdHQUlrRDFHaGdSbllwREdPX3ItcTR0YTFmVzBackN6ZGZpcEdPU293dUtv?oc=5",
-      "source": "MPR News",
-      "publishedAt": "2026-12-01T14:49:00.000Z",
-      "latestAt": "2026-12-01T15:03:41.000Z",
-      "firstSeenAt": "2026-12-02T01:17:41.821Z",
+      "title": "Washoe County Sheriff's Office shares video of transformer explosion, appears to tie it to power outage",
+      "url": "https://www.2news.com/news/local/washoe-county-sheriffs-office-shares-video-of-transformer-explosion-appears-to-tie-it-to-power/article_54b22b94-197b-4c9e-8917-92ca45a4577f.html",
+      "source": "2 News KTVN",
+      "publishedAt": "2026-12-01T16:53:00.000Z",
+      "latestAt": "2026-12-02T00:53:00.000Z",
+      "firstSeenAt": "2026-12-02T04:18:12.601Z",
       "outlets": 2,
       "outletNames": [
-        "MPR News",
-        "cedarnews.net"
+        "2 News KTVN",
+        "KTVN"
       ],
-      "score": 1.65
+      "score": 1.62
     },
     {
       "id": "03f339bddd1b",
@@ -868,24 +840,20 @@
       "score": 1.4
     },
     {
-      "id": "6d7f0b4c2d0c",
-      "cat": "flights",
+      "id": "f157fccb5d3f",
+      "cat": "weather",
       "kind": "news",
-      "title": "Florida TODAY: National Weather Service, Florida rain, FAA ground stop",
-      "url": "https://www.palmbeachpost.com/story/news/state/2026/12/02/florida-today-national-weather-service-florida-rain-faa-ground-stop/93024112007/",
-      "source": "The Palm Beach Post",
-      "publishedAt": "2026-12-02T02:06:00.000Z",
-      "latestAt": "2026-12-02T10:08:34.000Z",
-      "firstSeenAt": "2026-12-02T10:19:18.010Z",
-      "outlets": 5,
+      "title": "Millions urged to prepare as ‘heat dome’ sits over Australia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjVPMFV4MUs1WkctY3ZmMEpnSHB4YVFuZ2RDZVNTRzkydDFITzl6V1p6RVkwWHhqSXZXbHVuMUtjZTB1Y3UyZkdZUjZCZmdKMmdmYlFoYVp4QmU5cTlNdjdyY0sxMFNKd2dkUnlEVk41dWZoNUdURTN1MWcxQi1TZ0tpUzJvZHpsWV9EUFBDRmI1Yi1ROUhvN1o3dE92NFFwZU1BR3Jkcm5hQjZhQ2Y4alIwUldDNExNZ0tFeThhbEJGdw?oc=5",
+      "source": "Yahoo News Australia",
+      "publishedAt": "2026-12-02T01:11:00.000Z",
+      "latestAt": "2026-12-02T01:11:00.000Z",
+      "firstSeenAt": "2026-12-02T01:17:41.821Z",
+      "outlets": 1,
       "outletNames": [
-        "The Palm Beach Post",
-        "Treasure Coast News",
-        "AOL.com",
-        "Naples Daily News",
-        "FL Times-Union"
+        "Yahoo News Australia"
       ],
-      "score": 2.87
+      "score": 1.4
     },
     {
       "id": "b9bd8ac04d52",
@@ -906,43 +874,6 @@
       "score": 2.5
     },
     {
-      "id": "4dffbee2af17",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA warns of ‘failure’ without more money for air traffic revamp",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfS0sxVkl1SVMzZGtyTmM4U3dYVWJ5VXplYV9ZRnZrNUNvR3prcHNTb2s4dndxSFBrMnYxZnFXQTFjYVh3MUY2RnBFSDdXMF9paWZCY1FYOGtLbGwwajE2UkFUM2Rhb1hUVjhvTFlzLUktMnJsRVh6Qi05WmY?oc=5",
-      "source": "Crain's Cleveland",
-      "publishedAt": "2026-12-01T14:50:00.000Z",
-      "latestAt": "2026-12-01T18:38:26.000Z",
-      "firstSeenAt": "2026-12-01T17:16:21.372Z",
-      "outlets": 3,
-      "outletNames": [
-        "Crain's Cleveland",
-        "Claims Journal",
-        "Bloomberg.com"
-      ],
-      "score": 2.48
-    },
-    {
-      "id": "a21ab0e7047f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA chief faults L3Harris installation in ground stop",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHpFVEJVRjZ0WGNueFVwTld0eHZ1dnZCS3JlcXFpaHlLZm1ray01V2lfbUJDTE9wQnd3aGtjZmpXdmJBTVVOSEUycUFzem5obWFWQ2wzaTczRThtMExXbDEyd29ENnBIbDRsRGh2bFNxQ3czREFqOHFJS1ZtWTNTcG9SREhraktrVGd3TGZDdEpXd3FZVkxpY3dJVHVHUEt0V0dtUnNFV3VlTEVQQVZuODlSdHhaQQ?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-01T14:49:00.000Z",
-      "latestAt": "2026-12-01T20:56:51.000Z",
-      "firstSeenAt": "2026-12-02T04:18:12.601Z",
-      "outlets": 4,
-      "outletNames": [
-        "Reuters",
-        "The Spokesman-Review",
-        "Investing.com",
-        "Merced Sun-Star"
-      ],
-      "score": 2.33
-    },
-    {
       "id": "3affcdba41a1",
       "cat": "flights",
       "kind": "news",
@@ -959,26 +890,6 @@
         "news8000.com"
       ],
       "score": 2.26
-    },
-    {
-      "id": "06b217bf3704",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada confirms government data stolen in cyberattack; Carney warns of AI threat",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGZwNWVkc1hhYy03SkZILXpQZE9KX0pmdHFncUpZaFRNVmlHb1hxcThuV3dzdlN5bENBbVF6NzhLRm9kc0ZLeFQtazNzeURvNzBuSEpTSHhSZXlrV2xCUVFZZ2tKdHlZME5zNmptMGk4Q1U2blBQTDNGTy1nams1M3JPTW81bUdEN1lnMmczcU9TQjA5YkMxU2JtWE02aXBONk9RRVQ5Ql9MRk83SUNOMEN4cEg?oc=5",
-      "source": "KJCT News 8",
-      "publishedAt": "2026-12-01T18:09:19.000Z",
-      "latestAt": "2026-12-02T06:00:00.000Z",
-      "firstSeenAt": "2026-12-02T14:10:04.871Z",
-      "outlets": 5,
-      "outletNames": [
-        "KJCT News 8",
-        "KKTV",
-        "News-Press NOW",
-        "AP News",
-        "timesdaily.com"
-      ],
-      "score": 2.21
     },
     {
       "id": "604b6359f918",
@@ -1086,6 +997,24 @@
       "score": 1.93
     },
     {
+      "id": "dcadabc28470",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA CHIEF GRILLED OVER SYSTEM FAILURE (330pET)",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0xpX1BVV0s5RVZzeEl2NThUeUZxMlFyZF9MWm1CWFJxU05YQTVNamhlaExkamFXYjVUc2VJWkJ0Q2pRaHhsZ2piU1J2a25ZUUNkY2JCZllLTjNxcE1qTWJwa2VXRENnYmoyTUdhdmxiTDJLei1SLUEzRk9rV1JTOElGNV9PRk8ta3pZRWxZT1JwajlzV2g1VjIyNkd6WVdCbjZGQ3dHY3BpZ25QdkVTZXVoaTZ5dHgzbHB1eXBuMzR3N2lHVUxEQWVYQkNUNWR1Z1F3?oc=5",
+      "source": "Local 3 News",
+      "publishedAt": "2026-12-01T20:03:16.000Z",
+      "latestAt": "2026-12-02T04:19:18.000Z",
+      "firstSeenAt": "2026-12-02T14:55:15.443Z",
+      "outlets": 3,
+      "outletNames": [
+        "Local 3 News",
+        "WTHR",
+        "kcentv.com"
+      ],
+      "score": 1.77
+    },
+    {
       "id": "89964c7e4508",
       "cat": "flights",
       "kind": "news",
@@ -1120,6 +1049,23 @@
       "score": 1.72
     },
     {
+      "id": "e35077c1ef81",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Shouldered AI Opens Secure AI Operating System to Financial Firms Amid Rising Cyberattack Warnings",
+      "url": "https://www.detroitnews.com/press-release/story/206995/shouldered-ai-opens-secure-ai-operating-system-to-financial-firms-amid-rising-cyberattack-warnings/",
+      "source": "The Detroit News",
+      "publishedAt": "2026-12-02T05:53:00.000Z",
+      "latestAt": "2026-12-02T13:53:33.000Z",
+      "firstSeenAt": "2026-12-02T14:55:15.443Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Detroit News",
+        "The Tennessean"
+      ],
+      "score": 1.7
+    },
+    {
       "id": "fc7c853eddea",
       "cat": "hacks",
       "kind": "news",
@@ -1135,23 +1081,6 @@
         "SecurityWeek"
       ],
       "score": 1.67
-    },
-    {
-      "id": "e2e02790d0ec",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Washoe County Sheriff's Office shares video of transformer explosion, appears to tie it to power outage",
-      "url": "https://www.2news.com/news/local/washoe-county-sheriffs-office-shares-video-of-transformer-explosion-appears-to-tie-it-to-power/article_54b22b94-197b-4c9e-8917-92ca45a4577f.html",
-      "source": "2 News KTVN",
-      "publishedAt": "2026-12-01T16:53:00.000Z",
-      "latestAt": "2026-12-02T00:53:00.000Z",
-      "firstSeenAt": "2026-12-02T04:18:12.601Z",
-      "outlets": 2,
-      "outletNames": [
-        "2 News KTVN",
-        "KTVN"
-      ],
-      "score": 1.62
     },
     {
       "id": "8c4d8d15d453",
@@ -1203,22 +1132,6 @@
         "SC Media"
       ],
       "score": 1.49
-    },
-    {
-      "id": "f157fccb5d3f",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Millions urged to prepare as ‘heat dome’ sits over Australia",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjVPMFV4MUs1WkctY3ZmMEpnSHB4YVFuZ2RDZVNTRzkydDFITzl6V1p6RVkwWHhqSXZXbHVuMUtjZTB1Y3UyZkdZUjZCZmdKMmdmYlFoYVp4QmU5cTlNdjdyY0sxMFNKd2dkUnlEVk41dWZoNUdURTN1MWcxQi1TZ0tpUzJvZHpsWV9EUFBDRmI1Yi1ROUhvN1o3dE92NFFwZU1BR3Jkcm5hQjZhQ2Y4alIwUldDNExNZ0tFeThhbEJGdw?oc=5",
-      "source": "Yahoo News Australia",
-      "publishedAt": "2026-12-02T01:11:00.000Z",
-      "latestAt": "2026-12-02T01:11:00.000Z",
-      "firstSeenAt": "2026-12-02T01:17:41.821Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo News Australia"
-      ],
-      "score": 1.4
     },
     {
       "id": "c8555c63097e",
@@ -1575,6 +1488,22 @@
       "score": 1.21
     },
     {
+      "id": "ce263c079126",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Major data breach leaks credit card info",
+      "url": "https://www.yahoo.com/news/videos/major-data-breach-leaks-credit-141300970.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-02T06:13:00.000Z",
+      "latestAt": "2026-12-02T06:13:00.000Z",
+      "firstSeenAt": "2026-12-02T14:55:15.443Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "0f13d83eb2cd",
       "cat": "internet",
       "kind": "news",
@@ -1749,6 +1678,54 @@
         "The San Francisco Standard"
       ],
       "score": 1.03
+    },
+    {
+      "id": "5c8a1db228f0",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA head faces questions over November's nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUJ1MXhQZER2SUVCN2NkTUttZWxjVUtTTXA4c1dNdEYzdkpsRmVQb1AydURaV0VoZmNHdlFHYi1FNk5URVgwUUtrNWJtclVLSUpENWVCWkVqc3BZbndGbE9Kc0FSMUE4bUtoem9vSXhGWS1aLVc0RzJzTXZkTEt3T1hRZW02bmF0cXhmblhubzY1aENTUWVkSUVDU2JrZFVJX3NJ?oc=5",
+      "source": "CBS News",
+      "publishedAt": "2026-12-01T22:33:00.000Z",
+      "latestAt": "2026-12-01T22:33:00.000Z",
+      "firstSeenAt": "2026-12-02T14:55:15.443Z",
+      "outlets": 1,
+      "outletNames": [
+        "CBS News"
+      ],
+      "score": 1.02
+    },
+    {
+      "id": "fcb01f934c7f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Cause of nationwide FAA ground stop identified, contractor says",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaXFwb3oyQk9HbFUyb2U5QzlOQzhSMHI5aTcxdVcwZk1ZZ1NfcC0za1Z5dlZjQjQ5TWxJNkFhZlRsRnJBVWJyYmJ2dnRHLW9MakdQd2hlRnNHeDQxNHBpTUNZZXZpTVRUQ3RvZFM1RHk5M3FUOEJrRnlHLVQ5X0ktcmhCRzN2RnMtZnlUNm1rRHRLQTdkVDBSdklzejFqZXFGWmpZX194TGEwLW00VEh4MmhSclNKbm5VaTBwc2tDc3JkTG5yQWc?oc=5",
+      "source": "News12 | Westchester",
+      "publishedAt": "2026-12-01T22:23:37.000Z",
+      "latestAt": "2026-12-01T22:23:37.000Z",
+      "firstSeenAt": "2026-12-02T14:55:15.443Z",
+      "outlets": 1,
+      "outletNames": [
+        "News12 | Westchester"
+      ],
+      "score": 1.01
+    },
+    {
+      "id": "cbc314dde3d5",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Critical Gemini CLI Vulnerability Lets Hackers Run Malicious Commands Without Login",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1STTEzenZEX2Q3M0p2Mkl3b0hwVm9jenlMYVNFNnRhMHVQY0VWSm9CenptakRrZFRzNFlfejNpYmFpMGRmNDRyS2QyeE1udEh6YnpMbjBQWS1LZnBtOGFPVVdQam9Ld9IBa0FVX3lxTE1xNDlfd3cwckx2QUQwcVh3Q1pnSWFxcENDYzZxRHk2UlR5LUl5UWVUM1hlNmFacl9rRkJkQlU2U2p2Z291OXdBZHZaZ1d2QkwwUFpNdExYWG5MWXVvUHM3ZzNHTmFpOGhVZGhR?oc=5",
+      "source": "CyberSecurityNews",
+      "publishedAt": "2026-12-02T14:39:02.000Z",
+      "latestAt": "2026-12-02T14:39:02.000Z",
+      "firstSeenAt": "2026-12-02T14:55:15.443Z",
+      "outlets": 1,
+      "outletNames": [
+        "CyberSecurityNews"
+      ],
+      "score": 1
     },
     {
       "id": "469802959ca3",
