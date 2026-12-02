@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-02T20:41:28.317Z",
+  "buildTime": "2026-12-02T20:56:34.063Z",
   "etDate": "2026-12-02",
-  "etStamp": "2026-12-02 15:41 ET",
+  "etStamp": "2026-12-02 15:56 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -49,13 +49,13 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1300,
-  "lastSuccessAt": "2026-12-02T20:41:28.317Z",
+  "headlinesRead": 1243,
+  "lastSuccessAt": "2026-12-02T20:56:34.063Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 8,
-    "flights": 30,
+    "internet": 7,
     "weather": 4,
+    "flights": 31,
     "hacks": 29,
     "grid": 6,
     "earth": 4,
@@ -181,80 +181,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 993,
+      "count": 936,
       "error": null,
-      "lastOkAt": "2026-12-02T20:41:28.317Z"
+      "lastOkAt": "2026-12-02T20:56:34.063Z"
     },
     "bing": {
       "ok": true,
-      "count": 272,
+      "count": 273,
       "error": null,
-      "lastOkAt": "2026-12-02T20:41:28.317Z"
+      "lastOkAt": "2026-12-02T20:56:34.063Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-02T15:55:27.322Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-02T20:41:28.317Z"
+      "lastOkAt": "2026-12-02T20:56:34.063Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T20:41:28.317Z"
+      "lastOkAt": "2026-12-02T20:56:34.063Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T20:41:28.317Z"
+      "lastOkAt": "2026-12-02T20:56:34.063Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T20:41:28.317Z"
+      "lastOkAt": "2026-12-02T20:56:34.063Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T20:41:28.317Z"
+      "lastOkAt": "2026-12-02T20:56:34.063Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T20:41:28.317Z"
+      "lastOkAt": "2026-12-02T20:56:34.063Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T20:41:28.317Z"
+      "lastOkAt": "2026-12-02T20:41:28.317Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T20:41:28.317Z"
+      "lastOkAt": "2026-12-02T20:56:34.063Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T20:41:28.317Z"
+      "lastOkAt": "2026-12-02T20:56:34.063Z"
     }
   },
   "stories": [
@@ -289,6 +290,29 @@
         "TipRanks"
       ],
       "score": 6.98
+    },
+    {
+      "id": "7b38d88940cb",
+      "cat": "weather",
+      "kind": "news",
+      "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
+      "url": "https://apnews.com/article/november-heat-climate-change-warming-el-nino-f5329672cbf8c7b881f7ec31d4137597",
+      "source": "Associated Press",
+      "publishedAt": "2026-12-02T12:04:00.000Z",
+      "latestAt": "2026-12-02T20:35:00.000Z",
+      "firstSeenAt": "2026-12-02T20:11:20.135Z",
+      "outlets": 8,
+      "outletNames": [
+        "ClickOnDetroit | WDIV Local 4",
+        "Oskaloosa Herald",
+        "Bozeman Daily Chronicle",
+        "The Spec",
+        "Associated Press",
+        "Ottumwa Courier",
+        "KCRA Channel 3",
+        "WESH"
+      ],
+      "score": 4.84
     },
     {
       "id": "sig:faa-stop:LAS:2026-12-01",
@@ -335,27 +359,6 @@
         "FOX 17 West Michigan News"
       ],
       "score": 4.37
-    },
-    {
-      "id": "7b38d88940cb",
-      "cat": "weather",
-      "kind": "news",
-      "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
-      "url": "https://apnews.com/article/november-heat-climate-change-warming-el-nino-f5329672cbf8c7b881f7ec31d4137597",
-      "source": "Associated Press",
-      "publishedAt": "2026-12-02T12:04:00.000Z",
-      "latestAt": "2026-12-02T20:05:34.000Z",
-      "firstSeenAt": "2026-12-02T20:11:20.135Z",
-      "outlets": 6,
-      "outletNames": [
-        "ClickOnDetroit | WDIV Local 4",
-        "Oskaloosa Herald",
-        "Bozeman Daily Chronicle",
-        "The Spec",
-        "Associated Press",
-        "Ottumwa Courier"
-      ],
-      "score": 4.34
     },
     {
       "id": "e2b506f3dc35",
@@ -481,7 +484,7 @@
       "url": "https://www.msn.com/en-ca/news/other/mcguinty-says-its-difficult-to-ascribe-motive-for-apparent-cyberattack/ar-AA2iIxqy",
       "source": "The Canadian Press on MSN",
       "publishedAt": "2026-12-02T01:22:00.000Z",
-      "latestAt": "2026-12-02T18:09:18.000Z",
+      "latestAt": "2026-12-02T20:22:31.000Z",
       "firstSeenAt": "2026-12-02T16:25:32.662Z",
       "outlets": 7,
       "outletNames": [
@@ -675,6 +678,25 @@
       "score": 2.55
     },
     {
+      "id": "188c804c9baf",
+      "cat": "earth",
+      "kind": "news",
+      "title": "More earthquakes hit Alaska after major quake triggered tsunami warning",
+      "url": "https://www.yahoo.com/news/weather-news/articles/more-earthquakes-hit-alaska-major-123622956.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-02T04:36:00.000Z",
+      "latestAt": "2026-12-02T12:36:00.000Z",
+      "firstSeenAt": "2026-12-02T20:56:34.063Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "Syracuse.com"
+      ],
+      "score": 2.04,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
+    },
+    {
       "id": "aab215759bea",
       "cat": "internet",
       "kind": "news",
@@ -857,22 +879,6 @@
       "score": 1.39
     },
     {
-      "id": "d93271b63d4c",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Near-record heat expected Thursday across Florida's Gulf Coast after patchy morning fog",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORmN3ZWp5c3paX3gybE9QV0pPSlFrczl6M0RkZWowMWhsdDdwT2p5dTRXSFZucmRPMGVjWlVWWjI3QnFObV9nUk5oRnNMVXo2eGhodWpVZFNmWW1ELUhQWjZmMHlWQnV2QVBZXy04Y2JQd2h0WnN5bkNDVXNSSkRLMjdLVzhqcUFMeFpHUWV3Nzd1a0h0XzJuUi1n?oc=5",
-      "source": "Gulf Coast News and Weather",
-      "publishedAt": "2026-12-02T18:06:00.000Z",
-      "latestAt": "2026-12-02T18:06:00.000Z",
-      "firstSeenAt": "2026-12-02T18:26:08.053Z",
-      "outlets": 1,
-      "outletNames": [
-        "Gulf Coast News and Weather"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "6d7f0b4c2d0c",
       "cat": "flights",
       "kind": "news",
@@ -976,7 +982,7 @@
       "url": "https://www.reuters.com/legal/government/swiss-regulator-warns-rising-cyberattack-risk-financial-sector-2026-12-02/",
       "source": "Reuters",
       "publishedAt": "2026-12-02T00:33:00.000Z",
-      "latestAt": "2026-12-02T10:35:05.000Z",
+      "latestAt": "2026-12-02T19:17:27.000Z",
       "firstSeenAt": "2026-12-02T08:49:00.820Z",
       "outlets": 3,
       "outletNames": [
@@ -1412,6 +1418,22 @@
       "score": 1.39
     },
     {
+      "id": "d93271b63d4c",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Near-record heat expected Thursday across Florida's Gulf Coast after patchy morning fog",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORmN3ZWp5c3paX3gybE9QV0pPSlFrczl6M0RkZWowMWhsdDdwT2p5dTRXSFZucmRPMGVjWlVWWjI3QnFObV9nUk5oRnNMVXo2eGhodWpVZFNmWW1ELUhQWjZmMHlWQnV2QVBZXy04Y2JQd2h0WnN5bkNDVXNSSkRLMjdLVzhqcUFMeFpHUWV3Nzd1a0h0XzJuUi1n?oc=5",
+      "source": "Gulf Coast News and Weather",
+      "publishedAt": "2026-12-02T18:06:00.000Z",
+      "latestAt": "2026-12-02T18:06:00.000Z",
+      "firstSeenAt": "2026-12-02T18:26:08.053Z",
+      "outlets": 1,
+      "outletNames": [
+        "Gulf Coast News and Weather"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "5f7d6ede28dd",
       "cat": "internet",
       "kind": "news",
@@ -1717,36 +1739,20 @@
       "score": 1.21
     },
     {
-      "id": "b3fd4d5c2a76",
-      "cat": "internet",
+      "id": "ef6b3a3ac21a",
+      "cat": "flights",
       "kind": "news",
-      "title": "Microsoft UK boss insists AI ‘played no part’ in global outage",
-      "url": "https://www.cityam.com/microsoft-uk-boss-insists-ai-played-no-part-in-global-outage/",
-      "source": "City A.M.",
-      "publishedAt": "2026-12-02T08:06:00.000Z",
-      "latestAt": "2026-12-02T16:06:58.000Z",
-      "firstSeenAt": "2026-12-02T20:26:20.980Z",
+      "title": "Nationwide Ground Stop Traced to Faulty Router in Arkansas",
+      "url": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579726/nationwide-ground-stop-traced-to-faulty-router-in-arkansas",
+      "source": "SupplyChainBrain",
+      "publishedAt": "2026-12-02T11:34:00.000Z",
+      "latestAt": "2026-12-02T11:34:00.000Z",
+      "firstSeenAt": "2026-12-02T20:56:34.063Z",
       "outlets": 1,
       "outletNames": [
-        "City A.M."
+        "SupplyChainBrain"
       ],
-      "score": 1.11
-    },
-    {
-      "id": "53a683e1c79f",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Report describes 5 human avian flu cases in Oregon, Washington",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUVZYnFtNlJfbnlRM0liaDdaLXVsVHA1MmZYa1VEaGgzdDJIS3hLUTVBS3MxeWhYZmhHTHk4ODd4Ui0yaWhHY2JMbFFIZnBablRGQjUzWERVYTlKYnhKX1pub3dLRFYyNnJsU1V3dW8tUHdCTmhDSUFsTGhYakFNYmlQeTVBS3FhSEp6MkVkUGJQX09aNXNwUS1wb3ZELURxRmR5WlFGT2U1VEF4ZWdN?oc=5",
-      "source": "CIDRAP",
-      "publishedAt": "2026-12-02T20:28:46.000Z",
-      "latestAt": "2026-12-02T20:28:46.000Z",
-      "firstSeenAt": "2026-12-02T20:41:28.317Z",
-      "outlets": 1,
-      "outletNames": [
-        "CIDRAP"
-      ],
-      "score": 1
+      "score": 1.18
     },
     {
       "id": "8f63a42d161d",
@@ -1897,22 +1903,20 @@
       "quietReason": "quake M6.5 or more"
     },
     {
-      "id": "132ea7024874",
-      "cat": "earth",
+      "id": "b6cb8e2e0994",
+      "cat": "germs",
       "kind": "news",
-      "title": "Alaska Earthquake Warning Lifted After No Tsunami Found",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQThXeWlWS1ZOOGpNeER3YXFRU1NzcUVaQ1h2bURRQVJWcll1cW0zOHpTeHBqbFRoZDY2LWdOTlhVdFRPNUNyd3k0Ql9DOHJpZjFKOHYwUHJSX1liSFhmZWNaUXNPUXYzTTBXSHJNMDJfb3ppanZENnlfN3Y1LS1KRW5mQnFiQQ?oc=5",
-      "source": "JournalArta",
-      "publishedAt": "2026-12-02T03:42:00.000Z",
-      "latestAt": "2026-12-02T03:51:38.000Z",
-      "firstSeenAt": "2026-12-02T04:33:18.963Z",
+      "title": "Two veterinary officials face action over sale of 10,000 chickens from avian flu-hit farm near Cuddalore",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNWdUOTRSVTl2U2hxbk1jaExFZHpXNXJxYnVld3ZyVWNvdE5fZ0F6V0x5cmhSTzVwaFRfaS1kLWRoVms3TDBSaHdNeGZHOERqNF9OWjZhZURncjlZYVc1SERXR0tfcTVJdWU3dG9zcFNqZFd4VmNrMWdmd0FHd3l1cl9CSVEyYkxqaEtqRlYzQm5lWm9EaTlFaWFqSVZvV2hjTGlZVVRXQTdUeExRNWJOa1ZDRWlNQ0lKMWVpZ2dkazZzVzFOMVVhOHhIV2ZScl9vMnAtWlRXMF9kakY5d2Q2YXJzWHVSZXZ5aVBQMEREeU5ISUxkcEZDWjN30gGHAkFVX3lxTE1ESjJXeUVmRWlFX0NLcnFqWFdYNzlwNmhoYzNZVmJGZUxkdUljY0VHbjg0TWlWTUdudEtmeWUzdFdhbm9vV1E2YUViRmwwNFFEaWVhdnczUFZPU3JWUjQyQm9ncC1samMxdWgzUmVNQnlTc21jZFV3NWNpVmt6REVueVo1eTN4UUgxLU5LTWVIeHJMcFdyaVBGVVlsSlJmQWlUalN4R0VIOEFlUUo4WFRxVGowWmsyWkZfMVlrRTd5NVpZSjR1dWg2SGpVenY1NWJtYzhYbzNoODZhcExvZVE2dkZDSWFFMl81NnQ4bm1PbzhtNi1UR3VvQWk0WVYtOHJPUVVjTWZF?oc=5",
+      "source": "The New Indian Express",
+      "publishedAt": "2026-12-02T03:00:12.000Z",
+      "latestAt": "2026-12-02T03:00:12.000Z",
+      "firstSeenAt": "2026-12-02T03:33:04.091Z",
       "outlets": 1,
       "outletNames": [
-        "JournalArta"
+        "The New Indian Express"
       ],
-      "score": 0.99,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
+      "score": 0.99
     },
     {
       "id": "aba4a28b3c38",
