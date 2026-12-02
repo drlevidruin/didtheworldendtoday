@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-02T12:34:42.603Z",
+  "buildTime": "2026-12-02T12:49:52.766Z",
   "etDate": "2026-12-02",
-  "etStamp": "2026-12-02 07:34 ET",
+  "etStamp": "2026-12-02 07:49 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -43,19 +43,19 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1240,
-  "lastSuccessAt": "2026-12-02T12:34:42.603Z",
+  "headlinesRead": 1212,
+  "lastSuccessAt": "2026-12-02T12:49:52.766Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 6,
-    "flights": 40,
+    "internet": 8,
+    "flights": 38,
     "hacks": 20,
-    "grid": 8,
-    "weather": 4,
-    "germs": 5,
     "earth": 4,
-    "markets": 4,
+    "weather": 4,
+    "grid": 9,
+    "germs": 4,
     "ai": 4,
+    "markets": 4,
     "space": 3,
     "animals": 1,
     "sun": 1
@@ -96,8 +96,8 @@
         {
           "id": "github",
           "name": "GitHub",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "minor",
+          "description": "Partially Degraded Service"
         },
         {
           "id": "cloudflare",
@@ -175,80 +175,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 970,
+      "count": 987,
       "error": null,
-      "lastOkAt": "2026-12-02T12:34:42.603Z"
+      "lastOkAt": "2026-12-02T12:49:52.766Z"
     },
     "bing": {
       "ok": true,
-      "count": 237,
-      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-02T12:34:42.603Z"
+      "count": 192,
+      "error": "8 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-02T12:49:52.766Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-02T10:34:21.975Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-02T12:34:42.603Z"
+      "lastOkAt": "2026-12-02T12:49:52.766Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T12:34:42.603Z"
+      "lastOkAt": "2026-12-02T12:49:52.766Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T12:34:42.603Z"
+      "lastOkAt": "2026-12-02T12:49:52.766Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T12:34:42.603Z"
+      "lastOkAt": "2026-12-02T12:49:52.766Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T12:34:42.603Z"
+      "lastOkAt": "2026-12-02T12:49:52.766Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T12:34:42.603Z"
+      "lastOkAt": "2026-12-02T12:49:52.766Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-02T12:34:42.603Z"
+      "lastOkAt": "2026-12-02T12:34:42.603Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T12:34:42.603Z"
+      "lastOkAt": "2026-12-02T12:49:52.766Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-02T12:34:42.603Z"
+      "lastOkAt": "2026-12-02T12:49:52.766Z"
     }
   },
   "stories": [
@@ -260,7 +261,7 @@
       "url": "https://lapaasvoice.com/microsoft-faces-nearly-500-million-revenue-hit-from-outlook-outage-that-disrupted-global-businesses/",
       "source": "lapaasvoice.com",
       "publishedAt": "2026-12-01T22:37:56.000Z",
-      "latestAt": "2026-12-02T12:27:49.000Z",
+      "latestAt": "2026-12-02T12:28:36.000Z",
       "firstSeenAt": "2026-12-01T23:47:26.760Z",
       "outlets": 14,
       "outletNames": [
@@ -391,26 +392,25 @@
       }
     },
     {
-      "id": "926923c6bf76",
-      "cat": "grid",
+      "id": "188c804c9baf",
+      "cat": "earth",
       "kind": "news",
-      "title": "Power outage at the Portland Jetport causing flight delays",
-      "url": "https://www.msn.com/en-us/news/other/power-outage-at-the-portland-jetport-causing-flight-delays/ar-AA2iGNpb",
-      "source": "WMTW on MSN",
-      "publishedAt": "2026-12-02T02:27:00.000Z",
-      "latestAt": "2026-12-02T12:04:50.000Z",
-      "firstSeenAt": "2026-12-02T10:34:21.975Z",
-      "outlets": 7,
+      "title": "More earthquakes hit Alaska after major quake triggered tsunami warning",
+      "url": "https://www.oregonlive.com/nation/2026/12/more-earthquakes-hit-alaska-after-major-quake-triggered-tsunami-warning.html",
+      "source": "OregonLive.com",
+      "publishedAt": "2026-12-01T20:30:00.000Z",
+      "latestAt": "2026-12-02T12:30:00.000Z",
+      "firstSeenAt": "2026-12-02T12:34:42.603Z",
+      "outlets": 4,
       "outletNames": [
-        "WMTW",
-        "cedarnews.net",
-        "WCVB Channel 5 on MSN",
-        "Yahoo",
-        "newscentermaine.com",
-        "WGME",
-        "fox23maine.com"
+        "OregonLive.com",
+        "AL.com",
+        "NJ.com",
+        "LehighValleyLive.com"
       ],
-      "score": 3.29
+      "score": 3.07,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "40ca29edfe17",
@@ -429,6 +429,28 @@
         "KameraOne on MSN"
       ],
       "score": 2.67
+    },
+    {
+      "id": "926923c6bf76",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage at the Portland Jetport causing flight delays",
+      "url": "https://www.msn.com/en-us/news/other/power-outage-at-the-portland-jetport-causing-flight-delays/ar-AA2iGNpb",
+      "source": "WMTW on MSN",
+      "publishedAt": "2026-12-01T16:31:00.000Z",
+      "latestAt": "2026-12-02T12:04:50.000Z",
+      "firstSeenAt": "2026-12-02T10:34:21.975Z",
+      "outlets": 7,
+      "outletNames": [
+        "WMTW",
+        "cedarnews.net",
+        "WCVB Channel 5 on MSN",
+        "Yahoo",
+        "newscentermaine.com",
+        "WGME",
+        "fox23maine.com"
+      ],
+      "score": 2.66
     },
     {
       "id": "3d79f3901ef5",
@@ -503,25 +525,6 @@
         "News Talk KIT"
       ],
       "score": 2.19
-    },
-    {
-      "id": "188c804c9baf",
-      "cat": "earth",
-      "kind": "news",
-      "title": "More earthquakes hit Alaska after major quake triggered tsunami warning",
-      "url": "https://www.oregonlive.com/nation/2026/12/more-earthquakes-hit-alaska-after-major-quake-triggered-tsunami-warning.html",
-      "source": "OregonLive.com",
-      "publishedAt": "2026-12-01T20:30:00.000Z",
-      "latestAt": "2026-12-02T12:30:00.000Z",
-      "firstSeenAt": "2026-12-02T12:34:42.603Z",
-      "outlets": 2,
-      "outletNames": [
-        "OregonLive.com",
-        "AL.com"
-      ],
-      "score": 2.05,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "0a228811d281",
@@ -635,6 +638,24 @@
       "score": 2.23
     },
     {
+      "id": "775d3c64423b",
+      "cat": "ai",
+      "kind": "news",
+      "title": "Woman behind ‘AI Emma’ speaks after viral chatbot glitch",
+      "url": "https://www.newsnationnow.com/business/tech/ai/ai-emma-nuance-labs-slopaganda/",
+      "source": "NewsNation",
+      "publishedAt": "2026-12-02T02:43:00.000Z",
+      "latestAt": "2026-12-02T10:43:17.000Z",
+      "firstSeenAt": "2026-12-02T12:19:43.828Z",
+      "outlets": 3,
+      "outletNames": [
+        "NewsNation",
+        "AOL.co.uk",
+        "YAHOO!"
+      ],
+      "score": 2.17
+    },
+    {
       "id": "aab215759bea",
       "cat": "internet",
       "kind": "news",
@@ -667,40 +688,6 @@
         "Seeking Alpha on MSN"
       ],
       "score": 1.72
-    },
-    {
-      "id": "dae87cde081a",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Wildlife officials suspect bird flu in Grand Lake sightings",
-      "url": "https://www.yahoo.com/news/science/articles/wildlife-officials-suspect-bird-flu-203846430.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-01T12:37:00.000Z",
-      "latestAt": "2026-12-01T20:38:46.000Z",
-      "firstSeenAt": "2026-12-01T21:32:09.164Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "FourStatesHomepage.com"
-      ],
-      "score": 1.7
-    },
-    {
-      "id": "775d3c64423b",
-      "cat": "ai",
-      "kind": "news",
-      "title": "Woman behind ‘AI Emma’ speaks after viral chatbot glitch",
-      "url": "https://www.newsnationnow.com/business/tech/ai/ai-emma-nuance-labs-slopaganda/",
-      "source": "NewsNation",
-      "publishedAt": "2026-12-02T02:43:00.000Z",
-      "latestAt": "2026-12-02T10:43:17.000Z",
-      "firstSeenAt": "2026-12-02T12:19:43.828Z",
-      "outlets": 2,
-      "outletNames": [
-        "NewsNation",
-        "AOL.co.uk"
-      ],
-      "score": 1.68
     },
     {
       "id": "c22e12a2dcc3",
@@ -835,21 +822,20 @@
       "score": 1.4
     },
     {
-      "id": "704758bada21",
-      "cat": "flights",
+      "id": "55d02f30d6f0",
+      "cat": "internet",
       "kind": "news",
-      "title": "FAA Contractor Pinpoints Culprit Behind Nationwide Ground Stop",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFRLTjlGNU9lMG03VzNCTVNBVHRnMUM3U0lUU2RtNFd0OC1Memt4bG1HZDBXb0preUhiaEFVajhjcnFFYVFVb2txazFvQmZKZDdxTW5OdXdxY2ptV3A3Sk1reTVZSm0xYzBhNUhzWnNxZ1dpbWNuTm9CTHZQaTBwMm9PYlZsb0VLbE1EMDBkNFU1YkE0QklpWVh5V3BidURjVzZnOUhSV1lpNERXdmNXUlpDMA?oc=5",
-      "source": "Travel Pulse",
-      "publishedAt": "2026-12-01T12:48:00.000Z",
-      "latestAt": "2026-12-01T12:48:00.000Z",
-      "firstSeenAt": "2026-12-01T14:00:41.220Z",
-      "outlets": 2,
+      "title": "Year Ender 2026: Major Tech Outages That Disrupted The Digital World",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0lraFROMUlDcHJiN1VtMlFkUkhhSlU0NlZFZkgtcklBOFBNc3dqQ2xiOTk2cUZncktiMXNrZjV1NXBiVjVBdklNS0FrTlNWWS1YS1pQMmszSTl5aFhtNDY4X3VTMTUwOUZFeWx0aHAyY2dHb2RCeVNVVTJDN0doZS1uYXpKOG9sUzFZR2JkcTNJODd2REdjdnpJNmJLcFN2X0hwQ2c2N3otcTIzbFFad3dZLXNNRlA5ZmZ1bWNZTS1CRUItZUNwTFhYaEI2Z9IB0wFBVV95cUxObFpVdkJ2M3huNDJqWS1GaXNKck16aG1KQkl0ek5Ec3d4cl9FQm41aWx2Z21HNWpOYjFoNVEtdGFSWTNwNWxlMmdFa2xfenNpVktIMW5iQUhMUEhuVXJSeXpLRkpoekl3R2JnSjZoRmRmb2NPTjllUEY0RG9KOE5lbjhQVXNDOGtnNjZaQmtkZG5wdjlINlVCaGZQWHN6cjJ4ZEhYSEtZdjgtUFNZci1fMElRYUpKVzZLaFJxUXlFbGhGbWRuc3JnU0NOem9WNlJVOVM4?oc=5",
+      "source": "Times Now",
+      "publishedAt": "2026-12-02T12:30:00.000Z",
+      "latestAt": "2026-12-02T12:30:00.000Z",
+      "firstSeenAt": "2026-12-02T12:49:52.766Z",
+      "outlets": 1,
       "outletNames": [
-        "Travel Pulse",
-        "TravelPulse Canada"
+        "Times Now"
       ],
-      "score": 2.74
+      "score": 1.39
     },
     {
       "id": "a7a304d38698",
@@ -979,6 +965,24 @@
       "score": 1.97
     },
     {
+      "id": "01402ffea1f5",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "UK pensions department says online platform for key benefit service back online after cyberattack",
+      "url": "https://www.reuters.com/business/media-telecom/uk-pensions-department-says-online-platform-key-benefit-service-back-online-2026-12-02/",
+      "source": "Reuters",
+      "publishedAt": "2026-12-01T21:39:00.000Z",
+      "latestAt": "2026-12-02T11:55:53.000Z",
+      "firstSeenAt": "2026-12-02T12:04:34.176Z",
+      "outlets": 3,
+      "outletNames": [
+        "Reuters",
+        "The Mighty 790 KFGO",
+        "KELO-AM"
+      ],
+      "score": 1.96
+    },
+    {
       "id": "9791c01c4a1a",
       "cat": "hacks",
       "kind": "news",
@@ -1047,25 +1051,6 @@
       "score": 1.92
     },
     {
-      "id": "4635314791df",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZWVhTDZkblNVUXlEUHVIZGM4dVFlTTM4VUwtLXM5YzBUV0lBeThUUVpGYWVpSjIxVU5xZVVPWDFMcEx2M25jeXRMMFBWdjBraVFraHRTUWRhczZxNWJ6NnRMeGxlY3J1alM2eHg1Y2J0ZEhENzFvMXFsZFQtRmIwTUZ3?oc=5",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-01T12:36:00.000Z",
-      "latestAt": "2026-12-01T14:49:18.000Z",
-      "firstSeenAt": "2026-12-01T15:00:56.728Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Hacker News",
-        "news.lavx.hu"
-      ],
-      "score": 1.92,
-      "quiet": true,
-      "quietReason": "headline mentions flood"
-    },
-    {
       "id": "89964c7e4508",
       "cat": "flights",
       "kind": "news",
@@ -1081,23 +1066,6 @@
         "Eurasia Review"
       ],
       "score": 1.73
-    },
-    {
-      "id": "01402ffea1f5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "UK pensions department says online platform for key benefit service back online after cyberattack",
-      "url": "https://www.reuters.com/business/media-telecom/uk-pensions-department-says-online-platform-key-benefit-service-back-online-2026-12-02/",
-      "source": "Reuters",
-      "publishedAt": "2026-12-02T03:40:00.000Z",
-      "latestAt": "2026-12-02T11:55:53.000Z",
-      "firstSeenAt": "2026-12-02T12:04:34.176Z",
-      "outlets": 2,
-      "outletNames": [
-        "Reuters",
-        "The Mighty 790 KFGO"
-      ],
-      "score": 1.72
     },
     {
       "id": "216dc10cf93c",
@@ -1426,22 +1394,6 @@
       "score": 1.27
     },
     {
-      "id": "b7d3147f1b8b",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA’s root cause analysis of nationwide ground stop may neglect bigger problem",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXRNUEJvM3gxMTh0c0pteUJ5NmFid3pfVUZZaTl6YnhlZHBYLTNlRDRzdzF0bF9TWU9LOF9ld0sxWFJyQmNBX0p2VERtTHZvdTU2aHFsNnFoTjUyVEZzX3FVX3FqdXRLZE9jQ0ZnTUlwbEU3RFZ5SWY3dHRkdVJKLWlnMW9nM3ZoZllROEtzbUxiTUw2bG5ldUxvaExaTGdCSGEySHQ5WTJrTHpFUFBaZ3FXWmpQUEtQMTJ3?oc=5",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-01T22:51:08.000Z",
-      "latestAt": "2026-12-01T22:51:08.000Z",
-      "firstSeenAt": "2026-12-02T04:33:18.963Z",
-      "outlets": 1,
-      "outletNames": [
-        "Ars Technica"
-      ],
-      "score": 1.27
-    },
-    {
       "id": "d127ff4e5b25",
       "cat": "flights",
       "kind": "news",
@@ -1764,6 +1716,54 @@
         "RochesterFirst"
       ],
       "score": 1.03
+    },
+    {
+      "id": "f4e44728006b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Rival hackers breach BreachForums and leak user data",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMlc3Q19saDIzVnBhNV9OeVFmWHJfS0wzLTdOa05tSmYtZGtQVU1PaGJrU2hjZ0hlNDQ2VUpjVDd0ZEs3VWRsRkxNLVFGNnBuSVdPdFIwR20xMzVUdDB2d1pXY3hyV1VyX0ZlOWlSZ1NOcFMyMm5sODh6ZnN0V1BoaUNmVVd1dw?oc=5",
+      "source": "Mezha.net",
+      "publishedAt": "2026-12-02T12:48:20.000Z",
+      "latestAt": "2026-12-02T12:48:20.000Z",
+      "firstSeenAt": "2026-12-02T12:49:52.766Z",
+      "outlets": 1,
+      "outletNames": [
+        "Mezha.net"
+      ],
+      "score": 1
+    },
+    {
+      "id": "50ecbef69f46",
+      "cat": "grid",
+      "kind": "news",
+      "title": "ECG Resolves Prolong Power Outage In Tarkwa",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JdFNwWHdvQzcxc2IxaUtCTm9jUUk1SFNrc2ljNG5ZYlZadVRPRlBCMEg0NkpodHhaazB6TlVoTUZYOEU4M3JHMmZCekh2Z3VIQWd5STl0ZmthMWNaQ2t0bmtneUt6cmFCc1pyOHI2bnlsY2tXRVBXckFKbGhoODg?oc=5",
+      "source": "DailyGuide Network",
+      "publishedAt": "2026-12-02T12:43:27.000Z",
+      "latestAt": "2026-12-02T12:43:27.000Z",
+      "firstSeenAt": "2026-12-02T12:49:52.766Z",
+      "outlets": 1,
+      "outletNames": [
+        "DailyGuide Network"
+      ],
+      "score": 1
+    },
+    {
+      "id": "e155e8d0be23",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Vietnam Licenses MViSTA Undersea Cable: 576 Tbps Design Capacity Up 44%, $70 Million Bank MoU",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa0NqY2M2TkpUOV95aHdkalBNdkl3cGEzc0hVaVlMUks4Qmg2YzJ1ckdtQTFlODZWc2J4ZkFKaDZVT2RZT1NUeVFtRnp0UUVGQ1huS1lPUE56UFlCUzRGcVZDelNwTXc1dFlWQ0dMQUVTRFk1aGd3aWNFbHpnbC1BSTBqN2ZXeV85eEF0Q2FuU2swOXhRaW9BTDE4UG9EZTJZa3dWbVFpMTB4TXdCazUxUElJNzl6RVRSOVdVSV9WSGU4V1hEcFlWT09HQU1KMU1uM2RidlBNazM?oc=5",
+      "source": "Tech Times",
+      "publishedAt": "2026-12-02T12:40:30.000Z",
+      "latestAt": "2026-12-02T12:40:30.000Z",
+      "firstSeenAt": "2026-12-02T12:49:52.766Z",
+      "outlets": 1,
+      "outletNames": [
+        "Tech Times"
+      ],
+      "score": 1
     },
     {
       "id": "663f3d3e6e89",
