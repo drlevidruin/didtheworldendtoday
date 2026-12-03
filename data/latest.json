@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-03T00:57:14.525Z",
+  "buildTime": "2026-12-03T01:12:19.917Z",
   "etDate": "2026-12-02",
-  "etStamp": "2026-12-02 19:57 ET",
+  "etStamp": "2026-12-02 20:12 ET",
   "score": 82,
   "fired": [
     "flights",
@@ -49,13 +49,13 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1355,
-  "lastSuccessAt": "2026-12-03T00:57:14.525Z",
+  "headlinesRead": 1006,
+  "lastSuccessAt": "2026-12-03T01:12:19.917Z",
   "rollingFallback": false,
   "cats": {
-    "weather": 7,
+    "weather": 8,
     "flights": 28,
-    "hacks": 27,
+    "hacks": 26,
     "space": 4,
     "internet": 7,
     "grid": 10,
@@ -187,57 +187,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1000,
+      "count": 932,
       "error": null,
-      "lastOkAt": "2026-12-03T00:57:14.525Z"
+      "lastOkAt": "2026-12-03T01:12:19.917Z"
     },
     "bing": {
       "ok": true,
-      "count": 269,
-      "error": null,
-      "lastOkAt": "2026-12-03T00:57:14.525Z"
+      "count": 38,
+      "error": "7 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
+      "lastOkAt": "2026-12-03T01:12:19.917Z"
     },
     "gdelt": {
-      "ok": true,
-      "count": 50,
-      "error": "rate limited (HTTP 429)",
+      "ok": false,
+      "count": 0,
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-03T00:57:14.525Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-03T00:57:14.525Z"
+      "lastOkAt": "2026-12-03T01:12:19.917Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T00:57:14.525Z"
+      "lastOkAt": "2026-12-03T01:12:19.917Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T00:57:14.525Z"
+      "lastOkAt": "2026-12-03T01:12:19.917Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-03T00:57:14.525Z"
+      "lastOkAt": "2026-12-03T01:12:19.917Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T00:57:14.525Z"
+      "lastOkAt": "2026-12-03T01:12:19.917Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T00:57:14.525Z"
+      "lastOkAt": "2026-12-03T01:12:19.917Z"
     },
     "x": {
       "ok": true,
@@ -250,13 +250,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T00:57:14.525Z"
+      "lastOkAt": "2026-12-03T01:12:19.917Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T00:57:14.525Z"
+      "lastOkAt": "2026-12-03T01:12:19.917Z"
     }
   },
   "stories": [
@@ -853,6 +853,40 @@
       "score": 1.67
     },
     {
+      "id": "3e299b4d46b0",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Second bird flu case reported in Oregon",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rS25sNFNGeUNvMVNiSGRTREJ5cmg5WFBWUktaQm42OS1jTVdyNGNyR1N2bXlxTThUMGpSV2pCYldPcHRBZkNFM2hYMHlNamZzNjk2X3laV0JiczItYnM2LU9CNnZkOVE3R0RmeHJWVmx3dEVZdjRfWtIBeEFVX3lxTE5rS25sNFNGeUNvMVNiSGRTREJ5cmg5WFBWUktaQm42OS1jTVdyNGNyR1N2bXlxTThUMGpSV2pCYldPcHRBZkNFM2hYMHlNamZzNjk2X3laV0JiczItYnM2LU9CNnZkOVE3R0RmeHJWVmx3dEVZdjRfWg?oc=5",
+      "source": "NewsNation",
+      "publishedAt": "2026-12-02T14:54:20.000Z",
+      "latestAt": "2026-12-02T20:54:20.000Z",
+      "firstSeenAt": "2026-12-03T01:12:19.917Z",
+      "outlets": 2,
+      "outletNames": [
+        "NewsNation",
+        "Yahoo"
+      ],
+      "score": 1.66
+    },
+    {
+      "id": "71bbac189000",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Author releases thriller inspired by ice storm",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnZNMUtlQzdzaWdjNzVSZzZXX2UwbC1wNzdtcklfaE94S3RZTkwtRVZINVQya3AxYzhOYVlIN0h0OHdub2s5Y2YwcEZnM3pDV2N6NmxJeURkOWtsekpzZnF2QVBHaWNZOFdKMjBDcjlLTE5Sak8wYUluZ1dVcmdqMFhTWWpkM3NqUUE?oc=5",
+      "source": "The Oxford Eagle",
+      "publishedAt": "2026-12-02T14:03:58.000Z",
+      "latestAt": "2026-12-02T14:23:41.000Z",
+      "firstSeenAt": "2026-12-03T01:12:19.917Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Oxford Eagle",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 1.63
+    },
+    {
       "id": "a16423070980",
       "cat": "weather",
       "kind": "news",
@@ -865,38 +899,6 @@
       "outlets": 1,
       "outletNames": [
         "CBS News"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "a449e1fbe1dd",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft recoups costs of major 365 outage in 13 hours",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEVJVHh2dUhHcVlSb0xMSGI1OGZZbDVuRmhoX1JfX29xUlNELTVhVW04a0JVazBSY2c2UlJIWW9LUmVwb3RhRlZlS2hBWDVJS1pjOUhELVQ2ZU9ZU20wZ0xSbXJ5cmNTb0JiZ0NRLTZWcmZkbnFJdU81SXp2V1BNYXFJTUpuY1pVVFVMRXhTS21DZUdZM0pvVVJNVnRVa1hSSjBZ?oc=5",
-      "source": "Techzine Global",
-      "publishedAt": "2026-12-02T08:26:31.000Z",
-      "latestAt": "2026-12-02T08:26:31.000Z",
-      "firstSeenAt": "2026-12-02T08:34:01.802Z",
-      "outlets": 1,
-      "outletNames": [
-        "Techzine Global"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "739ebdeaefb8",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Sensex tumbles 900 pts, Nifty slips below 25,700 amid major market selloff",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV0IxQ3l5VDZZNjZ6UkN0alV3VV9LbFcxa1dOWVZyMUYySXAwMm5LLVVHZF92WEhGYURfVGxmSk1vTjl4bl9XZzNMdFA5VjEyVDd3MVZXUFJmZGxEak1RN3JtWEV0UlpCOGo4TVREcXNYaU1KWjhKSFFuTGdBRHJaM0ROVDVKSDFYRG9ZS1dGU1M5aUVEMUdDdWV6OVBTQWJk?oc=5",
-      "source": "FlipItMoney",
-      "publishedAt": "2026-12-02T06:16:27.000Z",
-      "latestAt": "2026-12-02T06:16:27.000Z",
-      "firstSeenAt": "2026-12-02T06:18:36.318Z",
-      "outlets": 1,
-      "outletNames": [
-        "FlipItMoney"
       ],
       "score": 1.4
     },
@@ -1126,24 +1128,6 @@
       "score": 1.66
     },
     {
-      "id": "644e8f6034e9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada warns some websites could go dark after suspected AI cyberattack",
-      "url": "https://www.mlive.com/news/2026/12/canada-warns-some-websites-could-go-dark-after-suspected-ai-cyberattack.html",
-      "source": "mlive",
-      "publishedAt": "2026-12-02T01:00:00.000Z",
-      "latestAt": "2026-12-02T14:00:00.000Z",
-      "firstSeenAt": "2026-12-02T22:27:00.926Z",
-      "outlets": 3,
-      "outletNames": [
-        "mlive",
-        "Cleveland.com",
-        "NJ.com"
-      ],
-      "score": 1.66
-    },
-    {
       "id": "f9c676005e17",
       "cat": "hacks",
       "kind": "news",
@@ -1291,18 +1275,34 @@
       "score": 1.4
     },
     {
-      "id": "f157fccb5d3f",
-      "cat": "weather",
+      "id": "a449e1fbe1dd",
+      "cat": "internet",
       "kind": "news",
-      "title": "Millions urged to prepare as ‘heat dome’ sits over Australia",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjVPMFV4MUs1WkctY3ZmMEpnSHB4YVFuZ2RDZVNTRzkydDFITzl6V1p6RVkwWHhqSXZXbHVuMUtjZTB1Y3UyZkdZUjZCZmdKMmdmYlFoYVp4QmU5cTlNdjdyY0sxMFNKd2dkUnlEVk41dWZoNUdURTN1MWcxQi1TZ0tpUzJvZHpsWV9EUFBDRmI1Yi1ROUhvN1o3dE92NFFwZU1BR3Jkcm5hQjZhQ2Y4alIwUldDNExNZ0tFeThhbEJGdw?oc=5",
-      "source": "Yahoo News Australia",
-      "publishedAt": "2026-12-02T01:11:00.000Z",
-      "latestAt": "2026-12-02T01:11:00.000Z",
-      "firstSeenAt": "2026-12-02T01:17:41.821Z",
+      "title": "Microsoft recoups costs of major 365 outage in 13 hours",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEVJVHh2dUhHcVlSb0xMSGI1OGZZbDVuRmhoX1JfX29xUlNELTVhVW04a0JVazBSY2c2UlJIWW9LUmVwb3RhRlZlS2hBWDVJS1pjOUhELVQ2ZU9ZU20wZ0xSbXJ5cmNTb0JiZ0NRLTZWcmZkbnFJdU81SXp2V1BNYXFJTUpuY1pVVFVMRXhTS21DZUdZM0pvVVJNVnRVa1hSSjBZ?oc=5",
+      "source": "Techzine Global",
+      "publishedAt": "2026-12-02T08:26:31.000Z",
+      "latestAt": "2026-12-02T08:26:31.000Z",
+      "firstSeenAt": "2026-12-02T08:34:01.802Z",
       "outlets": 1,
       "outletNames": [
-        "Yahoo News Australia"
+        "Techzine Global"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "739ebdeaefb8",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Sensex tumbles 900 pts, Nifty slips below 25,700 amid major market selloff",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV0IxQ3l5VDZZNjZ6UkN0alV3VV9LbFcxa1dOWVZyMUYySXAwMm5LLVVHZF92WEhGYURfVGxmSk1vTjl4bl9XZzNMdFA5VjEyVDd3MVZXUFJmZGxEak1RN3JtWEV0UlpCOGo4TVREcXNYaU1KWjhKSFFuTGdBRHJaM0ROVDVKSDFYRG9ZS1dGU1M5aUVEMUdDdWV6OVBTQWJk?oc=5",
+      "source": "FlipItMoney",
+      "publishedAt": "2026-12-02T06:16:27.000Z",
+      "latestAt": "2026-12-02T06:16:27.000Z",
+      "firstSeenAt": "2026-12-02T06:18:36.318Z",
+      "outlets": 1,
+      "outletNames": [
+        "FlipItMoney"
       ],
       "score": 1.4
     },
@@ -1675,6 +1675,23 @@
       "score": 1.2
     },
     {
+      "id": "c0c4ea117870",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Sudden blinding dust storm triggers 10-vehicle pileup, forcing highway closure in Arizona",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamlYV3d4TUpCWkVkZjkyQTFzRUFhRmJtY0UwWFpaeTg5ZDhpbDdRTDVfTWphTVpydXN3OXB6THNvT28xVEZ0eXhGMlBmMVg2dXVXY3htMzN3RGhtYjJWU2l1bzdNLXpxUTZNeTIwWGZ3eWh5TjlrNzllNTZ4eFg4NHdCWU5HRmJ3a3FmTDV0R2UzOVM1T1piZDJtc3lQQUhJ?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-02T01:13:00.000Z",
+      "latestAt": "2026-12-02T08:23:13.000Z",
+      "firstSeenAt": "2026-12-03T01:12:19.917Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "Yahoo News UK"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "eb38506669e1",
       "cat": "grid",
       "kind": "news",
@@ -1785,6 +1802,22 @@
         "International Business Times AU"
       ],
       "score": 1.02
+    },
+    {
+      "id": "62b6e342df7d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Foxconn Discloses Cyberattack; Hackers Claim 55 GB of Data",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQekl0VkNQcW14TlQ1NXZzdzVSZnRfLWU1NldNOC1QYzJYQlVQOW1fMk5BQU13dFp2U0NLMXJ4akJaZkJZeXdGbTNNNVh4OUZTYUpOaloyTkFqcWhmd0xXM3pXeElvUkNuM1BfQ1BCS0Vsdmpqa3drUUkyTEZGOTMtUG93OXZFeWVUcVdLUW5B?oc=5",
+      "source": "FourWeekMBA",
+      "publishedAt": "2026-12-03T01:01:21.000Z",
+      "latestAt": "2026-12-03T01:01:21.000Z",
+      "firstSeenAt": "2026-12-03T01:12:19.917Z",
+      "outlets": 1,
+      "outletNames": [
+        "FourWeekMBA"
+      ],
+      "score": 1
     },
     {
       "id": "abe4b6fa091d",
@@ -1901,54 +1934,22 @@
       "score": 1
     },
     {
-      "id": "5eb69a5da2db",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Wells Fargo online banking outage reports surge as customers face login issues",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLUpTVGxBd1BFMHpDTC03MWx2cU9WUjlnTkFKQW9YN1NZS05mM3hFcG5SYkpCSkthVkd5VEw3TzZNa01UcjkycVpwNVBJWklPSUdHa3ljZ2lWWnFxUVp3SkUxaGw2a3hER3dRVU9fNlFEcFdfZ0RJQUhvZTR1U2RUY0wycDBKM1NsdC1NQQ?oc=5",
-      "source": "Beinsure",
-      "publishedAt": "2026-12-03T00:22:37.000Z",
-      "latestAt": "2026-12-03T00:22:37.000Z",
-      "firstSeenAt": "2026-12-03T00:57:14.525Z",
-      "outlets": 1,
-      "outletNames": [
-        "Beinsure"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "a7c5f443c6fa",
+      "id": "e1f7cce67789",
       "cat": "earth",
       "kind": "news",
-      "title": "Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUUpsWm1pcjYxaHdjMmVrQjUwNUNYTmNRb2FHU0ZrT1ltWFBrZUh1RmcycUN5aUtyYVpjdld1d1lNcVdxWHhMUFVjVldxbnY3TEVBNjBNVl9JNUkzUzNVWUFPWWNPUEx2MC05NlQ3RVVBS0hHN3dFU0dDVGRSdnVJbmhEM0RqYm8?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-02T09:41:08.000Z",
-      "latestAt": "2026-12-02T21:56:16.000Z",
-      "firstSeenAt": "2026-12-02T10:34:21.975Z",
+      "title": "Crust structure may be linked to magnitude 7.4 quake in western Aleutians",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZDNfbWowZWJYTW9hR3hoNVRFOHVSclVKQXNvRkhfOFVNem0ybGs1Qi0xWTRzTzhUUUdZSWlfVDRtYWpSOXFpNl83NlFOMlc1ajAxQUpPTGlHanpCMUVyMzh2MkZNRnBSOU96Z3kySnBDS0xlLUUyS0pqRkpXR2lNQnRuRW5ZNWVuaGtEUGhkczlHWjMwU2ZQQUZKWm1pdTRWNFR2RHdHNVdZdGpnV0hUZnk5UGN3UTl2VWRIeFdZTFhMYVZUb2UxNlUyN1NUNDFxNVpDN0JfdXNGaVFLTnIwcEp5aFBLV2JnWGluYUxaVWltcFpiNEsteV9R?oc=5",
+      "source": "Fairbanks Daily News-Miner",
+      "publishedAt": "2026-12-03T00:54:00.000Z",
+      "latestAt": "2026-12-03T00:54:00.000Z",
+      "firstSeenAt": "2026-12-03T01:12:19.917Z",
       "outlets": 1,
       "outletNames": [
-        "The New York Times"
+        "Fairbanks Daily News-Miner"
       ],
       "score": 0.99,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
-    },
-    {
-      "id": "b6cb8e2e0994",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Two veterinary officials face action over sale of 10,000 chickens from avian flu-hit farm near Cuddalore",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNWdUOTRSVTl2U2hxbk1jaExFZHpXNXJxYnVld3ZyVWNvdE5fZ0F6V0x5cmhSTzVwaFRfaS1kLWRoVms3TDBSaHdNeGZHOERqNF9OWjZhZURncjlZYVc1SERXR0tfcTVJdWU3dG9zcFNqZFd4VmNrMWdmd0FHd3l1cl9CSVEyYkxqaEtqRlYzQm5lWm9EaTlFaWFqSVZvV2hjTGlZVVRXQTdUeExRNWJOa1ZDRWlNQ0lKMWVpZ2dkazZzVzFOMVVhOHhIV2ZScl9vMnAtWlRXMF9kakY5d2Q2YXJzWHVSZXZ5aVBQMEREeU5ISUxkcEZDWjN30gGHAkFVX3lxTE1ESjJXeUVmRWlFX0NLcnFqWFdYNzlwNmhoYzNZVmJGZUxkdUljY0VHbjg0TWlWTUdudEtmeWUzdFdhbm9vV1E2YUViRmwwNFFEaWVhdnczUFZPU3JWUjQyQm9ncC1samMxdWgzUmVNQnlTc21jZFV3NWNpVmt6REVueVo1eTN4UUgxLU5LTWVIeHJMcFdyaVBGVVlsSlJmQWlUalN4R0VIOEFlUUo4WFRxVGowWmsyWkZfMVlrRTd5NVpZSjR1dWg2SGpVenY1NWJtYzhYbzNoODZhcExvZVE2dkZDSWFFMl81NnQ4bm1PbzhtNi1UR3VvQWk0WVYtOHJPUVVjTWZF?oc=5",
-      "source": "The New Indian Express",
-      "publishedAt": "2026-12-02T03:00:12.000Z",
-      "latestAt": "2026-12-02T03:00:12.000Z",
-      "firstSeenAt": "2026-12-02T03:33:04.091Z",
-      "outlets": 1,
-      "outletNames": [
-        "The New Indian Express"
-      ],
-      "score": 0.99
     },
     {
       "id": "aba4a28b3c38",
