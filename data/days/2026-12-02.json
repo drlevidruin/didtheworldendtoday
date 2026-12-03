@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "score": 74,
+  "score": 82,
   "fired": [
     "flights",
     "hacks",
@@ -16,12 +16,17 @@
   ],
   "bumps": [
     {
+      "key": "asteroid",
+      "label": "Asteroid inside 1 lunar distance",
+      "points": 8
+    },
+    {
       "key": "status",
       "label": "Big status page in major outage",
       "points": 8
     }
   ],
-  "change": 14,
+  "change": 22,
   "stories": [
     {
       "id": "7b38d88940cb",
@@ -33,7 +38,7 @@
       "publishedAt": "2026-12-02T04:01:00.000Z",
       "latestAt": "2026-12-02T22:45:33.000Z",
       "firstSeenAt": "2026-12-02T20:11:20.135Z",
-      "outlets": 22,
+      "outlets": 23,
       "outletNames": [
         "ClickOnDetroit | WDIV Local 4",
         "Oskaloosa Herald",
@@ -56,9 +61,10 @@
         "Associated Press News",
         "Star Beacon",
         "HuffPost",
-        "Yahoo"
+        "Yahoo",
+        "The Tribune-Democrat"
       ],
-      "score": 5.58
+      "score": 5.65
     },
     {
       "id": "e2b506f3dc35",
@@ -116,7 +122,7 @@
       "url": "https://www.reuters.com/technology/french-bank-bred-banque-populaire-hit-by-cyberattack-december-1-2026-12-02/",
       "source": "Reuters",
       "publishedAt": "2026-12-02T07:07:00.000Z",
-      "latestAt": "2026-12-02T15:29:55.000Z",
+      "latestAt": "2026-12-02T23:28:17.000Z",
       "firstSeenAt": "2026-12-02T15:10:14.929Z",
       "outlets": 9,
       "outletNames": [
@@ -155,6 +161,30 @@
         "The Columbus Dispatch"
       ],
       "score": 3.6
+    },
+    {
+      "id": "sig:asteroid:2026-WZ4:2026-12-04",
+      "cat": "space",
+      "kind": "signal",
+      "title": "Asteroid 2026 WZ4 passes at 0.51 lunar distances, about the size of a bus",
+      "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20WZ4",
+      "source": "NASA/JPL",
+      "publishedAt": "2026-12-03T00:12:03.682Z",
+      "latestAt": "2026-12-03T00:12:03.682Z",
+      "firstSeenAt": "2026-12-03T00:12:03.682Z",
+      "outlets": 1,
+      "outletNames": [
+        "NASA/JPL"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "asteroid",
+        "des": "2026 WZ4",
+        "ld": 0.51,
+        "sizeM": 13.3,
+        "size": "a bus",
+        "at": "2026-12-04T23:17:00.000Z"
+      }
     },
     {
       "id": "sig:status:github:2026-12-02",
@@ -302,25 +332,6 @@
       "score": 2.17
     },
     {
-      "id": "188c804c9baf",
-      "cat": "earth",
-      "kind": "news",
-      "title": "More earthquakes hit Alaska after major quake triggered tsunami warning",
-      "url": "https://www.yahoo.com/news/weather-news/articles/more-earthquakes-hit-alaska-major-123622956.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-02T04:36:00.000Z",
-      "latestAt": "2026-12-02T12:36:00.000Z",
-      "firstSeenAt": "2026-12-02T20:56:34.063Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "Syracuse.com"
-      ],
-      "score": 2.04,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
-    },
-    {
       "id": "sig:faa-stop:SDL:2026-12-02",
       "cat": "flights",
       "kind": "signal",
@@ -445,6 +456,25 @@
       "score": 2.58
     },
     {
+      "id": "188c804c9baf",
+      "cat": "earth",
+      "kind": "news",
+      "title": "More earthquakes hit Alaska after major quake triggered tsunami warning",
+      "url": "https://www.yahoo.com/news/weather-news/articles/more-earthquakes-hit-alaska-major-123622956.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-02T04:36:00.000Z",
+      "latestAt": "2026-12-02T12:36:00.000Z",
+      "firstSeenAt": "2026-12-02T20:56:34.063Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "Syracuse.com"
+      ],
+      "score": 2.04,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
+    },
+    {
       "id": "aab215759bea",
       "cat": "internet",
       "kind": "news",
@@ -477,6 +507,23 @@
         "TradingView"
       ],
       "score": 1.98
+    },
+    {
+      "id": "91645680bc2c",
+      "cat": "grid",
+      "kind": "news",
+      "title": "SCANDALOUS: Freezing temperatures in the gym due to power outage, Peja 03 - Bashkimi match postponed!",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdXNUR0wtVERRVVZheW9SN3hmaENpcnV6WXppLTBzdVRVeDZVYVpPWDYtQ3EtTEF6R0NYSXpBMlRwMWt4anR2NnVnZnJZbS1ZdmxxdXVrT1dwZ2JnMWtNNnYtbUlhamd4ZHVvSVVYSDZHZkhMcmlfNlg5dmp0NzM2R1hRdTVkOEdyODY1ZnQzWFFFLTZLMEZrRmgySHZRMTBnUnB6UlNXLVlSbTFLdmIzZk9XNHg5MER2QnB6MzJWLTN1Rk5zemY1Mw?oc=5",
+      "source": "Gazeta Express",
+      "publishedAt": "2026-12-02T20:19:00.000Z",
+      "latestAt": "2026-12-02T21:05:24.000Z",
+      "firstSeenAt": "2026-12-03T00:12:03.682Z",
+      "outlets": 2,
+      "outletNames": [
+        "Gazeta Express",
+        "Periskopi"
+      ],
+      "score": 1.87
     },
     {
       "id": "1b5e9b3e4c0b",
@@ -564,23 +611,6 @@
       "score": 1.67
     },
     {
-      "id": "f43dea7e9654",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage affects more than 1,500 customers in Oro Valley",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX1g2TWo1SE9WNDQ1TERJMXdaMTU5TGUwTkxFMGVKR1l2REtwZHZKNDdNdUoyZlRQXzF5bVdOdExTQ0hhdUZRT0p2aUVpNkN2WWU5Q2JXTHU2XzYyVnJwMzMzR2p5R043eS1SYU1yaVY2X0pWYXJNbTdMMUpERDZnakpXdF8yUl9xTHVzRW1fOVlwNVB6VGxRaXVVRFVGbWZHOXRFdDNXQnhnMVZka1dWZlVrOFN2QmJQektsOW9taWpIY3dGSUFuQ2RGUkMwdmhHSW4tQTFCbVRZQQ?oc=5",
-      "source": "KVOA",
-      "publishedAt": "2026-12-02T04:40:00.000Z",
-      "latestAt": "2026-12-02T16:20:11.000Z",
-      "firstSeenAt": "2026-12-02T22:27:00.926Z",
-      "outlets": 2,
-      "outletNames": [
-        "KVOA",
-        "Hoodline"
-      ],
-      "score": 1.41
-    },
-    {
       "id": "a16423070980",
       "cat": "weather",
       "kind": "news",
@@ -625,22 +655,6 @@
       "outlets": 1,
       "outletNames": [
         "FlipItMoney"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "f157fccb5d3f",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Millions urged to prepare as ‘heat dome’ sits over Australia",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjVPMFV4MUs1WkctY3ZmMEpnSHB4YVFuZ2RDZVNTRzkydDFITzl6V1p6RVkwWHhqSXZXbHVuMUtjZTB1Y3UyZkdZUjZCZmdKMmdmYlFoYVp4QmU5cTlNdjdyY0sxMFNKd2dkUnlEVk41dWZoNUdURTN1MWcxQi1TZ0tpUzJvZHpsWV9EUFBDRmI1Yi1ROUhvN1o3dE92NFFwZU1BR3Jkcm5hQjZhQ2Y4alIwUldDNExNZ0tFeThhbEJGdw?oc=5",
-      "source": "Yahoo News Australia",
-      "publishedAt": "2026-12-02T01:11:00.000Z",
-      "latestAt": "2026-12-02T01:11:00.000Z",
-      "firstSeenAt": "2026-12-02T01:17:41.821Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo News Australia"
       ],
       "score": 1.4
     },
@@ -923,6 +937,40 @@
       "score": 1.6
     },
     {
+      "id": "01402ffea1f5",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "UK pensions department says online platform for key benefit service back online after cyberattack",
+      "url": "https://www.channelnewsasia.com/business/uk-pensions-department-says-online-platform-key-benefit-service-back-online-after-cyberattack-6599301",
+      "source": "CNA",
+      "publishedAt": "2026-12-02T11:42:00.000Z",
+      "latestAt": "2026-12-02T21:20:03.000Z",
+      "firstSeenAt": "2026-12-03T00:12:03.682Z",
+      "outlets": 2,
+      "outletNames": [
+        "CNA",
+        "Reuters"
+      ],
+      "score": 1.58
+    },
+    {
+      "id": "f43dea7e9654",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage affects more than 1,500 customers in Oro Valley",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX1g2TWo1SE9WNDQ1TERJMXdaMTU5TGUwTkxFMGVKR1l2REtwZHZKNDdNdUoyZlRQXzF5bVdOdExTQ0hhdUZRT0p2aUVpNkN2WWU5Q2JXTHU2XzYyVnJwMzMzR2p5R043eS1SYU1yaVY2X0pWYXJNbTdMMUpERDZnakpXdF8yUl9xTHVzRW1fOVlwNVB6VGxRaXVVRFVGbWZHOXRFdDNXQnhnMVZka1dWZlVrOFN2QmJQektsOW9taWpIY3dGSUFuQ2RGUkMwdmhHSW4tQTFCbVRZQQ?oc=5",
+      "source": "KVOA",
+      "publishedAt": "2026-12-02T04:40:00.000Z",
+      "latestAt": "2026-12-02T16:20:11.000Z",
+      "firstSeenAt": "2026-12-02T22:27:00.926Z",
+      "outlets": 2,
+      "outletNames": [
+        "KVOA",
+        "Hoodline"
+      ],
+      "score": 1.41
+    },
+    {
       "id": "867a213f7763",
       "cat": "flights",
       "kind": "news",
@@ -1019,6 +1067,22 @@
       "score": 1.4
     },
     {
+      "id": "f157fccb5d3f",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Millions urged to prepare as ‘heat dome’ sits over Australia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjVPMFV4MUs1WkctY3ZmMEpnSHB4YVFuZ2RDZVNTRzkydDFITzl6V1p6RVkwWHhqSXZXbHVuMUtjZTB1Y3UyZkdZUjZCZmdKMmdmYlFoYVp4QmU5cTlNdjdyY0sxMFNKd2dkUnlEVk41dWZoNUdURTN1MWcxQi1TZ0tpUzJvZHpsWV9EUFBDRmI1Yi1ROUhvN1o3dE92NFFwZU1BR3Jkcm5hQjZhQ2Y4alIwUldDNExNZ0tFeThhbEJGdw?oc=5",
+      "source": "Yahoo News Australia",
+      "publishedAt": "2026-12-02T01:11:00.000Z",
+      "latestAt": "2026-12-02T01:11:00.000Z",
+      "firstSeenAt": "2026-12-02T01:17:41.821Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo News Australia"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "c8b3bd757dc5",
       "cat": "hacks",
       "kind": "news",
@@ -1074,7 +1138,7 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORmN3ZWp5c3paX3gybE9QV0pPSlFrczl6M0RkZWowMWhsdDdwT2p5dTRXSFZucmRPMGVjWlVWWjI3QnFObV9nUk5oRnNMVXo2eGhodWpVZFNmWW1ELUhQWjZmMHlWQnV2QVBZXy04Y2JQd2h0WnN5bkNDVXNSSkRLMjdLVzhqcUFMeFpHUWV3Nzd1a0h0XzJuUi1n?oc=5",
       "source": "Gulf Coast News and Weather",
       "publishedAt": "2026-12-02T18:06:00.000Z",
-      "latestAt": "2026-12-02T18:06:00.000Z",
+      "latestAt": "2026-12-02T20:33:00.000Z",
       "firstSeenAt": "2026-12-02T18:26:08.053Z",
       "outlets": 1,
       "outletNames": [
@@ -1211,6 +1275,22 @@
       "score": 1.34
     },
     {
+      "id": "828730b361e7",
+      "cat": "weather",
+      "kind": "news",
+      "title": "First Alert Weather: Near-Record Heat to Start Off December in Florida!",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVhSaVY0WU43d2p5Sy1CeGNpeTJ5S25GRDVhNHY1SDFiQm5pRUNPVzIzQy1Zd1ppeVB1ZFQ4NGo0RzhPOUUzTlBWbUMwaHdqVjFkZUQ2X2lVRkJIV2duUUVjQUc0VHF4ZGFSOXRnNzR6WUcySWRxWU9rX3FLYUNVdGNFMzJ6VUJBYVNXT2FHSElvWDlSUWcxR1NsS3bSAbABQVVfeXFMTUJnYVhrUE9sNUM3ZmpFOG5ZNV9rdDA4Q004R2FhQzdWU0k0cEhQZDAxdUFNTmF5WFY3TzJIRHdqdHVlUTNaWERyZDlsQ0RHX3BHaTc1N1h0cklLZWs4c054OFVGeHhzdEhEVHRsd1RjdXVWVUhGc2t6RV9lVWJjZzJFckRjVzZGUjVOeGUtZUE3QXpEUGhfcXdmUFpraWs2WmlTX18zVmN3Z3NZTmJ0VFo?oc=5",
+      "source": "WCJB",
+      "publishedAt": "2026-12-02T20:53:32.000Z",
+      "latestAt": "2026-12-02T20:53:32.000Z",
+      "firstSeenAt": "2026-12-03T00:12:03.682Z",
+      "outlets": 1,
+      "outletNames": [
+        "WCJB"
+      ],
+      "score": 1.32
+    },
+    {
       "id": "744e0a8335e8",
       "cat": "hacks",
       "kind": "news",
@@ -1298,7 +1378,7 @@
       "url": "https://www.hindustantimes.com/world-news/us-news/accenture-probes-security-breach-after-ransomware-group-claims-major-data-theft-101796247593243.html",
       "source": "Hindustan Times",
       "publishedAt": "2026-12-02T15:40:00.000Z",
-      "latestAt": "2026-12-02T15:40:00.000Z",
+      "latestAt": "2026-12-02T15:40:15.000Z",
       "firstSeenAt": "2026-12-02T23:57:03.811Z",
       "outlets": 1,
       "outletNames": [
@@ -1451,6 +1531,22 @@
       "score": 1.02
     },
     {
+      "id": "1a25fa0da740",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Key industries to be banned from paying ransoms to hackers",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUkyajNBT3JMZ3h5MUdRZDNMRUFFUmYwRzVsWWptV1Y3QmtlZmZsSDdkREJSS1V4dEl3U2hCX1NQcE0xNTlyeHBOM1VsdjBDRWtocGRKSFJ4Q1R1NXNKdTVIMy1xdVpDbHBvdndMekN0dDJQRDBsRU1Ga21EUC04ektXWkhRdmJmR2RhMFp1MDhIU0pRSGVKVm5MZlVXSGtLV28wZEZtR2tQcHZD?oc=5",
+      "source": "The Times",
+      "publishedAt": "2026-12-03T00:01:00.000Z",
+      "latestAt": "2026-12-03T00:01:00.000Z",
+      "firstSeenAt": "2026-12-03T00:12:03.682Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Times"
+      ],
+      "score": 1
+    },
+    {
       "id": "abe4b6fa091d",
       "cat": "germs",
       "kind": "news",
@@ -1565,38 +1661,6 @@
       "score": 1
     },
     {
-      "id": "9d45cf812fdb",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with since 5:41 PM EST.",
-      "url": "https://x.com/downdetector/status/2128262004418691092",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-12-02T22:56:17.000Z",
-      "latestAt": "2026-12-02T22:56:17.000Z",
-      "firstSeenAt": "2026-12-02T23:42:02.043Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "11aafade230d",
-      "cat": "flights",
-      "kind": "news",
-      "title": "7 On Your Side Roundup: FAA ground stop impact, UPS painting shipment, car reservation issue",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OUVlZa1dPMlZ5dVNQak9TbzBsN2NCY1VZbWVBZXNOV0pUTm5SaThVcnNnczM2TWxPUDNaZHZJZUVNYnRWRjhqTFpWdUZ5MGk3YkE?oc=5",
-      "source": "ABC7 Bay Area",
-      "publishedAt": "2026-12-02T22:54:01.000Z",
-      "latestAt": "2026-12-02T22:54:01.000Z",
-      "firstSeenAt": "2026-12-02T23:42:02.043Z",
-      "outlets": 1,
-      "outletNames": [
-        "ABC7 Bay Area"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "a7c5f443c6fa",
       "cat": "earth",
       "kind": "news",
@@ -1613,24 +1677,6 @@
       "score": 0.99,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
-    },
-    {
-      "id": "132ea7024874",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Alaska Earthquake Warning Lifted After No Tsunami Found",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQThXeWlWS1ZOOGpNeER3YXFRU1NzcUVaQ1h2bURRQVJWcll1cW0zOHpTeHBqbFRoZDY2LWdOTlhVdFRPNUNyd3k0Ql9DOHJpZjFKOHYwUHJSX1liSFhmZWNaUXNPUXYzTTBXSHJNMDJfb3ppanZENnlfN3Y1LS1KRW5mQnFiQQ?oc=5",
-      "source": "JournalArta",
-      "publishedAt": "2026-12-02T03:42:00.000Z",
-      "latestAt": "2026-12-02T03:51:38.000Z",
-      "firstSeenAt": "2026-12-02T04:33:18.963Z",
-      "outlets": 1,
-      "outletNames": [
-        "JournalArta"
-      ],
-      "score": 0.99,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "b6cb8e2e0994",
@@ -1664,40 +1710,6 @@
       ],
       "trending": 200,
       "trendTerm": "nasa great lakes fireball report",
-      "score": 0.99
-    },
-    {
-      "id": "ddac0213fbbe",
-      "cat": "space",
-      "kind": "news",
-      "title": "Fireball streaks across Indiana and Ohio night sky",
-      "url": "https://weather.com/2026/11/28/science/nature/video/fireball-indiana-ohio-meteor-northern-taurids",
-      "source": "The Weather Channel",
-      "publishedAt": "2026-12-02T01:40:00.000Z",
-      "latestAt": "2026-12-02T01:40:00.000Z",
-      "firstSeenAt": "2026-12-02T02:02:49.208Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Weather Channel"
-      ],
-      "trending": 200,
-      "trendTerm": "nasa great lakes fireball report",
-      "score": 0.99
-    },
-    {
-      "id": "2b6c461d159d",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Cow on the loose in north Pocatello",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcmtzdVhFSF9BSzBKWDNxVFplSkZxQWVpZ213UXpZdUlWYWNuTWJJNU5IUGZNbWoxOHVjUkZxcEdHSmF1N0V3YzNmYUpFU2FweFBlZDkxS29idHZPRzI3OE5hUEZQX2h3eXRaNnR4SDZwY09rY1ZjX0NWV2VBXzhBZndjajItOWZHcEVoc3RDVWxQVzVTRHhtNXowdHlKLTloS3VNRHNyaUFpQVVGQVNXWWE1YlZ5dWRZV0FGZ0hEaWFZdmVNY3BBYw?oc=5",
-      "source": "Idaho State Journal",
-      "publishedAt": "2026-12-02T00:06:00.000Z",
-      "latestAt": "2026-12-02T00:06:00.000Z",
-      "firstSeenAt": "2026-12-02T00:47:35.827Z",
-      "outlets": 1,
-      "outletNames": [
-        "Idaho State Journal"
-      ],
       "score": 0.99
     },
     {
@@ -1783,5 +1795,5 @@
       "score": 0.79
     }
   ],
-  "updatedAt": "2026-12-02T23:57:03.811Z"
+  "updatedAt": "2026-12-03T00:12:03.682Z"
 }
