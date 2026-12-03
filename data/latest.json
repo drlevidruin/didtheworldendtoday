@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-03T12:44:12.572Z",
+  "buildTime": "2026-12-03T12:57:11.115Z",
   "etDate": "2026-12-03",
-  "etStamp": "2026-12-03 07:44 ET",
-  "score": 81,
+  "etStamp": "2026-12-03 07:57 ET",
+  "score": 87,
   "fired": [
     "flights",
     "hacks",
@@ -28,12 +28,17 @@
       "points": 8
     },
     {
+      "key": "faa",
+      "label": "Ground stop at a major hub",
+      "points": 6
+    },
+    {
       "key": "status",
       "label": "Big status page in major outage",
       "points": 8
     }
   ],
-  "change": 5,
+  "change": 11,
   "yesterday": {
     "date": "2026-12-02",
     "score": 76,
@@ -54,12 +59,12 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1309,
-  "lastSuccessAt": "2026-12-03T12:44:12.572Z",
+  "headlinesRead": 1209,
+  "lastSuccessAt": "2026-12-03T12:57:11.115Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 26,
-    "flights": 25,
+    "flights": 26,
+    "hacks": 25,
     "earth": 4,
     "space": 4,
     "internet": 4,
@@ -94,7 +99,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "DFW",
+          "hub": true,
+          "reason": "thunderstorms"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -174,94 +185,120 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "US Supreme Court divided over bans on assault-style rifles used in many mass shootings"
+      ]
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 994,
-      "error": null,
-      "lastOkAt": "2026-12-03T12:44:12.572Z"
+      "count": 918,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 22 of 26 queries)",
+      "lastOkAt": "2026-12-03T12:57:11.115Z"
     },
     "bing": {
       "ok": true,
-      "count": 280,
+      "count": 257,
       "error": null,
-      "lastOkAt": "2026-12-03T12:44:12.572Z"
+      "lastOkAt": "2026-12-03T12:57:11.115Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-03T08:43:35.843Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-03T12:44:12.572Z"
+      "lastOkAt": "2026-12-03T12:57:11.115Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T12:44:12.572Z"
+      "lastOkAt": "2026-12-03T12:57:11.115Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T12:44:12.572Z"
+      "lastOkAt": "2026-12-03T12:57:11.115Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-03T12:44:12.572Z"
+      "lastOkAt": "2026-12-03T12:57:11.115Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-03T12:44:12.572Z"
+      "lastOkAt": "2026-12-03T12:57:11.115Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T12:44:12.572Z"
+      "lastOkAt": "2026-12-03T12:57:11.115Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T12:44:12.572Z"
+      "lastOkAt": "2026-12-03T12:44:12.572Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T12:44:12.572Z"
+      "lastOkAt": "2026-12-03T12:57:11.115Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T12:44:12.572Z"
+      "lastOkAt": "2026-12-03T12:57:11.115Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:DFW:2026-12-03",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at DFW (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-03T12:57:11.115Z",
+      "latestAt": "2026-12-03T12:57:11.115Z",
+      "firstSeenAt": "2026-12-03T12:57:11.115Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "DFW",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
     {
       "id": "4ba40de2d68c",
       "cat": "hacks",
@@ -396,29 +433,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:SDL:2026-12-02",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SDL (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-02T18:26:08.053Z",
-      "latestAt": "2026-12-02T18:26:08.053Z",
-      "firstSeenAt": "2026-12-02T18:26:08.053Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SDL",
-        "hub": false,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
       "id": "sig:status:github:2026-12-02",
       "cat": "internet",
       "kind": "signal",
@@ -535,6 +549,29 @@
       "score": 2.2
     },
     {
+      "id": "sig:faa-stop:SDL:2026-12-02",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SDL (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-02T18:26:08.053Z",
+      "latestAt": "2026-12-02T18:26:08.053Z",
+      "firstSeenAt": "2026-12-02T18:26:08.053Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SDL",
+        "hub": false,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
       "id": "sig:faa-stop:AUS:2026-12-02",
       "cat": "flights",
       "kind": "signal",
@@ -596,23 +633,6 @@
         "SRN News"
       ],
       "score": 2.87
-    },
-    {
-      "id": "7d4e270f48e2",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA Contractor Won't Turn Over Logs on Nationwide Airline Ground Stop",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVZXbDc0dU5TTU5GT1JEYUMwRGhqR0tvd1AtLVQ0WENCZ2RCaWYxdmdyc3hHaEx0aW9nNUhXbThVTDJpOUNialpmdG4tNU1rd2xtQkU3ekpWME9STnAxRnNodFFRVVRtN1MwbTdSUkVaREhsTUpzWEs4VDR4djRpbzVRTl91WHVjekt3b09EcXY2XzRTYVVDSk4tcmJtYUZXeEhnY0FNbldyNUZtNjljckNzU3FZRU1TR2c?oc=5",
-      "source": "TravelPulse Canada",
-      "publishedAt": "2026-12-02T18:45:00.000Z",
-      "latestAt": "2026-12-02T18:45:00.000Z",
-      "firstSeenAt": "2026-12-02T18:56:06.923Z",
-      "outlets": 2,
-      "outletNames": [
-        "TravelPulse Canada",
-        "TravelPulse"
-      ],
-      "score": 2.79
     },
     {
       "id": "15294a916caa",
@@ -856,6 +876,23 @@
       "score": 1.66
     },
     {
+      "id": "7d4e270f48e2",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Contractor Won't Turn Over Logs on Nationwide Airline Ground Stop",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVZXbDc0dU5TTU5GT1JEYUMwRGhqR0tvd1AtLVQ0WENCZ2RCaWYxdmdyc3hHaEx0aW9nNUhXbThVTDJpOUNialpmdG4tNU1rd2xtQkU3ekpWME9STnAxRnNodFFRVVRtN1MwbTdSUkVaREhsTUpzWEs4VDR4djRpbzVRTl91WHVjekt3b09EcXY2XzRTYVVDSk4tcmJtYUZXeEhnY0FNbldyNUZtNjljckNzU3FZRU1TR2c?oc=5",
+      "source": "TravelPulse Canada",
+      "publishedAt": "2026-12-02T18:45:00.000Z",
+      "latestAt": "2026-12-02T18:45:00.000Z",
+      "firstSeenAt": "2026-12-02T18:56:06.923Z",
+      "outlets": 2,
+      "outletNames": [
+        "TravelPulse Canada",
+        "TravelPulse"
+      ],
+      "score": 2.79
+    },
+    {
       "id": "3d22436f5752",
       "cat": "flights",
       "kind": "news",
@@ -1073,7 +1110,7 @@
       "url": "https://mashable.com/tech/bitcoin-ai-cryptography-plunge",
       "source": "Mashable",
       "publishedAt": "2026-12-03T02:13:00.000Z",
-      "latestAt": "2026-12-03T10:55:02.000Z",
+      "latestAt": "2026-12-03T12:45:00.000Z",
       "firstSeenAt": "2026-12-03T11:29:07.448Z",
       "outlets": 2,
       "outletNames": [
@@ -1262,22 +1299,6 @@
       "score": 1.39
     },
     {
-      "id": "7634ad6d7c1d",
-      "cat": "weather",
-      "kind": "news",
-      "title": "THURSDAY FORECAST: Sea fog, near-record heat, and a few isolated showers",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHVaQzhKcnJTTktlRlJWRnFJakdfUkdSQkpYandieE5KNHlRLW02Q0VKT0lJb1lqcEJNcVhCQnczVGdpWUFTVlVIbDBIbU1BRU56M2RzY2NPRV9OUXhMNm9QcmtKUFRoa0dvNnRhanpEbG1XNUdTODJkdHRnQlV2MDVjQzdGanQtWkxKUWpJNGdBWVo3N0Z5X2lfb19mRF94WlE?oc=5",
-      "source": "KRIS 6 News Corpus Christi",
-      "publishedAt": "2026-12-03T00:32:57.000Z",
-      "latestAt": "2026-12-03T08:28:40.000Z",
-      "firstSeenAt": "2026-12-03T00:57:14.525Z",
-      "outlets": 1,
-      "outletNames": [
-        "KRIS 6 News Corpus Christi"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "c8b3bd757dc5",
       "cat": "hacks",
       "kind": "news",
@@ -1374,6 +1395,22 @@
       "score": 1.38
     },
     {
+      "id": "7634ad6d7c1d",
+      "cat": "weather",
+      "kind": "news",
+      "title": "THURSDAY FORECAST: Sea fog, near-record heat, and a few isolated showers",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHVaQzhKcnJTTktlRlJWRnFJakdfUkdSQkpYandieE5KNHlRLW02Q0VKT0lJb1lqcEJNcVhCQnczVGdpWUFTVlVIbDBIbU1BRU56M2RzY2NPRV9OUXhMNm9QcmtKUFRoa0dvNnRhanpEbG1XNUdTODJkdHRnQlV2MDVjQzdGanQtWkxKUWpJNGdBWVo3N0Z5X2lfb19mRF94WlE?oc=5",
+      "source": "KRIS 6 News Corpus Christi",
+      "publishedAt": "2026-12-03T00:10:07.000Z",
+      "latestAt": "2026-12-03T08:28:40.000Z",
+      "firstSeenAt": "2026-12-03T00:57:14.525Z",
+      "outlets": 1,
+      "outletNames": [
+        "KRIS 6 News Corpus Christi"
+      ],
+      "score": 1.38
+    },
+    {
       "id": "b3cbd18c6794",
       "cat": "flights",
       "kind": "news",
@@ -1404,6 +1441,22 @@
         "The Niagara Independent"
       ],
       "score": 1.38
+    },
+    {
+      "id": "a12298081e7c",
+      "cat": "flights",
+      "kind": "news",
+      "title": "'The worst is behind us': Air travel fully resumes after nationwide ground stop, FAA says",
+      "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxQYUhSa1lhQ2pGYVlCNFhlRGlhNzlBYWVObUY3Mlc0N0RhTlZlRTNZaEZwX3BVandLR3owN3FsRTY4a3NkV185QmFXR00wM2VrQkllQ05nQS12dldrNnVqUWNlVkE4VVRZOUVJQUJmWGtjbEFuZXRGWmhfS2hhM3dHaUxVSWpta1k0RF9lSGs2Y19GaG8teFFfa0ZyOUVNV1IwTVhYVmdjTV83eWFaMmF5M3U5Nm1wSF9ac0FXT0VlNWdyMVRCNnBJekJmZVV0dFQ1VkxGS3FCUHRlU25WaHdWMnVXaEk1T0ktUU1LcGxKY1BHYlRyQm9NZVY3MEdsUGxlSnFzMFRrNEpGYXpvNkpuUnZoWGJiVHFsRkFLbU4yejNxLXl6TmwxRFRUQ29oYTBhMU1QSE9Xc2diTmRfUy11ZHdtNnFxYUpCZERYaW9MT3ZFXzJTM1ZtSUZfdnJvMWtYR1ZBTHZHMzg3S2cwd0NVNXBlZDhURnV5aVlEcnJPejFJRkNQcXFVZmVvcFZVSVpIS1RLNnRFcHBZUk5zeFo2OUFfY1B0b1g4dTBaRw?oc=5",
+      "source": "KEYE",
+      "publishedAt": "2026-12-03T11:50:47.000Z",
+      "latestAt": "2026-12-03T11:50:47.000Z",
+      "firstSeenAt": "2026-12-03T12:57:11.115Z",
+      "outlets": 1,
+      "outletNames": [
+        "KEYE"
+      ],
+      "score": 1.37
     },
     {
       "id": "dcd28ccd8b64",
@@ -1710,22 +1763,6 @@
       "score": 1.2
     },
     {
-      "id": "217ea9f8f5a6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Banking Outage Leaves Millions Without Access to Accounts",
-      "url": "https://www.wideopencountry.com/banking-outage-leaves-millions-without-access-to-accounts/",
-      "source": "Wide Open Country",
-      "publishedAt": "2026-12-02T12:55:00.000Z",
-      "latestAt": "2026-12-02T20:55:33.000Z",
-      "firstSeenAt": "2026-12-02T21:26:35.520Z",
-      "outlets": 1,
-      "outletNames": [
-        "Wide Open Country"
-      ],
-      "score": 1.2
-    },
-    {
       "id": "eb38506669e1",
       "cat": "grid",
       "kind": "news",
@@ -1772,22 +1809,6 @@
         "The Sun"
       ],
       "score": 1.12
-    },
-    {
-      "id": "d0e7559f6322",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Transport Secretary blames contractor oversight failings for FAA ground stop",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQkpyX2VadE4zRE9KbjhJX0Y4OFlDZmlIQXh6aEZSdWRCMkJINDRzaDd4MjQ4VGpQOHNRR0g2MDk2bktDV3pZeTBzeUdxLUpjM2p3V3MySkZhVzhydWdxR2lqLW9yWVlfX1VyQUlydUo2TTY0c2hveUcyQ2VPWHV5U0FsS3M2LVdfbjJocGpjbUxnX2pGNjhZXzNCRjNnS1ZVeGpFeUxsWWpqdmQ2TFE?oc=5",
-      "source": "SDxCentral",
-      "publishedAt": "2026-12-03T12:42:04.000Z",
-      "latestAt": "2026-12-03T12:42:04.000Z",
-      "firstSeenAt": "2026-12-03T12:44:12.572Z",
-      "outlets": 1,
-      "outletNames": [
-        "SDxCentral"
-      ],
-      "score": 1
     },
     {
       "id": "55522d8237b5",
