@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-03T10:43:49.376Z",
+  "buildTime": "2026-12-03T10:58:57.036Z",
   "etDate": "2026-12-03",
-  "etStamp": "2026-12-03 05:43 ET",
+  "etStamp": "2026-12-03 05:58 ET",
   "score": 76,
   "fired": [
     "flights",
@@ -49,19 +49,19 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1299,
-  "lastSuccessAt": "2026-12-03T10:43:49.376Z",
+  "headlinesRead": 552,
+  "lastSuccessAt": "2026-12-03T10:58:57.036Z",
   "rollingFallback": false,
   "cats": {
     "weather": 9,
-    "hacks": 25,
+    "hacks": 26,
     "space": 4,
     "flights": 26,
     "internet": 5,
-    "markets": 8,
-    "grid": 11,
+    "markets": 7,
+    "grid": 10,
     "germs": 4,
-    "sun": 2,
+    "sun": 3,
     "earth": 4,
     "ai": 2
   },
@@ -86,7 +86,9 @@
       "sizeM": 13.3,
       "size": "a bus",
       "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20WZ4",
-      "upcoming": true
+      "upcoming": true,
+      "stale": true,
+      "staleSince": "2026-12-03T10:43:49.376Z"
     },
     "faa": {
       "groundStops": [],
@@ -174,7 +176,7 @@
       "tripped": false,
       "reason": null,
       "matches": [
-        "Strike in Kyiv kills 10, damages another European diplomatic building"
+        "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say"
       ]
     },
     "holdUntil": null,
@@ -182,80 +184,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 992,
-      "error": null,
-      "lastOkAt": "2026-12-03T10:43:49.376Z"
+      "count": 242,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 6 of 26 queries)",
+      "lastOkAt": "2026-12-03T10:58:57.036Z"
     },
     "bing": {
       "ok": true,
-      "count": 272,
+      "count": 275,
       "error": null,
-      "lastOkAt": "2026-12-03T10:43:49.376Z"
+      "lastOkAt": "2026-12-03T10:58:57.036Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "timeout",
       "lastOkAt": "2026-12-03T08:43:35.843Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-03T10:43:49.376Z"
+      "lastOkAt": "2026-12-03T10:58:57.036Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T10:43:49.376Z"
+      "lastOkAt": "2026-12-03T10:58:57.036Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T10:43:49.376Z"
+      "lastOkAt": "2026-12-03T10:58:57.036Z"
     },
     "jpl": {
-      "ok": true,
-      "count": 1,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 500",
       "lastOkAt": "2026-12-03T10:43:49.376Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T10:43:49.376Z"
+      "lastOkAt": "2026-12-03T10:58:57.036Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T10:43:49.376Z"
+      "lastOkAt": "2026-12-03T10:58:57.036Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T10:43:49.376Z"
+      "lastOkAt": "2026-12-03T10:43:49.376Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T10:43:49.376Z"
+      "lastOkAt": "2026-12-03T10:58:57.036Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T10:43:49.376Z"
+      "lastOkAt": "2026-12-03T10:58:57.036Z"
     }
   },
   "stories": [
@@ -490,14 +493,15 @@
       "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-double-digits-big-101222622.html",
       "source": "Yahoo Finance",
-      "publishedAt": "2026-12-03T02:12:00.000Z",
+      "publishedAt": "2026-12-02T19:00:00.000Z",
       "latestAt": "2026-12-03T10:18:46.000Z",
       "firstSeenAt": "2026-12-03T10:28:49.021Z",
-      "outlets": 3,
+      "outlets": 4,
       "outletNames": [
         "Yahoo Finance",
         "Crypto Briefing",
-        "TradingView"
+        "TradingView",
+        "Decrypt"
       ],
       "score": 2.23
     },
@@ -712,6 +716,23 @@
       "score": 1.74
     },
     {
+      "id": "b03335ccdd3b",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin Plunges 10% as NSA, Big Tech Urge Quantum-Proof Encryption",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-10-nsa-big-103011116.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-03T02:30:00.000Z",
+      "latestAt": "2026-12-03T10:30:00.000Z",
+      "firstSeenAt": "2026-12-03T10:43:49.376Z",
+      "outlets": 2,
+      "outletNames": [
+        "unchainedcrypto.com",
+        "Yahoo Finance"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "1d538f94df19",
       "cat": "markets",
       "kind": "news",
@@ -842,22 +863,6 @@
       "outlets": 1,
       "outletNames": [
         "Gulf Coast News and Weather"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "7634ad6d7c1d",
-      "cat": "weather",
-      "kind": "news",
-      "title": "THURSDAY FORECAST: Sea fog, near-record heat, and a few isolated showers",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHVaQzhKcnJTTktlRlJWRnFJakdfUkdSQkpYandieE5KNHlRLW02Q0VKT0lJb1lqcEJNcVhCQnczVGdpWUFTVlVIbDBIbU1BRU56M2RzY2NPRV9OUXhMNm9QcmtKUFRoa0dvNnRhanpEbG1XNUdTODJkdHRnQlV2MDVjQzdGanQtWkxKUWpJNGdBWVo3N0Z5X2lfb19mRF94WlE?oc=5",
-      "source": "KRIS 6 News Corpus Christi",
-      "publishedAt": "2026-12-03T00:32:57.000Z",
-      "latestAt": "2026-12-03T08:28:40.000Z",
-      "firstSeenAt": "2026-12-03T00:57:14.525Z",
-      "outlets": 1,
-      "outletNames": [
-        "KRIS 6 News Corpus Christi"
       ],
       "score": 1.39
     },
@@ -1024,6 +1029,22 @@
       "score": 1.58
     },
     {
+      "id": "7539706c2e47",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Foxconn hit by data breach, hackers demand massive Rs 139 crore ransom",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWVoRkVKdUd4RVZYY1ZWemdLMlhDaVdSNXNnV1c2R1o1bmFnb082eHd0bTB3Z05xRXJ6dk1uV0IyREZLNS1NRE1WcWE2WU1GYk9vdVFEbnpGdk13OEswdGVieGZxYWJSR1hJeWJjVmg2ekZrOVA2cWx3YzY2RUd5YzVfX19jZTF6N1dEYm1teW1OYnFqVzBzcGpYdF9XeFNGMEtKeGRtMkd0dW1tb3p0bGhqQ3I0bTVGa2VCcW54c2hGWms2aWo2czhJdWdBY2JGV2fSAcgBQVVfeXFMTWR3Zlp1blhrMThwWFBHY2lBZE9VZmhvNENPOGFraFl5bDVVV0YxX2kzZ2c3NHZSS2dlNmJNT3dDRUtpWVByM1RTZklLaWd3UUxEX3dhLXUySnNoZXhvbmtFeHJOQnBENDZkVkhpQ0hOc1ZsRHlUT0JmX2x2Mm1nckplOURaZUlPUkJyWW9Ob25vcmZrdmJCTnBMRUc2R0tBN01DR0hmMTlzejlBeExwWXdNZHhiZWZMS2w1YUpJS2J5ejZGSjl4MUI?oc=5",
+      "source": "India Today",
+      "publishedAt": "2026-12-03T03:49:26.000Z",
+      "latestAt": "2026-12-03T03:49:26.000Z",
+      "firstSeenAt": "2026-12-03T03:57:41.816Z",
+      "outlets": 1,
+      "outletNames": [
+        "India Today"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "867a213f7763",
       "cat": "flights",
       "kind": "news",
@@ -1102,6 +1123,22 @@
         "Forth.News"
       ],
       "score": 1.4
+    },
+    {
+      "id": "7634ad6d7c1d",
+      "cat": "weather",
+      "kind": "news",
+      "title": "THURSDAY FORECAST: Sea fog, near-record heat, and a few isolated showers",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHVaQzhKcnJTTktlRlJWRnFJakdfUkdSQkpYandieE5KNHlRLW02Q0VKT0lJb1lqcEJNcVhCQnczVGdpWUFTVlVIbDBIbU1BRU56M2RzY2NPRV9OUXhMNm9QcmtKUFRoa0dvNnRhanpEbG1XNUdTODJkdHRnQlV2MDVjQzdGanQtWkxKUWpJNGdBWVo3N0Z5X2lfb19mRF94WlE?oc=5",
+      "source": "KRIS 6 News Corpus Christi",
+      "publishedAt": "2026-12-03T00:32:57.000Z",
+      "latestAt": "2026-12-03T08:28:40.000Z",
+      "firstSeenAt": "2026-12-03T00:57:14.525Z",
+      "outlets": 1,
+      "outletNames": [
+        "KRIS 6 News Corpus Christi"
+      ],
+      "score": 1.39
     },
     {
       "id": "c8b3bd757dc5",
@@ -1682,52 +1719,18 @@
       "score": 1.02
     },
     {
-      "id": "188c804c9baf",
-      "cat": "earth",
-      "kind": "news",
-      "title": "More earthquakes hit Alaska after major quake triggered tsunami warning",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNnU2a3U3bzlpdm5NcGRQU2l4djZEX2d6VG9scWZnblJYZVNySkZVYlZfUGFoYWw2RzcybFk1bjBLX3dlZ0cyZjdiTkR6TTFfWGlrRFNlVV9JM1BFeWUyUTVSTWZfcTJxbGV0MXFmcGpMdENocU95YjRuQjFWNXJGenRTdzBnOHoyTjJjVE1hWHJScjd3blF4NUo0clFoa0NoSXhFdHF3YXV4X2s1bHlDSzB2QUNkM2Rs?oc=5",
-      "source": "Syracuse.com",
-      "publishedAt": "2026-12-02T12:36:00.000Z",
-      "latestAt": "2026-12-02T12:36:00.000Z",
-      "firstSeenAt": "2026-12-03T04:57:51.727Z",
-      "outlets": 1,
-      "outletNames": [
-        "Syracuse.com"
-      ],
-      "score": 1.02,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
-    },
-    {
       "id": "d7749f630eaf",
       "cat": "markets",
       "kind": "news",
       "title": "Bitcoin plunges 12% to below $53,000 after tech giants back quantum-resistant encryption",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdFJoWFdtaGRqZnRkN0RXQ2poUEFMZGNjd2JFVmNQNVZfNnRTenhJU2czejVxMWNXWi1VNVpsc29YcThnbFE1bWdFcEduTk5lQ0dpaW52MVBNZ19UY0lBSFZlMXFoVzdDTzR2alBMNW1iaGJnaWlJSnRiWF9oNWdlWTVvOWgwTEs1ZnE0LUxzMXh4MVVITW9zRVRmb0tHa2NpU242aE1oY0xrTmg0ZWxNOHlJSlBjQTlQTEZJVlhZQk0?oc=5",
       "source": "Anadolu Ajansı",
-      "publishedAt": "2026-12-03T10:41:32.000Z",
+      "publishedAt": "2026-12-03T10:41:06.000Z",
       "latestAt": "2026-12-03T10:41:32.000Z",
       "firstSeenAt": "2026-12-03T10:43:49.376Z",
       "outlets": 1,
       "outletNames": [
         "Anadolu Ajansı"
-      ],
-      "score": 1
-    },
-    {
-      "id": "147112914993",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin plunges 10% amid quantum computing fears as gold reverses losses",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSmtMTHRzZHNtMjlWRThFd3pMZTBqOHJlcVJHT2RoUHlKY3UyT2o1WEZQbWZQOW05TXQxN2pUbGd0b3ROSDJYVzZlS2N4NDNRb0tzdkRYQUxOWUhkYy14WmZ4dGVsTXQ3QkV0dnhIRkNwZGkwc1NQV2hzNVJ1dktHU0FpcS1pYlhudU5RX1B1LW94NldjeVR2dUt4QXE0UVprblVET1hBd2tkNWoyT3pVRnBjUVlfX2Fy?oc=5",
-      "source": "Türkiye Today",
-      "publishedAt": "2026-12-03T10:34:10.000Z",
-      "latestAt": "2026-12-03T10:34:10.000Z",
-      "firstSeenAt": "2026-12-03T10:43:49.376Z",
-      "outlets": 1,
-      "outletNames": [
-        "Türkiye Today"
       ],
       "score": 1
     },
@@ -1744,38 +1747,6 @@
       "outlets": 1,
       "outletNames": [
         "Indian PSU"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2d7eed934ca0",
-      "cat": "grid",
-      "kind": "news",
-      "title": "NIPSCO to hold public hearing in response to August storm after largest power outage",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOYjBxWk11aTdrX3FkRE5paF9OUXNqNGE3X3pzaTJBWFNMcWFwOTRhdHpyMUx0T1ZqcXU2OC1IdkFEMGhISzF1S3ZHOEUzRWRyc2F4U0wxd2xyVTBDY2FCVlpJc2NUSVZwNVJwOTNlVGVST2ZaZmhCS2ZfYmpsOUhCTVE4STAyVi0xdExBR0d2UTk4WC1xTzlZR05BMjZiY2JjZm1vajNoRDBPaVVLTXozU2g2UXNFOE0xRGF5V0hyN2Z0aUxpZzJlSEphQW4wbW81NG1OMTl1c3BBYUFlMFhOUjJrWG5aRmoycVFfbi1oQ1BSQklnYWxYR19mZ2p2RlVJNWRpdWN1Q2Rubk1EUEttTTNHelU4UUNWSWVHOG9sYk1Lb3BOd0J0NXR3RWczaUxlMk0yeEZVdUtQLWZLYXVJQ0RkMVYtOXduR1BCYkI2eHc?oc=5",
-      "source": "WSBT",
-      "publishedAt": "2026-12-03T10:32:23.000Z",
-      "latestAt": "2026-12-03T10:32:23.000Z",
-      "firstSeenAt": "2026-12-03T10:43:49.376Z",
-      "outlets": 1,
-      "outletNames": [
-        "WSBT"
-      ],
-      "score": 1
-    },
-    {
-      "id": "b03335ccdd3b",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin Plunges 10% as NSA, Big Tech Urge Quantum-Proof Encryption",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT0VNNThSa01Zc1JKM1ZsRU96SlRVLXBVVWczcEY5bkhfTU1XSVEyMGVDckVvTnUwSUlRY3c5VHVQN080NUJCam1laEFlRUJ6OXNZMkVqTlBIME9WSlpCWmtVTDFWT3UtMTVsX1l1MUp3ZHk0ZjJRU3lzeHBMQTczd0tTdUE3SFRFYkxXbnhwNEM5OHNxRWFoRA?oc=5",
-      "source": "unchainedcrypto.com",
-      "publishedAt": "2026-12-03T10:30:00.000Z",
-      "latestAt": "2026-12-03T10:30:00.000Z",
-      "firstSeenAt": "2026-12-03T10:43:49.376Z",
-      "outlets": 1,
-      "outletNames": [
-        "unchainedcrypto.com"
       ],
       "score": 1
     },
@@ -1946,6 +1917,22 @@
       "score": 0.98
     },
     {
+      "id": "33bc68d3342b",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Northern lights may reach northern Michigan and Maine during a minor storm Friday",
+      "url": "https://www.msn.com/en-us/news/other/northern-lights-may-reach-northern-michigan-and-maine-during-a-minor-storm-friday/ar-AA2iLuTR",
+      "source": "Morning Overview on MSN",
+      "publishedAt": "2026-12-03T02:20:00.000Z",
+      "latestAt": "2026-12-03T02:20:00.000Z",
+      "firstSeenAt": "2026-12-03T10:58:57.036Z",
+      "outlets": 1,
+      "outletNames": [
+        "Morning Overview on MSN"
+      ],
+      "score": 0.86
+    },
+    {
       "id": "32222719b98e",
       "cat": "space",
       "kind": "news",
@@ -1962,6 +1949,24 @@
       "score": 0.86
     },
     {
+      "id": "9ea7719daae6",
+      "cat": "earth",
+      "kind": "news",
+      "title": "A magnitude 9.5 earthquake struck Chile - the largest ever recorded came from the Pacific Ring of Fire",
+      "url": "https://www.msn.com/en-ca/news/other/a-magnitude-9-5-earthquake-struck-chile-the-largest-ever-recorded-came-from-the-pacific-ring-of-fire/vi-AA2gIP0B",
+      "source": "Places on MSN",
+      "publishedAt": "2026-12-03T00:26:00.000Z",
+      "latestAt": "2026-12-03T00:26:00.000Z",
+      "firstSeenAt": "2026-12-03T10:58:57.036Z",
+      "outlets": 1,
+      "outletNames": [
+        "Places on MSN"
+      ],
+      "score": 0.82,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "3f99b2a2a3e3",
       "cat": "ai",
       "kind": "news",
@@ -1969,7 +1974,7 @@
       "url": "https://www.jkn.co.kr/editions/english/status/chatgpt",
       "source": "JKN",
       "publishedAt": "2026-12-02T15:36:00.000Z",
-      "latestAt": "2026-12-02T15:36:00.000Z",
+      "latestAt": "2026-12-03T02:38:00.000Z",
       "firstSeenAt": "2026-12-03T05:28:09.211Z",
       "outlets": 1,
       "outletNames": [
