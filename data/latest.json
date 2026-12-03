@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-03T22:46:12.610Z",
+  "buildTime": "2026-12-03T23:01:12.323Z",
   "etDate": "2026-12-03",
-  "etStamp": "2026-12-03 17:46 ET",
+  "etStamp": "2026-12-03 18:01 ET",
   "score": 85,
   "fired": [
     "flights",
@@ -55,16 +55,16 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1372,
-  "lastSuccessAt": "2026-12-03T22:46:12.610Z",
+  "headlinesRead": 419,
+  "lastSuccessAt": "2026-12-03T23:01:12.323Z",
   "rollingFallback": false,
   "cats": {
     "markets": 12,
-    "flights": 24,
+    "flights": 25,
     "earth": 5,
     "space": 4,
     "grid": 9,
-    "hacks": 20,
+    "hacks": 19,
     "germs": 4,
     "sun": 4,
     "ai": 4,
@@ -92,7 +92,9 @@
       "sizeM": 14.2,
       "size": "a house",
       "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20WZ4",
-      "upcoming": true
+      "upcoming": true,
+      "stale": true,
+      "staleSince": "2026-12-03T22:46:12.610Z"
     },
     "faa": {
       "groundStops": [],
@@ -186,20 +188,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1064,
-      "error": null,
-      "lastOkAt": "2026-12-03T22:46:12.610Z"
+      "count": 118,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
+      "lastOkAt": "2026-12-03T23:01:12.323Z"
     },
     "bing": {
       "ok": true,
-      "count": 275,
+      "count": 269,
       "error": null,
-      "lastOkAt": "2026-12-03T22:46:12.610Z"
+      "lastOkAt": "2026-12-03T23:01:12.323Z"
     },
     "gdelt": {
       "ok": false,
@@ -211,55 +213,56 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-03T22:46:12.610Z"
+      "lastOkAt": "2026-12-03T23:01:12.323Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T22:46:12.610Z"
+      "lastOkAt": "2026-12-03T23:01:12.323Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T22:46:12.610Z"
+      "lastOkAt": "2026-12-03T23:01:12.323Z"
     },
     "jpl": {
-      "ok": true,
-      "count": 1,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 504",
       "lastOkAt": "2026-12-03T22:46:12.610Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T22:46:12.610Z"
+      "lastOkAt": "2026-12-03T23:01:12.323Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T22:46:12.610Z"
+      "lastOkAt": "2026-12-03T23:01:12.323Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T22:46:12.610Z"
+      "lastOkAt": "2026-12-03T22:46:12.610Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T22:46:12.610Z"
+      "lastOkAt": "2026-12-03T23:01:12.323Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T22:46:12.610Z"
+      "lastOkAt": "2026-12-03T23:01:12.323Z"
     }
   },
   "stories": [
@@ -309,6 +312,45 @@
         "MLQ.ai"
       ],
       "score": 4.9
+    },
+    {
+      "id": "1d538f94df19",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin plunges 10% as quantum security worries grow",
+      "url": "https://www.msn.com/en-us/money/markets/bitcoin-plunges-10-as-quantum-security-worries-grow/ar-AA2iLs0X",
+      "source": "CNBC on MSN",
+      "publishedAt": "2026-12-03T02:19:36.000Z",
+      "latestAt": "2026-12-03T21:32:00.000Z",
+      "firstSeenAt": "2026-12-03T10:28:49.021Z",
+      "outlets": 24,
+      "outletNames": [
+        "CNBC",
+        "Bol News",
+        "Dimsum Daily",
+        "CNBC Africa",
+        "OregonLive.com",
+        "Newsmax",
+        "Türkiye Today",
+        "Gulf News",
+        "MLQ.ai",
+        "Khaleej Times",
+        "marketscreener.com",
+        "HESPRESS English - Morocco News",
+        "Moneycontrol.com",
+        "The 420.in",
+        "Stockhouse",
+        "kalkine.ca",
+        "Yahoo Finance",
+        "Morningstar",
+        "tippinsights",
+        "The New York Times",
+        "www.tmgm.com",
+        "Qatar Tribune",
+        "CNN on MSN",
+        "Briefs Finance"
+      ],
+      "score": 4.83
     },
     {
       "id": "sig:faa-stop:DEN:2026-12-03",
@@ -425,39 +467,6 @@
       "trending": 200,
       "trendTerm": "delta air lines it outage",
       "score": 4.24
-    },
-    {
-      "id": "045b34025d56",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin plunges to 2-year low as AI discoveries raise fears about internet security",
-      "url": "https://www.oregonlive.com/business/2026/12/bitcoin-plunges-to-2-year-low-as-ai-discoveries-raise-fears-about-internet-security.html",
-      "source": "OregonLive.com",
-      "publishedAt": "2026-12-03T05:32:00.000Z",
-      "latestAt": "2026-12-03T21:32:00.000Z",
-      "firstSeenAt": "2026-12-03T22:46:12.610Z",
-      "outlets": 18,
-      "outletNames": [
-        "OregonLive.com",
-        "Newsmax",
-        "Türkiye Today",
-        "Gulf News",
-        "MLQ.ai",
-        "Khaleej Times",
-        "marketscreener.com",
-        "HESPRESS English - Morocco News",
-        "Moneycontrol.com",
-        "The 420.in",
-        "Stockhouse",
-        "kalkine.ca",
-        "Yahoo Finance",
-        "Morningstar",
-        "tippinsights",
-        "The New York Times",
-        "www.tmgm.com",
-        "Qatar Tribune"
-      ],
-      "score": 3.68
     },
     {
       "id": "sig:quake:aka2026xxljau",
@@ -679,25 +688,6 @@
       }
     },
     {
-      "id": "1d538f94df19",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin plunges 10% as quantum security worries grow",
-      "url": "https://www.msn.com/en-us/money/markets/bitcoin-plunges-10-as-quantum-security-worries-grow/ar-AA2iLs0X",
-      "source": "CNBC on MSN",
-      "publishedAt": "2026-12-03T02:19:36.000Z",
-      "latestAt": "2026-12-03T18:29:12.000Z",
-      "firstSeenAt": "2026-12-03T10:28:49.021Z",
-      "outlets": 4,
-      "outletNames": [
-        "CNBC",
-        "Bol News",
-        "Dimsum Daily",
-        "CNBC Africa"
-      ],
-      "score": 2.59
-    },
-    {
       "id": "c5699407f36f",
       "cat": "markets",
       "kind": "news",
@@ -891,6 +881,23 @@
       "score": 1.95
     },
     {
+      "id": "e01248b2a230",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Twenty One Capital buys $5M in bitcoin during market selloff",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVVh2dWJaTUh6Ry1BakdKTTBzakt0akQ1RklVUUFxUzFlRzFfNFBIMDhlbWVWZUU2T2E3Qk96RzA2SFBkU3doek1nNmF4Y2FRVmtLdjgwZ1d4cllQbjNTcThzbXIyTmt5Tnp6T2stSTRGRS0wWTVzd2VaeEc1aUZTZlZjYzR1amxIX1dGNXM5NGZoQU9mSmRodW5VZFNXaC1iT1RWZF9jbVhKN2tSWnRtaFdqcGczT1pqOUNTSFFn?oc=5",
+      "source": "StreetInsider",
+      "publishedAt": "2026-12-03T18:38:07.000Z",
+      "latestAt": "2026-12-03T20:02:25.000Z",
+      "firstSeenAt": "2026-12-03T20:30:37.437Z",
+      "outlets": 2,
+      "outletNames": [
+        "StreetInsider",
+        "www.tokenpost.com"
+      ],
+      "score": 1.94
+    },
+    {
       "id": "c730c071758a",
       "cat": "grid",
       "kind": "news",
@@ -1033,23 +1040,6 @@
         "cedarnews.net"
       ],
       "score": 2.16
-    },
-    {
-      "id": "e01248b2a230",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Twenty One Capital buys $5M in bitcoin during market selloff",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVVh2dWJaTUh6Ry1BakdKTTBzakt0akQ1RklVUUFxUzFlRzFfNFBIMDhlbWVWZUU2T2E3Qk96RzA2SFBkU3doek1nNmF4Y2FRVmtLdjgwZ1d4cllQbjNTcThzbXIyTmt5Tnp6T2stSTRGRS0wWTVzd2VaeEc1aUZTZlZjYzR1amxIX1dGNXM5NGZoQU9mSmRodW5VZFNXaC1iT1RWZF9jbVhKN2tSWnRtaFdqcGczT1pqOUNTSFFn?oc=5",
-      "source": "StreetInsider",
-      "publishedAt": "2026-12-03T18:38:07.000Z",
-      "latestAt": "2026-12-03T20:02:25.000Z",
-      "firstSeenAt": "2026-12-03T20:30:37.437Z",
-      "outlets": 2,
-      "outletNames": [
-        "StreetInsider",
-        "www.tokenpost.com"
-      ],
-      "score": 1.94
     },
     {
       "id": "9a88e7e36d6f",
@@ -1394,6 +1384,23 @@
       "score": 1.6,
       "quiet": true,
       "quietReason": "headline mentions tornado"
+    },
+    {
+      "id": "77371fbb3584",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed",
+      "url": "https://www.foxbusiness.com/lifestyle/delta-air-lines-hit-second-technology-outage-two-weeks-early-morning-flights-delayed",
+      "source": "Fox Business",
+      "publishedAt": "2026-12-03T05:25:00.000Z",
+      "latestAt": "2026-12-03T06:30:00.000Z",
+      "firstSeenAt": "2026-12-03T23:01:12.323Z",
+      "outlets": 2,
+      "outletNames": [
+        "Fox Business",
+        "Daily Jang"
+      ],
+      "score": 1.41
     },
     {
       "id": "66a60295f496",
@@ -1796,20 +1803,20 @@
       "score": 1.2
     },
     {
-      "id": "ea77a523e0ba",
-      "cat": "hacks",
+      "id": "3c2e6ade0f53",
+      "cat": "internet",
       "kind": "news",
-      "title": "European Commission systems go down weeks after major cyberattack, cause unclear",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXhqYWNoLS04U045aEw2djhoQ0cwTFJaRGJZaXZoaVJ2ZXpZaURSME9FMGFkRURkZHNMeFQyeXJvdFB2a1dpWFlaalc0bHVGRzRud3l6b3JBWWhMTVF2cjZjaHhfMlM3bFJIMDNMblBsYVBHQjFNZkdaTXk1LVc3X0JIQ3Z5N29qcmF1UkszdlZaSTdqY0d5S2VlY0R2emVLN291Y0prUHRyV01NalN1TXRFcmtmcUU?oc=5",
-      "source": "ProtoThema English",
-      "publishedAt": "2026-12-03T11:22:39.000Z",
-      "latestAt": "2026-12-03T11:22:39.000Z",
-      "firstSeenAt": "2026-12-03T21:15:47.562Z",
+      "title": "European Commission faces major IT outage affecting thousands of employees",
+      "url": "https://www.azernews.az/region/268619.html",
+      "source": "AzerNews",
+      "publishedAt": "2026-12-03T13:44:00.000Z",
+      "latestAt": "2026-12-03T13:44:00.000Z",
+      "firstSeenAt": "2026-12-03T23:01:12.323Z",
       "outlets": 1,
       "outletNames": [
-        "ProtoThema English"
+        "AzerNews"
       ],
-      "score": 1.17
+      "score": 1.18
     },
     {
       "id": "408b295c677e",
@@ -1858,6 +1865,22 @@
         "The Sun"
       ],
       "score": 1.06
+    },
+    {
+      "id": "8900f4614b18",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GVjh0Z0gzcFpfSzY2aU5CdlJ6b0lOcWRFaW9PUUZwTDFRc0U5LVQzeVBQQVdmdk05aFJNXy1zaU40MU4xWFp1dER4NDhKM1FVc1FCb1hCckM?oc=5",
+      "source": "Cryptonews.net",
+      "publishedAt": "2026-12-03T22:49:06.000Z",
+      "latestAt": "2026-12-03T22:49:06.000Z",
+      "firstSeenAt": "2026-12-03T23:01:12.323Z",
+      "outlets": 1,
+      "outletNames": [
+        "Cryptonews.net"
+      ],
+      "score": 1
     },
     {
       "id": "6f034d7c6a10",
@@ -1952,22 +1975,6 @@
       "outlets": 1,
       "outletNames": [
         "NTD News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "5abaa61145f5",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, App Login, Inbox Loading, Sending and Receiving Issues | Check Latest Downdetector Status",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOOGtCY3Fxa2ZCRWNMSGRLSjBFaHR2U0s5cTJrNkM1NTItRU1ZbFFFVEVHcW5kR2pKS0pJZURlV0g5M3FTaHJneHlWal90VUVNalllai10clNtWW9BdkFPLWtPanZGYkJWWkpGWmgyaEQ2S0VQTThja0p5VnY2LUJVaUI5aU5hMXRubHJYOW1VeHBUOUNnTnpBazZHeHVBUXJCU1ZxR3dRczRmWDhNSVNhb2ROLXQ1SWU5bXJnWV9QRWo4OXBCVXdtS3p5WFRkakRxQ193ZFNaeHZhUXIydUx1V1ozWDVYaHE1YnY1Y2ktOWNaS3pncjJTby1scExRb3pkT1dUd1N6ZFhXSmJrazBJdERGQnJjUkdMR0R6QnYtQUcyZmRDWnRrc3pTY3MwVjlXZE5GelJWVDF5NUVxWVhZ0gHEAkFVX3lxTE81ZDFyQ3lCS3JVX1I0d3k4VjM4aFZ5OHF6U2tIUFZ0UVVlU3lhV0s2VHRHazVjYVlSX29LTFVHSUJGUS1JTDEyb2ltenVBOVZfa1VWd1c0NlJ6azlMbUlRN2dPSTh1VVJvMVQ1cmxySlJ0VFh3aE1FN01lZEtLQUxrOG1GV3huLUQ4V0dLSmkxVW1LSEFibFZVVTB0NzQxeTdIUUVET0lSOXozR2ZlRjhLclZ6V2RUd3JUdk9aNktaWGdwQUJRZmtZcmRCY0hSclFMbGZncnp4OS1SMVNUYmszYXkwbUlRUVE3SzZkamRUWnk2VEJPR1ZKZUVDLXhYN29keXJBQUtHRXNqNXp4NkRpVjRTRmJsamU2YVhaTFptMVNpU3o0VDFOM25MdWZGeGZmeEotNkdSd2wtYUx3eFdielJxcQ?oc=5",
-      "source": "The Sunday Guardian",
-      "publishedAt": "2026-12-03T17:24:03.000Z",
-      "latestAt": "2026-12-03T17:25:07.000Z",
-      "firstSeenAt": "2026-12-03T17:30:05.156Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Sunday Guardian"
       ],
       "score": 1
     },
