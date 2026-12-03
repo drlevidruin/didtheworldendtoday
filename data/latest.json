@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-03T23:31:16.822Z",
+  "buildTime": "2026-12-03T23:46:16.239Z",
   "etDate": "2026-12-03",
-  "etStamp": "2026-12-03 18:31 ET",
+  "etStamp": "2026-12-03 18:46 ET",
   "score": 85,
   "fired": [
     "flights",
@@ -55,12 +55,12 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 644,
-  "lastSuccessAt": "2026-12-03T23:31:16.822Z",
+  "headlinesRead": 1053,
+  "lastSuccessAt": "2026-12-03T23:46:16.239Z",
   "rollingFallback": false,
   "cats": {
-    "markets": 12,
-    "flights": 24,
+    "markets": 11,
+    "flights": 25,
     "earth": 4,
     "space": 4,
     "grid": 9,
@@ -186,84 +186,124 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 339,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 10 of 26 queries)",
-      "lastOkAt": "2026-12-03T23:31:16.822Z"
+      "count": 747,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 15 of 26 queries)",
+      "lastOkAt": "2026-12-03T23:46:16.239Z"
     },
     "bing": {
       "ok": true,
-      "count": 273,
+      "count": 272,
       "error": null,
-      "lastOkAt": "2026-12-03T23:31:16.822Z"
+      "lastOkAt": "2026-12-03T23:46:16.239Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-03T14:29:29.920Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-03T23:31:16.822Z"
+      "lastOkAt": "2026-12-03T23:46:16.239Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T23:31:16.822Z"
+      "lastOkAt": "2026-12-03T23:46:16.239Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T23:31:16.822Z"
+      "lastOkAt": "2026-12-03T23:46:16.239Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-03T23:31:16.822Z"
+      "lastOkAt": "2026-12-03T23:46:16.239Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T23:31:16.822Z"
+      "lastOkAt": "2026-12-03T23:46:16.239Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T23:31:16.822Z"
+      "lastOkAt": "2026-12-03T23:46:16.239Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-03T22:46:12.610Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-03T23:46:16.239Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T23:31:16.822Z"
+      "lastOkAt": "2026-12-03T23:46:16.239Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T23:31:16.822Z"
+      "lastOkAt": "2026-12-03T23:46:16.239Z"
     }
   },
   "stories": [
+    {
+      "id": "1d538f94df19",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin plunges 10% as quantum security worries grow",
+      "url": "https://www.msn.com/en-us/money/markets/bitcoin-plunges-10-as-quantum-security-worries-grow/ar-AA2iLs0X",
+      "source": "CNBC on MSN",
+      "publishedAt": "2026-12-03T02:19:36.000Z",
+      "latestAt": "2026-12-03T23:30:01.000Z",
+      "firstSeenAt": "2026-12-03T10:28:49.021Z",
+      "outlets": 26,
+      "outletNames": [
+        "CNBC",
+        "Bol News",
+        "Dimsum Daily",
+        "CNBC Africa",
+        "OregonLive.com",
+        "Newsmax",
+        "Türkiye Today",
+        "Gulf News",
+        "MLQ.ai",
+        "Khaleej Times",
+        "marketscreener.com",
+        "HESPRESS English - Morocco News",
+        "Moneycontrol.com",
+        "The 420.in",
+        "Stockhouse",
+        "kalkine.ca",
+        "Yahoo Finance",
+        "Morningstar",
+        "tippinsights",
+        "The New York Times",
+        "www.tmgm.com",
+        "Qatar Tribune",
+        "CNN on MSN",
+        "Briefs Finance",
+        "GuruFocus",
+        "The Motley Fool"
+      ],
+      "score": 4.93
+    },
     {
       "id": "4899278e9034",
       "cat": "markets",
@@ -310,46 +350,6 @@
         "MLQ.ai"
       ],
       "score": 4.9
-    },
-    {
-      "id": "1d538f94df19",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin plunges 10% as quantum security worries grow",
-      "url": "https://www.msn.com/en-us/money/markets/bitcoin-plunges-10-as-quantum-security-worries-grow/ar-AA2iLs0X",
-      "source": "CNBC on MSN",
-      "publishedAt": "2026-12-03T02:19:36.000Z",
-      "latestAt": "2026-12-03T21:32:00.000Z",
-      "firstSeenAt": "2026-12-03T10:28:49.021Z",
-      "outlets": 25,
-      "outletNames": [
-        "CNBC",
-        "Bol News",
-        "Dimsum Daily",
-        "CNBC Africa",
-        "OregonLive.com",
-        "Newsmax",
-        "Türkiye Today",
-        "Gulf News",
-        "MLQ.ai",
-        "Khaleej Times",
-        "marketscreener.com",
-        "HESPRESS English - Morocco News",
-        "Moneycontrol.com",
-        "The 420.in",
-        "Stockhouse",
-        "kalkine.ca",
-        "Yahoo Finance",
-        "Morningstar",
-        "tippinsights",
-        "The New York Times",
-        "www.tmgm.com",
-        "Qatar Tribune",
-        "CNN on MSN",
-        "Briefs Finance",
-        "GuruFocus"
-      ],
-      "score": 4.88
     },
     {
       "id": "sig:faa-stop:DEN:2026-12-03",
@@ -579,6 +579,28 @@
       "score": 3.06
     },
     {
+      "id": "a5f9c2b429c8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers have a new AI tool called ARTEX that is causing chaos",
+      "url": "https://www.msn.com/en-us/video/other/hackers-have-a-new-ai-tool-called-artex-that-is-causing-chaos/vi-AA2iOvc2",
+      "source": "12news.com on MSN",
+      "publishedAt": "2026-12-03T08:06:00.000Z",
+      "latestAt": "2026-12-03T23:06:00.000Z",
+      "firstSeenAt": "2026-12-03T23:16:21.731Z",
+      "outlets": 7,
+      "outletNames": [
+        "12news.com on MSN",
+        "ABC10",
+        "WTHR",
+        "WUSA9",
+        "weareiowa.com",
+        "9news.com",
+        "NEWS CENTER Maine"
+      ],
+      "score": 2.84
+    },
+    {
       "id": "7539706c2e47",
       "cat": "hacks",
       "kind": "news",
@@ -594,27 +616,6 @@
         "varindia"
       ],
       "score": 2.79
-    },
-    {
-      "id": "039f99ed7ce6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "UK to enact ransomware payments ban for public sector and critical infrastructure",
-      "url": "https://www.yahoo.com/news/world/articles/uk-enact-ransomware-payments-ban-154702174.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-03T02:47:00.000Z",
-      "latestAt": "2026-12-03T19:00:09.000Z",
-      "firstSeenAt": "2026-12-03T17:00:16.445Z",
-      "outlets": 6,
-      "outletNames": [
-        "Help Net Security",
-        "Cybersecurity Dive",
-        "Yahoo",
-        "LinkedIn",
-        "Counter Terror Business",
-        "Mezha.net"
-      ],
-      "score": 2.74
     },
     {
       "id": "50858f7c6cb2",
@@ -708,25 +709,25 @@
       "score": 2.82
     },
     {
-      "id": "a5f9c2b429c8",
+      "id": "039f99ed7ce6",
       "cat": "hacks",
       "kind": "news",
-      "title": "Hackers have a new AI tool called ARTEX that is causing chaos",
-      "url": "https://www.msn.com/en-us/video/other/hackers-have-a-new-ai-tool-called-artex-that-is-causing-chaos/vi-AA2iOvc2",
-      "source": "12news.com on MSN",
-      "publishedAt": "2026-12-03T08:06:00.000Z",
-      "latestAt": "2026-12-03T23:06:00.000Z",
-      "firstSeenAt": "2026-12-03T23:16:21.731Z",
+      "title": "UK to enact ransomware payments ban for public sector and critical infrastructure",
+      "url": "https://www.yahoo.com/news/world/articles/uk-enact-ransomware-payments-ban-154702174.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-03T02:47:00.000Z",
+      "latestAt": "2026-12-03T19:00:09.000Z",
+      "firstSeenAt": "2026-12-03T17:00:16.445Z",
       "outlets": 6,
       "outletNames": [
-        "12news.com on MSN",
-        "ABC10",
-        "WTHR",
-        "WUSA9",
-        "weareiowa.com",
-        "9news.com"
+        "Help Net Security",
+        "Cybersecurity Dive",
+        "Yahoo",
+        "LinkedIn",
+        "Counter Terror Business",
+        "Mezha.net"
       ],
-      "score": 2.68
+      "score": 2.74
     },
     {
       "id": "01e4e74d2586",
@@ -879,7 +880,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZTZmRm5FQnA4N0dpMXhidzRTTURETGdlQ3VBM3pGVDhYNVE4bWJiR3gzTW9pQW5VT0NQcGlOdVFuM0o5MFl3RHF4dzJlcXJXcmtRUlV0cWFIeUp6Y05OdUlGR1lTVERhYlhNZXpjMG9BbmF2TnAwZTRudmNiYjktejQzMTFDdw?oc=5",
       "source": "WBFF",
       "publishedAt": "2026-12-03T13:48:29.000Z",
-      "latestAt": "2026-12-03T20:03:45.000Z",
+      "latestAt": "2026-12-03T23:03:45.000Z",
       "firstSeenAt": "2026-12-03T13:59:25.389Z",
       "outlets": 2,
       "outletNames": [
@@ -1334,7 +1335,7 @@
       "url": "https://www.thestar.com/news/canada/globe-and-mail-warns-subscribers-personal-information-may-have-been-exposed-in-data-breach/article_848bc4ec-9fff-4797-b166-1894aa244536.html",
       "source": "The Star",
       "publishedAt": "2026-12-03T12:00:00.000Z",
-      "latestAt": "2026-12-03T21:21:29.000Z",
+      "latestAt": "2026-12-03T23:15:04.000Z",
       "firstSeenAt": "2026-12-03T21:00:43.459Z",
       "outlets": 2,
       "outletNames": [
@@ -1431,6 +1432,38 @@
       "quietReason": "headline mentions tornado"
     },
     {
+      "id": "e9fa1f1eb036",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA’s latest failure puts major contractor under scrutiny",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmVxRkJuT3lRMkh4OGpnZ1RzMV8zWldZb2lEajRqT3dGS1BWX3lGbGhxVEticy15RHcwNFpBeG9uV0RkbmhaYjcwSmxkUVI0UVNhTjJpdHBZOVdhSldYdDlVZTIyd0ExOXNBVWJRakFfQmhhN0hjemtNUHNXZGdyX25WMXR1SHFYOE01TXU3Tlh2bDRTU0E?oc=5",
+      "source": "TheStreet",
+      "publishedAt": "2026-12-03T23:37:00.000Z",
+      "latestAt": "2026-12-03T23:37:00.000Z",
+      "firstSeenAt": "2026-12-03T23:46:16.239Z",
+      "outlets": 1,
+      "outletNames": [
+        "TheStreet"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "322afa238844",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyber spy agency says ‘serious’ data breach limited to Global Affairs",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1czeHJFWC1ueXhScFI2Mmo4Ukw0c1dkVW5iaVJSbGdIc21rYzJoaGVUUktMRWNQVl91Q1VYaE1rMDNoWGplMkIyak1IdkJ5Nm5ocEYyaDBOYU1RNF9Wa2djdjRFNVdWYXRQNHBqRkF5TnBvQXltZUlZTjV3S1did0I5WHdrYmdkT3hPMDY3djVSVjZ3NHppUTlPeF9IN1hUNlFOSVoxM1pocjA5d1ItSHhkNDhTUjA?oc=5",
+      "source": "National Post",
+      "publishedAt": "2026-12-03T23:33:46.000Z",
+      "latestAt": "2026-12-03T23:33:46.000Z",
+      "firstSeenAt": "2026-12-03T23:46:16.239Z",
+      "outlets": 1,
+      "outletNames": [
+        "National Post"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "66a60295f496",
       "cat": "hacks",
       "kind": "news",
@@ -1491,23 +1524,6 @@
       "outlets": 1,
       "outletNames": [
         "Nacionale"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "77371fbb3584",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed",
-      "url": "https://www.foxbusiness.com/lifestyle/delta-air-lines-hit-second-technology-outage-two-weeks-early-morning-flights-delayed",
-      "source": "Fox Business",
-      "publishedAt": "2026-12-03T05:25:00.000Z",
-      "latestAt": "2026-12-03T06:30:00.000Z",
-      "firstSeenAt": "2026-12-03T23:31:16.822Z",
-      "outlets": 2,
-      "outletNames": [
-        "Fox Business",
-        "Daily Jang"
       ],
       "score": 1.4
     },
@@ -1800,6 +1816,22 @@
       "score": 1.27
     },
     {
+      "id": "0a892dd026f8",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Nationwide FAA ground stop disrupts travel out of Lynchburg Regional Airport",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdFZtdVR6THd5aXFRX29pUnhZRTMzbkx2T1I3VjgzZ291SEpvNWJkYTB3dER6ZF95UThjY3ZrT3ZDM0J4SHQ5ZVN5VDFVNHZDNXZGQjRLM25aQzI0bjkwWV9iMnRwSzgwQ3dKVU9GUzRhQWJfNTA5WDhfallsWktqamdmQ1pXeVlCT1hpNkd4ZmRSeExNMzNDT0Rsa256T0tWZXFrU05ZcVVNZXJMTnpaS1YwcEgxZnpiQUpCbksyN0tWRGxtYlVUUG5kNU9scm8?oc=5",
+      "source": "WSET",
+      "publishedAt": "2026-12-03T16:56:58.000Z",
+      "latestAt": "2026-12-03T16:56:58.000Z",
+      "firstSeenAt": "2026-12-03T23:46:16.239Z",
+      "outlets": 1,
+      "outletNames": [
+        "WSET"
+      ],
+      "score": 1.24
+    },
+    {
       "id": "a4711297becf",
       "cat": "flights",
       "kind": "news",
@@ -1880,22 +1912,6 @@
       "score": 1.18
     },
     {
-      "id": "ea77a523e0ba",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "European Commission systems go down weeks after major cyberattack, cause unclear",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXhqYWNoLS04U045aEw2djhoQ0cwTFJaRGJZaXZoaVJ2ZXpZaURSME9FMGFkRURkZHNMeFQyeXJvdFB2a1dpWFlaalc0bHVGRzRud3l6b3JBWWhMTVF2cjZjaHhfMlM3bFJIMDNMblBsYVBHQjFNZkdaTXk1LVc3X0JIQ3Z5N29qcmF1UkszdlZaSTdqY0d5S2VlY0R2emVLN291Y0prUHRyV01NalN1TXRFcmtmcUU?oc=5",
-      "source": "ProtoThema English",
-      "publishedAt": "2026-12-03T11:22:39.000Z",
-      "latestAt": "2026-12-03T11:22:39.000Z",
-      "firstSeenAt": "2026-12-03T23:16:21.731Z",
-      "outlets": 1,
-      "outletNames": [
-        "ProtoThema English"
-      ],
-      "score": 1.12
-    },
-    {
       "id": "408b295c677e",
       "cat": "flights",
       "kind": "news",
@@ -1928,36 +1944,20 @@
       "score": 1.09
     },
     {
-      "id": "d0608ed0e291",
+      "id": "7e2b4f569383",
       "cat": "flights",
       "kind": "news",
-      "title": "Delta Air Lines reportedly grounds all flights as its hit with computer outage",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYU1NUVdVN1BCbkFlSGFrZVpvTTNaX2N4WmFCRjhZZ1lOcm9BTlJMMDRUMDFmUmpZT2VBRTF2TndoVFd5RFhvb2tkVGpYWDJnUlBFVlZERkx4VWN5YjZScTNDWVAtdXNFWkMxYzZCOWRKRTJiSWFJbFNaR2lKeU5HbHdTX09NelJrV0FHaW1acFdSRVlpVmpOTGNxSXA?oc=5",
-      "source": "The Sun",
-      "publishedAt": "2026-12-03T07:34:11.000Z",
-      "latestAt": "2026-12-03T07:34:11.000Z",
-      "firstSeenAt": "2026-12-03T22:16:05.499Z",
+      "title": "FAA orders nationwide ground stop at all U.S. airports amid 'extraordinary circumstances'",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZW00UFJOQ1hETVE1Z1RNN3lIcEZwZjh2YzVHbWVwTVV1WHFZUFFnYTNrSTNqYW1IWVNNNlBmWmk2U2VHMEN0akJvS19JN2U5NGhVQzYwenIxZkNjVGF4NmlwRWNpNEJhZHdMbVQ3NUdhaE8xSHEtamFTaV9ONENRVkljZWNFU0FqSXNPQWl6WnhnN2Q1Z0E3eEhJS0FGb2pTeWF2TWpxY2Y5VC1zVkVOWlNFZHNoSl95Ml94WTgxUTdsbUkxVmdfdA?oc=5",
+      "source": "cw34.com",
+      "publishedAt": "2026-12-03T09:34:42.000Z",
+      "latestAt": "2026-12-03T09:34:42.000Z",
+      "firstSeenAt": "2026-12-03T23:46:16.239Z",
       "outlets": 1,
       "outletNames": [
-        "The Sun"
+        "cw34.com"
       ],
-      "score": 1.06
-    },
-    {
-      "id": "8900f4614b18",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GVjh0Z0gzcFpfSzY2aU5CdlJ6b0lOcWRFaW9PUUZwTDFRc0U5LVQzeVBQQVdmdk05aFJNXy1zaU40MU4xWFp1dER4NDhKM1FVc1FCb1hCckM?oc=5",
-      "source": "Cryptonews.net",
-      "publishedAt": "2026-12-03T22:49:06.000Z",
-      "latestAt": "2026-12-03T22:49:06.000Z",
-      "firstSeenAt": "2026-12-03T23:01:12.323Z",
-      "outlets": 1,
-      "outletNames": [
-        "Cryptonews.net"
-      ],
-      "score": 1
+      "score": 1.07
     },
     {
       "id": "6f034d7c6a10",
