@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-03T11:29:07.448Z",
+  "buildTime": "2026-12-03T11:44:01.227Z",
   "etDate": "2026-12-03",
-  "etStamp": "2026-12-03 06:29 ET",
+  "etStamp": "2026-12-03 06:44 ET",
   "score": 81,
   "fired": [
     "flights",
@@ -54,12 +54,12 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1319,
-  "lastSuccessAt": "2026-12-03T11:29:07.448Z",
+  "headlinesRead": 538,
+  "lastSuccessAt": "2026-12-03T11:44:01.227Z",
   "rollingFallback": false,
   "cats": {
-    "weather": 9,
-    "hacks": 26,
+    "weather": 10,
+    "hacks": 25,
     "flights": 25,
     "earth": 4,
     "space": 4,
@@ -106,8 +106,8 @@
         {
           "id": "github",
           "name": "GitHub",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "minor",
+          "description": "Minor Service Outage"
         },
         {
           "id": "cloudflare",
@@ -185,20 +185,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1001,
-      "error": null,
-      "lastOkAt": "2026-12-03T11:29:07.448Z"
+      "count": 324,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 7 of 26 queries)",
+      "lastOkAt": "2026-12-03T11:44:01.227Z"
     },
     "bing": {
       "ok": true,
-      "count": 283,
-      "error": null,
-      "lastOkAt": "2026-12-03T11:29:07.448Z"
+      "count": 179,
+      "error": "10 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-03T11:44:01.227Z"
     },
     "gdelt": {
       "ok": false,
@@ -210,56 +210,55 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-03T11:29:07.448Z"
+      "lastOkAt": "2026-12-03T11:44:01.227Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T11:29:07.448Z"
+      "lastOkAt": "2026-12-03T11:44:01.227Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T11:29:07.448Z"
+      "lastOkAt": "2026-12-03T11:44:01.227Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-03T11:29:07.448Z"
+      "lastOkAt": "2026-12-03T11:44:01.227Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T11:29:07.448Z"
+      "lastOkAt": "2026-12-03T11:44:01.227Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T11:29:07.448Z"
+      "lastOkAt": "2026-12-03T11:44:01.227Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T10:43:49.376Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-03T11:44:01.227Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T11:29:07.448Z"
+      "lastOkAt": "2026-12-03T11:44:01.227Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T11:29:07.448Z"
+      "lastOkAt": "2026-12-03T11:44:01.227Z"
     }
   },
   "stories": [
@@ -373,7 +372,7 @@
       "score": 3.61
     },
     {
-      "id": "ab765c7e6741",
+      "id": "7cb6a5a939b8",
       "cat": "flights",
       "kind": "news",
       "title": "FAA chief: Forced router install caused $2B ground stop",
@@ -697,23 +696,6 @@
       "score": 1.98
     },
     {
-      "id": "4899278e9034",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin plunges 10% to lowest since August 2024",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQWkzWW1CVnpUVjZ2dU4za19ObWVWWW9wQVNwSHZPNklsaW55SWg2b3ZQSEJCT0VWZFd1cDU0WjNvdERmTHRwSHJ3NEdELU1oUzNsQkFES19POHp6NFZhbGxobXB4MG8wZlVTQV9qeFhvUzJ5Q1ZaSTBScUs1T2NaZ2ltVW9rOUJqb0hub1VGaG1tU1pKQkE?oc=5",
-      "source": "Breakingthenews.net",
-      "publishedAt": "2026-12-03T10:05:00.000Z",
-      "latestAt": "2026-12-03T11:20:04.000Z",
-      "firstSeenAt": "2026-12-03T11:29:07.448Z",
-      "outlets": 2,
-      "outletNames": [
-        "Breakingthenews.net",
-        "TRT World"
-      ],
-      "score": 1.95
-    },
-    {
       "id": "91645680bc2c",
       "cat": "grid",
       "kind": "news",
@@ -799,6 +781,23 @@
       "score": 1.73
     },
     {
+      "id": "4899278e9034",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin plunges 12 percent to lowest level since September 2024",
+      "url": "https://www.trtworld.com/article/dae7e691de8d",
+      "source": "TRT World",
+      "publishedAt": "2026-12-03T03:14:00.000Z",
+      "latestAt": "2026-12-03T11:20:04.000Z",
+      "firstSeenAt": "2026-12-03T11:29:07.448Z",
+      "outlets": 2,
+      "outletNames": [
+        "Breakingthenews.net",
+        "TRT World"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "33d622aa4299",
       "cat": "sun",
       "kind": "news",
@@ -882,6 +881,23 @@
         "Yahoo"
       ],
       "score": 1.66
+    },
+    {
+      "id": "ab765c7e6741",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Nationwide ground stop triggered by bad installation, faulty wire, FAA says",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNE5LUXh2UzI0cEhEOUJfTWV3bGdxVDJIc09LV2hoVjA4U1hWWlRDcm1UY3FJam5ZTEc3b0VHYTAyNGJibnNYWU90czZtSFRWS25lNWdlUktzenNjY3JsaFllX0ZnVXlKeWY5MlBYOFJhX2xYT2NEWmNVYmxtUHJIV2hkeG9rVXM5eFd0Yl9wYk9JamdNRHhqSzg0MnQybUZtdkhjRGdvYW5VZjRqWUhEZFdWMnU?oc=5",
+      "source": "The Daily Chronicle",
+      "publishedAt": "2026-12-02T17:23:56.000Z",
+      "latestAt": "2026-12-02T22:30:00.000Z",
+      "firstSeenAt": "2026-12-02T18:26:08.053Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Daily Chronicle",
+        "Arizona Daily Sun"
+      ],
+      "score": 2.75
     },
     {
       "id": "e2b506f3dc35",
@@ -1095,21 +1111,20 @@
       "score": 1.59
     },
     {
-      "id": "01402ffea1f5",
+      "id": "7539706c2e47",
       "cat": "hacks",
       "kind": "news",
-      "title": "UK pensions department says online platform for key benefit service back online after cyberattack",
-      "url": "https://www.channelnewsasia.com/business/uk-pensions-department-says-online-platform-key-benefit-service-back-online-after-cyberattack-6599301",
-      "source": "CNA",
-      "publishedAt": "2026-12-02T11:42:00.000Z",
-      "latestAt": "2026-12-02T21:20:03.000Z",
-      "firstSeenAt": "2026-12-03T00:12:03.682Z",
-      "outlets": 2,
+      "title": "Foxconn hit by data breach, hackers demand massive Rs 139 crore ransom",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWVoRkVKdUd4RVZYY1ZWemdLMlhDaVdSNXNnV1c2R1o1bmFnb082eHd0bTB3Z05xRXJ6dk1uV0IyREZLNS1NRE1WcWE2WU1GYk9vdVFEbnpGdk13OEswdGVieGZxYWJSR1hJeWJjVmg2ekZrOVA2cWx3YzY2RUd5YzVfX19jZTF6N1dEYm1teW1OYnFqVzBzcGpYdF9XeFNGMEtKeGRtMkd0dW1tb3p0bGhqQ3I0bTVGa2VCcW54c2hGWms2aWo2czhJdWdBY2JGV2fSAcgBQVVfeXFMTWR3Zlp1blhrMThwWFBHY2lBZE9VZmhvNENPOGFraFl5bDVVV0YxX2kzZ2c3NHZSS2dlNmJNT3dDRUtpWVByM1RTZklLaWd3UUxEX3dhLXUySnNoZXhvbmtFeHJOQnBENDZkVkhpQ0hOc1ZsRHlUT0JmX2x2Mm1nckplOURaZUlPUkJyWW9Ob25vcmZrdmJCTnBMRUc2R0tBN01DR0hmMTlzejlBeExwWXdNZHhiZWZMS2w1YUpJS2J5ejZGSjl4MUI?oc=5",
+      "source": "India Today",
+      "publishedAt": "2026-12-03T03:49:26.000Z",
+      "latestAt": "2026-12-03T03:49:26.000Z",
+      "firstSeenAt": "2026-12-03T03:57:41.816Z",
+      "outlets": 1,
       "outletNames": [
-        "CNA",
-        "Reuters"
+        "India Today"
       ],
-      "score": 1.58
+      "score": 1.4
     },
     {
       "id": "867a213f7763",
@@ -1206,6 +1221,22 @@
         "CBS News"
       ],
       "score": 1.4
+    },
+    {
+      "id": "60ccec23f3ba",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Why November's Record Heat Shocked Scientists: Earth Topped 2.05 Degrees Celsius",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTl8yZHN2U2FSYTd4WmZtWE5UaTFoUDVXenBnRXh1TnlGWnlvR2lLZVFzN1EwTXRYVzJCUUEtQjQ0dVNiYmRCNmFZN2ZpVzNzbEJhVXFSVE9aeGR3eDJLTGl0R0t1QmZ3Y1dUdi1BUmd5VHdOWUdFTjE4U1dBemVSbW9xNktJZzdWbmlseUdxa0JCTUVzMlZyd0hrX1VYR1FVRDJ0eThVUnduNnNvMkpHdzRfSUhYcC12?oc=5",
+      "source": "Around Prague",
+      "publishedAt": "2026-12-03T11:25:40.000Z",
+      "latestAt": "2026-12-03T11:25:40.000Z",
+      "firstSeenAt": "2026-12-03T11:44:01.227Z",
+      "outlets": 1,
+      "outletNames": [
+        "Around Prague"
+      ],
+      "score": 1.39
     },
     {
       "id": "a046a8a1e39e",
@@ -1460,23 +1491,6 @@
       "outlets": 1,
       "outletNames": [
         "The Mirror"
-      ],
-      "score": 1.32
-    },
-    {
-      "id": "73c0e3be58a3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWc3TXhzbjVSck5tV0draHNCUUN6RGVwQWVIRFhJODJydVc3eXVMN0x4MHN1aXQyRWtrS3N2RTU5My0zbWlFV054UnJ5NkxVcUhsa3FKTDhYTEFZajhHQTREN2VxYU0tYXBEMzRUdE9IVVFid3RsUDJuSEVSVjRPSlJxc0VsNXl4TG1KejNMQ0VsQVJYaThhbWowSzU2TEN5enpoaEtHZEk1Sl9CWTNkY3hn?oc=5",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-02T11:33:56.000Z",
-      "latestAt": "2026-12-03T07:17:06.000Z",
-      "firstSeenAt": "2026-12-03T07:58:21.003Z",
-      "outlets": 2,
-      "outletNames": [
-        "SecurityWeek",
-        "ktnv.com"
       ],
       "score": 1.32
     },
@@ -1738,22 +1752,6 @@
       "score": 1.18
     },
     {
-      "id": "ef6b3a3ac21a",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Nationwide Ground Stop Traced to Faulty Router in Arkansas",
-      "url": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579726/nationwide-ground-stop-traced-to-faulty-router-in-arkansas",
-      "source": "SupplyChainBrain",
-      "publishedAt": "2026-12-02T11:34:00.000Z",
-      "latestAt": "2026-12-02T11:34:00.000Z",
-      "firstSeenAt": "2026-12-02T21:26:35.520Z",
-      "outlets": 1,
-      "outletNames": [
-        "SupplyChainBrain"
-      ],
-      "score": 1.17
-    },
-    {
       "id": "e41bd1d30790",
       "cat": "hacks",
       "kind": "news",
@@ -1800,24 +1798,6 @@
         "FOX 5 Atlanta"
       ],
       "score": 1.02
-    },
-    {
-      "id": "188c804c9baf",
-      "cat": "earth",
-      "kind": "news",
-      "title": "More earthquakes hit Alaska after major quake triggered tsunami warning",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNnU2a3U3bzlpdm5NcGRQU2l4djZEX2d6VG9scWZnblJYZVNySkZVYlZfUGFoYWw2RzcybFk1bjBLX3dlZ0cyZjdiTkR6TTFfWGlrRFNlVV9JM1BFeWUyUTVSTWZfcTJxbGV0MXFmcGpMdENocU95YjRuQjFWNXJGenRTdzBnOHoyTjJjVE1hWHJScjd3blF4NUo0clFoa0NoSXhFdHF3YXV4X2s1bHlDSzB2QUNkM2Rs?oc=5",
-      "source": "Syracuse.com",
-      "publishedAt": "2026-12-02T12:36:00.000Z",
-      "latestAt": "2026-12-02T12:36:00.000Z",
-      "firstSeenAt": "2026-12-03T04:57:51.727Z",
-      "outlets": 1,
-      "outletNames": [
-        "Syracuse.com"
-      ],
-      "score": 1.02,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "cd7465d61980",
@@ -1950,6 +1930,24 @@
         "The Independent"
       ],
       "score": 0.99
+    },
+    {
+      "id": "a7c5f443c6fa",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUUpsWm1pcjYxaHdjMmVrQjUwNUNYTmNRb2FHU0ZrT1ltWFBrZUh1RmcycUN5aUtyYVpjdld1d1lNcVdxWHhMUFVjVldxbnY3TEVBNjBNVl9JNUkzUzNVWUFPWWNPUEx2MC05NlQ3RVVBS0hHN3dFU0dDVGRSdnVJbmhEM0RqYm8?oc=5",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-03T00:58:42.000Z",
+      "latestAt": "2026-12-03T03:03:56.000Z",
+      "firstSeenAt": "2026-12-03T01:27:18.526Z",
+      "outlets": 1,
+      "outletNames": [
+        "The New York Times"
+      ],
+      "score": 0.99,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "cbd5f22644be",
