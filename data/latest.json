@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-03T13:29:27.020Z",
+  "buildTime": "2026-12-03T13:44:21.607Z",
   "etDate": "2026-12-03",
-  "etStamp": "2026-12-03 08:29 ET",
+  "etStamp": "2026-12-03 08:44 ET",
   "score": 87,
   "fired": [
     "flights",
@@ -59,18 +59,18 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1362,
-  "lastSuccessAt": "2026-12-03T13:29:27.020Z",
+  "headlinesRead": 1319,
+  "lastSuccessAt": "2026-12-03T13:44:21.607Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 25,
-    "hacks": 24,
+    "flights": 26,
+    "hacks": 25,
+    "markets": 9,
     "earth": 4,
     "space": 4,
     "internet": 4,
-    "markets": 10,
     "germs": 4,
-    "grid": 10,
+    "grid": 9,
     "sun": 3,
     "weather": 10,
     "ai": 2
@@ -101,7 +101,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 0,
+      "groundDelays": 1,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -179,13 +179,12 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 2,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-        "Officer, 2 children killed in Ocean County, New Jersey; suspect dead in police shootout, authorities say"
+        "US Supreme Court divided over bans on assault-style rifles used in many mass shootings"
       ]
     },
     "holdUntil": null,
@@ -193,81 +192,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1044,
+      "count": 1039,
       "error": null,
-      "lastOkAt": "2026-12-03T13:29:27.020Z"
+      "lastOkAt": "2026-12-03T13:44:21.607Z"
     },
     "bing": {
       "ok": true,
-      "count": 283,
-      "error": null,
-      "lastOkAt": "2026-12-03T13:29:27.020Z"
+      "count": 245,
+      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-03T13:44:21.607Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-03T08:43:35.843Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-03T13:29:27.020Z"
+      "lastOkAt": "2026-12-03T13:44:21.607Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T13:29:27.020Z"
+      "lastOkAt": "2026-12-03T13:44:21.607Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T13:29:27.020Z"
+      "lastOkAt": "2026-12-03T13:44:21.607Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-03T13:29:27.020Z"
+      "lastOkAt": "2026-12-03T13:44:21.607Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T13:29:27.020Z"
+      "lastOkAt": "2026-12-03T13:44:21.607Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T13:29:27.020Z"
+      "lastOkAt": "2026-12-03T13:44:21.607Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-03T12:44:12.572Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-03T13:44:21.607Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T13:29:27.020Z"
+      "lastOkAt": "2026-12-03T13:44:21.607Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-03T13:29:27.020Z"
+      "lastOkAt": "2026-12-03T13:44:21.607Z"
     }
   },
   "stories": [
@@ -335,6 +333,31 @@
         "Analytics India Magazine"
       ],
       "score": 3.72
+    },
+    {
+      "id": "66dbf54d83d4",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin plunges more than 10% on AI cryptography fears",
+      "url": "https://mashable.com/tech/bitcoin-ai-cryptography-plunge",
+      "source": "Mashable",
+      "publishedAt": "2026-12-03T02:03:00.000Z",
+      "latestAt": "2026-12-03T13:20:23.000Z",
+      "firstSeenAt": "2026-12-03T11:29:07.448Z",
+      "outlets": 10,
+      "outletNames": [
+        "Mashable",
+        "Mashable SEA",
+        "The Wall Street Journal",
+        "Coin Edition",
+        "Times Now",
+        "Khaleej Times",
+        "Türkiye Today",
+        "GuruFocus",
+        "marketscreener.com",
+        "SuaraGarut.ID"
+      ],
+      "score": 3.64
     },
     {
       "id": "a37a641584a7",
@@ -450,27 +473,6 @@
       }
     },
     {
-      "id": "523bf39252f8",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Crypto Crash: Bitcoin Plunges Over 11%, Hits 2-Year Low Amid Quantum Security Fears",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOUpOOGNYLTg5M3JPNXFERGt4X0hvdU1nb1Qwa2NwQWdKUW9FQ19CeHhCZGZUT3g1T0duMjVNNmRzeGkwVmVnU0paeW8zT3NSVkNUd3FNVW5Tck4zSjZlM1dUdU5VbkxDYzg0S2pjbXRGUFMxcU96Q1QwMVJmSEptZGJIaVVsdXpqbGd6bnVhaGZMSUZsUVUzNDRnUEpnXy1jWVlFRkpjMXFRd2NIUHBCNmlyODAtQmJxLWI4ZnBwYkhCamd4eXJUMnI0eWZoa2JXRzdZ0gHYAUFVX3lxTE5hYnF3ckxmcG1EQWpUNDZzbzEwckp6X0t0YWEzUzhxUnY3SUJOdE0ybnl6R1RyT2tLbkhDc09oekp5VmZsQkZBb2llLXQ3TzlkX2lxY1R3Q1o3aF8zS2xRZnJ5VC0zMFJteFFrOTFicHJMNUZNN2FiR29GNEJ1TnItZnE2NFlRUndkajZOZFQ4Rk5uM0xRM3FPQ0RyUElTRkt4cURFMWtnWFkwRW40aWpuWlp2R3gxMVlHMktVSXI2Q1ppYVdXY3NGTFpCbnQxRUxfVThoRzJ6SQ?oc=5",
-      "source": "Times Now",
-      "publishedAt": "2026-12-03T10:34:10.000Z",
-      "latestAt": "2026-12-03T13:20:23.000Z",
-      "firstSeenAt": "2026-12-03T12:14:04.894Z",
-      "outlets": 6,
-      "outletNames": [
-        "Times Now",
-        "Khaleej Times",
-        "Türkiye Today",
-        "GuruFocus",
-        "marketscreener.com",
-        "SuaraGarut.ID"
-      ],
-      "score": 3.49
-    },
-    {
       "id": "62b6e342df7d",
       "cat": "hacks",
       "kind": "news",
@@ -511,23 +513,22 @@
       "score": 2.88
     },
     {
-      "id": "66dbf54d83d4",
+      "id": "4899278e9034",
       "cat": "markets",
       "kind": "news",
-      "title": "Bitcoin plunges more than 10% on AI cryptography fears",
-      "url": "https://mashable.com/tech/bitcoin-ai-cryptography-plunge",
-      "source": "Mashable",
-      "publishedAt": "2026-12-03T02:03:00.000Z",
-      "latestAt": "2026-12-03T13:19:46.000Z",
+      "title": "Bitcoin plunges 12 percent to lowest level since September 2024",
+      "url": "https://www.trtworld.com/article/dae7e691de8d",
+      "source": "TRT World",
+      "publishedAt": "2026-12-03T03:14:00.000Z",
+      "latestAt": "2026-12-03T12:22:48.000Z",
       "firstSeenAt": "2026-12-03T11:29:07.448Z",
-      "outlets": 4,
+      "outlets": 3,
       "outletNames": [
-        "Mashable",
-        "Mashable SEA",
-        "The Wall Street Journal",
-        "Coin Edition"
+        "Breakingthenews.net",
+        "TRT World",
+        "NewsBreak: Local News & Alerts"
       ],
-      "score": 2.53
+      "score": 2.23
     },
     {
       "id": "68272a5cf753",
@@ -708,6 +709,24 @@
       "score": 2.23
     },
     {
+      "id": "f0519577f993",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Britain’s energy grid boss QUITS amid blackout fears and toxic culture probe",
+      "url": "https://www.thesun.co.uk/money/41251842/energy-boss-quits-emergency-alerts/",
+      "source": "The Sun",
+      "publishedAt": "2026-12-03T03:55:00.000Z",
+      "latestAt": "2026-12-03T13:09:47.000Z",
+      "firstSeenAt": "2026-12-03T13:29:27.020Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Sun",
+        "AOL.co.uk",
+        "Daily Express"
+      ],
+      "score": 2.17
+    },
+    {
       "id": "cda5e596f3db",
       "cat": "markets",
       "kind": "news",
@@ -842,23 +861,6 @@
         "KOLO | 8 News Now"
       ],
       "score": 1.69
-    },
-    {
-      "id": "f0519577f993",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Britain’s energy grid boss QUITS amid blackout fears and toxic culture probe",
-      "url": "https://www.thesun.co.uk/money/41251842/energy-boss-quits-emergency-alerts/",
-      "source": "The Sun",
-      "publishedAt": "2026-12-03T03:55:00.000Z",
-      "latestAt": "2026-12-03T13:09:47.000Z",
-      "firstSeenAt": "2026-12-03T13:29:27.020Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Sun",
-        "AOL.co.uk"
-      ],
-      "score": 1.68
     },
     {
       "id": "996adf79a3cd",
@@ -1067,23 +1069,6 @@
       "score": 1.73
     },
     {
-      "id": "4899278e9034",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin plunges 12 percent to lowest level since September 2024",
-      "url": "https://www.trtworld.com/article/dae7e691de8d",
-      "source": "TRT World",
-      "publishedAt": "2026-12-03T03:14:00.000Z",
-      "latestAt": "2026-12-03T11:20:04.000Z",
-      "firstSeenAt": "2026-12-03T11:29:07.448Z",
-      "outlets": 2,
-      "outletNames": [
-        "Breakingthenews.net",
-        "TRT World"
-      ],
-      "score": 1.72
-    },
-    {
       "id": "ff36ed687ae0",
       "cat": "markets",
       "kind": "news",
@@ -1168,6 +1153,23 @@
         "Avi-Go"
       ],
       "score": 1.65
+    },
+    {
+      "id": "50858f7c6cb2",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Delta flights delayed due to tech outage, airline says",
+      "url": "https://www.atlantanewsfirst.com/2026/12/03/delta-flights-delayed-due-tech-outage-airline-says/",
+      "source": "Atlanta News First",
+      "publishedAt": "2026-12-03T02:43:00.000Z",
+      "latestAt": "2026-12-03T13:29:20.000Z",
+      "firstSeenAt": "2026-12-03T13:44:21.607Z",
+      "outlets": 2,
+      "outletNames": [
+        "Atlanta News First",
+        "Nacionale"
+      ],
+      "score": 1.63
     },
     {
       "id": "71bbac189000",
@@ -1637,6 +1639,25 @@
       "score": 1.3
     },
     {
+      "id": "bfc6dc7bdfab",
+      "cat": "earth",
+      "kind": "news",
+      "title": "No tsunami threat to B.C. after M5 earthquake shakes Alaska",
+      "url": "https://cheknews.ca/no-tsunami-threat-to-b-c-after-m5-earthquake-shakes-alaska-1366350/",
+      "source": "CHEK News",
+      "publishedAt": "2026-12-02T16:44:00.000Z",
+      "latestAt": "2026-12-03T10:48:24.000Z",
+      "firstSeenAt": "2026-12-03T13:44:21.607Z",
+      "outlets": 2,
+      "outletNames": [
+        "CHEK News",
+        "Rus Tourism News"
+      ],
+      "score": 1.3,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
+    },
+    {
       "id": "918c99de455a",
       "cat": "flights",
       "kind": "news",
@@ -1781,20 +1802,20 @@
       "score": 1.2
     },
     {
-      "id": "eb38506669e1",
-      "cat": "grid",
+      "id": "e41bd1d30790",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Energy Ministry names power outage hotspots, insists disruptions are not nationwide",
-      "url": "https://www.myjoyonline.com/energy-ministry-names-power-outage-hotspots-insists-disruptions-are-not-nationwide/",
-      "source": "MyJoyOnline",
-      "publishedAt": "2026-12-02T13:40:00.000Z",
-      "latestAt": "2026-12-02T22:58:57.000Z",
-      "firstSeenAt": "2026-12-02T23:11:58.233Z",
+      "title": "Media Insider: Allied Media cyber attack – subscriber bank account details accessed in major data breach",
+      "url": "https://www.nzherald.co.nz/business/media-insider/media-insider-allied-media-cyber-attack-subscriber-bank-account-details-accessed-in-major-data-breach/premium/KHXPXDBBKNGXRC24YX4OBLV5MU/",
+      "source": "NZ Herald",
+      "publishedAt": "2026-12-02T17:28:00.000Z",
+      "latestAt": "2026-12-02T17:28:00.000Z",
+      "firstSeenAt": "2026-12-03T04:42:48.421Z",
       "outlets": 1,
       "outletNames": [
-        "MyJoyOnline"
+        "NZ Herald"
       ],
-      "score": 1.18
+      "score": 1.14
     },
     {
       "id": "49d414e652ab",
@@ -1909,24 +1930,6 @@
         "The Independent"
       ],
       "score": 0.99
-    },
-    {
-      "id": "a7c5f443c6fa",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUUpsWm1pcjYxaHdjMmVrQjUwNUNYTmNRb2FHU0ZrT1ltWFBrZUh1RmcycUN5aUtyYVpjdld1d1lNcVdxWHhMUFVjVldxbnY3TEVBNjBNVl9JNUkzUzNVWUFPWWNPUEx2MC05NlQ3RVVBS0hHN3dFU0dDVGRSdnVJbmhEM0RqYm8?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-03T00:58:42.000Z",
-      "latestAt": "2026-12-03T07:06:53.000Z",
-      "firstSeenAt": "2026-12-03T01:27:18.526Z",
-      "outlets": 1,
-      "outletNames": [
-        "The New York Times"
-      ],
-      "score": 0.99,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "4ee4e22b5039",
