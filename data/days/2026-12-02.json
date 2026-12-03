@@ -82,7 +82,7 @@
       "publishedAt": "2026-12-02T03:40:00.000Z",
       "latestAt": "2026-12-03T01:00:18.000Z",
       "firstSeenAt": "2026-12-02T16:55:46.044Z",
-      "outlets": 16,
+      "outlets": 17,
       "outletNames": [
         "Yahoo",
         "marketscreener.com",
@@ -99,35 +99,11 @@
         "@Reuters on X",
         "Investing.com",
         "American Journal of Transportation",
-        "SRN News"
+        "SRN News",
+        "Dewitt Daily News"
       ],
       "xUrl": "https://x.com/Reuters/status/2128230274483839172",
-      "score": 3.89
-    },
-    {
-      "id": "6d7f0b4c2d0c",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Florida TODAY: National Weather Service, Florida rain, FAA ground stop",
-      "url": "https://www.palmbeachpost.com/story/news/state/2026/12/02/florida-today-national-weather-service-florida-rain-faa-ground-stop/93024112007/",
-      "source": "The Palm Beach Post",
-      "publishedAt": "2026-12-02T02:06:00.000Z",
-      "latestAt": "2026-12-02T14:25:33.000Z",
-      "firstSeenAt": "2026-12-02T10:19:18.010Z",
-      "outlets": 10,
-      "outletNames": [
-        "The Palm Beach Post",
-        "Treasure Coast News",
-        "AOL.com",
-        "Naples Daily News",
-        "FL Times-Union",
-        "Florida Today",
-        "Bradenton Herald",
-        "Miramar News",
-        "The Columbus Dispatch",
-        "Detroit Free Press"
-      ],
-      "score": 3.73
+      "score": 3.96
     },
     {
       "id": "bffdd381bd13",
@@ -154,27 +130,6 @@
       "score": 3.61
     },
     {
-      "id": "65fcc092b1d5",
-      "cat": "flights",
-      "kind": "news",
-      "title": "DOT secretary says contractor wont turn over ground stop records",
-      "url": "https://www.kcra.com/article/dot-federal-contractor-ground-stop-records/74593216",
-      "source": "kcra.com",
-      "publishedAt": "2026-12-02T22:46:00.000Z",
-      "latestAt": "2026-12-03T00:30:00.000Z",
-      "firstSeenAt": "2026-12-02T22:56:52.371Z",
-      "outlets": 6,
-      "outletNames": [
-        "WISN",
-        "WCVB",
-        "KOCO",
-        "WESH",
-        "wvtm",
-        "kcra.com"
-      ],
-      "score": 3.57
-    },
-    {
       "id": "sig:asteroid:2026-WZ4:2026-12-04",
       "cat": "space",
       "kind": "signal",
@@ -199,6 +154,29 @@
       }
     },
     {
+      "id": "sig:faa-stop:SDL:2026-12-02",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SDL (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-02T18:26:08.053Z",
+      "latestAt": "2026-12-02T18:26:08.053Z",
+      "firstSeenAt": "2026-12-02T18:26:08.053Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SDL",
+        "hub": false,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
       "id": "sig:status:github:2026-12-02",
       "cat": "internet",
       "kind": "signal",
@@ -218,6 +196,29 @@
         "indicator": "major",
         "page": "github",
         "description": "Partial System Outage"
+      }
+    },
+    {
+      "id": "sig:faa-stop:AUS:2026-12-02",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at AUS (low ceilings)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-02T14:25:09.073Z",
+      "latestAt": "2026-12-02T14:25:09.073Z",
+      "firstSeenAt": "2026-12-02T14:25:09.073Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "AUS",
+        "hub": false,
+        "nationwide": false,
+        "reason": "low ceilings"
       }
     },
     {
@@ -344,50 +345,26 @@
       "score": 2.17
     },
     {
-      "id": "sig:faa-stop:SDL:2026-12-02",
+      "id": "65fcc092b1d5",
       "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SDL (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-02T18:26:08.053Z",
-      "latestAt": "2026-12-02T18:26:08.053Z",
-      "firstSeenAt": "2026-12-02T18:26:08.053Z",
-      "outlets": 1,
+      "kind": "news",
+      "title": "DOT secretary says contractor wont turn over ground stop records",
+      "url": "https://www.kcra.com/article/dot-federal-contractor-ground-stop-records/74593216",
+      "source": "kcra.com",
+      "publishedAt": "2026-12-02T14:46:00.000Z",
+      "latestAt": "2026-12-03T00:30:00.000Z",
+      "firstSeenAt": "2026-12-02T22:56:52.371Z",
+      "outlets": 7,
       "outletNames": [
-        "FAA"
+        "WISN",
+        "WCVB",
+        "KOCO",
+        "WESH",
+        "wvtm",
+        "kcra.com",
+        "WMUR Channel 9"
       ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SDL",
-        "hub": false,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "sig:faa-stop:AUS:2026-12-02",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at AUS (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-02T14:25:09.073Z",
-      "latestAt": "2026-12-02T14:25:09.073Z",
-      "firstSeenAt": "2026-12-02T14:25:09.073Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "AUS",
-        "hub": false,
-        "nationwide": false,
-        "reason": "low ceilings"
-      }
+      "score": 3.29
     },
     {
       "id": "7d4e270f48e2",
@@ -440,6 +417,23 @@
         "Investing.com Canada"
       ],
       "score": 2.58
+    },
+    {
+      "id": "d99fd42e00c3",
+      "cat": "flights",
+      "kind": "news",
+      "title": "WA Rep. Rick Larson weighs in on FAA explanation for nationwide ground stop",
+      "url": "https://www.yahoo.com/news/videos/wa-rep-rick-larson-weighs-150253666.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-02T07:02:00.000Z",
+      "latestAt": "2026-12-02T16:04:04.000Z",
+      "firstSeenAt": "2026-12-02T15:25:21.334Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "FOX 13 Seattle"
+      ],
+      "score": 2.41
     },
     {
       "id": "54786083d4c4",
@@ -664,23 +658,6 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 1.63
-    },
-    {
-      "id": "d99fd42e00c3",
-      "cat": "flights",
-      "kind": "news",
-      "title": "WA Rep. Rick Larson weighs in on FAA explanation for nationwide ground stop",
-      "url": "https://www.yahoo.com/news/videos/wa-rep-rick-larson-weighs-150253666.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-02T07:02:00.000Z",
-      "latestAt": "2026-12-02T16:04:04.000Z",
-      "firstSeenAt": "2026-12-02T15:25:21.334Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "FOX 13 Seattle"
-      ],
-      "score": 2.41
     },
     {
       "id": "b8454d85ff57",
@@ -1514,6 +1491,22 @@
       "score": 1.15
     },
     {
+      "id": "de0d48708815",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Major power outage in downtown Lawrenceville Wednesday morning",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3BrMUxiUEg1enA2eFpsSzJsMTFBTUFwV1JVSEZkWmVReUkwMmtjRWZNRzZ5UmFzeHc3R2RDcTdXeDFNMWpZbXhCS0dNNERiNFA1WkFKalVERnFsbnJOaGFYMktqdDhmRlVBMGxEYnpWS2FIRzFYNm1LVUdoLWpOZ2Z3VXFHaWhLeFRHd1UxU29qcnhzU1ZfeDlaTHE?oc=5",
+      "source": "FOX 5 Atlanta",
+      "publishedAt": "2026-12-02T13:50:11.000Z",
+      "latestAt": "2026-12-02T13:50:11.000Z",
+      "firstSeenAt": "2026-12-03T02:12:32.421Z",
+      "outlets": 1,
+      "outletNames": [
+        "FOX 5 Atlanta"
+      ],
+      "score": 1.11
+    },
+    {
       "id": "b3fd4d5c2a76",
       "cat": "internet",
       "kind": "news",
@@ -1594,22 +1587,6 @@
       "score": 1,
       "quiet": true,
       "quietReason": "headline mentions flooding"
-    },
-    {
-      "id": "62b6e342df7d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Foxconn Discloses Cyberattack; Hackers Claim 55 GB of Data",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQekl0VkNQcW14TlQ1NXZzdzVSZnRfLWU1NldNOC1QYzJYQlVQOW1fMk5BQU13dFp2U0NLMXJ4akJaZkJZeXdGbTNNNVh4OUZTYUpOaloyTkFqcWhmd0xXM3pXeElvUkNuM1BfQ1BCS0Vsdmpqa3drUUkyTEZGOTMtUG93OXZFeWVUcVdLUW5B?oc=5",
-      "source": "FourWeekMBA",
-      "publishedAt": "2026-12-03T01:01:21.000Z",
-      "latestAt": "2026-12-03T01:01:21.000Z",
-      "firstSeenAt": "2026-12-03T01:12:19.917Z",
-      "outlets": 1,
-      "outletNames": [
-        "FourWeekMBA"
-      ],
-      "score": 1
     },
     {
       "id": "abe4b6fa091d",
@@ -1792,7 +1769,23 @@
         "Starlust.org"
       ],
       "score": 0.79
+    },
+    {
+      "id": "79503cf0223b",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Aurora Forecast Thursday Friday Us: G1 storm may light northern skies",
+      "url": "https://www.mogazmasr.com/159780",
+      "source": "Mogaz Masr",
+      "publishedAt": "2026-12-02T11:08:00.000Z",
+      "latestAt": "2026-12-02T11:08:00.000Z",
+      "firstSeenAt": "2026-12-03T02:12:32.421Z",
+      "outlets": 1,
+      "outletNames": [
+        "Mogaz Masr"
+      ],
+      "score": 0.75
     }
   ],
-  "updatedAt": "2026-12-03T01:57:22.285Z"
+  "updatedAt": "2026-12-03T02:12:32.421Z"
 }
