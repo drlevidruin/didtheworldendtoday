@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T00:46:44.472Z",
+  "buildTime": "2026-12-04T01:02:20.660Z",
   "etDate": "2026-12-03",
-  "etStamp": "2026-12-03 19:46 ET",
+  "etStamp": "2026-12-03 20:02 ET",
   "score": 77,
   "fired": [
     "flights",
@@ -50,16 +50,16 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1348,
-  "lastSuccessAt": "2026-12-04T00:46:44.472Z",
+  "headlinesRead": 1362,
+  "lastSuccessAt": "2026-12-04T01:02:20.660Z",
   "rollingFallback": false,
   "cats": {
-    "markets": 11,
+    "markets": 12,
     "flights": 22,
     "earth": 4,
     "hacks": 22,
     "grid": 11,
-    "weather": 11,
+    "weather": 10,
     "germs": 4,
     "sun": 4,
     "ai": 4,
@@ -92,7 +92,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 2,
+      "groundDelays": 1,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -102,8 +102,8 @@
         {
           "id": "github",
           "name": "GitHub",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "minor",
+          "description": "Partially Degraded Service"
         },
         {
           "id": "cloudflare",
@@ -181,80 +181,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1040,
+      "count": 1060,
       "error": null,
-      "lastOkAt": "2026-12-04T00:46:44.472Z"
+      "lastOkAt": "2026-12-04T01:02:20.660Z"
     },
     "bing": {
       "ok": true,
-      "count": 276,
+      "count": 270,
       "error": null,
-      "lastOkAt": "2026-12-04T00:46:44.472Z"
+      "lastOkAt": "2026-12-04T01:02:20.660Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-03T14:29:29.920Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-04T00:46:44.472Z"
+      "lastOkAt": "2026-12-04T01:02:20.660Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T00:46:44.472Z"
+      "lastOkAt": "2026-12-04T01:02:20.660Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T00:46:44.472Z"
+      "lastOkAt": "2026-12-04T01:02:20.660Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T00:46:44.472Z"
+      "lastOkAt": "2026-12-04T01:02:20.660Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T00:46:44.472Z"
+      "lastOkAt": "2026-12-04T01:02:20.660Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T00:46:44.472Z"
+      "lastOkAt": "2026-12-04T01:02:20.660Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T00:46:44.472Z"
+      "lastOkAt": "2026-12-04T00:46:44.472Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T00:46:44.472Z"
+      "lastOkAt": "2026-12-04T01:02:20.660Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T00:46:44.472Z"
+      "lastOkAt": "2026-12-04T01:02:20.660Z"
     }
   },
   "stories": [
@@ -461,6 +462,31 @@
       "score": 3.27
     },
     {
+      "id": "a5f9c2b429c8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers have a new AI tool called ARTEX that is causing chaos",
+      "url": "https://www.msn.com/en-us/video/other/hackers-have-a-new-ai-tool-called-artex-that-is-causing-chaos/vi-AA2iOvc2",
+      "source": "12news.com on MSN",
+      "publishedAt": "2026-12-03T08:06:00.000Z",
+      "latestAt": "2026-12-03T23:06:00.000Z",
+      "firstSeenAt": "2026-12-03T23:16:21.731Z",
+      "outlets": 10,
+      "outletNames": [
+        "12news.com on MSN",
+        "ABC10",
+        "WTHR",
+        "WUSA9",
+        "weareiowa.com",
+        "9news.com",
+        "NEWS CENTER Maine",
+        "wtol.com",
+        "cbs8.com",
+        "KHOU"
+      ],
+      "score": 3.23
+    },
+    {
       "id": "196fcc709318",
       "cat": "grid",
       "kind": "news",
@@ -477,30 +503,6 @@
         "WBAL News Radio"
       ],
       "score": 3.14
-    },
-    {
-      "id": "a5f9c2b429c8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers have a new AI tool called ARTEX that is causing chaos",
-      "url": "https://www.msn.com/en-us/video/other/hackers-have-a-new-ai-tool-called-artex-that-is-causing-chaos/vi-AA2iOvc2",
-      "source": "12news.com on MSN",
-      "publishedAt": "2026-12-03T08:06:00.000Z",
-      "latestAt": "2026-12-03T23:06:00.000Z",
-      "firstSeenAt": "2026-12-03T23:16:21.731Z",
-      "outlets": 9,
-      "outletNames": [
-        "12news.com on MSN",
-        "ABC10",
-        "WTHR",
-        "WUSA9",
-        "weareiowa.com",
-        "9news.com",
-        "NEWS CENTER Maine",
-        "wtol.com",
-        "cbs8.com"
-      ],
-      "score": 3.12
     },
     {
       "id": "4abf9aad18f9",
@@ -527,26 +529,6 @@
       "score": 3.09
     },
     {
-      "id": "62b6e342df7d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Foxconn Discloses Cyberattack; Hackers Claim 55 GB of Data",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQekl0VkNQcW14TlQ1NXZzdzVSZnRfLWU1NldNOC1QYzJYQlVQOW1fMk5BQU13dFp2U0NLMXJ4akJaZkJZeXdGbTNNNVh4OUZTYUpOaloyTkFqcWhmd0xXM3pXeElvUkNuM1BfQ1BCS0Vsdmpqa3drUUkyTEZGOTMtUG93OXZFeWVUcVdLUW5B?oc=5",
-      "source": "FourWeekMBA",
-      "publishedAt": "2026-12-03T01:01:21.000Z",
-      "latestAt": "2026-12-03T06:12:58.000Z",
-      "firstSeenAt": "2026-12-03T05:43:00.446Z",
-      "outlets": 5,
-      "outletNames": [
-        "FourWeekMBA",
-        "Investing.com",
-        "Investing.com India",
-        "News18",
-        "Yahoo Finance"
-      ],
-      "score": 3.06
-    },
-    {
       "id": "c5699407f36f",
       "cat": "markets",
       "kind": "news",
@@ -565,6 +547,23 @@
         "Decrypt"
       ],
       "score": 2.82
+    },
+    {
+      "id": "322afa238844",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyber spy agency says ‘serious’ data breach limited to Global Affairs",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1czeHJFWC1ueXhScFI2Mmo4Ukw0c1dkVW5iaVJSbGdIc21rYzJoaGVUUktMRWNQVl91Q1VYaE1rMDNoWGplMkIyak1IdkJ5Nm5ocEYyaDBOYU1RNF9Wa2djdjRFNVdWYXRQNHBqRkF5TnBvQXltZUlZTjV3S1did0I5WHdrYmdkT3hPMDY3djVSVjZ3NHppUTlPeF9IN1hUNlFOSVoxM1pocjA5d1ItSHhkNDhTUjA?oc=5",
+      "source": "National Post",
+      "publishedAt": "2026-12-03T23:33:46.000Z",
+      "latestAt": "2026-12-03T23:33:46.000Z",
+      "firstSeenAt": "2026-12-03T23:46:16.239Z",
+      "outlets": 2,
+      "outletNames": [
+        "National Post",
+        "Yahoo News Canada"
+      ],
+      "score": 2.79
     },
     {
       "id": "48ce7a0c979c",
@@ -655,23 +654,6 @@
       }
     },
     {
-      "id": "322afa238844",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyber spy agency says ‘serious’ data breach limited to Global Affairs",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1czeHJFWC1ueXhScFI2Mmo4Ukw0c1dkVW5iaVJSbGdIc21rYzJoaGVUUktMRWNQVl91Q1VYaE1rMDNoWGplMkIyak1IdkJ5Nm5ocEYyaDBOYU1RNF9Wa2djdjRFNVdWYXRQNHBqRkF5TnBvQXltZUlZTjV3S1did0I5WHdrYmdkT3hPMDY3djVSVjZ3NHppUTlPeF9IN1hUNlFOSVoxM1pocjA5d1ItSHhkNDhTUjA?oc=5",
-      "source": "National Post",
-      "publishedAt": "2026-12-03T23:33:46.000Z",
-      "latestAt": "2026-12-03T23:33:46.000Z",
-      "firstSeenAt": "2026-12-03T23:46:16.239Z",
-      "outlets": 2,
-      "outletNames": [
-        "National Post",
-        "Yahoo News Canada"
-      ],
-      "score": 2.79
-    },
-    {
       "id": "7539706c2e47",
       "cat": "hacks",
       "kind": "news",
@@ -746,6 +728,24 @@
         "Devdiscourse"
       ],
       "score": 2.41
+    },
+    {
+      "id": "9112b1a5bd98",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Squirrel blamed for Baltimore County power outage",
+      "url": "https://www.yahoo.com/news/videos/squirrel-blamed-baltimore-county-power-232812825.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-03T15:28:00.000Z",
+      "latestAt": "2026-12-04T00:17:04.000Z",
+      "firstSeenAt": "2026-12-04T00:46:44.472Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "WBAL News Radio",
+        "WBAL-TV on MSN"
+      ],
+      "score": 2.18
     },
     {
       "id": "f0519577f993",
@@ -851,23 +851,6 @@
       "score": 1.98
     },
     {
-      "id": "5b250c2f998d",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Thousands without power in Kiama as extreme heatwave prompts warning",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVhOMjUzNFV6QnBkSFA4U0x1WGdHbkMwUDhpWkxGd2Vic3lyV3VlMjNwTjIxRmUyREVFTDFNOFhwMkhkYnAwQ3JaZ2ptSGRxeURYUWdXMmNOVThyWG5iUEhxZldDSjhvampkanhvSjVsaTVDT2liTEhlaEJ1TUdKVGZlR3hWN2FNWkVmVHRJbkxLQldJTWNSNzhHNzk1Yno4ZGxGejhjWjJPOGtQREZqRFBR?oc=5",
-      "source": "Illawarra Mercury",
-      "publishedAt": "2026-12-03T05:24:41.000Z",
-      "latestAt": "2026-12-03T06:23:37.000Z",
-      "firstSeenAt": "2026-12-03T05:58:13.813Z",
-      "outlets": 2,
-      "outletNames": [
-        "Illawarra Mercury",
-        "Milton Ulladulla Times"
-      ],
-      "score": 1.98
-    },
-    {
       "id": "4f9e7b5c463f",
       "cat": "sun",
       "kind": "news",
@@ -884,6 +867,23 @@
         "The Honey POP"
       ],
       "score": 1.97
+    },
+    {
+      "id": "34de31f3aaa0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Singapore's UOB-Kay Hian says data breach exposed 85,000 clients",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMkpZTkJOYXE5MlZ5MWItOW5ram9XSVQzNW5kVld4OC1TcEdOOGRrNEx5aEdtdG1HV21BekpERGI3OTJ5aXpEOERyc2xldEg5Z090N2t0SDE4YzU3YmtTeFhXQ3ZaNVd5SmtjT2wwM09zdmh6MW5LWmxGZzFYLUl6YzlnUEhvc1ozWlNaZGRoRmhUQ1V2NVd4Z0hCWEFtTndmMk40MnBjVU00RFhWT18zb3hsMGxzODhiRXUwMHhiRkZ0am9sS0dGejJ0SnFNb1U?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-03T14:22:21.000Z",
+      "latestAt": "2026-12-03T14:37:53.000Z",
+      "firstSeenAt": "2026-12-03T15:59:49.039Z",
+      "outlets": 2,
+      "outletNames": [
+        "TradingView",
+        "Reuters"
+      ],
+      "score": 1.95
     },
     {
       "id": "4899278e9034",
@@ -937,6 +937,42 @@
         "KVRR"
       ],
       "score": 3.13
+    },
+    {
+      "id": "918c99de455a",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Nationwide ground stop prompts traveler to buy a Bronco, another to rent a U-Haul",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNUXc1NFFpeGhlNnNqNkNjTlJoZzZmWXZFMTd3Z3NtaTNUcVJoSHlzMUpLRzlsTUZvWmZNQUl1M0pPQ3NyUVBvQ3NfX1FVSmNocGxTS2RScTc0cnBycEY5V0xmenB6cEthVncwZk9TUktPOEpMRUQzYXBDcXdjM29FMGk0TjZDX0lYLUp3b3BUdkdwQVNBU3liemJ0UGowNXh6M2ZFRHAzYy1sQmxIcDFEaWVaWWdScEdIUlpCaFZjY2dxMTBoNXl5NUpWNG8xYzhwbzl5WFBRV21YcXBsNlRjYmFHd2w5TzdfX0ltM1ZJQTh3ZjdJc0dNTjhhRVJjSzJ2eTB4Z3hxak9HSjBFamJpSjVtQVp1amtPc2laQm5CNkhnQU1meFpUaDZCdjkyT25nTjRVakZHTHpRVmlWNHJmbzZ0ZTVxZw?oc=5",
+      "source": "KEYE",
+      "publishedAt": "2026-12-03T01:20:55.000Z",
+      "latestAt": "2026-12-04T00:03:18.000Z",
+      "firstSeenAt": "2026-12-03T06:13:10.629Z",
+      "outlets": 2,
+      "outletNames": [
+        "KEYE",
+        "WBMA"
+      ],
+      "score": 2.57
+    },
+    {
+      "id": "2a0cef23f94c",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Ground stop expires at Denver International Airport after snowy, icy conditions",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkJ4TEg2VFB4LVBDZENvM0lnSjZvN0VSOFFZbUxVRFBWVVZMRFlQLTZkZHYzRzRnSTYtcm95MTZ1cTU3VXlnLVFZYTJsOWt1d29HTlU4TFl4dkhSOHhmSkNIUXdfWktzdkpWekdpZk9fRnZQdjE0RHItT0hoN3ktVUdlUUxRZUpBVTZBbWxmelRYXzlrYl9LRm1uMA?oc=5",
+      "source": "CBS News",
+      "publishedAt": "2026-12-03T15:32:00.000Z",
+      "latestAt": "2026-12-03T16:43:45.000Z",
+      "firstSeenAt": "2026-12-04T01:02:20.660Z",
+      "outlets": 4,
+      "outletNames": [
+        "CBS News",
+        "9NEWS",
+        "cedarnews.net",
+        "Avi-Go"
+      ],
+      "score": 2.52
     },
     {
       "id": "d9ac6f0661a9",
@@ -994,22 +1030,21 @@
       "score": 2.33
     },
     {
-      "id": "da37239ba0b0",
-      "cat": "hacks",
+      "id": "5b250c2f998d",
+      "cat": "grid",
       "kind": "news",
-      "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
-      "url": "https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231",
-      "source": "CNA",
-      "publishedAt": "2026-12-03T11:03:00.000Z",
-      "latestAt": "2026-12-03T11:35:37.000Z",
-      "firstSeenAt": "2026-12-03T22:30:59.197Z",
-      "outlets": 3,
+      "title": "Thousands without power in Kiama as extreme heatwave prompts warning",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVhOMjUzNFV6QnBkSFA4U0x1WGdHbkMwUDhpWkxGd2Vic3lyV3VlMjNwTjIxRmUyREVFTDFNOFhwMkhkYnAwQ3JaZ2ptSGRxeURYUWdXMmNOVThyWG5iUEhxZldDSjhvampkanhvSjVsaTVDT2liTEhlaEJ1TUdKVGZlR3hWN2FNWkVmVHRJbkxLQldJTWNSNzhHNzk1Yno4ZGxGejhjWjJPOGtQREZqRFBR?oc=5",
+      "source": "Illawarra Mercury",
+      "publishedAt": "2026-12-03T05:24:41.000Z",
+      "latestAt": "2026-12-03T06:23:37.000Z",
+      "firstSeenAt": "2026-12-03T05:58:13.813Z",
+      "outlets": 2,
       "outletNames": [
-        "Yahoo",
-        "Reuters",
-        "CNA"
+        "Illawarra Mercury",
+        "Milton Ulladulla Times"
       ],
-      "score": 2.09
+      "score": 1.98
     },
     {
       "id": "adcf81e51c2c",
@@ -1027,23 +1062,6 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 1.97
-    },
-    {
-      "id": "34de31f3aaa0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Singapore's UOB-Kay Hian says data breach exposed 85,000 clients",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMkpZTkJOYXE5MlZ5MWItOW5ram9XSVQzNW5kVld4OC1TcEdOOGRrNEx5aEdtdG1HV21BekpERGI3OTJ5aXpEOERyc2xldEg5Z090N2t0SDE4YzU3YmtTeFhXQ3ZaNVd5SmtjT2wwM09zdmh6MW5LWmxGZzFYLUl6YzlnUEhvc1ozWlNaZGRoRmhUQ1V2NVd4Z0hCWEFtTndmMk40MnBjVU00RFhWT18zb3hsMGxzODhiRXUwMHhiRkZ0am9sS0dGejJ0SnFNb1U?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-03T14:22:21.000Z",
-      "latestAt": "2026-12-03T14:37:53.000Z",
-      "firstSeenAt": "2026-12-03T15:59:49.039Z",
-      "outlets": 2,
-      "outletNames": [
-        "TradingView",
-        "Reuters"
-      ],
-      "score": 1.95
     },
     {
       "id": "c730c071758a",
@@ -1239,6 +1257,24 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
+      "id": "da37239ba0b0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
+      "url": "https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231",
+      "source": "CNA",
+      "publishedAt": "2026-12-03T03:03:00.000Z",
+      "latestAt": "2026-12-03T11:35:37.000Z",
+      "firstSeenAt": "2026-12-03T22:30:59.197Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "Reuters",
+        "CNA"
+      ],
+      "score": 1.75
+    },
+    {
       "id": "0a7ba48491f1",
       "cat": "hacks",
       "kind": "news",
@@ -1288,6 +1324,23 @@
         "Yahoo Finance"
       ],
       "score": 1.73
+    },
+    {
+      "id": "60e0e5e42889",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin plunges below $52,000 on quantum computing fears. Here's why investors should be concerned.",
+      "url": "https://www.msn.com/en-us/technology/cryptocurrencies/bitcoin-plunges-below-52-000-on-quantum-computing-fears-here-s-why-investors-should-be-concerned/ar-AA2iOyNs",
+      "source": "The Motley Fool on MSN",
+      "publishedAt": "2026-12-03T16:30:01.000Z",
+      "latestAt": "2026-12-03T23:50:01.000Z",
+      "firstSeenAt": "2026-12-04T01:02:20.660Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Motley Fool on MSN",
+        "Yahoo Finance"
+      ],
+      "score": 1.72
     },
     {
       "id": "ff36ed687ae0",
@@ -1375,6 +1428,23 @@
       "score": 1.71
     },
     {
+      "id": "71ca27b51c95",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
+      "url": "https://www.newschannel10.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
+      "source": "NewsChannel 10",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "latestAt": "2026-12-04T00:32:00.000Z",
+      "firstSeenAt": "2026-12-04T01:02:20.660Z",
+      "outlets": 2,
+      "outletNames": [
+        "NewsChannel 10",
+        "KTRE"
+      ],
+      "score": 1.7
+    },
+    {
       "id": "220803a0b662",
       "cat": "hacks",
       "kind": "news",
@@ -1407,23 +1477,6 @@
         "digital terminal"
       ],
       "score": 1.7
-    },
-    {
-      "id": "9112b1a5bd98",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Squirrel blamed for Baltimore County power outage",
-      "url": "https://www.yahoo.com/news/videos/squirrel-blamed-baltimore-county-power-232812825.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-03T15:28:00.000Z",
-      "latestAt": "2026-12-04T00:17:04.000Z",
-      "firstSeenAt": "2026-12-04T00:46:44.472Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "WBAL News Radio"
-      ],
-      "score": 1.69
     },
     {
       "id": "996adf79a3cd",
@@ -1850,22 +1903,6 @@
       "score": 1.31
     },
     {
-      "id": "918c99de455a",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Nationwide ground stop prompts traveler to buy a Bronco, another to rent a U-Haul",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNUXc1NFFpeGhlNnNqNkNjTlJoZzZmWXZFMTd3Z3NtaTNUcVJoSHlzMUpLRzlsTUZvWmZNQUl1M0pPQ3NyUVBvQ3NfX1FVSmNocGxTS2RScTc0cnBycEY5V0xmenB6cEthVncwZk9TUktPOEpMRUQzYXBDcXdjM29FMGk0TjZDX0lYLUp3b3BUdkdwQVNBU3liemJ0UGowNXh6M2ZFRHAzYy1sQmxIcDFEaWVaWWdScEdIUlpCaFZjY2dxMTBoNXl5NUpWNG8xYzhwbzl5WFBRV21YcXBsNlRjYmFHd2w5TzdfX0ltM1ZJQTh3ZjdJc0dNTjhhRVJjSzJ2eTB4Z3hxak9HSjBFamJpSjVtQVp1amtPc2laQm5CNkhnQU1meFpUaDZCdjkyT25nTjRVakZHTHpRVmlWNHJmbzZ0ZTVxZw?oc=5",
-      "source": "KEYE",
-      "publishedAt": "2026-12-03T01:20:55.000Z",
-      "latestAt": "2026-12-03T04:54:02.000Z",
-      "firstSeenAt": "2026-12-03T06:13:10.629Z",
-      "outlets": 1,
-      "outletNames": [
-        "KEYE"
-      ],
-      "score": 1.29
-    },
-    {
       "id": "3c6d43626a6b",
       "cat": "internet",
       "kind": "news",
@@ -1880,38 +1917,6 @@
         "Modern Ghana"
       ],
       "score": 1.27
-    },
-    {
-      "id": "1f7573a2b195",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Near-record heat expected across Florida for the end of the week",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNS3JPZ3lzY3VfUml4dUtrRlk1M3RDcmM0d1YwbU1EcGNKclBNUlhsVmM2bVFDZVFKbDFlbjBvWGtSbGMxV0NwT1Q2VnJmaG9WaEJkdDRReUtCSXpZazhMdkxJUmYzempjNU9VRG1sdFkzTlVfbGJYTDJ4UWpUd2h4czNZcFM0T3BMSFgtR2ZkZTlkWFV1ai1hRG1hUE5ybU41emNhbkJCc1gyc09CTzUwREtfT1h0ZnMxUk5sSXIwZmxVWEFMWVdYeVZwU01VQlhWZzM5dUlJTFFqQUx2TFVEMFdZN2dkbVNsRUdjUUtZOEF6LTk4RnhmVGRuQl9FZXBwdEZUUlhIZzdrM2drNUxWc3RDdFphbW5p?oc=5",
-      "source": "WPEC",
-      "publishedAt": "2026-12-03T17:54:59.000Z",
-      "latestAt": "2026-12-03T17:54:59.000Z",
-      "firstSeenAt": "2026-12-04T00:46:44.472Z",
-      "outlets": 1,
-      "outletNames": [
-        "WPEC"
-      ],
-      "score": 1.24
-    },
-    {
-      "id": "0a892dd026f8",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Nationwide FAA ground stop disrupts travel out of Lynchburg Regional Airport",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdFZtdVR6THd5aXFRX29pUnhZRTMzbkx2T1I3VjgzZ291SEpvNWJkYTB3dER6ZF95UThjY3ZrT3ZDM0J4SHQ5ZVN5VDFVNHZDNXZGQjRLM25aQzI0bjkwWV9iMnRwSzgwQ3dKVU9GUzRhQWJfNTA5WDhfallsWktqamdmQ1pXeVlCT1hpNkd4ZmRSeExNMzNDT0Rsa256T0tWZXFrU05ZcVVNZXJMTnpaS1YwcEgxZnpiQUpCbksyN0tWRGxtYlVUUG5kNU9scm8?oc=5",
-      "source": "WSET",
-      "publishedAt": "2026-12-03T16:56:58.000Z",
-      "latestAt": "2026-12-03T16:56:58.000Z",
-      "firstSeenAt": "2026-12-03T23:46:16.239Z",
-      "outlets": 1,
-      "outletNames": [
-        "WSET"
-      ],
-      "score": 1.24
     },
     {
       "id": "16d516a385ab",
