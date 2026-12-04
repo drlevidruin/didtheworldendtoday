@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T19:19:29.195Z",
+  "buildTime": "2026-12-04T19:34:32.011Z",
   "etDate": "2026-12-04",
-  "etStamp": "2026-12-04 14:19 ET",
+  "etStamp": "2026-12-04 14:34 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -44,15 +44,15 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1265,
-  "lastSuccessAt": "2026-12-04T19:19:29.195Z",
+  "headlinesRead": 1278,
+  "lastSuccessAt": "2026-12-04T19:34:32.011Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 36,
+    "hacks": 35,
     "flights": 14,
     "markets": 10,
     "weather": 17,
-    "grid": 6,
+    "grid": 7,
     "germs": 4,
     "earth": 4,
     "sun": 3,
@@ -83,13 +83,7 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "ATL",
-          "hub": true,
-          "reason": "thunderstorms"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -182,81 +176,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 961,
+      "count": 973,
       "error": null,
-      "lastOkAt": "2026-12-04T19:19:29.195Z"
+      "lastOkAt": "2026-12-04T19:34:32.011Z"
     },
     "bing": {
       "ok": true,
       "count": 270,
       "error": null,
-      "lastOkAt": "2026-12-04T19:19:29.195Z"
+      "lastOkAt": "2026-12-04T19:34:32.011Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-04T17:49:13.310Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-04T19:19:29.195Z"
+      "lastOkAt": "2026-12-04T19:34:32.011Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T19:19:29.195Z"
+      "lastOkAt": "2026-12-04T19:34:32.011Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T19:19:29.195Z"
+      "lastOkAt": "2026-12-04T19:34:32.011Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T19:19:29.195Z"
+      "lastOkAt": "2026-12-04T19:34:32.011Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T19:19:29.195Z"
+      "lastOkAt": "2026-12-04T19:34:32.011Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T19:19:29.195Z"
+      "lastOkAt": "2026-12-04T19:34:32.011Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T18:34:25.125Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-04T19:34:32.011Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T19:19:29.195Z"
+      "lastOkAt": "2026-12-04T19:34:32.011Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T19:19:29.195Z"
+      "lastOkAt": "2026-12-04T19:34:32.011Z"
     }
   },
   "stories": [
@@ -335,6 +328,27 @@
       "score": 4.58
     },
     {
+      "id": "3e87a4b8158c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
+      "url": "https://cybersecuritynews.com/woolworths-data-breach/",
+      "source": "Cyber Security News",
+      "publishedAt": "2026-12-04T00:27:00.000Z",
+      "latestAt": "2026-12-04T15:24:41.000Z",
+      "firstSeenAt": "2026-12-04T05:47:13.811Z",
+      "outlets": 6,
+      "outletNames": [
+        "SmartCompany",
+        "Cyber Security News",
+        "Analytics Insight",
+        "Quartz",
+        "GBHackers News",
+        "Cyber Press"
+      ],
+      "score": 4.57
+    },
+    {
       "id": "sig:faa-stop:MCO:2026-12-04",
       "cat": "flights",
       "kind": "signal",
@@ -379,26 +393,6 @@
         "nationwide": false,
         "reason": "low visibility"
       }
-    },
-    {
-      "id": "3e87a4b8158c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
-      "url": "https://cybersecuritynews.com/woolworths-data-breach/",
-      "source": "Cyber Security News",
-      "publishedAt": "2026-12-04T00:27:00.000Z",
-      "latestAt": "2026-12-04T15:24:41.000Z",
-      "firstSeenAt": "2026-12-04T05:47:13.811Z",
-      "outlets": 5,
-      "outletNames": [
-        "SmartCompany",
-        "Cyber Security News",
-        "Analytics Insight",
-        "Quartz",
-        "GBHackers News"
-      ],
-      "score": 4.24
     },
     {
       "id": "bc07516bf3b3",
@@ -523,7 +517,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpV2RNS0puUGN1TGZIdGF1MW5nSHBWWXFQaHVvWEFoQnJHdW5tY0MzSmktd1ZuYVRpQmRuX3NPRzZsZ0JlZnE5VDlGeXRSODdUZEtkNlFYV1B3S1g4WElKVW930gFnQVVfeXFMT3pzQXZHMWRocGkyYmxYdHljX2tHdkVJeFhIZGZXbU1uVEJzOEdwMzJ4NTV0X09Ma295bzZ4aVQwTzQ2bFJMeGpDTTYxTUpLQTJsMFpHYjh5WHJheklGMWkycF80ZmdGbw?oc=5",
       "source": "Interfax-Ukraine",
       "publishedAt": "2026-12-04T07:13:05.000Z",
-      "latestAt": "2026-12-04T12:43:00.000Z",
+      "latestAt": "2026-12-04T17:45:43.000Z",
       "firstSeenAt": "2026-12-04T17:04:07.302Z",
       "outlets": 4,
       "outletNames": [
@@ -1007,6 +1001,26 @@
       "score": 2.48
     },
     {
+      "id": "f60dae03758c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash says hackers used AI tools to access users’ contact information",
+      "url": "https://www.fox10phoenix.com/news/doordash-hackers-used-ai-tools-access-users-contact-information",
+      "source": "FOX 10 Phoenix",
+      "publishedAt": "2026-12-04T00:38:00.000Z",
+      "latestAt": "2026-12-04T15:39:28.000Z",
+      "firstSeenAt": "2026-12-04T16:34:05.434Z",
+      "outlets": 5,
+      "outletNames": [
+        "FOX 10 Phoenix",
+        "FOX 5 DC",
+        "FOX 13 Tampa Bay",
+        "FOX 7 Austin",
+        "LiveNOW from FOX"
+      ],
+      "score": 2.44
+    },
+    {
       "id": "46fbf4441a02",
       "cat": "hacks",
       "kind": "news",
@@ -1023,25 +1037,6 @@
         "FlipItMoney"
       ],
       "score": 2.23
-    },
-    {
-      "id": "f60dae03758c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash says hackers used AI tools to access users’ contact information",
-      "url": "https://www.fox10phoenix.com/news/doordash-hackers-used-ai-tools-access-users-contact-information",
-      "source": "FOX 10 Phoenix",
-      "publishedAt": "2026-12-04T00:38:00.000Z",
-      "latestAt": "2026-12-04T15:39:28.000Z",
-      "firstSeenAt": "2026-12-04T16:34:05.434Z",
-      "outlets": 4,
-      "outletNames": [
-        "FOX 10 Phoenix",
-        "FOX 5 DC",
-        "FOX 13 Tampa Bay",
-        "FOX 7 Austin"
-      ],
-      "score": 2.2
     },
     {
       "id": "3130ae7e8a2d",
@@ -1198,23 +1193,6 @@
       "score": 1.7
     },
     {
-      "id": "53a8770d97ae",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Woolworths Confirms Data Breach Exposing Personal Information in 14 Million Customer Records",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1Z3FVVnFLbndiMnlyX0o1cnFya0xjbkhxcm15QmdmNXFUbUhyQUFZTktkdnVRNDFtSGRvdXdEMF9FQXREb2pWOGZPSzlONF8wQU9xcS0xcktXZmpGNEk0QzdRUGNEUdIBZkFVX3lxTFB1Z3FVVnFLbndiMnlyX0o1cnFya0xjbkhxcm15QmdmNXFUbUhyQUFZTktkdnVRNDFtSGRvdXdEMF9FQXREb2pWOGZPSzlONF8wQU9xcS0xcktXZmpGNEk0QzdRUGNEUQ?oc=5",
-      "source": "Cyber Press",
-      "publishedAt": "2026-12-04T09:57:07.000Z",
-      "latestAt": "2026-12-04T15:24:41.000Z",
-      "firstSeenAt": "2026-12-04T19:19:29.195Z",
-      "outlets": 2,
-      "outletNames": [
-        "Cyber Press",
-        "Quartz"
-      ],
-      "score": 1.69
-    },
-    {
       "id": "7b519ee52f48",
       "cat": "flights",
       "kind": "news",
@@ -1230,6 +1208,25 @@
         "TradingView"
       ],
       "score": 1.69
+    },
+    {
+      "id": "bdcedc911aec",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Thousands without power as possible tornado strikes south Alabama town",
+      "url": "https://www.yahoo.com/news/weather-news/articles/thousands-without-power-possible-tornado-175516615.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-04T09:55:00.000Z",
+      "latestAt": "2026-12-04T16:35:00.000Z",
+      "firstSeenAt": "2026-12-04T19:34:32.011Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "AL.com"
+      ],
+      "score": 1.68,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
     },
     {
       "id": "c7fe3fabcb13",
@@ -1860,6 +1857,22 @@
       "score": 1.05
     },
     {
+      "id": "11bcfb7e0197",
+      "cat": "internet",
+      "kind": "news",
+      "title": "iMessage Down for Thousands, Downdetector Reports",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3BRX1FiM1NUWE1Db1NvaTlETGJweHJ3alBjclctSlRPM0RLS3BIZ2ExTGpaaDRMRmYxczE4SG4xcW45TUl1ZENhNHRzRmRrb1g4Si0xV0I5MTRuRnY1MU5UNkJoTk8zLUVCd0xuN0lvNlRwVGU2ZXlQTkhvVmtxOTdrSzZtdw?oc=5",
+      "source": "GV Wire",
+      "publishedAt": "2026-12-04T19:23:52.000Z",
+      "latestAt": "2026-12-04T19:23:52.000Z",
+      "firstSeenAt": "2026-12-04T19:34:32.011Z",
+      "outlets": 1,
+      "outletNames": [
+        "GV Wire"
+      ],
+      "score": 1
+    },
+    {
       "id": "625382d1c29b",
       "cat": "germs",
       "kind": "news",
@@ -1908,6 +1921,22 @@
       "score": 1
     },
     {
+      "id": "b89bc483da47",
+      "cat": "germs",
+      "kind": "news",
+      "title": "No new confirmed cases of bird flu in Yakima County residents as farms come off quarantine",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObjNBc2dBeXM2Q1hyQVhYLVdkdndDVDB2U2thbVc3Vm1RVVB1cFNQaWpyb0JZYjhTTlVmTjZtVVctVWx1NU41T01kUU9lVE1aeDQxd19FTVZnN3dueUplbFlSRVdGNk5aeXpOc1FHYW84NzVsOU5ld1dMQlRQei0wTXRiYmpnWkljNVRYTmJrMS1Fb3RjSUowYnlORHR2UUkweVpZVXJQUlUxQi1WdW85Ukh2M0FOSFN1SS1GUTUxOUdVajlfVzVVaVZvNkFjZk4xdTVMTzJEbVRKUjBIb0hwelozYk1BWVpUTndfcTFfSGZYYk5wdVVXR1BDZXBkUdIBgwJBVV95cUxPTUlrTER3VHhSeUZ2S05NWXFuVVEzSTZqQWlNSWdfSVlTZUYwRFJvR2hKOEFzUUlmUm1RMkFoMjkxN2Y0TzRRR0xla09pUzV5QXZ6LV8xRjJBd2NVZkd0NlZOSDR4bTl3czF2VS1ocHlKQU13WnJMWU8wWUYyelU4dmxvZlA0YXpOUFp5UTRVQjg4U25WemZQMlA2SUFzanRGdElTUS1FaHNZVE50MmN6dEU2LTdPRFJ6WDR5M05ad1BvcVB2N0ljVzJGbk5nS0RQemM4UDRWRy1yMHRXRjBydWUyM09VWWc3bHVaYUhOaUFTUWpBZmtvQ3VYQk82OEVFYjNN?oc=5",
+      "source": "Yakima Herald-Republic",
+      "publishedAt": "2026-12-04T19:00:00.000Z",
+      "latestAt": "2026-12-04T19:00:00.000Z",
+      "firstSeenAt": "2026-12-04T19:34:32.011Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yakima Herald-Republic"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "1bd06aabf175",
       "cat": "earth",
       "kind": "news",
@@ -1924,22 +1953,6 @@
       "score": 0.99,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
-    },
-    {
-      "id": "ced1ea1a4cbf",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Appeal for understanding as DEFA teams work to contain bird flu",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYk9CRDBxWTZ6bFY3dHNrVzgyNlhlQ25oZGxCaC1lZy02Tm5aLUJDbEpWRGdMSjhYLTlyN3NoVmZLYlYzc3BBWk5aTDZnV3laamJjSWh4aXFKcEo4VmpPU3pxSThlQWxCOHljVEhKUEx0N2pKS2NteWNUSTQtOW1wU0xlUTFWT1ptQjNOenpoa0NrS1c2MXFWd0ladms0a3k4a2gyLWRoNk9sWWk1NnVaLVpn?oc=5",
-      "source": "Manx Radio",
-      "publishedAt": "2026-12-04T17:36:00.000Z",
-      "latestAt": "2026-12-04T17:36:00.000Z",
-      "firstSeenAt": "2026-12-04T18:49:22.546Z",
-      "outlets": 1,
-      "outletNames": [
-        "Manx Radio"
-      ],
-      "score": 0.98
     },
     {
       "id": "b07c5076eafa",
@@ -1972,22 +1985,6 @@
         "ESA"
       ],
       "score": 0.96
-    },
-    {
-      "id": "3a01b35c570f",
-      "cat": "internet",
-      "kind": "news",
-      "title": "X (Twitter) Outage Today: Is X Down in the US? 32% of User Reports Point to App Problems as Feed and Website Complaints Rise | Latest Downdetector Status",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRWVSRDN5MW9XMWt6OEYtaUV3cG0zc053TkRyZFdzcGdVT2xhSkJJamdWZ2tzbmtBZmJDYmIyWEowc3VIdEZRczFyYWZDNkJNN3NqN29oY1g4QXVkcWE3ZlVET2Y4alUxUnU4UXVQWE5CY1VOTUp6LWlIUUs1NjlTRzNLU3ZBaHNCTHVvRXpLajU0NVB3Q1pUNDR4SDE5RHl3TzFWVUliNDhtSWdRa1ZsRVM3SWJ2WTZ4emJSWmRSamh2Y3pmX0FBX2NvcllGcTNWR3NYM1BJcEl2d1dxMGduRkMwR3AzVFN6Ul9WU1J2RUFnUFhzMGVja3JjYVhMNXZIWVRFM1JEWWtEMnVMWUFETjE5eEo4OVVDYkV5aDdRMEHSAaACQVVfeXFMT0VlUkQzeTFvVzFrejhGLWlFd3BtM3NOd05EcmRXc3BnVU9sYUpCSWpnVmdrc25rQWZiQ2JiMlhKMHN1SHRGUXMxcmFmQzZCTTdzajdvaGNYOEF1ZHFhN2ZVRE9mOGpVMVJ1OFF1UFhOQmNVTk1Kei1pSFFLNTY5U0czS1N2QWhzQkx1b0V6S2o1NDVQd0NaVDQ0eEgxOUR5d08xVlVJYjQ4bUlnUWtWbEVTN0lidlk2eHpiUlpkUmpodmN6Zl9BQV9jb3JZRnEzVkdzWDNQSXBJdndXcTBnbkZDMEdwM1RTelJfVlNSdkVBZ1BYczBlY2tyY2FYTDV2SFlURTNSRFlrRDJ1TFlBRE4xOXhKODlVQ2JFeWg3UTBB?oc=5",
-      "source": "The Sunday Guardian",
-      "publishedAt": "2026-12-04T15:49:55.000Z",
-      "latestAt": "2026-12-04T15:49:55.000Z",
-      "firstSeenAt": "2026-12-04T18:49:22.546Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Sunday Guardian"
-      ],
-      "score": 0.95
     },
     {
       "id": "37f6c13a20de",
