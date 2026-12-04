@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T11:18:11.969Z",
+  "buildTime": "2026-12-04T11:33:11.741Z",
   "etDate": "2026-12-04",
-  "etStamp": "2026-12-04 06:18 ET",
+  "etStamp": "2026-12-04 06:33 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,19 +46,19 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1370,
-  "lastSuccessAt": "2026-12-04T11:18:11.969Z",
+  "headlinesRead": 1044,
+  "lastSuccessAt": "2026-12-04T11:33:11.741Z",
   "rollingFallback": false,
   "cats": {
     "flights": 13,
     "hacks": 36,
-    "markets": 9,
-    "weather": 10,
+    "markets": 10,
+    "weather": 9,
     "grid": 10,
+    "sun": 4,
     "germs": 4,
     "earth": 4,
     "internet": 4,
-    "sun": 4,
     "space": 3,
     "ai": 3
   },
@@ -179,19 +179,19 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1057,
+      "count": 1012,
       "error": null,
-      "lastOkAt": "2026-12-04T11:18:11.969Z"
+      "lastOkAt": "2026-12-04T11:33:11.741Z"
     },
     "bing": {
-      "ok": true,
-      "count": 281,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "4 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
       "lastOkAt": "2026-12-04T11:18:11.969Z"
     },
     "gdelt": {
@@ -204,56 +204,55 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-04T11:18:11.969Z"
+      "lastOkAt": "2026-12-04T11:33:11.741Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T11:18:11.969Z"
+      "lastOkAt": "2026-12-04T11:33:11.741Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T11:18:11.969Z"
+      "lastOkAt": "2026-12-04T11:33:11.741Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T11:18:11.969Z"
+      "lastOkAt": "2026-12-04T11:33:11.741Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T11:18:11.969Z"
+      "lastOkAt": "2026-12-04T11:33:11.741Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T11:18:11.969Z"
+      "lastOkAt": "2026-12-04T11:33:11.741Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T10:32:59.065Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-04T11:33:11.741Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T11:18:11.969Z"
+      "lastOkAt": "2026-12-04T11:33:11.741Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T11:18:11.969Z"
+      "lastOkAt": "2026-12-04T11:33:11.741Z"
     }
   },
   "stories": [
@@ -304,6 +303,34 @@
       }
     },
     {
+      "id": "01e4e74d2586",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DASH Stock On Track For First Annual Loss In 3 Years: Hackers Use AI Tools To Steal DoorDash Customer Data",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dash-stock-track-first-annual-044226845.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "latestAt": "2026-12-04T10:52:24.000Z",
+      "firstSeenAt": "2026-12-03T23:16:21.731Z",
+      "outlets": 13,
+      "outletNames": [
+        "Crypto Briefing",
+        "BNO News",
+        "MLQ.ai",
+        "cedarnews.net",
+        "FourWeekMBA",
+        "The Economic Times",
+        "Lokmat Times",
+        "Yahoo Finance",
+        "TradingView",
+        "Moneycontrol",
+        "Western Mass News",
+        "Mint",
+        "Livemint"
+      ],
+      "score": 4.13
+    },
+    {
       "id": "71ca27b51c95",
       "cat": "hacks",
       "kind": "news",
@@ -331,33 +358,6 @@
         "AZ Family"
       ],
       "score": 4.08
-    },
-    {
-      "id": "01e4e74d2586",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DASH Stock On Track For First Annual Loss In 3 Years: Hackers Use AI Tools To Steal DoorDash Customer Data",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dash-stock-track-first-annual-044226845.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "latestAt": "2026-12-04T10:37:00.000Z",
-      "firstSeenAt": "2026-12-03T23:16:21.731Z",
-      "outlets": 12,
-      "outletNames": [
-        "Crypto Briefing",
-        "BNO News",
-        "MLQ.ai",
-        "cedarnews.net",
-        "FourWeekMBA",
-        "The Economic Times",
-        "Lokmat Times",
-        "Yahoo Finance",
-        "TradingView",
-        "Moneycontrol",
-        "Western Mass News",
-        "Mint"
-      ],
-      "score": 4.03
     },
     {
       "id": "74bd345763ef",
@@ -406,6 +406,26 @@
         "nationwide": false,
         "reason": "thunderstorms"
       }
+    },
+    {
+      "id": "bc07516bf3b3",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin plunges to two-year-low as investors rattled by AI warnings",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWRnQU1NenJJb3U3Z1lyS2Z2RXdkR3ZJNWJOSi1aVjJrQ3oxNUpBMDR2cDJubmtKRy1jcGlMUGhGRHJjcHhGaEw1MzNQTHp3QWpJaDNnNmtTRk9qamJfVzhRam0zTXdWMUdqenpXZHprOGpMajg5a1lXSXF3aXRuTTFBUmRTYlphMTNYRmhJWVRLQU5rOXRtYjd6V19aZ0NuUlBtVDB2VFlteDJhLU5KRkVVcnQ1MzQ?oc=5",
+      "source": "Rutland Times",
+      "publishedAt": "2026-12-04T08:22:00.000Z",
+      "latestAt": "2026-12-04T11:16:25.000Z",
+      "firstSeenAt": "2026-12-04T11:33:11.741Z",
+      "outlets": 5,
+      "outletNames": [
+        "Rutland Times",
+        "Cambridge Independent",
+        "The Hereford Times",
+        "A News",
+        "BGNES"
+      ],
+      "score": 3.15
     },
     {
       "id": "66dbf54d83d4",
@@ -462,40 +482,23 @@
       "score": 2.77
     },
     {
-      "id": "e01248b2a230",
+      "id": "60e0e5e42889",
       "cat": "markets",
       "kind": "news",
-      "title": "Twenty One Capital buys $5M in bitcoin during market selloff",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVVh2dWJaTUh6Ry1BakdKTTBzakt0akQ1RklVUUFxUzFlRzFfNFBIMDhlbWVWZUU2T2E3Qk96RzA2SFBkU3doek1nNmF4Y2FRVmtLdjgwZ1d4cllQbjNTcThzbXIyTmt5Tnp6T2stSTRGRS0wWTVzd2VaeEc1aUZTZlZjYzR1amxIX1dGNXM5NGZoQU9mSmRodW5VZFNXaC1iT1RWZF9jbVhKN2tSWnRtaFdqcGczT1pqOUNTSFFn?oc=5",
-      "source": "StreetInsider",
-      "publishedAt": "2026-12-03T18:38:07.000Z",
-      "latestAt": "2026-12-03T20:02:25.000Z",
-      "firstSeenAt": "2026-12-03T20:30:37.437Z",
-      "outlets": 3,
+      "title": "Bitcoin plunges below $52,000 on quantum computing fears. Here's why investors should be concerned.",
+      "url": "https://www.msn.com/en-us/technology/cryptocurrencies/bitcoin-plunges-below-52-000-on-quantum-computing-fears-here-s-why-investors-should-be-concerned/ar-AA2iOyNs",
+      "source": "The Motley Fool on MSN",
+      "publishedAt": "2026-12-03T15:30:00.000Z",
+      "latestAt": "2026-12-03T23:50:01.000Z",
+      "firstSeenAt": "2026-12-04T01:02:20.660Z",
+      "outlets": 4,
       "outletNames": [
-        "StreetInsider",
-        "www.tokenpost.com",
-        "Quantisnow"
+        "The Motley Fool on MSN",
+        "Yahoo Finance",
+        "Nasdaq",
+        "AOL.com"
       ],
-      "score": 2.5
-    },
-    {
-      "id": "1c891309ecd7",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Asian markets turn lower as crypto crash revives AI fears",
-      "url": "https://www.msn.com/en-us/money/economy/asian-markets-turn-lower-as-crypto-crash-revives-ai-fears/ar-AA2iPP3j",
-      "source": "The Wall Street Journal on MSN",
-      "publishedAt": "2026-12-03T22:30:00.000Z",
-      "latestAt": "2026-12-04T06:42:19.000Z",
-      "firstSeenAt": "2026-12-04T06:47:23.882Z",
-      "outlets": 3,
-      "outletNames": [
-        "The Wall Street Journal on MSN",
-        "marketscreener.com",
-        "WSJ"
-      ],
-      "score": 2.23
+      "score": 2.52
     },
     {
       "id": "44184a3d7263",
@@ -639,6 +642,24 @@
       "score": 2.52
     },
     {
+      "id": "e01248b2a230",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Twenty One Capital buys $5M in bitcoin during market selloff",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVVh2dWJaTUh6Ry1BakdKTTBzakt0akQ1RklVUUFxUzFlRzFfNFBIMDhlbWVWZUU2T2E3Qk96RzA2SFBkU3doek1nNmF4Y2FRVmtLdjgwZ1d4cllQbjNTcThzbXIyTmt5Tnp6T2stSTRGRS0wWTVzd2VaeEc1aUZTZlZjYzR1amxIX1dGNXM5NGZoQU9mSmRodW5VZFNXaC1iT1RWZF9jbVhKN2tSWnRtaFdqcGczT1pqOUNTSFFn?oc=5",
+      "source": "StreetInsider",
+      "publishedAt": "2026-12-03T18:38:07.000Z",
+      "latestAt": "2026-12-03T20:02:25.000Z",
+      "firstSeenAt": "2026-12-03T20:30:37.437Z",
+      "outlets": 3,
+      "outletNames": [
+        "StreetInsider",
+        "www.tokenpost.com",
+        "Quantisnow"
+      ],
+      "score": 2.5
+    },
+    {
       "id": "e9fa1f1eb036",
       "cat": "flights",
       "kind": "news",
@@ -654,6 +675,43 @@
         "Yahoo Finance"
       ],
       "score": 2.44
+    },
+    {
+      "id": "1c891309ecd7",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Asian markets turn lower as crypto crash revives AI fears",
+      "url": "https://www.msn.com/en-us/money/economy/asian-markets-turn-lower-as-crypto-crash-revives-ai-fears/ar-AA2iPP3j",
+      "source": "The Wall Street Journal on MSN",
+      "publishedAt": "2026-12-03T22:30:00.000Z",
+      "latestAt": "2026-12-04T06:42:19.000Z",
+      "firstSeenAt": "2026-12-04T06:47:23.882Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Wall Street Journal on MSN",
+        "marketscreener.com",
+        "WSJ"
+      ],
+      "score": 2.23
+    },
+    {
+      "id": "5fb38f52567e",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Beach Weather on ‘Solar Flare,’ ‘New Aesthetic’ and the 2027 Tour",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PbTUySVJ4MVZuQ3dUTVhNNTE3ekhjUmprdFlaa3BZSEgxeTREUGRxa05BNzRadmpBRm05a0tWRkFURDNNS0Z0Y2Z5Mkk0YTBCVERDQkQ4clp0dDJvNkV4R0Jkajd2a2NDWjZxQmdxV2puZU5Kc2c?oc=5",
+      "source": "Sweety High",
+      "publishedAt": "2026-12-03T18:36:14.000Z",
+      "latestAt": "2026-12-04T04:38:33.000Z",
+      "firstSeenAt": "2026-12-04T11:33:11.741Z",
+      "outlets": 4,
+      "outletNames": [
+        "Sweety High",
+        "The Honey POP",
+        "The Garnette Report",
+        "The Concert Chronicles"
+      ],
+      "score": 2.15
     },
     {
       "id": "f9d58ee722ca",
@@ -794,40 +852,6 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
-      "id": "ea7434a1f7f8",
-      "cat": "markets",
-      "kind": "news",
-      "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-crwv-orcl-amd-avgo-061013471.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-03T22:10:00.000Z",
-      "latestAt": "2026-12-04T06:10:00.000Z",
-      "firstSeenAt": "2026-12-04T07:17:31.471Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "Stocktwits"
-      ],
-      "score": 1.7
-    },
-    {
-      "id": "0dd02f3ab281",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Tech stocks plunge as OpenAI’s growth falters",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-plunge-openai-growth-091622329.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-04T01:16:00.000Z",
-      "latestAt": "2026-12-04T09:16:00.000Z",
-      "firstSeenAt": "2026-12-04T11:03:00.938Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "The Telegraph"
-      ],
-      "score": 1.67
-    },
-    {
       "id": "e46c520f81f0",
       "cat": "earth",
       "kind": "news",
@@ -843,23 +867,6 @@
         "Fox News"
       ],
       "score": 1.61
-    },
-    {
-      "id": "4828169b8bd0",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Honda CR-V HRC Trailsport AWD launched in Thailand – new variant with rugged look, hybrid only; RM221k",
-      "url": "https://paultan.org/2026/12/04/2027-honda-cr-v-hrc-trailsport-awd-launched-in-thailand/",
-      "source": "Paul Tan",
-      "publishedAt": "2026-12-03T18:36:00.000Z",
-      "latestAt": "2026-12-04T08:41:30.000Z",
-      "firstSeenAt": "2026-12-04T08:47:43.033Z",
-      "outlets": 2,
-      "outletNames": [
-        "Paul Tan",
-        "Paul Tan's Automotive News"
-      ],
-      "score": 1.53
     },
     {
       "id": "4eaa6a5cc7f0",
@@ -1232,6 +1239,23 @@
       "score": 1.71
     },
     {
+      "id": "ea7434a1f7f8",
+      "cat": "markets",
+      "kind": "news",
+      "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-crwv-orcl-amd-avgo-061013471.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-03T22:10:00.000Z",
+      "latestAt": "2026-12-04T06:10:00.000Z",
+      "firstSeenAt": "2026-12-04T07:17:31.471Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo Finance",
+        "Stocktwits"
+      ],
+      "score": 1.7
+    },
+    {
       "id": "67e1ed24cc12",
       "cat": "grid",
       "kind": "news",
@@ -1267,6 +1291,23 @@
       "score": 1.69
     },
     {
+      "id": "0dd02f3ab281",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Tech stocks plunge as OpenAI’s growth falters",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-plunge-openai-growth-091622329.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-04T01:16:00.000Z",
+      "latestAt": "2026-12-04T09:16:00.000Z",
+      "firstSeenAt": "2026-12-04T11:03:00.938Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo Finance",
+        "The Telegraph"
+      ],
+      "score": 1.67
+    },
+    {
       "id": "7e77ab8043e9",
       "cat": "hacks",
       "kind": "news",
@@ -1282,6 +1323,23 @@
         "Anadolu Ajansı"
       ],
       "score": 1.66
+    },
+    {
+      "id": "121d4d5408aa",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0VYMzNqMS1nTmpvZjdfVmtoaHNnLTRuRWY4d2c0VDVSQkZHRzlKaGlQMEk4U1BJQUdtTEI0UTdXM0MyY3MxN0VlNG9DcHZLM1JUdmRZRXFRN1M5Qm9YYTVXWHNVOEZ3Q1FBeVFYSzVxUjhZMmlldndLUEVnTTFIMDc1Q0EtbEhESXlfLVJsaUVOdE9zU1VsTjhsMlprWHZDbjVnVmcxd093ZXJoenJHQQ?oc=5",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-04T01:08:48.000Z",
+      "latestAt": "2026-12-04T05:30:02.000Z",
+      "firstSeenAt": "2026-12-04T11:33:11.741Z",
+      "outlets": 2,
+      "outletNames": [
+        "BleepingComputer",
+        "Neowin"
+      ],
+      "score": 1.65
     },
     {
       "id": "aa59414e1891",
@@ -1369,21 +1427,21 @@
       "score": 1.54
     },
     {
-      "id": "ef41057e0684",
-      "cat": "markets",
+      "id": "4828169b8bd0",
+      "cat": "germs",
       "kind": "news",
-      "title": "Bitcoin plunges below $51K as US quantum-security warning rattles crypto",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaHF3SGpvVF85RzF4cmYxMGNkbVZmc0ZiTTdqdWZkd0diRHB2dGMwTFB6d01sNThQdFBnTk9na2Q1QlBvZlVnUnNfd2NMdUR2NkprQy1lVGk0dHVpR1E4ajZrbXdOMU5xWmVwSm5pNFU1MnJxbWNOck55MmN5VWI0M3hDaThRWXc0SjhwVU9jY3BNZWFuVE5rcE84aDNXenhLMEFIbGx1Qmwxd2NyOWFKa0U0dkF6d24xaTlDcU8yakY1cjNlbkNyUnN0TXJQVWdZd3Jv?oc=5",
-      "source": "www.tmgm.com",
-      "publishedAt": "2026-12-03T19:38:09.000Z",
-      "latestAt": "2026-12-03T19:48:00.000Z",
-      "firstSeenAt": "2026-12-04T10:32:59.065Z",
+      "title": "Honda CR-V HRC Trailsport AWD launched in Thailand – new variant with rugged look, hybrid only; RM221k",
+      "url": "https://paultan.org/2026/12/04/2027-honda-cr-v-hrc-trailsport-awd-launched-in-thailand/",
+      "source": "Paul Tan",
+      "publishedAt": "2026-12-03T18:36:00.000Z",
+      "latestAt": "2026-12-04T08:41:30.000Z",
+      "firstSeenAt": "2026-12-04T08:47:43.033Z",
       "outlets": 2,
       "outletNames": [
-        "www.tmgm.com",
-        "Howl.Link"
+        "Paul Tan",
+        "Paul Tan's Automotive News"
       ],
-      "score": 1.5
+      "score": 1.53
     },
     {
       "id": "bba455d55701",
@@ -1712,38 +1770,6 @@
       "score": 1.39
     },
     {
-      "id": "fdae8ee6ee53",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Osaic Wealth reports data breach affecting millions of clients",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObnBFNXBJaWFiekxoeXBibm1HZHBYdUJZTEVKOVpHcmQzZXZ5MW5VVFdJS3BHZ1ZQcmNGa1ZtWWNkYl9uc0N6dDRvSEREckY3Y2N2TVdid1dqX2o3WURtdmdxVXJsbzVTSzd2XzJObzVQUG1lbkxkcy0xQWhQTHA2UUQyUzFTcnFXdFJwUE9SMmdpSFRzcGl3?oc=5",
-      "source": "SC Media",
-      "publishedAt": "2026-12-03T13:38:30.000Z",
-      "latestAt": "2026-12-03T13:38:30.000Z",
-      "firstSeenAt": "2026-12-03T13:59:25.389Z",
-      "outlets": 1,
-      "outletNames": [
-        "SC Media"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "b07f4b549e4a",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Record Heat in France: 2026 Is the Hottest Year",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVDI5V2pCN09uZEJldHo0U1hxUFlJNkJCNVVFbl9GQlZ1SU5ETEJZal90eTYyTUotb3NQVG9VVTh4TUtfX0hXT3g4MGpqWGZHTW5rNlgzejE2dXpkQ2xRaHU0RlNsUDN5UkRidElzQkVyeUl5UnVjZzRkUUxOUmdIcUx6MTBZU0hhVVhrbXN5VzRtUQ?oc=5",
-      "source": "blue News",
-      "publishedAt": "2026-12-03T11:39:18.000Z",
-      "latestAt": "2026-12-03T11:39:18.000Z",
-      "firstSeenAt": "2026-12-03T11:59:08.939Z",
-      "outlets": 1,
-      "outletNames": [
-        "blue News"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "3c6d43626a6b",
       "cat": "internet",
       "kind": "news",
@@ -2002,22 +2028,6 @@
         "UNILAD Tech"
       ],
       "score": 0.79
-    },
-    {
-      "id": "83e8cc384951",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Swarm unveils the impacts of different geomagnetic storms",
-      "url": "https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "latestAt": "2026-12-03T12:00:00.000Z",
-      "firstSeenAt": "2026-12-04T11:03:00.938Z",
-      "outlets": 1,
-      "outletNames": [
-        "Phys.org"
-      ],
-      "score": 0.62
     }
   ]
 }
