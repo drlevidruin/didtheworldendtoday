@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T04:01:59.714Z",
+  "buildTime": "2026-12-04T04:16:56.515Z",
   "etDate": "2026-12-03",
-  "etStamp": "2026-12-03 23:01 ET",
+  "etStamp": "2026-12-03 23:16 ET",
   "score": 77,
   "fired": [
     "flights",
@@ -50,19 +50,19 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 398,
-  "lastSuccessAt": "2026-12-04T04:01:59.714Z",
+  "headlinesRead": 1363,
+  "lastSuccessAt": "2026-12-04T04:16:56.515Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 19,
+    "flights": 20,
     "markets": 11,
     "hacks": 26,
-    "earth": 6,
-    "grid": 9,
-    "weather": 10,
+    "earth": 5,
+    "grid": 10,
+    "weather": 9,
     "germs": 4,
-    "sun": 4,
     "internet": 4,
+    "sun": 4,
     "space": 3,
     "ai": 4
   },
@@ -167,7 +167,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -181,20 +181,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 100,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
-      "lastOkAt": "2026-12-04T04:01:59.714Z"
+      "count": 1080,
+      "error": null,
+      "lastOkAt": "2026-12-04T04:16:56.515Z"
     },
     "bing": {
       "ok": true,
-      "count": 265,
-      "error": null,
-      "lastOkAt": "2026-12-04T04:01:59.714Z"
+      "count": 250,
+      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-04T04:16:56.515Z"
     },
     "gdelt": {
       "ok": false,
@@ -206,55 +206,56 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-04T04:01:59.714Z"
+      "lastOkAt": "2026-12-04T04:16:56.515Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:01:59.714Z"
+      "lastOkAt": "2026-12-04T04:16:56.515Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:01:59.714Z"
+      "lastOkAt": "2026-12-04T04:16:56.515Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T04:01:59.714Z"
+      "lastOkAt": "2026-12-04T04:16:56.515Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:01:59.714Z"
+      "lastOkAt": "2026-12-04T04:16:56.515Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:01:59.714Z"
+      "lastOkAt": "2026-12-04T04:16:56.515Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:01:59.714Z"
+      "lastOkAt": "2026-12-04T04:01:59.714Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T04:01:59.714Z"
+      "lastOkAt": "2026-12-04T04:16:56.515Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T04:01:59.714Z"
+      "lastOkAt": "2026-12-04T04:16:56.515Z"
     }
   },
   "stories": [
@@ -411,6 +412,30 @@
       "score": 3.75
     },
     {
+      "id": "74bd345763ef",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash says AI-powered cyberattack accessed some user information",
+      "url": "https://www.wfaa.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "source": "WFAA",
+      "publishedAt": "2026-12-03T17:53:00.000Z",
+      "latestAt": "2026-12-04T01:53:00.000Z",
+      "firstSeenAt": "2026-12-04T02:01:33.719Z",
+      "outlets": 9,
+      "outletNames": [
+        "WFAA",
+        "WNEP",
+        "13WMAZ",
+        "WKYC",
+        "WCNC",
+        "ABC10",
+        "fox61.com",
+        "wtol.com",
+        "KARE 11"
+      ],
+      "score": 3.6
+    },
+    {
       "id": "sig:faa-stop:HOU:2026-12-03",
       "cat": "flights",
       "kind": "signal",
@@ -459,29 +484,6 @@
       "quietReason": "tsunami flag"
     },
     {
-      "id": "74bd345763ef",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash says AI-powered cyberattack accessed some user information",
-      "url": "https://www.wfaa.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
-      "source": "WFAA",
-      "publishedAt": "2026-12-03T17:53:00.000Z",
-      "latestAt": "2026-12-04T01:53:00.000Z",
-      "firstSeenAt": "2026-12-04T02:01:33.719Z",
-      "outlets": 8,
-      "outletNames": [
-        "WFAA",
-        "WNEP",
-        "13WMAZ",
-        "WKYC",
-        "WCNC",
-        "ABC10",
-        "fox61.com",
-        "wtol.com"
-      ],
-      "score": 3.46
-    },
-    {
       "id": "a5f9c2b429c8",
       "cat": "hacks",
       "kind": "news",
@@ -491,7 +493,7 @@
       "publishedAt": "2026-12-03T08:06:00.000Z",
       "latestAt": "2026-12-03T23:06:00.000Z",
       "firstSeenAt": "2026-12-03T23:16:21.731Z",
-      "outlets": 11,
+      "outlets": 12,
       "outletNames": [
         "12news.com on MSN",
         "ABC10",
@@ -503,9 +505,10 @@
         "wtol.com",
         "cbs8.com",
         "KHOU",
-        "10TV"
+        "10TV",
+        "KSDK"
       ],
-      "score": 3.33
+      "score": 3.43
     },
     {
       "id": "196fcc709318",
@@ -628,6 +631,27 @@
       "score": 3.13
     },
     {
+      "id": "71ca27b51c95",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
+      "url": "https://www.newschannel10.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
+      "source": "NewsChannel 10",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "latestAt": "2026-12-04T00:32:00.000Z",
+      "firstSeenAt": "2026-12-04T01:02:20.660Z",
+      "outlets": 6,
+      "outletNames": [
+        "NewsChannel 10",
+        "KTRE",
+        "KLTV.com",
+        "WTVY",
+        "MySuncoast.com",
+        "WTOC"
+      ],
+      "score": 3.04
+    },
+    {
       "id": "147c7d1d0d00",
       "cat": "hacks",
       "kind": "news",
@@ -649,39 +673,19 @@
       "score": 3.03
     },
     {
-      "id": "71ca27b51c95",
+      "id": "a111efc94629",
       "cat": "hacks",
       "kind": "news",
-      "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
-      "url": "https://www.newschannel10.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
-      "source": "NewsChannel 10",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "latestAt": "2026-12-04T00:32:00.000Z",
-      "firstSeenAt": "2026-12-04T01:02:20.660Z",
-      "outlets": 5,
-      "outletNames": [
-        "NewsChannel 10",
-        "KTRE",
-        "KLTV.com",
-        "WTVY",
-        "MySuncoast.com"
-      ],
-      "score": 2.82
-    },
-    {
-      "id": "322afa238844",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyber spy agency says ‘serious’ data breach limited to Global Affairs",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1czeHJFWC1ueXhScFI2Mmo4Ukw0c1dkVW5iaVJSbGdIc21rYzJoaGVUUktMRWNQVl91Q1VYaE1rMDNoWGplMkIyak1IdkJ5Nm5ocEYyaDBOYU1RNF9Wa2djdjRFNVdWYXRQNHBqRkF5TnBvQXltZUlZTjV3S1did0I5WHdrYmdkT3hPMDY3djVSVjZ3NHppUTlPeF9IN1hUNlFOSVoxM1pocjA5d1ItSHhkNDhTUjA?oc=5",
-      "source": "National Post",
-      "publishedAt": "2026-12-03T23:33:46.000Z",
-      "latestAt": "2026-12-03T23:33:46.000Z",
-      "firstSeenAt": "2026-12-03T23:46:16.239Z",
+      "title": "DoorDash confirms major data breach: Hackers accessed names, emails and delivery addresses",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVdQdE1iT0JiSFRQejNSMmswNk9fRFY4dWs0MnpjTlVBTm10Slplc2VEdG5PU3VXcGdQZWZhbTVRcVAydnBNeGhjRmFIcFh6MWhrTU14a2dWZGJHOFVqbmVSMUNFVDMtSGhnaDFvOE9NWDUwV2NqTFlVMS1IcWsyVzVsQ2xuZ05CUTJ0UWUyZUt5VXRFZkdTazNGUHNsTHlBM2RpVHJYb1hDR0FIbTRhd2pPRWJEeXZqMng3N1NzTjhZRV9EYm1Ma2VyNjRkUQ?oc=5",
+      "source": "Firstpost",
+      "publishedAt": "2026-12-04T01:03:57.000Z",
+      "latestAt": "2026-12-04T03:56:56.000Z",
+      "firstSeenAt": "2026-12-04T01:16:30.924Z",
       "outlets": 2,
       "outletNames": [
-        "National Post",
-        "Yahoo News Canada"
+        "Firstpost",
+        "ThePCEnthusiast"
       ],
       "score": 2.79
     },
@@ -903,22 +907,38 @@
       "score": 1.98
     },
     {
-      "id": "4f9e7b5c463f",
-      "cat": "sun",
+      "id": "c2fb565b65a0",
+      "cat": "germs",
       "kind": "news",
-      "title": "Beach Weather on ‘Solar Flare,’ ‘New Aesthetic’ and the 2027 Tour",
-      "url": "https://www.sweetyhigh.com/read/beach-weather-solar-flare-interview",
-      "source": "Sweety High",
-      "publishedAt": "2026-12-03T04:02:00.000Z",
-      "latestAt": "2026-12-03T20:29:47.000Z",
-      "firstSeenAt": "2026-12-03T18:15:23.444Z",
-      "outlets": 3,
+      "title": "Maryland releases Worcester County bird flu quarantine area",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTllJYlBCOTk0RHhNMnlCcHdZNXpGSHY1ejhneWJjc3FrZmd1bEJOWHg4UWxhUGdEUlEyNnhxZU1LNjdiY1ctVXhoT3FpOEJyc0FVOXZmNGFzV0ExN0Z3M09qU0R6aHF4aWUtTkhNMmJHM00xNmVGX2dJVU80TFJ6RVh3NGxLbWx3QWJTek90aHNTdVFEVS14WEtuclFzVFpIUXZjSTE3aFptN1J4NGxzUG1XY1RRUUlYWldUZGFVb2RBQ0pLNVZ4RVp4VEhFdy1xUUE?oc=5",
+      "source": "CoastTV",
+      "publishedAt": "2026-12-03T04:17:00.000Z",
+      "latestAt": "2026-12-03T10:04:00.000Z",
+      "firstSeenAt": "2026-12-03T10:13:47.028Z",
+      "outlets": 2,
       "outletNames": [
-        "Sweety High",
-        "The Garnette Report",
-        "The Honey POP"
+        "CoastTV",
+        "DelmarvaNow.com"
       ],
-      "score": 1.97
+      "score": 1.8
+    },
+    {
+      "id": "322afa238844",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyber spy agency says ‘serious’ data breach limited to Global Affairs",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1czeHJFWC1ueXhScFI2Mmo4Ukw0c1dkVW5iaVJSbGdIc21rYzJoaGVUUktMRWNQVl91Q1VYaE1rMDNoWGplMkIyak1IdkJ5Nm5ocEYyaDBOYU1RNF9Wa2djdjRFNVdWYXRQNHBqRkF5TnBvQXltZUlZTjV3S1did0I5WHdrYmdkT3hPMDY3djVSVjZ3NHppUTlPeF9IN1hUNlFOSVoxM1pocjA5d1ItSHhkNDhTUjA?oc=5",
+      "source": "National Post",
+      "publishedAt": "2026-12-03T23:33:46.000Z",
+      "latestAt": "2026-12-03T23:33:46.000Z",
+      "firstSeenAt": "2026-12-03T23:46:16.239Z",
+      "outlets": 2,
+      "outletNames": [
+        "National Post",
+        "Yahoo News Canada"
+      ],
+      "score": 2.79
     },
     {
       "id": "4eaa6a5cc7f0",
@@ -1222,23 +1242,6 @@
       "score": 1.83
     },
     {
-      "id": "c2fb565b65a0",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Maryland releases Worcester County bird flu quarantine area",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTllJYlBCOTk0RHhNMnlCcHdZNXpGSHY1ejhneWJjc3FrZmd1bEJOWHg4UWxhUGdEUlEyNnhxZU1LNjdiY1ctVXhoT3FpOEJyc0FVOXZmNGFzV0ExN0Z3M09qU0R6aHF4aWUtTkhNMmJHM00xNmVGX2dJVU80TFJ6RVh3NGxLbWx3QWJTek90aHNTdVFEVS14WEtuclFzVFpIUXZjSTE3aFptN1J4NGxzUG1XY1RRUUlYWldUZGFVb2RBQ0pLNVZ4RVp4VEhFdy1xUUE?oc=5",
-      "source": "CoastTV",
-      "publishedAt": "2026-12-03T04:17:00.000Z",
-      "latestAt": "2026-12-03T10:04:00.000Z",
-      "firstSeenAt": "2026-12-03T10:13:47.028Z",
-      "outlets": 2,
-      "outletNames": [
-        "CoastTV",
-        "DelmarvaNow.com"
-      ],
-      "score": 1.8
-    },
-    {
       "id": "fe08cf304ed5",
       "cat": "flights",
       "kind": "news",
@@ -1445,6 +1448,24 @@
       "score": 1.61
     },
     {
+      "id": "77371fbb3584",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed",
+      "url": "https://www.foxbusiness.com/lifestyle/delta-air-lines-hit-second-technology-outage-two-weeks-early-morning-flights-delayed",
+      "source": "Fox Business",
+      "publishedAt": "2026-12-03T05:25:00.000Z",
+      "latestAt": "2026-12-03T16:09:10.000Z",
+      "firstSeenAt": "2026-12-04T04:01:59.714Z",
+      "outlets": 3,
+      "outletNames": [
+        "Fox Business",
+        "Daily Jang",
+        "Quartz"
+      ],
+      "score": 1.61
+    },
+    {
       "id": "2d59d05f2402",
       "cat": "flights",
       "kind": "news",
@@ -1479,6 +1500,23 @@
       "score": 1.46
     },
     {
+      "id": "f0519577f993",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Britain’s energy grid boss QUITS amid blackout fears and toxic culture probe",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMmZiX0VfWU1wSjZZeUpvaHc0Q2F6TWdQcGNpUGptd1BvVHFMVzgzRnRaX2pCSTBwMVQyUzNWVUZUUjRBcTFJbGtJTVpRTTFfRHBIUnR3M3Jhc2FtbVRsT0Y2b1RCUXdqMDJUZFpXQVdTeWYzcXB2cFJRNlc1cU1lZg?oc=5",
+      "source": "The Sun",
+      "publishedAt": "2026-12-03T11:54:00.000Z",
+      "latestAt": "2026-12-03T13:01:00.000Z",
+      "firstSeenAt": "2026-12-04T04:16:56.515Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Sun",
+        "Daily Express"
+      ],
+      "score": 1.45
+    },
+    {
       "id": "b03335ccdd3b",
       "cat": "markets",
       "kind": "news",
@@ -1508,22 +1546,6 @@
       "outlets": 1,
       "outletNames": [
         "Sarkaritel.com"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "a111efc94629",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash confirms major data breach: Hackers accessed names, emails and delivery addresses",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVdQdE1iT0JiSFRQejNSMmswNk9fRFY4dWs0MnpjTlVBTm10Slplc2VEdG5PU3VXcGdQZWZhbTVRcVAydnBNeGhjRmFIcFh6MWhrTU14a2dWZGJHOFVqbmVSMUNFVDMtSGhnaDFvOE9NWDUwV2NqTFlVMS1IcWsyVzVsQ2xuZ05CUTJ0UWUyZUt5VXRFZkdTazNGUHNsTHlBM2RpVHJYb1hDR0FIbTRhd2pPRWJEeXZqMng3N1NzTjhZRV9EYm1Ma2VyNjRkUQ?oc=5",
-      "source": "Firstpost",
-      "publishedAt": "2026-12-04T01:03:57.000Z",
-      "latestAt": "2026-12-04T01:03:57.000Z",
-      "firstSeenAt": "2026-12-04T01:16:30.924Z",
-      "outlets": 1,
-      "outletNames": [
-        "Firstpost"
       ],
       "score": 1.4
     },
@@ -1835,23 +1857,6 @@
       "score": 1.25
     },
     {
-      "id": "77371fbb3584",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed",
-      "url": "https://www.foxbusiness.com/lifestyle/delta-air-lines-hit-second-technology-outage-two-weeks-early-morning-flights-delayed",
-      "source": "Fox Business",
-      "publishedAt": "2026-12-03T05:25:00.000Z",
-      "latestAt": "2026-12-03T06:30:00.000Z",
-      "firstSeenAt": "2026-12-04T04:01:59.714Z",
-      "outlets": 2,
-      "outletNames": [
-        "Fox Business",
-        "Daily Jang"
-      ],
-      "score": 1.25
-    },
-    {
       "id": "16d516a385ab",
       "cat": "sun",
       "kind": "news",
@@ -1868,20 +1873,20 @@
       "score": 1.2
     },
     {
-      "id": "1f7573a2b195",
-      "cat": "weather",
+      "id": "2aaec1d108cd",
+      "cat": "flights",
       "kind": "news",
-      "title": "Near-record heat expected across Florida for the end of the week",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNS3JPZ3lzY3VfUml4dUtrRlk1M3RDcmM0d1YwbU1EcGNKclBNUlhsVmM2bVFDZVFKbDFlbjBvWGtSbGMxV0NwT1Q2VnJmaG9WaEJkdDRReUtCSXpZazhMdkxJUmYzempjNU9VRG1sdFkzTlVfbGJYTDJ4UWpUd2h4czNZcFM0T3BMSFgtR2ZkZTlkWFV1ai1hRG1hUE5ybU41emNhbkJCc1gyc09CTzUwREtfT1h0ZnMxUk5sSXIwZmxVWEFMWVdYeVZwU01VQlhWZzM5dUlJTFFqQUx2TFVEMFdZN2dkbVNsRUdjUUtZOEF6LTk4RnhmVGRuQl9FZXBwdEZUUlhIZzdrM2drNUxWc3RDdFphbW5p?oc=5",
-      "source": "WPEC",
-      "publishedAt": "2026-12-03T17:54:59.000Z",
-      "latestAt": "2026-12-03T17:54:59.000Z",
-      "firstSeenAt": "2026-12-04T03:16:53.595Z",
+      "title": "Salt Lake Airport keeps restaurants open until 2 a.m. during nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRngtUmdydjhNMEVpS2JiUDBRVGVDT2NFSUY4M1hHVzh5OU14VWliR3ZlOTAyWkJFYzZFcXNnWThyRmFZOWJxWGFqZ0NZeFQ2cGxnQWh2RksxMm1qT3c0T1BITVYtNnZFeWh6NTBrelQxVEFDcWxHaEIwdlBUTWxSLUxBcHdLd3RrNWVnS3JkVzgxa1FNR1pMeU42SlU1SXh4OG5lbDVrSnlWMTB3ajRCVm9tMXJoYlpNbmN2aDJ0al8?oc=5",
+      "source": "KUTV",
+      "publishedAt": "2026-12-03T19:25:52.000Z",
+      "latestAt": "2026-12-03T19:25:52.000Z",
+      "firstSeenAt": "2026-12-04T04:16:56.515Z",
       "outlets": 1,
       "outletNames": [
-        "WPEC"
+        "KUTV"
       ],
-      "score": 1.18
+      "score": 1.19
     },
     {
       "id": "3c2e6ade0f53",
@@ -1996,22 +2001,6 @@
       "score": 0.96
     },
     {
-      "id": "9835373524ea",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Update: Dec. 3 - 2.8 magnitude earthquake recorded close to Ocotillo, CA",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1aldwektjSzREQ0l4S3VkMHdxWmFhOU5SUW1zWEpFVHZqNGVEVlpVX091QkZjZ3NrQVA3eHpmbm5hb0wyOWJTU3RrU2hFaWlaWkw1V1VuOE80SXNQRUZ6QzZLYmhSMmJERzk2UEV0ZW12bURWcFk3dUczVFU?oc=5",
-      "source": "Sacramento Bee",
-      "publishedAt": "2026-12-03T22:47:11.000Z",
-      "latestAt": "2026-12-03T22:47:11.000Z",
-      "firstSeenAt": "2026-12-04T04:01:59.714Z",
-      "outlets": 1,
-      "outletNames": [
-        "Sacramento Bee"
-      ],
-      "score": 0.91
-    },
-    {
       "id": "dc2719642652",
       "cat": "sun",
       "kind": "news",
@@ -2074,6 +2063,22 @@
         "UNILAD Tech"
       ],
       "score": 0.79
+    },
+    {
+      "id": "83e8cc384951",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Swarm unveils the impacts of different geomagnetic storms",
+      "url": "https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "latestAt": "2026-12-03T12:00:00.000Z",
+      "firstSeenAt": "2026-12-04T04:16:56.515Z",
+      "outlets": 1,
+      "outletNames": [
+        "Phys.org"
+      ],
+      "score": 0.73
     }
   ]
 }
