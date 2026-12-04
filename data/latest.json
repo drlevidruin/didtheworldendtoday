@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T04:47:06.232Z",
-  "etDate": "2026-12-03",
-  "etStamp": "2026-12-03 23:47 ET",
+  "buildTime": "2026-12-04T05:02:16.750Z",
+  "etDate": "2026-12-04",
+  "etStamp": "2026-12-04 00:02 ET",
   "score": 77,
   "fired": [
     "flights",
@@ -29,10 +29,10 @@
       "points": 6
     }
   ],
-  "change": 1,
+  "change": 0,
   "yesterday": {
-    "date": "2026-12-02",
-    "score": 76,
+    "date": "2026-12-03",
+    "score": 77,
     "fired": [
       "flights",
       "hacks",
@@ -41,6 +41,7 @@
       "sun",
       "earth",
       "markets",
+      "ai",
       "grid",
       "germs",
       "weather"
@@ -50,16 +51,16 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1355,
-  "lastSuccessAt": "2026-12-04T04:47:06.232Z",
+  "headlinesRead": 402,
+  "lastSuccessAt": "2026-12-04T05:02:16.750Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 19,
+    "flights": 18,
     "markets": 11,
     "hacks": 28,
     "earth": 4,
     "grid": 10,
-    "weather": 9,
+    "weather": 10,
     "germs": 4,
     "internet": 4,
     "sun": 4,
@@ -167,7 +168,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -181,81 +182,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1051,
-      "error": null,
-      "lastOkAt": "2026-12-04T04:47:06.232Z"
+      "count": 100,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
+      "lastOkAt": "2026-12-04T05:02:16.750Z"
     },
     "bing": {
       "ok": true,
-      "count": 271,
+      "count": 270,
       "error": null,
-      "lastOkAt": "2026-12-04T04:47:06.232Z"
+      "lastOkAt": "2026-12-04T05:02:16.750Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-04T01:46:36.521Z"
     },
     "hn": {
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-04T04:47:06.232Z"
+      "lastOkAt": "2026-12-04T05:02:16.750Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:47:06.232Z"
+      "lastOkAt": "2026-12-04T05:02:16.750Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:47:06.232Z"
+      "lastOkAt": "2026-12-04T05:02:16.750Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T04:47:06.232Z"
+      "lastOkAt": "2026-12-04T05:02:16.750Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:47:06.232Z"
+      "lastOkAt": "2026-12-04T05:02:16.750Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:47:06.232Z"
+      "lastOkAt": "2026-12-04T05:02:16.750Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:01:59.714Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-04T05:02:16.750Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T04:47:06.232Z"
+      "lastOkAt": "2026-12-04T05:02:16.750Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T04:47:06.232Z"
+      "lastOkAt": "2026-12-04T05:02:16.750Z"
     }
   },
   "stories": [
@@ -1249,23 +1249,6 @@
       "score": 1.87
     },
     {
-      "id": "918c99de455a",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Nationwide ground stop prompts traveler to buy a Bronco, another to rent a U-Haul",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNUXc1NFFpeGhlNnNqNkNjTlJoZzZmWXZFMTd3Z3NtaTNUcVJoSHlzMUpLRzlsTUZvWmZNQUl1M0pPQ3NyUVBvQ3NfX1FVSmNocGxTS2RScTc0cnBycEY5V0xmenB6cEthVncwZk9TUktPOEpMRUQzYXBDcXdjM29FMGk0TjZDX0lYLUp3b3BUdkdwQVNBU3liemJ0UGowNXh6M2ZFRHAzYy1sQmxIcDFEaWVaWWdScEdIUlpCaFZjY2dxMTBoNXl5NUpWNG8xYzhwbzl5WFBRV21YcXBsNlRjYmFHd2w5TzdfX0ltM1ZJQTh3ZjdJc0dNTjhhRVJjSzJ2eTB4Z3hxak9HSjBFamJpSjVtQVp1amtPc2laQm5CNkhnQU1meFpUaDZCdjkyT25nTjRVakZHTHpRVmlWNHJmbzZ0ZTVxZw?oc=5",
-      "source": "KEYE",
-      "publishedAt": "2026-12-03T04:54:02.000Z",
-      "latestAt": "2026-12-04T00:03:18.000Z",
-      "firstSeenAt": "2026-12-04T01:46:36.521Z",
-      "outlets": 2,
-      "outletNames": [
-        "KEYE",
-        "WBMA"
-      ],
-      "score": 1.83
-    },
-    {
       "id": "fe08cf304ed5",
       "cat": "flights",
       "kind": "news",
@@ -1811,6 +1794,22 @@
         "WFTV"
       ],
       "score": 1.38
+    },
+    {
+      "id": "e17b27318791",
+      "cat": "weather",
+      "kind": "news",
+      "title": "SWFL Record High Temperature Today12031.png",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVklhT1NjdlZwSTMtMHdQVGg3M0NzRV9kTTJnaU9pNmlQWlM2VUFBb2NWMl9vSEhIRkhOb3BKZV9tS0RCd1NhUXROaWpPQjZ3Sngzb0wyS3ZiN2sxNjhRRGsyVWE3RTRZaDVSblgxUDhZMW1rbkdqMVVvQWJGbkYwcW8tTHdPMkNhdEdWa3JvNDdUbFlJSTJjU0hvQnZIRlN4Y2FBZFdVU1RQeUNzSEtsOXFpX29wMlk?oc=5",
+      "source": "WINK News",
+      "publishedAt": "2026-12-04T03:40:13.000Z",
+      "latestAt": "2026-12-04T03:40:13.000Z",
+      "firstSeenAt": "2026-12-04T05:02:16.750Z",
+      "outlets": 1,
+      "outletNames": [
+        "WINK News"
+      ],
+      "score": 1.37
     },
     {
       "id": "955af3697c62",
