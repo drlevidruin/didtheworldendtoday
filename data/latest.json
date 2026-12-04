@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T23:50:13.552Z",
+  "buildTime": "2026-12-04T23:57:10.457Z",
   "etDate": "2026-12-04",
-  "etStamp": "2026-12-04 18:50 ET",
+  "etStamp": "2026-12-04 18:57 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -49,15 +49,15 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1262,
-  "lastSuccessAt": "2026-12-04T23:50:13.552Z",
+  "headlinesRead": 1265,
+  "lastSuccessAt": "2026-12-04T23:57:10.457Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 34,
-    "flights": 12,
+    "flights": 13,
     "earth": 4,
-    "markets": 13,
-    "weather": 16,
+    "markets": 11,
+    "weather": 17,
     "grid": 6,
     "sun": 4,
     "germs": 4,
@@ -188,80 +188,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 959,
+      "count": 962,
       "error": null,
-      "lastOkAt": "2026-12-04T23:50:13.552Z"
+      "lastOkAt": "2026-12-04T23:57:10.457Z"
     },
     "bing": {
       "ok": true,
       "count": 270,
       "error": null,
-      "lastOkAt": "2026-12-04T23:50:13.552Z"
+      "lastOkAt": "2026-12-04T23:57:10.457Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-04T20:19:36.476Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-04T23:50:13.552Z"
+      "lastOkAt": "2026-12-04T23:57:10.457Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T23:50:13.552Z"
+      "lastOkAt": "2026-12-04T23:57:10.457Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T23:50:13.552Z"
+      "lastOkAt": "2026-12-04T23:57:10.457Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T23:50:13.552Z"
+      "lastOkAt": "2026-12-04T23:57:10.457Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T23:50:13.552Z"
+      "lastOkAt": "2026-12-04T23:57:10.457Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T23:50:13.552Z"
+      "lastOkAt": "2026-12-04T23:57:10.457Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T23:50:13.552Z"
+      "lastOkAt": "2026-12-04T23:50:13.552Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T23:50:13.552Z"
+      "lastOkAt": "2026-12-04T23:57:10.457Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T23:50:13.552Z"
+      "lastOkAt": "2026-12-04T23:57:10.457Z"
     }
   },
   "stories": [
@@ -582,9 +583,9 @@
       "url": "https://www.msn.com/en-us/technology/cybersecurity/chinese-linked-hackers-said-to-have-hacked-several-us-agencies-nyt-reports/ar-AA2iSDae",
       "source": "Reuters on MSN",
       "publishedAt": "2026-12-04T05:09:00.000Z",
-      "latestAt": "2026-12-04T21:40:00.000Z",
+      "latestAt": "2026-12-04T21:42:44.000Z",
       "firstSeenAt": "2026-12-04T20:49:46.116Z",
-      "outlets": 16,
+      "outlets": 17,
       "outletNames": [
         "Reuters on MSN",
         "TradingView",
@@ -601,11 +602,12 @@
         "WTVB",
         "Bradenton Herald",
         "Charlotte Observer",
-        "San Luis Obispo Tribune"
+        "San Luis Obispo Tribune",
+        "KELO-FM"
       ],
       "trending": 500,
       "trendTerm": "ai powered cyber espionage china",
-      "score": 3.69
+      "score": 3.76
     },
     {
       "id": "sig:faa-stop:MKE:2026-12-04",
@@ -1337,24 +1339,6 @@
       "score": 1.62
     },
     {
-      "id": "2e6710ce9781",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin Plunges to $51,000 on AI Crypto Findings",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkFwb2w5N0ptaVhsUnlZM01MNGZjNndOMWlYV1pnaWdVSmdDVkQyNnR4QmJQdVJoSWtwUWVXX19HaHpscGI5RnJ0QWhjMlROeVNiRXNmUHppeW4wX0E5RFpKSl9rMDNCX3dXWUhlVWplc1RiS2lWUmxEd1lqY0w4c1pKYmRMSjdwMk54Z2hVWQ?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "2026-12-04T00:40:16.000Z",
-      "latestAt": "2026-12-04T23:27:36.000Z",
-      "firstSeenAt": "2026-12-04T23:20:06.983Z",
-      "outlets": 3,
-      "outletNames": [
-        "Wisevoter",
-        "Belaaz",
-        "Crypto Briefing"
-      ],
-      "score": 1.61
-    },
-    {
       "id": "7f56ec96af93",
       "cat": "hacks",
       "kind": "news",
@@ -1787,22 +1771,6 @@
       "score": 1.32
     },
     {
-      "id": "a3acacefddfa",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin Plunges Below $50,000 Amid Quantum Encryption Fears and Record Capitulation",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTk94NjVNT1ZXb19GdjBQclVobUZ3ZTlOSXFuQWc3aUJkWkFZVmVHWHl5eWNiNkswQVI2UURXWmM4YmtGbGNyel9FenA3b2d2WE93bzlzSW5pdG1CdTB6WUpkTGF3QlYyQXVMMWEtLThIYzNkVTk5MTNBaThaVmI2a0Z5b1hucU9pbUJCX2pzczNqQUttX1poLW1VZ1NGTGlKWG5vc3RTVEZlQW1Cd1BMLUFqNERXS2JmTVdQbGEzUWd0UQ?oc=5",
-      "source": "FXLeaders",
-      "publishedAt": "2026-12-04T18:12:03.000Z",
-      "latestAt": "2026-12-04T18:12:03.000Z",
-      "firstSeenAt": "2026-12-04T22:04:54.319Z",
-      "outlets": 1,
-      "outletNames": [
-        "FXLeaders"
-      ],
-      "score": 1.31
-    },
-    {
       "id": "000d27b237cb",
       "cat": "weather",
       "kind": "news",
@@ -1869,6 +1837,22 @@
       "score": 1.29
     },
     {
+      "id": "8ed4628f4c36",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Record heat expected to continue for the Gulf Coast through the weekend",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdnc1X2J2RXp2a2lZWUJYYjNxQXdfVTNaRGtzTnJaWnhvcDNwTGViNk5Ea01WSFVPMlVvYUxHNzg4djBrZS1zcVRXbFpiSlhvYmlqbVJieVpsa1duV1hrWGM1RHlPOVMxdjVON3pQSVhVVGltVUF4cEdWZEtJWm03NVFRY3pKZmZ3LUdwRjRhdDE2NWtFb2NydE9ua1lEdjB2aWtYZHlkMXg?oc=5",
+      "source": "Gulf Coast News and Weather",
+      "publishedAt": "2026-12-04T18:52:00.000Z",
+      "latestAt": "2026-12-04T18:52:00.000Z",
+      "firstSeenAt": "2026-12-04T23:57:10.457Z",
+      "outlets": 1,
+      "outletNames": [
+        "Gulf Coast News and Weather"
+      ],
+      "score": 1.28
+    },
+    {
       "id": "b6bf67f2113d",
       "cat": "internet",
       "kind": "news",
@@ -1917,6 +1901,22 @@
       "score": 1.15
     },
     {
+      "id": "a4cf051e8dc2",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Ground stop issued on Friday at Phoenix Sky Harbor Airport",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOT1d5YWhWWVlYMVdEY29HMWtLVlp5M1FJeDl1WVlkazdLZlZwM1ZVMFdiY2cxUEVFdEI5VW1Fclhaa2tMc1YyZ2d6UVZWVW0zZzZkdVFPSWJTdnJQTmNSam1aQXNpRTd0VG0tVWw3enU5dXQ4cy02TG9mNnFGWDNjeDFhNVM1dWRxRi1pWFZHeG0xQ1doUmp2aGdEcUVTMFhqaXgzdWN0anpXYWtKVWwzNVk3YU9SUVlJTERkb2pMTkVvRVR3Z2lxUHUwZ05SRUhGc1dfZG9HY2VXc3hKdzJpUTNjbGFfMzJqWWFIaTFNNEJVUHNYVEJnb2xGVQ?oc=5",
+      "source": "12News",
+      "publishedAt": "2026-12-04T23:50:00.000Z",
+      "latestAt": "2026-12-04T23:50:00.000Z",
+      "firstSeenAt": "2026-12-04T23:57:10.457Z",
+      "outlets": 1,
+      "outletNames": [
+        "12News"
+      ],
+      "score": 1
+    },
+    {
       "id": "f18d0ba97278",
       "cat": "markets",
       "kind": "news",
@@ -1924,7 +1924,7 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wZU1OVkxfRXBIWklOQmVRUi0yeXFhakh6aEVYcDI2TlVsdUh3UmZwZXNRdkFjdWwxS3hyTGIyRlJSNXRzeFFjTVV3dGpYRUs4NW5kVnlJTHpjcnoyMElFVXNPMzRQQ0FCWGZIa3hoclRUbnFhN0tubjhCdS1iRU0?oc=5",
       "source": "Bloomberg.com",
       "publishedAt": "2026-12-04T23:48:33.000Z",
-      "latestAt": "2026-12-04T23:48:33.000Z",
+      "latestAt": "2026-12-04T23:48:34.000Z",
       "firstSeenAt": "2026-12-04T23:50:13.552Z",
       "outlets": 1,
       "outletNames": [
