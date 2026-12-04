@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T05:47:13.811Z",
+  "buildTime": "2026-12-04T06:02:24.734Z",
   "etDate": "2026-12-04",
-  "etStamp": "2026-12-04 00:47 ET",
+  "etStamp": "2026-12-04 01:02 ET",
   "score": 77,
   "fired": [
     "flights",
@@ -51,16 +51,16 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1319,
-  "lastSuccessAt": "2026-12-04T05:47:13.811Z",
+  "headlinesRead": 369,
+  "lastSuccessAt": "2026-12-04T06:02:24.734Z",
   "rollingFallback": false,
   "cats": {
     "flights": 17,
     "markets": 11,
-    "hacks": 30,
+    "hacks": 31,
     "earth": 4,
     "grid": 10,
-    "weather": 9,
+    "weather": 8,
     "germs": 4,
     "internet": 4,
     "sun": 4,
@@ -77,9 +77,9 @@
       "tsunami": true
     },
     "kp": {
-      "value": 2.33,
-      "time": "2026-12-04T00:00:00.000Z",
-      "max24": 2.33
+      "value": 3.33,
+      "time": "2026-12-04T03:00:00.000Z",
+      "max24": 3.33
     },
     "asteroid": {
       "des": "2026 WZ4",
@@ -94,7 +94,7 @@
       "groundStops": [],
       "nationwide": false,
       "groundDelays": 1,
-      "closures": 2,
+      "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
@@ -182,81 +182,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1015,
-      "error": null,
-      "lastOkAt": "2026-12-04T05:47:13.811Z"
+      "count": 73,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 3 of 26 queries)",
+      "lastOkAt": "2026-12-04T06:02:24.734Z"
     },
     "bing": {
       "ok": true,
-      "count": 272,
+      "count": 264,
       "error": null,
-      "lastOkAt": "2026-12-04T05:47:13.811Z"
+      "lastOkAt": "2026-12-04T06:02:24.734Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-04T01:46:36.521Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-04T05:47:13.811Z"
+      "lastOkAt": "2026-12-04T06:02:24.734Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T05:47:13.811Z"
+      "lastOkAt": "2026-12-04T06:02:24.734Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T05:47:13.811Z"
+      "lastOkAt": "2026-12-04T06:02:24.734Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T05:47:13.811Z"
+      "lastOkAt": "2026-12-04T06:02:24.734Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T05:47:13.811Z"
+      "lastOkAt": "2026-12-04T06:02:24.734Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T05:47:13.811Z"
+      "lastOkAt": "2026-12-04T06:02:24.734Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T05:02:16.750Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-04T06:02:24.734Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T05:47:13.811Z"
+      "lastOkAt": "2026-12-04T06:02:24.734Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T05:47:13.811Z"
+      "lastOkAt": "2026-12-04T06:02:24.734Z"
     }
   },
   "stories": [
@@ -356,7 +355,7 @@
       "publishedAt": "2026-12-03T16:00:00.000Z",
       "latestAt": "2026-12-04T00:32:00.000Z",
       "firstSeenAt": "2026-12-04T01:02:20.660Z",
-      "outlets": 10,
+      "outlets": 11,
       "outletNames": [
         "NewsChannel 10",
         "KTRE",
@@ -367,12 +366,35 @@
         "WFSB",
         "WABI-TV",
         "NTD News",
-        "KTVF"
+        "KTVF",
+        "KOLD News 13"
       ],
-      "score": 3.67
+      "score": 3.79
     },
     {
       "id": "01e4e74d2586",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash says hackers used AI tools to steal customer, Dasher and merchant data",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Zl9Xb3U1eUZ3dVJFaVRpNF8xOHdqek1XS0R1elk3ZllTSWV3Z2QtTmhJQTkwUU1ycmdtaWRzUHJtelpieDRYSXQ1enpmWV9MbkV0ZGFiVWFwT2RCbjRxbTdjeFE4YVRyY2RwaA?oc=5",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-12-03T22:24:14.000Z",
+      "latestAt": "2026-12-04T02:45:45.000Z",
+      "firstSeenAt": "2026-12-03T23:16:21.731Z",
+      "outlets": 7,
+      "outletNames": [
+        "Crypto Briefing",
+        "BNO News",
+        "MLQ.ai",
+        "cedarnews.net",
+        "FourWeekMBA",
+        "The Economic Times",
+        "Lokmat Times"
+      ],
+      "score": 3.75
+    },
+    {
+      "id": "2dedea82c750",
       "cat": "hacks",
       "kind": "news",
       "title": "DASH Stock On Track For First Annual Loss In 3 Years: Hackers Use AI Tools To Steal DoorDash Customer Data",
@@ -394,30 +416,6 @@
         "TradingView"
       ],
       "score": 3.66
-    },
-    {
-      "id": "74bd345763ef",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash says AI-powered cyberattack accessed some user information",
-      "url": "https://www.wfaa.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
-      "source": "WFAA",
-      "publishedAt": "2026-12-03T17:53:00.000Z",
-      "latestAt": "2026-12-04T01:53:00.000Z",
-      "firstSeenAt": "2026-12-04T02:01:33.719Z",
-      "outlets": 9,
-      "outletNames": [
-        "WFAA",
-        "WNEP",
-        "13WMAZ",
-        "WKYC",
-        "WCNC",
-        "ABC10",
-        "fox61.com",
-        "wtol.com",
-        "KARE 11"
-      ],
-      "score": 3.6
     },
     {
       "id": "sig:faa-stop:HOU:2026-12-03",
@@ -566,6 +564,30 @@
       "score": 2.59
     },
     {
+      "id": "74bd345763ef",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash says AI-powered cyberattack accessed some user information",
+      "url": "https://www.wfaa.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "source": "WFAA",
+      "publishedAt": "2026-12-03T17:53:00.000Z",
+      "latestAt": "2026-12-04T01:53:00.000Z",
+      "firstSeenAt": "2026-12-04T02:01:33.719Z",
+      "outlets": 9,
+      "outletNames": [
+        "WFAA",
+        "WNEP",
+        "13WMAZ",
+        "WKYC",
+        "WCNC",
+        "ABC10",
+        "fox61.com",
+        "wtol.com",
+        "KARE 11"
+      ],
+      "score": 3.6
+    },
+    {
       "id": "a5f9c2b429c8",
       "cat": "hacks",
       "kind": "news",
@@ -655,23 +677,6 @@
         "Yahoo"
       ],
       "score": 3.03
-    },
-    {
-      "id": "a111efc94629",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash confirms major data breach: Hackers accessed names, emails and delivery addresses",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVdQdE1iT0JiSFRQejNSMmswNk9fRFY4dWs0MnpjTlVBTm10Slplc2VEdG5PU3VXcGdQZWZhbTVRcVAydnBNeGhjRmFIcFh6MWhrTU14a2dWZGJHOFVqbmVSMUNFVDMtSGhnaDFvOE9NWDUwV2NqTFlVMS1IcWsyVzVsQ2xuZ05CUTJ0UWUyZUt5VXRFZkdTazNGUHNsTHlBM2RpVHJYb1hDR0FIbTRhd2pPRWJEeXZqMng3N1NzTjhZRV9EYm1Ma2VyNjRkUQ?oc=5",
-      "source": "Firstpost",
-      "publishedAt": "2026-12-04T01:03:57.000Z",
-      "latestAt": "2026-12-04T03:56:56.000Z",
-      "firstSeenAt": "2026-12-04T01:16:30.924Z",
-      "outlets": 2,
-      "outletNames": [
-        "Firstpost",
-        "ThePCEnthusiast"
-      ],
-      "score": 2.79
     },
     {
       "id": "2a0cef23f94c",
@@ -910,6 +915,23 @@
       "score": 1.77,
       "quiet": true,
       "quietReason": "headline mentions tornadoes"
+    },
+    {
+      "id": "a111efc94629",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash confirms major data breach: Hackers accessed names, emails and delivery addresses",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVdQdE1iT0JiSFRQejNSMmswNk9fRFY4dWs0MnpjTlVBTm10Slplc2VEdG5PU3VXcGdQZWZhbTVRcVAydnBNeGhjRmFIcFh6MWhrTU14a2dWZGJHOFVqbmVSMUNFVDMtSGhnaDFvOE9NWDUwV2NqTFlVMS1IcWsyVzVsQ2xuZ05CUTJ0UWUyZUt5VXRFZkdTazNGUHNsTHlBM2RpVHJYb1hDR0FIbTRhd2pPRWJEeXZqMng3N1NzTjhZRV9EYm1Ma2VyNjRkUQ?oc=5",
+      "source": "Firstpost",
+      "publishedAt": "2026-12-04T01:03:57.000Z",
+      "latestAt": "2026-12-04T03:56:56.000Z",
+      "firstSeenAt": "2026-12-04T01:16:30.924Z",
+      "outlets": 2,
+      "outletNames": [
+        "Firstpost",
+        "ThePCEnthusiast"
+      ],
+      "score": 2.79
     },
     {
       "id": "322afa238844",
@@ -1773,22 +1795,6 @@
         "Gulf Coast News and Weather"
       ],
       "score": 1.39
-    },
-    {
-      "id": "54e1ea3e6a69",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Central Florida warms up Thursday with near-record heat expected Friday",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV1ZIVEFRU1laZnJoYTdQQ05yNjl5d09VcDBGY3Jub2YxMjdobEtESl9icU83M1YyQmJHU0huOHNlYzlvd291cGYtaFljZHdrX05HZmtNZV9sWng1LVZPTjA2Ylh3aGFpOVFOWERjZ054enVMOGQzNWxGLVgtY0VZWEpjcFpWclE4aTJSWjR0OEU3WlFZQTdyYVExWXBBLVlNT1dkeEVLX2VTbzV1Y3puZkM2c0JMaUs4dFI2UE11aGRLUlBDdmhfNUZDd9IB3wFBVV95cUxNenR3UFlHel85NXZ3TG8xUVJlT2tIVm1SX1lMVllFZHotQ005Y1gxdE92aGJwLTEtZGxLOENRUjZJRVEzOG9na2poT3hPanNxbTR0cWphYVlkTDVwX2NqbEZTYmItTV9hVG03WWIyemFubHAxa1R2RURPSjdlLXhBa2lSSG1ja1RWdWFwX2p4UDA4M2VCNkVmU2twWHJzR2t3c1c4d0M4aHJpdXAxbENBbnRSZXZpNDNhTldZOXNXSzh6U1lKdjNxRHB2WEdNNXlRQWdTdFFVS2tTaWQ4RFFJ?oc=5",
-      "source": "WFTV",
-      "publishedAt": "2026-12-04T01:07:00.000Z",
-      "latestAt": "2026-12-04T01:07:00.000Z",
-      "firstSeenAt": "2026-12-04T01:46:36.521Z",
-      "outlets": 1,
-      "outletNames": [
-        "WFTV"
-      ],
-      "score": 1.38
     },
     {
       "id": "955af3697c62",
