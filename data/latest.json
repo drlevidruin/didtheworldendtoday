@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T04:16:56.515Z",
+  "buildTime": "2026-12-04T04:31:59.792Z",
   "etDate": "2026-12-03",
-  "etStamp": "2026-12-03 23:16 ET",
+  "etStamp": "2026-12-03 23:31 ET",
   "score": 77,
   "fired": [
     "flights",
@@ -50,17 +50,17 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1363,
-  "lastSuccessAt": "2026-12-04T04:16:56.515Z",
+  "headlinesRead": 573,
+  "lastSuccessAt": "2026-12-04T04:31:59.792Z",
   "rollingFallback": false,
   "cats": {
     "flights": 20,
     "markets": 11,
-    "hacks": 26,
+    "hacks": 27,
     "earth": 5,
     "grid": 10,
     "weather": 9,
-    "germs": 4,
+    "germs": 3,
     "internet": 4,
     "sun": 4,
     "space": 3,
@@ -186,15 +186,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1080,
-      "error": null,
-      "lastOkAt": "2026-12-04T04:16:56.515Z"
+      "count": 275,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 9 of 26 queries)",
+      "lastOkAt": "2026-12-04T04:31:59.792Z"
     },
     "bing": {
       "ok": true,
-      "count": 250,
-      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-04T04:16:56.515Z"
+      "count": 265,
+      "error": null,
+      "lastOkAt": "2026-12-04T04:31:59.792Z"
     },
     "gdelt": {
       "ok": false,
@@ -206,37 +206,37 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-04T04:16:56.515Z"
+      "lastOkAt": "2026-12-04T04:31:59.792Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:16:56.515Z"
+      "lastOkAt": "2026-12-04T04:31:59.792Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:16:56.515Z"
+      "lastOkAt": "2026-12-04T04:31:59.792Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T04:16:56.515Z"
+      "lastOkAt": "2026-12-04T04:31:59.792Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:16:56.515Z"
+      "lastOkAt": "2026-12-04T04:31:59.792Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T04:16:56.515Z"
+      "lastOkAt": "2026-12-04T04:31:59.792Z"
     },
     "x": {
       "ok": true,
@@ -249,13 +249,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T04:16:56.515Z"
+      "lastOkAt": "2026-12-04T04:31:59.792Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T04:16:56.515Z"
+      "lastOkAt": "2026-12-04T04:31:59.792Z"
     }
   },
   "stories": [
@@ -436,6 +436,35 @@
       "score": 3.6
     },
     {
+      "id": "a5f9c2b429c8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers have a new AI tool called ARTEX that is causing chaos",
+      "url": "https://www.msn.com/en-us/video/other/hackers-have-a-new-ai-tool-called-artex-that-is-causing-chaos/vi-AA2iOvc2",
+      "source": "12news.com on MSN",
+      "publishedAt": "2026-12-03T08:06:00.000Z",
+      "latestAt": "2026-12-03T23:06:00.000Z",
+      "firstSeenAt": "2026-12-03T23:16:21.731Z",
+      "outlets": 14,
+      "outletNames": [
+        "12news.com on MSN",
+        "ABC10",
+        "WTHR",
+        "WUSA9",
+        "weareiowa.com",
+        "9news.com",
+        "NEWS CENTER Maine",
+        "wtol.com",
+        "cbs8.com",
+        "KHOU",
+        "10TV",
+        "KSDK",
+        "myfoxzone.com",
+        "fox61.com"
+      ],
+      "score": 3.59
+    },
+    {
       "id": "sig:faa-stop:HOU:2026-12-03",
       "cat": "flights",
       "kind": "signal",
@@ -482,33 +511,6 @@
       },
       "quiet": true,
       "quietReason": "tsunami flag"
-    },
-    {
-      "id": "a5f9c2b429c8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers have a new AI tool called ARTEX that is causing chaos",
-      "url": "https://www.msn.com/en-us/video/other/hackers-have-a-new-ai-tool-called-artex-that-is-causing-chaos/vi-AA2iOvc2",
-      "source": "12news.com on MSN",
-      "publishedAt": "2026-12-03T08:06:00.000Z",
-      "latestAt": "2026-12-03T23:06:00.000Z",
-      "firstSeenAt": "2026-12-03T23:16:21.731Z",
-      "outlets": 12,
-      "outletNames": [
-        "12news.com on MSN",
-        "ABC10",
-        "WTHR",
-        "WUSA9",
-        "weareiowa.com",
-        "9news.com",
-        "NEWS CENTER Maine",
-        "wtol.com",
-        "cbs8.com",
-        "KHOU",
-        "10TV",
-        "KSDK"
-      ],
-      "score": 3.43
     },
     {
       "id": "196fcc709318",
@@ -613,6 +615,28 @@
       }
     },
     {
+      "id": "71ca27b51c95",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
+      "url": "https://www.newschannel10.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
+      "source": "NewsChannel 10",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "latestAt": "2026-12-04T00:32:00.000Z",
+      "firstSeenAt": "2026-12-04T01:02:20.660Z",
+      "outlets": 7,
+      "outletNames": [
+        "NewsChannel 10",
+        "KTRE",
+        "KLTV.com",
+        "WTVY",
+        "MySuncoast.com",
+        "WTOC",
+        "WFSB"
+      ],
+      "score": 3.23
+    },
+    {
       "id": "feec9a2ec111",
       "cat": "flights",
       "kind": "news",
@@ -629,27 +653,6 @@
         "KVRR"
       ],
       "score": 3.13
-    },
-    {
-      "id": "71ca27b51c95",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
-      "url": "https://www.newschannel10.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
-      "source": "NewsChannel 10",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "latestAt": "2026-12-04T00:32:00.000Z",
-      "firstSeenAt": "2026-12-04T01:02:20.660Z",
-      "outlets": 6,
-      "outletNames": [
-        "NewsChannel 10",
-        "KTRE",
-        "KLTV.com",
-        "WTVY",
-        "MySuncoast.com",
-        "WTOC"
-      ],
-      "score": 3.04
     },
     {
       "id": "147c7d1d0d00",
@@ -907,21 +910,23 @@
       "score": 1.98
     },
     {
-      "id": "c2fb565b65a0",
-      "cat": "germs",
+      "id": "85d9bf5aba6a",
+      "cat": "weather",
       "kind": "news",
-      "title": "Maryland releases Worcester County bird flu quarantine area",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTllJYlBCOTk0RHhNMnlCcHdZNXpGSHY1ejhneWJjc3FrZmd1bEJOWHg4UWxhUGdEUlEyNnhxZU1LNjdiY1ctVXhoT3FpOEJyc0FVOXZmNGFzV0ExN0Z3M09qU0R6aHF4aWUtTkhNMmJHM00xNmVGX2dJVU80TFJ6RVh3NGxLbWx3QWJTek90aHNTdVFEVS14WEtuclFzVFpIUXZjSTE3aFptN1J4NGxzUG1XY1RRUUlYWldUZGFVb2RBQ0pLNVZ4RVp4VEhFdy1xUUE?oc=5",
-      "source": "CoastTV",
-      "publishedAt": "2026-12-03T04:17:00.000Z",
-      "latestAt": "2026-12-03T10:04:00.000Z",
-      "firstSeenAt": "2026-12-03T10:13:47.028Z",
+      "title": "Houston weather: Severe storms, hail, tornadoes possible Thursday",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXRfclVQOFlLN2k1SVIwbF9ra3Z4SWpEc0NDVDdmaUZNM3VJRFVRNlIzQlZQV0FPcm9SNUNuNnlsRU5SZTBtTTVreUE5cXBpYkhHaHZoQmVwZTZtbzdJYk5Sb0J4Mmw2SWxNVEdJM0IxM3lYM1hHWS1GVUdaaDR6Y3dEelRnNFJLczhCT1F3?oc=5",
+      "source": "FOX 26 Houston",
+      "publishedAt": "2026-12-03T13:31:12.000Z",
+      "latestAt": "2026-12-03T13:31:12.000Z",
+      "firstSeenAt": "2026-12-03T20:30:37.437Z",
       "outlets": 2,
       "outletNames": [
-        "CoastTV",
-        "DelmarvaNow.com"
+        "FOX 26 Houston",
+        "Yahoo"
       ],
-      "score": 1.8
+      "score": 1.77,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "322afa238844",
@@ -1276,25 +1281,6 @@
       "score": 1.78
     },
     {
-      "id": "85d9bf5aba6a",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Houston weather: Severe storms, hail, tornadoes possible Thursday",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXRfclVQOFlLN2k1SVIwbF9ra3Z4SWpEc0NDVDdmaUZNM3VJRFVRNlIzQlZQV0FPcm9SNUNuNnlsRU5SZTBtTTVreUE5cXBpYkhHaHZoQmVwZTZtbzdJYk5Sb0J4Mmw2SWxNVEdJM0IxM3lYM1hHWS1GVUdaaDR6Y3dEelRnNFJLczhCT1F3?oc=5",
-      "source": "FOX 26 Houston",
-      "publishedAt": "2026-12-03T13:31:12.000Z",
-      "latestAt": "2026-12-03T13:31:12.000Z",
-      "firstSeenAt": "2026-12-03T20:30:37.437Z",
-      "outlets": 2,
-      "outletNames": [
-        "FOX 26 Houston",
-        "Yahoo"
-      ],
-      "score": 1.77,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
-    },
-    {
       "id": "0a7ba48491f1",
       "cat": "hacks",
       "kind": "news",
@@ -1498,6 +1484,23 @@
         "SC Media"
       ],
       "score": 1.46
+    },
+    {
+      "id": "bba455d55701",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers allegedly breach USDA system used to pay farmers: reports",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNR1RGSl8xdVZEdDFQWTdDUndKRG5JZ252U0dDTUFIZEsyenlyZTV4RDdkZEJEcHVWY2pJTGRmZGRKZHpkWTdKV3dIOGxRY2N2dHNhQVJmVXFGOHVoRmU3QjI2RmVINFBwWkwxUWtJbFFIMW0zekw0RmlVd2ItX1ZtYmtHd3IzMk5yamNkcVV4dGZGOFJyMm50LTZnZExzVUNKT0JrMzZVdUVfTnFSeEtYVDVzd0hhaTJRNFJWc3l1TnlrUFpaNktJQ2d0LUZlNm8wWEw0Q1Rld3FNeDdYdUVCVzdpMUJUOGJGcmN4UURxSW9vY0RHQlJlSjgxUnZBMTY1X25OemxtbjkyUWtXcWdCYXNPSkJBS29kMmFtbGxXS2xGb3Q4aURpdkJlWDl1MkR0Q1VoTWpyZFc1NnI0ckdZ?oc=5",
+      "source": "KVII",
+      "publishedAt": "2026-12-03T12:08:10.000Z",
+      "latestAt": "2026-12-04T00:40:18.000Z",
+      "firstSeenAt": "2026-12-04T04:31:59.792Z",
+      "outlets": 2,
+      "outletNames": [
+        "KVII",
+        "KUTV"
+      ],
+      "score": 1.45
     },
     {
       "id": "f0519577f993",
@@ -1799,7 +1802,7 @@
       "url": "https://www.nytimes.com/interactive/2026/12/03/us/earthquake-southern-california.html",
       "source": "The New York Times",
       "publishedAt": "2026-12-03T08:56:00.000Z",
-      "latestAt": "2026-12-04T03:25:45.000Z",
+      "latestAt": "2026-12-04T04:13:42.000Z",
       "firstSeenAt": "2026-12-04T03:46:52.046Z",
       "outlets": 2,
       "outletNames": [
@@ -2049,6 +2052,22 @@
       "score": 0.86
     },
     {
+      "id": "94f8e395863d",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Solar Storms Are Changing Earth’s Upper Atmosphere in Three Very Different Ways",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaTNnLXRpaDZvUzhlVjhUaXVLeWFWaHRRU2JmdE5vQzBIRkZTYUVvV0dDMVc4MGJBOHNWUkowbUZ1NGl2MXlvdUl3QlB5clpib0R5MUNCWmpaNGFPX3ZHSnlaTnJOdl95bU1qRGQxZEwtUTJVZVgtdndmY3RNTWJfYw?oc=5",
+      "source": "The Daily Galaxy",
+      "publishedAt": "2026-12-03T18:15:00.000Z",
+      "latestAt": "2026-12-03T18:15:00.000Z",
+      "firstSeenAt": "2026-12-04T04:31:59.792Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Daily Galaxy"
+      ],
+      "score": 0.83
+    },
+    {
       "id": "6a51a87d2312",
       "cat": "ai",
       "kind": "news",
@@ -2063,22 +2082,6 @@
         "UNILAD Tech"
       ],
       "score": 0.79
-    },
-    {
-      "id": "83e8cc384951",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Swarm unveils the impacts of different geomagnetic storms",
-      "url": "https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "latestAt": "2026-12-03T12:00:00.000Z",
-      "firstSeenAt": "2026-12-04T04:16:56.515Z",
-      "outlets": 1,
-      "outletNames": [
-        "Phys.org"
-      ],
-      "score": 0.73
     }
   ]
 }
