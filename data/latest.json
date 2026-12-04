@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T00:01:14.868Z",
+  "buildTime": "2026-12-04T00:16:20.932Z",
   "etDate": "2026-12-03",
-  "etStamp": "2026-12-03 19:01 ET",
-  "score": 85,
+  "etStamp": "2026-12-03 19:16 ET",
+  "score": 77,
   "fired": [
     "flights",
     "hacks",
@@ -24,17 +24,12 @@
       "points": 5
     },
     {
-      "key": "asteroid",
-      "label": "Asteroid inside 1 lunar distance",
-      "points": 8
-    },
-    {
       "key": "faa",
       "label": "Ground stop at a major hub",
       "points": 6
     }
   ],
-  "change": 9,
+  "change": 1,
   "yesterday": {
     "date": "2026-12-02",
     "score": 76,
@@ -55,21 +50,21 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 313,
-  "lastSuccessAt": "2026-12-04T00:01:14.868Z",
+  "headlinesRead": 1326,
+  "lastSuccessAt": "2026-12-04T00:16:20.932Z",
   "rollingFallback": false,
   "cats": {
     "markets": 11,
-    "flights": 25,
+    "flights": 24,
     "earth": 4,
-    "space": 4,
-    "grid": 9,
-    "hacks": 21,
+    "grid": 10,
+    "hacks": 22,
     "germs": 4,
     "sun": 4,
     "ai": 4,
     "weather": 10,
-    "internet": 4
+    "internet": 4,
+    "space": 3
   },
   "vital": {
     "quake": {
@@ -81,8 +76,8 @@
       "tsunami": true
     },
     "kp": {
-      "value": 1,
-      "time": "2026-12-03T18:00:00.000Z",
+      "value": 0.67,
+      "time": "2026-12-03T21:00:00.000Z",
       "max24": 2.33
     },
     "asteroid": {
@@ -191,57 +186,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 12,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
-      "lastOkAt": "2026-12-04T00:01:14.868Z"
+      "count": 1024,
+      "error": null,
+      "lastOkAt": "2026-12-04T00:16:20.932Z"
     },
     "bing": {
       "ok": true,
-      "count": 269,
+      "count": 270,
       "error": null,
-      "lastOkAt": "2026-12-04T00:01:14.868Z"
+      "lastOkAt": "2026-12-04T00:16:20.932Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-03T14:29:29.920Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-04T00:01:14.868Z"
+      "lastOkAt": "2026-12-04T00:16:20.932Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T00:01:14.868Z"
+      "lastOkAt": "2026-12-04T00:16:20.932Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T00:01:14.868Z"
+      "lastOkAt": "2026-12-04T00:16:20.932Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T00:01:14.868Z"
+      "lastOkAt": "2026-12-04T00:16:20.932Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T00:01:14.868Z"
+      "lastOkAt": "2026-12-04T00:16:20.932Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T00:01:14.868Z"
+      "lastOkAt": "2026-12-04T00:16:20.932Z"
     },
     "x": {
       "ok": true,
@@ -254,13 +249,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T00:01:14.868Z"
+      "lastOkAt": "2026-12-04T00:16:20.932Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T00:01:14.868Z"
+      "lastOkAt": "2026-12-04T00:16:20.932Z"
     }
   },
   "stories": [
@@ -272,7 +267,7 @@
       "url": "https://www.msn.com/en-us/money/markets/bitcoin-plunges-10-as-quantum-security-worries-grow/ar-AA2iLs0X",
       "source": "CNBC on MSN",
       "publishedAt": "2026-12-03T02:19:36.000Z",
-      "latestAt": "2026-12-03T23:30:01.000Z",
+      "latestAt": "2026-12-03T23:50:01.000Z",
       "firstSeenAt": "2026-12-03T10:28:49.021Z",
       "outlets": 26,
       "outletNames": [
@@ -494,30 +489,6 @@
       "quietReason": "tsunami flag"
     },
     {
-      "id": "sig:asteroid:2026-WZ4:2026-12-04",
-      "cat": "space",
-      "kind": "signal",
-      "title": "Asteroid 2026 WZ4 passes at 0.51 lunar distances, about the size of a bus",
-      "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20WZ4",
-      "source": "NASA/JPL",
-      "publishedAt": "2026-12-03T00:12:03.682Z",
-      "latestAt": "2026-12-03T00:12:03.682Z",
-      "firstSeenAt": "2026-12-03T00:12:03.682Z",
-      "outlets": 1,
-      "outletNames": [
-        "NASA/JPL"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "asteroid",
-        "des": "2026 WZ4",
-        "ld": 0.51,
-        "sizeM": 13.3,
-        "size": "a bus",
-        "at": "2026-12-04T23:17:00.000Z"
-      }
-    },
-    {
       "id": "196fcc709318",
       "cat": "grid",
       "kind": "news",
@@ -589,7 +560,7 @@
       "publishedAt": "2026-12-03T08:06:00.000Z",
       "latestAt": "2026-12-03T23:06:00.000Z",
       "firstSeenAt": "2026-12-03T23:16:21.731Z",
-      "outlets": 7,
+      "outlets": 8,
       "outletNames": [
         "12news.com on MSN",
         "ABC10",
@@ -597,26 +568,46 @@
         "WUSA9",
         "weareiowa.com",
         "9news.com",
-        "NEWS CENTER Maine"
+        "NEWS CENTER Maine",
+        "wtol.com"
       ],
-      "score": 2.84
+      "score": 2.99
     },
     {
-      "id": "7539706c2e47",
+      "id": "322afa238844",
       "cat": "hacks",
       "kind": "news",
-      "title": "Foxconn hit by data breach, hackers demand massive Rs 139 crore ransom",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWVoRkVKdUd4RVZYY1ZWemdLMlhDaVdSNXNnV1c2R1o1bmFnb082eHd0bTB3Z05xRXJ6dk1uV0IyREZLNS1NRE1WcWE2WU1GYk9vdVFEbnpGdk13OEswdGVieGZxYWJSR1hJeWJjVmg2ekZrOVA2cWx3YzY2RUd5YzVfX19jZTF6N1dEYm1teW1OYnFqVzBzcGpYdF9XeFNGMEtKeGRtMkd0dW1tb3p0bGhqQ3I0bTVGa2VCcW54c2hGWms2aWo2czhJdWdBY2JGV2fSAcgBQVVfeXFMTWR3Zlp1blhrMThwWFBHY2lBZE9VZmhvNENPOGFraFl5bDVVV0YxX2kzZ2c3NHZSS2dlNmJNT3dDRUtpWVByM1RTZklLaWd3UUxEX3dhLXUySnNoZXhvbmtFeHJOQnBENDZkVkhpQ0hOc1ZsRHlUT0JmX2x2Mm1nckplOURaZUlPUkJyWW9Ob25vcmZrdmJCTnBMRUc2R0tBN01DR0hmMTlzejlBeExwWXdNZHhiZWZMS2w1YUpJS2J5ejZGSjl4MUI?oc=5",
-      "source": "India Today",
-      "publishedAt": "2026-12-03T03:49:26.000Z",
-      "latestAt": "2026-12-03T18:38:11.000Z",
-      "firstSeenAt": "2026-12-03T03:57:41.816Z",
+      "title": "Cyber spy agency says ‘serious’ data breach limited to Global Affairs",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1czeHJFWC1ueXhScFI2Mmo4Ukw0c1dkVW5iaVJSbGdIc21rYzJoaGVUUktMRWNQVl91Q1VYaE1rMDNoWGplMkIyak1IdkJ5Nm5ocEYyaDBOYU1RNF9Wa2djdjRFNVdWYXRQNHBqRkF5TnBvQXltZUlZTjV3S1did0I5WHdrYmdkT3hPMDY3djVSVjZ3NHppUTlPeF9IN1hUNlFOSVoxM1pocjA5d1ItSHhkNDhTUjA?oc=5",
+      "source": "National Post",
+      "publishedAt": "2026-12-03T23:33:46.000Z",
+      "latestAt": "2026-12-03T23:33:46.000Z",
+      "firstSeenAt": "2026-12-03T23:46:16.239Z",
       "outlets": 2,
       "outletNames": [
-        "India Today",
-        "varindia"
+        "National Post",
+        "Yahoo News Canada"
       ],
       "score": 2.79
+    },
+    {
+      "id": "44184a3d7263",
+      "cat": "grid",
+      "kind": "news",
+      "title": "BGE: Wildlife likely behind Baltimore County power outage affecting 35K customers",
+      "url": "https://www.msn.com/en-us/news/other/bge-wildlife-likely-behind-baltimore-county-power-outage-affecting-35k-customers/ar-AA2iNtwG",
+      "source": "The Baltimore Sun on MSN",
+      "publishedAt": "2026-12-03T08:03:16.000Z",
+      "latestAt": "2026-12-03T20:07:06.000Z",
+      "firstSeenAt": "2026-12-03T17:30:05.156Z",
+      "outlets": 4,
+      "outletNames": [
+        "The Baltimore Banner",
+        "Baltimore Sun",
+        "Capital Gazette",
+        "CBS News"
+      ],
+      "score": 2.53
     },
     {
       "id": "50858f7c6cb2",
@@ -710,6 +701,23 @@
       "score": 2.82
     },
     {
+      "id": "7539706c2e47",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Foxconn hit by data breach, hackers demand massive Rs 139 crore ransom",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWVoRkVKdUd4RVZYY1ZWemdLMlhDaVdSNXNnV1c2R1o1bmFnb082eHd0bTB3Z05xRXJ6dk1uV0IyREZLNS1NRE1WcWE2WU1GYk9vdVFEbnpGdk13OEswdGVieGZxYWJSR1hJeWJjVmg2ekZrOVA2cWx3YzY2RUd5YzVfX19jZTF6N1dEYm1teW1OYnFqVzBzcGpYdF9XeFNGMEtKeGRtMkd0dW1tb3p0bGhqQ3I0bTVGa2VCcW54c2hGWms2aWo2czhJdWdBY2JGV2fSAcgBQVVfeXFMTWR3Zlp1blhrMThwWFBHY2lBZE9VZmhvNENPOGFraFl5bDVVV0YxX2kzZ2c3NHZSS2dlNmJNT3dDRUtpWVByM1RTZklLaWd3UUxEX3dhLXUySnNoZXhvbmtFeHJOQnBENDZkVkhpQ0hOc1ZsRHlUT0JmX2x2Mm1nckplOURaZUlPUkJyWW9Ob25vcmZrdmJCTnBMRUc2R0tBN01DR0hmMTlzejlBeExwWXdNZHhiZWZMS2w1YUpJS2J5ejZGSjl4MUI?oc=5",
+      "source": "India Today",
+      "publishedAt": "2026-12-03T03:49:26.000Z",
+      "latestAt": "2026-12-03T18:38:11.000Z",
+      "firstSeenAt": "2026-12-03T03:57:41.816Z",
+      "outlets": 2,
+      "outletNames": [
+        "India Today",
+        "varindia"
+      ],
+      "score": 2.79
+    },
+    {
       "id": "039f99ed7ce6",
       "cat": "hacks",
       "kind": "news",
@@ -749,25 +757,6 @@
       "score": 2.55
     },
     {
-      "id": "44184a3d7263",
-      "cat": "grid",
-      "kind": "news",
-      "title": "BGE: Wildlife likely behind Baltimore County power outage affecting 35K customers",
-      "url": "https://www.msn.com/en-us/news/other/bge-wildlife-likely-behind-baltimore-county-power-outage-affecting-35k-customers/ar-AA2iNtwG",
-      "source": "The Baltimore Sun on MSN",
-      "publishedAt": "2026-12-03T08:03:16.000Z",
-      "latestAt": "2026-12-03T20:07:06.000Z",
-      "firstSeenAt": "2026-12-03T17:30:05.156Z",
-      "outlets": 4,
-      "outletNames": [
-        "The Baltimore Banner",
-        "Baltimore Sun",
-        "Capital Gazette",
-        "CBS News"
-      ],
-      "score": 2.53
-    },
-    {
       "id": "68272a5cf753",
       "cat": "germs",
       "kind": "news",
@@ -803,24 +792,6 @@
         "Daily Express"
       ],
       "score": 2.17
-    },
-    {
-      "id": "da37239ba0b0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
-      "url": "https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231",
-      "source": "CNA",
-      "publishedAt": "2026-12-03T11:03:00.000Z",
-      "latestAt": "2026-12-03T11:35:37.000Z",
-      "firstSeenAt": "2026-12-03T22:30:59.197Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "Reuters",
-        "CNA"
-      ],
-      "score": 2.09
     },
     {
       "id": "f9d58ee722ca",
@@ -891,6 +862,23 @@
       "score": 1.99
     },
     {
+      "id": "0231ad4c95d4",
+      "cat": "grid",
+      "kind": "news",
+      "title": "After a 5-day power outage, long-term electrical fix planned at Wheaton apartment complex",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY0VmYmxsc3VFNkt6ajViWlZLRVNDaHNBSXlsMk5YQUJ2LVJrWXFjSWhoVFd5RmpTelBUa2VrbjlMdk04NVNqOGtVRF9xaUlQUWtuOGVBdUw4T1pDN3FuN0c2YWRNN3FFdkphRVhfbGRxUTlJNnZFdGxlUEZOQ2stUjY0ZWpaYU9RNkVCam02V2RjQmVDazVZejlrNG9QUDBSVGl0Z0FBZnExUk4zaUpjY0s3dDBiV2VmekVDMDZVaGY?oc=5",
+      "source": "WTOP News",
+      "publishedAt": "2026-12-03T23:49:20.000Z",
+      "latestAt": "2026-12-03T23:55:43.000Z",
+      "firstSeenAt": "2026-12-04T00:16:20.932Z",
+      "outlets": 2,
+      "outletNames": [
+        "WTOP News",
+        "cedarnews.net"
+      ],
+      "score": 1.98
+    },
+    {
       "id": "5b250c2f998d",
       "cat": "grid",
       "kind": "news",
@@ -943,21 +931,21 @@
       "score": 1.94
     },
     {
-      "id": "c730c071758a",
-      "cat": "grid",
+      "id": "775d3c64423b",
+      "cat": "ai",
       "kind": "news",
-      "title": "Hundreds without power in Pierce County; cause unknown",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56bC1yS3lUV3Zlc2tpUGRlbnpvQmJnMzByTDV2WndySHh5LXk1N2ZKUEprUHpSR0MxVU1pRjFoZkxqZGg1WnJKOFo4R2E1NDVzbXA4bHFSSnNWeC1ZVGZxWmdaeEh0b3FKU1FKb0tKeEHSAXBBVV95cUxOWXM1N2dmbFMxMUlJZHNVMjJyME9OeVA5M1FNd1pRRENZeFE0WU8ybXB5Y2tVNUVPNVhHUDBQekNqa3ZxSC03TF9ld2NmNjNTUzQxM2liSjRWZHg5TzBuUTlBUDU5S3ltVk9DcTZXaEx0?oc=5",
-      "source": "Tacoma News Tribune",
-      "publishedAt": "2026-12-03T16:37:00.000Z",
-      "latestAt": "2026-12-03T17:06:08.000Z",
-      "firstSeenAt": "2026-12-03T18:30:19.341Z",
+      "title": "AI chatbot Emma goes viral after bizarre glitch, but the woman behind the digital double has some boundaries",
+      "url": "https://thegrio.com/2026/12/03/courtney-goffney-ai-emma-licensing-deal/",
+      "source": "TheGrio",
+      "publishedAt": "2026-12-03T02:11:13.000Z",
+      "latestAt": "2026-12-03T18:56:58.000Z",
+      "firstSeenAt": "2026-12-03T04:57:51.727Z",
       "outlets": 2,
       "outletNames": [
-        "Tacoma News Tribune",
-        "NewsBreak: Local News & Alerts"
+        "NewsNation",
+        "TheGrio"
       ],
-      "score": 1.94
+      "score": 1.91
     },
     {
       "id": "feec9a2ec111",
@@ -1055,6 +1043,24 @@
       "score": 2.33
     },
     {
+      "id": "da37239ba0b0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
+      "url": "https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231",
+      "source": "CNA",
+      "publishedAt": "2026-12-03T11:03:00.000Z",
+      "latestAt": "2026-12-03T11:35:37.000Z",
+      "firstSeenAt": "2026-12-03T22:30:59.197Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "Reuters",
+        "CNA"
+      ],
+      "score": 2.09
+    },
+    {
       "id": "34de31f3aaa0",
       "cat": "hacks",
       "kind": "news",
@@ -1070,6 +1076,23 @@
         "Reuters"
       ],
       "score": 1.95
+    },
+    {
+      "id": "c730c071758a",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Hundreds without power in Pierce County; cause unknown",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56bC1yS3lUV3Zlc2tpUGRlbnpvQmJnMzByTDV2WndySHh5LXk1N2ZKUEprUHpSR0MxVU1pRjFoZkxqZGg1WnJKOFo4R2E1NDVzbXA4bHFSSnNWeC1ZVGZxWmdaeEh0b3FKU1FKb0tKeEHSAXBBVV95cUxOWXM1N2dmbFMxMUlJZHNVMjJyME9OeVA5M1FNd1pRRENZeFE0WU8ybXB5Y2tVNUVPNVhHUDBQekNqa3ZxSC03TF9ld2NmNjNTUzQxM2liSjRWZHg5TzBuUTlBUDU5S3ltVk9DcTZXaEx0?oc=5",
+      "source": "Tacoma News Tribune",
+      "publishedAt": "2026-12-03T16:37:00.000Z",
+      "latestAt": "2026-12-03T17:06:08.000Z",
+      "firstSeenAt": "2026-12-03T18:30:19.341Z",
+      "outlets": 2,
+      "outletNames": [
+        "Tacoma News Tribune",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 1.94
     },
     {
       "id": "9a88e7e36d6f",
@@ -1089,21 +1112,21 @@
       "score": 1.94
     },
     {
-      "id": "775d3c64423b",
-      "cat": "ai",
+      "id": "48c8e4c480c0",
+      "cat": "hacks",
       "kind": "news",
-      "title": "AI chatbot Emma goes viral after bizarre glitch, but the woman behind the digital double has some boundaries",
-      "url": "https://thegrio.com/2026/12/03/courtney-goffney-ai-emma-licensing-deal/",
-      "source": "TheGrio",
-      "publishedAt": "2026-12-03T02:11:13.000Z",
-      "latestAt": "2026-12-03T18:56:58.000Z",
-      "firstSeenAt": "2026-12-03T04:57:51.727Z",
+      "title": "DoorDash says some customer data breached in AI cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kQmxxejdqU0VpTFREX2drZ0VodFJiRW1MNVdwcUZ1czdNODJaNjNrYlRTYi1iZ3BHeXNnc3hVZW0xOHJVTHRmTDhRRlFzX29CNW5NWW93ejlfTXJ0SEpDYkRHQUZVb1VXUHJxWg?oc=5",
+      "source": "Global News",
+      "publishedAt": "2026-12-03T22:17:17.000Z",
+      "latestAt": "2026-12-03T23:57:25.000Z",
+      "firstSeenAt": "2026-12-04T00:16:20.932Z",
       "outlets": 2,
       "outletNames": [
-        "NewsNation",
-        "TheGrio"
+        "Global News",
+        "unpublished.ca"
       ],
-      "score": 1.91
+      "score": 1.93
     },
     {
       "id": "66c1c4fa702a",
@@ -1414,6 +1437,23 @@
       "score": 1.62
     },
     {
+      "id": "e46c520f81f0",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.7-magnitude earthquake strikes Los Angeles area",
+      "url": "https://www.yahoo.com/news/videos/3-7-magnitude-earthquake-strikes-203023394.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-03T12:30:00.000Z",
+      "latestAt": "2026-12-03T20:30:23.000Z",
+      "firstSeenAt": "2026-12-04T00:16:20.932Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "Fox News"
+      ],
+      "score": 1.61
+    },
+    {
       "id": "0b055149f1ff",
       "cat": "weather",
       "kind": "news",
@@ -1445,22 +1485,6 @@
       "outlets": 1,
       "outletNames": [
         "TheStreet"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "322afa238844",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyber spy agency says ‘serious’ data breach limited to Global Affairs",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1czeHJFWC1ueXhScFI2Mmo4Ukw0c1dkVW5iaVJSbGdIc21rYzJoaGVUUktMRWNQVl91Q1VYaE1rMDNoWGplMkIyak1IdkJ5Nm5ocEYyaDBOYU1RNF9Wa2djdjRFNVdWYXRQNHBqRkF5TnBvQXltZUlZTjV3S1did0I5WHdrYmdkT3hPMDY3djVSVjZ3NHppUTlPeF9IN1hUNlFOSVoxM1pocjA5d1ItSHhkNDhTUjA?oc=5",
-      "source": "National Post",
-      "publishedAt": "2026-12-03T23:33:46.000Z",
-      "latestAt": "2026-12-03T23:33:46.000Z",
-      "firstSeenAt": "2026-12-03T23:46:16.239Z",
-      "outlets": 1,
-      "outletNames": [
-        "National Post"
       ],
       "score": 1.4
     },
@@ -1527,6 +1551,22 @@
         "Nacionale"
       ],
       "score": 1.4
+    },
+    {
+      "id": "d19216de83ae",
+      "cat": "weather",
+      "kind": "news",
+      "title": "A few showers and storms Friday with near record heat! 12.3.2026",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHBIWVhfWE9UeG1abzBDX2JBYTFQdnpVMDhWWnpqQUVPWWU1d2VBOEtmMWNjRlkxUklGLWRLVElIUTRJZzZid2MwRmc3RHBfUTNTM1VOSlZKbDdkNU1TX0JYTnhRN2JKc1lUT0JyWFE0N3NmeW9WcDJSbkNaVjRXRlNwX1FlY3h5YnNScFhpWXVOcmtnMDVrY3loZU9lX3hISEtz?oc=5",
+      "source": "WESH",
+      "publishedAt": "2026-12-03T23:48:26.000Z",
+      "latestAt": "2026-12-03T23:48:26.000Z",
+      "firstSeenAt": "2026-12-04T00:16:20.932Z",
+      "outlets": 1,
+      "outletNames": [
+        "WESH"
+      ],
+      "score": 1.39
     },
     {
       "id": "48ce7a0c979c",
@@ -1669,22 +1709,6 @@
       "outlets": 1,
       "outletNames": [
         "KSDK"
-      ],
-      "score": 1.38
-    },
-    {
-      "id": "7634ad6d7c1d",
-      "cat": "weather",
-      "kind": "news",
-      "title": "THURSDAY FORECAST: Sea fog, near-record heat, and a few isolated showers",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHVaQzhKcnJTTktlRlJWRnFJakdfUkdSQkpYandieE5KNHlRLW02Q0VKT0lJb1lqcEJNcVhCQnczVGdpWUFTVlVIbDBIbU1BRU56M2RzY2NPRV9OUXhMNm9QcmtKUFRoa0dvNnRhanpEbG1XNUdTODJkdHRnQlV2MDVjQzdGanQtWkxKUWpJNGdBWVo3N0Z5X2lfb19mRF94WlE?oc=5",
-      "source": "KRIS 6 News Corpus Christi",
-      "publishedAt": "2026-12-03T00:10:07.000Z",
-      "latestAt": "2026-12-03T08:28:40.000Z",
-      "firstSeenAt": "2026-12-03T00:57:14.525Z",
-      "outlets": 1,
-      "outletNames": [
-        "KRIS 6 News Corpus Christi"
       ],
       "score": 1.38
     },
@@ -1943,38 +1967,6 @@
         "Cybernews"
       ],
       "score": 1.09
-    },
-    {
-      "id": "7e2b4f569383",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA orders nationwide ground stop at all U.S. airports amid 'extraordinary circumstances'",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZW00UFJOQ1hETVE1Z1RNN3lIcEZwZjh2YzVHbWVwTVV1WHFZUFFnYTNrSTNqYW1IWVNNNlBmWmk2U2VHMEN0akJvS19JN2U5NGhVQzYwenIxZkNjVGF4NmlwRWNpNEJhZHdMbVQ3NUdhaE8xSHEtamFTaV9ONENRVkljZWNFU0FqSXNPQWl6WnhnN2Q1Z0E3eEhJS0FGb2pTeWF2TWpxY2Y5VC1zVkVOWlNFZHNoSl95Ml94WTgxUTdsbUkxVmdfdA?oc=5",
-      "source": "cw34.com",
-      "publishedAt": "2026-12-03T09:34:42.000Z",
-      "latestAt": "2026-12-03T09:34:42.000Z",
-      "firstSeenAt": "2026-12-03T23:46:16.239Z",
-      "outlets": 1,
-      "outletNames": [
-        "cw34.com"
-      ],
-      "score": 1.07
-    },
-    {
-      "id": "6f034d7c6a10",
-      "cat": "earth",
-      "kind": "x",
-      "title": "Magnitude 5.5 earthquake strikes central Turkey, AFAD says",
-      "url": "https://x.com/Reuters/status/2128619066843615452",
-      "source": "@Reuters on X",
-      "publishedAt": "2026-12-03T22:35:08.000Z",
-      "latestAt": "2026-12-03T22:35:08.000Z",
-      "firstSeenAt": "2026-12-03T22:46:12.610Z",
-      "outlets": 1,
-      "outletNames": [
-        "@Reuters on X"
-      ],
-      "score": 1
     },
     {
       "id": "3587c216310e",
