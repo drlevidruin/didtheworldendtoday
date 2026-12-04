@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T23:20:06.983Z",
+  "buildTime": "2026-12-04T23:35:08.186Z",
   "etDate": "2026-12-04",
-  "etStamp": "2026-12-04 18:20 ET",
+  "etStamp": "2026-12-04 18:35 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -49,12 +49,12 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1223,
-  "lastSuccessAt": "2026-12-04T23:20:06.983Z",
+  "headlinesRead": 1264,
+  "lastSuccessAt": "2026-12-04T23:35:08.186Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 34,
-    "flights": 12,
+    "hacks": 32,
+    "flights": 14,
     "earth": 4,
     "markets": 11,
     "weather": 17,
@@ -89,7 +89,13 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "PHX",
+          "hub": true,
+          "reason": "thunderstorms"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -187,15 +193,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 971,
+      "count": 964,
       "error": null,
-      "lastOkAt": "2026-12-04T23:20:06.983Z"
+      "lastOkAt": "2026-12-04T23:35:08.186Z"
     },
     "bing": {
       "ok": true,
-      "count": 219,
-      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-04T23:20:06.983Z"
+      "count": 267,
+      "error": null,
+      "lastOkAt": "2026-12-04T23:35:08.186Z"
     },
     "gdelt": {
       "ok": false,
@@ -207,37 +213,37 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-04T23:20:06.983Z"
+      "lastOkAt": "2026-12-04T23:35:08.186Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T23:20:06.983Z"
+      "lastOkAt": "2026-12-04T23:35:08.186Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T23:20:06.983Z"
+      "lastOkAt": "2026-12-04T23:35:08.186Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T23:20:06.983Z"
+      "lastOkAt": "2026-12-04T23:35:08.186Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T23:20:06.983Z"
+      "lastOkAt": "2026-12-04T23:35:08.186Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T23:20:06.983Z"
+      "lastOkAt": "2026-12-04T23:35:08.186Z"
     },
     "x": {
       "ok": true,
@@ -250,13 +256,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T23:20:06.983Z"
+      "lastOkAt": "2026-12-04T23:35:08.186Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T23:20:06.983Z"
+      "lastOkAt": "2026-12-04T23:35:08.186Z"
     }
   },
   "stories": [
@@ -316,6 +322,29 @@
       "score": 4.57
     },
     {
+      "id": "sig:faa-stop:PHX:2026-12-04",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at PHX (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-04T23:35:08.186Z",
+      "latestAt": "2026-12-04T23:35:08.186Z",
+      "firstSeenAt": "2026-12-04T23:35:08.186Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "PHX",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
       "id": "sig:faa-stop:MCO:2026-12-04",
       "cat": "flights",
       "kind": "signal",
@@ -371,7 +400,7 @@
       "publishedAt": "2026-12-04T07:53:00.000Z",
       "latestAt": "2026-12-04T22:43:40.000Z",
       "firstSeenAt": "2026-12-04T20:19:36.476Z",
-      "outlets": 22,
+      "outlets": 23,
       "outletNames": [
         "Crypto Briefing",
         "marketscreener.com",
@@ -394,32 +423,10 @@
         "101 WIXX",
         "Quiver Quantitative",
         "The Defiant",
-        "The Verge"
+        "The Verge",
+        "AI Weekly"
       ],
-      "score": 4.33
-    },
-    {
-      "id": "sig:faa-stop:MKE:2026-12-04",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at MKE (equipment outage)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-04T22:20:11.849Z",
-      "latestAt": "2026-12-04T22:20:11.849Z",
-      "firstSeenAt": "2026-12-04T22:20:11.849Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "MKE",
-        "hub": false,
-        "nationwide": false,
-        "reason": "equipment outage"
-      }
+      "score": 4.38
     },
     {
       "id": "sig:quake:us6000ufsm",
@@ -601,6 +608,29 @@
       "score": 3.69
     },
     {
+      "id": "sig:faa-stop:MKE:2026-12-04",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at MKE (equipment outage)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-04T22:20:11.849Z",
+      "latestAt": "2026-12-04T22:20:11.849Z",
+      "firstSeenAt": "2026-12-04T22:20:11.849Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "MKE",
+        "hub": false,
+        "nationwide": false,
+        "reason": "equipment outage"
+      }
+    },
+    {
       "id": "ded616bdd285",
       "cat": "hacks",
       "kind": "news",
@@ -683,7 +713,7 @@
       "url": "https://www.yahoo.com/news/us/articles/faa-reveals-technology-failure-arkansas-162227094.html",
       "source": "Yahoo",
       "publishedAt": "2026-12-04T08:22:00.000Z",
-      "latestAt": "2026-12-04T17:20:28.000Z",
+      "latestAt": "2026-12-04T22:46:14.000Z",
       "firstSeenAt": "2026-12-04T16:49:05.577Z",
       "outlets": 2,
       "outletNames": [
@@ -727,24 +757,6 @@
         "FOX 5 New York"
       ],
       "score": 2.21
-    },
-    {
-      "id": "91c6cbd7543f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Ground stop ends; flights delayed for 15 minutes at Hartsfield-Jackson due to low visibility, FAA says",
-      "url": "https://www.yahoo.com/news/weather-news/articles/groundstop-issued-departures-hartsfield-jackson-130851786.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-04T05:08:00.000Z",
-      "latestAt": "2026-12-04T14:46:10.000Z",
-      "firstSeenAt": "2026-12-04T16:04:08.286Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "11Alive.com",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 2.11
     },
     {
       "id": "0231ad4c95d4",
@@ -976,23 +988,6 @@
       "score": 2.79
     },
     {
-      "id": "322afa238844",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyber spy agency says ‘serious’ data breach limited to Global Affairs",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1czeHJFWC1ueXhScFI2Mmo4Ukw0c1dkVW5iaVJSbGdIc21rYzJoaGVUUktMRWNQVl91Q1VYaE1rMDNoWGplMkIyak1IdkJ5Nm5ocEYyaDBOYU1RNF9Wa2djdjRFNVdWYXRQNHBqRkF5TnBvQXltZUlZTjV3S1did0I5WHdrYmdkT3hPMDY3djVSVjZ3NHppUTlPeF9IN1hUNlFOSVoxM1pocjA5d1ItSHhkNDhTUjA?oc=5",
-      "source": "National Post",
-      "publishedAt": "2026-12-03T23:33:46.000Z",
-      "latestAt": "2026-12-03T23:52:48.000Z",
-      "firstSeenAt": "2026-12-03T23:46:16.239Z",
-      "outlets": 2,
-      "outletNames": [
-        "National Post",
-        "Yahoo News Canada"
-      ],
-      "score": 2.79
-    },
-    {
       "id": "476ac1944125",
       "cat": "hacks",
       "kind": "news",
@@ -1048,22 +1043,22 @@
       "score": 2.48
     },
     {
-      "id": "9362075e2aee",
-      "cat": "hacks",
+      "id": "91c6cbd7543f",
+      "cat": "flights",
       "kind": "news",
-      "title": "China-linked hackers used AI to breach US agencies, NYT reports",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZHJSckF1elo1MDZZZmdiNDc5R0xjcUd0a1hmNzJNXzdra05TSE8zSy1HZmRMOWNZM0kySE1rZ0dDZnlEOXo0bkFNeklCNDRnaVdReldpeDBPZ3F0OHpkNFNPNWRQU1BtUEY0RnNqRjlxZWZXLWNxdWs0YWdkcGRDNGdBNVhUa0piTVhmZlBkb0hBU2I4V084ci1TeTZobXFPb3R4Z1hwNExpTk9YZVRZTEZaRUV4WnNvdnJTN0tVSHl6dnVCVWRiRng4S0s?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-04T20:34:02.000Z",
-      "latestAt": "2026-12-04T21:34:46.000Z",
-      "firstSeenAt": "2026-12-04T23:20:06.983Z",
+      "title": "Ground stop ends; flights delayed for 15 minutes at Hartsfield-Jackson due to low visibility, FAA says",
+      "url": "https://www.yahoo.com/news/weather-news/articles/groundstop-issued-departures-hartsfield-jackson-130851786.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-04T05:08:00.000Z",
+      "latestAt": "2026-12-04T14:46:10.000Z",
+      "firstSeenAt": "2026-12-04T16:04:08.286Z",
       "outlets": 3,
       "outletNames": [
-        "TradingView",
-        "AI Weekly",
-        "Reuters"
+        "Yahoo",
+        "11Alive.com",
+        "NewsBreak: Local News & Alerts"
       ],
-      "score": 2.47
+      "score": 2.11
     },
     {
       "id": "3130ae7e8a2d",
@@ -1133,23 +1128,6 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 1.97
-    },
-    {
-      "id": "fb0465a54920",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "China-Linked Hackers Suspected in AI-Assisted CIA and FBI Breaches, NYT Reports",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUUlDNERkOUZZci1hRWVqM01ocmRCQVJpYWtnTm14ZndreTRWSFUtemxJc053TU01MUZ4NnRnQVczd3pXcTRUb3ZnOHVnSUpLUTg4Q0lvY1RzT19zaS1MNWlPX1dTbldvYkFTS1ZDRkVvNjg4aFhrNXczb0xzcm5iNTl0b0tvSW1sOTI3Wmw3SGtMV3hXRXdLTDBaZUtsVDRCZ3UzSl8tQTBWNTJ6aXlYWDJ5Ulo?oc=5",
-      "source": "Quiver Quantitative",
-      "publishedAt": "2026-12-04T21:05:00.000Z",
-      "latestAt": "2026-12-04T22:43:40.000Z",
-      "firstSeenAt": "2026-12-04T23:20:06.983Z",
-      "outlets": 2,
-      "outletNames": [
-        "Quiver Quantitative",
-        "The Defiant"
-      ],
-      "score": 1.92
     },
     {
       "id": "c0614b7b6808",
@@ -1905,6 +1883,22 @@
       "score": 1.23
     },
     {
+      "id": "d25321fa51c5",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Nationwide ground stop issued for all airports; Nashville airport urges travelers to check",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUzhYMk1KYXFyNTJhNXVGQnZoQVh3UnFsU1hIcjR5dHlSdWdjQ0Uzb2hTZ1ZwVi1PeGNxdEJTYTRhVGdzTThhTnRyczlEdFh5SG5laTBuR0tCQnVqdGtPall1Y1h0TlRrN1ltcXBjb1JpWEJ2YU50LXV1dTBBSWpIVTBBaG56dDJPZ1hCS1VPY1JHY0lENzdQellfMHRoU0Fydk82MDNxVmFBWXdLamxseGhvMF9sU0toTGtyaTNKTXN6TWY0YmhBS3RkUElJVmF2TlBxamRGQ2s?oc=5",
+      "source": "WTVC",
+      "publishedAt": "2026-12-04T14:33:07.000Z",
+      "latestAt": "2026-12-04T14:33:07.000Z",
+      "firstSeenAt": "2026-12-04T23:35:08.186Z",
+      "outlets": 1,
+      "outletNames": [
+        "WTVC"
+      ],
+      "score": 1.19
+    },
+    {
       "id": "802071cd82ab",
       "cat": "weather",
       "kind": "news",
@@ -1985,6 +1979,22 @@
         "Capital Press"
       ],
       "score": 1
+    },
+    {
+      "id": "8cd41c6671d4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "China-linked hackers suspected of using AI tool in US government breaches",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNenBmVnVGRzZVbzR5QW5EMUVyb294N2tpak1rVDdQWUR6cjc1ajk3RDJ0bXZwTnc3UDdwZnlzWEE5RVlsNjdSODNDM2dCWXhDb1BWcE5HNkxMNl8wdUdvNENEQk1jeG16bmtFcjdOVmsyQzJhMHpTb0VGWmdtNm81RUMxckJLY01UZndJUzZtUHlmTG5rRXJsVl9aZngtemkxN0NMOURPSUVWY1BOSEhIbld5bl8tTlc4ai1QV194YTVNclY1WmIxcnNXb2dDcmxGOTVhbTF0QkVxU0lfYVBFWtIB5gFBVV95cUxOM25icHZSdFBwVXJnOUthN0RVM2pqbmNZYUFEYy1oMWJHZWdYVWdwb2RXODd1YndvdkRhcUg1eDRobDJxQ1RVbUdheXRjc1Y4elVzdG5NSkdac1VPcFB6bDF6aUtybTY0ZWduRG9oakkzcGxtVjNwYjJqWUVNNkhXSTdfTGdSYnR1b2VQNzN2YkV3LXhnSmVHVG5VSWxwSE9QVGpQd1R1YTJuM2I1b0ZaalNPbFlMWkxjUDV3SWdCVXhhdl9SZk4xbjBZUkk0dXBObU45Vmp0MjMtM0kwTlUtSENUQ0R4dw?oc=5",
+      "source": "India Today",
+      "publishedAt": "2026-12-04T23:10:09.000Z",
+      "latestAt": "2026-12-04T23:10:09.000Z",
+      "firstSeenAt": "2026-12-04T23:35:08.186Z",
+      "outlets": 1,
+      "outletNames": [
+        "India Today"
+      ],
+      "score": 0.99
     },
     {
       "id": "b89bc483da47",
