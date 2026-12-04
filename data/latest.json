@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T06:47:23.882Z",
+  "buildTime": "2026-12-04T07:02:22.912Z",
   "etDate": "2026-12-04",
-  "etStamp": "2026-12-04 01:47 ET",
+  "etStamp": "2026-12-04 02:02 ET",
   "score": 77,
   "fired": [
     "flights",
@@ -51,16 +51,16 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1312,
-  "lastSuccessAt": "2026-12-04T06:47:23.882Z",
+  "headlinesRead": 1325,
+  "lastSuccessAt": "2026-12-04T07:02:22.912Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 16,
+    "flights": 14,
+    "hacks": 34,
     "markets": 12,
-    "hacks": 33,
     "earth": 4,
     "grid": 9,
-    "weather": 8,
+    "weather": 9,
     "germs": 4,
     "internet": 4,
     "sun": 4,
@@ -171,11 +171,13 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Death toll from Papua riots rises to 10, officials say"
+      ]
     },
     "holdUntil": null,
     "reason": null
@@ -187,57 +189,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1006,
+      "count": 1021,
       "error": null,
-      "lastOkAt": "2026-12-04T06:47:23.882Z"
+      "lastOkAt": "2026-12-04T07:02:22.912Z"
     },
     "bing": {
       "ok": true,
-      "count": 274,
+      "count": 272,
       "error": null,
-      "lastOkAt": "2026-12-04T06:47:23.882Z"
+      "lastOkAt": "2026-12-04T07:02:22.912Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-04T01:46:36.521Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-04T06:47:23.882Z"
+      "lastOkAt": "2026-12-04T07:02:22.912Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T06:47:23.882Z"
+      "lastOkAt": "2026-12-04T07:02:22.912Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T06:47:23.882Z"
+      "lastOkAt": "2026-12-04T07:02:22.912Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T06:47:23.882Z"
+      "lastOkAt": "2026-12-04T07:02:22.912Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T06:47:23.882Z"
+      "lastOkAt": "2026-12-04T07:02:22.912Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T06:47:23.882Z"
+      "lastOkAt": "2026-12-04T07:02:22.912Z"
     },
     "x": {
       "ok": true,
@@ -250,13 +252,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T06:47:23.882Z"
+      "lastOkAt": "2026-12-04T07:02:22.912Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T06:47:23.882Z"
+      "lastOkAt": "2026-12-04T07:02:22.912Z"
     }
   },
   "stories": [
@@ -307,6 +309,34 @@
       }
     },
     {
+      "id": "71ca27b51c95",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
+      "url": "https://www.newschannel10.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
+      "source": "NewsChannel 10",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "latestAt": "2026-12-04T00:32:00.000Z",
+      "firstSeenAt": "2026-12-04T01:02:20.660Z",
+      "outlets": 13,
+      "outletNames": [
+        "NewsChannel 10",
+        "KTRE",
+        "KLTV.com",
+        "WTVY",
+        "MySuncoast.com",
+        "WTOC",
+        "WFSB",
+        "WABI-TV",
+        "NTD News",
+        "KTVF",
+        "KOLD News 13",
+        "WSFA 12 News",
+        "WAND"
+      ],
+      "score": 3.99
+    },
+    {
       "id": "a4553ed4e6dd",
       "cat": "markets",
       "kind": "news",
@@ -348,33 +378,6 @@
       "score": 3.94
     },
     {
-      "id": "71ca27b51c95",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
-      "url": "https://www.newschannel10.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
-      "source": "NewsChannel 10",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "latestAt": "2026-12-04T00:32:00.000Z",
-      "firstSeenAt": "2026-12-04T01:02:20.660Z",
-      "outlets": 12,
-      "outletNames": [
-        "NewsChannel 10",
-        "KTRE",
-        "KLTV.com",
-        "WTVY",
-        "MySuncoast.com",
-        "WTOC",
-        "WFSB",
-        "WABI-TV",
-        "NTD News",
-        "KTVF",
-        "KOLD News 13",
-        "WSFA 12 News"
-      ],
-      "score": 3.89
-    },
-    {
       "id": "a5f9c2b429c8",
       "cat": "hacks",
       "kind": "news",
@@ -384,7 +387,7 @@
       "publishedAt": "2026-12-03T08:06:00.000Z",
       "latestAt": "2026-12-03T23:06:00.000Z",
       "firstSeenAt": "2026-12-03T23:16:21.731Z",
-      "outlets": 15,
+      "outlets": 16,
       "outletNames": [
         "12news.com on MSN",
         "ABC10",
@@ -400,9 +403,10 @@
         "KSDK",
         "myfoxzone.com",
         "fox61.com",
-        "KGW"
+        "KGW",
+        "WGRZ"
       ],
-      "score": 3.67
+      "score": 3.74
     },
     {
       "id": "01e4e74d2586",
@@ -949,6 +953,23 @@
       "score": 2.79
     },
     {
+      "id": "476ac1944125",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Woolworths hit by massive cyber breach",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNm56V2wwaWdWQVc3NkFBVlN0OXhJXzF0YlNYX2s5aVVGenZZVk9RMlBreU5NMjU4UnNLLU9LcTM5YjZZX2Z1OUFNNEZNV0ZrN0lPV0tlSzFROFVuUmxzWVpvd1pVdXM0MFh0Szh1NlRIakhkNHdmUk9haDI2OTV5ME93QU5WWm52QkJDT2NRQXpLSVUyZXlXaWRZZmw1a1pzWTVDTlpPSXY3akVLRVhQYkJzM2ZRaHM5UHhsNjNKT1hjM3VyV2UyTWZoeVB6aGtxdUN4UExhbnA2YTM3aVpXQVRjSnVzTjJFU1E?oc=5",
+      "source": "The Australian",
+      "publishedAt": "2026-12-04T05:41:53.000Z",
+      "latestAt": "2026-12-04T06:12:48.000Z",
+      "firstSeenAt": "2026-12-04T06:32:22.424Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Australian",
+        "News24"
+      ],
+      "score": 2.76
+    },
+    {
       "id": "48c8e4c480c0",
       "cat": "hacks",
       "kind": "news",
@@ -985,26 +1006,6 @@
         "WAtoday"
       ],
       "score": 2.48
-    },
-    {
-      "id": "d9ac6f0661a9",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Delta Air Lines fixes tech outage that caused early-morning flight disruptions",
-      "url": "https://wsvn.com/news/us-world/delta-it-outage-fixed/",
-      "source": "WSVN 7News",
-      "publishedAt": "2026-12-03T06:58:00.000Z",
-      "latestAt": "2026-12-03T20:59:41.000Z",
-      "firstSeenAt": "2026-12-03T22:46:12.610Z",
-      "outlets": 5,
-      "outletNames": [
-        "WSVN 7News",
-        "WSVN",
-        "cedarnews.net",
-        "swikblog",
-        "KarloBag.eu"
-      ],
-      "score": 2.45
     },
     {
       "id": "e9fa1f1eb036",
@@ -1057,6 +1058,24 @@
         "Scripps News"
       ],
       "score": 2.33
+    },
+    {
+      "id": "1c891309ecd7",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Asian markets turn lower as crypto crash revives AI fears",
+      "url": "https://www.msn.com/en-us/money/economy/asian-markets-turn-lower-as-crypto-crash-revives-ai-fears/ar-AA2iPP3j",
+      "source": "The Wall Street Journal on MSN",
+      "publishedAt": "2026-12-03T22:31:00.000Z",
+      "latestAt": "2026-12-04T06:42:19.000Z",
+      "firstSeenAt": "2026-12-04T06:47:23.882Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Wall Street Journal on MSN",
+        "marketscreener.com",
+        "WSJ"
+      ],
+      "score": 2.23
     },
     {
       "id": "220803a0b662",
@@ -1146,25 +1165,6 @@
       "score": 1.95
     },
     {
-      "id": "44184a3d7263",
-      "cat": "grid",
-      "kind": "news",
-      "title": "BGE: Wildlife likely behind Baltimore County power outage affecting 35K customers",
-      "url": "https://www.msn.com/en-us/news/other/infrastructure-failure-leaves-more-than-28k-without-power-in-baltimore-county/ar-AA2iNtwG",
-      "source": "The Baltimore Sun on MSN",
-      "publishedAt": "2026-12-03T08:03:16.000Z",
-      "latestAt": "2026-12-03T20:07:06.000Z",
-      "firstSeenAt": "2026-12-04T06:32:22.424Z",
-      "outlets": 4,
-      "outletNames": [
-        "The Baltimore Banner",
-        "CBS News",
-        "Baltimore Sun",
-        "Capital Gazette"
-      ],
-      "score": 1.88
-    },
-    {
       "id": "591d08931bcb",
       "cat": "hacks",
       "kind": "news",
@@ -1248,23 +1248,6 @@
         "Computer Weekly"
       ],
       "score": 1.73
-    },
-    {
-      "id": "1c891309ecd7",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Asian markets turn lower as crypto crash revives AI fears",
-      "url": "https://www.msn.com/en-us/money/economy/asian-markets-turn-lower-as-crypto-crash-revives-ai-fears/ar-AA2iPP3j",
-      "source": "The Wall Street Journal on MSN",
-      "publishedAt": "2026-12-03T22:31:00.000Z",
-      "latestAt": "2026-12-04T06:42:19.000Z",
-      "firstSeenAt": "2026-12-04T06:47:23.882Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Wall Street Journal on MSN",
-        "marketscreener.com"
-      ],
-      "score": 1.72
     },
     {
       "id": "919e487c16a0",
@@ -1386,6 +1369,23 @@
       "score": 1.58
     },
     {
+      "id": "9e8e9872ad80",
+      "cat": "grid",
+      "kind": "news",
+      "title": "KEDS announces a six-hour power outage tomorrow in Mitrovica, the reason being technical works",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVEl0Z0RVMGFQRkgtQk9xTTREUjR3dUFrZ0dMcnZGWXVuQUpjWms4S2xFY180cXE1azZWT2xLZHN1Z0xIZHZXWjNnRkJTMGNBYnBxTFZVYmtuZUo5UW16ejBZWUwwTWxyT2gxR3d4RF80OHctbHdCTnNNZUkzOWpXTklHZTJfRERKUlp4SzlLaWpsWkdfWlAwNXdOZ0pQb2JwOGhOTkJHMHVtMy0yeGpjY21YeU11Wm9IS1FyU3hBcjFZajhY?oc=5",
+      "source": "Gazeta Express",
+      "publishedAt": "2026-12-03T17:09:00.000Z",
+      "latestAt": "2026-12-03T22:32:28.000Z",
+      "firstSeenAt": "2026-12-04T07:02:22.912Z",
+      "outlets": 2,
+      "outletNames": [
+        "Gazeta Express",
+        "Bota Sot"
+      ],
+      "score": 1.54
+    },
+    {
       "id": "f7a112c58a9d",
       "cat": "markets",
       "kind": "news",
@@ -1420,21 +1420,21 @@
       "score": 1.52
     },
     {
-      "id": "2d59d05f2402",
-      "cat": "flights",
+      "id": "79dd88ac5f99",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Delta says brief IT disruption delayed flights",
-      "url": "https://thehill.com/policy/transportation/6258126-delta-air-lines-it-disruption/",
-      "source": "The Hill",
-      "publishedAt": "2026-12-03T13:29:20.000Z",
-      "latestAt": "2026-12-03T13:38:00.000Z",
-      "firstSeenAt": "2026-12-04T03:46:52.046Z",
+      "title": "DoorDash says customer data exposed in AI-assisted breach",
+      "url": "https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk",
+      "source": "CNN",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "latestAt": "2026-12-04T02:31:00.000Z",
+      "firstSeenAt": "2026-12-04T07:02:22.912Z",
       "outlets": 2,
       "outletNames": [
-        "Nacionale",
-        "The Hill"
+        "CNN",
+        "JournalArta"
       ],
-      "score": 1.52
+      "score": 1.5
     },
     {
       "id": "dc50db1223e0",
@@ -1618,22 +1618,6 @@
       "score": 1.4
     },
     {
-      "id": "476ac1944125",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Woolworths hit by massive cyber breach",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNm56V2wwaWdWQVc3NkFBVlN0OXhJXzF0YlNYX2s5aVVGenZZVk9RMlBreU5NMjU4UnNLLU9LcTM5YjZZX2Z1OUFNNEZNV0ZrN0lPV0tlSzFROFVuUmxzWVpvd1pVdXM0MFh0Szh1NlRIakhkNHdmUk9haDI2OTV5ME93QU5WWm52QkJDT2NRQXpLSVUyZXlXaWRZZmw1a1pzWTVDTlpPSXY3akVLRVhQYkJzM2ZRaHM5UHhsNjNKT1hjM3VyV2UyTWZoeVB6aGtxdUN4UExhbnA2YTM3aVpXQVRjSnVzTjJFU1E?oc=5",
-      "source": "The Australian",
-      "publishedAt": "2026-12-04T06:12:48.000Z",
-      "latestAt": "2026-12-04T06:12:48.000Z",
-      "firstSeenAt": "2026-12-04T06:32:22.424Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Australian"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "3e87a4b8158c",
       "cat": "hacks",
       "kind": "news",
@@ -1810,6 +1794,22 @@
         "Gulf Coast News and Weather"
       ],
       "score": 1.39
+    },
+    {
+      "id": "54e1ea3e6a69",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Central Florida warms up Thursday with near-record heat expected Friday",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV1ZIVEFRU1laZnJoYTdQQ05yNjl5d09VcDBGY3Jub2YxMjdobEtESl9icU83M1YyQmJHU0huOHNlYzlvd291cGYtaFljZHdrX05HZmtNZV9sWng1LVZPTjA2Ylh3aGFpOVFOWERjZ054enVMOGQzNWxGLVgtY0VZWEpjcFpWclE4aTJSWjR0OEU3WlFZQTdyYVExWXBBLVlNT1dkeEVLX2VTbzV1Y3puZkM2c0JMaUs4dFI2UE11aGRLUlBDdmhfNUZDd9IB3wFBVV95cUxNenR3UFlHel85NXZ3TG8xUVJlT2tIVm1SX1lMVllFZHotQ005Y1gxdE92aGJwLTEtZGxLOENRUjZJRVEzOG9na2poT3hPanNxbTR0cWphYVlkTDVwX2NqbEZTYmItTV9hVG03WWIyemFubHAxa1R2RURPSjdlLXhBa2lSSG1ja1RWdWFwX2p4UDA4M2VCNkVmU2twWHJzR2t3c1c4d0M4aHJpdXAxbENBbnRSZXZpNDNhTldZOXNXSzh6U1lKdjNxRHB2WEdNNXlRQWdTdFFVS2tTaWQ4RFFJ?oc=5",
+      "source": "WFTV",
+      "publishedAt": "2026-12-04T01:07:00.000Z",
+      "latestAt": "2026-12-04T01:07:00.000Z",
+      "firstSeenAt": "2026-12-04T01:46:36.521Z",
+      "outlets": 1,
+      "outletNames": [
+        "WFTV"
+      ],
+      "score": 1.38
     },
     {
       "id": "955af3697c62",
