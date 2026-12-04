@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T02:46:46.393Z",
+  "buildTime": "2026-12-04T03:01:45.224Z",
   "etDate": "2026-12-03",
-  "etStamp": "2026-12-03 21:46 ET",
+  "etStamp": "2026-12-03 22:01 ET",
   "score": 77,
   "fired": [
     "flights",
@@ -50,19 +50,19 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1349,
-  "lastSuccessAt": "2026-12-04T02:46:46.393Z",
+  "headlinesRead": 427,
+  "lastSuccessAt": "2026-12-04T03:01:45.224Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 20,
-    "markets": 11,
-    "hacks": 28,
+    "flights": 19,
+    "markets": 9,
+    "hacks": 30,
     "earth": 4,
     "grid": 10,
     "weather": 8,
     "germs": 4,
     "sun": 4,
-    "internet": 4,
+    "internet": 5,
     "space": 3,
     "ai": 4
   },
@@ -167,7 +167,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -181,81 +181,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1047,
-      "error": null,
-      "lastOkAt": "2026-12-04T02:46:46.393Z"
+      "count": 125,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
+      "lastOkAt": "2026-12-04T03:01:45.224Z"
     },
     "bing": {
       "ok": true,
-      "count": 270,
+      "count": 269,
       "error": null,
-      "lastOkAt": "2026-12-04T02:46:46.393Z"
+      "lastOkAt": "2026-12-04T03:01:45.224Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-04T01:46:36.521Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-04T02:46:46.393Z"
+      "lastOkAt": "2026-12-04T03:01:45.224Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T02:46:46.393Z"
+      "lastOkAt": "2026-12-04T03:01:45.224Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T02:46:46.393Z"
+      "lastOkAt": "2026-12-04T03:01:45.224Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T02:46:46.393Z"
+      "lastOkAt": "2026-12-04T03:01:45.224Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T02:46:46.393Z"
+      "lastOkAt": "2026-12-04T03:01:45.224Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T02:46:46.393Z"
+      "lastOkAt": "2026-12-04T03:01:45.224Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T02:01:33.719Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-04T03:01:45.224Z"
     },
     "trends": {
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-04T02:46:46.393Z"
+      "lastOkAt": "2026-12-04T03:01:45.224Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T02:46:46.393Z"
+      "lastOkAt": "2026-12-04T03:01:45.224Z"
     }
   },
   "stories": [
@@ -482,6 +481,28 @@
       "score": 3.33
     },
     {
+      "id": "74bd345763ef",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash says AI-powered cyberattack accessed some user information",
+      "url": "https://www.wfaa.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "source": "WFAA",
+      "publishedAt": "2026-12-03T17:53:00.000Z",
+      "latestAt": "2026-12-04T01:53:00.000Z",
+      "firstSeenAt": "2026-12-04T02:01:33.719Z",
+      "outlets": 7,
+      "outletNames": [
+        "WFAA",
+        "WNEP",
+        "13WMAZ",
+        "WKYC",
+        "WCNC",
+        "ABC10",
+        "fox61.com"
+      ],
+      "score": 3.29
+    },
+    {
       "id": "196fcc709318",
       "cat": "grid",
       "kind": "news",
@@ -522,26 +543,6 @@
       "trending": 10000,
       "trendTerm": "earthquake today los angeles 5 minutes ago just now",
       "score": 3.09
-    },
-    {
-      "id": "74bd345763ef",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash says AI-powered cyberattack accessed some user information",
-      "url": "https://www.wfaa.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
-      "source": "WFAA",
-      "publishedAt": "2026-12-03T17:53:00.000Z",
-      "latestAt": "2026-12-04T01:53:00.000Z",
-      "firstSeenAt": "2026-12-04T02:01:33.719Z",
-      "outlets": 5,
-      "outletNames": [
-        "WFAA",
-        "WNEP",
-        "13WMAZ",
-        "WKYC",
-        "WCNC"
-      ],
-      "score": 2.87
     },
     {
       "id": "c5699407f36f",
@@ -912,25 +913,23 @@
       "score": 1.97
     },
     {
-      "id": "039f99ed7ce6",
+      "id": "71ca27b51c95",
       "cat": "hacks",
       "kind": "news",
-      "title": "UK to enact ransomware payments ban for public sector and critical infrastructure",
-      "url": "https://www.yahoo.com/news/world/articles/uk-enact-ransomware-payments-ban-154702174.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-03T02:47:00.000Z",
-      "latestAt": "2026-12-03T19:00:09.000Z",
-      "firstSeenAt": "2026-12-03T17:00:16.445Z",
-      "outlets": 6,
+      "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
+      "url": "https://www.newschannel10.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
+      "source": "NewsChannel 10",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "latestAt": "2026-12-04T00:32:00.000Z",
+      "firstSeenAt": "2026-12-04T01:02:20.660Z",
+      "outlets": 4,
       "outletNames": [
-        "Help Net Security",
-        "Cybersecurity Dive",
-        "Yahoo",
-        "LinkedIn",
-        "Counter Terror Business",
-        "Mezha.net"
+        "NewsChannel 10",
+        "KTRE",
+        "KLTV.com",
+        "WTVY"
       ],
-      "score": 2.74
+      "score": 2.55
     },
     {
       "id": "4eaa6a5cc7f0",
@@ -1004,24 +1003,6 @@
         "Scripps News"
       ],
       "score": 2.33
-    },
-    {
-      "id": "71ca27b51c95",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
-      "url": "https://www.newschannel10.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
-      "source": "NewsChannel 10",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "latestAt": "2026-12-04T00:32:00.000Z",
-      "firstSeenAt": "2026-12-04T01:02:20.660Z",
-      "outlets": 3,
-      "outletNames": [
-        "NewsChannel 10",
-        "KTRE",
-        "KLTV.com"
-      ],
-      "score": 2.2
     },
     {
       "id": "220803a0b662",
@@ -1182,42 +1163,6 @@
       "score": 1.93
     },
     {
-      "id": "66dbf54d83d4",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin plunges more than 10% on AI cryptography fears",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-more-10-ai-105502147.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-03T02:55:00.000Z",
-      "latestAt": "2026-12-03T21:24:25.000Z",
-      "firstSeenAt": "2026-12-04T00:46:44.472Z",
-      "outlets": 4,
-      "outletNames": [
-        "Yahoo Finance",
-        "Mashable",
-        "Yahoo Finance Singapore",
-        "Forbes"
-      ],
-      "score": 1.91
-    },
-    {
-      "id": "66c1c4fa702a",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Travelers still stranded at DJT airport days after nationwide ground stop",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOUNqdkxNb2xVZVZteEZYMzlSQnVkdmpLX3cwMTBkZ1lxMm5GTEhmaUNfdzkxaXVYa1FOZ3Q3SDVlVGJySmtqZUxQNUliMVZ1UmVhTlV1d29JMGRQVk9lUnZ5cGdXeTNlTlpKWGh5LTI4TllBWGYxZWJ6Wmk1djFxaHV0UG9jY3ZrSTZfd0M3d3FrYVMxVWppakVPTGJqSkd3R01MT2dONm16Y2hRbnFCRVUtbFRaZw?oc=5",
-      "source": "cw34.com",
-      "publishedAt": "2026-12-03T02:48:03.000Z",
-      "latestAt": "2026-12-03T10:53:02.000Z",
-      "firstSeenAt": "2026-12-03T22:30:59.197Z",
-      "outlets": 2,
-      "outletNames": [
-        "cw34.com",
-        "WKEF"
-      ],
-      "score": 1.88
-    },
-    {
       "id": "591d08931bcb",
       "cat": "hacks",
       "kind": "news",
@@ -1372,23 +1317,6 @@
         "Capital Gazette"
       ],
       "score": 1.73
-    },
-    {
-      "id": "ff36ed687ae0",
-      "cat": "markets",
-      "kind": "news",
-      "title": "AM Markets Need to Know: Crypto rout deepens, Nvidia faces scrutiny, and more",
-      "url": "https://seekingalpha.com/news/4679035-am-markets-need-to-know-crypto-rout-deepens-nvidia-faces-scrutiny-and-more",
-      "source": "Seeking Alpha",
-      "publishedAt": "2026-12-03T02:58:00.000Z",
-      "latestAt": "2026-12-03T10:59:11.000Z",
-      "firstSeenAt": "2026-12-03T11:14:04.424Z",
-      "outlets": 2,
-      "outletNames": [
-        "Seeking Alpha",
-        "TradingView"
-      ],
-      "score": 1.72
     },
     {
       "id": "89fb666c3da0",
@@ -1943,6 +1871,54 @@
       "score": 1
     },
     {
+      "id": "b65d61b556b3",
+      "cat": "internet",
+      "kind": "x",
+      "title": "User reports indicate problems with RightFiber since 9:18 PM EST.",
+      "url": "https://x.com/downdetector/status/2128678035435950550",
+      "source": "@downdetector on X",
+      "publishedAt": "2026-12-04T02:29:27.000Z",
+      "latestAt": "2026-12-04T02:29:27.000Z",
+      "firstSeenAt": "2026-12-04T03:01:45.224Z",
+      "outlets": 1,
+      "outletNames": [
+        "@downdetector on X"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "007838a35621",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash reports AI-driven data breach, user details exposed",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdHpCeGxSbkdMZHNGc3FIb3hEOFlnV2hINjM1RUg4dlJMMVFKLTRSd2FyS2VSRkdjU1oyYXVLYm9MMTNyNHNoZzRQbjQzZF9BTV8tbkgtMlJTNHpYc2FkOVV3cUhmMG5YQXRhTVRSLUZ0eW5rRnk1cDVCWkdFTDBHN0ItZw?oc=5",
+      "source": "Ticker News",
+      "publishedAt": "2026-12-04T02:20:32.000Z",
+      "latestAt": "2026-12-04T02:20:32.000Z",
+      "firstSeenAt": "2026-12-04T03:01:45.224Z",
+      "outlets": 1,
+      "outletNames": [
+        "Ticker News"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "7f081acd9726",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hamilton’s auditor general wraps up cyberattack review with focus on prevention",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNFphLTgtU3BDVXQzUC1XOGNLQnhMNUtRaWd2LWk5a056Tm9KTmpXTmhwMXQzbTRkdjdBNlRFOFdUVXI1U0xtbnN5VTZ6SlMzbkNuNkRkUHFnSUxjcmtNeHJuRmZJc0dqTVRUcHlHa25KWnV5SHFVMzk5UVVpdjVrSklCSmRzYWJSU3dfNV9QVTRtLXZZeXlmYXlHV3U3TEQ4cmF4WDdZVUJRTEgyelE?oc=5",
+      "source": "CHCH",
+      "publishedAt": "2026-12-04T02:17:05.000Z",
+      "latestAt": "2026-12-04T02:17:05.000Z",
+      "firstSeenAt": "2026-12-04T03:01:45.224Z",
+      "outlets": 1,
+      "outletNames": [
+        "CHCH"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "8595a98d05fd",
       "cat": "ai",
       "kind": "news",
@@ -1989,6 +1965,22 @@
         "notre-planete.info"
       ],
       "score": 0.98
+    },
+    {
+      "id": "10fb591c5c29",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Dan Murphy’s customer data hit in cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVZILUEzY3pRdHZMVHQ1R0lMV09PZmxFTXplT2IzU1FSY1NadjN3UTdLOVhQdkxDN2VFQWdDSVFxZXdMYU5oVE9rOEpFc0xHdXVHWlB2QUl4TFlxUkZqWERsN3U2dUZOWnlRVDR3Qm8zLV9aVHU3WjRLc2xQOEpiRDBsOXh4NkM1NVUwMjYxSUtNNjFpU0I2Y3F4c0w?oc=5",
+      "source": "Inside Retail Australia",
+      "publishedAt": "2026-12-04T01:27:55.000Z",
+      "latestAt": "2026-12-04T01:27:55.000Z",
+      "firstSeenAt": "2026-12-04T03:01:45.224Z",
+      "outlets": 1,
+      "outletNames": [
+        "Inside Retail Australia"
+      ],
+      "score": 0.97
     },
     {
       "id": "24d15a639529",
