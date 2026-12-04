@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-04T05:17:12.096Z",
+  "buildTime": "2026-12-04T05:32:10.750Z",
   "etDate": "2026-12-04",
-  "etStamp": "2026-12-04 00:17 ET",
+  "etStamp": "2026-12-04 00:32 ET",
   "score": 77,
   "fired": [
     "flights",
@@ -51,16 +51,16 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1337,
-  "lastSuccessAt": "2026-12-04T05:17:12.096Z",
+  "headlinesRead": 649,
+  "lastSuccessAt": "2026-12-04T05:32:10.750Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 18,
+    "flights": 17,
     "markets": 10,
-    "hacks": 30,
+    "hacks": 31,
     "earth": 4,
-    "grid": 11,
-    "weather": 8,
+    "grid": 10,
+    "weather": 9,
     "germs": 4,
     "internet": 4,
     "sun": 4,
@@ -187,57 +187,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1036,
-      "error": null,
-      "lastOkAt": "2026-12-04T05:17:12.096Z"
+      "count": 355,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 8 of 26 queries)",
+      "lastOkAt": "2026-12-04T05:32:10.750Z"
     },
     "bing": {
       "ok": true,
-      "count": 269,
+      "count": 262,
       "error": null,
-      "lastOkAt": "2026-12-04T05:17:12.096Z"
+      "lastOkAt": "2026-12-04T05:32:10.750Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-04T01:46:36.521Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-04T05:17:12.096Z"
+      "lastOkAt": "2026-12-04T05:32:10.750Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T05:17:12.096Z"
+      "lastOkAt": "2026-12-04T05:32:10.750Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T05:17:12.096Z"
+      "lastOkAt": "2026-12-04T05:32:10.750Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-04T05:17:12.096Z"
+      "lastOkAt": "2026-12-04T05:32:10.750Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T05:17:12.096Z"
+      "lastOkAt": "2026-12-04T05:32:10.750Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-04T05:17:12.096Z"
+      "lastOkAt": "2026-12-04T05:32:10.750Z"
     },
     "x": {
       "ok": true,
@@ -250,13 +250,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T05:17:12.096Z"
+      "lastOkAt": "2026-12-04T05:32:10.750Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-04T05:17:12.096Z"
+      "lastOkAt": "2026-12-04T05:32:10.750Z"
     }
   },
   "stories": [
@@ -345,6 +345,28 @@
       "score": 3.82
     },
     {
+      "id": "01e4e74d2586",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash says hackers used AI tools to steal customer, Dasher and merchant data",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Zl9Xb3U1eUZ3dVJFaVRpNF8xOHdqek1XS0R1elk3ZllTSWV3Z2QtTmhJQTkwUU1ycmdtaWRzUHJtelpieDRYSXQ1enpmWV9MbkV0ZGFiVWFwT2RCbjRxbTdjeFE4YVRyY2RwaA?oc=5",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-12-03T22:24:14.000Z",
+      "latestAt": "2026-12-04T02:45:45.000Z",
+      "firstSeenAt": "2026-12-03T23:16:21.731Z",
+      "outlets": 7,
+      "outletNames": [
+        "Crypto Briefing",
+        "BNO News",
+        "MLQ.ai",
+        "cedarnews.net",
+        "FourWeekMBA",
+        "The Economic Times",
+        "Lokmat Times"
+      ],
+      "score": 3.75
+    },
+    {
       "id": "74bd345763ef",
       "cat": "hacks",
       "kind": "news",
@@ -396,30 +418,6 @@
         "fox61.com"
       ],
       "score": 3.59
-    },
-    {
-      "id": "71ca27b51c95",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
-      "url": "https://www.newschannel10.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
-      "source": "NewsChannel 10",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "latestAt": "2026-12-04T00:32:00.000Z",
-      "firstSeenAt": "2026-12-04T01:02:20.660Z",
-      "outlets": 9,
-      "outletNames": [
-        "NewsChannel 10",
-        "KTRE",
-        "KLTV.com",
-        "WTVY",
-        "MySuncoast.com",
-        "WTOC",
-        "WFSB",
-        "WABI-TV",
-        "NTD News"
-      ],
-      "score": 3.54
     },
     {
       "id": "sig:faa-stop:HOU:2026-12-03",
@@ -568,7 +566,31 @@
       "score": 2.59
     },
     {
-      "id": "01e4e74d2586",
+      "id": "71ca27b51c95",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
+      "url": "https://www.newschannel10.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
+      "source": "NewsChannel 10",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "latestAt": "2026-12-04T00:32:00.000Z",
+      "firstSeenAt": "2026-12-04T01:02:20.660Z",
+      "outlets": 9,
+      "outletNames": [
+        "NewsChannel 10",
+        "KTRE",
+        "KLTV.com",
+        "WTVY",
+        "MySuncoast.com",
+        "WTOC",
+        "WFSB",
+        "WABI-TV",
+        "NTD News"
+      ],
+      "score": 3.54
+    },
+    {
+      "id": "2dedea82c750",
       "cat": "hacks",
       "kind": "news",
       "title": "DASH Stock On Track For First Annual Loss In 3 Years: Hackers Use AI Tools To Steal DoorDash Customer Data",
@@ -651,23 +673,6 @@
         "Yahoo"
       ],
       "score": 3.03
-    },
-    {
-      "id": "a111efc94629",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash confirms major data breach: Hackers accessed names, emails and delivery addresses",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVdQdE1iT0JiSFRQejNSMmswNk9fRFY4dWs0MnpjTlVBTm10Slplc2VEdG5PU3VXcGdQZWZhbTVRcVAydnBNeGhjRmFIcFh6MWhrTU14a2dWZGJHOFVqbmVSMUNFVDMtSGhnaDFvOE9NWDUwV2NqTFlVMS1IcWsyVzVsQ2xuZ05CUTJ0UWUyZUt5VXRFZkdTazNGUHNsTHlBM2RpVHJYb1hDR0FIbTRhd2pPRWJEeXZqMng3N1NzTjhZRV9EYm1Ma2VyNjRkUQ?oc=5",
-      "source": "Firstpost",
-      "publishedAt": "2026-12-04T01:03:57.000Z",
-      "latestAt": "2026-12-04T03:56:56.000Z",
-      "firstSeenAt": "2026-12-04T01:16:30.924Z",
-      "outlets": 2,
-      "outletNames": [
-        "Firstpost",
-        "ThePCEnthusiast"
-      ],
-      "score": 2.79
     },
     {
       "id": "2a0cef23f94c",
@@ -765,24 +770,6 @@
       "score": 2.41
     },
     {
-      "id": "66dbf54d83d4",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin plunges more than 10% on AI cryptography fears",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1INHU1OWdhcXJSWW9hR21qNGVVM0tacmxkRkxGbnplMXF6T3FvczVyV2djV0NMWHlyMXkxdzFuaGJPM01hbXQydzJzOU1leEdqMUxLWFlPZ0NsSHhDenN3RDBnZjdvZHc?oc=5",
-      "source": "Mashable",
-      "publishedAt": "2026-12-03T21:21:36.000Z",
-      "latestAt": "2026-12-03T21:24:25.000Z",
-      "firstSeenAt": "2026-12-04T03:16:53.595Z",
-      "outlets": 3,
-      "outletNames": [
-        "Mashable",
-        "Yahoo Finance Singapore",
-        "Forbes"
-      ],
-      "score": 2.33
-    },
-    {
       "id": "44184a3d7263",
       "cat": "grid",
       "kind": "news",
@@ -816,6 +803,25 @@
         "Yahoo",
         "WBAL News Radio",
         "WBAL-TV on MSN"
+      ],
+      "score": 2.18
+    },
+    {
+      "id": "66dbf54d83d4",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin plunges more than 10% on AI cryptography fears",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1INHU1OWdhcXJSWW9hR21qNGVVM0tacmxkRkxGbnplMXF6T3FvczVyV2djV0NMWHlyMXkxdzFuaGJPM01hbXQydzJzOU1leEdqMUxLWFlPZ0NsSHhDenN3RDBnZjdvZHc?oc=5",
+      "source": "Mashable",
+      "publishedAt": "2026-12-03T10:55:02.000Z",
+      "latestAt": "2026-12-03T21:24:25.000Z",
+      "firstSeenAt": "2026-12-04T03:16:53.595Z",
+      "outlets": 4,
+      "outletNames": [
+        "Mashable",
+        "Yahoo Finance Singapore",
+        "Forbes",
+        "Mashable SEA"
       ],
       "score": 2.18
     },
@@ -905,6 +911,23 @@
       "score": 1.77,
       "quiet": true,
       "quietReason": "headline mentions tornadoes"
+    },
+    {
+      "id": "a111efc94629",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash confirms major data breach: Hackers accessed names, emails and delivery addresses",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaVdQdE1iT0JiSFRQejNSMmswNk9fRFY4dWs0MnpjTlVBTm10Slplc2VEdG5PU3VXcGdQZWZhbTVRcVAydnBNeGhjRmFIcFh6MWhrTU14a2dWZGJHOFVqbmVSMUNFVDMtSGhnaDFvOE9NWDUwV2NqTFlVMS1IcWsyVzVsQ2xuZ05CUTJ0UWUyZUt5VXRFZkdTazNGUHNsTHlBM2RpVHJYb1hDR0FIbTRhd2pPRWJEeXZqMng3N1NzTjhZRV9EYm1Ma2VyNjRkUQ?oc=5",
+      "source": "Firstpost",
+      "publishedAt": "2026-12-04T01:03:57.000Z",
+      "latestAt": "2026-12-04T03:56:56.000Z",
+      "firstSeenAt": "2026-12-04T01:16:30.924Z",
+      "outlets": 2,
+      "outletNames": [
+        "Firstpost",
+        "ThePCEnthusiast"
+      ],
+      "score": 2.79
     },
     {
       "id": "322afa238844",
@@ -1066,23 +1089,6 @@
         "CryptoRank"
       ],
       "score": 2
-    },
-    {
-      "id": "5b250c2f998d",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Thousands without power in Kiama as extreme heatwave prompts warning",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVhOMjUzNFV6QnBkSFA4U0x1WGdHbkMwUDhpWkxGd2Vic3lyV3VlMjNwTjIxRmUyREVFTDFNOFhwMkhkYnAwQ3JaZ2ptSGRxeURYUWdXMmNOVThyWG5iUEhxZldDSjhvampkanhvSjVsaTVDT2liTEhlaEJ1TUdKVGZlR3hWN2FNWkVmVHRJbkxLQldJTWNSNzhHNzk1Yno4ZGxGejhjWjJPOGtQREZqRFBR?oc=5",
-      "source": "Illawarra Mercury",
-      "publishedAt": "2026-12-03T05:24:41.000Z",
-      "latestAt": "2026-12-04T03:11:15.000Z",
-      "firstSeenAt": "2026-12-03T05:58:13.813Z",
-      "outlets": 2,
-      "outletNames": [
-        "Illawarra Mercury",
-        "Milton Ulladulla Times"
-      ],
-      "score": 1.98
     },
     {
       "id": "ded616bdd285",
@@ -1326,23 +1332,6 @@
       "score": 1.71
     },
     {
-      "id": "93c0285fea24",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Foxconn hit by ransomware attack, hackers claim theft of 8TB data linked to Apple, Nvidia",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV3FJTGtOTjVQbHcxMGh4RWQ2OVp0c1ZYYXVwMkMxOE12blZrOTNVNXdLR2FzdDNiQVZpUXRtTDNpOGNCSTk1SHJNWGpISER4S1hkeXp3V3lWZlk3ZDdrTUFlWDd5SWp4V2NGcGNFX3NjVEtJVnI1Nk1vcHlReE5zd2V6X3Z1Q25SRTJaUlR6ejQyU1B5RXBZMUxzSGpvVW01VHFwNWlLQVFoXzZRelpKX0h2X2lBQTVENTlqSmJ1bXpoLTdUVjlwdEhLRF9VZWZrSzlDUFNpdkVad2l5bVI5WWM2eXN3YUls0gHoAUFVX3lxTE9XcUlMa05ONVBsdzEwaHhFZDY5WnRzVlhhdXAyQzE4TXZuVms5M1U1d0tHYXN0M2JBVmlRdG1MM2k4Y0JJOTVIck1YakhIRHhLWGR5endXeVZmWTdkN2tNQWVYN3lJanhXY0ZwY0Vfc2NUS0lWcjU2TW9weVF4TnN3ZXpfdnVDblJFMlpSVHp6NDJTUHlFcFkxTHNIam9VbTVUcXA1aUtBUWhfNlF6WkpfSHZfaUFBNUQ1OWpKYnVtemgtN1RWOXB0SEtEX1VlZmtLOUNQU2l2RVp3aXltUjlZYzZ5c3dhSWw?oc=5",
-      "source": "Moneycontrol.com",
-      "publishedAt": "2026-12-03T05:20:47.000Z",
-      "latestAt": "2026-12-03T07:10:00.000Z",
-      "firstSeenAt": "2026-12-03T14:14:29.425Z",
-      "outlets": 2,
-      "outletNames": [
-        "Moneycontrol.com",
-        "digital terminal"
-      ],
-      "score": 1.7
-    },
-    {
       "id": "7e77ab8043e9",
       "cat": "hacks",
       "kind": "news",
@@ -1390,24 +1379,6 @@
       "outletNames": [
         "Yahoo",
         "Fox News"
-      ],
-      "score": 1.61
-    },
-    {
-      "id": "77371fbb3584",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed",
-      "url": "https://www.foxbusiness.com/lifestyle/delta-air-lines-hit-second-technology-outage-two-weeks-early-morning-flights-delayed",
-      "source": "Fox Business",
-      "publishedAt": "2026-12-03T05:25:00.000Z",
-      "latestAt": "2026-12-03T16:09:10.000Z",
-      "firstSeenAt": "2026-12-04T04:01:59.714Z",
-      "outlets": 3,
-      "outletNames": [
-        "Fox Business",
-        "Daily Jang",
-        "Quartz"
       ],
       "score": 1.61
     },
@@ -1789,6 +1760,22 @@
       "score": 1.39
     },
     {
+      "id": "54e1ea3e6a69",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Central Florida warms up Thursday with near-record heat expected Friday",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV1ZIVEFRU1laZnJoYTdQQ05yNjl5d09VcDBGY3Jub2YxMjdobEtESl9icU83M1YyQmJHU0huOHNlYzlvd291cGYtaFljZHdrX05HZmtNZV9sWng1LVZPTjA2Ylh3aGFpOVFOWERjZ054enVMOGQzNWxGLVgtY0VZWEpjcFpWclE4aTJSWjR0OEU3WlFZQTdyYVExWXBBLVlNT1dkeEVLX2VTbzV1Y3puZkM2c0JMaUs4dFI2UE11aGRLUlBDdmhfNUZDd9IB3wFBVV95cUxNenR3UFlHel85NXZ3TG8xUVJlT2tIVm1SX1lMVllFZHotQ005Y1gxdE92aGJwLTEtZGxLOENRUjZJRVEzOG9na2poT3hPanNxbTR0cWphYVlkTDVwX2NqbEZTYmItTV9hVG03WWIyemFubHAxa1R2RURPSjdlLXhBa2lSSG1ja1RWdWFwX2p4UDA4M2VCNkVmU2twWHJzR2t3c1c4d0M4aHJpdXAxbENBbnRSZXZpNDNhTldZOXNXSzh6U1lKdjNxRHB2WEdNNXlRQWdTdFFVS2tTaWQ4RFFJ?oc=5",
+      "source": "WFTV",
+      "publishedAt": "2026-12-04T01:07:00.000Z",
+      "latestAt": "2026-12-04T01:07:00.000Z",
+      "firstSeenAt": "2026-12-04T01:46:36.521Z",
+      "outlets": 1,
+      "outletNames": [
+        "WFTV"
+      ],
+      "score": 1.38
+    },
+    {
       "id": "955af3697c62",
       "cat": "earth",
       "kind": "news",
@@ -1820,6 +1807,22 @@
         "Modern Ghana"
       ],
       "score": 1.27
+    },
+    {
+      "id": "f84aca4748f7",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Woolworths hit by massive cyberattack as details of 14 million customers are exposed",
+      "url": "https://www.msn.com/en-nz/news/other/woolworths-hit-by-massive-cyberattack-as-details-of-14-million-customers-are-exposed/ar-AA2iPI4E",
+      "source": "Daily Mail on MSN",
+      "publishedAt": "2026-12-03T20:58:34.000Z",
+      "latestAt": "2026-12-03T20:58:34.000Z",
+      "firstSeenAt": "2026-12-04T05:32:10.750Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Mail on MSN"
+      ],
+      "score": 1.2
     },
     {
       "id": "16d516a385ab",
