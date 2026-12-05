@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-05T13:07:18.053Z",
+  "buildTime": "2026-12-05T13:22:16.899Z",
   "etDate": "2026-12-05",
-  "etStamp": "2026-12-05 08:07 ET",
+  "etStamp": "2026-12-05 08:22 ET",
   "score": 85,
   "fired": [
     "flights",
@@ -54,20 +54,20 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1196,
-  "lastSuccessAt": "2026-12-05T13:07:18.053Z",
+  "headlinesRead": 484,
+  "lastSuccessAt": "2026-12-05T13:22:16.899Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 13,
-    "earth": 8,
+    "flights": 14,
+    "earth": 7,
     "space": 2,
     "internet": 4,
     "weather": 22,
     "animals": 4,
     "hacks": 23,
     "grid": 4,
-    "germs": 5,
-    "markets": 10,
+    "germs": 4,
+    "markets": 11,
     "sun": 4,
     "ai": 1
   },
@@ -95,7 +95,13 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "DEN",
+          "hub": true,
+          "reason": "other"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -162,8 +168,8 @@
     }
   },
   "quiet": {
-    "quiet": false,
-    "why": null,
+    "quiet": true,
+    "why": "auto",
     "note": "",
     "manual": {
       "quiet": false,
@@ -175,34 +181,35 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 2,
+      "matched": 3,
       "tripAt": 3,
-      "tripped": false,
-      "reason": null,
+      "tripped": true,
+      "reason": "3 of the top 30 headlines match mass-casualty terms",
       "matches": [
+        "Fort Hood gunman set to be executed by firing squad at site of 2009 mass shooting",
         "At least 5 killed as fighters take hostages at Pakistani copper-gold mine",
         "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports"
       ]
     },
-    "holdUntil": null,
-    "reason": null
+    "holdUntil": "2026-12-05T19:22:16.899Z",
+    "reason": "3 of the top 30 headlines match mass-casualty terms"
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 890,
-      "error": null,
-      "lastOkAt": "2026-12-05T13:07:18.053Z"
+      "count": 181,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 6 of 26 queries)",
+      "lastOkAt": "2026-12-05T13:22:16.899Z"
     },
     "bing": {
       "ok": true,
-      "count": 275,
+      "count": 272,
       "error": null,
-      "lastOkAt": "2026-12-05T13:07:18.053Z"
+      "lastOkAt": "2026-12-05T13:22:16.899Z"
     },
     "gdelt": {
       "ok": false,
@@ -214,59 +221,81 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-05T13:07:18.053Z"
+      "lastOkAt": "2026-12-05T13:22:16.899Z"
     },
     "usgs": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-05T13:07:18.053Z"
+      "lastOkAt": "2026-12-05T13:22:16.899Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T13:07:18.053Z"
+      "lastOkAt": "2026-12-05T13:22:16.899Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-05T13:07:18.053Z"
+      "lastOkAt": "2026-12-05T13:22:16.899Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-05T13:07:18.053Z"
+      "lastOkAt": "2026-12-05T13:22:16.899Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T13:07:18.053Z"
+      "lastOkAt": "2026-12-05T13:22:16.899Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T12:07:19.420Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-05T13:22:16.899Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-05T13:07:18.053Z"
+      "lastOkAt": "2026-12-05T13:22:16.899Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-05T13:07:18.053Z"
+      "lastOkAt": "2026-12-05T13:22:16.899Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:DEN:2026-12-05",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at DEN (other)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-05T13:22:16.899Z",
+      "latestAt": "2026-12-05T13:22:16.899Z",
+      "firstSeenAt": "2026-12-05T13:22:16.899Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "DEN",
+        "hub": true,
+        "nationwide": false,
+        "reason": "other"
+      }
+    },
     {
       "id": "sig:faa-stop:DCA:2026-12-04",
       "cat": "flights",
@@ -311,29 +340,6 @@
         "hub": true,
         "nationwide": false,
         "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "sig:faa-stop:MCO:2026-12-04",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at MCO (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-04T14:33:46.255Z",
-      "latestAt": "2026-12-04T14:33:46.255Z",
-      "firstSeenAt": "2026-12-04T14:33:46.255Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "MCO",
-        "hub": true,
-        "nationwide": false,
-        "reason": "low ceilings"
       }
     },
     {
@@ -407,6 +413,28 @@
       }
     },
     {
+      "id": "478d061fe551",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Magnitude 6.4 earthquake strikes Fiji region",
+      "url": "https://www.msn.com/en-us/news/other/magnitude-6-4-earthquake-strikes-fiji-region/vi-AA2iTmCp",
+      "source": "afarTV on MSN",
+      "publishedAt": "2026-12-04T15:33:01.000Z",
+      "latestAt": "2026-12-05T05:53:28.000Z",
+      "firstSeenAt": "2026-12-04T23:05:07.659Z",
+      "outlets": 7,
+      "outletNames": [
+        "Around Prague",
+        "afarTV on MSN",
+        "Apa.az",
+        "Syrian Arab News Agency",
+        "Anadolu Ajansı",
+        "Daily Observer",
+        "The Nation"
+      ],
+      "score": 3.33
+    },
+    {
       "id": "eac0736e949f",
       "cat": "internet",
       "kind": "news",
@@ -427,27 +455,6 @@
         "FOX 2 Detroit"
       ],
       "score": 3.25
-    },
-    {
-      "id": "478d061fe551",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Magnitude 6.4 earthquake strikes Fiji region",
-      "url": "https://www.msn.com/en-us/news/other/magnitude-6-4-earthquake-strikes-fiji-region/vi-AA2iTmCp",
-      "source": "afarTV on MSN",
-      "publishedAt": "2026-12-04T15:33:01.000Z",
-      "latestAt": "2026-12-05T05:53:28.000Z",
-      "firstSeenAt": "2026-12-04T23:05:07.659Z",
-      "outlets": 6,
-      "outletNames": [
-        "Around Prague",
-        "afarTV on MSN",
-        "Apa.az",
-        "Syrian Arab News Agency",
-        "Anadolu Ajansı",
-        "Daily Observer"
-      ],
-      "score": 3.13
     },
     {
       "id": "7b38d88940cb",
@@ -547,6 +554,29 @@
       "score": 2.34
     },
     {
+      "id": "sig:faa-stop:MCO:2026-12-04",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at MCO (low ceilings)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-04T14:33:46.255Z",
+      "latestAt": "2026-12-04T14:33:46.255Z",
+      "firstSeenAt": "2026-12-04T14:33:46.255Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "MCO",
+        "hub": true,
+        "nationwide": false,
+        "reason": "low ceilings"
+      }
+    },
+    {
       "id": "sig:faa-stop:MKE:2026-12-04",
       "cat": "flights",
       "kind": "signal",
@@ -604,26 +634,6 @@
         "NST Online"
       ],
       "score": 2.28
-    },
-    {
-      "id": "375fb56521ce",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Chinese hackers reportedly used AI to breach US government systems including FBI, CIA",
-      "url": "https://www.yahoo.com/news/us/articles/chinese-hackers-reportedly-used-ai-211237346.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-04T13:12:00.000Z",
-      "latestAt": "2026-12-04T21:40:00.000Z",
-      "firstSeenAt": "2026-12-04T21:49:55.868Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "The Independent",
-        "AOL"
-      ],
-      "trending": 500,
-      "trendTerm": "ai powered cyber espionage china",
-      "score": 2.21
     },
     {
       "id": "9c2ef2e777f5",
@@ -733,24 +743,6 @@
         "cedarnews.net"
       ],
       "score": 1.99
-    },
-    {
-      "id": "a2e10e80a5a2",
-      "cat": "flights",
-      "kind": "news",
-      "title": "SpiceJet crisis widens as flights grounded",
-      "url": "https://www.msn.com/en-in/news/other/spicejet-crisis-widens-as-flights-grounded/ar-AA2iTCuo",
-      "source": "The New Indian Express on MSN",
-      "publishedAt": "2026-12-04T14:28:41.000Z",
-      "latestAt": "2026-12-05T10:08:37.000Z",
-      "firstSeenAt": "2026-12-05T04:35:59.322Z",
-      "outlets": 3,
-      "outletNames": [
-        "Rediff MoneyWiz",
-        "The New Indian Express on MSN",
-        "Hiru News"
-      ],
-      "score": 1.98
     },
     {
       "id": "c20aa61eb779",
@@ -876,23 +868,6 @@
       "score": 1.7
     },
     {
-      "id": "90459a3e8580",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Magnitude 6.1 earthquake reported at southern East Pacific Rise",
-      "url": "https://www.msn.com/en-us/news/other/magnitude-6-1-earthquake-reported-at-southern-east-pacific-rise/vi-AA2iUhbD",
-      "source": "afarTV on MSN",
-      "publishedAt": "2026-12-04T22:29:13.000Z",
-      "latestAt": "2026-12-05T06:16:49.000Z",
-      "firstSeenAt": "2026-12-05T07:26:57.145Z",
-      "outlets": 2,
-      "outletNames": [
-        "afarTV on MSN",
-        "Around Prague"
-      ],
-      "score": 1.7
-    },
-    {
       "id": "2fc850ef79a1",
       "cat": "hacks",
       "kind": "news",
@@ -908,6 +883,41 @@
         "Chicago Tribune"
       ],
       "score": 1.69
+    },
+    {
+      "id": "a2e10e80a5a2",
+      "cat": "flights",
+      "kind": "news",
+      "title": "SpiceJet crisis widens as flights grounded",
+      "url": "https://www.msn.com/en-in/news/other/spicejet-crisis-widens-as-flights-grounded/ar-AA2iTCuo",
+      "source": "The New Indian Express on MSN",
+      "publishedAt": "2026-12-04T14:28:41.000Z",
+      "latestAt": "2026-12-05T10:08:37.000Z",
+      "firstSeenAt": "2026-12-05T04:35:59.322Z",
+      "outlets": 3,
+      "outletNames": [
+        "Rediff MoneyWiz",
+        "The New Indian Express on MSN",
+        "Hiru News"
+      ],
+      "score": 1.98
+    },
+    {
+      "id": "90459a3e8580",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Magnitude 6.1 earthquake reported at southern East Pacific Rise",
+      "url": "https://www.msn.com/en-us/news/other/magnitude-6-1-earthquake-reported-at-southern-east-pacific-rise/vi-AA2iUhbD",
+      "source": "afarTV on MSN",
+      "publishedAt": "2026-12-04T22:29:13.000Z",
+      "latestAt": "2026-12-05T06:16:49.000Z",
+      "firstSeenAt": "2026-12-05T07:26:57.145Z",
+      "outlets": 2,
+      "outletNames": [
+        "afarTV on MSN",
+        "Around Prague"
+      ],
+      "score": 1.7
     },
     {
       "id": "f4c51fb32885",
@@ -1199,6 +1209,22 @@
       "score": 1.37
     },
     {
+      "id": "90903bd70d99",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Near-record heat today, showers this weekend",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjF3am9URVItYWZ3TjVNS0trLTdXdHBpXzFWLUNzWkt4ZFppcFVXMS02QTFFMGc4bHNXQzZieklNc01xdFRLZUNCX1Q5OWxFTGRUckZaMVQtLXNiaTBUUjc0ZUNDTWtVVzNybUVXTW1sQkJYWHpMa3lWMXYtVlRWdDByeVhuak9ZM1pHWlVYWFk3d19xRUJRS28zcWlZMWZnanJxMnEzZmNKUnc?oc=5",
+      "source": "KSAT",
+      "publishedAt": "2026-12-04T15:27:31.000Z",
+      "latestAt": "2026-12-04T15:27:31.000Z",
+      "firstSeenAt": "2026-12-04T17:07:54.635Z",
+      "outlets": 1,
+      "outletNames": [
+        "KSAT"
+      ],
+      "score": 1.36
+    },
+    {
       "id": "66c1c4fa702a",
       "cat": "flights",
       "kind": "news",
@@ -1359,6 +1385,22 @@
       "score": 1.21
     },
     {
+      "id": "fcea321dc68d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "A powerful AI tool may have helped China-linked hackers breach major U.S. agencies",
+      "url": "https://www.yahoo.com/news/us/articles/powerful-ai-tool-may-helped-221833187.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-04T14:18:00.000Z",
+      "latestAt": "2026-12-04T22:18:33.000Z",
+      "firstSeenAt": "2026-12-04T23:50:13.552Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
+      ],
+      "score": 1.18
+    },
+    {
       "id": "21e7da3e472f",
       "cat": "sun",
       "kind": "news",
@@ -1423,6 +1465,22 @@
       "trending": 100,
       "trendTerm": "weather philadelphia",
       "score": 1.09
+    },
+    {
+      "id": "e753713d011e",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin Plunges 13.8% to $41,399 – Latest Cryptocurrency Market News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92LUl1V0haUEc3Ujg0ZmdsUGozRkd5RG9wal9ZOFZFbmZDWUl1Tk1aQWs3TXdjbmdLY3QxYmM2d1dqWDJveklZQ2QxcUpOSVItbXRRNWd5OEhOdmFNYlVKanRhYlRpUmtZdzYzZjR5a3lDMEU?oc=5",
+      "source": "Global Banking & Finance Review",
+      "publishedAt": "2026-12-05T13:17:32.000Z",
+      "latestAt": "2026-12-05T13:17:32.000Z",
+      "firstSeenAt": "2026-12-05T13:22:16.899Z",
+      "outlets": 1,
+      "outletNames": [
+        "Global Banking & Finance Review"
+      ],
+      "score": 1
     },
     {
       "id": "b723cc482d53",
@@ -1907,58 +1965,6 @@
         "AD HOC NEWS"
       ],
       "score": 0.99
-    },
-    {
-      "id": "c578aee2a851",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Alaska earthquake: Tsunami Warning Center cancels alert after magnitude 7.4 quake",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYjVNcHVORFR3T3VpY0ktX3JXX1JFdjgwLUJZTkVndnRNTlY0X1ZPQ1JHNVNBb3NUc2FIWk9qd3ZvTzNHMFFxR0FiY1BVQ2dLY3ItMlRhLUFSR2o0Z2dKbkoycnlfUXhaU1BLRVRaaDRUdnI0cDlyUjNmeENtQjFiWlNHQ21uaWZDSUZXeHlhcw?oc=5",
-      "source": "Inquisitr",
-      "publishedAt": "2026-12-05T03:39:31.000Z",
-      "latestAt": "2026-12-05T03:39:31.000Z",
-      "firstSeenAt": "2026-12-05T04:06:00.923Z",
-      "outlets": 1,
-      "outletNames": [
-        "Inquisitr"
-      ],
-      "score": 0.99,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
-    },
-    {
-      "id": "d0e75ef273f8",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird flu infects five dairy workers in Oregon and Washington",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9meXRkQ3FCanhDam1DeC1BSEtiVmFCaWFhUV9SajJNY0dNa0FzYlhyLXlPZ3Q4d2dPVV96TUNkcFpIcllwaURROGlLblRUaEJ5Yy1FUWtFeGFYNmk5Q2RjeDdtbkhFZDJtLTRRaUZHb3Y3bzQ?oc=5",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-05T02:00:01.000Z",
-      "latestAt": "2026-12-05T02:00:01.000Z",
-      "firstSeenAt": "2026-12-05T02:35:41.815Z",
-      "outlets": 1,
-      "outletNames": [
-        "Phys.org"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "586078319877",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Tornadoes, large hail possible as severe storms threaten North Texas Saturday. Here’s the timeline",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDhvMEhPMk9QNkp1NDlxTlRWNzdwMlM5bnctbGoxMFh5cXNTVjNjdkh1MlNsQTFfZ3QzWFZyaVdHNDNEWmNNTkVXRnZWOGZFbXNiQjY0dk1yVmdvWWdPT3JxbzhwT1BRWjNUbnBNbjZDRFdFVGVmOHJoRF9iZnczREhMWnlvcGx5ZlVfN2VIVk4xNjk4QTVxU01LdVg0azN3ZGRNeTdxUzU?oc=5",
-      "source": "Dallas News",
-      "publishedAt": "2026-12-05T12:02:38.000Z",
-      "latestAt": "2026-12-05T12:02:38.000Z",
-      "firstSeenAt": "2026-12-05T13:07:18.053Z",
-      "outlets": 1,
-      "outletNames": [
-        "Dallas News"
-      ],
-      "score": 0.98,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "1b0026ff7c26",
