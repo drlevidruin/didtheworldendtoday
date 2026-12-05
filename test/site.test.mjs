@@ -391,7 +391,12 @@ test('the committed data builds into a sound site too, whatever the world sent',
 test('an edition the editor wrote can use words we cut from our own pages and the audit still passes: model text never fails a deploy', () => {
   const real = tmpRoot('dtwet-model-');
   fs.cpSync(path.join(REPO, 'data'), path.join(real, 'data'), { recursive: true });
-  const day = readJson(path.join(real, 'data', 'latest.json')).etDate;
+  // The copy carries the live quiet mode. A heavy news day turns it on, and then the page shows the
+  // plain headlines instead of any edition, so it is turned off here to test the edition itself.
+  const latestFile = path.join(real, 'data', 'latest.json');
+  const latest = readJson(latestFile);
+  fs.writeFileSync(latestFile, JSON.stringify({ ...latest, quiet: { ...latest.quiet, quiet: false, why: null } }));
+  const day = latest.etDate;
   const lines = [
     "Doom Bingo is back, and so are The receipts. Check again later, it's fine.",
     'The Nvidia chips went down & up again.',
