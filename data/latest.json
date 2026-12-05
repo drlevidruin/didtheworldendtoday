@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-05T04:06:00.923Z",
+  "buildTime": "2026-12-05T04:20:53.872Z",
   "etDate": "2026-12-04",
-  "etStamp": "2026-12-04 23:06 ET",
+  "etStamp": "2026-12-04 23:20 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -49,16 +49,16 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1247,
-  "lastSuccessAt": "2026-12-05T04:06:00.923Z",
+  "headlinesRead": 997,
+  "lastSuccessAt": "2026-12-05T04:20:53.872Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 30,
+    "hacks": 32,
     "flights": 15,
-    "earth": 5,
+    "earth": 4,
     "internet": 8,
     "weather": 16,
-    "markets": 10,
+    "markets": 9,
     "grid": 5,
     "sun": 4,
     "germs": 4,
@@ -185,57 +185,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 943,
-      "error": null,
-      "lastOkAt": "2026-12-05T04:06:00.923Z"
+      "count": 721,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 20 of 26 queries)",
+      "lastOkAt": "2026-12-05T04:20:53.872Z"
     },
     "bing": {
       "ok": true,
-      "count": 272,
-      "error": null,
-      "lastOkAt": "2026-12-05T04:06:00.923Z"
+      "count": 244,
+      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-05T04:20:53.872Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-04T20:19:36.476Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-05T04:06:00.923Z"
+      "lastOkAt": "2026-12-05T04:20:53.872Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-05T04:06:00.923Z"
+      "lastOkAt": "2026-12-05T04:20:53.872Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T04:06:00.923Z"
+      "lastOkAt": "2026-12-05T04:20:53.872Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-05T04:06:00.923Z"
+      "lastOkAt": "2026-12-05T04:20:53.872Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T04:06:00.923Z"
+      "lastOkAt": "2026-12-05T04:20:53.872Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T04:06:00.923Z"
+      "lastOkAt": "2026-12-05T04:20:53.872Z"
     },
     "x": {
       "ok": true,
@@ -248,13 +248,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-05T04:06:00.923Z"
+      "lastOkAt": "2026-12-05T04:20:53.872Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-05T04:06:00.923Z"
+      "lastOkAt": "2026-12-05T04:20:53.872Z"
     }
   },
   "stories": [
@@ -761,6 +761,26 @@
       "score": 2.25
     },
     {
+      "id": "55afa4b52008",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin plunges to two-year low amid AI security fears",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDA0VjNibmUtX0tWOEhfdXRNSmp4MTdKMjEwb0JrMXN3YTRDME52N2JKeXVDMHdNeUt5UlE0Y0ZBR3ZHd20xbklhazlnY0VTUFh5ZzJSY2E1bi1TTUVKc3liQ1lkQzRwczVZZEliYy12eF8yWTZpc3QxU0tKb3BwMg?oc=5",
+      "source": "Latest news from Azerbaijan",
+      "publishedAt": "2026-12-04T06:31:47.000Z",
+      "latestAt": "2026-12-04T12:12:39.000Z",
+      "firstSeenAt": "2026-12-05T03:35:44.631Z",
+      "outlets": 5,
+      "outletNames": [
+        "Latest news from Azerbaijan",
+        "Daily Times Of Bangladesh",
+        "Dainik Jagran MP CG",
+        "TradingView",
+        "Brand Icon Image"
+      ],
+      "score": 2.16
+    },
+    {
       "id": "f7b6e789c0c0",
       "cat": "markets",
       "kind": "news",
@@ -811,25 +831,6 @@
         "TradingView"
       ],
       "score": 1.97
-    },
-    {
-      "id": "55afa4b52008",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin plunges to two-year low amid AI security fears",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDA0VjNibmUtX0tWOEhfdXRNSmp4MTdKMjEwb0JrMXN3YTRDME52N2JKeXVDMHdNeUt5UlE0Y0ZBR3ZHd20xbklhazlnY0VTUFh5ZzJSY2E1bi1TTUVKc3liQ1lkQzRwczVZZEliYy12eF8yWTZpc3QxU0tKb3BwMg?oc=5",
-      "source": "Latest news from Azerbaijan",
-      "publishedAt": "2026-12-04T06:31:47.000Z",
-      "latestAt": "2026-12-04T12:12:39.000Z",
-      "firstSeenAt": "2026-12-05T03:35:44.631Z",
-      "outlets": 4,
-      "outletNames": [
-        "Latest news from Azerbaijan",
-        "Daily Times Of Bangladesh",
-        "Dainik Jagran MP CG",
-        "TradingView"
-      ],
-      "score": 1.95
     },
     {
       "id": "b3dcfc424fed",
@@ -992,6 +993,26 @@
       "score": 2.3
     },
     {
+      "id": "375fb56521ce",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Chinese hackers reportedly used AI to breach US government systems including FBI, CIA",
+      "url": "https://www.yahoo.com/news/us/articles/chinese-hackers-reportedly-used-ai-211237346.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-04T13:12:00.000Z",
+      "latestAt": "2026-12-04T21:40:00.000Z",
+      "firstSeenAt": "2026-12-04T21:49:55.868Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "The Independent",
+        "AOL"
+      ],
+      "trending": 500,
+      "trendTerm": "ai powered cyber espionage china",
+      "score": 2.21
+    },
+    {
       "id": "91c6cbd7543f",
       "cat": "flights",
       "kind": "news",
@@ -1008,6 +1029,24 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 2.11
+    },
+    {
+      "id": "7b16d232b3d3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash confirms data breach exposed customer contact details",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFOGdNaEQ2V1o0Rk9zVGYwUDhaNU5oeXBSRHZIdFBfODAwMjVfaU5ueElkbTBxeUtwSHZVaGIydUJSelZoWW90RVR6NVI5cFZqUXduVnhnM0hvUXF0YnMxVHVOdDZ5dw?oc=5",
+      "source": "How-To Geek",
+      "publishedAt": "2026-12-04T15:06:16.000Z",
+      "latestAt": "2026-12-04T23:40:28.000Z",
+      "firstSeenAt": "2026-12-05T04:20:53.872Z",
+      "outlets": 3,
+      "outletNames": [
+        "How-To Geek",
+        "ABC7 New York",
+        "ABC Columbia"
+      ],
+      "score": 2.01
     },
     {
       "id": "50b456902aa7",
@@ -1129,25 +1168,6 @@
       "score": 1.71
     },
     {
-      "id": "375fb56521ce",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Chinese hackers reportedly used AI to breach US government systems including FBI, CIA",
-      "url": "https://www.yahoo.com/news/us/articles/chinese-hackers-reportedly-used-ai-211237346.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-04T13:12:00.000Z",
-      "latestAt": "2026-12-04T21:40:00.000Z",
-      "firstSeenAt": "2026-12-04T21:49:55.868Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "The Independent"
-      ],
-      "trending": 500,
-      "trendTerm": "ai powered cyber espionage china",
-      "score": 1.71
-    },
-    {
       "id": "31f27bcd29a0",
       "cat": "hacks",
       "kind": "news",
@@ -1248,6 +1268,23 @@
         "Yahoo"
       ],
       "score": 1.55
+    },
+    {
+      "id": "94482760f695",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnI5SlloVG9fcUJ5ckN4TFpUVXZzZERta3kzazlNYWdseGZWODNlQVhiQnVtdGxRQ2x6X1hLY2JTVFdGSV9XdWFiTXFfRG00WGJqTHNRTHlkSGUtakJpcEpJRUZCbTR2MU9weExJcEVsR2xScTJDMXUwYURGekk2a2g4bU0zNkNUb2QwNDJDT0FKeFBMWF9LNFdqLWt2aTJDRDFUWDdPTzRHVklnOEE?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-04T12:49:00.000Z",
+      "latestAt": "2026-12-04T15:06:02.000Z",
+      "firstSeenAt": "2026-12-05T04:20:53.872Z",
+      "outlets": 2,
+      "outletNames": [
+        "WSJ",
+        "Chain Store Age"
+      ],
+      "score": 1.48
     },
     {
       "id": "ca5b82fbcdf1",
@@ -1824,6 +1861,22 @@
       "score": 1.05
     },
     {
+      "id": "756673777f0a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Gift cards won’t work at major retailers after cyber incident",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03Y05IWndGLU1ZR1NEMWl6LTVoVGFpSGFWckNPX0M1UDRFVl9QU0VtUEZKZzJoQ2x4bEJualJZSWlIN1FpNFhhc3VRZHZvVWlnRHgzVDBTRzNOc1N2aENWWmxNU2VSQm9YSDJNbDk5Zmh2QmhJ?oc=5",
+      "source": "Cybernews",
+      "publishedAt": "2026-12-04T12:03:24.000Z",
+      "latestAt": "2026-12-04T12:03:24.000Z",
+      "firstSeenAt": "2026-12-05T04:20:53.872Z",
+      "outlets": 1,
+      "outletNames": [
+        "Cybernews"
+      ],
+      "score": 1.02
+    },
+    {
       "id": "c302e6f78cc2",
       "cat": "hacks",
       "kind": "news",
@@ -1984,54 +2037,6 @@
         "Phys.org"
       ],
       "score": 0.99
-    },
-    {
-      "id": "4cd36f791a6d",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Fiji Deep Earthquake: Why a Magnitude 6.4 Quake 575 km Down Caused Little Shaking",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUm9wM2gzWUZnOWRvWUtKWC05SWd5UmxxWmxOOFdWRHpnM29fT1ZfWEhXTWVGbkxrZGlDaDVpRkl4OUhTRDNUVVVEaE41eHVNaHZGVU1Lb2pFa0pOMV9sNmRhOHR5TnlzcVpkb2VsT1BLNmxIbTJjb0hIckh4WHBWMC1IZk15VXlzNUJQRWMwUmxiUGVJbnhPWE84VzczWVlzbXlBWlBrdWVqNXJYWHd1emtjdEd2OEpfSGc?oc=5",
-      "source": "Around Prague",
-      "publishedAt": "2026-12-05T00:56:42.000Z",
-      "latestAt": "2026-12-05T00:56:42.000Z",
-      "firstSeenAt": "2026-12-05T01:20:37.856Z",
-      "outlets": 1,
-      "outletNames": [
-        "Around Prague"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "439af2837ef7",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin Plunges to $43,000 on First Trust Crisis Since FTX Collapse",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeC1VeHp4NnBhRW5na3B4SUo2UHJWYWVRZzdxZEYtdHoxQXMwd1dsRVpoQU9mdmw4aVN0NnlXZG05SzR6aUUxN0pLUHViOUlaUFlUODRjLXdCT3puRlBsUE1BazhYUTFaV3ZvRjBHOWk2RUtqQkFZUlRPODVtdV80SmVzdy0zaXV5Wk1Ld1picTNNNWRLQnpzM2pLUHh1RXc?oc=5",
-      "source": "Seoul Economic Daily",
-      "publishedAt": "2026-12-05T02:27:08.000Z",
-      "latestAt": "2026-12-05T02:27:08.000Z",
-      "firstSeenAt": "2026-12-05T03:50:49.081Z",
-      "outlets": 1,
-      "outletNames": [
-        "Seoul Economic Daily"
-      ],
-      "score": 0.98
-    },
-    {
-      "id": "8d15d185a717",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "An AI Agent Just Hacked the People Who Hunt Hackers: Your Perimeter Was Already Gone",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTFNpa3JRNnJaVVVabGlvYW52enlkRXQ0MEZySmV1NU5NTmJqd3hGTW5LVmRoS0tMV2lhSkQ2QUx4SnhhY2ZoS3V4WUh5VUNheUpoSG1wTkQ1RWVYc0oyRGNHbTd0TThVUTNXVkgxNjd0RnNmcVZLTERlYkZaaVI4eC1UTUxvQnM1YkFPbjFOQm4tZV9EM1Zhc3hIRV9tSjRJaXlON0huX1Z4QQ?oc=5",
-      "source": "HackerNoon",
-      "publishedAt": "2026-12-05T01:55:55.000Z",
-      "latestAt": "2026-12-05T01:55:55.000Z",
-      "firstSeenAt": "2026-12-05T03:50:49.081Z",
-      "outlets": 1,
-      "outletNames": [
-        "HackerNoon"
-      ],
-      "score": 0.97
     },
     {
       "id": "e4cfcfa01edb",
