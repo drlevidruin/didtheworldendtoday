@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-05T21:23:32.967Z",
+  "buildTime": "2026-12-05T21:38:37.024Z",
   "etDate": "2026-12-05",
-  "etStamp": "2026-12-05 16:23 ET",
+  "etStamp": "2026-12-05 16:38 ET",
   "score": 85,
   "fired": [
     "flights",
@@ -54,21 +54,21 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1129,
-  "lastSuccessAt": "2026-12-05T21:23:32.967Z",
+  "headlinesRead": 1144,
+  "lastSuccessAt": "2026-12-05T21:38:37.024Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 9,
+    "flights": 10,
+    "grid": 4,
     "earth": 9,
     "space": 3,
-    "grid": 4,
     "weather": 20,
     "hacks": 25,
     "animals": 4,
     "markets": 12,
     "germs": 4,
     "internet": 5,
-    "sun": 4,
+    "sun": 3,
     "ai": 1
   },
   "vital": {
@@ -162,8 +162,8 @@
     }
   },
   "quiet": {
-    "quiet": true,
-    "why": "hold",
+    "quiet": false,
+    "why": null,
     "note": "",
     "manual": {
       "quiet": false,
@@ -181,89 +181,88 @@
       "reason": null,
       "matches": [
         "Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages",
-        "Russia: At least 5 killed in nuclear research center blast. What really happened?"
+        "Road tunnel fire kills 26 people in China, state media reports, the world's deadliest in decades"
       ]
     },
-    "holdUntil": "2026-12-05T21:37:40.419Z",
-    "reason": "holding quiet until 2026-12-05T21:37:40.419Z after an automatic trip"
+    "holdUntil": null,
+    "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 869,
+      "count": 864,
       "error": null,
-      "lastOkAt": "2026-12-05T21:23:32.967Z"
+      "lastOkAt": "2026-12-05T21:38:37.024Z"
     },
     "bing": {
       "ok": true,
-      "count": 228,
-      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-05T21:23:32.967Z"
+      "count": 248,
+      "error": null,
+      "lastOkAt": "2026-12-05T21:38:37.024Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-05T19:53:21.087Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-05T21:23:32.967Z"
+      "lastOkAt": "2026-12-05T21:38:37.024Z"
     },
     "usgs": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-05T21:23:32.967Z"
+      "lastOkAt": "2026-12-05T21:38:37.024Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T21:23:32.967Z"
+      "lastOkAt": "2026-12-05T21:38:37.024Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-05T21:23:32.967Z"
+      "lastOkAt": "2026-12-05T21:38:37.024Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T21:23:32.967Z"
+      "lastOkAt": "2026-12-05T21:38:37.024Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T21:23:32.967Z"
+      "lastOkAt": "2026-12-05T21:38:37.024Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T20:38:27.640Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-05T21:38:37.024Z"
     },
     "trends": {
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-05T21:23:32.967Z"
+      "lastOkAt": "2026-12-05T21:38:37.024Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-05T21:23:32.967Z"
+      "lastOkAt": "2026-12-05T21:38:37.024Z"
     }
   },
   "stories": [
@@ -337,6 +336,27 @@
       }
     },
     {
+      "id": "0709a4c0f4f7",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Hundreds without power in Connecticut. Here are the affected towns",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNDBKVnhfSkVncldkQVFQbzFwTDRKLWVFdG1CeE9TUjRzOF9rdGdjVlF0SkdZNVlmX3Q1bmFkWkJfWUF0S1hBbVJ0OXdpcXMydUJ4V0xGM1l1aXFoNm1yY1hueVZtSENjb0VIdjJYRzctc3hfYld4VF9RVkgxU2NleWZqdXFQQzJpNDFxeEtiVkdLdTRtcmZqYg?oc=5",
+      "source": "Stamford Advocate",
+      "publishedAt": "2026-12-05T14:09:54.000Z",
+      "latestAt": "2026-12-05T15:12:24.000Z",
+      "firstSeenAt": "2026-12-05T14:52:38.694Z",
+      "outlets": 6,
+      "outletNames": [
+        "Stamford Advocate",
+        "Norwalk Hour",
+        "Howl.Link",
+        "CT Insider",
+        "New Haven Register",
+        "CTPost"
+      ],
+      "score": 3.54
+    },
+    {
       "id": "sig:quake:us6000ufvn",
       "cat": "earth",
       "kind": "signal",
@@ -405,26 +425,6 @@
         "pager": null,
         "tsunami": false
       }
-    },
-    {
-      "id": "0709a4c0f4f7",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Hundreds without power in Connecticut. Here are the affected towns",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNDBKVnhfSkVncldkQVFQbzFwTDRKLWVFdG1CeE9TUjRzOF9rdGdjVlF0SkdZNVlmX3Q1bmFkWkJfWUF0S1hBbVJ0OXdpcXMydUJ4V0xGM1l1aXFoNm1yY1hueVZtSENjb0VIdjJYRzctc3hfYld4VF9RVkgxU2NleWZqdXFQQzJpNDFxeEtiVkdLdTRtcmZqYg?oc=5",
-      "source": "Stamford Advocate",
-      "publishedAt": "2026-12-05T14:10:19.000Z",
-      "latestAt": "2026-12-05T15:12:24.000Z",
-      "firstSeenAt": "2026-12-05T14:52:38.694Z",
-      "outlets": 5,
-      "outletNames": [
-        "Stamford Advocate",
-        "Norwalk Hour",
-        "Howl.Link",
-        "CT Insider",
-        "New Haven Register"
-      ],
-      "score": 3.28
     },
     {
       "id": "a01844fb5f4d",
@@ -578,6 +578,24 @@
       "score": 2.18
     },
     {
+      "id": "64fc5f3c31eb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "China-linked hackers reportedly behind attacks on US agencies",
+      "url": "https://www.yahoo.com/news/videos/china-linked-hackers-reportedly-behind-190323915.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-05T11:03:00.000Z",
+      "latestAt": "2026-12-05T19:03:23.000Z",
+      "firstSeenAt": "2026-12-05T20:53:27.636Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "Fox News",
+        "fox"
+      ],
+      "score": 2.16
+    },
+    {
       "id": "b602351253e1",
       "cat": "hacks",
       "kind": "news",
@@ -706,6 +724,23 @@
       "score": 1.86
     },
     {
+      "id": "fd01e975c352",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Clashes With Contractors Over What Really Caused Historic U.S. Ground Stop",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1ZfanppR2I4dDNyZF9CU2oxN3dKYlMwOEhwSF95OXBreDM5WVlxQ2RreVRGcnNXM01yVFNIUTQxZ2JpRzZrYW55UUdnbGwtS2htYzdKdmlSbVYxbi1QRkYtS29Yc2RBdkl1ZmJ2dUdLaUtEV19JNEEta1FOVmlWNEpGWFd1VmR6RUhtTGhtS0MzVTQ?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-05T00:33:00.000Z",
+      "latestAt": "2026-12-05T00:33:00.000Z",
+      "firstSeenAt": "2026-12-05T04:50:59.756Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "https://travelhost.com/"
+      ],
+      "score": 1.86
+    },
+    {
       "id": "33a7c728f27a",
       "cat": "earth",
       "kind": "news",
@@ -826,39 +861,6 @@
       "score": 1.7
     },
     {
-      "id": "d7c5c798f387",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cook County to restore some digital court systems as disruption from cyberattack continues",
-      "url": "https://www.yahoo.com/news/us/articles/cook-county-restore-digital-court-141239517.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-05T06:12:00.000Z",
-      "latestAt": "2026-12-05T14:12:00.000Z",
-      "firstSeenAt": "2026-12-05T15:37:40.419Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "ABC7 Chicago"
-      ],
-      "score": 1.69
-    },
-    {
-      "id": "b38c52830d0a",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin crashes below $41,000 amid massive liquidations",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPanF4WXF1b0t1akJUSXNMQ3NFRXAzZDlnV2VRc3JDaVk2SktLZF9yZEp0LWZ4YWo5VjFodmdIUHk1VmNDSy1Tc2ZkLXpCeFBjX285dm1rbG4wblN1d0JjV0hnRTMzMXVta3NhdGRBRDVqbFJNVUFFeDlJMFVpbTVILXNJNA?oc=5",
-      "source": "UkrMedia News",
-      "publishedAt": "2026-12-05T14:12:09.000Z",
-      "latestAt": "2026-12-05T14:12:09.000Z",
-      "firstSeenAt": "2026-12-05T14:22:30.611Z",
-      "outlets": 1,
-      "outletNames": [
-        "UkrMedia News"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "5e5f0e4c38f4",
       "cat": "weather",
       "kind": "news",
@@ -878,21 +880,21 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
-      "id": "64fc5f3c31eb",
+      "id": "d7c5c798f387",
       "cat": "hacks",
       "kind": "news",
-      "title": "China-linked hackers reportedly behind attacks on US agencies",
-      "url": "https://www.yahoo.com/news/videos/china-linked-hackers-reportedly-behind-190323915.html",
+      "title": "Cook County to restore some digital court systems as disruption from cyberattack continues",
+      "url": "https://www.yahoo.com/news/us/articles/cook-county-restore-digital-court-141239517.html",
       "source": "Yahoo",
-      "publishedAt": "2026-12-05T11:03:00.000Z",
-      "latestAt": "2026-12-05T19:03:23.000Z",
-      "firstSeenAt": "2026-12-05T20:53:27.636Z",
+      "publishedAt": "2026-12-05T06:12:00.000Z",
+      "latestAt": "2026-12-05T14:12:00.000Z",
+      "firstSeenAt": "2026-12-05T15:37:40.419Z",
       "outlets": 2,
       "outletNames": [
         "Yahoo",
-        "Fox News"
+        "ABC7 Chicago"
       ],
-      "score": 1.67
+      "score": 1.69
     },
     {
       "id": "df3934c767b6",
@@ -926,6 +928,22 @@
       "outlets": 1,
       "outletNames": [
         "News4JAX"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "b38c52830d0a",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin crashes below $41,000 amid massive liquidations",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPanF4WXF1b0t1akJUSXNMQ3NFRXAzZDlnV2VRc3JDaVk2SktLZF9yZEp0LWZ4YWo5VjFodmdIUHk1VmNDSy1Tc2ZkLXpCeFBjX285dm1rbG4wblN1d0JjV0hnRTMzMXVta3NhdGRBRDVqbFJNVUFFeDlJMFVpbTVILXNJNA?oc=5",
+      "source": "UkrMedia News",
+      "publishedAt": "2026-12-05T14:12:09.000Z",
+      "latestAt": "2026-12-05T14:12:09.000Z",
+      "firstSeenAt": "2026-12-05T14:22:30.611Z",
+      "outlets": 1,
+      "outletNames": [
+        "UkrMedia News"
       ],
       "score": 1.4
     },
@@ -1974,22 +1992,6 @@
         "Philstar.com"
       ],
       "score": 0.76
-    },
-    {
-      "id": "a8c04dc89088",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Beach Weather heads into 2027 with melancholy and hazy dreams in the shape of a new single, ‘Solar Flare’",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdTJSWVFUYzExVGxXWUFVZWpLcS1xSzRSRi15OWIwQWlKaEp4N2tfcGxWV1BsMjQ4N2JIaHI0UzJySkgtbTFNcC1hNllQdVU5TmQ5UjF0TDQ3VVFwblVzTDk2cGJlREhnOWl2aEQxbDIyanI0aG43WS1hdS14NWlXekdNS3ZvTjZGT3FLZ3FpQzdGV3BiQnppUXdlaXFtLVVPM1pOWjVOVmtqbXpWbUpuX1g0ZUZ4OFVmWFZsek9qZnVncFA5d2Y0SGFyVU5BejFia2V4RmhPcVhjRVhHX1E?oc=5",
-      "source": "MELODIC Magazine",
-      "publishedAt": "2026-12-04T22:46:15.000Z",
-      "latestAt": "2026-12-04T22:46:15.000Z",
-      "firstSeenAt": "2026-12-05T15:52:41.501Z",
-      "outlets": 1,
-      "outletNames": [
-        "MELODIC Magazine"
-      ],
-      "score": 0.71
     }
   ]
 }
