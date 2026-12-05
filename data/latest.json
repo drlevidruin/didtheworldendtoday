@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-05T14:22:30.611Z",
+  "buildTime": "2026-12-05T14:37:31.738Z",
   "etDate": "2026-12-05",
-  "etStamp": "2026-12-05 09:22 ET",
+  "etStamp": "2026-12-05 09:37 ET",
   "score": 85,
   "fired": [
     "flights",
@@ -54,15 +54,15 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1182,
-  "lastSuccessAt": "2026-12-05T14:22:30.611Z",
+  "headlinesRead": 435,
+  "lastSuccessAt": "2026-12-05T14:37:31.738Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 14,
-    "earth": 7,
+    "flights": 11,
+    "earth": 8,
     "space": 2,
     "animals": 4,
-    "weather": 20,
+    "weather": 22,
     "grid": 4,
     "hacks": 22,
     "markets": 14,
@@ -163,7 +163,7 @@
   },
   "quiet": {
     "quiet": true,
-    "why": "auto",
+    "why": "hold",
     "note": "",
     "manual": {
       "quiet": false,
@@ -172,98 +172,95 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
-      "headlines": 30,
-      "matched": 3,
+      "headlines": 25,
+      "matched": 0,
       "tripAt": 3,
-      "tripped": true,
-      "reason": "3 of the top 30 headlines match mass-casualty terms",
-      "matches": [
-        "At least 5 killed as fighters take hostages at Pakistani copper-gold mine",
-        "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
-        "Blast at Russia's main nuclear research center kills 5 employees"
-      ]
+      "tripped": false,
+      "reason": null,
+      "matches": []
     },
     "holdUntil": "2026-12-05T20:22:30.611Z",
-    "reason": "3 of the top 30 headlines match mass-casualty terms"
+    "reason": "holding quiet until 2026-12-05T20:22:30.611Z after an automatic trip"
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 889,
-      "error": null,
-      "lastOkAt": "2026-12-05T14:22:30.611Z"
+      "count": 131,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 7 of 26 queries)",
+      "lastOkAt": "2026-12-05T14:37:31.738Z"
     },
     "bing": {
       "ok": true,
-      "count": 262,
+      "count": 275,
       "error": null,
-      "lastOkAt": "2026-12-05T14:22:30.611Z"
+      "lastOkAt": "2026-12-05T14:37:31.738Z"
     },
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
-      "lastOkAt": "2026-12-05T10:51:57.340Z"
+      "error": "timeout",
+      "lastOkAt": "2026-12-05T14:37:31.738Z"
     },
     "hn": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-05T14:22:30.611Z"
+      "lastOkAt": "2026-12-05T14:37:31.738Z"
     },
     "usgs": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-05T14:22:30.611Z"
+      "lastOkAt": "2026-12-05T14:37:31.738Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T14:22:30.611Z"
+      "lastOkAt": "2026-12-05T14:37:31.738Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-05T14:22:30.611Z"
+      "lastOkAt": "2026-12-05T14:37:31.738Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T14:22:30.611Z"
+      "lastOkAt": "2026-12-05T14:37:31.738Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T14:22:30.611Z"
+      "lastOkAt": "2026-12-05T14:37:31.738Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-05T14:22:30.611Z"
+      "lastOkAt": "2026-12-05T14:22:30.611Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-05T14:22:30.611Z"
+      "lastOkAt": "2026-12-05T14:37:31.738Z"
     },
     "topstories": {
       "ok": true,
-      "count": 30,
+      "count": 25,
       "error": null,
-      "lastOkAt": "2026-12-05T14:22:30.611Z"
+      "lastOkAt": "2026-12-05T14:37:31.738Z"
     }
   },
   "stories": [
@@ -540,29 +537,6 @@
         "91X FM"
       ],
       "score": 2
-    },
-    {
-      "id": "sig:faa-stop:MCO:2026-12-04",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at MCO (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-04T14:33:46.255Z",
-      "latestAt": "2026-12-04T14:33:46.255Z",
-      "firstSeenAt": "2026-12-04T14:33:46.255Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "MCO",
-        "hub": true,
-        "nationwide": false,
-        "reason": "low ceilings"
-      }
     },
     {
       "id": "sig:faa-stop:MKE:2026-12-04",
@@ -870,24 +844,6 @@
         "Fortune"
       ],
       "score": 1.61
-    },
-    {
-      "id": "a2e10e80a5a2",
-      "cat": "flights",
-      "kind": "news",
-      "title": "SpiceJet crisis widens as flights grounded",
-      "url": "https://www.msn.com/en-in/news/other/spicejet-crisis-widens-as-flights-grounded/ar-AA2iTCuo",
-      "source": "The New Indian Express on MSN",
-      "publishedAt": "2026-12-04T14:28:41.000Z",
-      "latestAt": "2026-12-05T10:08:37.000Z",
-      "firstSeenAt": "2026-12-05T04:35:59.322Z",
-      "outlets": 3,
-      "outletNames": [
-        "Rediff MoneyWiz",
-        "The New Indian Express on MSN",
-        "Hiru News"
-      ],
-      "score": 1.98
     },
     {
       "id": "f4c51fb32885",
@@ -1229,6 +1185,22 @@
       "score": 1.37
     },
     {
+      "id": "90903bd70d99",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Near-record heat today, showers this weekend",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjF3am9URVItYWZ3TjVNS0trLTdXdHBpXzFWLUNzWkt4ZFppcFVXMS02QTFFMGc4bHNXQzZieklNc01xdFRLZUNCX1Q5OWxFTGRUckZaMVQtLXNiaTBUUjc0ZUNDTWtVVzNybUVXTW1sQkJYWHpMa3lWMXYtVlRWdDByeVhuak9ZM1pHWlVYWFk3d19xRUJRS28zcWlZMWZnanJxMnEzZmNKUnc?oc=5",
+      "source": "KSAT",
+      "publishedAt": "2026-12-04T15:27:31.000Z",
+      "latestAt": "2026-12-04T15:27:31.000Z",
+      "firstSeenAt": "2026-12-04T17:07:54.635Z",
+      "outlets": 1,
+      "outletNames": [
+        "KSAT"
+      ],
+      "score": 1.36
+    },
+    {
       "id": "66c1c4fa702a",
       "cat": "flights",
       "kind": "news",
@@ -1421,22 +1393,6 @@
       "score": 1.13
     },
     {
-      "id": "d25321fa51c5",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Nationwide ground stop issued for all airports; Nashville airport urges travelers to check",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUzhYMk1KYXFyNTJhNXVGQnZoQVh3UnFsU1hIcjR5dHlSdWdjQ0Uzb2hTZ1ZwVi1PeGNxdEJTYTRhVGdzTThhTnRyczlEdFh5SG5laTBuR0tCQnVqdGtPall1Y1h0TlRrN1ltcXBjb1JpWEJ2YU50LXV1dTBBSWpIVTBBaG56dDJPZ1hCS1VPY1JHY0lENzdQellfMHRoU0Fydk82MDNxVmFBWXdLamxseGhvMF9sU0toTGtyaTNKTXN6TWY0YmhBS3RkUElJVmF2TlBxamRGQ2s?oc=5",
-      "source": "WTVC",
-      "publishedAt": "2026-12-04T14:33:07.000Z",
-      "latestAt": "2026-12-04T14:33:07.000Z",
-      "firstSeenAt": "2026-12-05T03:20:44.124Z",
-      "outlets": 1,
-      "outletNames": [
-        "WTVC"
-      ],
-      "score": 1.1
-    },
-    {
       "id": "b006ea51f7fe",
       "cat": "weather",
       "kind": "news",
@@ -1453,22 +1409,6 @@
       "trending": 100,
       "trendTerm": "weather philadelphia",
       "score": 1.09
-    },
-    {
-      "id": "00ff233cf6b1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cook County to restore some digital court systems after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeDJDamdvQXRzMlZ5bWMxUUdmSk9SQkxNTmdZYmtvWlk4QU9OeWJlZ0l1RE1CY3F2RVd5Zkd3bnRZYkV2UVVYQU9KSXZkZzgtUG82azJIZUJNLUV4VzlPa3phWU54UXZHR3pDUnJ6NG9wNk5TU1lDeUJXd0xtcUVkYU1nVjYydHVNQ1VCMmxneTIwX21lSHQzbkZHVjA2SVZ5QU1TeWFPSmszNHNvRUx0Sjdn?oc=5",
-      "source": "ABC7 Chicago",
-      "publishedAt": "2026-12-05T14:12:00.000Z",
-      "latestAt": "2026-12-05T14:12:00.000Z",
-      "firstSeenAt": "2026-12-05T14:22:30.611Z",
-      "outlets": 1,
-      "outletNames": [
-        "ABC7 Chicago"
-      ],
-      "score": 1
     },
     {
       "id": "b5492d79dc9a",
@@ -1839,6 +1779,38 @@
       "score": 1
     },
     {
+      "id": "fb2753b45c55",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Australia heatwave to intensify, with outback temperatures forecast to hit 47C",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVdyWTRXdTlqUFQ3Z0FqYVY4TTlVRGFVZDh4WlNTSU9ySGxxczlWQjNMMlJzWFVyRDdTQWNmdE1JWTdLeU9tVHhTTWx2dkp4cklEYWhpSXZ5R2tuTkxfazNpNVBkbkdYbHRPdjBzZFZ1MlBqSjQ0TVF2UjZIV3Y3QmVDaDhvY20tcmJoQTI5SVJjcWpIZ0JxaUhIZkRZZnFfWHc2NG5DNA?oc=5",
+      "source": "SSBCrack",
+      "publishedAt": "2026-12-05T03:17:13.000Z",
+      "latestAt": "2026-12-05T03:17:13.000Z",
+      "firstSeenAt": "2026-12-05T03:20:44.124Z",
+      "outlets": 1,
+      "outletNames": [
+        "SSBCrack"
+      ],
+      "score": 1
+    },
+    {
+      "id": "7586d757da0d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Chinese Hackers Suspected Of Using AI Tool To Target US Government Agencies",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmE0bXJoOFFmSXRSR1RxTVZHLUdySXB3WDFZdnFHemd2aXZ6Qk45emhYUmJQa2hNc1NKd3JwTzlUWVI3WWNKa2NyaVVBRjUwZnNETk9yRDlYemlZMXFlZFRPbGtrQzVKRmNuMDBYVWpTVFRrdzV1bXBoc2s2U2VoVGRhbzZxcWkycmZZOS1iU1dfdXZSRUlLV1pXeUltMmN1?oc=5",
+      "source": "indica News",
+      "publishedAt": "2026-12-05T03:10:17.000Z",
+      "latestAt": "2026-12-05T03:10:17.000Z",
+      "firstSeenAt": "2026-12-05T03:20:44.124Z",
+      "outlets": 1,
+      "outletNames": [
+        "indica News"
+      ],
+      "score": 1
+    },
+    {
       "id": "4720475961cb",
       "cat": "sun",
       "kind": "news",
@@ -1933,6 +1905,24 @@
         "AD HOC NEWS"
       ],
       "score": 0.99
+    },
+    {
+      "id": "c578aee2a851",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Alaska earthquake: Tsunami Warning Center cancels alert after magnitude 7.4 quake",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYjVNcHVORFR3T3VpY0ktX3JXX1JFdjgwLUJZTkVndnRNTlY0X1ZPQ1JHNVNBb3NUc2FIWk9qd3ZvTzNHMFFxR0FiY1BVQ2dLY3ItMlRhLUFSR2o0Z2dKbkoycnlfUXhaU1BLRVRaaDRUdnI0cDlyUjNmeENtQjFiWlNHQ21uaWZDSUZXeHlhcw?oc=5",
+      "source": "Inquisitr",
+      "publishedAt": "2026-12-05T03:39:31.000Z",
+      "latestAt": "2026-12-05T03:39:31.000Z",
+      "firstSeenAt": "2026-12-05T04:06:00.923Z",
+      "outlets": 1,
+      "outletNames": [
+        "Inquisitr"
+      ],
+      "score": 0.99,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "1b0026ff7c26",
