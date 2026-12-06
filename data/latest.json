@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-06T02:54:27.872Z",
+  "buildTime": "2026-12-06T03:09:27.710Z",
   "etDate": "2026-12-05",
-  "etStamp": "2026-12-05 21:54 ET",
+  "etStamp": "2026-12-05 22:09 ET",
   "score": 85,
   "fired": [
     "flights",
@@ -54,8 +54,8 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1093,
-  "lastSuccessAt": "2026-12-06T02:54:27.872Z",
+  "headlinesRead": 1099,
+  "lastSuccessAt": "2026-12-06T03:09:27.710Z",
   "rollingFallback": false,
   "cats": {
     "flights": 6,
@@ -81,8 +81,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 3.33,
-      "time": "2026-12-05T21:00:00.000Z",
+      "value": 3,
+      "time": "2026-12-06T00:00:00.000Z",
       "max24": 3.33
     },
     "asteroid": {
@@ -119,8 +119,8 @@
         {
           "id": "openai",
           "name": "OpenAI",
-          "indicator": "minor",
-          "description": "Partial System Degradation"
+          "indicator": "none",
+          "description": "All Systems Operational"
         },
         {
           "id": "claude",
@@ -191,57 +191,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 802,
+      "count": 807,
       "error": null,
-      "lastOkAt": "2026-12-06T02:54:27.872Z"
+      "lastOkAt": "2026-12-06T03:09:27.710Z"
     },
     "bing": {
       "ok": true,
-      "count": 258,
+      "count": 259,
       "error": null,
-      "lastOkAt": "2026-12-06T02:54:27.872Z"
+      "lastOkAt": "2026-12-06T03:09:27.710Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-06T00:38:59.793Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-06T02:54:27.872Z"
+      "lastOkAt": "2026-12-06T03:09:27.710Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-06T02:54:27.872Z"
+      "lastOkAt": "2026-12-06T03:09:27.710Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T02:54:27.872Z"
+      "lastOkAt": "2026-12-06T03:09:27.710Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-06T02:54:27.872Z"
+      "lastOkAt": "2026-12-06T03:09:27.710Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T02:54:27.872Z"
+      "lastOkAt": "2026-12-06T03:09:27.710Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T02:54:27.872Z"
+      "lastOkAt": "2026-12-06T03:09:27.710Z"
     },
     "x": {
       "ok": true,
@@ -254,13 +254,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-06T02:54:27.872Z"
+      "lastOkAt": "2026-12-06T03:09:27.710Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-06T02:54:27.872Z"
+      "lastOkAt": "2026-12-06T03:09:27.710Z"
     }
   },
   "stories": [
@@ -405,6 +405,30 @@
       "score": 2.76
     },
     {
+      "id": "586078319877",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Tornadoes, large hail possible as severe storms threaten North Texas Saturday. Here’s the timeline",
+      "url": "https://www.dallasnews.com/news/weather/article/dallas-weather-tornadoes-large-hail-possible-22556798.php",
+      "source": "The Dallas Morning News",
+      "publishedAt": "2026-12-05T04:00:00.000Z",
+      "latestAt": "2026-12-06T02:35:07.000Z",
+      "firstSeenAt": "2026-12-05T20:53:27.636Z",
+      "outlets": 7,
+      "outletNames": [
+        "The Dallas Morning News",
+        "Chron",
+        "Dallas News",
+        "Texas Storm Chasers",
+        "Demokratis.co.id",
+        "KOCO 5 News on MSN",
+        "FOX 4 News Dallas-Fort Worth"
+      ],
+      "score": 2.74,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
+    },
+    {
       "id": "2fe147a9ff8e",
       "cat": "hacks",
       "kind": "news",
@@ -422,29 +446,6 @@
         "ANI News"
       ],
       "score": 2.7
-    },
-    {
-      "id": "586078319877",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Tornadoes, large hail possible as severe storms threaten North Texas Saturday. Here’s the timeline",
-      "url": "https://www.dallasnews.com/news/weather/article/dallas-weather-tornadoes-large-hail-possible-22556798.php",
-      "source": "The Dallas Morning News",
-      "publishedAt": "2026-12-05T04:00:00.000Z",
-      "latestAt": "2026-12-06T00:37:01.000Z",
-      "firstSeenAt": "2026-12-05T20:53:27.636Z",
-      "outlets": 6,
-      "outletNames": [
-        "The Dallas Morning News",
-        "Chron",
-        "Dallas News",
-        "Texas Storm Chasers",
-        "Demokratis.co.id",
-        "KOCO 5 News on MSN"
-      ],
-      "score": 2.58,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "87fe28d12f56",
@@ -589,6 +590,24 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
+      "id": "760cb902c478",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Standard Chartered suffers widespread digital banking outage",
+      "url": "https://www.theedgesingapore.com/news/tech/standard-chartered-suffers-widespread-digital-banking-outage",
+      "source": "The Edge Singapore",
+      "publishedAt": "2026-12-05T12:02:00.000Z",
+      "latestAt": "2026-12-06T03:02:00.000Z",
+      "firstSeenAt": "2026-12-06T02:54:27.872Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Edge Singapore",
+        "Bloomberg.com",
+        "The Straits Times"
+      ],
+      "score": 1.94
+    },
+    {
       "id": "3da610b61921",
       "cat": "hacks",
       "kind": "news",
@@ -689,23 +708,6 @@
         "24/7 Wall St."
       ],
       "score": 1.7
-    },
-    {
-      "id": "4d4d67c91a34",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Greek authorities investigate cyberattack on government information systems",
-      "url": "https://www.aa.com.tr/en/europe/greek-authorities-investigate-cyberattack-on-government-information-systems/4149079",
-      "source": "Anadolu Agency",
-      "publishedAt": "2026-12-05T11:49:00.000Z",
-      "latestAt": "2026-12-05T16:51:55.000Z",
-      "firstSeenAt": "2026-12-05T22:38:43.874Z",
-      "outlets": 2,
-      "outletNames": [
-        "Anadolu Agency",
-        "Anadolu Ajansı"
-      ],
-      "score": 1.64
     },
     {
       "id": "9ae01faa2a89",
@@ -821,21 +823,37 @@
       "score": 1.3
     },
     {
-      "id": "33a7c728f27a",
-      "cat": "earth",
+      "id": "d59c6144992a",
+      "cat": "markets",
       "kind": "news",
-      "title": "Update: Seismic activity on Dec. 5 - 2.8 magnitude earthquake near Manhattan Beach, CA recorded",
-      "url": "https://www.sacbee.com/news/california/earthquakes/article318413145.html",
-      "source": "The Sacramento Bee",
-      "publishedAt": "2026-12-05T03:02:00.000Z",
-      "latestAt": "2026-12-05T19:51:44.000Z",
-      "firstSeenAt": "2026-12-06T01:39:22.398Z",
+      "title": "Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows",
+      "url": "https://cryptobriefing.com/crypto-crash-21-tokens-all-time-lows/",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-12-05T15:01:00.000Z",
+      "latestAt": "2026-12-05T23:01:51.000Z",
+      "firstSeenAt": "2026-12-05T23:08:54.336Z",
+      "outlets": 1,
+      "outletNames": [
+        "Crypto Briefing"
+      ],
+      "score": 1.21
+    },
+    {
+      "id": "3eda3bf031cc",
+      "cat": "weather",
+      "kind": "news",
+      "title": "PHOTOS: Large hail hits parts of the OKC metro",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXhKUlZCX0JPaktwUzlXX2ZxVWVXbTEzTlZvcEY3clBVa0o2amdROS1YSjlhTnpfMk5tRS1DcV82c3NJSXVoWlpwN0VZdDY1YVFxSWFfRHRDM1I0TVMwcUd0LXFZVUxJdmFmaW9IRTI0S3kwM1N3b1BVR0JjLXlXdFVaLWHSAYoBQVVfeXFMTXB6dF8wcFJkVEhUdVlzTG5ZZE1XVUpKUlFNay1CRmt5NDlqNkRMN0VheG56TUNRNFg5YTZVbGRSVkNpWGxfbTVVeDdjMEVZNC1raVdaNERYRS1kVG1qa002QUVfMm8ySDd5dnZhN2VCdVdYZlZhZzFENzJ1WTlNY3pDOFpMZzk5Ukt3?oc=5",
+      "source": "KFOR.com",
+      "publishedAt": "2026-12-06T01:43:00.000Z",
+      "latestAt": "2026-12-06T01:43:57.000Z",
+      "firstSeenAt": "2026-12-06T01:54:12.715Z",
       "outlets": 2,
       "outletNames": [
-        "The Sacramento Bee",
-        "NewsBreak: Local News & Alerts"
+        "KFOR.com",
+        "Yahoo"
       ],
-      "score": 1.25
+      "score": 1.99
     },
     {
       "id": "5b0ec373001d",
@@ -916,6 +934,23 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
+      "id": "4d4d67c91a34",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Greek authorities investigate cyberattack on government information systems",
+      "url": "https://www.aa.com.tr/en/europe/greek-authorities-investigate-cyberattack-on-government-information-systems/4149079",
+      "source": "Anadolu Agency",
+      "publishedAt": "2026-12-05T11:49:00.000Z",
+      "latestAt": "2026-12-05T16:51:55.000Z",
+      "firstSeenAt": "2026-12-05T22:38:43.874Z",
+      "outlets": 2,
+      "outletNames": [
+        "Anadolu Agency",
+        "Anadolu Ajansı"
+      ],
+      "score": 1.64
+    },
+    {
       "id": "df3934c767b6",
       "cat": "weather",
       "kind": "news",
@@ -952,21 +987,21 @@
       "score": 1.57
     },
     {
-      "id": "760cb902c478",
+      "id": "38c4fbfa0830",
       "cat": "hacks",
       "kind": "news",
-      "title": "Standard Chartered suffers widespread digital banking outage",
-      "url": "https://www.theedgesingapore.com/news/tech/standard-chartered-suffers-widespread-digital-banking-outage",
-      "source": "The Edge Singapore",
-      "publishedAt": "2026-12-05T12:02:00.000Z",
-      "latestAt": "2026-12-06T01:57:00.000Z",
-      "firstSeenAt": "2026-12-06T02:54:27.872Z",
+      "title": "Cook County seeks to restore some digital court systems as disruption from cyberattack continues",
+      "url": "https://www.yahoo.com/news/us/articles/cook-county-restore-digital-court-141239517.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-05T10:46:00.000Z",
+      "latestAt": "2026-12-05T14:12:00.000Z",
+      "firstSeenAt": "2026-12-06T03:09:27.710Z",
       "outlets": 2,
       "outletNames": [
-        "The Edge Singapore",
-        "Bloomberg.com"
+        "Yahoo",
+        "ABC7 Chicago"
       ],
-      "score": 1.5
+      "score": 1.45
     },
     {
       "id": "a154f59167bc",
@@ -992,7 +1027,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYW1rRzE0Ri1PRDB1dDVDOEtpNlN5dV9BRnBKT2I2dGg2dEtMd0oweHdjeFJrdk83anpfSUVjcmdTcEVacjhqaWtZYjJFcWNGMDdwZGZjN2VfZEhfMXNSRHNuN2VyQVEzSVpock44Z2NaNHpXcUJ0TmNJcnZMSUZHUTBYLWFPSllvVVRmWW12R2tjUUVETmo5MnZKUU9RUFh0cndwNnlvM29jQ21PWTkzZkh4aDJzWk14?oc=5",
       "source": "News4JAX",
       "publishedAt": "2026-12-05T20:59:54.000Z",
-      "latestAt": "2026-12-06T02:15:00.000Z",
+      "latestAt": "2026-12-06T02:23:50.000Z",
       "firstSeenAt": "2026-12-05T21:08:30.497Z",
       "outlets": 1,
       "outletNames": [
@@ -1180,39 +1215,6 @@
       "score": 1.23
     },
     {
-      "id": "5f31698e3803",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "China-linked hackers likely breached CIA, FBI systems with AI tool, suggests report citing US officials",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS2dPSFhodVVWS0gxVUc3bkNOZnFFVzUtMWVfc1lVMjl6Uk1GclFBTFlnU0hka0k5ZGVLa2c0MlNDaHlKd29MZ2pXeS1lS2IwM0x3Wld6UWdONnlWWlJNeWFqbFNQUjRvWml2OXdFM0Z0YUhqZU43d1dqWmFRem5IWFk3akl6cEVtWThLaHV5cXNZOFJZUUpkTUdyZ0gtZHlsaXV0VEh2emZfbUNFYi1BQUQzUUdwWWV3aXhsTWNfemlobl82Unhn?oc=5",
-      "source": "Telangana Today",
-      "publishedAt": "2026-12-05T03:04:39.000Z",
-      "latestAt": "2026-12-05T05:37:00.000Z",
-      "firstSeenAt": "2026-12-06T02:24:17.448Z",
-      "outlets": 2,
-      "outletNames": [
-        "Telangana Today",
-        "3News"
-      ],
-      "score": 1.22
-    },
-    {
-      "id": "d59c6144992a",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows",
-      "url": "https://cryptobriefing.com/crypto-crash-21-tokens-all-time-lows/",
-      "source": "Crypto Briefing",
-      "publishedAt": "2026-12-05T15:01:00.000Z",
-      "latestAt": "2026-12-05T23:01:51.000Z",
-      "firstSeenAt": "2026-12-05T23:08:54.336Z",
-      "outlets": 1,
-      "outletNames": [
-        "Crypto Briefing"
-      ],
-      "score": 1.21
-    },
-    {
       "id": "89ace1085f6c",
       "cat": "hacks",
       "kind": "news",
@@ -1332,7 +1334,7 @@
       "url": "https://cybersecuritynews.com/woolworths-data-breach-2/",
       "source": "Cyber Security News",
       "publishedAt": "2026-12-05T16:01:00.000Z",
-      "latestAt": "2026-12-05T16:01:00.000Z",
+      "latestAt": "2026-12-06T03:00:23.000Z",
       "firstSeenAt": "2026-12-06T02:54:27.872Z",
       "outlets": 1,
       "outletNames": [
@@ -1373,6 +1375,38 @@
       "score": 1.01
     },
     {
+      "id": "d3402aad6bc6",
+      "cat": "earth",
+      "kind": "news",
+      "title": "EARTHQUAKE: 3.8 Magnitude Quake Hits Off Dalupiri Island, Calayan, Cagayan (December 6, 2026)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbVZmSkowR0sxQ2Q0dVExNy00NkFvTm9DVUduMmgyLTZkWGNVdjFvRzNTS0xXRDBiVWNoRkVUQUxFRGItMWx4NXBaUGtSRFpHXzlMMkpvTElUTjNKc1AtUHpEQkdYMmNaNDBRZm1WU0VqWGFfWExKTURaSEhpajZaNFowMmZxSDlDbzZOSGhBTkdHVmV2Njk4VEZzcTBOS2lqZktwZzhmNkZucGpfMmVv?oc=5",
+      "source": "PhilNews",
+      "publishedAt": "2026-12-06T03:07:24.000Z",
+      "latestAt": "2026-12-06T03:07:24.000Z",
+      "firstSeenAt": "2026-12-06T03:09:27.710Z",
+      "outlets": 1,
+      "outletNames": [
+        "PhilNews"
+      ],
+      "score": 1
+    },
+    {
+      "id": "404d4a48f163",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Standard Chartered banking services hit by outage, India among affected markets",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb2UzM3I0VU9lUlZ2MFlLSmN1c0otT1VCS010emE4WnpNS21laFFDMHFSalhkNnhPcklNQjE0eVlFZWNxWFFBZ203WUJaSVk2MzdCa3hhR09JZjNGLXRCdG1vX1FUem1ZVzZUZW9TTFJDd3IzY2I2Z080Mzg2YXdNNU03RmhJZXBfTFRNNzRLTnY3ZXNuYWFfZGdSRU9WcmlxS1djTlhSQ0JMbS1ibVBoZ2YzbWNJT3lobXV0WFZ1YVJnX1I2UXBzMVFlM2ZnVmRZV3l0YmFwak5SQ3FyektzZm10bUF4bDNESS1XUW4yemM4Q1ZDYkx3ZtIB_gFBVV95cUxQQ0p0elNJM0xRVXpidEJDR2dzRHlJZXBoOFQ4Y3cxZVlOeGJtdkZqbS01NXZOY3FWSW90ZnRBUUpLYmlvdEJ4dEJMM0xWazJEazdIX3hRXzYwdU5IMHZYWURVU1J2RWU2c09PNEVtdWpBQjFLX3NnMFhHcnFGOW1BdHd4dXhpZnJ1dmlHVHhWYVNnbjdyZmV2Nl9NbTdsSWs5T21sMzFrWGdZTExPQXNRYjJoOWE2dkQ3QnRSWnhOSWtKa0hkUWhWWTA0WU8yX1B4YjQ3eExVRjVxbC1EY2czQTlnbldIdG1JSjZvN1h0UkpFTTFXUUZpUXRrYTI1QQ?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-06T02:56:49.000Z",
+      "latestAt": "2026-12-06T02:56:49.000Z",
+      "firstSeenAt": "2026-12-06T03:09:27.710Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Economic Times"
+      ],
+      "score": 1
+    },
+    {
       "id": "8e653e24f285",
       "cat": "hacks",
       "kind": "news",
@@ -1385,22 +1419,6 @@
       "outlets": 1,
       "outletNames": [
         "shattered.io"
-      ],
-      "score": 1
-    },
-    {
-      "id": "3eda3bf031cc",
-      "cat": "weather",
-      "kind": "news",
-      "title": "PHOTOS: Large hail hits parts of the OKC metro",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXhKUlZCX0JPaktwUzlXX2ZxVWVXbTEzTlZvcEY3clBVa0o2amdROS1YSjlhTnpfMk5tRS1DcV82c3NJSXVoWlpwN0VZdDY1YVFxSWFfRHRDM1I0TVMwcUd0LXFZVUxJdmFmaW9IRTI0S3kwM1N3b1BVR0JjLXlXdFVaLWHSAYoBQVVfeXFMTXB6dF8wcFJkVEhUdVlzTG5ZZE1XVUpKUlFNay1CRmt5NDlqNkRMN0VheG56TUNRNFg5YTZVbGRSVkNpWGxfbTVVeDdjMEVZNC1raVdaNERYRS1kVG1qa002QUVfMm8ySDd5dnZhN2VCdVdYZlZhZzFENzJ1WTlNY3pDOFpMZzk5Ukt3?oc=5",
-      "source": "KFOR.com",
-      "publishedAt": "2026-12-06T01:43:57.000Z",
-      "latestAt": "2026-12-06T01:43:57.000Z",
-      "firstSeenAt": "2026-12-06T01:54:12.715Z",
-      "outlets": 1,
-      "outletNames": [
-        "KFOR.com"
       ],
       "score": 1
     },
@@ -1775,22 +1793,6 @@
       "outlets": 1,
       "outletNames": [
         "en.bd-pratidin.com"
-      ],
-      "score": 1
-    },
-    {
-      "id": "892800b222a5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "NRG Energy suffers cyberattack involving customer data, SEC filing confirms",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS3lGWFVfbjBKSUgwUy1ZS255blVvYkhQeFZzek1jZkxMTWJQMjU0QkNENmxuTERNZ1VRdkVkR3BVdUd1SFFFcERPMElXVG1wbk9NbjJhRlpVekRWWUhHdDM1cEliUWY3azFXa3ZWWExMVnRVX0tVNHBWMkk1RHY4djVtOXN1b0FTTU5UM3RGcVFWdlNnZERTcnFGVk5nSzBBUkpKcDd6ZUdVUEF6REh0SUJQUXlFdG9XWjAxelRTUVplcUhFdVRwNi1EMTZ4Mzk4eDVUNUQtXzBKWDNBeWJ3?oc=5",
-      "source": "WFAA",
-      "publishedAt": "2026-12-05T03:48:31.000Z",
-      "latestAt": "2026-12-05T03:49:21.000Z",
-      "firstSeenAt": "2026-12-05T03:50:49.081Z",
-      "outlets": 1,
-      "outletNames": [
-        "WFAA"
       ],
       "score": 1
     },
