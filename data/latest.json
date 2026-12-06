@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-06T13:10:58.444Z",
+  "buildTime": "2026-12-06T13:25:57.486Z",
   "etDate": "2026-12-06",
-  "etStamp": "2026-12-06 08:10 ET",
+  "etStamp": "2026-12-06 08:25 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -51,20 +51,20 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1031,
-  "lastSuccessAt": "2026-12-06T13:10:58.444Z",
+  "headlinesRead": 1038,
+  "lastSuccessAt": "2026-12-06T13:25:57.486Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 7,
+    "flights": 6,
     "hacks": 31,
     "grid": 7,
     "space": 2,
     "weather": 22,
     "animals": 6,
-    "germs": 4,
+    "germs": 5,
     "markets": 9,
-    "earth": 4,
-    "internet": 5,
+    "earth": 5,
+    "internet": 4,
     "sun": 3
   },
   "vital": {
@@ -191,80 +191,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 751,
+      "count": 748,
       "error": null,
-      "lastOkAt": "2026-12-06T13:10:58.444Z"
+      "lastOkAt": "2026-12-06T13:25:57.486Z"
     },
     "bing": {
       "ok": true,
-      "count": 247,
+      "count": 257,
       "error": null,
-      "lastOkAt": "2026-12-06T13:10:58.444Z"
+      "lastOkAt": "2026-12-06T13:25:57.486Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-06T06:55:00.013Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-06T13:10:58.444Z"
+      "lastOkAt": "2026-12-06T13:25:57.486Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T13:10:58.444Z"
+      "lastOkAt": "2026-12-06T13:25:57.486Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T13:10:58.444Z"
+      "lastOkAt": "2026-12-06T13:25:57.486Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-06T13:10:58.444Z"
+      "lastOkAt": "2026-12-06T13:25:57.486Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-06T13:10:58.444Z"
+      "lastOkAt": "2026-12-06T13:25:57.486Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T13:10:58.444Z"
+      "lastOkAt": "2026-12-06T13:25:57.486Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T13:10:58.444Z"
+      "lastOkAt": "2026-12-06T13:10:58.444Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-06T13:10:58.444Z"
+      "lastOkAt": "2026-12-06T13:25:57.486Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-06T13:10:58.444Z"
+      "lastOkAt": "2026-12-06T13:25:57.486Z"
     }
   },
   "stories": [
@@ -292,27 +293,24 @@
       }
     },
     {
-      "id": "sig:faa-stop:DEN:2026-12-05",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at DEN (other)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-05T13:22:16.899Z",
-      "latestAt": "2026-12-05T13:22:16.899Z",
-      "firstSeenAt": "2026-12-05T13:22:16.899Z",
-      "outlets": 1,
+      "id": "b9c357b10edd",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash Says Hackers Used ‘AI Tools’ to Steal Customer Data in Major Breach",
+      "url": "https://mycharisma.com/news/doordash-says-hackers-used-ai-tools-to-steal-customer-data-in-major-breach/",
+      "source": "Charisma Magazine Online",
+      "publishedAt": "2026-12-05T15:36:48.000Z",
+      "latestAt": "2026-12-06T13:16:00.000Z",
+      "firstSeenAt": "2026-12-06T00:38:59.793Z",
+      "outlets": 5,
       "outletNames": [
-        "FAA"
+        "The Decoder",
+        "Modern Ghana",
+        "ABC News - Breaking News, Latest News and Videos",
+        "Charisma Magazine Online",
+        "Wisevoter"
       ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "DEN",
-        "hub": true,
-        "nationwide": false,
-        "reason": "other"
-      }
+      "score": 3.95
     },
     {
       "id": "84683afec101",
@@ -336,25 +334,6 @@
         "The 420.in"
       ],
       "score": 3.71
-    },
-    {
-      "id": "b9c357b10edd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash Says Hackers Used ‘AI Tools’ to Steal Customer Data in Major Breach",
-      "url": "https://mycharisma.com/news/doordash-says-hackers-used-ai-tools-to-steal-customer-data-in-major-breach/",
-      "source": "Charisma Magazine Online",
-      "publishedAt": "2026-12-05T15:36:48.000Z",
-      "latestAt": "2026-12-06T12:35:17.000Z",
-      "firstSeenAt": "2026-12-06T00:38:59.793Z",
-      "outlets": 4,
-      "outletNames": [
-        "The Decoder",
-        "Modern Ghana",
-        "ABC News - Breaking News, Latest News and Videos",
-        "Charisma Magazine Online"
-      ],
-      "score": 3.57
     },
     {
       "id": "0709a4c0f4f7",
@@ -515,6 +494,25 @@
       "score": 2.01
     },
     {
+      "id": "9d97796b06c4",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Hail batters OKC during tornado-warned storm. See photos of damage",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdTdpajFtcTFTSFVSZ3dIZWxkNlp2ZG40Q0JWOVo0T0s5VmZVNTRrSC1WRzVzdmduWEtELTVKdm52c2RBWWl4Z29wU2VvYnNfa3FfVkFENzZQT29hNWVOS0g0YzU4Z2laNTl4WGtWQjdpYmVHYVlYWVVhN2hxUHBBdDRHRVRnTUw5S1hHNkZSbUpRR3FjTWlxa3ZUYWJON19oRkh1cVk0bGN5UVNhanZESlRqd2s3NjFGOXM1d25ETHBIRGloQWlZbDBLNVBSZXl6T3RDd3lR?oc=5",
+      "source": "The Oklahoman",
+      "publishedAt": "2026-12-06T13:04:00.000Z",
+      "latestAt": "2026-12-06T13:04:56.000Z",
+      "firstSeenAt": "2026-12-06T13:10:58.444Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Oklahoman",
+        "Yahoo"
+      ],
+      "score": 2,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
+    },
+    {
       "id": "3eda3bf031cc",
       "cat": "weather",
       "kind": "news",
@@ -587,25 +585,6 @@
       "score": 2.14
     },
     {
-      "id": "5b0ec373001d",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Severe Storm Threat Targets West Alabama: Tornadoes, Damaging Winds & Hail",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS184V2gtM0hTdkZOMXNaWGI4eEJQbVcyUmhpSkJtVUZDZzRBZ1ZZVmMtaUtTRkRsTEZpOGRNR0k3YkdLV2p3M3owaDl4Y0RKOHozbmNQb3ozbUNOTDJOYUd4SEptY215SHdpOGs1OVlzcWU4by00dE5DUnFSb1NhQWJBb251TVJkVWc?oc=5",
-      "source": "Tuscaloosa Thread",
-      "publishedAt": "2026-12-05T16:56:32.000Z",
-      "latestAt": "2026-12-05T16:58:08.000Z",
-      "firstSeenAt": "2026-12-05T17:07:57.546Z",
-      "outlets": 2,
-      "outletNames": [
-        "Tuscaloosa Thread",
-        "Limapagi"
-      ],
-      "score": 1.99,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
-    },
-    {
       "id": "524cde9ac1e2",
       "cat": "flights",
       "kind": "news",
@@ -661,6 +640,25 @@
       "score": 1.95
     },
     {
+      "id": "54026eed900c",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Tornado outbreak in the Southern US leaves heavy damage in Benton County, Arkansas",
+      "url": "https://www.fox.com/watch/clip/fmc-f3l3te00ak1r0eum/tornado-outbreak-in-the-southern-us-leaves-heavy-damage-in-benton-county-arkansas",
+      "source": "fox",
+      "publishedAt": "2026-12-06T04:58:00.000Z",
+      "latestAt": "2026-12-06T12:58:32.000Z",
+      "firstSeenAt": "2026-12-06T13:10:58.444Z",
+      "outlets": 2,
+      "outletNames": [
+        "FOX Weather",
+        "fox"
+      ],
+      "score": 1.73,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
+    },
+    {
       "id": "73547148837a",
       "cat": "grid",
       "kind": "news",
@@ -693,6 +691,25 @@
         "DT Next"
       ],
       "score": 1.72
+    },
+    {
+      "id": "7ebb77c6bba8",
+      "cat": "germs",
+      "kind": "news",
+      "title": "See it: Arkansas community in path of destruction as tornado outbreak slams the South",
+      "url": "https://www.foxweather.com/extreme-weather/video-arkansas-community-path-destruction-tornado-outbreak-south",
+      "source": "FOX Weather",
+      "publishedAt": "2026-12-06T04:51:00.000Z",
+      "latestAt": "2026-12-06T13:11:48.000Z",
+      "firstSeenAt": "2026-12-06T13:25:57.486Z",
+      "outlets": 2,
+      "outletNames": [
+        "FOX Weather",
+        "cedarnews.net"
+      ],
+      "score": 1.71,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
     },
     {
       "id": "525a4d1e57ba",
@@ -836,22 +853,6 @@
         "Volcano Discovery"
       ],
       "score": 1.39
-    },
-    {
-      "id": "645c1ca57fd1",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA halts router installation following nationwide ground stop, root cause of issue unknown",
-      "url": "https://news.google.com/rss/articles/CBMilAhBVV95cUxPUVNDeGVfYzRibHlNQW1wSGdMMVpuZWFGQWtlOXJoVm9MMnFES0FTLTd0aHJJdFZ0b3ppT0FKLTFTYWMwbVpVT1dfeS0td1UwX3N4eFZCbnYySnFYbVNoajhRWUxLekFWX2htOWNLMl9wXzI3NTNWUGQ3MkNUTWUxcDNuY1ZnT0hDaHVpY1J1NnNDenFKSHpGenFocU1aVlpiZVdDekh2c013dHhrc0NKNlBRa1Z3bFRvQXh1Vjh4VW9VcFl1MmNxa0dlOWtEOG4ta0s5V21MamtQTVpTNldaSTM5UzFMYTdnVWhjdUlNRy03QllSR3hkODRoZ0YwRm5XU21CdEJXUXgtVS13TENxU3Vub0JPdzNNcEsyMzBBZzd2M1pXcFdUMUowUzhmanF3LVE0Si05RVlsczFobzhIdFk4LXlMR1FwRjJXWTJuVXJ5SjRqeG1sVy05LWFFeFBrQzBJWm50QXhwUEFnQ3RmcUtpTFVWLS04VHRoN0huSVUzMW8wOEtmaEc3SUx4Z2Fyc21QVDVkTm9rV1ZYRFU5a09xWFRxUlZ2U09vNU9GcEhXTVVCQ2ZvZkRPWTJBdTJZdTRiQ0w2NnlGOGU4eF9zZGlfM1JPN0Vpc05UMzI5ZF9Jdjk1ZHdEWWViMVRYdGd1TUJBT1VpR3JiaG9oQkhrVmVsU0U0RXYwcTRqNlFjWjZwWWdUOXJxVkFSQmpfS1Y1ZENSbGJPN3o1d2F4UXlMb3dXRWhINTFXenVydU5icVJET01BRW9COS1WR0QwZEp2RDVFZFhBcWlwTmcwQmROQjRyeWN2dmZMUktPZmw0M3c2LUNUdUdXVHlPWXpsN1EzN0JwWWxURU9LYXA1dVpmbjNsUFd4WnlSaVZXMHRtOTBKVFM2OUNMQ1NKX2d0MHVLV24zVm9RcmZfbmNQYTdQRXhlZU02SFVTbUlNbUYwbUM2LUlQb196OTM3amdYelNIbWN0Wlp4VExTOWxEQ284Q2NrSFFlcHdNTkFqWVlmaDI4OHI4WFZ1cWdmbF8tZjhfNURLLXY1Sk1lWi02R3NGbkxtZW1xVkRTSGtIV2ZUNzFmTjlpVnBrc0Fxd0l6RExzdVJ1ajZZWEFsUFg4cVFGY2w5ellxQTdPSEhteTdWU0tFd2NLZkotMG41N0IyRVFxMWhtVGhINVlnNGNIa0diOGpNMmp1RGg1bG1zQ0hZTkF1SmFSZlVxQWE4MUJJMHRBaUktS29LU00yVGpBeXo5UVlERXVqWDlSRHVMS190R1o2XzZCdktvT0ZiZzFJbjMtX3pqNUxJUXEwVHFwMkZfV1I5R00wUEZtdEN4WjBIX01JR1YtS0piRFRoMi03a0dYbGNLbXRVLUJ0bDVBcEJmc3pRSmQ?oc=5",
-      "source": "ABC11 News",
-      "publishedAt": "2026-12-06T09:08:00.000Z",
-      "latestAt": "2026-12-06T10:06:23.000Z",
-      "firstSeenAt": "2026-12-06T10:25:29.194Z",
-      "outlets": 1,
-      "outletNames": [
-        "ABC11 News"
-      ],
-      "score": 1.37
     },
     {
       "id": "6457fac43980",
@@ -1153,6 +1154,22 @@
       "score": 1.38
     },
     {
+      "id": "645c1ca57fd1",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA halts router installation following nationwide ground stop, root cause of issue unknown",
+      "url": "https://news.google.com/rss/articles/CBMilAhBVV95cUxPUVNDeGVfYzRibHlNQW1wSGdMMVpuZWFGQWtlOXJoVm9MMnFES0FTLTd0aHJJdFZ0b3ppT0FKLTFTYWMwbVpVT1dfeS0td1UwX3N4eFZCbnYySnFYbVNoajhRWUxLekFWX2htOWNLMl9wXzI3NTNWUGQ3MkNUTWUxcDNuY1ZnT0hDaHVpY1J1NnNDenFKSHpGenFocU1aVlpiZVdDekh2c013dHhrc0NKNlBRa1Z3bFRvQXh1Vjh4VW9VcFl1MmNxa0dlOWtEOG4ta0s5V21MamtQTVpTNldaSTM5UzFMYTdnVWhjdUlNRy03QllSR3hkODRoZ0YwRm5XU21CdEJXUXgtVS13TENxU3Vub0JPdzNNcEsyMzBBZzd2M1pXcFdUMUowUzhmanF3LVE0Si05RVlsczFobzhIdFk4LXlMR1FwRjJXWTJuVXJ5SjRqeG1sVy05LWFFeFBrQzBJWm50QXhwUEFnQ3RmcUtpTFVWLS04VHRoN0huSVUzMW8wOEtmaEc3SUx4Z2Fyc21QVDVkTm9rV1ZYRFU5a09xWFRxUlZ2U09vNU9GcEhXTVVCQ2ZvZkRPWTJBdTJZdTRiQ0w2NnlGOGU4eF9zZGlfM1JPN0Vpc05UMzI5ZF9Jdjk1ZHdEWWViMVRYdGd1TUJBT1VpR3JiaG9oQkhrVmVsU0U0RXYwcTRqNlFjWjZwWWdUOXJxVkFSQmpfS1Y1ZENSbGJPN3o1d2F4UXlMb3dXRWhINTFXenVydU5icVJET01BRW9COS1WR0QwZEp2RDVFZFhBcWlwTmcwQmROQjRyeWN2dmZMUktPZmw0M3c2LUNUdUdXVHlPWXpsN1EzN0JwWWxURU9LYXA1dVpmbjNsUFd4WnlSaVZXMHRtOTBKVFM2OUNMQ1NKX2d0MHVLV24zVm9RcmZfbmNQYTdQRXhlZU02SFVTbUlNbUYwbUM2LUlQb196OTM3amdYelNIbWN0Wlp4VExTOWxEQ284Q2NrSFFlcHdNTkFqWVlmaDI4OHI4WFZ1cWdmbF8tZjhfNURLLXY1Sk1lWi02R3NGbkxtZW1xVkRTSGtIV2ZUNzFmTjlpVnBrc0Fxd0l6RExzdVJ1ajZZWEFsUFg4cVFGY2w5ellxQTdPSEhteTdWU0tFd2NLZkotMG41N0IyRVFxMWhtVGhINVlnNGNIa0diOGpNMmp1RGg1bG1zQ0hZTkF1SmFSZlVxQWE4MUJJMHRBaUktS29LU00yVGpBeXo5UVlERXVqWDlSRHVMS190R1o2XzZCdktvT0ZiZzFJbjMtX3pqNUxJUXEwVHFwMkZfV1I5R00wUEZtdEN4WjBIX01JR1YtS0piRFRoMi03a0dYbGNLbXRVLUJ0bDVBcEJmc3pRSmQ?oc=5",
+      "source": "ABC11 News",
+      "publishedAt": "2026-12-06T09:08:00.000Z",
+      "latestAt": "2026-12-06T10:06:23.000Z",
+      "firstSeenAt": "2026-12-06T10:25:29.194Z",
+      "outlets": 1,
+      "outletNames": [
+        "ABC11 News"
+      ],
+      "score": 1.37
+    },
+    {
       "id": "01558d0b9a85",
       "cat": "internet",
       "kind": "news",
@@ -1249,6 +1266,24 @@
       "score": 1.19
     },
     {
+      "id": "b30a40869313",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Lakers Face Major Travel Disruption Ahead of Thunder Clash After Storm And Tornado Warning",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-face-major-travel-disruption-120500338.html",
+      "source": "Yahoo Sports",
+      "publishedAt": "2026-12-06T04:04:00.000Z",
+      "latestAt": "2026-12-06T04:04:00.000Z",
+      "firstSeenAt": "2026-12-06T13:25:57.486Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo Sports"
+      ],
+      "score": 1.18,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
+    },
+    {
       "id": "aea490cf893e",
       "cat": "hacks",
       "kind": "news",
@@ -1265,40 +1300,22 @@
       "score": 1.15
     },
     {
-      "id": "9d97796b06c4",
-      "cat": "weather",
+      "id": "67f086c5a6f3",
+      "cat": "earth",
       "kind": "news",
-      "title": "Hail batters OKC during tornado-warned storm. See photos of damage",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdTdpajFtcTFTSFVSZ3dIZWxkNlp2ZG40Q0JWOVo0T0s5VmZVNTRrSC1WRzVzdmduWEtELTVKdm52c2RBWWl4Z29wU2VvYnNfa3FfVkFENzZQT29hNWVOS0g0YzU4Z2laNTl4WGtWQjdpYmVHYVlYWVVhN2hxUHBBdDRHRVRnTUw5S1hHNkZSbUpRR3FjTWlxa3ZUYWJON19oRkh1cVk0bGN5UVNhanZESlRqd2s3NjFGOXM1d25ETHBIRGloQWlZbDBLNVBSZXl6T3RDd3lR?oc=5",
-      "source": "The Oklahoman",
-      "publishedAt": "2026-12-06T13:04:00.000Z",
-      "latestAt": "2026-12-06T13:04:00.000Z",
-      "firstSeenAt": "2026-12-06T13:10:58.444Z",
+      "title": "Bangkalan Earthquake Felt in Bali, BMKG Confirms No Tsunami Potential",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vQjhCQ1BPWU0ybjV1OThKUkUwZlNZUEhYY3NWdU5qWlBCaW96dXVlMHNlRDlyNzhCeUs1ak9DZ1FCekxiX1RXT2xDb3lSNVM3eEN2dkNiVzItZnZiVGNyNlNXZFp4N2JtdVNmNXhGTGNPOWM?oc=5",
+      "source": "Aktualita.co",
+      "publishedAt": "2026-12-06T13:08:38.000Z",
+      "latestAt": "2026-12-06T13:08:38.000Z",
+      "firstSeenAt": "2026-12-06T13:25:57.486Z",
       "outlets": 1,
       "outletNames": [
-        "The Oklahoman"
+        "Aktualita.co"
       ],
       "score": 1,
       "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
-      "id": "54026eed900c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Tornado outbreak in the Southern US leaves heavy damage in Benton County, Arkansas",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yV21JWEpaSExDWDl1d1lOWUtDUXZGeTVjXzhLMWpYUFk0al9IRXI4VlhKQkg1TWdUekhYYzdXZWJfSElBaTl1UFktVWh2YXhaZmNUbmw1Z2pzcGlBd2hqNEpQTQ?oc=5",
-      "source": "FOX Weather",
-      "publishedAt": "2026-12-06T12:58:32.000Z",
-      "latestAt": "2026-12-06T12:58:32.000Z",
-      "firstSeenAt": "2026-12-06T13:10:58.444Z",
-      "outlets": 1,
-      "outletNames": [
-        "FOX Weather"
-      ],
-      "score": 1,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
+      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "6e9097043070",
@@ -1919,22 +1936,6 @@
       "outlets": 1,
       "outletNames": [
         "Avi-Go"
-      ],
-      "score": 1
-    },
-    {
-      "id": "dd6b843d6103",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with Fortnite since 10:57 AM EST.",
-      "url": "https://x.com/downdetector/status/2129249299695354113",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-12-05T16:19:27.000Z",
-      "latestAt": "2026-12-05T16:19:27.000Z",
-      "firstSeenAt": "2026-12-05T16:22:53.307Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
       ],
       "score": 1
     },
