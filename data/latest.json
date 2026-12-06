@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-06T15:41:17.113Z",
+  "buildTime": "2026-12-06T15:56:19.615Z",
   "etDate": "2026-12-06",
-  "etStamp": "2026-12-06 10:41 ET",
+  "etStamp": "2026-12-06 10:56 ET",
   "score": 74,
   "fired": [
     "flights",
@@ -50,15 +50,15 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 999,
-  "lastSuccessAt": "2026-12-06T15:41:17.113Z",
+  "headlinesRead": 996,
+  "lastSuccessAt": "2026-12-06T15:56:19.615Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 9,
-    "hacks": 29,
+    "flights": 10,
+    "hacks": 28,
     "space": 2,
-    "weather": 22,
-    "animals": 5,
+    "weather": 21,
+    "animals": 6,
     "grid": 10,
     "germs": 6,
     "markets": 7,
@@ -90,7 +90,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "DEN",
+          "hub": true,
+          "reason": "snow or ice"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 2,
@@ -188,15 +194,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 720,
+      "count": 729,
       "error": null,
-      "lastOkAt": "2026-12-06T15:41:17.113Z"
+      "lastOkAt": "2026-12-06T15:56:19.615Z"
     },
     "bing": {
       "ok": true,
-      "count": 249,
-      "error": null,
-      "lastOkAt": "2026-12-06T15:41:17.113Z"
+      "count": 237,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-06T15:56:19.615Z"
     },
     "gdelt": {
       "ok": false,
@@ -208,37 +214,37 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T15:41:17.113Z"
+      "lastOkAt": "2026-12-06T15:56:19.615Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T15:41:17.113Z"
+      "lastOkAt": "2026-12-06T15:56:19.615Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T15:41:17.113Z"
+      "lastOkAt": "2026-12-06T15:56:19.615Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-06T15:41:17.113Z"
+      "lastOkAt": "2026-12-06T15:56:19.615Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-06T15:41:17.113Z"
+      "lastOkAt": "2026-12-06T15:56:19.615Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T15:41:17.113Z"
+      "lastOkAt": "2026-12-06T15:56:19.615Z"
     },
     "x": {
       "ok": true,
@@ -251,16 +257,39 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-06T15:41:17.113Z"
+      "lastOkAt": "2026-12-06T15:56:19.615Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-06T15:41:17.113Z"
+      "lastOkAt": "2026-12-06T15:56:19.615Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:DEN:2026-12-06",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at DEN (snow or ice)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-06T15:56:19.615Z",
+      "latestAt": "2026-12-06T15:56:19.615Z",
+      "firstSeenAt": "2026-12-06T15:56:19.615Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "DEN",
+        "hub": true,
+        "nationwide": false,
+        "reason": "snow or ice"
+      }
+    },
     {
       "id": "sig:faa-stop:MCO:2026-12-06",
       "cat": "flights",
@@ -502,24 +531,6 @@
       "quietReason": "headline mentions tornado"
     },
     {
-      "id": "92b1bdb08055",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Fog causes brief ground stop at Orlando International Airport",
-      "url": "https://www.clickorlando.com/news/local/2026/12/06/fog-causes-brief-ground-stop-at-orlando-international-airport/",
-      "source": "ClickOrlando",
-      "publishedAt": "2026-12-06T01:18:00.000Z",
-      "latestAt": "2026-12-06T14:33:00.000Z",
-      "firstSeenAt": "2026-12-06T14:26:10.188Z",
-      "outlets": 3,
-      "outletNames": [
-        "ClickOrlando",
-        "WKMG",
-        "Wisevoter"
-      ],
-      "score": 2.02
-    },
-    {
       "id": "de31b1ddaab7",
       "cat": "hacks",
       "kind": "news",
@@ -574,6 +585,46 @@
         "The Business Standard"
       ],
       "score": 2.3
+    },
+    {
+      "id": "3f511405ea60",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Multiple reported tornadoes in Texas, Oklahoma as cross-country storm sweeps east",
+      "url": "https://www.yahoo.com/news/weather-news/articles/parts-south-bracing-severe-weather-220720165.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-05T16:01:00.000Z",
+      "latestAt": "2026-12-06T08:30:00.000Z",
+      "firstSeenAt": "2026-12-06T04:54:40.918Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "ABC News - Breaking News, Latest News and Videos",
+        "ABC News on MSN"
+      ],
+      "trending": 200000,
+      "trendTerm": "weather forecast",
+      "score": 2.03,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
+    },
+    {
+      "id": "92b1bdb08055",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Fog causes brief ground stop at Orlando International Airport",
+      "url": "https://www.clickorlando.com/news/local/2026/12/06/fog-causes-brief-ground-stop-at-orlando-international-airport/",
+      "source": "ClickOrlando",
+      "publishedAt": "2026-12-06T01:18:00.000Z",
+      "latestAt": "2026-12-06T14:33:00.000Z",
+      "firstSeenAt": "2026-12-06T14:26:10.188Z",
+      "outlets": 3,
+      "outletNames": [
+        "ClickOrlando",
+        "WKMG",
+        "Wisevoter"
+      ],
+      "score": 2.02
     },
     {
       "id": "6a32ce8c41de",
@@ -664,27 +715,6 @@
         "cedarnews.net"
       ],
       "score": 1.98
-    },
-    {
-      "id": "6f3b2f62f710",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Tornado hits Siloam Springs, damage reported",
-      "url": "https://www.arkansasonline.com/news/2026/dec/06/tornado-hits-siloam-springs-damage-reported/",
-      "source": "The Arkansas Democrat-Gazette",
-      "publishedAt": "2026-12-06T06:40:00.000Z",
-      "latestAt": "2026-12-06T07:10:00.000Z",
-      "firstSeenAt": "2026-12-06T07:55:05.366Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Arkansas Democrat-Gazette",
-        "Northwest Arkansas Democrat-Gazette"
-      ],
-      "trending": 1000,
-      "trendTerm": "siloam springs tornado",
-      "score": 1.96,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
     },
     {
       "id": "08102a0834a9",
@@ -831,23 +861,6 @@
       "score": 1.64
     },
     {
-      "id": "4d693a59a0ef",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Paradise lost: Rolling blackouts continue to plague US Virgin Islands",
-      "url": "https://www.newsnationnow.com/prime/us-virgin-islands-power-outages-grid/",
-      "source": "NewsNation",
-      "publishedAt": "2026-12-05T16:01:00.000Z",
-      "latestAt": "2026-12-06T05:46:08.000Z",
-      "firstSeenAt": "2026-12-06T04:09:30.384Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "NewsNation"
-      ],
-      "score": 1.6
-    },
-    {
       "id": "c5f9db4f0b12",
       "cat": "hacks",
       "kind": "news",
@@ -897,6 +910,27 @@
         "GhanaWeb"
       ],
       "score": 2
+    },
+    {
+      "id": "6f3b2f62f710",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Tornado hits Siloam Springs, damage reported",
+      "url": "https://www.arkansasonline.com/news/2026/dec/06/tornado-hits-siloam-springs-damage-reported/",
+      "source": "The Arkansas Democrat-Gazette",
+      "publishedAt": "2026-12-06T06:40:00.000Z",
+      "latestAt": "2026-12-06T07:10:00.000Z",
+      "firstSeenAt": "2026-12-06T07:55:05.366Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Arkansas Democrat-Gazette",
+        "Northwest Arkansas Democrat-Gazette"
+      ],
+      "trending": 1000,
+      "trendTerm": "siloam springs tornado",
+      "score": 1.96,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
     },
     {
       "id": "8a5ecaeff80b",
@@ -953,6 +987,25 @@
       "score": 1.72
     },
     {
+      "id": "9c255282c241",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Tornado damages Arkansas city as dangerous storm system pushes across South",
+      "url": "https://www.courant.com/2026/12/06/tornado-damages-arkansas-city-as-dangerous-storm-system-pushes-across-south/",
+      "source": "Hartford Courant",
+      "publishedAt": "2026-12-06T06:17:00.000Z",
+      "latestAt": "2026-12-06T13:09:21.000Z",
+      "firstSeenAt": "2026-12-06T15:56:19.615Z",
+      "outlets": 2,
+      "outletNames": [
+        "Hartford Courant",
+        "WKMG"
+      ],
+      "score": 1.68,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
+    },
+    {
       "id": "fd76ab545d05",
       "cat": "hacks",
       "kind": "news",
@@ -989,6 +1042,23 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
+      "id": "4d693a59a0ef",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Paradise lost: Rolling blackouts continue to plague US Virgin Islands",
+      "url": "https://www.newsnationnow.com/prime/us-virgin-islands-power-outages-grid/",
+      "source": "NewsNation",
+      "publishedAt": "2026-12-05T16:01:00.000Z",
+      "latestAt": "2026-12-06T05:46:08.000Z",
+      "firstSeenAt": "2026-12-06T04:09:30.384Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "NewsNation"
+      ],
+      "score": 1.6
+    },
+    {
       "id": "abe89fdd6132",
       "cat": "hacks",
       "kind": "news",
@@ -1004,27 +1074,6 @@
         "Hokanews"
       ],
       "score": 1.57
-    },
-    {
-      "id": "3f511405ea60",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Multiple reported tornadoes in Texas, Oklahoma as cross-country storm sweeps east",
-      "url": "https://www.yahoo.com/news/weather-news/articles/parts-south-bracing-severe-weather-220720165.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-05T16:01:00.000Z",
-      "latestAt": "2026-12-06T08:30:00.000Z",
-      "firstSeenAt": "2026-12-06T04:54:40.918Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "ABC News - Breaking News, Latest News and Videos"
-      ],
-      "trending": 200000,
-      "trendTerm": "weather forecast",
-      "score": 1.57,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "ed4074387a2c",
@@ -1381,6 +1430,22 @@
       "score": 1.15
     },
     {
+      "id": "b3e16332b02f",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Seven cows still on the loose in Queens County",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDdzbmFDb0d4c2FCMFJ5SE1LWjZmU2JILXFKc1g4elNzbGFfb3JiSTFQaG1rajhjY3RPS1VRZThaZWJDSHU0MVBTUk9iY0V6RGp5ZUNaWXN3RjFpcGZfM3VJVWZES0hCNjh5cnFmdy1TM1F3bHFoUTVEMU9DaEc1UW1meXFVRHE0bnlGcmhmbEVTdnpj?oc=5",
+      "source": "CBC",
+      "publishedAt": "2026-12-06T15:51:30.000Z",
+      "latestAt": "2026-12-06T15:51:30.000Z",
+      "firstSeenAt": "2026-12-06T15:56:19.615Z",
+      "outlets": 1,
+      "outletNames": [
+        "CBC"
+      ],
+      "score": 1
+    },
+    {
       "id": "f750e810b3d1",
       "cat": "hacks",
       "kind": "news",
@@ -1588,7 +1653,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZlIwcWFXUDFST1RCUjRoek1fREEwam1xMEUta29DaVBrUHkxOGRLbVVzRlA4dnNkMi1fZXVsY1p4TndmNXljX3dPUm9zQTBPaDFkYTFpNHEtelU2cWpsZy1CWk00YXFLcWIyUk9EenFwYnh1MXNtZXdUbFM2S0w0TlRSMDlrX3ZaaDJ4WUxGOG1wZjJ3dlE?oc=5",
       "source": "Hiru News",
       "publishedAt": "2026-12-06T12:20:55.000Z",
-      "latestAt": "2026-12-06T12:20:55.000Z",
+      "latestAt": "2026-12-06T12:49:05.000Z",
       "firstSeenAt": "2026-12-06T12:25:51.820Z",
       "outlets": 1,
       "outletNames": [
@@ -1839,56 +1904,6 @@
         "PhilNews"
       ],
       "score": 1
-    },
-    {
-      "id": "8e653e24f285",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash Data Breach: AI Tools, 0 User Counts Public",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekVIVEFJRm5yaXdsQlVPeWZORHJlbTFRV3VUZ094SEpjcFh5TUU3UGs3ZThZaEp0RTV4ak1aZ1ZtYktnMl9yS2tfaHIxWElvVmxqUGFpMl9DNnNWdl9HT2trU255NmE0b1duU2NSTEI0bzFDMkF3VWpITXB2MEVKc2dvQjl6aW9lalQ3V1RFcDlVY1k?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-12-06T01:57:03.000Z",
-      "latestAt": "2026-12-06T01:57:03.000Z",
-      "firstSeenAt": "2026-12-06T02:09:11.335Z",
-      "outlets": 1,
-      "outletNames": [
-        "shattered.io"
-      ],
-      "score": 1
-    },
-    {
-      "id": "3009e7cae401",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Meteorologist Michael Armstrong captures large hail drop near Little",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUHduNGdwNy11d2NGNVVBa0NXTVNBY2tZcGx6eW9yLXBQZmtPWHo0ZFBKSEo0OWxxMEViYmxLcmFhRkgxZ3d3cUxYQkxrY3RsM0dLQTN3dF8yN0JJUTBDaWhkMHdGVUE4OFB5b21NM3c3T1gyS2duVDZObVA2RmluZnJWb3hUSUViLU9BbHdxaU5UZnJRLWpRbW9UVmM1dUVLNUdV?oc=5",
-      "source": "KOCO",
-      "publishedAt": "2026-12-05T23:56:00.000Z",
-      "latestAt": "2026-12-05T23:56:00.000Z",
-      "firstSeenAt": "2026-12-06T00:08:54.811Z",
-      "outlets": 1,
-      "outletNames": [
-        "KOCO"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2dafa7462e03",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Total fire bans and 40C blasts: Unrelenting heat dome has southern fire crews on edge",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1lHZk8zcHpGQUVxS1ppVjh3TUpDclFCUk1fY0xwS3VjUk1mOG9wQU5ycERNc3JSM1RwMVJzUVhfMExFeVhjdmlNcmR1Uk1sUm5rckkzWXAwcDdueS1mMklQcVFoNGRPcjNmUVNTN3h4Zzdsa24tbl9Za0pIMkxzbHpqdzVpcHlnWU8zbExMcWVhdG9lT0JJeVFYeHR1N1R4UmdrTEt6WGU4S0tXRmlGX04xRzE?oc=5",
-      "source": "SBS",
-      "publishedAt": "2026-12-05T23:20:17.000Z",
-      "latestAt": "2026-12-05T23:20:17.000Z",
-      "firstSeenAt": "2026-12-05T23:21:48.258Z",
-      "outlets": 1,
-      "outletNames": [
-        "SBS"
-      ],
-      "score": 1,
-      "quiet": true,
-      "quietReason": "headline mentions fire"
     },
     {
       "id": "43b66fa5717b",
