@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-06T23:12:33.930Z",
+  "buildTime": "2026-12-06T23:27:32.182Z",
   "etDate": "2026-12-06",
-  "etStamp": "2026-12-06 18:12 ET",
+  "etStamp": "2026-12-06 18:27 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -51,17 +51,17 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 926,
-  "lastSuccessAt": "2026-12-06T23:12:33.930Z",
+  "headlinesRead": 957,
+  "lastSuccessAt": "2026-12-06T23:27:32.182Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 14,
+    "flights": 12,
     "space": 2,
-    "hacks": 20,
-    "weather": 23,
-    "germs": 5,
+    "hacks": 21,
+    "weather": 25,
+    "germs": 6,
     "animals": 4,
-    "grid": 16,
+    "grid": 14,
     "sun": 4,
     "markets": 4,
     "internet": 4,
@@ -91,7 +91,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "ATL",
+          "hub": true,
+          "reason": "thunderstorms"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 2,
@@ -182,24 +188,24 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 720,
+      "count": 715,
       "error": null,
-      "lastOkAt": "2026-12-06T23:12:33.930Z"
+      "lastOkAt": "2026-12-06T23:27:32.182Z"
     },
     "bing": {
       "ok": true,
-      "count": 176,
-      "error": "8 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-06T23:12:33.930Z"
+      "count": 212,
+      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-06T23:27:32.182Z"
     },
     "gdelt": {
-      "ok": true,
-      "count": 1,
+      "ok": false,
+      "count": 0,
       "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-06T23:12:33.930Z"
     },
@@ -207,56 +213,55 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T23:12:33.930Z"
+      "lastOkAt": "2026-12-06T23:27:32.182Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T23:12:33.930Z"
+      "lastOkAt": "2026-12-06T23:27:32.182Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T23:12:33.930Z"
+      "lastOkAt": "2026-12-06T23:27:32.182Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-06T23:12:33.930Z"
+      "lastOkAt": "2026-12-06T23:27:32.182Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-06T23:12:33.930Z"
+      "lastOkAt": "2026-12-06T23:27:32.182Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T23:12:33.930Z"
+      "lastOkAt": "2026-12-06T23:27:32.182Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T22:27:23.426Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-06T23:27:32.182Z"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-06T23:12:33.930Z"
+      "lastOkAt": "2026-12-06T23:27:32.182Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-06T23:12:33.930Z"
+      "lastOkAt": "2026-12-06T23:27:32.182Z"
     }
   },
   "stories": [
@@ -399,6 +404,28 @@
       "score": 3.29
     },
     {
+      "id": "17e71460b736",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Transnet declares force majeure after cyberattack disrupts five container terminals",
+      "url": "https://www.ewn.co.za/2026/12/06/transnet-port-terminals-declares-force-majeure-after-cyberattack-disrupts-five-container-terminals",
+      "source": "EWN Sport",
+      "publishedAt": "2026-12-06T06:35:00.000Z",
+      "latestAt": "2026-12-06T23:20:13.000Z",
+      "firstSeenAt": "2026-12-06T14:56:10.980Z",
+      "outlets": 7,
+      "outletNames": [
+        "EWN Sport",
+        "EWN",
+        "News24",
+        "Informat.ro",
+        "The 420.in",
+        "NewsBytes",
+        "Splash247"
+      ],
+      "score": 3.28
+    },
+    {
       "id": "de31b1ddaab7",
       "cat": "hacks",
       "kind": "news",
@@ -415,27 +442,6 @@
         "EssentiallySports"
       ],
       "score": 3.21
-    },
-    {
-      "id": "17e71460b736",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Transnet declares force majeure after cyberattack disrupts five container terminals",
-      "url": "https://www.ewn.co.za/2026/12/06/transnet-port-terminals-declares-force-majeure-after-cyberattack-disrupts-five-container-terminals",
-      "source": "EWN Sport",
-      "publishedAt": "2026-12-06T06:35:00.000Z",
-      "latestAt": "2026-12-06T20:40:18.000Z",
-      "firstSeenAt": "2026-12-06T14:56:10.980Z",
-      "outlets": 6,
-      "outletNames": [
-        "EWN Sport",
-        "EWN",
-        "News24",
-        "Informat.ro",
-        "The 420.in",
-        "NewsBytes"
-      ],
-      "score": 3.09
     },
     {
       "id": "9c255282c241",
@@ -894,7 +900,7 @@
       "url": "https://www.yahoo.com/news/weather-news/articles/oklahoma-communities-begin-cleanup-historic-171948189.html",
       "source": "Yahoo",
       "publishedAt": "2026-12-06T09:19:00.000Z",
-      "latestAt": "2026-12-06T17:23:00.000Z",
+      "latestAt": "2026-12-06T21:30:00.000Z",
       "firstSeenAt": "2026-12-06T17:26:35.618Z",
       "outlets": 3,
       "outletNames": [
@@ -1142,27 +1148,6 @@
       "score": 1.72
     },
     {
-      "id": "525a4d1e57ba",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Siloam Springs tornado causes damage, power outages",
-      "url": "https://www.5newsonline.com/article/weather/weather-impact/damage-outages-tornado-siloam-springs/527-16aea34a-1417-4f78-ab6e-5b72e8aaa6a0",
-      "source": "5NEWS",
-      "publishedAt": "2026-12-05T23:22:00.000Z",
-      "latestAt": "2026-12-06T06:40:00.000Z",
-      "firstSeenAt": "2026-12-06T08:10:11.702Z",
-      "outlets": 2,
-      "outletNames": [
-        "5NEWS",
-        "5newsonline.com"
-      ],
-      "trending": 2000,
-      "trendTerm": "siloam springs tornado",
-      "score": 1.71,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
       "id": "39ce06c5e492",
       "cat": "flights",
       "kind": "news",
@@ -1265,23 +1250,6 @@
         "Yahoo"
       ],
       "score": 1.62
-    },
-    {
-      "id": "7a90fe2d3671",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Ground stop expires for Denver airport as flight delays continue to grow",
-      "url": "https://www.yahoo.com/news/weather-news/articles/faa-issues-ground-stop-denver-171434876.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-06T09:14:00.000Z",
-      "latestAt": "2026-12-06T17:14:00.000Z",
-      "firstSeenAt": "2026-12-06T21:57:17.322Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "9News"
-      ],
-      "score": 1.58
     },
     {
       "id": "abe89fdd6132",
@@ -1405,22 +1373,6 @@
       "score": 1.4
     },
     {
-      "id": "a911d8548c3f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Nationwide Ground Stop",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaUE1cEI0ODZWRGVOalV0WWtkcGkxdmNoZGg0MVZBeFZlRTNid3dkQ3lfUmVVMGt2YlpwYWs4NnZfX3RlekdYTDRZMC13X3otdjFXUmx3V3BDcTJtVGFUeUdWXzBPSnF4ZjFrTXkxY0tJblpSTzdRM0Vsc1pYbGtDdGFqLWFULW9uYjVnTFVKYUdxaEZveGhxbHdUalRET1Z6ekFWMGVXVHF3VG9ldGdTTjlKOXR0b29sUEVQZFhmT1A?oc=5",
-      "source": "Columbia Missourian",
-      "publishedAt": "2026-12-05T23:18:42.000Z",
-      "latestAt": "2026-12-05T23:18:42.000Z",
-      "firstSeenAt": "2026-12-05T23:21:48.258Z",
-      "outlets": 1,
-      "outletNames": [
-        "Columbia Missourian"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "64ae761dca1c",
       "cat": "hacks",
       "kind": "news",
@@ -1465,22 +1417,6 @@
       "outlets": 1,
       "outletNames": [
         "WINK News"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "fda77bc2e345",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Record heat Sunday with scattered showers and storms possible Monday",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNlZqSHRramFDT3JPMkpEMnBBSWtka1NYWUZXMXctQlRZWXVPblc5WklEQ0o1d2h6NDFveVBHdFdlUXE2Ymg0ZE1Cd2I3MHZUOWdXSGJ4c0lYR19YMTNQYVJzTDBMZ2l4RVRIVUhxV2JWcjE4dFA3aUptUWl1R1FMYkx3bktWcEhOTU8yUWwtT3FnVG9TUmJDVnllRjdRdkpKVEhzLUdMRV91NW93Q09hWE1qajU2cDUtMmhDc24xV185NmNmZkNhUTFwNmZyaFo4THVsMFVxWWxZcGFNZnNNUk5FdlBRWk40bWZKeFNRc283QTI2?oc=5",
-      "source": "firstcoastnews.com",
-      "publishedAt": "2026-12-05T23:21:00.000Z",
-      "latestAt": "2026-12-05T23:21:00.000Z",
-      "firstSeenAt": "2026-12-05T23:38:51.677Z",
-      "outlets": 1,
-      "outletNames": [
-        "firstcoastnews.com"
       ],
       "score": 1.39
     },
@@ -1644,22 +1580,6 @@
         "International Business Times, Singapore Edition"
       ],
       "score": 1.16
-    },
-    {
-      "id": "e1cd9535429e",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Thousands in central Alabama without power following weekend storms",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN3VWbVM3OGdNblF2UVlXUHpmd0lzeXpZbXlYcG1KaFM1NW9wSFZTYXI5M0xXSGhBNlpmTkVxNjh1LVpRWWw5aHYzcVQxWkVmbFRPU293U2ZIVmJyQ3FvX0xnc0RhSE5uWVRubUpFcV81cGlrbkg5Tk9WZ2d1U2ZpS1ZVczFNQW9fT1lPcnNXZUR5RkpxTjRZZXNtRHUwcDFPQVlIVkRiVVY0RWpCMUdoUk1wdXFVUQ?oc=5",
-      "source": "AL.com",
-      "publishedAt": "2026-12-06T22:57:00.000Z",
-      "latestAt": "2026-12-06T22:57:00.000Z",
-      "firstSeenAt": "2026-12-06T23:12:33.930Z",
-      "outlets": 1,
-      "outletNames": [
-        "AL.com"
-      ],
-      "score": 1
     },
     {
       "id": "adae0bf34842",
@@ -1978,20 +1898,88 @@
       "score": 1
     },
     {
-      "id": "43b66fa5717b",
-      "cat": "internet",
+      "id": "8e653e24f285",
+      "cat": "hacks",
       "kind": "news",
-      "title": "PlayStation Network (PSN) Goes Down at the Worst Time",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NGpDeVlFRVh2RllpdUlRWk1GOHBkRC1oOEVSV0k0eUQ3a1o3YUJkQU1vUVJ4UmhPZ0tXVlJXOFU0bXBmNE9TajBUMk9ITXNHQ3F4V25sSWJFZDdhNkZtTHJQaXJEbHNTZzl0bE5WQl9WWTV0eExya1VESHZTQQ?oc=5",
-      "source": "powerupgaming.co.uk",
-      "publishedAt": "2026-12-05T23:14:39.000Z",
-      "latestAt": "2026-12-05T23:14:39.000Z",
-      "firstSeenAt": "2026-12-05T23:21:48.258Z",
+      "title": "DoorDash Data Breach: AI Tools, 0 User Counts Public",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekVIVEFJRm5yaXdsQlVPeWZORHJlbTFRV3VUZ094SEpjcFh5TUU3UGs3ZThZaEp0RTV4ak1aZ1ZtYktnMl9yS2tfaHIxWElvVmxqUGFpMl9DNnNWdl9HT2trU255NmE0b1duU2NSTEI0bzFDMkF3VWpITXB2MEVKc2dvQjl6aW9lalQ3V1RFcDlVY1k?oc=5",
+      "source": "shattered.io",
+      "publishedAt": "2026-12-06T01:57:03.000Z",
+      "latestAt": "2026-12-06T01:57:03.000Z",
+      "firstSeenAt": "2026-12-06T02:09:11.335Z",
       "outlets": 1,
       "outletNames": [
-        "powerupgaming.co.uk"
+        "shattered.io"
       ],
       "score": 1
+    },
+    {
+      "id": "3009e7cae401",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Meteorologist Michael Armstrong captures large hail drop near Little",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUHduNGdwNy11d2NGNVVBa0NXTVNBY2tZcGx6eW9yLXBQZmtPWHo0ZFBKSEo0OWxxMEViYmxLcmFhRkgxZ3d3cUxYQkxrY3RsM0dLQTN3dF8yN0JJUTBDaWhkMHdGVUE4OFB5b21NM3c3T1gyS2duVDZObVA2RmluZnJWb3hUSUViLU9BbHdxaU5UZnJRLWpRbW9UVmM1dUVLNUdV?oc=5",
+      "source": "KOCO",
+      "publishedAt": "2026-12-05T23:56:00.000Z",
+      "latestAt": "2026-12-05T23:56:00.000Z",
+      "firstSeenAt": "2026-12-06T00:08:54.811Z",
+      "outlets": 1,
+      "outletNames": [
+        "KOCO"
+      ],
+      "score": 1
+    },
+    {
+      "id": "6f2e54167ae5",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Strong storms possible in the hours ahead - KHBS",
+      "url": "https://www.4029tv.com/article/several-rounds-storms-thursday-weekend/74600977",
+      "source": "khbs",
+      "publishedAt": "2026-12-06T03:50:00.000Z",
+      "latestAt": "2026-12-06T03:50:00.000Z",
+      "firstSeenAt": "2026-12-06T04:24:49.271Z",
+      "outlets": 1,
+      "outletNames": [
+        "khbs"
+      ],
+      "trending": 1000,
+      "trendTerm": "tornado watch arkansas",
+      "score": 0.99
+    },
+    {
+      "id": "832b73e60318",
+      "cat": "weather",
+      "kind": "news",
+      "title": "SEVERE STORMS possible for parts of the ArkLaTex Saturday night",
+      "url": "https://www.ksla.com/2026/12/04/strong-storms-possible-parts-arklatex-saturday-night/",
+      "source": "KSLA",
+      "publishedAt": "2026-12-06T03:50:00.000Z",
+      "latestAt": "2026-12-06T03:50:00.000Z",
+      "firstSeenAt": "2026-12-06T04:24:49.271Z",
+      "outlets": 1,
+      "outletNames": [
+        "KSLA"
+      ],
+      "trending": 1000,
+      "trendTerm": "tornado watch arkansas",
+      "score": 0.99
+    },
+    {
+      "id": "90c63cdb875d",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TZzl3VWUtdFpENmlUNkM3U0k0SHpEdjg1NlRjWFdvXzRnSV85bDdpNVNtWjNaZnQwLWdjcnYtRFk2bEZoQ192U3VIdWMwU1pvbWZTX2ZfZ3lpbGFxSFJQemVUMktscU9kTUJMNUNoSklqUXRDeXc?oc=5",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-06T22:20:01.000Z",
+      "latestAt": "2026-12-06T22:20:01.000Z",
+      "firstSeenAt": "2026-12-06T23:27:32.182Z",
+      "outlets": 1,
+      "outletNames": [
+        "Phys.org"
+      ],
+      "score": 0.98
     },
     {
       "id": "4ee4e22b5039",
@@ -2040,6 +2028,22 @@
         "Dailymotion on MSN"
       ],
       "score": 0.86
+    },
+    {
+      "id": "637d92243c7a",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Four bees (sky, undersea cables) (2024) by Sarah Pater - For Sale",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ueDRpQm01UTFaTzVjNlNDY3BqMUlBU2VHTGRnaHQ1YzFtSlFlQ3lFdTJUX1NjVDMyR2FuaXlZdzdVbDhCME1ET2NqeXRsaWgtREI4SUV4ejZMUDN2VmVpN05WT2ZUWnRMNEl5MEJBYTlmUllLVkp0ekZ2NA?oc=5",
+      "source": "Artsy",
+      "publishedAt": "2026-12-06T10:49:21.000Z",
+      "latestAt": "2026-12-06T10:49:21.000Z",
+      "firstSeenAt": "2026-12-06T23:27:32.182Z",
+      "outlets": 1,
+      "outletNames": [
+        "Artsy"
+      ],
+      "score": 0.79
     }
   ]
 }
