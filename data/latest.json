@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-06T15:11:18.004Z",
+  "buildTime": "2026-12-06T15:26:18.117Z",
   "etDate": "2026-12-06",
-  "etStamp": "2026-12-06 10:11 ET",
+  "etStamp": "2026-12-06 10:26 ET",
   "score": 74,
   "fired": [
     "flights",
@@ -50,16 +50,16 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 290,
-  "lastSuccessAt": "2026-12-06T15:11:18.004Z",
+  "headlinesRead": 1007,
+  "lastSuccessAt": "2026-12-06T15:26:18.117Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 8,
-    "hacks": 30,
+    "flights": 9,
+    "hacks": 29,
     "space": 2,
-    "weather": 23,
+    "weather": 22,
     "animals": 5,
-    "grid": 9,
+    "grid": 10,
     "germs": 6,
     "markets": 7,
     "earth": 4,
@@ -183,80 +183,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
-      "lastOkAt": "2026-12-06T14:56:10.980Z"
+      "ok": true,
+      "count": 721,
+      "error": null,
+      "lastOkAt": "2026-12-06T15:26:18.117Z"
     },
     "bing": {
       "ok": true,
-      "count": 259,
+      "count": 255,
       "error": null,
-      "lastOkAt": "2026-12-06T15:11:18.004Z"
+      "lastOkAt": "2026-12-06T15:26:18.117Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-06T06:55:00.013Z"
     },
     "hn": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-06T15:11:18.004Z"
+      "lastOkAt": "2026-12-06T15:26:18.117Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T15:11:18.004Z"
+      "lastOkAt": "2026-12-06T15:26:18.117Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T15:11:18.004Z"
+      "lastOkAt": "2026-12-06T15:26:18.117Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-06T15:11:18.004Z"
+      "lastOkAt": "2026-12-06T15:26:18.117Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T15:11:18.004Z"
+      "lastOkAt": "2026-12-06T15:26:18.117Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T15:11:18.004Z"
+      "lastOkAt": "2026-12-06T15:26:18.117Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-06T15:11:18.004Z"
+      "lastOkAt": "2026-12-06T15:11:18.004Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-06T15:11:18.004Z"
+      "lastOkAt": "2026-12-06T15:26:18.117Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-06T15:11:18.004Z"
+      "lastOkAt": "2026-12-06T15:26:18.117Z"
     }
   },
   "stories": [
@@ -351,6 +352,25 @@
       }
     },
     {
+      "id": "f36a8b563244",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "FBI warns hackers are using AI agents against government and infrastructure",
+      "url": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure",
+      "source": "The Next Web",
+      "publishedAt": "2026-12-05T17:28:00.000Z",
+      "latestAt": "2026-12-06T09:33:38.000Z",
+      "firstSeenAt": "2026-12-05T17:37:57.348Z",
+      "outlets": 4,
+      "outletNames": [
+        "The Hacker News",
+        "news.lavx.hu",
+        "The 420.in",
+        "The Next Web"
+      ],
+      "score": 2.99
+    },
+    {
       "id": "4d257e3f9baf",
       "cat": "weather",
       "kind": "news",
@@ -366,23 +386,6 @@
         "Yahoo"
       ],
       "score": 2.76
-    },
-    {
-      "id": "ef640f714b6a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "LG Energy Solution shuts down global IT systems after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FUUY2QV9mZUQwM01IZDE2Yl9RTi14RzFnVTI2TFh4NTExMlRFRkhKR3RjbHR0MjhpVGtha1F2c0lpcHpRMWZ6eEVmYWN0YnFvY3Q5c0Q5Zw?oc=5",
-      "source": "The Korea Herald",
-      "publishedAt": "2026-12-06T10:30:47.000Z",
-      "latestAt": "2026-12-06T10:43:21.000Z",
-      "firstSeenAt": "2026-12-06T14:56:10.980Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Korea Herald",
-        "UA.NEWS"
-      ],
-      "score": 2.59
     },
     {
       "id": "ef607040d90f",
@@ -520,22 +523,21 @@
       "score": 2.02
     },
     {
-      "id": "f36a8b563244",
+      "id": "ef640f714b6a",
       "cat": "hacks",
       "kind": "news",
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUMxR1FiemVYRzl6UXZhcy0zT3JzaGtWUUowN19SX25xRjhrVzh4TWJOT0hRYk1FTzdxN1JFZGROdmlPZ2REQk5mNWFYZ1pRempycXM4TTFDOVpRdUJDWUdoWU9INHJGRk9CZUE1TlJGUXloeWhjaTM3cFJ4SG9sX3d2NA?oc=5",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-05T17:28:00.000Z",
-      "latestAt": "2026-12-06T09:33:38.000Z",
-      "firstSeenAt": "2026-12-05T17:37:57.348Z",
-      "outlets": 3,
+      "title": "LG Energy Solution shuts down global IT systems after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FUUY2QV9mZUQwM01IZDE2Yl9RTi14RzFnVTI2TFh4NTExMlRFRkhKR3RjbHR0MjhpVGtha1F2c0lpcHpRMWZ6eEVmYWN0YnFvY3Q5c0Q5Zw?oc=5",
+      "source": "The Korea Herald",
+      "publishedAt": "2026-12-06T10:30:47.000Z",
+      "latestAt": "2026-12-06T10:43:21.000Z",
+      "firstSeenAt": "2026-12-06T14:56:10.980Z",
+      "outlets": 2,
       "outletNames": [
-        "The Hacker News",
-        "news.lavx.hu",
-        "The 420.in"
+        "The Korea Herald",
+        "UA.NEWS"
       ],
-      "score": 2.58
+      "score": 2.59
     },
     {
       "id": "de31b1ddaab7",
@@ -555,22 +557,22 @@
       "score": 2.48
     },
     {
-      "id": "fa85502354b4",
+      "id": "807ea34985a4",
       "cat": "hacks",
       "kind": "news",
-      "title": "Greece Investigates Cyberattack on Government IT Systems",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTdVbVZtLVlpLVlKWkRwRDJnZU1meVlNWngwMGFyOVVMR0xwTWtuM05MZWdpNTFtQlFRR1dVVzAzZ3M0SVdpZ2dkYldaVXRBWENtYVZJZEphRkVFMkJab0N1S19pd3ZjZnRSYzBpNzc5bEFuZTIzbk5NVVRneDFhTmdScG5uZWFQWFZCMHBQV0dwUQ?oc=5",
-      "source": "tovima.com",
-      "publishedAt": "2026-12-05T16:03:57.000Z",
-      "latestAt": "2026-12-05T19:07:43.000Z",
-      "firstSeenAt": "2026-12-05T20:23:33.625Z",
+      "title": "The operator of South African ports declares a case of force majeure following a cyberattack",
+      "url": "https://www.seneweb.com/en/news/Afrique/lexploitant-des-ports-sud-africains-declare-un-cas-de-force-majeure-apres-une-cyberattaque_n_999005686.html",
+      "source": "Seneweb",
+      "publishedAt": "2026-12-06T07:04:00.000Z",
+      "latestAt": "2026-12-06T12:27:16.000Z",
+      "firstSeenAt": "2026-12-06T12:55:51.779Z",
       "outlets": 3,
       "outletNames": [
-        "tovima.com",
-        "UA.NEWS",
-        "Greek City Times"
+        "Bloomberg",
+        "TradingView",
+        "Seneweb"
       ],
-      "score": 2.4
+      "score": 2.33
     },
     {
       "id": "6a32ce8c41de",
@@ -845,6 +847,27 @@
       "score": 1.6
     },
     {
+      "id": "a1c16ce36c1c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOekNVaWFINXdSTU5lRUtCelBoalU5R21nd2NoLWtBM3hQZ2FyQ1pXTFlUMVNONVZxbkMwOHNYZ2Jya2JyTS1MZUpIQi13cHY2MTBCOXZxdHdzOXg0ejN1N3RKR3o4UHFIMEs0dGVMVzk3eUlLNlBqbzZtY3VuMGkwNEpSZ3JRenRWTzZCdHZZcGxHNFhsNHEzbUlBdHA5Z3NfRWR5UFJXYjVpMm5TczRXblhJaW5LWXkzVVJxZGFlWWZHLW5CVEd6QVZLZElPd0ItRWc3SmJNTFRZN19MZFl1cXZXRmc0Q1NMM2x4ckJISTMweHBJQjh4Ti1Cd3RHamZPZTRWRA?oc=5",
+      "source": "The Lufkin Daily News",
+      "publishedAt": "2026-12-05T17:53:07.000Z",
+      "latestAt": "2026-12-06T07:30:00.000Z",
+      "firstSeenAt": "2026-12-06T15:26:18.117Z",
+      "outlets": 6,
+      "outletNames": [
+        "The Lufkin Daily News",
+        "Michael West Media",
+        "The Canberra Times",
+        "Southern Cross",
+        "GMA Network",
+        "The Business Standard"
+      ],
+      "score": 2.3
+    },
+    {
       "id": "c5f9db4f0b12",
       "cat": "hacks",
       "kind": "news",
@@ -894,23 +917,6 @@
         "GhanaWeb"
       ],
       "score": 2
-    },
-    {
-      "id": "807ea34985a4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "South Africa’s Transnet Declares Force Majeure After Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObV96Q2NMOG9hODkwcFpFc0hZZlJzYVFmRDV4WUxER1IzMlQ0STFMc0ZnczZIQ0NrZTY3MXRFamd1UUJBc3RUYWdXMmY0VU9IOXdOOGVFSUwyZTV6OG81TVRLbHBKTlRxRmZweEdncTJxOFNINUZuN2hWenZMUE5LMDRoR0Z4ZnFEQ1V6elEtOXdQT1VxWjBka2JuOTFZVk1aNkdZbk9UTHRoamJBa2NtNENSMWZoZw?oc=5",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-06T12:15:19.000Z",
-      "latestAt": "2026-12-06T12:27:16.000Z",
-      "firstSeenAt": "2026-12-06T12:55:51.779Z",
-      "outlets": 2,
-      "outletNames": [
-        "Bloomberg",
-        "TradingView"
-      ],
-      "score": 1.98
     },
     {
       "id": "314294f776d6",
@@ -1105,25 +1111,6 @@
       "score": 1.4
     },
     {
-      "id": "b523dddd7de1",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Severe storms prompt tornado warnings, hail damage across parts of Oklahoma Saturday",
-      "url": "https://www.msn.com/en-us/news/other/live-updates-tornado-warning-issued-for-parts-of-central-oklahoma-saturday-afternoon/ar-AA2iViem",
-      "source": "KOCO 5 News on MSN",
-      "publishedAt": "2026-12-05T15:18:00.000Z",
-      "latestAt": "2026-12-06T03:45:00.000Z",
-      "firstSeenAt": "2026-12-06T09:10:19.378Z",
-      "outlets": 2,
-      "outletNames": [
-        "KOCO 5 News on MSN",
-        "KOCO"
-      ],
-      "score": 1.4,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
       "id": "64ae761dca1c",
       "cat": "hacks",
       "kind": "news",
@@ -1218,6 +1205,22 @@
         "Volcano Discovery"
       ],
       "score": 1.39
+    },
+    {
+      "id": "6f901e0effd5",
+      "cat": "flights",
+      "kind": "news",
+      "title": "United Airlines reports major system outage as US air travel faces fresh disruption",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XeTlLa3BVTnRZZ01yWnk4SGNVZnpaRXk0dV9KQWpLUGVWX0JSOTgtYXF5eDlTN1VnLVlGQnJ0UzJLSmRDa0VMbFNWb2ZtMVgyUjdSNExFZEE?oc=5",
+      "source": "TRT World",
+      "publishedAt": "2026-12-06T14:30:35.000Z",
+      "latestAt": "2026-12-06T14:30:35.000Z",
+      "firstSeenAt": "2026-12-06T15:26:18.117Z",
+      "outlets": 1,
+      "outletNames": [
+        "TRT World"
+      ],
+      "score": 1.38
     },
     {
       "id": "323571f768ca",
@@ -1378,6 +1381,22 @@
         "Cyber Security News"
       ],
       "score": 1.15
+    },
+    {
+      "id": "0901195e41ea",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Hundreds without power in Lauderdale County",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUXI4bFAwSk51X3lZUndVOUdrS0M4TWE0dEw1YzhGZlFJT3pHWXZhcVd4WHhpaW1qYndsemVjNTA4V2lmNW5DbXBtQjhza09lRzlVMG12d1JBZXI0YXpqdHBzZi1UYTFsc3BRUUR3X08wUHJYYWVZQmhoYVZ3WTRxUlc0RnZzZ04yZVJQSlhGelVjMVlTbEJuWGVEUXJrX1dsYmRLS1RUODFpQXFacGFLbUVCaG5VWTFIS3k2RXpfQndLdHhuSl96ZTVIVGZkMXRFOXA1ZzlFeGZQaWJ6andVelpTSlFScTZl?oc=5",
+      "source": "rocketcitynow.com",
+      "publishedAt": "2026-12-06T15:18:19.000Z",
+      "latestAt": "2026-12-06T15:18:19.000Z",
+      "firstSeenAt": "2026-12-06T15:26:18.117Z",
+      "outlets": 1,
+      "outletNames": [
+        "rocketcitynow.com"
+      ],
+      "score": 1
     },
     {
       "id": "3956c0fb1191",
@@ -1886,22 +1905,6 @@
       "outlets": 1,
       "outletNames": [
         "Daily Voice Of Asia"
-      ],
-      "score": 1
-    },
-    {
-      "id": "6a1e9018754d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Mooney confirms hacker attack, says no ransom was paid",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUFXUDY0bzlDSk11UFZQX29uaWZET0tYTVNCS3o3OHFvc3IycGhycWhCbzl3QVQ2VERvR2xvTnlITExsaTMzRFkySzZLSWFwWkIwQU51N0t6dldZSFFITWpiNlVQWE04M0hJVkZLbkRZSXRCb09hT2k4a0VsX2g3RHRIVDlyYmFoYXltYzlEWQ?oc=5",
-      "source": "Pasquale Pillitteri",
-      "publishedAt": "2026-12-05T22:52:54.000Z",
-      "latestAt": "2026-12-05T22:52:54.000Z",
-      "firstSeenAt": "2026-12-05T23:08:54.336Z",
-      "outlets": 1,
-      "outletNames": [
-        "Pasquale Pillitteri"
       ],
       "score": 1
     },
