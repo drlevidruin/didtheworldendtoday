@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-07T19:46:45.416Z",
+  "buildTime": "2026-12-07T20:01:52.012Z",
   "etDate": "2026-12-07",
-  "etStamp": "2026-12-07 14:46 ET",
+  "etStamp": "2026-12-07 15:01 ET",
   "score": 94,
   "fired": [
     "flights",
@@ -57,8 +57,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1241,
-  "lastSuccessAt": "2026-12-07T19:46:45.416Z",
+  "headlinesRead": 466,
+  "lastSuccessAt": "2026-12-07T20:01:52.012Z",
   "rollingFallback": false,
   "cats": {
     "germs": 4,
@@ -66,9 +66,9 @@
     "markets": 6,
     "internet": 4,
     "space": 4,
-    "hacks": 37,
+    "hacks": 36,
     "weather": 8,
-    "grid": 11,
+    "grid": 12,
     "ai": 4,
     "earth": 4,
     "animals": 4,
@@ -100,34 +100,24 @@
     "faa": {
       "groundStops": [
         {
-          "airport": "LGA",
-          "hub": true,
-          "reason": "wind"
-        },
-        {
-          "airport": "BOS",
-          "hub": true,
-          "reason": "wind"
-        },
-        {
           "airport": "IAD",
           "hub": true,
           "reason": "wind"
         }
       ],
       "nationwide": false,
-      "groundDelays": 3,
+      "groundDelays": 4,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
-      "worst": "major",
+      "worst": "minor",
       "pages": [
         {
           "id": "github",
           "name": "GitHub",
-          "indicator": "major",
-          "description": "Partial System Outage"
+          "indicator": "none",
+          "description": "All Systems Operational"
         },
         {
           "id": "cloudflare",
@@ -191,7 +181,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -205,20 +195,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 915,
-      "error": null,
-      "lastOkAt": "2026-12-07T19:46:45.416Z"
+      "count": 142,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 6 of 26 queries)",
+      "lastOkAt": "2026-12-07T20:01:52.012Z"
     },
     "bing": {
       "ok": true,
-      "count": 284,
+      "count": 285,
       "error": null,
-      "lastOkAt": "2026-12-07T19:46:45.416Z"
+      "lastOkAt": "2026-12-07T20:01:52.012Z"
     },
     "gdelt": {
       "ok": false,
@@ -228,57 +218,58 @@
     },
     "hn": {
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-07T19:46:45.416Z"
+      "lastOkAt": "2026-12-07T20:01:52.012Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T19:46:45.416Z"
+      "lastOkAt": "2026-12-07T20:01:52.012Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T19:46:45.416Z"
+      "lastOkAt": "2026-12-07T20:01:52.012Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-07T19:46:45.416Z"
+      "lastOkAt": "2026-12-07T20:01:52.012Z"
     },
     "faa": {
       "ok": true,
-      "count": 3,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-07T19:46:45.416Z"
+      "lastOkAt": "2026-12-07T20:01:52.012Z"
     },
     "status": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T19:46:45.416Z"
+      "lastOkAt": "2026-12-07T20:01:52.012Z"
     },
     "x": {
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T19:46:45.416Z"
+      "lastOkAt": "2026-12-07T19:46:45.416Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T19:46:45.416Z"
+      "lastOkAt": "2026-12-07T20:01:52.012Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T19:46:45.416Z"
+      "lastOkAt": "2026-12-07T20:01:52.012Z"
     }
   },
   "stories": [
@@ -498,7 +489,7 @@
       "publishedAt": "2026-12-07T04:07:00.000Z",
       "latestAt": "2026-12-07T18:36:22.000Z",
       "firstSeenAt": "2026-12-07T17:16:15.267Z",
-      "outlets": 10,
+      "outlets": 11,
       "outletNames": [
         "Associated Press News",
         "The Killeen Daily Herald",
@@ -509,9 +500,10 @@
         "Daily Press",
         "Boston Herald",
         "The Mercury News",
-        "Oskaloosa Herald"
+        "Oskaloosa Herald",
+        "The Press Democrat"
       ],
-      "score": 3.37
+      "score": 3.48
     },
     {
       "id": "68a6ec330066",
@@ -1084,23 +1076,6 @@
         "Beinsure"
       ],
       "score": 2.41
-    },
-    {
-      "id": "d6c8e5d13e6b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Major update on Woolies cyber attack",
-      "url": "https://www.msn.com/en-au/news/other/major-update-on-woolies-cyber-attack/ar-AA2iZvlH",
-      "source": "news.com.au on MSN",
-      "publishedAt": "2026-12-06T19:53:40.000Z",
-      "latestAt": "2026-12-07T04:16:17.000Z",
-      "firstSeenAt": "2026-12-07T05:58:37.573Z",
-      "outlets": 2,
-      "outletNames": [
-        "news.com.au on MSN",
-        "The Australian"
-      ],
-      "score": 2.33
     },
     {
       "id": "808f4a99546b",
@@ -1861,6 +1836,24 @@
       "score": 1.39
     },
     {
+      "id": "febeee9578fd",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Transpower fined record $585,000 over Cyclone Gabrielle power outage",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ1RWalA4bVc4VG5HMHc1alFtMGxlMXo0MThiaGJZVURXWEJNNjZ2aGNqV2xNZ1l1cGFvZmdqT2V0S0pRdm8zcFV3N3RHdTVHLUNFTUI5SlQ0V2JyeTEzZFVWLW5UMTBHSzNYOFFBQkJVSGFSNWFwM0N5bjdBcTNKc1JId19qWF9JVk5JRTdpLWwyUnFha0JHMUFOX1A5VGtjNndaNW02RVFOb3p2?oc=5",
+      "source": "Stuff",
+      "publishedAt": "2026-12-06T23:26:21.000Z",
+      "latestAt": "2026-12-06T23:26:21.000Z",
+      "firstSeenAt": "2026-12-06T23:57:42.181Z",
+      "outlets": 1,
+      "outletNames": [
+        "Stuff"
+      ],
+      "score": 1.39,
+      "quiet": true,
+      "quietReason": "headline mentions cyclone"
+    },
+    {
       "id": "4d859c845df4",
       "cat": "earth",
       "kind": "news",
@@ -2007,22 +2000,20 @@
       "score": 0.98
     },
     {
-      "id": "4392460a3af3",
+      "id": "90c63cdb875d",
       "cat": "germs",
       "kind": "news",
-      "title": "Oklahoma assesses damage after rare December tornado outbreak",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdThmNzFvMnE2amxSQWFhUjFVQzBUdEFmUGVWMEN0UlhsS0RFc3A0OFViLWlsYkgtUnlqd3FNNkRLdHJYbnJQbGs4ZzNROHBwU21JY2lsbDJYb1BDT3RjbmZfSi1ZWFkzQVZ5b2hZMG8tLW0zS0dCcHVXRnhEWkp5QTloc0daRlh2Qkh4bzVHc0FmbHlSV055TA?oc=5",
-      "source": "The Journal Record",
-      "publishedAt": "2026-12-07T17:14:46.000Z",
-      "latestAt": "2026-12-07T17:14:46.000Z",
-      "firstSeenAt": "2026-12-07T19:33:49.678Z",
+      "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TZzl3VWUtdFpENmlUNkM3U0k0SHpEdjg1NlRjWFdvXzRnSV85bDdpNVNtWjNaZnQwLWdjcnYtRFk2bEZoQ192U3VIdWMwU1pvbWZTX2ZfZ3lpbGFxSFJQemVUMktscU9kTUJMNUNoSklqUXRDeXc?oc=5",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-06T22:20:01.000Z",
+      "latestAt": "2026-12-06T22:20:01.000Z",
+      "firstSeenAt": "2026-12-07T04:58:25.951Z",
       "outlets": 1,
       "outletNames": [
-        "The Journal Record"
+        "Phys.org"
       ],
-      "score": 0.96,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
+      "score": 0.89
     },
     {
       "id": "14f2b102b0ef",
