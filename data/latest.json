@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-07T00:42:43.306Z",
+  "buildTime": "2026-12-07T00:57:54.205Z",
   "etDate": "2026-12-06",
-  "etStamp": "2026-12-06 19:42 ET",
+  "etStamp": "2026-12-06 19:57 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -51,19 +51,19 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1016,
-  "lastSuccessAt": "2026-12-07T00:42:43.306Z",
+  "headlinesRead": 1011,
+  "lastSuccessAt": "2026-12-07T00:57:54.205Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 13,
-    "hacks": 21,
+    "flights": 14,
+    "hacks": 23,
     "space": 1,
     "weather": 22,
-    "germs": 6,
+    "germs": 4,
     "animals": 4,
     "grid": 15,
+    "markets": 4,
     "sun": 4,
-    "markets": 5,
     "internet": 4,
     "earth": 4,
     "ai": 1
@@ -93,6 +93,11 @@
     },
     "faa": {
       "groundStops": [
+        {
+          "airport": "YYZ",
+          "hub": false,
+          "reason": "wind"
+        },
         {
           "airport": "ATL",
           "hub": true,
@@ -194,57 +199,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 730,
+      "count": 721,
       "error": null,
-      "lastOkAt": "2026-12-07T00:42:43.306Z"
+      "lastOkAt": "2026-12-07T00:57:54.205Z"
     },
     "bing": {
       "ok": true,
-      "count": 252,
+      "count": 256,
       "error": null,
-      "lastOkAt": "2026-12-07T00:42:43.306Z"
+      "lastOkAt": "2026-12-07T00:57:54.205Z"
     },
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0,
       "error": "rate limited (HTTP 429)",
-      "lastOkAt": "2026-12-06T23:42:37.599Z"
+      "lastOkAt": "2026-12-07T00:57:54.205Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-07T00:42:43.306Z"
+      "lastOkAt": "2026-12-07T00:57:54.205Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T00:42:43.306Z"
+      "lastOkAt": "2026-12-07T00:57:54.205Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T00:42:43.306Z"
+      "lastOkAt": "2026-12-07T00:57:54.205Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-07T00:42:43.306Z"
+      "lastOkAt": "2026-12-07T00:57:54.205Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-07T00:42:43.306Z"
+      "lastOkAt": "2026-12-07T00:57:54.205Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T00:42:43.306Z"
+      "lastOkAt": "2026-12-07T00:57:54.205Z"
     },
     "x": {
       "ok": true,
@@ -257,13 +262,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T00:42:43.306Z"
+      "lastOkAt": "2026-12-07T00:57:54.205Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T00:42:43.306Z"
+      "lastOkAt": "2026-12-07T00:57:54.205Z"
     }
   },
   "stories": [
@@ -483,6 +488,26 @@
       "score": 2.59
     },
     {
+      "id": "9cbd77ecbe2f",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Tornado outbreak causes widespread devastation",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXRUTm45cW9vcTNXVlNXakYyYUJlOUlQNG9VRHFkUU1pOE50YmdwZ29TRjRBRkJwTkM2TjlvMDlPb2FYQUI0Rkl2YjNIUHRuRk1fTTR4VVVmQlY3V0hranVfVWZSSlVxaWVKMU11alFOVkhvNDdNbHRvdE1tQ09UQmZ4LXM4U0tlTWFuU0t0amRUQ2ZLXzB2emI5TjdxNGRORVdPdg?oc=5",
+      "source": "NBC News",
+      "publishedAt": "2026-12-07T00:06:55.000Z",
+      "latestAt": "2026-12-07T00:40:00.000Z",
+      "firstSeenAt": "2026-12-07T00:27:45.652Z",
+      "outlets": 3,
+      "outletNames": [
+        "NBC News",
+        "cedarnews.net",
+        "Modern Ghana"
+      ],
+      "score": 2.57,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
+    },
+    {
       "id": "7ebb77c6bba8",
       "cat": "germs",
       "kind": "news",
@@ -524,26 +549,6 @@
       "score": 2.56
     },
     {
-      "id": "54026eed900c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Tornado outbreak in the Southern US leaves heavy damage in Benton County, Arkansas",
-      "url": "https://www.fox.com/watch/clip/fmc-f3l3te00ak1r0eum/tornado-outbreak-in-the-southern-us-leaves-heavy-damage-in-benton-county-arkansas",
-      "source": "fox",
-      "publishedAt": "2026-12-06T04:58:00.000Z",
-      "latestAt": "2026-12-06T14:15:19.000Z",
-      "firstSeenAt": "2026-12-06T13:10:58.444Z",
-      "outlets": 3,
-      "outletNames": [
-        "FOX Weather",
-        "fox",
-        "FOX One"
-      ],
-      "score": 2.23,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
       "id": "sig:faa-stop:MCO:2026-12-06",
       "cat": "flights",
       "kind": "signal",
@@ -564,6 +569,29 @@
         "hub": true,
         "nationwide": false,
         "reason": "low visibility"
+      }
+    },
+    {
+      "id": "sig:faa-stop:YYZ:2026-12-06",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at YYZ (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-07T00:57:54.205Z",
+      "latestAt": "2026-12-07T00:57:54.205Z",
+      "firstSeenAt": "2026-12-07T00:57:54.205Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "YYZ",
+        "hub": false,
+        "nationwide": false,
+        "reason": "wind"
       }
     },
     {
@@ -588,26 +616,6 @@
         "nationwide": false,
         "reason": "airport volume"
       }
-    },
-    {
-      "id": "524cde9ac1e2",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA issues ground stop for Denver airport",
-      "url": "https://www.9news.com/article/travel/denver-international-airport/ground-stop-issued-denver-international-airport/73-1f70d26c-4674-471e-8838-8584b96dacf7",
-      "source": "9news.com",
-      "publishedAt": "2026-12-06T02:15:00.000Z",
-      "latestAt": "2026-12-06T22:54:00.000Z",
-      "firstSeenAt": "2026-12-06T11:10:40.067Z",
-      "outlets": 5,
-      "outletNames": [
-        "Avi-Go",
-        "cedarnews.net",
-        "9news.com",
-        "Yahoo",
-        "rustourismnews.com"
-      ],
-      "score": 2.83
     },
     {
       "id": "e3c103ad3b3d",
@@ -646,6 +654,24 @@
       "quietReason": "headline mentions tornado"
     },
     {
+      "id": "5fab8137d4df",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers are advertising the personal data of 10.3 million Woolworths customers on dark web",
+      "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+      "source": "ABC (Australian Broadcasting Corporation)",
+      "publishedAt": "2026-12-06T15:49:00.000Z",
+      "latestAt": "2026-12-07T00:46:45.000Z",
+      "firstSeenAt": "2026-12-06T23:57:42.181Z",
+      "outlets": 3,
+      "outletNames": [
+        "ABC (Australian Broadcasting Corporation)",
+        "ABC News & Headlines – Australian Broadcasting Corporation",
+        "MLQ.ai"
+      ],
+      "score": 2.23
+    },
+    {
       "id": "754d339699d4",
       "cat": "weather",
       "kind": "news",
@@ -664,6 +690,26 @@
       "score": 2.23
     },
     {
+      "id": "54026eed900c",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Tornado outbreak in the Southern US leaves heavy damage in Benton County, Arkansas",
+      "url": "https://www.fox.com/watch/clip/fmc-f3l3te00ak1r0eum/tornado-outbreak-in-the-southern-us-leaves-heavy-damage-in-benton-county-arkansas",
+      "source": "fox",
+      "publishedAt": "2026-12-06T04:58:00.000Z",
+      "latestAt": "2026-12-06T14:15:19.000Z",
+      "firstSeenAt": "2026-12-06T13:10:58.444Z",
+      "outlets": 3,
+      "outletNames": [
+        "FOX Weather",
+        "fox",
+        "FOX One"
+      ],
+      "score": 2.23,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
+    },
+    {
       "id": "4748f49e7716",
       "cat": "grid",
       "kind": "news",
@@ -680,6 +726,23 @@
         "inkl"
       ],
       "score": 2.22
+    },
+    {
+      "id": "dc1248ec3b9f",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWUluTHR6c1Zrd0M3TXdfSGlKdzYtQnZGUG9PckVPLW9QU3VCVWd5c09YZ1BHZFNwV05uMG0zcG1XVndzVE10QzM2cDhYM0l0bjdnMW5HVXVRZUdkY3RlXzBDWG5wVERwSU90YlQ2aUNfalFkY0w5R2RTckRMTHB5T1VzS3BKUTZiRUZzWWZ4SF9vOGdWYk5FejQ4aEdBLWZJNDhRNUJDQlNvNElsQ0VwOVNtVXhrQ3RiQjBhRXRR?oc=5",
+      "source": "Investing.com India",
+      "publishedAt": "2026-12-07T00:35:29.000Z",
+      "latestAt": "2026-12-07T00:45:00.000Z",
+      "firstSeenAt": "2026-12-07T00:42:43.306Z",
+      "outlets": 2,
+      "outletNames": [
+        "Investing.com India",
+        "Investing.com"
+      ],
+      "score": 2
     },
     {
       "id": "db3b116c0521",
@@ -716,25 +779,6 @@
       "score": 2
     },
     {
-      "id": "9cbd77ecbe2f",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Tornado outbreak causes widespread devastation",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXRUTm45cW9vcTNXVlNXakYyYUJlOUlQNG9VRHFkUU1pOE50YmdwZ29TRjRBRkJwTkM2TjlvMDlPb2FYQUI0Rkl2YjNIUHRuRk1fTTR4VVVmQlY3V0hranVfVWZSSlVxaWVKMU11alFOVkhvNDdNbHRvdE1tQ09UQmZ4LXM4U0tlTWFuU0t0amRUQ2ZLXzB2emI5TjdxNGRORVdPdg?oc=5",
-      "source": "NBC News",
-      "publishedAt": "2026-12-07T00:06:55.000Z",
-      "latestAt": "2026-12-07T00:11:43.000Z",
-      "firstSeenAt": "2026-12-07T00:27:45.652Z",
-      "outlets": 2,
-      "outletNames": [
-        "NBC News",
-        "cedarnews.net"
-      ],
-      "score": 1.99,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
       "id": "6a8e1465aec9",
       "cat": "grid",
       "kind": "news",
@@ -748,23 +792,6 @@
       "outletNames": [
         "FOX5 Vegas",
         "cedarnews.net"
-      ],
-      "score": 1.99
-    },
-    {
-      "id": "67b846dc918b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Standard Chartered Restores Kenya Mobile App as Online Banking Outage Persists",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHg3MV9xX21ZX0JWeDdIU3pzTUIyMXFRSXVFMjEwUTM2cmtZTW1UbzZxUk9faU9yNFQ0cVRrUWo0R2IyWnV6Q0NNOGtqVDNsT2FJQVdDSjFJWkZnUld5Z1FXREFwTnctMjhYSF94a1NibHozWngyOVJNWElJeGU3S0REc0FFcXlfRnpHU1pZR1dkTmI4UzFYWGMzSDJJWXNLeXl6VjFaTktHbm85aDlIOTZn?oc=5",
-      "source": "streamlinefeed.co.ke",
-      "publishedAt": "2026-12-06T16:26:27.000Z",
-      "latestAt": "2026-12-06T16:26:27.000Z",
-      "firstSeenAt": "2026-12-06T16:41:27.849Z",
-      "outlets": 2,
-      "outletNames": [
-        "streamlinefeed.co.ke",
-        "https://streamlinefeed.co.ke/"
       ],
       "score": 1.99
     },
@@ -856,23 +883,24 @@
       "quietReason": "headline mentions cyclone"
     },
     {
-      "id": "5fe317eb0081",
-      "cat": "germs",
+      "id": "524cde9ac1e2",
+      "cat": "flights",
       "kind": "news",
-      "title": "Communities damaged in Arkansas after a tornado outbreak",
-      "url": "https://www.yahoo.com/news/videos/communities-damaged-arkansas-tornado-outbreak-124208597.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-06T04:42:00.000Z",
-      "latestAt": "2026-12-06T12:48:28.000Z",
-      "firstSeenAt": "2026-12-06T12:55:51.779Z",
-      "outlets": 2,
+      "title": "FAA issues ground stop for Denver airport",
+      "url": "https://www.9news.com/article/travel/denver-international-airport/ground-stop-issued-denver-international-airport/73-1f70d26c-4674-471e-8838-8584b96dacf7",
+      "source": "9news.com",
+      "publishedAt": "2026-12-06T02:15:00.000Z",
+      "latestAt": "2026-12-06T22:54:00.000Z",
+      "firstSeenAt": "2026-12-06T11:10:40.067Z",
+      "outlets": 5,
       "outletNames": [
-        "FOX Weather",
-        "Yahoo"
+        "Avi-Go",
+        "cedarnews.net",
+        "9news.com",
+        "Yahoo",
+        "rustourismnews.com"
       ],
-      "score": 1.73,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
+      "score": 2.83
     },
     {
       "id": "92b1bdb08055",
@@ -970,6 +998,23 @@
       "quietReason": "headline mentions tornado"
     },
     {
+      "id": "67b846dc918b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Standard Chartered Restores Kenya Mobile App as Online Banking Outage Persists",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHg3MV9xX21ZX0JWeDdIU3pzTUIyMXFRSXVFMjEwUTM2cmtZTW1UbzZxUk9faU9yNFQ0cVRrUWo0R2IyWnV6Q0NNOGtqVDNsT2FJQVdDSjFJWkZnUld5Z1FXREFwTnctMjhYSF94a1NibHozWngyOVJNWElJeGU3S0REc0FFcXlfRnpHU1pZR1dkTmI4UzFYWGMzSDJJWXNLeXl6VjFaTktHbm85aDlIOTZn?oc=5",
+      "source": "streamlinefeed.co.ke",
+      "publishedAt": "2026-12-06T16:26:27.000Z",
+      "latestAt": "2026-12-06T16:26:27.000Z",
+      "firstSeenAt": "2026-12-06T16:41:27.849Z",
+      "outlets": 2,
+      "outletNames": [
+        "streamlinefeed.co.ke",
+        "https://streamlinefeed.co.ke/"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "3eda3bf031cc",
       "cat": "weather",
       "kind": "news",
@@ -1025,21 +1070,41 @@
       "score": 1.9
     },
     {
-      "id": "5fab8137d4df",
+      "id": "ae72cd20b1d5",
       "cat": "hacks",
       "kind": "news",
-      "title": "Hackers are advertising the personal data of 10.3 million Woolworths customers on dark web",
-      "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
-      "source": "ABC (Australian Broadcasting Corporation)",
-      "publishedAt": "2026-12-06T15:49:00.000Z",
-      "latestAt": "2026-12-06T23:49:34.000Z",
-      "firstSeenAt": "2026-12-06T23:57:42.181Z",
+      "title": "Standard Chartered restores digital banking services in some countries after outage",
+      "url": "https://www.msn.com/en-us/news/other/standard-chartered-restores-digital-banking-services-in-some-countries-after-outage/ar-AA2iYwZD",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-06T07:00:00.000Z",
+      "latestAt": "2026-12-06T10:26:00.000Z",
+      "firstSeenAt": "2026-12-07T00:42:43.306Z",
+      "outlets": 3,
+      "outletNames": [
+        "Reuters on MSN",
+        "AsiaOne",
+        "AOL"
+      ],
+      "score": 1.82
+    },
+    {
+      "id": "5fe317eb0081",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Communities damaged in Arkansas after a tornado outbreak",
+      "url": "https://www.yahoo.com/news/videos/communities-damaged-arkansas-tornado-outbreak-124208597.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-06T04:42:00.000Z",
+      "latestAt": "2026-12-06T12:48:28.000Z",
+      "firstSeenAt": "2026-12-06T12:55:51.779Z",
       "outlets": 2,
       "outletNames": [
-        "ABC (Australian Broadcasting Corporation)",
-        "ABC News & Headlines – Australian Broadcasting Corporation"
+        "FOX Weather",
+        "Yahoo"
       ],
-      "score": 1.73
+      "score": 1.73,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
     },
     {
       "id": "383611bcce0f",
@@ -1231,23 +1296,6 @@
         "MLQ.ai"
       ],
       "score": 1.55
-    },
-    {
-      "id": "ae72cd20b1d5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Standard Chartered restores digital banking services in some countries after outage",
-      "url": "https://www.msn.com/en-us/news/other/standard-chartered-restores-digital-banking-services-in-some-countries-after-outage/ar-AA2iYwZD",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-06T09:47:37.000Z",
-      "latestAt": "2026-12-06T10:26:00.000Z",
-      "firstSeenAt": "2026-12-07T00:42:43.306Z",
-      "outlets": 2,
-      "outletNames": [
-        "Reuters on MSN",
-        "AsiaOne"
-      ],
-      "score": 1.5
     },
     {
       "id": "7a90fe2d3671",
@@ -1548,6 +1596,38 @@
       "score": 1.16
     },
     {
+      "id": "338d1f7c4e18",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Security Roundup: New AI Guidance, UK Ransomware Proposal and DPP Law Ruling · cyber.hendryadrian.com",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3cG82ZlI4U2FMUWdYSVMzdkJmUXFSNmoyd3FkeTl2Q0FvSGd2Qm95OVBlSmk3R2RRcklj?oc=5",
+      "source": "Howl.Link",
+      "publishedAt": "2026-12-07T00:50:21.000Z",
+      "latestAt": "2026-12-07T00:50:21.000Z",
+      "firstSeenAt": "2026-12-07T00:57:54.205Z",
+      "outlets": 1,
+      "outletNames": [
+        "Howl.Link"
+      ],
+      "score": 1
+    },
+    {
+      "id": "4dee0678fd31",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Exclusive-Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQzRvcW5XQ2JKdjU0eGRMdnlkamtxWF8tU1M3aGZMUG82a1oyRmZ2Wl9xQXU0bEdScndQRFIwaF9ONVZ1UFhPaGUtUjVQNmVBRkEwaldnY0t2UjF4dlFhc1hianVxdGlhTTVMSzE1UWlabDBpS1ZpS2JSeVVMYzJaMkZOM2xod01ybTR5Y2FWdGQ0Mmp6SmFrUy1SN1NqaXZzSDFHNVFpblc4TzZMVVF2WGhzN0ZMbWlxS2ZoVU9YS2xmOC1vZUJYNTlzWVRvYkRGNDNV?oc=5",
+      "source": "StreetInsider",
+      "publishedAt": "2026-12-07T00:48:14.000Z",
+      "latestAt": "2026-12-07T00:48:14.000Z",
+      "firstSeenAt": "2026-12-07T00:57:54.205Z",
+      "outlets": 1,
+      "outletNames": [
+        "StreetInsider"
+      ],
+      "score": 1
+    },
+    {
       "id": "cf106cd9bbe3",
       "cat": "weather",
       "kind": "news",
@@ -1560,22 +1640,6 @@
       "outlets": 1,
       "outletNames": [
         "SSBCrack"
-      ],
-      "score": 1
-    },
-    {
-      "id": "dc1248ec3b9f",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWUluTHR6c1Zrd0M3TXdfSGlKdzYtQnZGUG9PckVPLW9QU3VCVWd5c09YZ1BHZFNwV05uMG0zcG1XVndzVE10QzM2cDhYM0l0bjdnMW5HVXVRZUdkY3RlXzBDWG5wVERwSU90YlQ2aUNfalFkY0w5R2RTckRMTHB5T1VzS3BKUTZiRUZzWWZ4SF9vOGdWYk5FejQ4aEdBLWZJNDhRNUJDQlNvNElsQ0VwOVNtVXhrQ3RiQjBhRXRR?oc=5",
-      "source": "Investing.com India",
-      "publishedAt": "2026-12-07T00:35:29.000Z",
-      "latestAt": "2026-12-07T00:35:29.000Z",
-      "firstSeenAt": "2026-12-07T00:42:43.306Z",
-      "outlets": 1,
-      "outletNames": [
-        "Investing.com India"
       ],
       "score": 1
     },
@@ -1624,22 +1688,6 @@
       "outlets": 1,
       "outletNames": [
         "Information Age | ACS"
-      ],
-      "score": 1
-    },
-    {
-      "id": "8969c86928d4",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Update: Earthquake shakes region close to Pine Valley, CA on Dec. 6 - 2.8 magnitude reported",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyMlV3c0xsY1AxQXFfeTZFRkdTMF8tVW04dXU0R1hROVJMT3VxQkJjN1RlengtamZlUF94NkdWbTJySk1LMjhCUG8xWlNScU8wbkhwWXFHdDA0MkhoX1JoZWlQYnA3d3k2ZV9VNGhvaEhWSU5GcU9Hci0yYzU?oc=5",
-      "source": "Sacramento Bee",
-      "publishedAt": "2026-12-07T00:28:06.000Z",
-      "latestAt": "2026-12-07T00:28:06.000Z",
-      "firstSeenAt": "2026-12-07T00:42:43.306Z",
-      "outlets": 1,
-      "outletNames": [
-        "Sacramento Bee"
       ],
       "score": 1
     },
@@ -1812,40 +1860,6 @@
       "score": 1
     },
     {
-      "id": "40a9bf5a0aa8",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Human testing being used for high impact bird flu strain at bird colony",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUtRU3A1RVROMlZfV1lvNFNxNFk0a0FrU2RYTVhnaFZoT3l4SDhrelVNV1ZLZlZvX1g4V3liWi0xZDhwVG1rRUw5YWdDRGlmaHdoVGpYNGpUZmRXaEM4S18xbkUtd2lESFZGOXBXeWtXZDJ5NmFkMWJCdXB4aXd4c28zdkRhOVdWVzJ0Zmhua01Uc2F2SXAwbWx3QmVJWEtWNFpub0wxVTZ3S2NpRXkycjkySVZ0Zw?oc=5",
-      "source": "ODT",
-      "publishedAt": "2026-12-06T16:32:06.000Z",
-      "latestAt": "2026-12-06T16:32:35.000Z",
-      "firstSeenAt": "2026-12-06T16:41:27.849Z",
-      "outlets": 1,
-      "outletNames": [
-        "ODT"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2a9e2bbffc01",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Gov. Sanders declares state of emergency following Northwest Arkansas tornado outbreak",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmotdEo0blUtTDJzT1piMk5BTkFOempueGh4ZkhkS3pkbkpiQVpMYlNoNV9jXzlJN1IzLWJvV3IzN1c4TjRVVGNFXzR1emJTOHkwWTRmTGlqMEtTeklVczhpZzlaNHFrSnhIb0hQa21Mb21jWTZOSWlacFV4X3hjSTU4TWxpT2N1djF6enV4a0N3c3dPZjFNU0Y4V3ppTTFNSnA3N0hxajZILTV1NENvQWI3RXNIMHI5Y3c?oc=5",
-      "source": "KTLO",
-      "publishedAt": "2026-12-06T16:09:03.000Z",
-      "latestAt": "2026-12-06T16:09:03.000Z",
-      "firstSeenAt": "2026-12-06T16:11:35.708Z",
-      "outlets": 1,
-      "outletNames": [
-        "KTLO"
-      ],
-      "score": 1,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
       "id": "9f90f60bfbdb",
       "cat": "earth",
       "kind": "news",
@@ -1910,22 +1924,6 @@
       "outlets": 1,
       "outletNames": [
         "SSBCrack"
-      ],
-      "score": 1
-    },
-    {
-      "id": "7a5499b9ecce",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Cardano Holders Have a New Reason to Be Bullish Despite the Crypto Crash",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVBjSHZkVzZuUWxheFFPWmhKZmExQmR0UWNEcC1ROEd5WjBhYV9GSjNpQ3NkOVAzWWNhUkNydE9zM25QYU9TWmZQN1R2QXNsRnZCTktEQzQ2dDVZMlFNZDhORmFwVGdBQ19NNFlKdV9laU9GS1dfSjIycXphYXdXSFNOcUI1NmNMX2tvdG1BWU96d1R5UC1IUlZScnFrSllmRVE?oc=5",
-      "source": "CaptainAltcoin",
-      "publishedAt": "2026-12-06T11:26:04.000Z",
-      "latestAt": "2026-12-06T11:36:01.000Z",
-      "firstSeenAt": "2026-12-06T11:40:42.053Z",
-      "outlets": 1,
-      "outletNames": [
-        "CaptainAltcoin"
       ],
       "score": 1
     },
@@ -2040,6 +2038,22 @@
         "Dailymotion on MSN"
       ],
       "score": 0.86
+    },
+    {
+      "id": "8969c86928d4",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Update: Earthquake shakes region close to Pine Valley, CA on Dec. 6 - 2.8 magnitude reported",
+      "url": "https://www.sacbee.com/news/california/earthquakes/article318428204.html",
+      "source": "The Sacramento Bee",
+      "publishedAt": "2026-12-06T08:28:00.000Z",
+      "latestAt": "2026-12-07T00:28:06.000Z",
+      "firstSeenAt": "2026-12-07T00:42:43.306Z",
+      "outlets": 1,
+      "outletNames": [
+        "Sacramento Bee"
+      ],
+      "score": 0.73
     }
   ]
 }
