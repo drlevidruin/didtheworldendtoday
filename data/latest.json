@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-07T23:32:33.578Z",
+  "buildTime": "2026-12-07T23:47:31.403Z",
   "etDate": "2026-12-07",
-  "etStamp": "2026-12-07 18:32 ET",
+  "etStamp": "2026-12-07 18:47 ET",
   "score": 86,
   "fired": [
     "flights",
@@ -52,19 +52,19 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1276,
-  "lastSuccessAt": "2026-12-07T23:32:33.578Z",
+  "headlinesRead": 1297,
+  "lastSuccessAt": "2026-12-07T23:47:31.403Z",
   "rollingFallback": false,
   "cats": {
     "germs": 4,
     "flights": 8,
-    "hacks": 34,
+    "hacks": 33,
     "internet": 4,
-    "weather": 11,
+    "weather": 12,
+    "earth": 4,
     "markets": 6,
     "grid": 15,
     "sun": 3,
-    "earth": 4,
     "space": 3,
     "animals": 4,
     "ai": 4
@@ -190,81 +190,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 949,
+      "count": 969,
       "error": null,
-      "lastOkAt": "2026-12-07T23:32:33.578Z"
+      "lastOkAt": "2026-12-07T23:47:31.403Z"
     },
     "bing": {
       "ok": true,
-      "count": 290,
+      "count": 288,
       "error": null,
-      "lastOkAt": "2026-12-07T23:32:33.578Z"
+      "lastOkAt": "2026-12-07T23:47:31.403Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-07T12:59:53.600Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-07T23:32:33.578Z"
+      "lastOkAt": "2026-12-07T23:47:31.403Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T23:32:33.578Z"
+      "lastOkAt": "2026-12-07T23:47:31.403Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T23:32:33.578Z"
+      "lastOkAt": "2026-12-07T23:47:31.403Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-07T23:32:33.578Z"
+      "lastOkAt": "2026-12-07T23:47:31.403Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-07T23:32:33.578Z"
+      "lastOkAt": "2026-12-07T23:47:31.403Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T23:32:33.578Z"
+      "lastOkAt": "2026-12-07T23:47:31.403Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-07T22:47:22.211Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-07T23:47:31.403Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T23:32:33.578Z"
+      "lastOkAt": "2026-12-07T23:47:31.403Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T23:32:33.578Z"
+      "lastOkAt": "2026-12-07T23:47:31.403Z"
     }
   },
   "stories": [
@@ -522,6 +521,26 @@
       "score": 3.31
     },
     {
+      "id": "63c889e8d920",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Preliminary 3.7-magnitude quake strikes near Manhattan Beach",
+      "url": "https://www.msn.com/en-us/news/other/preliminary-37-magnitude-quake-strikes-near-manhattan-beach/ar-AA2j3Yr9",
+      "source": "ABC7 KABC on MSN",
+      "publishedAt": "2026-12-07T15:06:00.000Z",
+      "latestAt": "2026-12-07T23:24:32.000Z",
+      "firstSeenAt": "2026-12-07T23:32:33.578Z",
+      "outlets": 5,
+      "outletNames": [
+        "ABC7 KABC on MSN",
+        "ABC7 Los Angeles",
+        "CBS News",
+        "Yahoo",
+        "KTLA"
+      ],
+      "score": 2.85
+    },
+    {
       "id": "59e720fb2951",
       "cat": "weather",
       "kind": "news",
@@ -556,26 +575,6 @@
         "The Oklahoman"
       ],
       "score": 2.71
-    },
-    {
-      "id": "fcaeb6615af5",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-07T06:08:07.000Z",
-      "latestAt": "2026-12-07T07:20:00.000Z",
-      "firstSeenAt": "2026-12-07T06:13:37.232Z",
-      "outlets": 3,
-      "outletNames": [
-        "cwibc.co.id",
-        "Yahoo Finance",
-        "Bloomberg.com"
-      ],
-      "trending": 500,
-      "trendTerm": "nvidia stock market",
-      "score": 2.58
     },
     {
       "id": "sig:faa-stop:CLT:2026-12-06",
@@ -706,6 +705,26 @@
         "Beinsure"
       ],
       "score": 2.99
+    },
+    {
+      "id": "fcaeb6615af5",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-07T06:08:07.000Z",
+      "latestAt": "2026-12-07T07:20:00.000Z",
+      "firstSeenAt": "2026-12-07T06:13:37.232Z",
+      "outlets": 3,
+      "outletNames": [
+        "cwibc.co.id",
+        "Yahoo Finance",
+        "Bloomberg.com"
+      ],
+      "trending": 500,
+      "trendTerm": "nvidia stock market",
+      "score": 2.58
     },
     {
       "id": "dc1248ec3b9f",
@@ -896,23 +915,6 @@
       "outletNames": [
         "WV MetroNews",
         "cedarnews.net"
-      ],
-      "score": 1.99
-    },
-    {
-      "id": "342a78ca60ec",
-      "cat": "space",
-      "kind": "news",
-      "title": "China Makes Space History, Collects Samples From Asteroid Suspected To Be Moon Fragment",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWk5zU2pUbF9MV0tnSGNEQUo5REhLVDdvVlQ5QVZUVjFSanFoUm1wUnpLX0QzYWhuZ2otcjc0OGh1Y20xOTlnTlNfVmlSQlB0V2w0T0d0Q3BNM0luTmRfY1BzN2gyUWpSSFNEZG52b18wZ2FwSklCNkdJRTF2LVpCeGxWaEhySzUxekFEVjNGeUVFY1JDcm1MZHZtNy1nWDR3YkstWFk3ZXZXLVY4UWlpSnRpUXJSQUxqWmVGVF8yNzlGQQ?oc=5",
-      "source": "NDTV",
-      "publishedAt": "2026-12-07T07:08:30.000Z",
-      "latestAt": "2026-12-07T11:30:21.000Z",
-      "firstSeenAt": "2026-12-07T07:28:53.355Z",
-      "outlets": 2,
-      "outletNames": [
-        "NDTV",
-        "Business Standard"
       ],
       "score": 1.99
     },
@@ -1157,6 +1159,23 @@
       "score": 2.23
     },
     {
+      "id": "342a78ca60ec",
+      "cat": "space",
+      "kind": "news",
+      "title": "China Makes Space History, Collects Samples From Asteroid Suspected To Be Moon Fragment",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWk5zU2pUbF9MV0tnSGNEQUo5REhLVDdvVlQ5QVZUVjFSanFoUm1wUnpLX0QzYWhuZ2otcjc0OGh1Y20xOTlnTlNfVmlSQlB0V2w0T0d0Q3BNM0luTmRfY1BzN2gyUWpSSFNEZG52b18wZ2FwSklCNkdJRTF2LVpCeGxWaEhySzUxekFEVjNGeUVFY1JDcm1MZHZtNy1nWDR3YkstWFk3ZXZXLVY4UWlpSnRpUXJSQUxqWmVGVF8yNzlGQQ?oc=5",
+      "source": "NDTV",
+      "publishedAt": "2026-12-07T07:08:30.000Z",
+      "latestAt": "2026-12-07T11:30:21.000Z",
+      "firstSeenAt": "2026-12-07T07:28:53.355Z",
+      "outlets": 2,
+      "outletNames": [
+        "NDTV",
+        "Business Standard"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "a7db903e7dc0",
       "cat": "weather",
       "kind": "news",
@@ -1208,6 +1227,23 @@
       "score": 1.98,
       "quiet": true,
       "quietReason": "headline mentions tornado"
+    },
+    {
+      "id": "20f321b6aad1",
+      "cat": "weather",
+      "kind": "news",
+      "title": "December hailstorm keeps Oklahoma roofers busy",
+      "url": "https://www.yahoo.com/news/weather-news/articles/december-hailstorm-keeps-oklahoma-roofers-222105902.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-07T02:15:00.000Z",
+      "latestAt": "2026-12-07T14:21:00.000Z",
+      "firstSeenAt": "2026-12-07T02:43:00.583Z",
+      "outlets": 2,
+      "outletNames": [
+        "KOKH",
+        "Yahoo"
+      ],
+      "score": 1.98
     },
     {
       "id": "2965af70acd9",
@@ -1382,6 +1418,23 @@
       "score": 1.74
     },
     {
+      "id": "efc8c0555cff",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.7 magnitude quake hits off of Manhattan Beach coast",
+      "url": "https://www.dailynews.com/2026/12/07/3-7-magnitude-quake-hits-off-of-manhattan-beach-coast/",
+      "source": "Los Angeles Daily News",
+      "publishedAt": "2026-12-07T15:41:00.000Z",
+      "latestAt": "2026-12-07T23:41:42.000Z",
+      "firstSeenAt": "2026-12-07T23:47:31.403Z",
+      "outlets": 2,
+      "outletNames": [
+        "Los Angeles Daily News",
+        "Daily Breeze"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "50d589ab4da4",
       "cat": "weather",
       "kind": "news",
@@ -1431,23 +1484,6 @@
         "blue News"
       ],
       "score": 1.73
-    },
-    {
-      "id": "63c889e8d920",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Preliminary 3.7-magnitude quake strikes near Manhattan Beach",
-      "url": "https://www.msn.com/en-us/news/other/preliminary-37-magnitude-quake-strikes-near-manhattan-beach/ar-AA2j3Yr9",
-      "source": "ABC7 KABC on MSN",
-      "publishedAt": "2026-12-07T15:13:07.000Z",
-      "latestAt": "2026-12-07T23:24:32.000Z",
-      "firstSeenAt": "2026-12-07T23:32:33.578Z",
-      "outlets": 2,
-      "outletNames": [
-        "ABC7 KABC on MSN",
-        "ABC7 Los Angeles"
-      ],
-      "score": 1.72
     },
     {
       "id": "53de8e37b438",
@@ -1760,6 +1796,24 @@
       "score": 1.43
     },
     {
+      "id": "36b7c5843db8",
+      "cat": "weather",
+      "kind": "news",
+      "title": "From tornadoes to DVD-sized hail: A look back at Oklahoma’s record-breaking December storms",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSEVZMzhyR2RqZ01XY3A5SWFQY29tRXZnbWluNFA2QUo4LWxBbW9LTnBjb2VFYVBYTDgtNWNyLUk2aTUzaDYyUGRBY083NzFDd1ZpWGZNRE1wOGpMNnROV2gtdXpxVFJBcC1KYTFXYVFta0hZZ2lhN3MtdE1oMWpVdHB3RUpxQnFzWWNkaQ?oc=5",
+      "source": "KOCO",
+      "publishedAt": "2026-12-07T23:37:00.000Z",
+      "latestAt": "2026-12-07T23:37:00.000Z",
+      "firstSeenAt": "2026-12-07T23:47:31.403Z",
+      "outlets": 1,
+      "outletNames": [
+        "KOCO"
+      ],
+      "score": 1.4,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
+    },
+    {
       "id": "c2fd2052f4a1",
       "cat": "grid",
       "kind": "news",
@@ -1855,40 +1909,6 @@
         "The Straits Times"
       ],
       "score": 1.4
-    },
-    {
-      "id": "40e2a1db5270",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Millions of Woolworths customers' private details listed for sale in 'worst' Australian data breach",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSjBwSkZzYVUyMW50b0tLZlVCUHpGU1lYdkx2c3lST3NGN0Z3MWZMS1VTakJZOS1CMktqNWIyNlFqOVlRcHBMNFlzZjlsZmFHVVJwSGlST18xOUZYTjV3Wk5DWkJadFR1bTVjQnpDWi1jSGVBRGVSZnpwVzByUGVlYWxMNk9pdXQwaG1VVlFhZ0ZyU2E1SUx0YjA3MVF4Qmh5LWtJOHFuRTNjZDlhdXZFZThoMkJmcDl6QnpsOU1YanB4NlNINEc4UXpaUm9yNk4zZll3?oc=5",
-      "source": "Yahoo News Australia",
-      "publishedAt": "2026-12-07T01:32:00.000Z",
-      "latestAt": "2026-12-07T01:32:00.000Z",
-      "firstSeenAt": "2026-12-07T01:42:54.758Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo News Australia"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "4533c53e7f2f",
-      "cat": "weather",
-      "kind": "news",
-      "title": "NWS confirms 9 tornadoes and record-breaking hail across Oklahoma, Texas",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ3NETEpUOUZHZG1Lamt2Qi1nVGZMRGJMa2ZXQW9sLVFfMVNFLTNkbVpnQW44dkl1a25FZmxwek5yZy00NTJ6TTFKd3paSHB4d21EaVFaUG5vS2Z1dUFWbUh4ZERXeF9UQjJzbTJzdjM1eG5PV0F3V0F3a19FVFRSQnJCRU04ZHdRVVk5TC1ZTmx1eVR0Y3dPTzY1WmJieGRkckFDS2QzZzA0RmJoYkF2Z3lEUzBnQdIBtgFBVV95cUxNZ3NETEpUOUZHZG1Lamt2Qi1nVGZMRGJMa2ZXQW9sLVFfMVNFLTNkbVpnQW44dkl1a25FZmxwek5yZy00NTJ6TTFKd3paSHB4d21EaVFaUG5vS2Z1dUFWbUh4ZERXeF9UQjJzbTJzdjM1eG5PV0F3V0F3a19FVFRSQnJCRU04ZHdRVVk5TC1ZTmx1eVR0Y3dPTzY1WmJieGRkckFDS2QzZzA0RmJoYkF2Z3lEUzBnQQ?oc=5",
-      "source": "KSWO 7News",
-      "publishedAt": "2026-12-07T22:41:18.000Z",
-      "latestAt": "2026-12-07T22:41:18.000Z",
-      "firstSeenAt": "2026-12-07T23:17:37.738Z",
-      "outlets": 1,
-      "outletNames": [
-        "KSWO 7News"
-      ],
-      "score": 1.39,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "e8e5e790ce83",
@@ -2023,22 +2043,6 @@
         "LiveChennai"
       ],
       "score": 1
-    },
-    {
-      "id": "01b49f30278c",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Ibu Volcano Volcanic Ash Advisory: ERUPTION REP AT 07/0630Z EST VA DTG: 07/1040Z",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ0tReTRzYlFFQWkwQmJMZUtlR1RpRlgzQ3lmNkk3MVZyc3dtM0VfbWdXZVYwRktQVk9zVUtPc1FRWjFXcHdxd0lzYTZfMWFyUWdIWjZCUVZ3LXVnYktWbEdSVUFMcW9XamR2Y0UyTEt1MW1uMXMtbU9DdXFoNTFSMDI2QQ?oc=5",
-      "source": "Volcano Discovery",
-      "publishedAt": "2026-12-07T11:03:45.000Z",
-      "latestAt": "2026-12-07T18:57:29.000Z",
-      "firstSeenAt": "2026-12-07T11:29:30.993Z",
-      "outlets": 1,
-      "outletNames": [
-        "Volcano Discovery"
-      ],
-      "score": 0.99
     },
     {
       "id": "6358ba206a73",
