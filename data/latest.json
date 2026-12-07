@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-07T17:31:15.981Z",
+  "buildTime": "2026-12-07T17:46:20.222Z",
   "etDate": "2026-12-07",
-  "etStamp": "2026-12-07 12:31 ET",
+  "etStamp": "2026-12-07 12:46 ET",
   "score": 94,
   "fired": [
     "flights",
@@ -57,16 +57,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 519,
-  "lastSuccessAt": "2026-12-07T17:31:15.981Z",
+  "headlinesRead": 399,
+  "lastSuccessAt": "2026-12-07T17:46:20.222Z",
   "rollingFallback": false,
   "cats": {
     "germs": 4,
-    "flights": 9,
+    "flights": 8,
     "internet": 4,
     "space": 4,
     "markets": 6,
-    "hacks": 38,
+    "hacks": 39,
     "weather": 8,
     "grid": 11,
     "ai": 5,
@@ -76,10 +76,10 @@
   },
   "vital": {
     "quake": {
-      "mag": 5.2,
-      "place": "57 km NW of Baa, Indonesia",
-      "time": "2026-12-06T17:33:57.347Z",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r",
+      "mag": 5,
+      "place": "133 km ENE of Diego de Almagro, Chile",
+      "time": "2026-12-07T13:12:14.683Z",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m",
       "pager": null,
       "tsunami": false
     },
@@ -189,81 +189,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 197,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 7 of 26 queries)",
-      "lastOkAt": "2026-12-07T17:31:15.981Z"
+      "count": 75,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 5 of 26 queries)",
+      "lastOkAt": "2026-12-07T17:46:20.222Z"
     },
     "bing": {
       "ok": true,
-      "count": 284,
+      "count": 285,
       "error": null,
-      "lastOkAt": "2026-12-07T17:31:15.981Z"
+      "lastOkAt": "2026-12-07T17:46:20.222Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-07T12:59:53.600Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-07T17:31:15.981Z"
+      "lastOkAt": "2026-12-07T17:46:20.222Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T17:31:15.981Z"
+      "lastOkAt": "2026-12-07T17:46:20.222Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T17:31:15.981Z"
+      "lastOkAt": "2026-12-07T17:46:20.222Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-07T17:31:15.981Z"
+      "lastOkAt": "2026-12-07T17:46:20.222Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T17:31:15.981Z"
+      "lastOkAt": "2026-12-07T17:46:20.222Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T17:31:15.981Z"
+      "lastOkAt": "2026-12-07T17:46:20.222Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-07T16:46:01.128Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-07T17:46:20.222Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T17:31:15.981Z"
+      "lastOkAt": "2026-12-07T17:46:20.222Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T17:31:15.981Z"
+      "lastOkAt": "2026-12-07T17:46:20.222Z"
     }
   },
   "stories": [
@@ -556,29 +555,6 @@
       "score": 2.58
     },
     {
-      "id": "sig:faa-stop:ORD:2026-12-06",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at ORD (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-06T17:41:40.635Z",
-      "latestAt": "2026-12-06T17:41:40.635Z",
-      "firstSeenAt": "2026-12-06T17:41:40.635Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "ORD",
-        "hub": true,
-        "nationwide": false,
-        "reason": "low ceilings"
-      }
-    },
-    {
       "id": "sig:faa-stop:TEB:2026-12-07",
       "cat": "flights",
       "kind": "signal",
@@ -622,6 +598,29 @@
         "hub": false,
         "nationwide": false,
         "reason": "wind"
+      }
+    },
+    {
+      "id": "sig:faa-stop:TEB:2026-12-06",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TEB (airport volume)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-06T20:42:08.508Z",
+      "latestAt": "2026-12-06T20:42:08.508Z",
+      "firstSeenAt": "2026-12-06T20:42:08.508Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TEB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "airport volume"
       }
     },
     {
@@ -889,29 +888,6 @@
       "score": 1.84
     },
     {
-      "id": "sig:faa-stop:TEB:2026-12-06",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TEB (airport volume)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-06T20:42:08.508Z",
-      "latestAt": "2026-12-06T20:42:08.508Z",
-      "firstSeenAt": "2026-12-06T20:42:08.508Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TEB",
-        "hub": false,
-        "nationwide": false,
-        "reason": "airport volume"
-      }
-    },
-    {
       "id": "058149172da4",
       "cat": "hacks",
       "kind": "news",
@@ -983,6 +959,25 @@
       "score": 2.41
     },
     {
+      "id": "c8824c183994",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "South Africa’s ports operator races to restore container terminal operations after cyberattack",
+      "url": "https://apnews.com/article/south-africa-transnet-port-terminal-cyberattack-8644ef394b3d377544347d763edb3111",
+      "source": "Associated Press News",
+      "publishedAt": "2026-12-07T04:07:00.000Z",
+      "latestAt": "2026-12-07T17:11:47.000Z",
+      "firstSeenAt": "2026-12-07T17:16:15.267Z",
+      "outlets": 4,
+      "outletNames": [
+        "Associated Press News",
+        "The Killeen Daily Herald",
+        "The Edwardsville Intelligencer",
+        "U.S. News & World Report"
+      ],
+      "score": 2.34
+    },
+    {
       "id": "e435c9d156fa",
       "cat": "hacks",
       "kind": "news",
@@ -1017,24 +1012,6 @@
         "The Australian"
       ],
       "score": 2.33
-    },
-    {
-      "id": "c8824c183994",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "South Africa’s ports operator races to restore container terminal operations after cyberattack",
-      "url": "https://apnews.com/article/south-africa-transnet-port-terminal-cyberattack-8644ef394b3d377544347d763edb3111",
-      "source": "Associated Press News",
-      "publishedAt": "2026-12-07T09:07:43.000Z",
-      "latestAt": "2026-12-07T17:11:47.000Z",
-      "firstSeenAt": "2026-12-07T17:16:15.267Z",
-      "outlets": 3,
-      "outletNames": [
-        "Associated Press News",
-        "The Killeen Daily Herald",
-        "The Edwardsville Intelligencer"
-      ],
-      "score": 2.23
     },
     {
       "id": "9e216d254fcb",
@@ -1431,6 +1408,22 @@
         "The Straits Times"
       ],
       "score": 1.46
+    },
+    {
+      "id": "49c0e9bccb9c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "From JPMorgan to LG: Tracking Global Cyberattacks and Outages",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-07T17:34:57.000Z",
+      "latestAt": "2026-12-07T17:34:57.000Z",
+      "firstSeenAt": "2026-12-07T17:46:20.222Z",
+      "outlets": 1,
+      "outletNames": [
+        "Bloomberg"
+      ],
+      "score": 1.4
     },
     {
       "id": "435142ff626d",
