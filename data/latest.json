@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-07T02:43:00.583Z",
+  "buildTime": "2026-12-07T02:58:03.793Z",
   "etDate": "2026-12-06",
-  "etStamp": "2026-12-06 21:43 ET",
+  "etStamp": "2026-12-06 21:58 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -51,17 +51,17 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1029,
-  "lastSuccessAt": "2026-12-07T02:43:00.583Z",
+  "headlinesRead": 1006,
+  "lastSuccessAt": "2026-12-07T02:58:03.793Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 30,
+    "hacks": 29,
     "flights": 15,
     "space": 1,
     "weather": 18,
     "markets": 4,
     "germs": 4,
-    "animals": 3,
+    "animals": 4,
     "grid": 12,
     "earth": 4,
     "sun": 4,
@@ -92,13 +92,7 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "CLT",
-          "hub": true,
-          "reason": "thunderstorms"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
       "groundDelays": 2,
       "closures": 2,
@@ -189,20 +183,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 741,
+      "count": 748,
       "error": null,
-      "lastOkAt": "2026-12-07T02:43:00.583Z"
+      "lastOkAt": "2026-12-07T02:58:03.793Z"
     },
     "bing": {
       "ok": true,
-      "count": 253,
-      "error": null,
-      "lastOkAt": "2026-12-07T02:43:00.583Z"
+      "count": 224,
+      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-07T02:58:03.793Z"
     },
     "gdelt": {
       "ok": false,
@@ -214,55 +208,56 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-07T02:43:00.583Z"
+      "lastOkAt": "2026-12-07T02:58:03.793Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T02:43:00.583Z"
+      "lastOkAt": "2026-12-07T02:58:03.793Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T02:43:00.583Z"
+      "lastOkAt": "2026-12-07T02:58:03.793Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-07T02:43:00.583Z"
+      "lastOkAt": "2026-12-07T02:58:03.793Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T02:43:00.583Z"
+      "lastOkAt": "2026-12-07T02:58:03.793Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T02:43:00.583Z"
+      "lastOkAt": "2026-12-07T02:58:03.793Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T02:43:00.583Z"
+      "lastOkAt": "2026-12-07T02:43:00.583Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T02:43:00.583Z"
+      "lastOkAt": "2026-12-07T02:58:03.793Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T02:43:00.583Z"
+      "lastOkAt": "2026-12-07T02:58:03.793Z"
     }
   },
   "stories": [
@@ -274,9 +269,9 @@
       "url": "https://investinglive.com/stocks/lg-energy-solution-halts-global-battery-production-after-cyberattack-shares-fall-5-5/",
       "source": "investinglive",
       "publishedAt": "2026-12-06T13:16:00.000Z",
-      "latestAt": "2026-12-07T02:16:41.000Z",
+      "latestAt": "2026-12-07T02:43:02.000Z",
       "firstSeenAt": "2026-12-07T01:42:54.758Z",
-      "outlets": 20,
+      "outlets": 23,
       "outletNames": [
         "KED Global",
         "Bloomberg",
@@ -297,9 +292,12 @@
         "Independent Journal Review",
         "Moneycontrol",
         "MSN",
-        "Investing.com"
+        "Investing.com",
+        "CNA",
+        "Business Standard",
+        "Korea JoongAng Daily"
       ],
-      "score": 5.9
+      "score": 6.13
     },
     {
       "id": "sig:faa-stop:CLT:2026-12-06",
@@ -397,6 +395,31 @@
       "score": 3.99
     },
     {
+      "id": "67b846dc918b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Standard Chartered restores digital banking services in some countries after outage",
+      "url": "https://www.msn.com/en-us/news/other/standard-chartered-restores-digital-banking-services-in-some-countries-after-outage/ar-AA2iYwZD",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-06T07:00:00.000Z",
+      "latestAt": "2026-12-07T02:40:00.000Z",
+      "firstSeenAt": "2026-12-06T16:41:27.849Z",
+      "outlets": 10,
+      "outletNames": [
+        "streamlinefeed.co.ke",
+        "https://streamlinefeed.co.ke/",
+        "Reuters on MSN",
+        "AsiaOne",
+        "AOL",
+        "Bloomberg",
+        "The Edge Singapore",
+        "The Straits Times",
+        "Moneycontrol",
+        "The Edge Malaysia"
+      ],
+      "score": 3.62
+    },
+    {
       "id": "sig:asteroid:2026-XV1:2026-12-07",
       "cat": "space",
       "kind": "signal",
@@ -419,29 +442,6 @@
         "size": "a bus",
         "at": "2026-12-07T22:44:00.000Z"
       }
-    },
-    {
-      "id": "67b846dc918b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Standard Chartered restores digital banking services in some countries after outage",
-      "url": "https://www.msn.com/en-us/news/other/standard-chartered-restores-digital-banking-services-in-some-countries-after-outage/ar-AA2iYwZD",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-06T07:00:00.000Z",
-      "latestAt": "2026-12-07T02:40:00.000Z",
-      "firstSeenAt": "2026-12-06T16:41:27.849Z",
-      "outlets": 8,
-      "outletNames": [
-        "streamlinefeed.co.ke",
-        "https://streamlinefeed.co.ke/",
-        "Reuters on MSN",
-        "AsiaOne",
-        "AOL",
-        "Bloomberg",
-        "The Edge Singapore",
-        "The Straits Times"
-      ],
-      "score": 3.35
     },
     {
       "id": "ba0e35fe41bd",
@@ -640,16 +640,17 @@
       "publishedAt": "2026-12-06T11:47:00.000Z",
       "latestAt": "2026-12-07T02:10:22.000Z",
       "firstSeenAt": "2026-12-07T00:57:54.205Z",
-      "outlets": 6,
+      "outlets": 7,
       "outletNames": [
         "StreetInsider",
         "CNBC",
         "WSAU",
         "WKZO",
         "Reuters on MSN",
-        "The Economic Times"
+        "The Economic Times",
+        "The Korea Times"
       ],
-      "score": 2.8
+      "score": 2.97
     },
     {
       "id": "5fab8137d4df",
@@ -947,6 +948,43 @@
         "Townsville Bulletin"
       ],
       "score": 2.57
+    },
+    {
+      "id": "4770d56f9b7c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Standard Chartered Digital Banking Outage Hits Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM3BWUmFacmI1RS02eW41REl5WjNzblVBaGdQdmVHeVdIZXFHLUFPckN2RUZIekhzRmpfckxPVllIajJZS2ZXY0p5X0lZMVFkUE84dW5Ob3RjVkMxOVNJTmZ2T1VPZW5zTEVuNkdKWEhQQ0owV1ZEMnlJZE1yaXY0QXNyd2RJYzUyWDB6TS1IWVdmTURWU0IzRjJyalJxXzBhQU56a0pEQlpPTW1ZQnVsYzczTVpqLVM2NnB3NHNBeEtEVkc1?oc=5",
+      "source": "UrduPoint",
+      "publishedAt": "2026-12-06T08:40:01.000Z",
+      "latestAt": "2026-12-06T16:25:26.000Z",
+      "firstSeenAt": "2026-12-07T02:58:03.793Z",
+      "outlets": 5,
+      "outletNames": [
+        "UrduPoint",
+        "Dawan Africa",
+        "The Mt Kenya Times",
+        "bsinews.id",
+        "Limapagi"
+      ],
+      "score": 2.31
+    },
+    {
+      "id": "e1dc778208ad",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyber criminals leak stolen Woolworths customer details online following massive database hack",
+      "url": "https://www.news.com.au/technology/online/hacking/cyber-criminals-leak-stolen-woolworths-customer-details-online-following-massive-database-hack/news-story/d7523284c961aa3a66184592c5cf2456",
+      "source": "news.com.au",
+      "publishedAt": "2026-12-06T15:06:00.000Z",
+      "latestAt": "2026-12-06T17:57:00.000Z",
+      "firstSeenAt": "2026-12-07T02:25:39.122Z",
+      "outlets": 2,
+      "outletNames": [
+        "news.com.au",
+        "The Australian"
+      ],
+      "score": 2.27
     },
     {
       "id": "524cde9ac1e2",
@@ -1621,20 +1659,20 @@
       "score": 1.16
     },
     {
-      "id": "e1dc778208ad",
-      "cat": "hacks",
+      "id": "b585e3a42956",
+      "cat": "grid",
       "kind": "news",
-      "title": "Cyber criminals leak stolen Woolworths customer details online following massive database hack",
-      "url": "https://www.news.com.au/technology/online/hacking/cyber-criminals-leak-stolen-woolworths-customer-details-online-following-massive-database-hack/news-story/d7523284c961aa3a66184592c5cf2456",
-      "source": "news.com.au",
-      "publishedAt": "2026-12-06T15:06:00.000Z",
-      "latestAt": "2026-12-06T15:06:00.000Z",
-      "firstSeenAt": "2026-12-07T02:25:39.122Z",
+      "title": "Harvey brings light to Hilton to earn 10th victory amidst power outage",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGxxWHhNM2hZU3JtMlR5X2lZVmNpV3I0aHhEamwwZENMTDZxeTVDQlJVMWs0Q2JfdWVGYmI5amhMbmk3d0NoZFVYSHFWWkd6MjVjNjE5eV9XcUVtNWhPYXhJejhXaGhBOTZQY0hVNmxQREdGQVV6OEstQ2JVbm9sTjR4WThCMXZDUWtKZjJTYTZYZXBfckxIYTJtaTVTaTMxX0hPaDRWUl9YOGVmNHVJa2Rn?oc=5",
+      "source": "Iowa State Daily",
+      "publishedAt": "2026-12-07T02:54:56.000Z",
+      "latestAt": "2026-12-07T02:54:56.000Z",
+      "firstSeenAt": "2026-12-07T02:58:03.793Z",
       "outlets": 1,
       "outletNames": [
-        "news.com.au"
+        "Iowa State Daily"
       ],
-      "score": 1.14
+      "score": 1
     },
     {
       "id": "a2b2809d3f91",
@@ -1851,54 +1889,6 @@
       "score": 1
     },
     {
-      "id": "adae0bf34842",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Original Power Calls for 40-Degree Power Cut Ban",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNckFFUk5ucE1jQzNfSnhiZjgwdUs5YnNDQUd5UXQzYTBSbDBZSUlrV2NMTnBTVUdxNUtmR0FBT1FXaXo5cVdUamRmQmNLUXNpanNXRjdyUktoWkxkSzhESjJBTngtUW9rNHZlazdWamxLUS0xRHhJWGtHZUY5MFJ4Nks1OF9hbEJ1bU5fWUxqMzlvd3Z5X1gydw?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "2026-12-06T21:15:00.000Z",
-      "latestAt": "2026-12-06T21:15:00.000Z",
-      "firstSeenAt": "2026-12-06T21:27:13.137Z",
-      "outlets": 1,
-      "outletNames": [
-        "Wisevoter"
-      ],
-      "score": 1
-    },
-    {
-      "id": "d6da313e0e4c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "NATO simulates Europe-wide cyberattack in largest-ever digital defense drills",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb05IVGl6M0ZvX0c4ajNSQWNpekFNdDJhbmR2MEIzNzVjZ2VVMmJMT1RtSE1xWFZWZkNDdFdzNWd6X3FseXRvdjRNNkhqM0JnYUhXYTBKYUVMdGRIcnE5NjJ2RVRvLXJuVlNyV3dvR25CUWJ3dXNEQjJEaTB4Y1VKdHJyUXhsaVlaOVgxYVRVbmY?oc=5",
-      "source": "TVP World",
-      "publishedAt": "2026-12-06T19:00:00.000Z",
-      "latestAt": "2026-12-06T19:00:00.000Z",
-      "firstSeenAt": "2026-12-06T19:11:54.594Z",
-      "outlets": 1,
-      "outletNames": [
-        "TVP World"
-      ],
-      "score": 1
-    },
-    {
-      "id": "5cccfd338b95",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "GTA 6 Hackers Discover a Fully Detailed Liberty City Map, Potentially Hinting at Future Expansions",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nMkxjZF9paG5VQlZBVDNUS0diX2FiNVdiM05MaVd3Qi1JZk4teTZKTjNiemRRV3BMWHFlRzlQRWVXWVVINDRXMTRDM2dpbW94Z21KTWhRdktGWE5uSXRZeWtUeW55ZVdibm16S3VrUm42SDZk?oc=5",
-      "source": "NoobFeed",
-      "publishedAt": "2026-12-06T18:56:47.000Z",
-      "latestAt": "2026-12-06T18:57:23.000Z",
-      "firstSeenAt": "2026-12-06T19:11:54.594Z",
-      "outlets": 1,
-      "outletNames": [
-        "NoobFeed"
-      ],
-      "score": 1
-    },
-    {
       "id": "9f90f60bfbdb",
       "cat": "earth",
       "kind": "news",
@@ -2077,6 +2067,22 @@
         "Dailymotion on MSN"
       ],
       "score": 0.86
+    },
+    {
+      "id": "d28c512ab132",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Authorities Locate Escaped 'Man-Eater' Tiger Near Vandalur Zoo in India",
+      "url": "https://www.yahoo.com/news/world/articles/authorities-locate-escaped-man-eater-233002214.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-06T15:30:00.000Z",
+      "latestAt": "2026-12-06T15:30:00.000Z",
+      "firstSeenAt": "2026-12-07T02:58:03.793Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
+      ],
+      "score": 0.81
     }
   ]
 }
