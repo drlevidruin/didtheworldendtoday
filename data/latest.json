@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-07T01:42:54.758Z",
+  "buildTime": "2026-12-07T01:57:55.407Z",
   "etDate": "2026-12-06",
-  "etStamp": "2026-12-06 20:42 ET",
+  "etStamp": "2026-12-06 20:57 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -51,12 +51,12 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1011,
-  "lastSuccessAt": "2026-12-07T01:42:54.758Z",
+  "headlinesRead": 827,
+  "lastSuccessAt": "2026-12-07T01:57:55.407Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 13,
-    "hacks": 29,
+    "hacks": 28,
+    "flights": 14,
     "space": 1,
     "weather": 19,
     "markets": 4,
@@ -96,7 +96,7 @@
         {
           "airport": "YYZ",
           "hub": false,
-          "reason": "wind"
+          "reason": "airport volume"
         },
         {
           "airport": "ATL",
@@ -199,15 +199,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 726,
+      "count": 738,
       "error": null,
-      "lastOkAt": "2026-12-07T01:42:54.758Z"
+      "lastOkAt": "2026-12-07T01:57:55.407Z"
     },
     "bing": {
       "ok": true,
-      "count": 252,
-      "error": null,
-      "lastOkAt": "2026-12-07T01:42:54.758Z"
+      "count": 55,
+      "error": "5 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
+      "lastOkAt": "2026-12-07T01:57:55.407Z"
     },
     "gdelt": {
       "ok": false,
@@ -219,37 +219,37 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-07T01:42:54.758Z"
+      "lastOkAt": "2026-12-07T01:57:55.407Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T01:42:54.758Z"
+      "lastOkAt": "2026-12-07T01:57:55.407Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T01:42:54.758Z"
+      "lastOkAt": "2026-12-07T01:57:55.407Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-07T01:42:54.758Z"
+      "lastOkAt": "2026-12-07T01:57:55.407Z"
     },
     "faa": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-07T01:42:54.758Z"
+      "lastOkAt": "2026-12-07T01:57:55.407Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T01:42:54.758Z"
+      "lastOkAt": "2026-12-07T01:57:55.407Z"
     },
     "x": {
       "ok": true,
@@ -260,18 +260,39 @@
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T01:42:54.758Z"
+      "lastOkAt": "2026-12-07T01:57:55.407Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T01:42:54.758Z"
+      "lastOkAt": "2026-12-07T01:57:55.407Z"
     }
   },
   "stories": [
+    {
+      "id": "3c856319dcd9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "LG Energy Solution Halts Global Output After Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGFOb3Zyclk0Slo4U0pvTW80RHN4bXdRN21yQng4emJONl9Qb3dUSjhtQ21oWVJFSzdVUWE2VlRGRXRrbkNSR2RmZHhQZzR3eXhQSU9KekZqeGEwOGZuQng2NkVpeWZrTVpvQkhTR0FKeVM5V3N5WlFFc1RXcFp1QzNmUFdxenBJR2dfc3pfRThZYjBPNk00bmg3N29velh0?oc=5",
+      "source": "Seoul Economic Daily",
+      "publishedAt": "2026-12-07T01:12:10.000Z",
+      "latestAt": "2026-12-07T01:53:10.000Z",
+      "firstSeenAt": "2026-12-07T01:42:54.758Z",
+      "outlets": 6,
+      "outletNames": [
+        "KED Global",
+        "Bloomberg",
+        "mnews.sbs.co.kr",
+        "Seoul Economic Daily",
+        "investingLive",
+        "Startup Fortune"
+      ],
+      "score": 4.98
+    },
     {
       "id": "sig:faa-stop:ATL:2026-12-06",
       "cat": "flights",
@@ -433,60 +454,41 @@
       "quietReason": "headline mentions tornado"
     },
     {
-      "id": "a154f59167bc",
+      "id": "6780f1c1d44b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Battery maker LG Energy Solution suspends plants globally over cyberattack",
+      "url": "https://www.msn.com/en-us/technology/renewable-energy/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack/ar-AA2iZg0t",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-06T17:15:32.000Z",
+      "latestAt": "2026-12-07T01:53:00.000Z",
+      "firstSeenAt": "2026-12-07T01:42:54.758Z",
+      "outlets": 5,
+      "outletNames": [
+        "Reuters on MSN",
+        "The Korea Times",
+        "marketscreener.com",
+        "cedarnews.net",
+        "The Straits Times"
+      ],
+      "score": 2.85
+    },
+    {
+      "id": "e3c103ad3b3d",
       "cat": "weather",
       "kind": "news",
-      "title": "Massive hail from severe storms in Oklahoma City metro smash out car windows",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ21ZOHd3NXVHRDZheDFFS3hvNkJRR25QU3NHbFF1OGxITnI1VDh5QncyNVJzdlRUa2dCWlB3cjNyMXBoUjE2VjVVR3I5MFBKNWtpTDBrcElqb0pzaWxCSjRoMGFHWXMzREt1bXptUzRjVzJVbjJVS29XcUJyYW1Zd2tkZ1c1cWs3SW9rVEdOdVpjUzFlOVZr?oc=5",
+      "title": "Massive hail from severe storms damages cars across the Oklahoma City metro",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjJaMDVfbWJfcV9hQmE2UEFGYTlIeWI3T2UzLWV2SjBtSGZWQUtBb0E4RVYzYmVwN2ZBYmhIbHVHMjZCNHJ4MDF5bnFOSFRiR0owczFSaEF0TGt3bVk5SkVrcU9hcWh6c3g2dC02WnZlLVVwUnhjQTAwVTJoN29pTEdzZk42TG9oMlVzNFdSRmhESkZ1ZWtoU1cxRFdyUQ?oc=5",
       "source": "KOCO",
-      "publishedAt": "2026-12-06T01:57:00.000Z",
-      "latestAt": "2026-12-06T01:57:00.000Z",
-      "firstSeenAt": "2026-12-06T02:09:11.335Z",
+      "publishedAt": "2026-12-06T15:59:12.000Z",
+      "latestAt": "2026-12-06T16:13:00.000Z",
+      "firstSeenAt": "2026-12-06T16:26:28.367Z",
       "outlets": 2,
       "outletNames": [
         "KOCO",
         "Yahoo"
       ],
-      "score": 2.79
-    },
-    {
-      "id": "5fab8137d4df",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers are advertising the personal data of 10.3 million Woolworths customers on dark web",
-      "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
-      "source": "ABC (Australian Broadcasting Corporation)",
-      "publishedAt": "2026-12-06T15:49:00.000Z",
-      "latestAt": "2026-12-07T00:48:46.000Z",
-      "firstSeenAt": "2026-12-06T23:57:42.181Z",
-      "outlets": 4,
-      "outletNames": [
-        "ABC (Australian Broadcasting Corporation)",
-        "ABC News & Headlines – Australian Broadcasting Corporation",
-        "MLQ.ai",
-        "RNZ"
-      ],
-      "score": 2.59
-    },
-    {
-      "id": "4dee0678fd31",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
-      "url": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-06T11:47:00.000Z",
-      "latestAt": "2026-12-07T01:00:16.000Z",
-      "firstSeenAt": "2026-12-07T00:57:54.205Z",
-      "outlets": 5,
-      "outletNames": [
-        "StreetInsider",
-        "CNBC",
-        "WSAU",
-        "WKZO",
-        "Reuters on MSN"
-      ],
-      "score": 2.59
+      "score": 2.78
     },
     {
       "id": "dc1248ec3b9f",
@@ -618,21 +620,43 @@
       }
     },
     {
-      "id": "e3c103ad3b3d",
-      "cat": "weather",
+      "id": "5fab8137d4df",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Massive hail from severe storms damages cars across the Oklahoma City metro",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjJaMDVfbWJfcV9hQmE2UEFGYTlIeWI3T2UzLWV2SjBtSGZWQUtBb0E4RVYzYmVwN2ZBYmhIbHVHMjZCNHJ4MDF5bnFOSFRiR0owczFSaEF0TGt3bVk5SkVrcU9hcWh6c3g2dC02WnZlLVVwUnhjQTAwVTJoN29pTEdzZk42TG9oMlVzNFdSRmhESkZ1ZWtoU1cxRFdyUQ?oc=5",
-      "source": "KOCO",
-      "publishedAt": "2026-12-06T15:59:12.000Z",
-      "latestAt": "2026-12-06T16:13:00.000Z",
-      "firstSeenAt": "2026-12-06T16:26:28.367Z",
-      "outlets": 2,
+      "title": "Hackers are advertising the personal data of 10.3 million Woolworths customers on dark web",
+      "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+      "source": "ABC (Australian Broadcasting Corporation)",
+      "publishedAt": "2026-12-06T15:49:00.000Z",
+      "latestAt": "2026-12-07T00:48:46.000Z",
+      "firstSeenAt": "2026-12-06T23:57:42.181Z",
+      "outlets": 4,
       "outletNames": [
-        "KOCO",
-        "Yahoo"
+        "ABC (Australian Broadcasting Corporation)",
+        "ABC News & Headlines – Australian Broadcasting Corporation",
+        "MLQ.ai",
+        "RNZ"
       ],
-      "score": 2.78
+      "score": 2.59
+    },
+    {
+      "id": "4dee0678fd31",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
+      "url": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-06T11:47:00.000Z",
+      "latestAt": "2026-12-07T01:06:00.000Z",
+      "firstSeenAt": "2026-12-07T00:57:54.205Z",
+      "outlets": 5,
+      "outletNames": [
+        "StreetInsider",
+        "CNBC",
+        "WSAU",
+        "WKZO",
+        "Reuters on MSN"
+      ],
+      "score": 2.59
     },
     {
       "id": "ef640f714b6a",
@@ -709,6 +733,26 @@
       "score": 2.23
     },
     {
+      "id": "314294f776d6",
+      "cat": "weather",
+      "kind": "news",
+      "title": "See storm damage across Oklahoma after hail, possible tornadoes hit",
+      "url": "https://www.oklahoman.com/story/weather/2026/12/06/oklahoma-storm-damage-hail-blankets-okc-possible-tornadoes-in-south/93114031007/",
+      "source": "The Oklahoman",
+      "publishedAt": "2026-12-06T06:14:00.000Z",
+      "latestAt": "2026-12-06T14:22:00.000Z",
+      "firstSeenAt": "2026-12-06T14:26:10.188Z",
+      "outlets": 3,
+      "outletNames": [
+        "AOL.com",
+        "The Oklahoman",
+        "Yahoo"
+      ],
+      "score": 2.23,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
+    },
+    {
       "id": "54026eed900c",
       "cat": "germs",
       "kind": "news",
@@ -745,40 +789,6 @@
         "inkl"
       ],
       "score": 2.22
-    },
-    {
-      "id": "db3b116c0521",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "College Board experiences cyberattack affecting CSS, Vanderbilt to use alternatives for financial aid",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWHZSc2JpNDZwalhGVWdUUmVrdTBFQi1iLTd3czZxR3piaW9KTmROM050elYxS19EN3VNN3paMHgzUkc0RGtkajZNenBnNGVnYXlka1BZTFkyRzhVVFVqWnJ4d0YwRjdRV04xVmZ4S2wwSG1QNzUxa0xRS2QtQ21fRFpwZXRRcnNNT1l3SGp3RWYwMUE2cFNvTXZ2OV9qbEc5YVZzRnRXbl9SN3ZtT2RXMy0wNWpKR2lRSnNURnkzX1pNS1ZFU0twSEVCQXNvdWZUbVotTmdfdXBNUQ?oc=5",
-      "source": "The Vanderbilt Hustler",
-      "publishedAt": "2026-12-06T17:51:40.000Z",
-      "latestAt": "2026-12-06T18:24:04.000Z",
-      "firstSeenAt": "2026-12-06T17:56:43.157Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Vanderbilt Hustler",
-        "cedarnews.net"
-      ],
-      "score": 2
-    },
-    {
-      "id": "6e9097043070",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Martin Shkreli Claims Hackers Can Crack ECC Keys for $25 Million",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFBqSnBNajVNOUJ5Nm1qQ1ZTTlVaZGlmR19wa3BfWTFJd0ZtQlU4S19pVFZzcWtXY1lfVngwdXVleWVlY05SdFFSc0pQYmcyaUFXSmxFSFg0Vlc2TXNvUUc2LU1HcnFhbHdBUHpmZ01sc1ZvbWhkOE9mcWVrdEtoQzVTcWV2MDB5NDhtYXpKNWNtWVRjeDJZeWVvMzZxelk?oc=5",
-      "source": "Bitcoin News",
-      "publishedAt": "2026-12-06T12:49:41.000Z",
-      "latestAt": "2026-12-06T20:54:01.000Z",
-      "firstSeenAt": "2026-12-06T12:55:51.779Z",
-      "outlets": 2,
-      "outletNames": [
-        "Bitcoin News",
-        "Cryptonews.net"
-      ],
-      "score": 2
     },
     {
       "id": "6a8e1465aec9",
@@ -905,26 +915,6 @@
       "score": 2.83
     },
     {
-      "id": "314294f776d6",
-      "cat": "weather",
-      "kind": "news",
-      "title": "See storm damage across Oklahoma after hail, possible tornadoes hit",
-      "url": "https://www.oklahoman.com/story/weather/2026/12/06/oklahoma-storm-damage-hail-blankets-okc-possible-tornadoes-in-south/93114031007/",
-      "source": "The Oklahoman",
-      "publishedAt": "2026-12-06T06:14:00.000Z",
-      "latestAt": "2026-12-06T14:22:00.000Z",
-      "firstSeenAt": "2026-12-06T14:26:10.188Z",
-      "outlets": 3,
-      "outletNames": [
-        "AOL.com",
-        "The Oklahoman",
-        "Yahoo"
-      ],
-      "score": 2.23,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
-    },
-    {
       "id": "d8978f5f8ee7",
       "cat": "weather",
       "kind": "news",
@@ -944,6 +934,23 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
+      "id": "db3b116c0521",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "College Board experiences cyberattack affecting CSS, Vanderbilt to use alternatives for financial aid",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWHZSc2JpNDZwalhGVWdUUmVrdTBFQi1iLTd3czZxR3piaW9KTmROM050elYxS19EN3VNN3paMHgzUkc0RGtkajZNenBnNGVnYXlka1BZTFkyRzhVVFVqWnJ4d0YwRjdRV04xVmZ4S2wwSG1QNzUxa0xRS2QtQ21fRFpwZXRRcnNNT1l3SGp3RWYwMUE2cFNvTXZ2OV9qbEc5YVZzRnRXbl9SN3ZtT2RXMy0wNWpKR2lRSnNURnkzX1pNS1ZFU0twSEVCQXNvdWZUbVotTmdfdXBNUQ?oc=5",
+      "source": "The Vanderbilt Hustler",
+      "publishedAt": "2026-12-06T17:51:40.000Z",
+      "latestAt": "2026-12-06T18:24:04.000Z",
+      "firstSeenAt": "2026-12-06T17:56:43.157Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Vanderbilt Hustler",
+        "cedarnews.net"
+      ],
+      "score": 2
+    },
+    {
       "id": "9d97796b06c4",
       "cat": "weather",
       "kind": "news",
@@ -961,6 +968,23 @@
       "score": 2,
       "quiet": true,
       "quietReason": "headline mentions tornado"
+    },
+    {
+      "id": "6e9097043070",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Martin Shkreli Claims Hackers Can Crack ECC Keys for $25 Million",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFBqSnBNajVNOUJ5Nm1qQ1ZTTlVaZGlmR19wa3BfWTFJd0ZtQlU4S19pVFZzcWtXY1lfVngwdXVleWVlY05SdFFSc0pQYmcyaUFXSmxFSFg0Vlc2TXNvUUc2LU1HcnFhbHdBUHpmZ01sc1ZvbWhkOE9mcWVrdEtoQzVTcWV2MDB5NDhtYXpKNWNtWVRjeDJZeWVvMzZxelk?oc=5",
+      "source": "Bitcoin News",
+      "publishedAt": "2026-12-06T12:49:41.000Z",
+      "latestAt": "2026-12-06T20:54:01.000Z",
+      "firstSeenAt": "2026-12-06T12:55:51.779Z",
+      "outlets": 2,
+      "outletNames": [
+        "Bitcoin News",
+        "Cryptonews.net"
+      ],
+      "score": 2
     },
     {
       "id": "636c0b84dc46",
@@ -995,23 +1019,6 @@
       "outletNames": [
         "streamlinefeed.co.ke",
         "https://streamlinefeed.co.ke/"
-      ],
-      "score": 1.99
-    },
-    {
-      "id": "3eda3bf031cc",
-      "cat": "weather",
-      "kind": "news",
-      "title": "PHOTOS: Large hail hits parts of the OKC metro",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXhKUlZCX0JPaktwUzlXX2ZxVWVXbTEzTlZvcEY3clBVa0o2amdROS1YSjlhTnpfMk5tRS1DcV82c3NJSXVoWlpwN0VZdDY1YVFxSWFfRHRDM1I0TVMwcUd0LXFZVUxJdmFmaW9IRTI0S3kwM1N3b1BVR0JjLXlXdFVaLWHSAYoBQVVfeXFMTXB6dF8wcFJkVEhUdVlzTG5ZZE1XVUpKUlFNay1CRmt5NDlqNkRMN0VheG56TUNRNFg5YTZVbGRSVkNpWGxfbTVVeDdjMEVZNC1raVdaNERYRS1kVG1qa002QUVfMm8ySDd5dnZhN2VCdVdYZlZhZzFENzJ1WTlNY3pDOFpMZzk5Ukt3?oc=5",
-      "source": "KFOR.com",
-      "publishedAt": "2026-12-06T01:43:00.000Z",
-      "latestAt": "2026-12-06T01:43:57.000Z",
-      "firstSeenAt": "2026-12-06T01:54:12.715Z",
-      "outlets": 2,
-      "outletNames": [
-        "KFOR.com",
-        "Yahoo"
       ],
       "score": 1.99
     },
@@ -1107,23 +1114,6 @@
       "score": 1.73,
       "quiet": true,
       "quietReason": "headline mentions tornado"
-    },
-    {
-      "id": "6780f1c1d44b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Battery maker LG Energy Solution suspends plants globally over cyberattack",
-      "url": "https://www.msn.com/en-us/technology/renewable-energy/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack/ar-AA2iZg0t",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-06T17:15:32.000Z",
-      "latestAt": "2026-12-07T01:30:03.000Z",
-      "firstSeenAt": "2026-12-07T01:42:54.758Z",
-      "outlets": 2,
-      "outletNames": [
-        "Reuters on MSN",
-        "The Korea Times"
-      ],
-      "score": 1.72
     },
     {
       "id": "383611bcce0f",
@@ -1372,22 +1362,6 @@
       "quietReason": "headline mentions tornado"
     },
     {
-      "id": "3c856319dcd9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "LG Energy Solution halts production worldwide after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2WWFmU1RpWjVBZXRjSkMxQkNIWG4ybXViYjlDZmxxTnlaa05QTjFUY2w4cTA5YWV4dEVBR2RmRkFnaDFtVmRTbmt3dTJFZzItX2QzLWx5NWlEOVlxR1ZKU3RMYkkwcnczbDROWQ?oc=5",
-      "source": "KED Global",
-      "publishedAt": "2026-12-07T01:34:26.000Z",
-      "latestAt": "2026-12-07T01:34:26.000Z",
-      "firstSeenAt": "2026-12-07T01:42:54.758Z",
-      "outlets": 1,
-      "outletNames": [
-        "KED Global"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "40e2a1db5270",
       "cat": "hacks",
       "kind": "news",
@@ -1400,22 +1374,6 @@
       "outlets": 1,
       "outletNames": [
         "Yahoo News Australia"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "9d0f7e7a615c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "LG Energy Solution Suspends Global Production Following Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWHpvNVZBZHJmblV3THFXT2NNNkdhaGh4SFRyOEtKVmxzbWxYcGpfOUR5M2RfUFBYeWR5cWwzeXd5QUZLQ2g0QzlfWEdfZ21Kc050WWIyclhTTjhqZFJRTTBsekhRMWtld0lhd2l6TlU3ZXgtZ1d4MGRBaDU4UnVSOHlFWkNseFJLLUNXTTZGa0ZkbklKb1A0Wi13?oc=5",
-      "source": "mnews.sbs.co.kr",
-      "publishedAt": "2026-12-07T01:32:00.000Z",
-      "latestAt": "2026-12-07T01:32:00.000Z",
-      "firstSeenAt": "2026-12-07T01:42:54.758Z",
-      "outlets": 1,
-      "outletNames": [
-        "mnews.sbs.co.kr"
       ],
       "score": 1.4
     },
@@ -1450,38 +1408,6 @@
         "ANDAMAN SHEEKHA"
       ],
       "score": 1.4
-    },
-    {
-      "id": "61d6a6a3b443",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "LG Energy Halts Global Production After Cyberattack; Shares Drop",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXRZNWhmZmV1ci1URkhmV3cwRkNXRG1qbnZuTWhqbE1SU2pVRFRkMi1zQ3VIdjlzTUllY1BHcmNNWHJweHlUWHpmUWJGQkRZZXNqcHk1ZWpkUExqamhmTkZYby04eEN1ZndueFdNYzVRM2lnZHYxU0JheVVYY1JLRjlhN3lfSHR4X2hQLXJjeTlMbC02ck03c0JhVGRqZERLNmx1cnFNX3BJbEs4dHBHV2NxTG0?oc=5",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-07T01:27:00.000Z",
-      "latestAt": "2026-12-07T01:27:00.000Z",
-      "firstSeenAt": "2026-12-07T01:42:54.758Z",
-      "outlets": 1,
-      "outletNames": [
-        "Bloomberg"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "fd223dddadb1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "LG Energy Solution Halts Global Output After Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGFOb3Zyclk0Slo4U0pvTW80RHN4bXdRN21yQng4emJONl9Qb3dUSjhtQ21oWVJFSzdVUWE2VlRGRXRrbkNSR2RmZHhQZzR3eXhQSU9KekZqeGEwOGZuQng2NkVpeWZrTVpvQkhTR0FKeVM5V3N5WlFFc1RXcFp1QzNmUFdxenBJR2dfc3pfRThZYjBPNk00bmg3N29velh0?oc=5",
-      "source": "Seoul Economic Daily",
-      "publishedAt": "2026-12-07T01:12:10.000Z",
-      "latestAt": "2026-12-07T01:12:10.000Z",
-      "firstSeenAt": "2026-12-07T01:42:54.758Z",
-      "outlets": 1,
-      "outletNames": [
-        "Seoul Economic Daily"
-      ],
-      "score": 1.39
     },
     {
       "id": "febeee9578fd",
@@ -1644,6 +1570,22 @@
         "The Sun"
       ],
       "score": 1.21
+    },
+    {
+      "id": "0fdc233dddfe",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA links nationwide U.S. flight ground stop to router installation failure",
+      "url": "https://www.yahoo.com/news/us/articles/faa-links-nationwide-u-flight-013000964.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "latestAt": "2026-12-07T01:30:00.000Z",
+      "firstSeenAt": "2026-12-07T01:57:55.407Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
+      ],
+      "score": 1.17
     },
     {
       "id": "c5f9db4f0b12",
@@ -1952,6 +1894,74 @@
         "PhilNews"
       ],
       "score": 1
+    },
+    {
+      "id": "db1eeaa731af",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "WHI Holdings Responds To Cyberattack Ahead Of Planned Tokyo IPO",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtazhnZTNXYk40YlA5N1l5SjJIUXZPMG9pRkYweWF4WWZvcFA5aEZDRVF5RHgyUzR0bDNaSjZpN2xHTFlmZ3JLUmtTeXRiQnh2elRLeWcwOHk?oc=5",
+      "source": "www.tokenpost.com",
+      "publishedAt": "2026-12-07T01:21:00.000Z",
+      "latestAt": "2026-12-07T01:21:00.000Z",
+      "firstSeenAt": "2026-12-07T01:57:55.407Z",
+      "outlets": 1,
+      "outletNames": [
+        "www.tokenpost.com"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "9b4e72b5527f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "WHI Holdings likely to miss IPO pricing date as it responds to cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WNGZpdmJWZDc4WU9GRUhtVk9BSmh6alk1LVMyY3N0YXo1VFZFNjNoZ3FLYW1YeHJ4OUJpZVBrX1lHOEVhTGxlOWh6R3EyaVhzR1ZWaFJFNUZPQWJYNmh0OHpWOGdrdm1OOWp1ZHdxUEZOYzJieC0xQnln?oc=5",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-12-07T01:14:50.000Z",
+      "latestAt": "2026-12-07T01:14:50.000Z",
+      "firstSeenAt": "2026-12-07T01:57:55.407Z",
+      "outlets": 1,
+      "outletNames": [
+        "Crypto Briefing"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "6f2e54167ae5",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Strong storms possible in the hours ahead - KHBS",
+      "url": "https://www.4029tv.com/article/several-rounds-storms-thursday-weekend/74600977",
+      "source": "khbs",
+      "publishedAt": "2026-12-06T03:50:00.000Z",
+      "latestAt": "2026-12-06T03:50:00.000Z",
+      "firstSeenAt": "2026-12-06T04:24:49.271Z",
+      "outlets": 1,
+      "outletNames": [
+        "khbs"
+      ],
+      "trending": 1000,
+      "trendTerm": "tornado watch arkansas",
+      "score": 0.99
+    },
+    {
+      "id": "832b73e60318",
+      "cat": "weather",
+      "kind": "news",
+      "title": "SEVERE STORMS possible for parts of the ArkLaTex Saturday night",
+      "url": "https://www.ksla.com/2026/12/04/strong-storms-possible-parts-arklatex-saturday-night/",
+      "source": "KSLA",
+      "publishedAt": "2026-12-06T03:50:00.000Z",
+      "latestAt": "2026-12-06T03:50:00.000Z",
+      "firstSeenAt": "2026-12-06T04:24:49.271Z",
+      "outlets": 1,
+      "outletNames": [
+        "KSLA"
+      ],
+      "trending": 1000,
+      "trendTerm": "tornado watch arkansas",
+      "score": 0.99
     },
     {
       "id": "1686c9fc9d7f",
