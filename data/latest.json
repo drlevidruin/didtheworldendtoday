@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-07T02:58:03.793Z",
+  "buildTime": "2026-12-07T03:13:07.555Z",
   "etDate": "2026-12-06",
-  "etStamp": "2026-12-06 21:58 ET",
+  "etStamp": "2026-12-06 22:13 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -51,11 +51,11 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1006,
-  "lastSuccessAt": "2026-12-07T02:58:03.793Z",
+  "headlinesRead": 646,
+  "lastSuccessAt": "2026-12-07T03:13:07.555Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 29,
+    "hacks": 30,
     "flights": 15,
     "space": 1,
     "weather": 18,
@@ -63,7 +63,7 @@
     "germs": 4,
     "animals": 4,
     "grid": 12,
-    "earth": 4,
+    "earth": 3,
     "sun": 4,
     "internet": 4,
     "ai": 1
@@ -78,8 +78,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 1.33,
-      "time": "2026-12-06T21:00:00.000Z",
+      "value": 2.67,
+      "time": "2026-12-07T00:00:00.000Z",
       "max24": 2.67
     },
     "asteroid": {
@@ -188,57 +188,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 748,
-      "error": null,
-      "lastOkAt": "2026-12-07T02:58:03.793Z"
+      "count": 386,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 10 of 26 queries)",
+      "lastOkAt": "2026-12-07T03:13:07.555Z"
     },
     "bing": {
       "ok": true,
-      "count": 224,
-      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-07T02:58:03.793Z"
+      "count": 225,
+      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-07T03:13:07.555Z"
     },
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0,
       "error": "rate limited (HTTP 429)",
-      "lastOkAt": "2026-12-07T00:57:54.205Z"
+      "lastOkAt": "2026-12-07T03:13:07.555Z"
     },
     "hn": {
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-07T02:58:03.793Z"
+      "lastOkAt": "2026-12-07T03:13:07.555Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T02:58:03.793Z"
+      "lastOkAt": "2026-12-07T03:13:07.555Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T02:58:03.793Z"
+      "lastOkAt": "2026-12-07T03:13:07.555Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-07T02:58:03.793Z"
+      "lastOkAt": "2026-12-07T03:13:07.555Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T02:58:03.793Z"
+      "lastOkAt": "2026-12-07T03:13:07.555Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T02:58:03.793Z"
+      "lastOkAt": "2026-12-07T03:13:07.555Z"
     },
     "x": {
       "ok": true,
@@ -251,13 +251,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T02:58:03.793Z"
+      "lastOkAt": "2026-12-07T03:13:07.555Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T02:58:03.793Z"
+      "lastOkAt": "2026-12-07T03:13:07.555Z"
     }
   },
   "stories": [
@@ -269,9 +269,9 @@
       "url": "https://investinglive.com/stocks/lg-energy-solution-halts-global-battery-production-after-cyberattack-shares-fall-5-5/",
       "source": "investinglive",
       "publishedAt": "2026-12-06T13:16:00.000Z",
-      "latestAt": "2026-12-07T02:43:02.000Z",
+      "latestAt": "2026-12-07T03:11:16.000Z",
       "firstSeenAt": "2026-12-07T01:42:54.758Z",
-      "outlets": 23,
+      "outlets": 26,
       "outletNames": [
         "KED Global",
         "Bloomberg",
@@ -295,9 +295,12 @@
         "Investing.com",
         "CNA",
         "Business Standard",
-        "Korea JoongAng Daily"
+        "Korea JoongAng Daily",
+        "Free Malaysia Today",
+        "NST Online",
+        "blue News"
       ],
-      "score": 6.13
+      "score": 6.32
     },
     {
       "id": "sig:faa-stop:CLT:2026-12-06",
@@ -631,6 +634,25 @@
       }
     },
     {
+      "id": "f22fed301e99",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Update on Woolworths cyber attack",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQbWV5NmZHQmVjZFVFS2hQWnJTNDBfcVlwNmRkTHhPVFJpb1FXdWVLNVNNQ0YzQzZrOTJJVlE4TUFkdVQ1cDA0ckVqdUhuTjBZRjg5c3oxUEhTOTNNRkdjRkxMcGs1Q0FQa3kwSW9nLURUdG91bGNzSmZZV2JMczFFNFdrME4yYldhV1pCT1ZzRUN3Y1N4UHNJeWxpdFUwZFNvMElRbXdveDBUSndXX3VFTXpHVnAwRjMwUkdUVlFWLW5LLVgxa2NMSjhISFJMN1NuN1hLZ2hURlhCUzRGMDdWT3Y4M0J5MVMzanQ2bGMwTWkzNC04c2ZMLUExeUlrejluSzg2Tmhic1U3c1ZGU0RFUHRRaVE5aDA?oc=5",
+      "source": "The Australian",
+      "publishedAt": "2026-12-07T02:03:46.000Z",
+      "latestAt": "2026-12-07T02:26:15.000Z",
+      "firstSeenAt": "2026-12-07T02:25:39.122Z",
+      "outlets": 4,
+      "outletNames": [
+        "The Australian",
+        "News24",
+        "Townsville Bulletin",
+        "The Daily Telegraph"
+      ],
+      "score": 2.98
+    },
+    {
       "id": "4dee0678fd31",
       "cat": "hacks",
       "kind": "news",
@@ -668,23 +690,6 @@
         "ABC News & Headlines – Australian Broadcasting Corporation",
         "MLQ.ai",
         "RNZ"
-      ],
-      "score": 2.59
-    },
-    {
-      "id": "ef640f714b6a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "LG Energy Solution shuts down global IT systems after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FUUY2QV9mZUQwM01IZDE2Yl9RTi14RzFnVTI2TFh4NTExMlRFRkhKR3RjbHR0MjhpVGtha1F2c0lpcHpRMWZ6eEVmYWN0YnFvY3Q5c0Q5Zw?oc=5",
-      "source": "The Korea Herald",
-      "publishedAt": "2026-12-06T10:30:47.000Z",
-      "latestAt": "2026-12-06T10:43:21.000Z",
-      "firstSeenAt": "2026-12-06T14:56:10.980Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Korea Herald",
-        "UA.NEWS"
       ],
       "score": 2.59
     },
@@ -932,22 +937,21 @@
       }
     },
     {
-      "id": "f22fed301e99",
+      "id": "ef640f714b6a",
       "cat": "hacks",
       "kind": "news",
-      "title": "Update on Woolworths cyber attack",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQbWV5NmZHQmVjZFVFS2hQWnJTNDBfcVlwNmRkTHhPVFJpb1FXdWVLNVNNQ0YzQzZrOTJJVlE4TUFkdVQ1cDA0ckVqdUhuTjBZRjg5c3oxUEhTOTNNRkdjRkxMcGs1Q0FQa3kwSW9nLURUdG91bGNzSmZZV2JMczFFNFdrME4yYldhV1pCT1ZzRUN3Y1N4UHNJeWxpdFUwZFNvMElRbXdveDBUSndXX3VFTXpHVnAwRjMwUkdUVlFWLW5LLVgxa2NMSjhISFJMN1NuN1hLZ2hURlhCUzRGMDdWT3Y4M0J5MVMzanQ2bGMwTWkzNC04c2ZMLUExeUlrejluSzg2Tmhic1U3c1ZGU0RFUHRRaVE5aDA?oc=5",
-      "source": "The Australian",
-      "publishedAt": "2026-12-07T02:05:35.000Z",
-      "latestAt": "2026-12-07T02:26:15.000Z",
-      "firstSeenAt": "2026-12-07T02:25:39.122Z",
-      "outlets": 3,
+      "title": "LG Energy Solution shuts down global IT systems after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FUUY2QV9mZUQwM01IZDE2Yl9RTi14RzFnVTI2TFh4NTExMlRFRkhKR3RjbHR0MjhpVGtha1F2c0lpcHpRMWZ6eEVmYWN0YnFvY3Q5c0Q5Zw?oc=5",
+      "source": "The Korea Herald",
+      "publishedAt": "2026-12-06T10:30:47.000Z",
+      "latestAt": "2026-12-06T10:43:21.000Z",
+      "firstSeenAt": "2026-12-06T14:56:10.980Z",
+      "outlets": 2,
       "outletNames": [
-        "The Australian",
-        "News24",
-        "Townsville Bulletin"
+        "The Korea Herald",
+        "UA.NEWS"
       ],
-      "score": 2.57
+      "score": 2.59
     },
     {
       "id": "4770d56f9b7c",
@@ -1659,6 +1663,22 @@
       "score": 1.16
     },
     {
+      "id": "9e932688224a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "NHN Cloud confirms cyberattack that exploited Nvidia GPU driver flaw",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NSWFtbDRnRXpGVGEwcE9LLXZ5NzNteGxPZWpBR0xXTjJvUUNYbG9fZGVGRWUzWEJQVktRd25UUlB3SVZ4cTFMRHQyZmh2UVZPQUpRWGpvWkZ1ei13MTNlbl9vcEQ0VEZPYXBlRVNrbjdORjA?oc=5",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-12-07T03:02:25.000Z",
+      "latestAt": "2026-12-07T03:02:25.000Z",
+      "firstSeenAt": "2026-12-07T03:13:07.555Z",
+      "outlets": 1,
+      "outletNames": [
+        "Crypto Briefing"
+      ],
+      "score": 1
+    },
+    {
       "id": "b585e3a42956",
       "cat": "grid",
       "kind": "news",
@@ -1671,22 +1691,6 @@
       "outlets": 1,
       "outletNames": [
         "Iowa State Daily"
-      ],
-      "score": 1
-    },
-    {
-      "id": "a2b2809d3f91",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "South Korean battery giant halts production after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX0I5cTBJbGNUaGtmMDlmeE5yOUpIT1JvbGtSTDlTZThVY0w2eGtmLUtIS01iaEFEV3kxOElvYmpfenMxR1FydS1lVWVOYVFLaW5xTzBYMGVheHVUd1JZX3ZiNmhxTGFqREZLVzh2QkNnZm9yM3RpQ2FkMXFBX2p6M19Sb3B1ZEZBc0NWc3g4N0N4eHU4emQtR3IxbWF6VVpKNnJaQ3d2U2o5SElVRmpPclhpYVo3NlQ2VFFFOVlWR18yQQ?oc=5",
-      "source": "Free Malaysia Today",
-      "publishedAt": "2026-12-07T02:37:26.000Z",
-      "latestAt": "2026-12-07T02:37:26.000Z",
-      "firstSeenAt": "2026-12-07T02:43:00.583Z",
-      "outlets": 1,
-      "outletNames": [
-        "Free Malaysia Today"
       ],
       "score": 1
     },
@@ -1973,20 +1977,20 @@
       "score": 1
     },
     {
-      "id": "d3402aad6bc6",
-      "cat": "earth",
+      "id": "099fd8649cdc",
+      "cat": "hacks",
       "kind": "news",
-      "title": "EARTHQUAKE: 3.8 Magnitude Quake Hits Off Dalupiri Island, Calayan, Cagayan (December 6, 2026)",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbVZmSkowR0sxQ2Q0dVExNy00NkFvTm9DVUduMmgyLTZkWGNVdjFvRzNTS0xXRDBiVWNoRkVUQUxFRGItMWx4NXBaUGtSRFpHXzlMMkpvTElUTjNKc1AtUHpEQkdYMmNaNDBRZm1WU0VqWGFfWExKTURaSEhpajZaNFowMmZxSDlDbzZOSGhBTkdHVmV2Njk4VEZzcTBOS2lqZktwZzhmNkZucGpfMmVv?oc=5",
-      "source": "PhilNews",
-      "publishedAt": "2026-12-06T03:07:24.000Z",
-      "latestAt": "2026-12-06T03:07:24.000Z",
-      "firstSeenAt": "2026-12-06T03:09:27.710Z",
+      "title": "Australia's Woolworths data breach exposes customers' personal information",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ042VTZZZW01dk5YSm9vTndzSXI3N29CNFRMcjBNWS00b0FzdU1xLUV4Z3pDdjZaOS1BbUJZRUN4M0JVeDBxWmxsN1RWdHlYaHZLdmJ1ZkFBZHlQVzhfTDZFNDRZQlBWV19yZU9IemtPbmhJbzBjNU82N3gtcGl1bnl4V3lZRGQ0UTNNbFRZX1pmUHlUN3FpY3FtOG9vTGNLMGc?oc=5",
+      "source": "Retail Asia",
+      "publishedAt": "2026-12-07T02:37:39.000Z",
+      "latestAt": "2026-12-07T02:37:39.000Z",
+      "firstSeenAt": "2026-12-07T03:13:07.555Z",
       "outlets": 1,
       "outletNames": [
-        "PhilNews"
+        "Retail Asia"
       ],
-      "score": 1
+      "score": 0.99
     },
     {
       "id": "1686c9fc9d7f",
