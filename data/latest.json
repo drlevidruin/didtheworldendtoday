@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-07T07:28:53.355Z",
+  "buildTime": "2026-12-07T07:43:55.013Z",
   "etDate": "2026-12-07",
-  "etStamp": "2026-12-07 02:28 ET",
-  "score": 80,
+  "etStamp": "2026-12-07 02:43 ET",
+  "score": 88,
   "fired": [
     "flights",
     "hacks",
@@ -27,9 +27,14 @@
       "key": "faa",
       "label": "Ground stop at a major hub",
       "points": 6
+    },
+    {
+      "key": "status",
+      "label": "Big status page in major outage",
+      "points": 8
     }
   ],
-  "change": 0,
+  "change": 8,
   "yesterday": {
     "date": "2026-12-06",
     "score": 80,
@@ -51,12 +56,13 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 1067,
-  "lastSuccessAt": "2026-12-07T07:28:53.355Z",
+  "headlinesRead": 1107,
+  "lastSuccessAt": "2026-12-07T07:43:55.013Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 34,
+    "hacks": 33,
     "flights": 15,
+    "internet": 5,
     "space": 3,
     "weather": 13,
     "markets": 4,
@@ -64,7 +70,6 @@
     "grid": 10,
     "earth": 4,
     "sun": 4,
-    "internet": 4,
     "animals": 4,
     "ai": 1
   },
@@ -99,7 +104,7 @@
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
-      "worst": "minor",
+      "worst": "major",
       "pages": [
         {
           "id": "github",
@@ -122,8 +127,8 @@
         {
           "id": "claude",
           "name": "Claude",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "major",
+          "description": "Partial System Outage"
         },
         {
           "id": "discord",
@@ -183,81 +188,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 819,
+      "count": 816,
       "error": null,
-      "lastOkAt": "2026-12-07T07:28:53.355Z"
+      "lastOkAt": "2026-12-07T07:43:55.013Z"
     },
     "bing": {
       "ok": true,
-      "count": 212,
-      "error": "5 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-07T07:28:53.355Z"
+      "count": 253,
+      "error": null,
+      "lastOkAt": "2026-12-07T07:43:55.013Z"
     },
     "gdelt": {
-      "ok": true,
-      "count": 1,
-      "error": "rate limited (HTTP 429)",
+      "ok": false,
+      "count": 0,
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-07T07:28:53.355Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-07T07:28:53.355Z"
+      "lastOkAt": "2026-12-07T07:43:55.013Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T07:28:53.355Z"
+      "lastOkAt": "2026-12-07T07:43:55.013Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T07:28:53.355Z"
+      "lastOkAt": "2026-12-07T07:43:55.013Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-07T07:28:53.355Z"
+      "lastOkAt": "2026-12-07T07:43:55.013Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T07:28:53.355Z"
+      "lastOkAt": "2026-12-07T07:43:55.013Z"
     },
     "status": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-07T07:28:53.355Z"
+      "lastOkAt": "2026-12-07T07:43:55.013Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-07T06:43:40.125Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-07T07:43:55.013Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T07:28:53.355Z"
+      "lastOkAt": "2026-12-07T07:43:55.013Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T07:28:53.355Z"
+      "lastOkAt": "2026-12-07T07:43:55.013Z"
     }
   },
   "stories": [
@@ -269,7 +273,7 @@
       "url": "https://investinglive.com/stocks/lg-energy-solution-halts-global-battery-production-after-cyberattack-shares-fall-5-5/",
       "source": "investinglive",
       "publishedAt": "2026-12-06T10:30:47.000Z",
-      "latestAt": "2026-12-07T07:19:14.000Z",
+      "latestAt": "2026-12-07T07:34:27.000Z",
       "firstSeenAt": "2026-12-06T14:56:10.980Z",
       "outlets": 32,
       "outletNames": [
@@ -385,9 +389,9 @@
       "url": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
       "source": "CNBC",
       "publishedAt": "2026-12-06T11:47:00.000Z",
-      "latestAt": "2026-12-07T06:09:00.000Z",
+      "latestAt": "2026-12-07T06:50:09.000Z",
       "firstSeenAt": "2026-12-07T00:57:54.205Z",
-      "outlets": 18,
+      "outlets": 19,
       "outletNames": [
         "StreetInsider",
         "CNBC",
@@ -406,9 +410,11 @@
         "TradingView",
         "Free Malaysia Today",
         "The Kansas City Star",
-        "MLQ.ai"
+        "MLQ.ai",
+        "@Reuters on X"
       ],
-      "score": 4.03
+      "xUrl": "https://x.com/Reuters/status/2129830808009519268",
+      "score": 4.09
     },
     {
       "id": "7890d0fcea54",
@@ -429,6 +435,28 @@
       ],
       "xUrl": "https://x.com/Reuters/status/2129808169949884899",
       "score": 3.62
+    },
+    {
+      "id": "sig:status:claude:2026-12-07",
+      "cat": "internet",
+      "kind": "signal",
+      "title": "Claude reports a major outage on its status page",
+      "url": "https://status.claude.com/",
+      "source": "Claude status",
+      "publishedAt": "2026-12-07T07:43:55.013Z",
+      "latestAt": "2026-12-07T07:43:55.013Z",
+      "firstSeenAt": "2026-12-07T07:43:55.013Z",
+      "outlets": 1,
+      "outletNames": [
+        "Claude status"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "status",
+        "indicator": "major",
+        "page": "claude",
+        "description": "Partial System Outage"
+      }
     },
     {
       "id": "sig:asteroid:2026-XV1:2026-12-07",
@@ -547,24 +575,6 @@
       "score": 2.34
     },
     {
-      "id": "4748f49e7716",
-      "cat": "grid",
-      "kind": "news",
-      "title": "US Virgin Islands have been plagued for months with rolling blackouts — now residents want feds to step in",
-      "url": "https://www.yahoo.com/news/us/articles/us-virgin-islands-plagued-months-195316644.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-06T11:53:00.000Z",
-      "latestAt": "2026-12-06T19:53:16.000Z",
-      "firstSeenAt": "2026-12-06T20:27:14.003Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "The Independent",
-        "inkl"
-      ],
-      "score": 2.22
-    },
-    {
       "id": "sig:faa-stop:DEN:2026-12-06",
       "cat": "flights",
       "kind": "signal",
@@ -668,7 +678,7 @@
       "publishedAt": "2026-12-06T12:55:00.000Z",
       "latestAt": "2026-12-07T07:06:08.000Z",
       "firstSeenAt": "2026-12-07T03:58:13.276Z",
-      "outlets": 10,
+      "outlets": 11,
       "outletNames": [
         "Reuters",
         "CNA",
@@ -679,9 +689,10 @@
         "Japan Today",
         "The Hindu BusinessLine",
         "U.S. News Money",
-        "The Sacramento Bee"
+        "The Sacramento Bee",
+        "Hilton Head Island Packet"
       ],
-      "score": 3.24
+      "score": 3.34
     },
     {
       "id": "e1dc778208ad",
@@ -718,6 +729,43 @@
         "Fort Worth Star-Telegram"
       ],
       "score": 2.23
+    },
+    {
+      "id": "4748f49e7716",
+      "cat": "grid",
+      "kind": "news",
+      "title": "US Virgin Islands have been plagued for months with rolling blackouts — now residents want feds to step in",
+      "url": "https://www.yahoo.com/news/us/articles/us-virgin-islands-plagued-months-195316644.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-06T11:53:00.000Z",
+      "latestAt": "2026-12-06T19:53:16.000Z",
+      "firstSeenAt": "2026-12-06T20:27:14.003Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "The Independent",
+        "inkl"
+      ],
+      "score": 2.22
+    },
+    {
+      "id": "fcaeb6615af5",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-07T06:08:07.000Z",
+      "latestAt": "2026-12-07T07:20:00.000Z",
+      "firstSeenAt": "2026-12-07T06:13:37.232Z",
+      "outlets": 2,
+      "outletNames": [
+        "cwibc.co.id",
+        "Yahoo Finance"
+      ],
+      "trending": 200,
+      "trendTerm": "nvidia stock market",
+      "score": 2
     },
     {
       "id": "b585e3a42956",
@@ -880,42 +928,6 @@
       "score": 1.72
     },
     {
-      "id": "3454170d6915",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Butterfly-Shape' Coronal Mass Ejection Captured",
-      "url": "https://www.msn.com/en-us/news/other/butterfly-shape-coronal-mass-ejection-captured/vi-AA2iYAbh",
-      "source": "Space on MSN",
-      "publishedAt": "2026-12-06T11:40:00.000Z",
-      "latestAt": "2026-12-06T12:02:19.000Z",
-      "firstSeenAt": "2026-12-06T19:56:59.820Z",
-      "outlets": 2,
-      "outletNames": [
-        "Space on MSN",
-        "Dailymotion on MSN"
-      ],
-      "score": 1.72
-    },
-    {
-      "id": "7ebb77c6bba8",
-      "cat": "germs",
-      "kind": "news",
-      "title": "See it: Arkansas community in path of destruction as tornado outbreak slams the South",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLXJYUGoydVcweUtnaUpZVUpsM2FMTlNlWDdFbms4dS11emN4ZXhVMzJ5MGN3N1JPSkw4V2w1clExTlV6ZzlDaUk5UXBDNGlVWUc5TEdwOHpheEQzVjRuLWpPaloxNTZCU3hOYS1FblpGb1pLSF9yYnlSQ01xOGRjREo2VVAxWjVVbTNJa3lPeVpsdTJTc2ZXNDNudEQtdGdfY2x6d1JrRk5SMTYzTk9EdNIBsAFBVV95cUxNLXJYUGoydVcweUtnaUpZVUpsM2FMTlNlWDdFbms4dS11emN4ZXhVMzJ5MGN3N1JPSkw4V2w1clExTlV6ZzlDaUk5UXBDNGlVWUc5TEdwOHpheEQzVjRuLWpPaloxNTZCU3hOYS1FblpGb1pLSF9yYnlSQ01xOGRjREo2VVAxWjVVbTNJa3lPeVpsdTJTc2ZXNDNudEQtdGdfY2x6d1JrRk5SMTYzTk9EdA?oc=5",
-      "source": "FOX Weather",
-      "publishedAt": "2026-12-06T12:42:08.000Z",
-      "latestAt": "2026-12-06T13:11:48.000Z",
-      "firstSeenAt": "2026-12-07T05:13:25.365Z",
-      "outlets": 2,
-      "outletNames": [
-        "FOX Weather",
-        "cedarnews.net"
-      ],
-      "score": 1.45,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
       "id": "sig:faa-stop:TEB:2026-12-06",
       "cat": "flights",
       "kind": "signal",
@@ -1030,26 +1042,6 @@
       "score": 2.2
     },
     {
-      "id": "4770d56f9b7c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Standard Chartered Digital Banking Outage Hits Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM3BWUmFacmI1RS02eW41REl5WjNzblVBaGdQdmVHeVdIZXFHLUFPckN2RUZIekhzRmpfckxPVllIajJZS2ZXY0p5X0lZMVFkUE84dW5Ob3RjVkMxOVNJTmZ2T1VPZW5zTEVuNkdKWEhQQ0owV1ZEMnlJZE1yaXY0QXNyd2RJYzUyWDB6TS1IWVdmTURWU0IzRjJyalJxXzBhQU56a0pEQlpPTW1ZQnVsYzczTVpqLVM2NnB3NHNBeEtEVkc1?oc=5",
-      "source": "UrduPoint",
-      "publishedAt": "2026-12-06T08:40:01.000Z",
-      "latestAt": "2026-12-06T16:25:26.000Z",
-      "firstSeenAt": "2026-12-07T04:58:25.951Z",
-      "outlets": 5,
-      "outletNames": [
-        "UrduPoint",
-        "Dawan Africa",
-        "The Mt Kenya Times",
-        "bsinews.id",
-        "Limapagi"
-      ],
-      "score": 2.2
-    },
-    {
       "id": "db3b116c0521",
       "cat": "hacks",
       "kind": "news",
@@ -1131,6 +1123,23 @@
       "outletNames": [
         "FOX5 Vegas",
         "cedarnews.net"
+      ],
+      "score": 1.72
+    },
+    {
+      "id": "3454170d6915",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Butterfly-Shape' Coronal Mass Ejection Captured",
+      "url": "https://www.msn.com/en-us/news/other/butterfly-shape-coronal-mass-ejection-captured/vi-AA2iYAbh",
+      "source": "Space on MSN",
+      "publishedAt": "2026-12-06T11:40:00.000Z",
+      "latestAt": "2026-12-06T12:02:19.000Z",
+      "firstSeenAt": "2026-12-06T19:56:59.820Z",
+      "outlets": 2,
+      "outletNames": [
+        "Space on MSN",
+        "Dailymotion on MSN"
       ],
       "score": 1.72
     },
@@ -1311,6 +1320,23 @@
       "score": 1.55
     },
     {
+      "id": "b0f1746c8cc2",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Taiwan stocks plunge more than 5pc in chipmaker selloff",
+      "url": "https://www.malaymail.com/news/money/2026/12/07/taiwan-stocks-plunge-more-than-5pc-in-chipmaker-selloff/246327",
+      "source": "Malay Mail",
+      "publishedAt": "2026-12-06T17:31:00.000Z",
+      "latestAt": "2026-12-07T07:31:00.000Z",
+      "firstSeenAt": "2026-12-07T07:43:55.013Z",
+      "outlets": 2,
+      "outletNames": [
+        "Malay Mail",
+        "Newswav"
+      ],
+      "score": 1.53
+    },
+    {
       "id": "6d8e63db1318",
       "cat": "hacks",
       "kind": "news",
@@ -1343,6 +1369,25 @@
         "9News"
       ],
       "score": 1.48
+    },
+    {
+      "id": "7ebb77c6bba8",
+      "cat": "germs",
+      "kind": "news",
+      "title": "See it: Arkansas community in path of destruction as tornado outbreak slams the South",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLXJYUGoydVcweUtnaUpZVUpsM2FMTlNlWDdFbms4dS11emN4ZXhVMzJ5MGN3N1JPSkw4V2w1clExTlV6ZzlDaUk5UXBDNGlVWUc5TEdwOHpheEQzVjRuLWpPaloxNTZCU3hOYS1FblpGb1pLSF9yYnlSQ01xOGRjREo2VVAxWjVVbTNJa3lPeVpsdTJTc2ZXNDNudEQtdGdfY2x6d1JrRk5SMTYzTk9EdNIBsAFBVV95cUxNLXJYUGoydVcweUtnaUpZVUpsM2FMTlNlWDdFbms4dS11emN4ZXhVMzJ5MGN3N1JPSkw4V2w1clExTlV6ZzlDaUk5UXBDNGlVWUc5TEdwOHpheEQzVjRuLWpPaloxNTZCU3hOYS1FblpGb1pLSF9yYnlSQ01xOGRjREo2VVAxWjVVbTNJa3lPeVpsdTJTc2ZXNDNudEQtdGdfY2x6d1JrRk5SMTYzTk9EdA?oc=5",
+      "source": "FOX Weather",
+      "publishedAt": "2026-12-06T12:42:08.000Z",
+      "latestAt": "2026-12-06T13:11:48.000Z",
+      "firstSeenAt": "2026-12-07T05:13:25.365Z",
+      "outlets": 2,
+      "outletNames": [
+        "FOX Weather",
+        "cedarnews.net"
+      ],
+      "score": 1.45,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
     },
     {
       "id": "40e2a1db5270",
@@ -1700,6 +1745,54 @@
       "score": 1.09
     },
     {
+      "id": "c5968f1c909f",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Taiwan stocks plunge 5% amid Nvidia's chip shipment review concerns",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaDNqUVBiQlRHR3FzMmtKaFdqbmVqOGtSSEZIQS13MGZNeEpsYXE2Z1pDeWtEMVNsRi1nT3VUNXcwWWNSaDVISnRPUXhadUdXTU41dVZwMGw5UUt4TURoRHJCRjAxZ3B0cG03aU94bTR5MmJCOWk3NXF6aUhyNnZpWTNqUlRsX3dCVzdZMVNjVkxGMVVRSkow?oc=5",
+      "source": "FlipItMoney",
+      "publishedAt": "2026-12-07T07:41:46.000Z",
+      "latestAt": "2026-12-07T07:41:46.000Z",
+      "firstSeenAt": "2026-12-07T07:43:55.013Z",
+      "outlets": 1,
+      "outletNames": [
+        "FlipItMoney"
+      ],
+      "score": 1
+    },
+    {
+      "id": "51084863be20",
+      "cat": "internet",
+      "kind": "x",
+      "title": "User reports indicate problems with Claude AI since 2:25 AM EST.",
+      "url": "https://x.com/downdetector/status/2129843370684027185",
+      "source": "@downdetector on X",
+      "publishedAt": "2026-12-07T07:40:04.000Z",
+      "latestAt": "2026-12-07T07:40:04.000Z",
+      "firstSeenAt": "2026-12-07T07:43:55.013Z",
+      "outlets": 1,
+      "outletNames": [
+        "@downdetector on X"
+      ],
+      "score": 1
+    },
+    {
+      "id": "9cd746d10b17",
+      "cat": "internet",
+      "kind": "news",
+      "title": "PM Modi Asks Police Chiefs To Strengthen Undersea Cable Security, Study Gen Z Behaviour, Tackle AI-Driven Crime",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOVgydkFuWktIUmlWU1M3eGtPaEpQUzdlUkhCSEVkTEdtS1lra25YY2xUM1NjOVpJSkxxcXZWeGpObkR6R3A1X1hGZE95SU5zVDVIb25XN01uYTBMZURwT1FGOFBHWFRIMVJtSjhSOXRMMFFIRHN1WTA1aUczZ192MW5yMy1FQW1wR0loUGdLcFhxZWg5SHNFdmx0eTRmWVdmYzBDNdIBqgFBVV95cUxON2JfNWZhdXl0N1lXbFF6WlRrbXlsTk53YlkwVnJDM3RqUFhBM3NGeWx0OTdSZ2ZXek1ReF90RjdtUGw5dl9XalpkbGV5bmxWTGNZb2dsX3BfS2Z5bExTSzRVekFCbjR1RVY3Yll3VjFIWWQ4cEVYcUxhSWhRdmdrVXhDb1ZGT3NzWEVoaEI0UVBFUjJXSU5MQzJSWG5VeENoMWFQZlRvdjdkdw?oc=5",
+      "source": "Dynamite News",
+      "publishedAt": "2026-12-07T07:33:50.000Z",
+      "latestAt": "2026-12-07T07:33:50.000Z",
+      "firstSeenAt": "2026-12-07T07:43:55.013Z",
+      "outlets": 1,
+      "outletNames": [
+        "Dynamite News"
+      ],
+      "score": 1
+    },
+    {
       "id": "50ee0053732e",
       "cat": "hacks",
       "kind": "news",
@@ -1764,54 +1857,6 @@
       "score": 1
     },
     {
-      "id": "fcaeb6615af5",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Taiwan Stocks Plunge 5% as Nvidia Reviews Chip Shipments",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qUlJVZjdWMW41MG4ydWJMT0xQZWVXZnlFTjlwdVFxdWU2eDkzSmM3ZndzcFZDWEhaYWN6SkNlMmFxbkVvS2xyVDAtYklhckRtaGV0Z3VGelFnUVdvSHRxaXdWR2hIQQ?oc=5",
-      "source": "cwibc.co.id",
-      "publishedAt": "2026-12-07T06:08:07.000Z",
-      "latestAt": "2026-12-07T06:13:50.000Z",
-      "firstSeenAt": "2026-12-07T06:13:37.232Z",
-      "outlets": 1,
-      "outletNames": [
-        "cwibc.co.id"
-      ],
-      "score": 1
-    },
-    {
-      "id": "c615786dce64",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin plunges 23% and steadies at $47,500, over 21% down",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmJsYTdhWk9qMERRaXdBMTByTkJrbldkbzlmUmtDMHVIRVBPUXZUU0RXQTVRc01kQnlHdFY0YnF5RWdOd2l3aUdqWURla2ZwTWM3SnFqRy1IYW80aDd1Z2JnQ2xiTEp3bWZpQ1pnVHhmaUR2NWhxdXRONWNLa2pEd0VzYlA1cVRYTzlGQmQyUTcxY1E2ajluclQ3MHpSYmtHTUlR?oc=5",
-      "source": "NewsBytes",
-      "publishedAt": "2026-12-07T05:48:48.000Z",
-      "latestAt": "2026-12-07T05:48:48.000Z",
-      "firstSeenAt": "2026-12-07T05:58:37.573Z",
-      "outlets": 1,
-      "outletNames": [
-        "NewsBytes"
-      ],
-      "score": 1
-    },
-    {
-      "id": "69cd535256a6",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin Plunges Below $42,000 as Crypto Liquidations Hit $3.62 Billion",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXlfZENiWnFRalMzd1B1V2l4YnJMUzExc0ZGU2tBWldoWU1IeEFLVk1hQXgyR1B5OHBPSWNnWDVFRkJGTXI1a2lsNHI1R0lPM21tbkJ2N0tCa0V0a0FGN0FDT3Mtb1NZdi1vWHZJZ2NjN1o5V2p0YjJnUC1iOWdBdEVhTERkaGJPUkw0elpKSmpfaEI4R2JvZWhobw?oc=5",
-      "source": "logos-pres.md",
-      "publishedAt": "2026-12-07T05:17:40.000Z",
-      "latestAt": "2026-12-07T05:17:40.000Z",
-      "firstSeenAt": "2026-12-07T05:28:27.772Z",
-      "outlets": 1,
-      "outletNames": [
-        "logos-pres.md"
-      ],
-      "score": 1
-    },
-    {
       "id": "63b69d63a897",
       "cat": "animals",
       "kind": "news",
@@ -1862,22 +1907,6 @@
       "quietReason": "headline mentions tsunami"
     },
     {
-      "id": "8bf211b2a682",
-      "cat": "sun",
-      "kind": "news",
-      "title": "One of the strongest geomagnetic storms ever recorded burned down a New York railroad station in 1921",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVGRoMXRLZFdVaUc1VkVhaUd3aTZBZ3pSUzlEQXNhM3FoY0ZCeVdlakY0OGNDbFdFOU52T3RVNkxWWmZ6eEtIaTZHV21IWkdzTXh1ZllpeTBRYzRHLWJpLUxhU1M3RjhNMzktUFphWE5vWFBHZ3dvU1pxTXgxUTJXaWJqNA?oc=5",
-      "source": "The Watchers - Watching the world evolve and transform",
-      "publishedAt": "2026-12-06T07:38:47.000Z",
-      "latestAt": "2026-12-06T07:38:47.000Z",
-      "firstSeenAt": "2026-12-06T07:55:05.366Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Watchers - Watching the world evolve and transform"
-      ],
-      "score": 1
-    },
-    {
       "id": "342a78ca60ec",
       "cat": "space",
       "kind": "news",
@@ -1890,38 +1919,6 @@
       "outlets": 1,
       "outletNames": [
         "NDTV"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "48c3868f3d22",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with CharacterAI since 12:10 AM EST.",
-      "url": "https://x.com/downdetector/status/2129809299362677024",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-12-07T05:24:41.000Z",
-      "latestAt": "2026-12-07T05:24:41.000Z",
-      "firstSeenAt": "2026-12-07T05:43:32.787Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "85ffe0a84919",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with Verizon since 11:44 PM EST.",
-      "url": "https://x.com/downdetector/status/2129802906891174254",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-12-07T04:59:17.000Z",
-      "latestAt": "2026-12-07T04:59:17.000Z",
-      "firstSeenAt": "2026-12-07T05:43:32.787Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
       ],
       "score": 0.99
     },
@@ -1974,22 +1971,6 @@
       "score": 0.98
     },
     {
-      "id": "eea20667e643",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Magnetic Storms, December 7–13, 2026: Forecast and Impact on Well-Being",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQnJOZ2RfQ2dUeFVtRVVyaGpYRURZVWZwQzNYVEFVUnZGTGxZN3dnck5vc3MwWFBPOXl5elBkU2xEYzh4MnBfeUhaRjNYVFB5dlZ3SVcxcmN6MzB4NTBmdWt1V1VIMVl1NVRaQjNpZGVoenFvY296dWc4R3NnOHNOS1RlSmt1U3F0TFBZcVo1aThNRk1pUlhj?oc=5",
-      "source": "UA.NEWS",
-      "publishedAt": "2026-12-07T05:40:55.000Z",
-      "latestAt": "2026-12-07T05:40:55.000Z",
-      "firstSeenAt": "2026-12-07T07:28:53.355Z",
-      "outlets": 1,
-      "outletNames": [
-        "UA.NEWS"
-      ],
-      "score": 0.97
-    },
-    {
       "id": "4ee4e22b5039",
       "cat": "sun",
       "kind": "news",
@@ -2022,6 +2003,54 @@
       "score": 0.89
     },
     {
+      "id": "eea20667e643",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Magnetic Storms, December 7–13, 2026: Forecast and Impact on Well-Being",
+      "url": "https://ua.news/en/ukraine/magnitni-buri-7-13-grudnia-2026-prognoz-ta-vpliv-na-samopochuttia",
+      "source": "UA.NEWS",
+      "publishedAt": "2026-12-06T23:30:00.000Z",
+      "latestAt": "2026-12-07T05:40:55.000Z",
+      "firstSeenAt": "2026-12-07T07:28:53.355Z",
+      "outlets": 1,
+      "outletNames": [
+        "UA.NEWS"
+      ],
+      "score": 0.87
+    },
+    {
+      "id": "5cfabf3dcddc",
+      "cat": "animals",
+      "kind": "news",
+      "title": "A 12-year-old tiger escaped from Vandalur Zoo sparking a large search in Chennai",
+      "url": "https://www.indiatoday.in/india/video/tiger-escape-in-chennai-prompts-massive-search-operation-ytvd-3055721-2026-12-07",
+      "source": "India Today",
+      "publishedAt": "2026-12-06T23:24:00.000Z",
+      "latestAt": "2026-12-06T23:24:00.000Z",
+      "firstSeenAt": "2026-12-07T07:43:55.013Z",
+      "outlets": 1,
+      "outletNames": [
+        "India Today"
+      ],
+      "score": 0.86
+    },
+    {
+      "id": "333741d1ca39",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Escaped tiger spotted again inside Vandalur rescue centre as search enters Day 3",
+      "url": "https://www.theweek.in/news/india/2026/12/07/escaped-tiger-spotted-again-inside-vandalur-rescue-centre-as-search-enters-third-day.html",
+      "source": "The Week",
+      "publishedAt": "2026-12-06T23:03:00.000Z",
+      "latestAt": "2026-12-06T23:03:00.000Z",
+      "firstSeenAt": "2026-12-07T07:43:55.013Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Week"
+      ],
+      "score": 0.86
+    },
+    {
       "id": "3c6f68b41734",
       "cat": "animals",
       "kind": "news",
@@ -2038,34 +2067,18 @@
       "score": 0.86
     },
     {
-      "id": "cf2810d55bc1",
-      "cat": "animals",
+      "id": "bdfa7a0fced5",
+      "cat": "sun",
       "kind": "news",
-      "title": "Drones, commandos and goats join search for escaped tiger in India",
-      "url": "https://www.msn.com/en-us/news/other/drones-commandos-and-goats-join-search-for-escaped-tiger-in-india/ar-AA2iZZvm",
-      "source": "The Independent on MSN",
-      "publishedAt": "2026-12-06T20:08:26.000Z",
-      "latestAt": "2026-12-06T20:08:26.000Z",
-      "firstSeenAt": "2026-12-07T04:28:25.060Z",
+      "title": "What makes a cannibal coronal mass ejection",
+      "url": "https://www.msn.com/en-us/science/biology/what-makes-a-cannibal-coronal-mass-ejection/vi-AA2iZlNN",
+      "source": "Dailymotion on MSN",
+      "publishedAt": "2026-12-06T13:01:52.000Z",
+      "latestAt": "2026-12-06T13:01:52.000Z",
+      "firstSeenAt": "2026-12-06T21:27:13.137Z",
       "outlets": 1,
       "outletNames": [
-        "The Independent on MSN"
-      ],
-      "score": 0.86
-    },
-    {
-      "id": "b3e16332b02f",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Seven cows still on the loose in Queens County",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDdzbmFDb0d4c2FCMFJ5SE1LWjZmU2JILXFKc1g4elNzbGFfb3JiSTFQaG1rajhjY3RPS1VRZThaZWJDSHU0MVBTUk9iY0V6RGp5ZUNaWXN3RjFpcGZfM3VJVWZES0hCNjh5cnFmdy1TM1F3bHFoUTVEMU9DaEc1UW1meXFVRHE0bnlGcmhmbEVTdnpj?oc=5",
-      "source": "CBC",
-      "publishedAt": "2026-12-06T15:51:30.000Z",
-      "latestAt": "2026-12-06T15:51:30.000Z",
-      "firstSeenAt": "2026-12-07T00:27:45.652Z",
-      "outlets": 1,
-      "outletNames": [
-        "CBC"
+        "Dailymotion on MSN"
       ],
       "score": 0.86
     }
