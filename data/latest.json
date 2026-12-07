@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-07T19:01:35.989Z",
+  "buildTime": "2026-12-07T19:33:49.678Z",
   "etDate": "2026-12-07",
-  "etStamp": "2026-12-07 14:01 ET",
+  "etStamp": "2026-12-07 14:33 ET",
   "score": 94,
   "fired": [
     "flights",
@@ -57,19 +57,19 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 686,
-  "lastSuccessAt": "2026-12-07T19:01:35.989Z",
+  "headlinesRead": 1234,
+  "lastSuccessAt": "2026-12-07T19:33:49.678Z",
   "rollingFallback": false,
   "cats": {
     "germs": 4,
-    "flights": 8,
+    "flights": 9,
     "markets": 6,
     "internet": 4,
     "space": 4,
-    "hacks": 38,
-    "weather": 8,
-    "grid": 11,
-    "ai": 5,
+    "hacks": 36,
+    "weather": 9,
+    "grid": 12,
+    "ai": 4,
     "earth": 4,
     "animals": 4,
     "sun": 4
@@ -100,12 +100,17 @@
     "faa": {
       "groundStops": [
         {
-          "airport": "IAD",
+          "airport": "LGA",
           "hub": true,
           "reason": "wind"
         },
         {
           "airport": "BOS",
+          "hub": true,
+          "reason": "wind"
+        },
+        {
+          "airport": "IAD",
           "hub": true,
           "reason": "wind"
         }
@@ -116,13 +121,13 @@
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
-      "worst": "minor",
+      "worst": "major",
       "pages": [
         {
           "id": "github",
           "name": "GitHub",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "major",
+          "description": "Partial System Outage"
         },
         {
           "id": "cloudflare",
@@ -205,57 +210,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 360,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 13 of 26 queries)",
-      "lastOkAt": "2026-12-07T19:01:35.989Z"
+      "count": 907,
+      "error": null,
+      "lastOkAt": "2026-12-07T19:33:49.678Z"
     },
     "bing": {
       "ok": true,
-      "count": 286,
+      "count": 287,
       "error": null,
-      "lastOkAt": "2026-12-07T19:01:35.989Z"
+      "lastOkAt": "2026-12-07T19:33:49.678Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-07T12:59:53.600Z"
     },
     "hn": {
       "ok": true,
       "count": 10,
       "error": null,
-      "lastOkAt": "2026-12-07T19:01:35.989Z"
+      "lastOkAt": "2026-12-07T19:33:49.678Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T19:01:35.989Z"
+      "lastOkAt": "2026-12-07T19:33:49.678Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-07T19:01:35.989Z"
+      "lastOkAt": "2026-12-07T19:33:49.678Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-07T19:01:35.989Z"
+      "lastOkAt": "2026-12-07T19:33:49.678Z"
     },
     "faa": {
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-07T19:01:35.989Z"
+      "lastOkAt": "2026-12-07T19:33:49.678Z"
     },
     "status": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-07T19:01:35.989Z"
+      "lastOkAt": "2026-12-07T19:33:49.678Z"
     },
     "x": {
       "ok": true,
@@ -268,13 +273,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T19:01:35.989Z"
+      "lastOkAt": "2026-12-07T19:33:49.678Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-07T19:01:35.989Z"
+      "lastOkAt": "2026-12-07T19:33:49.678Z"
     }
   },
   "stories": [
@@ -285,10 +290,10 @@
       "title": "PHOTOS: Arkansas town bears brunt of weekend tornado outbreak",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPb0JQSEJSdWd6RWl3ZmZHX0YwSzZEZVlPNDJOVUh5Sk9mMFdFWnZSRF9SM0lFdEd2MXpRbzJXQmdEMGJ5aGR3aWdMVmZlYklJbS1MTVowcmtNcWUzanZRUXA2ekxyOGs5OUxzYjBIUmM3N3hfQks5Szl3aGFSRXV2OTFqelVjQ0NreC0xUlRDSl90MFl2MXc4ekw1SzEzR09BTm5zdDRZQkZqWC1TSnhiNGxWYV8xb0I5WGQ5VW5xR0RYVHEzQmxxU19iaWtsRXc5QlFkS3J0d0tKS1BvOUlXNTZrWElZS1FtUER6eEdhbEZxX0d0UWZlRg?oc=5",
       "source": "KATU",
-      "publishedAt": "2026-12-07T15:50:01.000Z",
-      "latestAt": "2026-12-07T16:40:08.000Z",
+      "publishedAt": "2026-12-07T15:49:30.000Z",
+      "latestAt": "2026-12-07T19:15:17.000Z",
       "firstSeenAt": "2026-12-07T16:00:56.409Z",
-      "outlets": 13,
+      "outlets": 22,
       "outletNames": [
         "KATU",
         "WTOV",
@@ -302,11 +307,43 @@
         "KFXL",
         "KOKH",
         "KABB",
-        "WCYB"
+        "WCYB",
+        "WLOS",
+        "WRGB",
+        "WKRC",
+        "WZTV",
+        "KTUL",
+        "KVAL",
+        "WXLV",
+        "WBFF",
+        "WJAR"
       ],
-      "score": 4.69,
+      "score": 5.44,
       "quiet": true,
       "quietReason": "headline mentions tornado"
+    },
+    {
+      "id": "sig:faa-stop:LGA:2026-12-07",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at LGA (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-07T19:33:49.678Z",
+      "latestAt": "2026-12-07T19:33:49.678Z",
+      "firstSeenAt": "2026-12-07T19:33:49.678Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "LGA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
     },
     {
       "id": "sig:faa-stop:BOS:2026-12-07",
@@ -355,39 +392,16 @@
       }
     },
     {
-      "id": "sig:faa-stop:CLT:2026-12-06",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at CLT (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-07T02:13:00.944Z",
-      "latestAt": "2026-12-07T02:13:00.944Z",
-      "firstSeenAt": "2026-12-07T02:13:00.944Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "CLT",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
       "id": "83d6d4c0a017",
       "cat": "markets",
       "kind": "news",
       "title": "AI market selloff 'healthy development', central bank body BIS says",
       "url": "https://www.kansascity.com/news/business/article318433285.html",
       "source": "The Kansas City Star",
-      "publishedAt": "2026-12-06T22:24:00.000Z",
-      "latestAt": "2026-12-07T14:20:01.000Z",
+      "publishedAt": "2026-12-06T22:10:00.000Z",
+      "latestAt": "2026-12-07T19:10:38.000Z",
       "firstSeenAt": "2026-12-07T12:29:46.374Z",
-      "outlets": 12,
+      "outlets": 14,
       "outletNames": [
         "The Kansas City Star",
         "marketscreener.com",
@@ -400,9 +414,33 @@
         "Hilton Head Island Packet",
         "PrimeXBT",
         "Newsmax",
-        "Euronext Markets: Real-time Stock Market Data | live"
+        "Euronext Markets: Real-time Stock Market Data | live",
+        "Arise News",
+        "AOL"
       ],
-      "score": 3.51
+      "score": 3.66
+    },
+    {
+      "id": "sig:status:github:2026-12-07",
+      "cat": "internet",
+      "kind": "signal",
+      "title": "GitHub reports a major outage on its status page",
+      "url": "https://www.githubstatus.com/",
+      "source": "GitHub status",
+      "publishedAt": "2026-12-07T19:33:49.678Z",
+      "latestAt": "2026-12-07T19:33:49.678Z",
+      "firstSeenAt": "2026-12-07T19:33:49.678Z",
+      "outlets": 1,
+      "outletNames": [
+        "GitHub status"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "status",
+        "indicator": "major",
+        "page": "github",
+        "description": "Partial System Outage"
+      }
     },
     {
       "id": "sig:status:claude:2026-12-07",
@@ -522,7 +560,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUERNTlliYzlveHVqMHlkbmRUeWdFSXRWc3g0U1BZV0NWZUJhOHM1akxEVmtkaGVfd2FkZUVYRDFCcjR4dktUZ2s2UFM2Yno5U1B4bUkxMC1nYVlONFY4a3k4ZmxHZ2xFZURSMXkyZEdIS0IxSmNwRVIzY3hHZG9SMEhzb1JoQTA1?oc=5",
       "source": "KOCO",
       "publishedAt": "2026-12-07T15:10:10.000Z",
-      "latestAt": "2026-12-07T15:12:00.000Z",
+      "latestAt": "2026-12-07T15:16:24.000Z",
       "firstSeenAt": "2026-12-07T15:45:50.067Z",
       "outlets": 2,
       "outletNames": [
@@ -553,24 +591,27 @@
       "score": 2.71
     },
     {
-      "id": "fcaeb6615af5",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-07T06:08:07.000Z",
-      "latestAt": "2026-12-07T07:20:00.000Z",
-      "firstSeenAt": "2026-12-07T06:13:37.232Z",
-      "outlets": 3,
+      "id": "sig:faa-stop:CLT:2026-12-06",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at CLT (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-07T02:13:00.944Z",
+      "latestAt": "2026-12-07T02:13:00.944Z",
+      "firstSeenAt": "2026-12-07T02:13:00.944Z",
+      "outlets": 1,
       "outletNames": [
-        "cwibc.co.id",
-        "Yahoo Finance",
-        "Bloomberg.com"
+        "FAA"
       ],
-      "trending": 500,
-      "trendTerm": "nvidia stock market",
-      "score": 2.58
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "CLT",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
     },
     {
       "id": "sig:faa-stop:ATL:2026-12-06",
@@ -619,29 +660,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:YYZ:2026-12-06",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at YYZ (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-07T00:57:54.205Z",
-      "latestAt": "2026-12-07T00:57:54.205Z",
-      "firstSeenAt": "2026-12-07T00:57:54.205Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "YYZ",
-        "hub": false,
-        "nationwide": false,
-        "reason": "wind"
-      }
-    },
-    {
       "id": "3464fccedc94",
       "cat": "hacks",
       "kind": "news",
@@ -660,6 +678,26 @@
         "Yahoo"
       ],
       "score": 2.88
+    },
+    {
+      "id": "fcaeb6615af5",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-07T06:08:07.000Z",
+      "latestAt": "2026-12-07T07:20:00.000Z",
+      "firstSeenAt": "2026-12-07T06:13:37.232Z",
+      "outlets": 3,
+      "outletNames": [
+        "cwibc.co.id",
+        "Yahoo Finance",
+        "Bloomberg.com"
+      ],
+      "trending": 500,
+      "trendTerm": "nvidia stock market",
+      "score": 2.58
     },
     {
       "id": "6990b8ef575b",
@@ -718,6 +756,24 @@
       "score": 2.58
     },
     {
+      "id": "49ddff8008f3",
+      "cat": "grid",
+      "kind": "news",
+      "title": "More than 1,000 OPPD customers without power in downtown Omaha",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEpEbnJvYnZkcGI0bWludWY5bU50dER5LVhyLXVNZlNQOXZaOXNGTVZwU196RDM3Sm9ReVRPS0pRR0lxWXZRM0lQXzFWZ1BWcm80YVQ0RmprVVdoUDRxSkl2U2hzdUlZWWRmYlRuOVhKWkFCVXBGVmY2UWZxVHRGeWZMMTQzVEk?oc=5",
+      "source": "KETV",
+      "publishedAt": "2026-12-07T15:42:00.000Z",
+      "latestAt": "2026-12-07T17:51:03.000Z",
+      "firstSeenAt": "2026-12-07T19:33:49.678Z",
+      "outlets": 3,
+      "outletNames": [
+        "KETV",
+        "Wisevoter",
+        "Hoodline"
+      ],
+      "score": 2.42
+    },
+    {
       "id": "b754ff66ca52",
       "cat": "grid",
       "kind": "news",
@@ -742,7 +798,7 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3g3aWRfcmdzV29qWFdRU25BUDg3X2g4MF96anVIV016YldOTDJJdE9uekFjVEd1Q2d4ZU8wS1JwMFJiMGJqeEpnU0xKcV9Mai13VUxraVJYYlV6QVh1VTlxcEJWWkNGbmNKNG1UaVM1MVAxMnpZS21mOF9PUTFsUXlNSG1VdDdnRjVHU3pWeWkxeUpGZ1ctWjF4NVk1dFNlVUtJ?oc=5",
       "source": "Adomonline.com",
       "publishedAt": "2026-12-07T05:40:08.000Z",
-      "latestAt": "2026-12-07T12:03:26.000Z",
+      "latestAt": "2026-12-07T12:08:00.000Z",
       "firstSeenAt": "2026-12-07T12:14:49.431Z",
       "outlets": 3,
       "outletNames": [
@@ -760,7 +816,7 @@
       "url": "https://www.ibtimes.com.au/anthropic-claude-services-major-outage-1879944",
       "source": "ibtimes",
       "publishedAt": "2026-12-06T21:04:00.000Z",
-      "latestAt": "2026-12-06T21:04:00.000Z",
+      "latestAt": "2026-12-07T11:04:00.000Z",
       "firstSeenAt": "2026-12-07T08:28:59.612Z",
       "outlets": 2,
       "outletNames": [
@@ -795,7 +851,7 @@
       "url": "https://www.postandcourier.com/charleston_sc/charleston-sc-weather-record-high-warm-temperatures/article_bfaf227b-0655-46cb-81f9-d0966c38f7b9.html",
       "source": "The Post and Courier",
       "publishedAt": "2026-12-07T04:45:00.000Z",
-      "latestAt": "2026-12-07T09:45:00.000Z",
+      "latestAt": "2026-12-07T17:45:00.000Z",
       "firstSeenAt": "2026-12-07T18:16:25.353Z",
       "outlets": 2,
       "outletNames": [
@@ -829,7 +885,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWk5zU2pUbF9MV0tnSGNEQUo5REhLVDdvVlQ5QVZUVjFSanFoUm1wUnpLX0QzYWhuZ2otcjc0OGh1Y20xOTlnTlNfVmlSQlB0V2w0T0d0Q3BNM0luTmRfY1BzN2gyUWpSSFNEZG52b18wZ2FwSklCNkdJRTF2LVpCeGxWaEhySzUxekFEVjNGeUVFY1JDcm1MZHZtNy1nWDR3YkstWFk3ZXZXLVY4UWlpSnRpUXJSQUxqWmVGVF8yNzlGQQ?oc=5",
       "source": "NDTV",
       "publishedAt": "2026-12-07T07:08:30.000Z",
-      "latestAt": "2026-12-07T11:30:19.000Z",
+      "latestAt": "2026-12-07T11:30:21.000Z",
       "firstSeenAt": "2026-12-07T07:28:53.355Z",
       "outlets": 2,
       "outletNames": [
@@ -875,38 +931,27 @@
       "quietReason": "headline mentions tornado"
     },
     {
-      "id": "f202b2a9b9f4",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Hundreds without power in Louisville area after Sunday night storms",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd01xN2Z0b0gxYlhXM3pCRkk0NS1TRXQ2OUZvWnhYckdFakU5UTRfWVB2RUpHYnRTNW5JdTZOLTd1RTZQX09hYXpWcUxGWFZIamIwcjdicVhzOTZHMEszcnJRTHJkNi0wMjU1V3hhem9oTXo4TVA2M2JVSlNrT1pzNkdfT2VvRWt2M2tGOGJwd20yUjRqNnBjUnpPLUFIdVN1RWlwWlZzQmo5SlQzaENUSWN0aEVyM3VzQXV5ZWNjMnU0M2NxVnVOTG40SWo0MldkV0lDWFJMMkw3dUx0ME5ZcnBXZkdKWXRo?oc=5",
-      "source": "WHAS11",
-      "publishedAt": "2026-12-07T10:18:00.000Z",
-      "latestAt": "2026-12-07T13:47:00.000Z",
-      "firstSeenAt": "2026-12-07T14:00:00.159Z",
-      "outlets": 2,
+      "id": "sig:faa-stop:YYZ:2026-12-06",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at YYZ (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-07T00:57:54.205Z",
+      "latestAt": "2026-12-07T00:57:54.205Z",
+      "firstSeenAt": "2026-12-07T00:57:54.205Z",
+      "outlets": 1,
       "outletNames": [
-        "WHAS11",
-        "TimminsToday.com"
+        "FAA"
       ],
-      "score": 1.88
-    },
-    {
-      "id": "69cd535256a6",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin Plunges Below $42,000 as Crypto Liquidations Hit $3.62 Billion",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXlfZENiWnFRalMzd1B1V2l4YnJMUzExc0ZGU2tBWldoWU1IeEFLVk1hQXgyR1B5OHBPSWNnWDVFRkJGTXI1a2lsNHI1R0lPM21tbkJ2N0tCa0V0a0FGN0FDT3Mtb1NZdi1vWHZJZ2NjN1o5V2p0YjJnUC1iOWdBdEVhTERkaGJPUkw0elpKSmpfaEI4R2JvZWhobw?oc=5",
-      "source": "logos-pres.md",
-      "publishedAt": "2026-12-07T05:17:40.000Z",
-      "latestAt": "2026-12-07T08:46:02.000Z",
-      "firstSeenAt": "2026-12-07T09:59:17.158Z",
-      "outlets": 2,
-      "outletNames": [
-        "logos-pres.md",
-        "CryptoDnes.bg"
-      ],
-      "score": 1.84
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "YYZ",
+        "hub": false,
+        "nationwide": false,
+        "reason": "wind"
+      }
     },
     {
       "id": "sig:faa-stop:TEB:2026-12-06",
@@ -1074,6 +1119,23 @@
       "score": 2.23
     },
     {
+      "id": "808f4a99546b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nestle probes possible cyberattack, says operations unaffected",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONDNKd0QyeFRLdm4xZEVDd25vMnFxbVNKZTdKc1NQYzdmSEVPSTF3QXh5OGQ2NVJpM2dmSy1LSzZuOFBiX0U5Z0tPR0NTOFVnZ290T0xta3JZNmRERC1GMjRwX0dqbTUxZ0d1MTYzeWx1cV9QNzFudG5QVHhTdGhmR21JT2xONlJ5SWxIcm13V2pKQUh6RXZBTG9tSlVXRW1XRHpya3VQZzBWX080bUVIcXpRS2huNFk?oc=5",
+      "source": "StreetInsider",
+      "publishedAt": "2026-12-07T19:20:49.000Z",
+      "latestAt": "2026-12-07T19:26:42.000Z",
+      "firstSeenAt": "2026-12-07T19:33:49.678Z",
+      "outlets": 2,
+      "outletNames": [
+        "StreetInsider",
+        "Reuters"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "1c4a89d6b221",
       "cat": "hacks",
       "kind": "news",
@@ -1124,6 +1186,40 @@
         "CyberSecurityNews"
       ],
       "score": 1.88
+    },
+    {
+      "id": "f202b2a9b9f4",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Hundreds without power in Louisville area after Sunday night storms",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd01xN2Z0b0gxYlhXM3pCRkk0NS1TRXQ2OUZvWnhYckdFakU5UTRfWVB2RUpHYnRTNW5JdTZOLTd1RTZQX09hYXpWcUxGWFZIamIwcjdicVhzOTZHMEszcnJRTHJkNi0wMjU1V3hhem9oTXo4TVA2M2JVSlNrT1pzNkdfT2VvRWt2M2tGOGJwd20yUjRqNnBjUnpPLUFIdVN1RWlwWlZzQmo5SlQzaENUSWN0aEVyM3VzQXV5ZWNjMnU0M2NxVnVOTG40SWo0MldkV0lDWFJMMkw3dUx0ME5ZcnBXZkdKWXRo?oc=5",
+      "source": "WHAS11",
+      "publishedAt": "2026-12-07T10:18:00.000Z",
+      "latestAt": "2026-12-07T13:47:00.000Z",
+      "firstSeenAt": "2026-12-07T14:00:00.159Z",
+      "outlets": 2,
+      "outletNames": [
+        "WHAS11",
+        "TimminsToday.com"
+      ],
+      "score": 1.88
+    },
+    {
+      "id": "69cd535256a6",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin Plunges Below $42,000 as Crypto Liquidations Hit $3.62 Billion",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXlfZENiWnFRalMzd1B1V2l4YnJMUzExc0ZGU2tBWldoWU1IeEFLVk1hQXgyR1B5OHBPSWNnWDVFRkJGTXI1a2lsNHI1R0lPM21tbkJ2N0tCa0V0a0FGN0FDT3Mtb1NZdi1vWHZJZ2NjN1o5V2p0YjJnUC1iOWdBdEVhTERkaGJPUkw0elpKSmpfaEI4R2JvZWhobw?oc=5",
+      "source": "logos-pres.md",
+      "publishedAt": "2026-12-07T05:17:40.000Z",
+      "latestAt": "2026-12-07T08:46:02.000Z",
+      "firstSeenAt": "2026-12-07T09:59:17.158Z",
+      "outlets": 2,
+      "outletNames": [
+        "logos-pres.md",
+        "CryptoDnes.bg"
+      ],
+      "score": 1.84
     },
     {
       "id": "46095837b5db",
@@ -1226,6 +1322,23 @@
         "Avi-Go"
       ],
       "score": 1.73
+    },
+    {
+      "id": "53de8e37b438",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Ambulance service confirms cyber-incident data breach",
+      "url": "https://www.msn.com/en-us/news/other/ambulance-service-confirms-cyber-incident-data-breach/ar-AA2j3lVZ",
+      "source": "BBC on MSN",
+      "publishedAt": "2026-12-07T11:03:09.000Z",
+      "latestAt": "2026-12-07T19:06:02.000Z",
+      "firstSeenAt": "2026-12-07T19:33:49.678Z",
+      "outlets": 2,
+      "outletNames": [
+        "BBC on MSN",
+        "Yahoo"
+      ],
+      "score": 1.72
     },
     {
       "id": "c2b9819b2032",
@@ -1375,7 +1488,7 @@
       "url": "https://www.nj.com/weather/2026/12/nj-live-power-outage-tracker-strong-winds-cut-power-to-thousands-of-homes.html",
       "source": "NJ.com",
       "publishedAt": "2026-12-07T02:30:00.000Z",
-      "latestAt": "2026-12-07T16:10:03.000Z",
+      "latestAt": "2026-12-07T17:11:50.000Z",
       "firstSeenAt": "2026-12-07T17:01:09.962Z",
       "outlets": 2,
       "outletNames": [
@@ -1483,40 +1596,6 @@
       "score": 1.4
     },
     {
-      "id": "d44b642a66dc",
-      "cat": "internet",
-      "kind": "news",
-      "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here’s Why COST Bulls Are Excited.",
-      "url": "https://www.barchart.com/story/news/9162515/the-microsoft-outage-just-gave-costco-stock-a-major-boost-heres-why-cost-bulls-are-excited",
-      "source": "Barchart.com",
-      "publishedAt": "2026-12-06T19:30:02.000Z",
-      "latestAt": "2026-12-07T10:50:00.000Z",
-      "firstSeenAt": "2026-12-06T19:42:01.612Z",
-      "outlets": 1,
-      "outletNames": [
-        "Barchart.com"
-      ],
-      "trending": 100,
-      "trendTerm": "costco stock",
-      "score": 1.4
-    },
-    {
-      "id": "5788082e401b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Major financial data breach hits 3.3 million people",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdW1Kel83X1hqTUdnak5rUXVoZlRpb3A2Uk5ZUzRMb013ejJNSlhrN3ZWZ1A0eEhVWFBNRHlsWVE2VElmeHdFU0pnNmJGYWF2YjRfZFJRMUdFTUo4VmhTTEtjZlVVaDVDVzdmTGdqQk5GdUwxX0QyQ1d2SU5WVkxGdjJIVlA5TWRhbEE?oc=5",
-      "source": "CyberGuy",
-      "publishedAt": "2026-12-07T18:30:00.000Z",
-      "latestAt": "2026-12-07T18:30:00.000Z",
-      "firstSeenAt": "2026-12-07T19:01:35.989Z",
-      "outlets": 1,
-      "outletNames": [
-        "CyberGuy"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "8430ae218f07",
       "cat": "hacks",
       "kind": "news",
@@ -1572,7 +1651,7 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaWJ2aWlzUWg1T3NsYWlGbUhLQUpkczBQQzdrNU93QkV6QzVkTnJZb3YzaTg3c1BfUEpFaEktU1lZM1J4OENhbGpuOEhZWWszVDNWY1JFRmZaaUNjMHhTTWw4Q0Zwa2t6UnVSOVkwWklOUU91Z18yWGFKdk9ma0NxaDhLd3lUN3YzazJuMUJXa196VGVDMVpyX0ZKWTNid1VPWDFIbFBPRnpTTC14ODVpZW04VFZTd01KRVQyNHFGWVVFTzFKX3hLM0pCTW90YkF0SFJrRk1B?oc=5",
       "source": "Insurance Business",
       "publishedAt": "2026-12-07T12:37:08.000Z",
-      "latestAt": "2026-12-07T12:37:08.000Z",
+      "latestAt": "2026-12-07T13:01:56.000Z",
       "firstSeenAt": "2026-12-07T12:59:53.600Z",
       "outlets": 1,
       "outletNames": [
@@ -1762,66 +1841,18 @@
       "score": 1.39
     },
     {
-      "id": "c8e8cd0efb3e",
-      "cat": "hacks",
+      "id": "59e720fb2951",
+      "cat": "weather",
       "kind": "news",
-      "title": "Cyberattack shuts LG Energy Solution's global plants; 7 facilities resume production",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNd0JocWVlMTVjVTdNMWhhOGJZdnE4Vjc4eE1pNXd4bk1PNFMxanhLd0NSY04tLU1XYmotX1JVUGxPNnktbEJIX2JDUDRiYUNFRDkzZTJQaUg1R0x4TzhsNjRYTEZpTkhOUUZ2emdmR1REcHZTZHVVZmc5VW9Ya0stTTlBOEtuVTRPa3BqYWR2c0theUFmX1A3ZzY0VGFEeFprZ2NabG1Yc0Y2RXZQZzctZlRYQmFjXzIxODNhX2h2YjByVUh4dkg1QWtQT1NjekNCREZsby1wWlN6WFhNTUlyZmZONlU2RjhZLU1GWG1JUWFlLU5aTU9j0gH8AUFVX3lxTE96bnV4dEota3RxY0F5MGt5N3NzekpBQWNfN0U4MTlwdTFQOU5KdVFGVUhXdktNVF9OVUp2WVFMMEhwMWJ3cUVUbURDMjFSR1Z3aHFFcjFzLXJJS1hZanN6ZmUxRkRCTGgtbWxLNEwteUs2TC1nOWJUQS1weFl1MGxmVXFBUTFlNFlDQ0JwODEya0VwV2hvUzZHVzFYb2JUYU1CNHkwN1dhcER1dVZ1Sm03TTdhcnAtUDlNWmlrWjIzeDJabDYyNDNZcmtkbEl0M2JNQi02WXhVanI2djJHaEtKUlVnZzB5UDFLWnM0M3hVX0h6a2JLVXMwZG0xeQ?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-07T10:30:00.000Z",
-      "latestAt": "2026-12-07T10:30:00.000Z",
-      "firstSeenAt": "2026-12-07T11:14:42.950Z",
+      "title": "After record heat, cold front to drop temps in Daytona, Palm Coast",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRW96YWtsSmdGeGNvSlRfaFZmU2tuWk5rSmRFdFVpbm8xdmxoUFl5RkQ4eVdlVXlrcG5USTYwYi1vY1lCNzJFemcyTllSMS10cFN6MVFLNllScW1jNHBJNnBjU1E5Qy14SVhscDRpYm4wNExsWm1aUkg3eHA2RzdnYWQwQUZkeGEwbEw5TE5rUzZFb3pYTHc?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-07T18:48:49.000Z",
+      "latestAt": "2026-12-07T18:48:49.000Z",
+      "firstSeenAt": "2026-12-07T19:33:49.678Z",
       "outlets": 1,
       "outletNames": [
-        "The Times of India"
-      ],
-      "score": 1.38
-    },
-    {
-      "id": "e96494e8c8bc",
-      "cat": "ai",
-      "kind": "news",
-      "title": "Anthropic Investigates Major Outage Affecting Claude Services",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QZ3c2ZE1jNzl3c2pXbnpDRjVKT01XX2VwR2VvWHA1Z2lpOWg3X2NucTZKblJFYnhNTGpfMUxJWEZkMWNqZ19IU0k4cmNtZllFZGVNWU4xYlJwUlk?oc=5",
-      "source": "www.tokenpost.com",
-      "publishedAt": "2026-12-07T07:48:25.000Z",
-      "latestAt": "2026-12-07T07:48:25.000Z",
-      "firstSeenAt": "2026-12-07T08:28:59.612Z",
-      "outlets": 1,
-      "outletNames": [
-        "www.tokenpost.com"
-      ],
-      "score": 1.38
-    },
-    {
-      "id": "ba4fbc3c7b41",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack in Asia Halts LG Energy Battery Plants Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeFR5eWNoVEl6M3NQX3I3czk0cTFoalFYaWtTLXN2SkZNcVp6cTQ1WGUyeF9sSjlGNy1YR0pZZXJ5Q1lGR2c0eGRHR1J2bWNPa1gtby1RTWlhT294aDlyTW5mMXpITmsxYkNaMmRmSFJvTWtIM1BfM0RyenR5bjJfcw?oc=5",
-      "source": "Gotrade",
-      "publishedAt": "2026-12-07T07:41:00.000Z",
-      "latestAt": "2026-12-07T07:41:00.000Z",
-      "firstSeenAt": "2026-12-07T08:44:08.795Z",
-      "outlets": 1,
-      "outletNames": [
-        "Gotrade"
-      ],
-      "score": 1.38
-    },
-    {
-      "id": "8c1b079accb6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Global cyberattack shuts down Valley’s Ultium Cells plant",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHFDSXhmSnN3Q21Lbm50WGlKang1SnVaVm9CZ0RFZGhJQ1AyTTRpOUhJRldCMnZjcl81OEVNNGIxOGdpZGxxUzhtbHN6M1dDb1dVVFc5M0w5WlN0MHlFSFd0UzZMRlNvbHlBdTlBaFNRLVh6aklBNlJreEF1dWUxaFBiN0dENXhfR1p4NFlpUF9QYVJXZDBCMDBIVHlLcGFFcUdubUln?oc=5",
-      "source": "The Vindicator",
-      "publishedAt": "2026-12-07T05:35:47.000Z",
-      "latestAt": "2026-12-07T05:35:47.000Z",
-      "firstSeenAt": "2026-12-07T06:28:40.618Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Vindicator"
+        "Yahoo"
       ],
       "score": 1.38
     },
@@ -1972,20 +2003,22 @@
       "score": 0.98
     },
     {
-      "id": "714ff40c28c5",
+      "id": "4392460a3af3",
       "cat": "germs",
       "kind": "news",
-      "title": "Scientists observe changes in eye colour in gannets following bird flu",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXlGRnFnS1F0RnlvaFhvb0NhTlNQZGxvSjB2YTU2VUt5YTRReFNmMzl6TDZNQmlTSnBxX2dYeHR5cUx5YTQtOHZyeG9DeEhsVGcxbEJhd0l2bV9hU1VURHB4VVl3Q0F4NF8zM0gzYVFWSXlza0VsUkJRdWxKNEF6bjMwNW9PZkxhYjh3SjJkMmlpT0xQMW1vdms5NUFlSi1waVFCMzlybGJFZDQ2eFYybUFB?oc=5",
-      "source": "Association of Optometrists (AOP)",
-      "publishedAt": "2026-12-07T12:16:39.000Z",
-      "latestAt": "2026-12-07T12:16:39.000Z",
-      "firstSeenAt": "2026-12-07T14:45:17.239Z",
+      "title": "Oklahoma assesses damage after rare December tornado outbreak",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdThmNzFvMnE2amxSQWFhUjFVQzBUdEFmUGVWMEN0UlhsS0RFc3A0OFViLWlsYkgtUnlqd3FNNkRLdHJYbnJQbGs4ZzNROHBwU21JY2lsbDJYb1BDT3RjbmZfSi1ZWFkzQVZ5b2hZMG8tLW0zS0dCcHVXRnhEWkp5QTloc0daRlh2Qkh4bzVHc0FmbHlSV055TA?oc=5",
+      "source": "The Journal Record",
+      "publishedAt": "2026-12-07T17:14:46.000Z",
+      "latestAt": "2026-12-07T17:14:46.000Z",
+      "firstSeenAt": "2026-12-07T19:33:49.678Z",
       "outlets": 1,
       "outletNames": [
-        "Association of Optometrists (AOP)"
+        "The Journal Record"
       ],
-      "score": 0.96
+      "score": 0.96,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
     },
     {
       "id": "14f2b102b0ef",
@@ -1995,7 +2028,7 @@
       "url": "https://www.miragenews.com/ionosphere-thermosphere-react-to-may-2024-solar-1789812/",
       "source": "Mirage News",
       "publishedAt": "2026-12-07T10:01:00.000Z",
-      "latestAt": "2026-12-07T11:01:00.000Z",
+      "latestAt": "2026-12-07T17:52:00.000Z",
       "firstSeenAt": "2026-12-07T18:01:20.321Z",
       "outlets": 1,
       "outletNames": [
