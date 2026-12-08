@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-08T06:49:03.343Z",
+  "buildTime": "2026-12-08T07:04:06.606Z",
   "etDate": "2026-12-08",
-  "etStamp": "2026-12-08 01:49 ET",
+  "etStamp": "2026-12-08 02:04 ET",
   "score": 94,
   "fired": [
     "flights",
@@ -58,18 +58,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1303,
-  "lastSuccessAt": "2026-12-08T06:49:03.343Z",
+  "headlinesRead": 1301,
+  "lastSuccessAt": "2026-12-08T07:04:06.606Z",
   "rollingFallback": false,
   "cats": {
     "germs": 4,
-    "flights": 6,
+    "flights": 7,
     "space": 4,
     "internet": 5,
     "weather": 16,
     "hacks": 35,
     "earth": 4,
-    "sun": 4,
+    "sun": 3,
     "animals": 4,
     "grid": 10,
     "markets": 4,
@@ -123,8 +123,8 @@
         {
           "id": "openai",
           "name": "OpenAI",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "minor",
+          "description": "Partial System Degradation"
         },
         {
           "id": "claude",
@@ -190,80 +190,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
       "count": 982,
       "error": null,
-      "lastOkAt": "2026-12-08T06:49:03.343Z"
+      "lastOkAt": "2026-12-08T07:04:06.606Z"
     },
     "bing": {
       "ok": true,
-      "count": 284,
+      "count": 283,
       "error": null,
-      "lastOkAt": "2026-12-08T06:49:03.343Z"
+      "lastOkAt": "2026-12-08T07:04:06.606Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-08T06:18:55.903Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-08T06:49:03.343Z"
+      "lastOkAt": "2026-12-08T07:04:06.606Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T06:49:03.343Z"
+      "lastOkAt": "2026-12-08T07:04:06.606Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T06:49:03.343Z"
+      "lastOkAt": "2026-12-08T07:04:06.606Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-08T06:49:03.343Z"
+      "lastOkAt": "2026-12-08T07:04:06.606Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T06:49:03.343Z"
+      "lastOkAt": "2026-12-08T07:04:06.606Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T06:49:03.343Z"
+      "lastOkAt": "2026-12-08T07:04:06.606Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T06:49:03.343Z"
+      "lastOkAt": "2026-12-08T06:49:03.343Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-08T06:49:03.343Z"
+      "lastOkAt": "2026-12-08T07:04:06.606Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-08T06:49:03.343Z"
+      "lastOkAt": "2026-12-08T07:04:06.606Z"
     }
   },
   "stories": [
@@ -546,7 +547,7 @@
       "url": "https://www.yahoo.com/news/us/articles/major-financial-data-breach-hits-200010282.html",
       "source": "Yahoo",
       "publishedAt": "2026-12-07T12:00:00.000Z",
-      "latestAt": "2026-12-07T20:00:10.000Z",
+      "latestAt": "2026-12-08T00:30:00.000Z",
       "firstSeenAt": "2026-12-07T22:32:33.724Z",
       "outlets": 3,
       "outletNames": [
@@ -637,23 +638,6 @@
       "score": 2.71
     },
     {
-      "id": "fbd86aff9685",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australia: Woolworths confirms massive data breach affecting up to 14 million customers, with allegations of information being sold on dark web; incl. co. comment",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV2d5anlOM0hJbTlrdGo0UmRha0FHREhJRXM1aU8teHBfRkNhb0tab2dRNkVFTG4yTXp1SDc0OWpPQWR4RDh6N0c0b1A5T2ZSV2dDR2Y0NFZGdS1Sa1J0SktjTDJnR21kdWc0SmtxdURTc0VPNURLeEZnYWtDU0lsODVCTGtRUWxvNDRmWjdGZ0RwZVpHSjVwZWVoYkpFVlcwNjZZMzdvOFQzT0dSRXhaVWJxVUsyUmoxSnloVnVHdENZM3J3R24xVkt1MTBhd3FteXhNa05YY2hUYVVqWVNXNA?oc=5",
-      "source": "Business and Human Rights Centre",
-      "publishedAt": "2026-12-08T01:40:34.000Z",
-      "latestAt": "2026-12-08T04:29:42.000Z",
-      "firstSeenAt": "2026-12-08T04:33:39.340Z",
-      "outlets": 2,
-      "outletNames": [
-        "Business and Human Rights Centre",
-        "Ticker News"
-      ],
-      "score": 2.67
-    },
-    {
       "id": "dfddfd18f9bd",
       "cat": "flights",
       "kind": "news",
@@ -673,22 +657,42 @@
       "score": 2.59
     },
     {
-      "id": "3ae62c65a1f9",
+      "id": "c6d46f93f25e",
       "cat": "hacks",
       "kind": "news",
-      "title": "Transnet Restarting Durban Port Operations After Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNejNjdEFleWlzc1g4X294V0ktbElsN0I3OWhnMExCZWNhay1wY00xMFNlZTVrNG5ob245Q1AzWnpGanJWbW8yckRDTmprajlsVV9jUkszbE5ZVG5Yd2M3eE1YWGtOQmthN3FYbGhnSlVMMFVqanM5OTFycHNnYXdha2FjVy1wWjhteEFJYWU5bnAyNFVaU3JrWHB1SW5ka09JdkhrcFVoY3hBYmRBeUlQaQ?oc=5",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-07T06:54:00.000Z",
-      "latestAt": "2026-12-07T11:51:35.000Z",
-      "firstSeenAt": "2026-12-07T08:44:08.795Z",
-      "outlets": 3,
+      "title": "South Korea's NHN Payco says data breach affects more than 5.7 million users, report says",
+      "url": "https://www.channelnewsasia.com/business/south-koreas-nhn-payco-says-data-breach-affects-more-57-million-users-report-says-6627271",
+      "source": "CNA",
+      "publishedAt": "2026-12-07T15:09:00.000Z",
+      "latestAt": "2026-12-08T06:10:00.000Z",
+      "firstSeenAt": "2026-12-08T05:48:48.573Z",
+      "outlets": 5,
       "outletNames": [
-        "Bloomberg.com",
-        "Polity.org.za",
-        "Insurance Journal"
+        "CNA",
+        "Reuters",
+        "StreetInsider",
+        "TradingView",
+        "The Straits Times"
       ],
       "score": 2.51
+    },
+    {
+      "id": "058149172da4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcHlBRHFKZVp5MGhMcHlrVnVrS1dTUEtLRVFwSXhtZEdhRF90X2pBZ3NjbnlaZ3l0NTdoZm5Na21iSlZCSHdfQjZNT21RR2x0SmpWOTdFOUNMTTZkaUtrcFoxenhESlkwRTRxY3JHVzJhQXhzdkllc1YwZmdPUEdjXy0wZGZubFQ1X3Z5MElDVFczellQMDZ3Y2ttbXdYYTlzX05CY3VzOXN4M0F2R1lj0gG0AUFVX3lxTE1EWE9OZGpUX3lpeWFJX1dQM0hZTy1ybmlaM1RIYmJqRHcwcGt6WXJWeHcyYnNNRHh3UEJqLW8xRHUzODN4c2hyelBRQWltZndtNENraDZ0T2o1MWdlOVpYVzJ2TWIwM3NPOWtWS3phZzh6b0dxNl9udm5qa0xkM29YX2V4WDZTREZfRHJ0UVBrNlppY19pMGVLWExkNFQxNGFMak5YTmpja0Y0eFJLYmdoZE53Vg?oc=5",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-07T11:18:27.000Z",
+      "latestAt": "2026-12-07T16:44:38.000Z",
+      "firstSeenAt": "2026-12-07T13:45:03.446Z",
+      "outlets": 3,
+      "outletNames": [
+        "BleepingComputer",
+        "teiss",
+        "Intelligent CISO"
+      ],
+      "score": 2.48
     },
     {
       "id": "b14215368d91",
@@ -897,24 +901,6 @@
       "score": 1.95
     },
     {
-      "id": "058149172da4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcHlBRHFKZVp5MGhMcHlrVnVrS1dTUEtLRVFwSXhtZEdhRF90X2pBZ3NjbnlaZ3l0NTdoZm5Na21iSlZCSHdfQjZNT21RR2x0SmpWOTdFOUNMTTZkaUtrcFoxenhESlkwRTRxY3JHVzJhQXhzdkllc1YwZmdPUEdjXy0wZGZubFQ1X3Z5MElDVFczellQMDZ3Y2ttbXdYYTlzX05CY3VzOXN4M0F2R1lj0gG0AUFVX3lxTE1EWE9OZGpUX3lpeWFJX1dQM0hZTy1ybmlaM1RIYmJqRHcwcGt6WXJWeHcyYnNNRHh3UEJqLW8xRHUzODN4c2hyelBRQWltZndtNENraDZ0T2o1MWdlOVpYVzJ2TWIwM3NPOWtWS3phZzh6b0dxNl9udm5qa0xkM29YX2V4WDZTREZfRHJ0UVBrNlppY19pMGVLWExkNFQxNGFMak5YTmpja0Y0eFJLYmdoZE53Vg?oc=5",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-07T11:18:27.000Z",
-      "latestAt": "2026-12-07T16:44:38.000Z",
-      "firstSeenAt": "2026-12-07T13:45:03.446Z",
-      "outlets": 3,
-      "outletNames": [
-        "BleepingComputer",
-        "teiss",
-        "Intelligent CISO"
-      ],
-      "score": 2.48
-    },
-    {
       "id": "022bb8d1cd4b",
       "cat": "hacks",
       "kind": "news",
@@ -952,24 +938,6 @@
         "Washington Times"
       ],
       "score": 2.24
-    },
-    {
-      "id": "c6d46f93f25e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "South Korea's NHN Payco says data breach affects more than 5.7 million users, report says",
-      "url": "https://www.channelnewsasia.com/business/south-koreas-nhn-payco-says-data-breach-affects-more-57-million-users-report-says-6627271",
-      "source": "CNA",
-      "publishedAt": "2026-12-07T15:09:00.000Z",
-      "latestAt": "2026-12-08T05:42:39.000Z",
-      "firstSeenAt": "2026-12-08T05:48:48.573Z",
-      "outlets": 3,
-      "outletNames": [
-        "CNA",
-        "Reuters",
-        "StreetInsider"
-      ],
-      "score": 1.95
     },
     {
       "id": "33a0e7a11022",
@@ -1265,23 +1233,6 @@
       "score": 1.69
     },
     {
-      "id": "f6eea4e8c7dc",
-      "cat": "markets",
-      "kind": "news",
-      "title": "‘Scientology with tokens’: Colin Cowherd takes shot at ‘Bitcoin Bros’ amid crypto crash",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/scientology-tokens-colin-cowherd-takes-150327500.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-07T07:03:00.000Z",
-      "latestAt": "2026-12-07T15:13:06.000Z",
-      "firstSeenAt": "2026-12-07T16:15:55.913Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "thecomeback.com"
-      ],
-      "score": 1.69
-    },
-    {
       "id": "39446637f65f",
       "cat": "hacks",
       "kind": "news",
@@ -1312,23 +1263,6 @@
       "outletNames": [
         "Dawn ePaper",
         "Dawn"
-      ],
-      "score": 1.63
-    },
-    {
-      "id": "14f2b102b0ef",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Ionosphere, Thermosphere React to May 2024 Solar Storm",
-      "url": "https://www.miragenews.com/ionosphere-thermosphere-react-to-may-2024-solar-1789812/",
-      "source": "Mirage News",
-      "publishedAt": "2026-12-07T06:52:00.000Z",
-      "latestAt": "2026-12-07T20:52:00.000Z",
-      "firstSeenAt": "2026-12-07T18:01:20.321Z",
-      "outlets": 2,
-      "outletNames": [
-        "Mirage News",
-        "Science Mission Directorate"
       ],
       "score": 1.63
     },
@@ -1416,23 +1350,6 @@
       "outletNames": [
         "Limapagi",
         "The New York Times"
-      ],
-      "score": 1.52
-    },
-    {
-      "id": "441737dfa2f2",
-      "cat": "markets",
-      "kind": "news",
-      "title": "‘Rich Dad Poor Dad’ author shares his lessons from crypto crash",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/rich-dad-poor-dad-author-203500939.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-07T06:59:00.000Z",
-      "latestAt": "2026-12-07T17:35:00.000Z",
-      "firstSeenAt": "2026-12-07T21:17:04.932Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "TheStreet"
       ],
       "score": 1.52
     },
@@ -1942,6 +1859,22 @@
       "score": 1.03
     },
     {
+      "id": "1f14785a70a0",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Outage Renews Scrutiny of Aging Air Traffic Systems as AI Moves Into Cockpits and Control Towers",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IWEt2cWEyMmFmQU1JZ2pDSlY5TVhQb3JsTWs1QTI4Wk9OYm1DTTY4eFltOXNsclpKX0NPNzJUYXBpcExqaUFSQjlLd19KNG5qdGJnWm45T2xnMUxLdTlJaFFBTEw0UTROQ3pVSFVVTFhybEk?oc=5",
+      "source": "Avi-Go",
+      "publishedAt": "2026-12-08T06:54:13.000Z",
+      "latestAt": "2026-12-08T06:54:13.000Z",
+      "firstSeenAt": "2026-12-08T07:04:06.606Z",
+      "outlets": 1,
+      "outletNames": [
+        "Avi-Go"
+      ],
+      "score": 1
+    },
+    {
       "id": "998fd40391ef",
       "cat": "sun",
       "kind": "news",
@@ -1958,6 +1891,38 @@
       "score": 1
     },
     {
+      "id": "05332eb70c6c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Battery Maker LG Energy Halts Global Output After Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXRZNWhmZmV1ci1URkhmV3cwRkNXRG1qbnZuTWhqbE1SU2pVRFRkMi1zQ3VIdjlzTUllY1BHcmNNWHJweHlUWHpmUWJGQkRZZXNqcHk1ZWpkUExqamhmTkZYby04eEN1ZndueFdNYzVRM2lnZHYxU0JheVVYY1JLRjlhN3lfSHR4X2hQLXJjeTlMbC02ck03c0JhVGRqZERLNmx1cnFNX3BJbEs4dHBHV2NxTG0?oc=5",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-07T13:51:06.000Z",
+      "latestAt": "2026-12-07T13:51:06.000Z",
+      "firstSeenAt": "2026-12-08T07:04:06.606Z",
+      "outlets": 1,
+      "outletNames": [
+        "Bloomberg.com"
+      ],
+      "score": 1
+    },
+    {
+      "id": "9b4e97b5f1d9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Researcher discloses unpatched zero-day RCE bug in Zoom's custom video codec",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemx0MVBzVTJxVV92WF95MDE4VzFKb2w3UlMwSllOZ2h2QXlMeW16WGJiZkdRQldVYldmTVpnWWxjUTVWQnpmeXNaSENuUzI1TW04TFBRSWRZTE9iWTF2N3gzdmIwWkFvQ0hTcEVJM2EyY3lUcWZmUzJmaTNKd1VheExrN2hteGkwYTdTTnZPUlFrYklwWC1JeHRGWmI?oc=5",
+      "source": "MLQ.ai",
+      "publishedAt": "2026-12-08T06:17:07.000Z",
+      "latestAt": "2026-12-08T06:17:07.000Z",
+      "firstSeenAt": "2026-12-08T07:04:06.606Z",
+      "outlets": 1,
+      "outletNames": [
+        "MLQ.ai"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "8a274b3cbbad",
       "cat": "space",
       "kind": "news",
@@ -1972,6 +1937,38 @@
         "ThePrint"
       ],
       "score": 0.98
+    },
+    {
+      "id": "7aeb2ba6b95b",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Wall Street expands short-term bets as Bitcoin plunges",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEdzRXdmMVV6d1NCbVAtSWFaVUhLUFgta0tLNnBETW9wQ0thNkRzNXhzbEU1YjY5YTlKNXNCN2xlZUF6WU9ZN24xLS1RYTBxd3ZiN0lFdlJaVVVyVGVSUHZDeXd1V1Y4WjlPaXRadFR4NUdwbFA5LW1aSmE2UmkyQ0FXV2FWSmE4VFdTTHVaNHNnRXBWOERzNHZ1bjDSAZwBQVVfeXFMUDRHc0V3ZjFVendTQm1QLUlhWlVIS1BYLWtLSzZwRE1vcENLYTZEczV4c2xFNWI2OWE5SjVzQjdsZWVBellPWTduMS0tUWEwcXd2YjdJRXZSWlVVclRlUlB2Q3l3dVdWOFo5T2l0WnRUeDVHcGxQOS1tWkphNlJpMkNBV1dhVkphOFRXU0x1WjRzZ0VwVjhEczR2dW4w?oc=5",
+      "source": "Chosunbiz",
+      "publishedAt": "2026-12-08T04:55:00.000Z",
+      "latestAt": "2026-12-08T04:55:00.000Z",
+      "firstSeenAt": "2026-12-08T07:04:06.606Z",
+      "outlets": 1,
+      "outletNames": [
+        "Chosunbiz"
+      ],
+      "score": 0.96
+    },
+    {
+      "id": "d78e28294c2e",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Bitcoin Flash Crash Spurs $4B Liquidations",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQemlyakx0NGZyQnZaNkxMRWszSFdGSGR2YXNCNXBKQVdLbVlyektfcW1Ed0tVOFcyVG4xbUtZc3Y2al9XcF9xTVZSX2ZWRnRVNkNjSEZxYWxmREM0VHJLb29DaHdyb2RxQ3pfQ09aTFdJaWhYTUpNOVFVNUxQNTZqWnNmaUdzajVjR0k1enBtWHJWZw?oc=5",
+      "source": "Briefs Finance",
+      "publishedAt": "2026-12-08T04:39:00.000Z",
+      "latestAt": "2026-12-08T04:39:00.000Z",
+      "firstSeenAt": "2026-12-08T07:04:06.606Z",
+      "outlets": 1,
+      "outletNames": [
+        "Briefs Finance"
+      ],
+      "score": 0.96
     },
     {
       "id": "2570904f70ca",
