@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-08T14:05:30.216Z",
+  "buildTime": "2026-12-08T14:20:24.069Z",
   "etDate": "2026-12-08",
-  "etStamp": "2026-12-08 09:05 ET",
+  "etStamp": "2026-12-08 09:20 ET",
   "score": 82,
   "fired": [
     "flights",
@@ -56,18 +56,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1313,
-  "lastSuccessAt": "2026-12-08T14:05:30.216Z",
+  "headlinesRead": 498,
+  "lastSuccessAt": "2026-12-08T14:20:24.069Z",
   "rollingFallback": false,
   "cats": {
     "germs": 4,
     "flights": 6,
-    "hacks": 42,
+    "hacks": 43,
     "space": 2,
     "internet": 4,
     "earth": 4,
     "animals": 4,
-    "weather": 17,
+    "weather": 16,
     "grid": 11,
     "markets": 4,
     "sun": 2
@@ -192,57 +192,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 988,
-      "error": null,
-      "lastOkAt": "2026-12-08T14:05:30.216Z"
+      "count": 176,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 5 of 26 queries)",
+      "lastOkAt": "2026-12-08T14:20:24.069Z"
     },
     "bing": {
       "ok": true,
       "count": 284,
       "error": null,
-      "lastOkAt": "2026-12-08T14:05:30.216Z"
+      "lastOkAt": "2026-12-08T14:20:24.069Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-08T11:49:55.711Z"
     },
     "hn": {
       "ok": true,
-      "count": 11,
+      "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-08T14:05:30.216Z"
+      "lastOkAt": "2026-12-08T14:20:24.069Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T14:05:30.216Z"
+      "lastOkAt": "2026-12-08T14:20:24.069Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T14:05:30.216Z"
+      "lastOkAt": "2026-12-08T14:20:24.069Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-08T14:05:30.216Z"
+      "lastOkAt": "2026-12-08T14:20:24.069Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T14:05:30.216Z"
+      "lastOkAt": "2026-12-08T14:20:24.069Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T14:05:30.216Z"
+      "lastOkAt": "2026-12-08T14:20:24.069Z"
     },
     "x": {
       "ok": true,
@@ -253,15 +253,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-08T14:05:30.216Z"
+      "lastOkAt": "2026-12-08T14:20:24.069Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-08T14:05:30.216Z"
+      "lastOkAt": "2026-12-08T14:20:24.069Z"
     }
   },
   "stories": [
@@ -1016,6 +1016,25 @@
       "quietReason": "headline mentions flood"
     },
     {
+      "id": "c5b4c9948a58",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Linux TCP Port Hijack Flaw",
+      "url": "https://appdevelopermagazine.com/linux-tcp-port-hijack-flaw/",
+      "source": "App Developer Magazine",
+      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "latestAt": "2026-12-08T14:00:00.000Z",
+      "firstSeenAt": "2026-12-08T14:20:24.069Z",
+      "outlets": 2,
+      "outletNames": [
+        "App Developer Magazine",
+        "The Hacker News"
+      ],
+      "trending": 200,
+      "trendTerm": "the hacker news",
+      "score": 1.99
+    },
+    {
       "id": "31279de9e75e",
       "cat": "hacks",
       "kind": "news",
@@ -1371,6 +1390,22 @@
       "outlets": 1,
       "outletNames": [
         "Serrari Group"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "fbd86aff9685",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australia: Woolworths confirms massive data breach affecting up to 14 million customers, with allegations of information being sold on dark web; incl. co. comment",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV2d5anlOM0hJbTlrdGo0UmRha0FHREhJRXM1aU8teHBfRkNhb0tab2dRNkVFTG4yTXp1SDc0OWpPQWR4RDh6N0c0b1A5T2ZSV2dDR2Y0NFZGdS1Sa1J0SktjTDJnR21kdWc0SmtxdURTc0VPNURLeEZnYWtDU0lsODVCTGtRUWxvNDRmWjdGZ0RwZVpHSjVwZWVoYkpFVlcwNjZZMzdvOFQzT0dSRXhaVWJxVUsyUmoxSnloVnVHdENZM3J3R24xVkt1MTBhd3FteXhNa05YY2hUYVVqWVNXNA?oc=5",
+      "source": "Business and Human Rights Centre",
+      "publishedAt": "2026-12-08T04:29:42.000Z",
+      "latestAt": "2026-12-08T04:29:42.000Z",
+      "firstSeenAt": "2026-12-08T04:33:39.340Z",
+      "outlets": 1,
+      "outletNames": [
+        "Business and Human Rights Centre"
       ],
       "score": 1.4
     },
@@ -1751,6 +1786,22 @@
       "score": 1.25
     },
     {
+      "id": "6d036fb4b80f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash suffers massive data breach, with 270 million customers affected",
+      "url": "https://mashable.com/tech/doordash-data-breach",
+      "source": "Mashable",
+      "publishedAt": "2026-12-08T06:13:00.000Z",
+      "latestAt": "2026-12-08T06:13:00.000Z",
+      "firstSeenAt": "2026-12-08T14:20:24.069Z",
+      "outlets": 1,
+      "outletNames": [
+        "Mashable"
+      ],
+      "score": 1.21
+    },
+    {
       "id": "253eff98ee06",
       "cat": "hacks",
       "kind": "news",
@@ -1893,56 +1944,6 @@
         "Coyote Student News"
       ],
       "score": 1.08
-    },
-    {
-      "id": "27d8fd0c8756",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "America's telecom giants are holding off AI hackers — for now",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81N0lJZnBhVGo0UmpfQkhBdk9ZajBoa2UwR3gwX2ZLby15blItTTI2SUd4Q2VXblZqQVRYZ2x3SWF6QlFBemlBTlNyZl9NakRJWVg4aFNuMG9tWURQa2pQRzZOUmppYWx3WFVr?oc=5",
-      "source": "Axios",
-      "publishedAt": "2026-12-08T14:02:54.000Z",
-      "latestAt": "2026-12-08T14:02:54.000Z",
-      "firstSeenAt": "2026-12-08T14:05:30.216Z",
-      "outlets": 1,
-      "outletNames": [
-        "Axios"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2b305f0ea659",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Université de Sherbrooke says cyberattack contained, no indication confidential data compromised",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUNvM204VllacEQ0Y1U5ejd1NXpuQjU3TVRjcGFFbHBPMGgya0tVb1pVVkNOektHbDl1eTZzTGNmakxzR2wyek1qbkVGNXdKRmZKNnJFVXVtT2xPbDA2bGRsMDRtWGREWUd6WmN1QTJUTmRRUWJwYTc5UTJZZjgtLTJB?oc=5",
-      "source": "The Pulse of the Eastern Townships",
-      "publishedAt": "2026-12-08T14:02:08.000Z",
-      "latestAt": "2026-12-08T14:02:08.000Z",
-      "firstSeenAt": "2026-12-08T14:05:30.216Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Pulse of the Eastern Townships"
-      ],
-      "score": 1
-    },
-    {
-      "id": "d854b386c446",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Quiet weather returns after a wild weekend of tornadoes and damage",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WV0VwMmg3S1h0UHliNml2MEd5ZmxuNVFkUnRZS0RDMC1YVHJRUWcwVG1oUHRpSWJYalNBSmotY0E4b05iVWw0SFgxemtTdXZIbEpJakc5cndPdnltdEk4bEZmQ2VXNk1SY1BIZA?oc=5",
-      "source": "News 9",
-      "publishedAt": "2026-12-08T14:01:21.000Z",
-      "latestAt": "2026-12-08T14:01:21.000Z",
-      "firstSeenAt": "2026-12-08T14:05:30.216Z",
-      "outlets": 1,
-      "outletNames": [
-        "News 9"
-      ],
-      "score": 1,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "cf6041c72911",
