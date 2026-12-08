@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "score": 82,
+  "score": 68,
   "fired": [
     "flights",
     "hacks",
@@ -18,19 +18,9 @@
       "key": "asteroid",
       "label": "Asteroid inside 1 lunar distance",
       "points": 8
-    },
-    {
-      "key": "faa",
-      "label": "Ground stop at a major hub",
-      "points": 6
-    },
-    {
-      "key": "status",
-      "label": "Big status page in major outage",
-      "points": 8
     }
   ],
-  "change": -12,
+  "change": -26,
   "stories": [
     {
       "id": "3cafd8dcc448",
@@ -54,29 +44,6 @@
         "Yahoo"
       ],
       "score": 4.83
-    },
-    {
-      "id": "sig:faa-stop:LGA:2026-12-07",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at LGA (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-07T19:33:49.678Z",
-      "latestAt": "2026-12-07T19:33:49.678Z",
-      "firstSeenAt": "2026-12-07T19:33:49.678Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "LGA",
-        "hub": true,
-        "nationwide": false,
-        "reason": "wind"
-      }
     },
     {
       "id": "fbd86aff9685",
@@ -169,48 +136,6 @@
       }
     },
     {
-      "id": "sig:status:github:2026-12-07",
-      "cat": "internet",
-      "kind": "signal",
-      "title": "GitHub reports a major outage on its status page",
-      "url": "https://www.githubstatus.com/",
-      "source": "GitHub status",
-      "publishedAt": "2026-12-07T19:33:49.678Z",
-      "latestAt": "2026-12-07T19:33:49.678Z",
-      "firstSeenAt": "2026-12-07T19:33:49.678Z",
-      "outlets": 1,
-      "outletNames": [
-        "GitHub status"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "status",
-        "indicator": "major",
-        "page": "github",
-        "description": "Partial System Outage"
-      }
-    },
-    {
-      "id": "0a7a74888418",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Escaped tiger strays onto Vandalur road, darts back to forest",
-      "url": "https://www.msn.com/en-in/news/other/escaped-tiger-strays-onto-vandalur-road-darts-back-to-forest/ar-AA2j4Fgq",
-      "source": "Press Trust of India on MSN",
-      "publishedAt": "2026-12-07T19:28:00.000Z",
-      "latestAt": "2026-12-08T09:28:40.000Z",
-      "firstSeenAt": "2026-12-08T05:03:43.601Z",
-      "outlets": 5,
-      "outletNames": [
-        "Press Trust of India on MSN",
-        "Amar Ujala English on MSN",
-        "Hindustan Times",
-        "The Siasat Daily",
-        "The Tribune on MSN"
-      ],
-      "score": 2.79
-    },
-    {
       "id": "428bf3fd58f6",
       "cat": "germs",
       "kind": "news",
@@ -218,16 +143,17 @@
       "url": "https://www.msn.com/en-us/news/other/bird-flu-detections-rise-in-europe-after-slow-start-efsa-says/ar-AA2j7b3A",
       "source": "Reuters on MSN",
       "publishedAt": "2026-12-08T08:11:50.000Z",
-      "latestAt": "2026-12-08T16:36:56.000Z",
+      "latestAt": "2026-12-08T17:21:34.000Z",
       "firstSeenAt": "2026-12-08T16:06:02.748Z",
-      "outlets": 4,
+      "outlets": 5,
       "outletNames": [
         "TradingView",
         "Reuters",
         "Yahoo News Singapore",
-        "SRN News"
+        "SRN News",
+        "104.1 WIKY"
       ],
-      "score": 2.6
+      "score": 2.88
     },
     {
       "id": "e01903d4be3d",
@@ -302,67 +228,6 @@
       "score": 2.21
     },
     {
-      "id": "bd5607cd9cfa",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
-      "url": "https://www.msn.com/en-us/news/other/jpmorgan-investigating-alleged-data-breach-finds-no-evidence-of-leak/ar-AA2j7Snn",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-08T04:15:00.000Z",
-      "latestAt": "2026-12-08T18:13:17.000Z",
-      "firstSeenAt": "2026-12-08T17:21:25.775Z",
-      "outlets": 9,
-      "outletNames": [
-        "TradingView",
-        "StreetInsider",
-        "Reuters on MSN",
-        "Investing.com",
-        "U.S. News & World Report",
-        "Forth.News",
-        "SRN News",
-        "CNA",
-        "WTVB"
-      ],
-      "score": 3.26
-    },
-    {
-      "id": "cbecdc240f65",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "State Department’s Global Payment System Shut Down After Hack",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/12/08/state-departments-global-payment-system-shut-down-after-hack/",
-      "source": "Forbes",
-      "publishedAt": "2026-12-08T02:33:00.000Z",
-      "latestAt": "2026-12-08T15:22:05.000Z",
-      "firstSeenAt": "2026-12-08T18:51:51.921Z",
-      "outlets": 4,
-      "outletNames": [
-        "CNBC",
-        "Forbes",
-        "The American Bazaar",
-        "The Media Line"
-      ],
-      "score": 3.06
-    },
-    {
-      "id": "666ab6b628b3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "State Department, major international companies hit by cyberattacks",
-      "url": "https://www.aol.com/articles/state-department-major-international-companies-082038000.html",
-      "source": "AOL",
-      "publishedAt": "2026-12-07T23:53:00.000Z",
-      "latestAt": "2026-12-08T07:53:00.000Z",
-      "firstSeenAt": "2026-12-08T10:49:44.149Z",
-      "outlets": 3,
-      "outletNames": [
-        "AOL",
-        "Newsweek",
-        "Yahoo"
-      ],
-      "score": 2.96
-    },
-    {
       "id": "c60857741c1b",
       "cat": "grid",
       "kind": "news",
@@ -412,6 +277,70 @@
         "KFOR.com"
       ],
       "score": 1.98
+    },
+    {
+      "id": "bd5607cd9cfa",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
+      "url": "https://www.msn.com/en-us/news/other/jpmorgan-investigating-alleged-data-breach-finds-no-evidence-of-leak/ar-AA2j7Snn",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-08T04:15:00.000Z",
+      "latestAt": "2026-12-08T18:13:17.000Z",
+      "firstSeenAt": "2026-12-08T17:21:25.775Z",
+      "outlets": 10,
+      "outletNames": [
+        "TradingView",
+        "StreetInsider",
+        "Reuters on MSN",
+        "Investing.com",
+        "U.S. News & World Report",
+        "Forth.News",
+        "SRN News",
+        "CNA",
+        "WTVB",
+        "Miami Herald"
+      ],
+      "score": 3.38
+    },
+    {
+      "id": "e321dbfff792",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Ransomware Attacks on Shipping Lines, Ports and Shipyards Surge 224% as Threat Reaches Ships at Sea",
+      "url": "https://gcaptain.com/ransomware-attacks-on-shipping-lines-ports-and-shipyards-surge-224-as-threat-reaches-ships-at-sea/",
+      "source": "gCaptain",
+      "publishedAt": "2026-12-08T08:01:13.000Z",
+      "latestAt": "2026-12-08T19:15:52.000Z",
+      "firstSeenAt": "2026-12-08T08:04:16.238Z",
+      "outlets": 5,
+      "outletNames": [
+        "Seatrade Maritime News",
+        "Splash247",
+        "Port Technology",
+        "Marine Log",
+        "gCaptain"
+      ],
+      "score": 3.32
+    },
+    {
+      "id": "cbecdc240f65",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "State Department’s Global Payment System Shut Down After Hack",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/08/state-departments-global-payment-system-shut-down-after-hack/",
+      "source": "Forbes",
+      "publishedAt": "2026-12-08T02:33:00.000Z",
+      "latestAt": "2026-12-08T15:22:05.000Z",
+      "firstSeenAt": "2026-12-08T18:51:51.921Z",
+      "outlets": 4,
+      "outletNames": [
+        "CNBC",
+        "Forbes",
+        "The American Bazaar",
+        "The Media Line"
+      ],
+      "score": 3.06
     },
     {
       "id": "f7134678b723",
@@ -516,6 +445,23 @@
       "score": 1.72
     },
     {
+      "id": "9846851a7f05",
+      "cat": "markets",
+      "kind": "news",
+      "title": "‘I think Bitcoin is too big to fail’: Dave Portnoy doubles down amid crypto crash",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/think-bitcoin-too-big-fail-183756725.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-08T10:37:00.000Z",
+      "latestAt": "2026-12-08T18:52:18.000Z",
+      "firstSeenAt": "2026-12-08T19:36:55.316Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo Finance",
+        "thecomeback.com"
+      ],
+      "score": 1.7
+    },
+    {
       "id": "ddcbafbec49d",
       "cat": "markets",
       "kind": "news",
@@ -615,6 +561,56 @@
       "score": 1.39
     },
     {
+      "id": "5c747216e1fd",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Hyperliquid Posts Its Biggest Revenue Week Ever at $32.8M During Crypto Crash",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWW9scWoyRWhsU0tITkM5VlUxUEJod2hub2JpVHN0T3Q3VDNRZUFqdHM1TU1ibkRja0llUG5WVW5JTGVkVnlmOGNSUFAxdG9GTG1fLXRQRUdqdmZEZjd0ODRIeDZGZDZnS1NITkRwQzJsQnloU0RFMGZDQUZaS19kVTlpcGdhcl9VTkx1NV80UHhLLV8zaGdBZGNMWkQ2QkRKWjhhellR?oc=5",
+      "source": "PrimeXBT",
+      "publishedAt": "2026-12-07T21:02:00.000Z",
+      "latestAt": "2026-12-07T21:02:00.000Z",
+      "firstSeenAt": "2026-12-08T01:47:56.282Z",
+      "outlets": 1,
+      "outletNames": [
+        "PrimeXBT"
+      ],
+      "score": 1.29
+    },
+    {
+      "id": "e5cd786201d5",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Vandalur tiger escape LIVE: Massive search on for escaped T37 tiger in Chennai town; NSG's help sought",
+      "url": "https://www.hindustantimes.com/india-news/tiger-in-tamil-nadu-live-updates-chengalpattu-tiger-chennai-schools-closed-kelambakkam-vandalur-tn-forest-dept-101796699488267.html",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-08T01:19:00.000Z",
+      "latestAt": "2026-12-08T01:42:00.000Z",
+      "firstSeenAt": "2026-12-08T09:34:32.082Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hindustan Times"
+      ],
+      "score": 1.21
+    },
+    {
+      "id": "666ab6b628b3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "State Department, major international companies hit by cyberattacks",
+      "url": "https://www.aol.com/articles/state-department-major-international-companies-082038000.html",
+      "source": "AOL",
+      "publishedAt": "2026-12-07T23:53:00.000Z",
+      "latestAt": "2026-12-08T07:53:00.000Z",
+      "firstSeenAt": "2026-12-08T10:49:44.149Z",
+      "outlets": 3,
+      "outletNames": [
+        "AOL",
+        "Newsweek",
+        "Yahoo"
+      ],
+      "score": 2.96
+    },
+    {
       "id": "cffd2a2d4d70",
       "cat": "hacks",
       "kind": "news",
@@ -652,22 +648,24 @@
       "score": 2.76
     },
     {
-      "id": "e321dbfff792",
+      "id": "d534f23620d8",
       "cat": "hacks",
       "kind": "news",
-      "title": "Ransomware attacks on shipping surge 224%",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjIyLXdGUjczeVF2UWFOeG52QWFSWjF2ZkY1R2JEaWxHQXlBdnR4THVMUWtnMVpTM2FoWjBLNW9XV2ZDanRwWVJJZ3pBTUlZQ3dWWENSQVFYR3drVkY0S1NUaTVvZ0lNWENOWGRody1VSjQzQktJd3RYUmhqNktCMXZNLXFZNFE3bzhILWJTWXVuWmtoT19xM2FXYw?oc=5",
-      "source": "Seatrade Maritime News",
-      "publishedAt": "2026-12-08T08:01:13.000Z",
-      "latestAt": "2026-12-08T10:30:47.000Z",
-      "firstSeenAt": "2026-12-08T08:04:16.238Z",
-      "outlets": 3,
+      "title": "Hackers breach US State Department payment system used by diplomats: Report",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYjR0Nl9mclhBTV9DVEdmVG14bUxnWS0yTXZ1SHkyX1FBZVNNRS05RU5FN0M5VTRHZWk3cFhYRGxaTkFWRnpPY3diUzhJdmtzR0FmeXpsOUFEdUNKQVlHYnVxVk1LNFNIdHlVZ0IybEswdmhjd0JSZVRfZ2NxZEJHVDlWSEQ0VkJCVWtvb3JUV0FIalVNUDFkYzc2NzNZRzhMYV9QTEd4ZVQwTTlfRmFKdDNSWDQ3SWtwSU5UbEVya0VrQdIByAFBVV95cUxNQmZrWlFRQ2lqTzI0WkxUQTdtVUtrNkxtbUREU1JkVmdSMEh1UUU1ZVpkTFRocnIwM3ZhWFZmdU02SUZqQ2p1SnNLMDZRUEVwZTFBdnhlR0VoUlpzaWpqb2VOZjdIaEhmeF9mbzY1d3JtUVlfQUdFMm9VTkRTbUt0Vk1VYk1RMldaS2ZqSkJ3bG91bWg2a0JfZVBMSnFDZXJ5V1BjNUhkWWRrMDhRS1BfcWN4cktlcjhsY2tFVFU3UV9lY0hFSE15Zg?oc=5",
+      "source": "The Indian Express",
+      "publishedAt": "2026-12-08T04:27:06.000Z",
+      "latestAt": "2026-12-08T15:56:00.000Z",
+      "firstSeenAt": "2026-12-08T19:36:55.316Z",
+      "outlets": 5,
       "outletNames": [
-        "Seatrade Maritime News",
-        "Splash247",
-        "Port Technology"
+        "The Indian Express",
+        "Mezha",
+        "PYMNTS.com",
+        "Gadget Review",
+        "Yahoo"
       ],
-      "score": 2.58
+      "score": 2.48
     },
     {
       "id": "6d036fb4b80f",
@@ -804,7 +802,7 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjVEOUstdGt6cmV3aVVabjRMTHVST01GYWFtZ1g1U0tvUmIxQUo5dnQ3enZDTGg5aU1uNy15QmxUckVfcU1Fd3k1aFhncERJLWRZckRrcTBWU2dLdkhkbHhLOEg2MlhKQklfY2tuc1daUjdPSzJ4c0FVN0l3aW5xSm9xYV94cHFpSFQ4aEJORmNxRzVUNkY0?oc=5",
       "source": "Yahoo Tech",
       "publishedAt": "2026-12-08T16:10:12.000Z",
-      "latestAt": "2026-12-08T17:26:15.000Z",
+      "latestAt": "2026-12-08T17:29:33.000Z",
       "firstSeenAt": "2026-12-08T17:36:23.827Z",
       "outlets": 2,
       "outletNames": [
@@ -1343,22 +1341,6 @@
       "score": 1.3
     },
     {
-      "id": "5c747216e1fd",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Hyperliquid Posts Its Biggest Revenue Week Ever at $32.8M During Crypto Crash",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWW9scWoyRWhsU0tITkM5VlUxUEJod2hub2JpVHN0T3Q3VDNRZUFqdHM1TU1ibkRja0llUG5WVW5JTGVkVnlmOGNSUFAxdG9GTG1fLXRQRUdqdmZEZjd0ODRIeDZGZDZnS1NITkRwQzJsQnloU0RFMGZDQUZaS19kVTlpcGdhcl9VTkx1NV80UHhLLV8zaGdBZGNMWkQ2QkRKWjhhellR?oc=5",
-      "source": "PrimeXBT",
-      "publishedAt": "2026-12-07T21:02:00.000Z",
-      "latestAt": "2026-12-07T21:02:00.000Z",
-      "firstSeenAt": "2026-12-08T01:47:56.282Z",
-      "outlets": 1,
-      "outletNames": [
-        "PrimeXBT"
-      ],
-      "score": 1.29
-    },
-    {
       "id": "f65456d6160e",
       "cat": "grid",
       "kind": "news",
@@ -1439,22 +1421,6 @@
       "score": 1.21
     },
     {
-      "id": "e5cd786201d5",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Vandalur tiger escape LIVE: Massive search on for escaped T37 tiger in Chennai town; NSG's help sought",
-      "url": "https://www.hindustantimes.com/india-news/tiger-in-tamil-nadu-live-updates-chengalpattu-tiger-chennai-schools-closed-kelambakkam-vandalur-tn-forest-dept-101796699488267.html",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-08T01:19:00.000Z",
-      "latestAt": "2026-12-08T01:42:00.000Z",
-      "firstSeenAt": "2026-12-08T09:34:32.082Z",
-      "outlets": 1,
-      "outletNames": [
-        "Hindustan Times"
-      ],
-      "score": 1.21
-    },
-    {
       "id": "d71d853cbff7",
       "cat": "animals",
       "kind": "news",
@@ -1519,6 +1485,22 @@
       "score": 1.2
     },
     {
+      "id": "7e9aa95ff130",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Vertisis Custom Pharmacy Data Breach Affects 13,650 People",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81LUVOQXdJckEzQkhHS0RKMzFxTjRtYnZWbllFMnUwbjhrYmJBZHJYZnBJTU9iT2taWW1MUUo1S3pyRkZyOUxSWU1mUm9hXzY5anFjdmFWcjUzdGQ2Nk9jdEl4Y3psUQ?oc=5",
+      "source": "Claim Depot",
+      "publishedAt": "2026-12-08T19:25:54.000Z",
+      "latestAt": "2026-12-08T19:25:54.000Z",
+      "firstSeenAt": "2026-12-08T19:36:55.316Z",
+      "outlets": 1,
+      "outletNames": [
+        "Claim Depot"
+      ],
+      "score": 1
+    },
+    {
       "id": "47b18d8cf5f0",
       "cat": "grid",
       "kind": "news",
@@ -1531,54 +1513,6 @@
       "outlets": 1,
       "outletNames": [
         "The Star"
-      ],
-      "score": 1
-    },
-    {
-      "id": "ce1406ecbdea",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Ransomware targeting shipping, ports and shipyards up 224%",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmtiRHZpWjhOTXNINGRlY2h1R19ONDRKeU0wWlFzWVJDOFU1WWo0QTdkQWkzdVdNSVU5WnQ1QnFFRW8wRV9mdnRkdXMzNGFFUUFxb0VQbHJveFBSWUlhVzBBM3F4dGRKdGRTWmYtcXVLMjNSTTRDX19KYlBBUGNpbjVmVjUzb3BlcTFVem8xMzFTRHVTYkZvYXlyN2NsSF8wdUNnRmJOUVltdGR6Y0E?oc=5",
-      "source": "Marine Log",
-      "publishedAt": "2026-12-08T19:15:52.000Z",
-      "latestAt": "2026-12-08T19:15:52.000Z",
-      "firstSeenAt": "2026-12-08T19:21:55.849Z",
-      "outlets": 1,
-      "outletNames": [
-        "Marine Log"
-      ],
-      "score": 1
-    },
-    {
-      "id": "b09cf03af0f0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "South Africa’s Transnet Port Terminals Run at 70% Capacity After Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01aWRObDM2M05lcERJUFg0cWFOVXQ0andreWxvalZZRVBWTlp3eUJmb0x2M281TDFvMDEyVVlBVmRVRi1BbGFRdFg4aHE2OVJfa3lQS2lTc29WY0dtWkNYZU4yRG1mb2Zid3lSMnV4YnNTMkdERi1GOEl3?oc=5",
-      "source": "Hackread",
-      "publishedAt": "2026-12-08T19:14:33.000Z",
-      "latestAt": "2026-12-08T19:14:33.000Z",
-      "firstSeenAt": "2026-12-08T19:21:55.849Z",
-      "outlets": 1,
-      "outletNames": [
-        "Hackread"
-      ],
-      "score": 1
-    },
-    {
-      "id": "551ff38d64ef",
-      "cat": "grid",
-      "kind": "news",
-      "title": "LIVE MAP: Track power outages across Washington as storms move through",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWhGWVB2eUNNVkxUQXpPd3RMbTF5V2hpNXFrVHM1MkphanAwSldWcFhIc2pNNUZ1T3JmMUU0Qm5HUUZQa1hsN2NmbmxLQkprMnhqOVpyR0dOR2JwNWpkcUlFMXJOUHBfa2J0UEpLSENlc21JUGtKcHB4UElEeGVYU214cXhrdGsySE5kUUxmMGR5c09EVzU3b2JrSDdmaERZb1ItRlpXcXRXMFp5OV83VHNWbXhfam83SGhNOFRwV3ItRmNUTGxVOG9MeUVBUFZZdm1McWJYWQ?oc=5",
-      "source": "KING5.com",
-      "publishedAt": "2026-12-08T19:05:00.000Z",
-      "latestAt": "2026-12-08T19:05:00.000Z",
-      "firstSeenAt": "2026-12-08T19:21:55.849Z",
-      "outlets": 1,
-      "outletNames": [
-        "KING5.com"
       ],
       "score": 1
     },
@@ -1713,6 +1647,38 @@
       "score": 0.99
     },
     {
+      "id": "c87dc9c6c7e3",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Downdetector Flags Fidelity and Datto Service Problems",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HTzVwYkFiWFNCa0NJVDBuRERFcldDTkJpQWN3aWQyNW5MaUl4RXVCSkRYc2tydW04STVPNW53dUt6NTdjLW5RX2hSQjJ4dWZmZUJ5Vm8waGNNMlhUOEVaWE8tMA?oc=5",
+      "source": "cwibc.co.id",
+      "publishedAt": "2026-12-08T18:17:00.000Z",
+      "latestAt": "2026-12-08T18:17:00.000Z",
+      "firstSeenAt": "2026-12-08T19:36:55.316Z",
+      "outlets": 1,
+      "outletNames": [
+        "cwibc.co.id"
+      ],
+      "score": 0.98
+    },
+    {
+      "id": "19fe10a46667",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Man drowns after jumping into pond to escape swarm of bees in Chhattisgarh",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN2ZoRmc1SWJHRmNmWjJ6Y01qaXRKMVdVSFBXTm13SVZLZ3llbVhtQXdGdHhydDJudF9jWmtKVHN2Q3l5NTZ2Sjhkb1JrRk5yRzVrS3BFNFpuazRMZDJnQzZmX0hiMy0ydUNwb0huUjB6MkdLYkMzUm9ZUUlVODVsSEhzM1dmSlBPb3BObXBib1ZXY29xMDM2c0lidmxQWjdZVVp0WF9PWQ?oc=5",
+      "source": "thesamaja.com",
+      "publishedAt": "2026-12-08T15:24:20.000Z",
+      "latestAt": "2026-12-08T15:24:20.000Z",
+      "firstSeenAt": "2026-12-08T19:36:55.316Z",
+      "outlets": 1,
+      "outletNames": [
+        "thesamaja.com"
+      ],
+      "score": 0.93
+    },
+    {
       "id": "9f44fde99877",
       "cat": "sun",
       "kind": "news",
@@ -1747,6 +1713,22 @@
       "quietReason": "headline mentions tsunami"
     },
     {
+      "id": "1f14785a70a0",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Outage Renews Scrutiny of Aging Air Traffic Systems as AI Moves Into Cockpits and Control Towers",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IWEt2cWEyMmFmQU1JZ2pDSlY5TVhQb3JsTWs1QTI4Wk9OYm1DTTY4eFltOXNsclpKX0NPNzJUYXBpcExqaUFSQjlLd19KNG5qdGJnWm45T2xnMUxLdTlJaFFBTEw0UTROQ3pVSFVVTFhybEk?oc=5",
+      "source": "Avi-Go",
+      "publishedAt": "2026-12-08T06:54:13.000Z",
+      "latestAt": "2026-12-08T06:54:13.000Z",
+      "firstSeenAt": "2026-12-08T19:36:55.316Z",
+      "outlets": 1,
+      "outletNames": [
+        "Avi-Go"
+      ],
+      "score": 0.79
+    },
+    {
       "id": "eeaf6b09a713",
       "cat": "earth",
       "kind": "news",
@@ -1763,5 +1745,5 @@
       "score": 0.68
     }
   ],
-  "updatedAt": "2026-12-08T19:21:55.849Z"
+  "updatedAt": "2026-12-08T19:36:55.316Z"
 }
