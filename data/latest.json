@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-08T15:20:43.420Z",
+  "buildTime": "2026-12-08T15:35:48.143Z",
   "etDate": "2026-12-08",
-  "etStamp": "2026-12-08 10:20 ET",
+  "etStamp": "2026-12-08 10:35 ET",
   "score": 82,
   "fired": [
     "flights",
@@ -56,20 +56,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1009,
-  "lastSuccessAt": "2026-12-08T15:20:43.420Z",
+  "headlinesRead": 815,
+  "lastSuccessAt": "2026-12-08T15:35:48.143Z",
   "rollingFallback": false,
   "cats": {
     "germs": 4,
-    "flights": 6,
-    "hacks": 44,
+    "flights": 5,
+    "hacks": 45,
     "space": 2,
     "internet": 4,
     "earth": 4,
     "animals": 4,
     "weather": 15,
-    "grid": 10,
-    "markets": 5,
+    "grid": 9,
+    "markets": 6,
     "sun": 2
   },
   "vital": {
@@ -192,57 +192,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 694,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 20 of 26 queries)",
-      "lastOkAt": "2026-12-08T15:20:43.420Z"
+      "count": 496,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 14 of 26 queries)",
+      "lastOkAt": "2026-12-08T15:35:48.143Z"
     },
     "bing": {
       "ok": true,
-      "count": 277,
+      "count": 280,
       "error": null,
-      "lastOkAt": "2026-12-08T15:20:43.420Z"
+      "lastOkAt": "2026-12-08T15:35:48.143Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-08T11:49:55.711Z"
     },
     "hn": {
       "ok": true,
-      "count": 10,
+      "count": 11,
       "error": null,
-      "lastOkAt": "2026-12-08T15:20:43.420Z"
+      "lastOkAt": "2026-12-08T15:35:48.143Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T15:20:43.420Z"
+      "lastOkAt": "2026-12-08T15:35:48.143Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T15:20:43.420Z"
+      "lastOkAt": "2026-12-08T15:35:48.143Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-08T15:20:43.420Z"
+      "lastOkAt": "2026-12-08T15:35:48.143Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T15:20:43.420Z"
+      "lastOkAt": "2026-12-08T15:35:48.143Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T15:20:43.420Z"
+      "lastOkAt": "2026-12-08T15:35:48.143Z"
     },
     "x": {
       "ok": true,
@@ -255,13 +255,13 @@
       "ok": true,
       "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-08T15:20:43.420Z"
+      "lastOkAt": "2026-12-08T15:35:48.143Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-08T15:20:43.420Z"
+      "lastOkAt": "2026-12-08T15:35:48.143Z"
     }
   },
   "stories": [
@@ -355,29 +355,6 @@
       "signal": {
         "type": "faa-ground-stop",
         "airport": "BOS",
-        "hub": true,
-        "nationwide": false,
-        "reason": "wind"
-      }
-    },
-    {
-      "id": "sig:faa-stop:IAD:2026-12-07",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at IAD (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-07T15:30:51.307Z",
-      "latestAt": "2026-12-07T15:30:51.307Z",
-      "firstSeenAt": "2026-12-07T15:30:51.307Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "IAD",
         "hub": true,
         "nationwide": false,
         "reason": "wind"
@@ -490,6 +467,29 @@
         "indicator": "major",
         "page": "github",
         "description": "Partial System Outage"
+      }
+    },
+    {
+      "id": "sig:faa-stop:TEB:2026-12-07",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TEB (airspace volume)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-07T16:15:55.913Z",
+      "latestAt": "2026-12-07T16:15:55.913Z",
+      "firstSeenAt": "2026-12-07T16:15:55.913Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TEB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "airspace volume"
       }
     },
     {
@@ -616,29 +616,6 @@
       "trending": 1000,
       "trendTerm": "cyber attack",
       "score": 3.54
-    },
-    {
-      "id": "sig:faa-stop:TEB:2026-12-07",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TEB (airspace volume)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-07T16:15:55.913Z",
-      "latestAt": "2026-12-07T16:15:55.913Z",
-      "firstSeenAt": "2026-12-07T16:15:55.913Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TEB",
-        "hub": false,
-        "nationwide": false,
-        "reason": "airspace volume"
-      }
     },
     {
       "id": "cffd2a2d4d70",
@@ -849,25 +826,6 @@
       "score": 1.63
     },
     {
-      "id": "7783607b88e0",
-      "cat": "germs",
-      "kind": "news",
-      "title": "New Forecast Warns of More Severe Storms After Rare December Tornado Outbreak",
-      "url": "https://www.yahoo.com/news/weather-news/articles/forecast-warns-more-severe-storms-232303828.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-07T15:24:00.000Z",
-      "latestAt": "2026-12-07T23:23:03.000Z",
-      "firstSeenAt": "2026-12-08T02:48:05.137Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "Men's Journal"
-      ],
-      "score": 1.62,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
       "id": "44eb5d2e921e",
       "cat": "grid",
       "kind": "news",
@@ -900,6 +858,39 @@
         "WJAR"
       ],
       "score": 1.51
+    },
+    {
+      "id": "ddcbafbec49d",
+      "cat": "markets",
+      "kind": "news",
+      "title": "BSEC raises block market floor tenfold to Tk 50 lakh, brings in 5% circuit breaker",
+      "url": "https://www.msn.com/en-xl/money/economy/bsec-raises-block-market-floor-tenfold-to-tk-50-lakh-brings-in-5-circuit-breaker/ar-AA2j7cS4",
+      "source": "United News of Bangladesh on MSN",
+      "publishedAt": "2026-12-08T00:28:00.000Z",
+      "latestAt": "2026-12-08T15:14:00.000Z",
+      "firstSeenAt": "2026-12-08T15:20:43.420Z",
+      "outlets": 2,
+      "outletNames": [
+        "United News of Bangladesh on MSN",
+        "The Financial Express"
+      ],
+      "score": 1.5
+    },
+    {
+      "id": "7066eb7b0884",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA’s November 13 nationwide ground stop snarls flights at JFK",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd25QTFByNXgxVUl1SWxuSlZKc2VPSUQ2NDU4bXZkMXVNdVY4aFVhWjF2QW5FSWdqZFJCWW04NXhBNll1RnV6QUphb1JlR0dIbHptQ1B0Z05vVDNWVHFCa0xRSk1aUllpWEFFYnpDbGtiMjRQdXBPZ1J5UmhLb2gyMHNyVW5fRVJaM1d1Z041NFFTelRn?oc=5",
+      "source": "https://www.thetraveler.org/",
+      "publishedAt": "2026-12-08T13:45:45.000Z",
+      "latestAt": "2026-12-08T13:45:45.000Z",
+      "firstSeenAt": "2026-12-08T13:50:14.282Z",
+      "outlets": 1,
+      "outletNames": [
+        "https://www.thetraveler.org/"
+      ],
+      "score": 1.4
     },
     {
       "id": "e321dbfff792",
@@ -1342,23 +1333,6 @@
       "score": 1.51
     },
     {
-      "id": "ddcbafbec49d",
-      "cat": "markets",
-      "kind": "news",
-      "title": "BSEC raises block market floor tenfold to Tk 50 lakh, brings in 5% circuit breaker",
-      "url": "https://www.msn.com/en-xl/money/economy/bsec-raises-block-market-floor-tenfold-to-tk-50-lakh-brings-in-5-circuit-breaker/ar-AA2j7cS4",
-      "source": "United News of Bangladesh on MSN",
-      "publishedAt": "2026-12-08T00:28:00.000Z",
-      "latestAt": "2026-12-08T15:14:00.000Z",
-      "firstSeenAt": "2026-12-08T15:20:43.420Z",
-      "outlets": 2,
-      "outletNames": [
-        "United News of Bangladesh on MSN",
-        "The Financial Express"
-      ],
-      "score": 1.5
-    },
-    {
       "id": "198061b204bb",
       "cat": "hacks",
       "kind": "news",
@@ -1374,22 +1348,6 @@
         "GBHackers News"
       ],
       "score": 1.46
-    },
-    {
-      "id": "7066eb7b0884",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA’s November 13 nationwide ground stop snarls flights at JFK",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd25QTFByNXgxVUl1SWxuSlZKc2VPSUQ2NDU4bXZkMXVNdVY4aFVhWjF2QW5FSWdqZFJCWW04NXhBNll1RnV6QUphb1JlR0dIbHptQ1B0Z05vVDNWVHFCa0xRSk1aUllpWEFFYnpDbGtiMjRQdXBPZ1J5UmhLb2gyMHNyVW5fRVJaM1d1Z041NFFTelRn?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-12-08T13:45:45.000Z",
-      "latestAt": "2026-12-08T13:45:45.000Z",
-      "firstSeenAt": "2026-12-08T13:50:14.282Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
-      ],
-      "score": 1.4
     },
     {
       "id": "4cc4e189987a",
@@ -1636,23 +1594,6 @@
       "score": 1.38
     },
     {
-      "id": "d3406ed0a807",
-      "cat": "grid",
-      "kind": "news",
-      "title": "N.J. live power outage tracker: Strong winds cut power to 40K+ homes",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeG5Gb0twVGtUTDMwNVpma3VDQm9hVGk2Z3p1Y2FsQkVYWS1VbFdEQndWeGVLQlRkX3RhSVZ2TWJIbzZQU2lFLVBKbUpOcXUtaGpJaXdrR0RreHJQRHl0a3JKbDR0bm5EallhNU45NHZkT0ktZXR1anZoRTBiVEdtVnBYU0dOSG5PQ2t5d01QdkhnQmhFYlRvZFg4ZUR2WTVXN2s0UFVqY0R3S2JFUVFjbXpZbw?oc=5",
-      "source": "NJ.com",
-      "publishedAt": "2026-12-07T15:30:00.000Z",
-      "latestAt": "2026-12-07T21:21:46.000Z",
-      "firstSeenAt": "2026-12-08T10:19:45.263Z",
-      "outlets": 2,
-      "outletNames": [
-        "NJ.com",
-        "Yahoo"
-      ],
-      "score": 1.37
-    },
-    {
       "id": "a56673a3a6c6",
       "cat": "hacks",
       "kind": "news",
@@ -1896,6 +1837,38 @@
       "score": 1.2
     },
     {
+      "id": "f2661851b460",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
+      "url": "https://www.dailynews.com/2026/12/08/wall-street-ai-stocks/",
+      "source": "Los Angeles Daily News",
+      "publishedAt": "2026-12-08T05:50:00.000Z",
+      "latestAt": "2026-12-08T05:50:00.000Z",
+      "firstSeenAt": "2026-12-08T15:35:48.143Z",
+      "outlets": 1,
+      "outletNames": [
+        "Los Angeles Daily News"
+      ],
+      "score": 1.17
+    },
+    {
+      "id": "49c0e9bccb9c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "From JPMorgan to LG: Tracking Global Cyberattacks and Outages",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-07T17:34:57.000Z",
+      "latestAt": "2026-12-07T17:34:57.000Z",
+      "firstSeenAt": "2026-12-08T04:33:39.340Z",
+      "outlets": 1,
+      "outletNames": [
+        "Bloomberg.com"
+      ],
+      "score": 1.14
+    },
+    {
       "id": "435142ff626d",
       "cat": "internet",
       "kind": "news",
@@ -1992,6 +1965,22 @@
         "Allrecipes"
       ],
       "score": 0.99
+    },
+    {
+      "id": "214adb41d7bf",
+      "cat": "germs",
+      "kind": "news",
+      "title": "JYSK recalls Christmas gnome sold at Arrecife store over possible asbestos contamination",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVJtcVhveWY2UW8wQjlKZERMTTRmUXdKNmpyUUgwbmxPbmtfdkgzQTJOUXRlcFBPMXJ1eExpVXVtX2FscC11djRmYzhaZnp0cjRoTmJPZ3RDVEtLdEhhMmVNUDNxbTI0LThkV3U4MjFyZFpHVmZqMURreUN5bWF6cDRHQmJIQV9Zb05wOFl0Vk9NR0ltVDFmS0t2TFFYcFBIZlMyRXd4ck13U1dWTDkwMXdib1BUT2tXQmc?oc=5",
+      "source": "Gazette Life",
+      "publishedAt": "2026-12-08T11:01:27.000Z",
+      "latestAt": "2026-12-08T11:01:27.000Z",
+      "firstSeenAt": "2026-12-08T15:35:48.143Z",
+      "outlets": 1,
+      "outletNames": [
+        "Gazette Life"
+      ],
+      "score": 0.92
     },
     {
       "id": "9f44fde99877",
