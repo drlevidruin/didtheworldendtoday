@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-08T00:32:45.207Z",
+  "buildTime": "2026-12-08T00:47:46.196Z",
   "etDate": "2026-12-07",
-  "etStamp": "2026-12-07 19:32 ET",
+  "etStamp": "2026-12-07 19:47 ET",
   "score": 86,
   "fired": [
     "flights",
@@ -52,16 +52,16 @@
     "date": "2026-11-29",
     "score": 93
   },
-  "headlinesRead": 633,
-  "lastSuccessAt": "2026-12-08T00:32:45.207Z",
+  "headlinesRead": 1146,
+  "lastSuccessAt": "2026-12-08T00:47:46.196Z",
   "rollingFallback": false,
   "cats": {
     "germs": 4,
     "flights": 8,
     "hacks": 31,
     "internet": 4,
-    "weather": 13,
-    "earth": 4,
+    "weather": 12,
+    "earth": 5,
     "markets": 6,
     "grid": 15,
     "sun": 3,
@@ -95,7 +95,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 2,
+      "groundDelays": 1,
       "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -170,7 +170,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -184,20 +184,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 304,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 7 of 26 queries)",
-      "lastOkAt": "2026-12-08T00:32:45.207Z"
+      "count": 976,
+      "error": null,
+      "lastOkAt": "2026-12-08T00:47:46.196Z"
     },
     "bing": {
       "ok": true,
-      "count": 293,
-      "error": null,
-      "lastOkAt": "2026-12-08T00:32:45.207Z"
+      "count": 131,
+      "error": "13 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
+      "lastOkAt": "2026-12-08T00:47:46.196Z"
     },
     "gdelt": {
       "ok": false,
@@ -209,56 +209,55 @@
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-08T00:32:45.207Z"
+      "lastOkAt": "2026-12-08T00:47:46.196Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T00:32:45.207Z"
+      "lastOkAt": "2026-12-08T00:47:46.196Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T00:32:45.207Z"
+      "lastOkAt": "2026-12-08T00:47:46.196Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-08T00:32:45.207Z"
+      "lastOkAt": "2026-12-08T00:47:46.196Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T00:32:45.207Z"
+      "lastOkAt": "2026-12-08T00:47:46.196Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T00:32:45.207Z"
+      "lastOkAt": "2026-12-08T00:47:46.196Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-07T23:47:31.403Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-08T00:47:46.196Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-08T00:32:45.207Z"
+      "lastOkAt": "2026-12-08T00:47:46.196Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-08T00:32:45.207Z"
+      "lastOkAt": "2026-12-08T00:47:46.196Z"
     }
   },
   "stories": [
@@ -523,18 +522,19 @@
       "url": "https://www.msn.com/en-us/news/other/preliminary-37-magnitude-quake-strikes-near-manhattan-beach/ar-AA2j3Yr9",
       "source": "ABC7 KABC on MSN",
       "publishedAt": "2026-12-07T15:06:00.000Z",
-      "latestAt": "2026-12-07T23:55:27.000Z",
+      "latestAt": "2026-12-08T00:07:45.000Z",
       "firstSeenAt": "2026-12-07T23:32:33.578Z",
-      "outlets": 6,
+      "outlets": 7,
       "outletNames": [
         "ABC7 KABC on MSN",
         "ABC7 Los Angeles",
         "CBS News",
         "Yahoo",
         "KTLA",
-        "FOX 11 Los Angeles"
+        "FOX 11 Los Angeles",
+        "NewsNation"
       ],
-      "score": 3.08
+      "score": 3.27
     },
     {
       "id": "83d6d4c0a017",
@@ -646,6 +646,28 @@
       }
     },
     {
+      "id": "808f4a99546b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nestle probes possible cyberattack, says operations unaffected",
+      "url": "https://www.aol.com/articles/nestle-probes-possible-cyberattack-says-191827000.html",
+      "source": "AOL",
+      "publishedAt": "2026-12-07T11:26:00.000Z",
+      "latestAt": "2026-12-08T00:40:16.000Z",
+      "firstSeenAt": "2026-12-07T19:33:49.678Z",
+      "outlets": 6,
+      "outletNames": [
+        "StreetInsider",
+        "Reuters",
+        "AOL",
+        "101 WIXX",
+        "Global Banking & Finance Review",
+        "@Reuters on X"
+      ],
+      "xUrl": "https://x.com/Reuters/status/2130100111963283889",
+      "score": 3.1
+    },
+    {
       "id": "5fa1dfaec526",
       "cat": "hacks",
       "kind": "news",
@@ -684,25 +706,6 @@
         "Program Business",
         "NewsCord",
         "Crypto Briefing"
-      ],
-      "score": 2.99
-    },
-    {
-      "id": "bc6d48cc2fcb",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Offer 10.3 Million Woolworths Customer Records for Sale",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90YnVmTFpkM3Y0aW1OY0NUUkZQSUIyRTRwZXQ4NUViZXpOTkhoQ0JLNkVxdFFYYUo1dUhxQTliclJlUWEtVEI1alJtQXFCeFpCTjBja2UwcHVla1d6bkc3SU5oWVBRNEdvVXNVb2tMSQ?oc=5",
-      "source": "www.suaralandak.co.id",
-      "publishedAt": "2026-12-07T01:02:03.000Z",
-      "latestAt": "2026-12-07T12:26:51.000Z",
-      "firstSeenAt": "2026-12-07T01:12:52.824Z",
-      "outlets": 4,
-      "outletNames": [
-        "www.suaralandak.co.id",
-        "7NEWS",
-        "Coinpaper",
-        "Beinsure"
       ],
       "score": 2.99
     },
@@ -816,6 +819,24 @@
       "score": 2.24
     },
     {
+      "id": "b444576b1535",
+      "cat": "internet",
+      "kind": "news",
+      "title": "PTA announces TW1 undersea cable maintenance as Pakistan faces internet disruptions",
+      "url": "https://www.geo.tv/latest/694238-pta-announces-tw1-undersea-cable-maintenance-amid-internet-disruptions",
+      "source": "Geo News",
+      "publishedAt": "2026-12-07T15:46:49.000Z",
+      "latestAt": "2026-12-07T22:53:10.000Z",
+      "firstSeenAt": "2026-12-08T00:02:36.718Z",
+      "outlets": 3,
+      "outletNames": [
+        "Minute Mirror",
+        "Geo News",
+        "The News Pakistan"
+      ],
+      "score": 2.23
+    },
+    {
       "id": "f06bdd0aafc8",
       "cat": "earth",
       "kind": "news",
@@ -904,21 +925,23 @@
       "score": 2
     },
     {
-      "id": "80c023503415",
-      "cat": "internet",
+      "id": "bc6d48cc2fcb",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Vertech urges manual backups after Microsoft outage",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0pwTTh3VGU0bGRDVlVMaERrYVNaWFhucHlMTmtrYVBmNFpoN01YR25zdGktQWx0WUNIeE9GMkFNZnhsZ0x6a2d3QWcwUHAzQmdzMXhVVXE0eWwwZHRlZnBqdExmckRCLTNTUGk0UnRXN0V5WUJrVGlJYUNiU0Z5NVZIN2JxZw?oc=5",
-      "source": "IT Brief New Zealand",
-      "publishedAt": "2026-12-07T20:00:00.000Z",
-      "latestAt": "2026-12-07T20:00:00.000Z",
-      "firstSeenAt": "2026-12-07T20:16:52.506Z",
-      "outlets": 2,
+      "title": "Hackers Offer 10.3 Million Woolworths Customer Records for Sale",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90YnVmTFpkM3Y0aW1OY0NUUkZQSUIyRTRwZXQ4NUViZXpOTkhoQ0JLNkVxdFFYYUo1dUhxQTliclJlUWEtVEI1alJtQXFCeFpCTjBja2UwcHVla1d6bkc3SU5oWVBRNEdvVXNVb2tMSQ?oc=5",
+      "source": "www.suaralandak.co.id",
+      "publishedAt": "2026-12-07T01:02:03.000Z",
+      "latestAt": "2026-12-07T12:26:51.000Z",
+      "firstSeenAt": "2026-12-07T01:12:52.824Z",
+      "outlets": 4,
       "outletNames": [
-        "IT Brief New Zealand",
-        "SecurityBrief New Zealand"
+        "www.suaralandak.co.id",
+        "7NEWS",
+        "Coinpaper",
+        "Beinsure"
       ],
-      "score": 1.99
+      "score": 2.99
     },
     {
       "id": "3464fccedc94",
@@ -939,26 +962,6 @@
         "Yahoo"
       ],
       "score": 2.88
-    },
-    {
-      "id": "808f4a99546b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nestle probes possible cyberattack, says operations unaffected",
-      "url": "https://www.aol.com/articles/nestle-probes-possible-cyberattack-says-191827000.html",
-      "source": "AOL",
-      "publishedAt": "2026-12-07T11:26:00.000Z",
-      "latestAt": "2026-12-07T21:25:44.000Z",
-      "firstSeenAt": "2026-12-07T19:33:49.678Z",
-      "outlets": 5,
-      "outletNames": [
-        "StreetInsider",
-        "Reuters",
-        "AOL",
-        "101 WIXX",
-        "Global Banking & Finance Review"
-      ],
-      "score": 2.87
     },
     {
       "id": "dfddfd18f9bd",
@@ -1162,6 +1165,23 @@
       "score": 2.23
     },
     {
+      "id": "80c023503415",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Vertech urges manual backups after Microsoft outage",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0pwTTh3VGU0bGRDVlVMaERrYVNaWFhucHlMTmtrYVBmNFpoN01YR25zdGktQWx0WUNIeE9GMkFNZnhsZ0x6a2d3QWcwUHAzQmdzMXhVVXE0eWwwZHRlZnBqdExmckRCLTNTUGk0UnRXN0V5WUJrVGlJYUNiU0Z5NVZIN2JxZw?oc=5",
+      "source": "IT Brief New Zealand",
+      "publishedAt": "2026-12-07T20:00:00.000Z",
+      "latestAt": "2026-12-07T20:00:00.000Z",
+      "firstSeenAt": "2026-12-07T20:16:52.506Z",
+      "outlets": 2,
+      "outletNames": [
+        "IT Brief New Zealand",
+        "SecurityBrief New Zealand"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "542a92b1605f",
       "cat": "grid",
       "kind": "news",
@@ -1298,6 +1318,23 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 1.97
+    },
+    {
+      "id": "cf153bf408e2",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.7 Magnitude Earthquake Shakes Los Angeles County",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYndNc21lLUZHV1hQTzZ1N0Zlc0tuRm04TW9OczlYd0VLcDM2REU5VW9FOUhfZ2xDd0phcUhHblF5Vmg0M2lKYk1OZktQOEx2MHNRVW1vVkJQVXkwSTlwX0lZalQzcUtrLS1fbmRYeXRncWY0SUJfLTFvTDJlbWhjU21B?oc=5",
+      "source": "Limapagi",
+      "publishedAt": "2026-12-07T23:42:00.000Z",
+      "latestAt": "2026-12-08T00:02:33.000Z",
+      "firstSeenAt": "2026-12-08T00:47:46.196Z",
+      "outlets": 2,
+      "outletNames": [
+        "Limapagi",
+        "The New York Times"
+      ],
+      "score": 1.96
     },
     {
       "id": "f6430f2c2fa8",
@@ -1556,23 +1593,6 @@
         "blue News"
       ],
       "score": 1.73
-    },
-    {
-      "id": "b444576b1535",
-      "cat": "internet",
-      "kind": "news",
-      "title": "PTA announces TW1 undersea cable maintenance as Pakistan faces internet disruptions",
-      "url": "https://www.geo.tv/latest/694238-pta-announces-tw1-undersea-cable-maintenance-amid-internet-disruptions",
-      "source": "Geo News",
-      "publishedAt": "2026-12-07T15:46:49.000Z",
-      "latestAt": "2026-12-07T16:00:00.000Z",
-      "firstSeenAt": "2026-12-08T00:02:36.718Z",
-      "outlets": 2,
-      "outletNames": [
-        "Minute Mirror",
-        "Geo News"
-      ],
-      "score": 1.72
     },
     {
       "id": "53de8e37b438",
@@ -1896,22 +1916,6 @@
       "outlets": 1,
       "outletNames": [
         "Quinte News"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "df09a14b84d6",
-      "cat": "weather",
-      "kind": "news",
-      "title": "December 7: Record heat this week ahead of a strong cold front Thursday night",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUDk3cHJKYS1PRnhBQzh6Qk5ua2lPbWRqcGZCOHR6bXgtTDNsVlVrelZGYl9yczNySWltUXJiYW94UUx3OEItdW1rZ092TVdpOGYxVG9DUHV5SG5XRzA4ZU9HcVh2RG1sY29ZUkVlU0piSURSdE9SWFM5cFpaLVFibjczY1FkUWtFRXFDT3dCeUQ2SXl0LV9saF9yRlJYWWtmaS1hTTJ0OElQWlc0em1SMjhQeENubDhGdDRlcw?oc=5",
-      "source": "WPLG Local 10",
-      "publishedAt": "2026-12-07T21:26:04.000Z",
-      "latestAt": "2026-12-07T21:26:04.000Z",
-      "firstSeenAt": "2026-12-07T21:32:09.135Z",
-      "outlets": 1,
-      "outletNames": [
-        "WPLG Local 10"
       ],
       "score": 1.4
     },
