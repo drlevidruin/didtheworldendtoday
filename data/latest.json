@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-09T16:56:26.813Z",
+  "buildTime": "2026-12-09T17:11:05.395Z",
   "etDate": "2026-12-09",
-  "etStamp": "2026-12-09 11:56 ET",
+  "etStamp": "2026-12-09 12:11 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -36,16 +36,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1247,
-  "lastSuccessAt": "2026-12-09T16:56:26.813Z",
+  "headlinesRead": 651,
+  "lastSuccessAt": "2026-12-09T17:11:05.395Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 41,
+    "hacks": 40,
     "flights": 12,
     "weather": 4,
     "internet": 17,
     "germs": 4,
-    "grid": 6,
+    "grid": 7,
     "animals": 4,
     "markets": 4,
     "earth": 4,
@@ -168,80 +168,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 930,
-      "error": null,
-      "lastOkAt": "2026-12-09T16:56:26.813Z"
+      "count": 339,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 7 of 26 queries)",
+      "lastOkAt": "2026-12-09T17:11:05.395Z"
     },
     "bing": {
       "ok": true,
-      "count": 284,
-      "error": null,
-      "lastOkAt": "2026-12-09T16:56:26.813Z"
+      "count": 280,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-09T17:11:05.395Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-09T16:25:54.818Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-09T16:56:26.813Z"
+      "lastOkAt": "2026-12-09T17:11:05.395Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T16:56:26.813Z"
+      "lastOkAt": "2026-12-09T17:11:05.395Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T16:56:26.813Z"
+      "lastOkAt": "2026-12-09T17:11:05.395Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-09T16:56:26.813Z"
+      "lastOkAt": "2026-12-09T17:11:05.395Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T16:56:26.813Z"
+      "lastOkAt": "2026-12-09T17:11:05.395Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T16:56:26.813Z"
+      "lastOkAt": "2026-12-09T17:11:05.395Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T16:56:26.813Z"
+      "lastOkAt": "2026-12-09T16:56:26.813Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T16:56:26.813Z"
+      "lastOkAt": "2026-12-09T17:11:05.395Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T16:56:26.813Z"
+      "lastOkAt": "2026-12-09T17:11:05.395Z"
     }
   },
   "stories": [
@@ -633,6 +634,23 @@
       "score": 1.72
     },
     {
+      "id": "f6def4cacb2d",
+      "cat": "grid",
+      "kind": "news",
+      "title": "St. Louis Science Center delays opening Wednesday morning due to power outage",
+      "url": "https://www.yahoo.com/news/weather-news/articles/st-louis-science-center-delays-160543921.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-09T08:05:00.000Z",
+      "latestAt": "2026-12-09T16:05:43.000Z",
+      "firstSeenAt": "2026-12-09T17:11:05.395Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "FOX 2"
+      ],
+      "score": 1.7
+    },
+    {
       "id": "abfbaa93416c",
       "cat": "grid",
       "kind": "news",
@@ -780,23 +798,6 @@
       "score": 1.39
     },
     {
-      "id": "2eed764b7643",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Pleasant View Gardens residents face third night without power",
-      "url": "https://www.baltimoresun.com/2026/12/08/pleasant-view-gardens-no-power/",
-      "source": "The Baltimore Sun",
-      "publishedAt": "2026-12-08T20:08:00.000Z",
-      "latestAt": "2026-12-09T15:27:35.000Z",
-      "firstSeenAt": "2026-12-09T15:40:51.942Z",
-      "outlets": 2,
-      "outletNames": [
-        "Baltimore Sun",
-        "Hoodline"
-      ],
-      "score": 1.35
-    },
-    {
       "id": "d738d6ef3114",
       "cat": "animals",
       "kind": "news",
@@ -897,24 +898,6 @@
         "IGN India"
       ],
       "score": 2
-    },
-    {
-      "id": "451bbfbc9add",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australian government meets supermarkets after cyberattack",
-      "url": "https://www.straitstimes.com/asia/australianz/australian-government-meets-supermarkets-after-cyberattack",
-      "source": "The Straits Times",
-      "publishedAt": "2026-12-08T17:07:00.000Z",
-      "latestAt": "2026-12-09T09:28:17.000Z",
-      "firstSeenAt": "2026-12-09T07:24:12.419Z",
-      "outlets": 3,
-      "outletNames": [
-        "The Straits Times",
-        "Gulf News",
-        "The Witness | Your compass in the community"
-      ],
-      "score": 1.97
     },
     {
       "id": "9f520f59ea7e",
@@ -1348,6 +1331,22 @@
       "score": 1.39
     },
     {
+      "id": "ad87d2cbfba5",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Apple restores App Store, Apple Music after major outage; in-app purchase issues persist",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWx2WHBoVWpJRDNOTi1pQUt2SFlKN1RJMmpVa2pHaVdqOE5jeXZ1dDBqelFtX1ZsUGViQ05HVzZrNUtkTzZiZnBXOUtmVEY0R0lxWWNFVUk3aFBnMzdHaGxrZTlYdWNFTTkxQnVmamxoT1YxYjBnR1VkQ1pEaXJ6TXUweGhVN3RmUGNqWVpPckpuRkhjNHh2MHhITFFxS0ZaLW5hUDJ3dlFpamhlMXRSX0xudExhZXdsMmo3Q1NNd9IBzAFBVV95cUxNXzhLSmFUWVR1Z2M3UE9penU1ZUxDQi1ZY2ZJLWhLWXQ4dWRvdXhRX2o4ZEZVYWhxWmdDSEtrN3VrYXhlLXpGRnNpX3dEaXdJZHJpRlBDZ0wxYW1QdTB3WUo5aVdNVmJRUW5odldocGp2TURBREFndVg5N1NvcDE2RG96SzdJZGZEc0swc2dHc3l1MkxINFR5NlVFYThtWEZRV3BrcXYyczlCYW90Q3ZsdE1yT2lKWHRLOEJrN3NqYUtoZjNUQzhHRzVfczU?oc=5",
+      "source": "The Pioneer",
+      "publishedAt": "2026-12-09T03:55:18.000Z",
+      "latestAt": "2026-12-09T03:55:18.000Z",
+      "firstSeenAt": "2026-12-09T04:08:41.393Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Pioneer"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "3bcef210aeb2",
       "cat": "internet",
       "kind": "news",
@@ -1362,22 +1361,6 @@
         "Wisevoter"
       ],
       "score": 1.39
-    },
-    {
-      "id": "bfd9d6c74030",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Munich Re slowly recovers from cyberattack that disrupted global systems",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUpKazBBejVCZGNMZkdjZnlWVGE4T0Fta3FnSjFhOFIyeldNOUVrbURpNEtXYXlpOUtubTdMR3NRX2h4MVlTcDAtMFF4Q0NmWmNQcXB1bFFoNDRNLTVDSEl3c1RPeTBjR1NkNThoaUZaWHBrR1J6ZmhEZFJqNWxRNXBFWjRkaVIxU1BZSk9NNWlXbUdfUzNrT1pwTE85dFpZOVY0?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-09T16:15:40.000Z",
-      "latestAt": "2026-12-09T16:15:40.000Z",
-      "firstSeenAt": "2026-12-09T16:56:26.813Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo"
-      ],
-      "score": 1.38
     },
     {
       "id": "549368bb94b7",
@@ -1456,6 +1439,23 @@
       "outlets": 1,
       "outletNames": [
         "WKRC"
+      ],
+      "score": 1.35
+    },
+    {
+      "id": "2eed764b7643",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Pleasant View Gardens residents face third night without power",
+      "url": "https://www.baltimoresun.com/2026/12/08/pleasant-view-gardens-no-power/",
+      "source": "The Baltimore Sun",
+      "publishedAt": "2026-12-08T20:08:00.000Z",
+      "latestAt": "2026-12-09T15:27:35.000Z",
+      "firstSeenAt": "2026-12-09T15:40:51.942Z",
+      "outlets": 2,
+      "outletNames": [
+        "Baltimore Sun",
+        "Hoodline"
       ],
       "score": 1.35
     },
@@ -1588,6 +1588,22 @@
       "score": 1.21
     },
     {
+      "id": "bfd9d6c74030",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Munich Re slowly recovers from cyberattack that disrupted global systems",
+      "url": "https://www.yahoo.com/news/world/articles/munich-slowly-recovers-cyberattack-disrupted-161540883.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-09T08:15:00.000Z",
+      "latestAt": "2026-12-09T16:15:40.000Z",
+      "firstSeenAt": "2026-12-09T16:56:26.813Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "1ec08454336b",
       "cat": "hacks",
       "kind": "news",
@@ -1682,22 +1698,6 @@
         "Daily Jang"
       ],
       "score": 1.18
-    },
-    {
-      "id": "9391ee252383",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft restores service to Outlook and Teams after global outage",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0lLcmJLVUNBS3U3ZDQzTjE3UnR3LTNNS1RDRV8xYlZiR1ZZSWJWRXZVVl8xME9YZEdFMmhZeVFNU3BpY3JIRnpIMlpSZk52NWJRTncxR1lQemh4UlZnWmtudnItcUFTQzJwLUpmWERaejVfMUtHenZCMlRKX1p4R2NkZDBQVndKTXlqODFmdDYzSTJMM09RMw?oc=5",
-      "source": "DD News",
-      "publishedAt": "2026-12-08T18:00:36.000Z",
-      "latestAt": "2026-12-08T18:00:36.000Z",
-      "firstSeenAt": "2026-12-09T03:53:30.758Z",
-      "outlets": 1,
-      "outletNames": [
-        "DD News"
-      ],
-      "score": 1.17
     },
     {
       "id": "c3110dd8ed1c",
