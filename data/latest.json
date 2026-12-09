@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-09T14:25:33.795Z",
+  "buildTime": "2026-12-09T14:40:29.968Z",
   "etDate": "2026-12-09",
-  "etStamp": "2026-12-09 09:25 ET",
+  "etStamp": "2026-12-09 09:40 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -37,13 +37,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1197,
-  "lastSuccessAt": "2026-12-09T14:25:33.795Z",
+  "headlinesRead": 310,
+  "lastSuccessAt": "2026-12-09T14:40:29.968Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 45,
-    "internet": 15,
-    "flights": 11,
+    "internet": 16,
+    "flights": 10,
     "germs": 4,
     "grid": 4,
     "animals": 4,
@@ -78,13 +78,7 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "ALB",
-          "hub": false,
-          "reason": "OCL:"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -179,58 +173,58 @@
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 906,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-09T14:25:33.795Z"
     },
     "bing": {
       "ok": true,
-      "count": 259,
-      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-09T14:25:33.795Z"
+      "count": 278,
+      "error": null,
+      "lastOkAt": "2026-12-09T14:40:29.968Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-09T11:24:52.216Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-09T14:25:33.795Z"
+      "lastOkAt": "2026-12-09T14:40:29.968Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T14:25:33.795Z"
+      "lastOkAt": "2026-12-09T14:40:29.968Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T14:25:33.795Z"
+      "lastOkAt": "2026-12-09T14:40:29.968Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-09T14:25:33.795Z"
+      "lastOkAt": "2026-12-09T14:40:29.968Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T14:25:33.795Z"
+      "lastOkAt": "2026-12-09T14:40:29.968Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T14:25:33.795Z"
+      "lastOkAt": "2026-12-09T14:40:29.968Z"
     },
     "x": {
       "ok": true,
@@ -243,13 +237,13 @@
       "ok": true,
       "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-09T14:25:33.795Z"
+      "lastOkAt": "2026-12-09T14:40:29.968Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T14:25:33.795Z"
+      "lastOkAt": "2026-12-09T14:40:29.968Z"
     }
   },
   "stories": [
@@ -1443,6 +1437,22 @@
       "score": 1.39
     },
     {
+      "id": "ad87d2cbfba5",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Apple restores App Store, Apple Music after major outage; in-app purchase issues persist",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWx2WHBoVWpJRDNOTi1pQUt2SFlKN1RJMmpVa2pHaVdqOE5jeXZ1dDBqelFtX1ZsUGViQ05HVzZrNUtkTzZiZnBXOUtmVEY0R0lxWWNFVUk3aFBnMzdHaGxrZTlYdWNFTTkxQnVmamxoT1YxYjBnR1VkQ1pEaXJ6TXUweGhVN3RmUGNqWVpPckpuRkhjNHh2MHhITFFxS0ZaLW5hUDJ3dlFpamhlMXRSX0xudExhZXdsMmo3Q1NNd9IBzAFBVV95cUxNXzhLSmFUWVR1Z2M3UE9penU1ZUxDQi1ZY2ZJLWhLWXQ4dWRvdXhRX2o4ZEZVYWhxWmdDSEtrN3VrYXhlLXpGRnNpX3dEaXdJZHJpRlBDZ0wxYW1QdTB3WUo5aVdNVmJRUW5odldocGp2TURBREFndVg5N1NvcDE2RG96SzdJZGZEc0swc2dHc3l1MkxINFR5NlVFYThtWEZRV3BrcXYyczlCYW90Q3ZsdE1yT2lKWHRLOEJrN3NqYUtoZjNUQzhHRzVfczU?oc=5",
+      "source": "The Pioneer",
+      "publishedAt": "2026-12-09T03:55:18.000Z",
+      "latestAt": "2026-12-09T03:55:18.000Z",
+      "firstSeenAt": "2026-12-09T04:08:41.393Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Pioneer"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "3bcef210aeb2",
       "cat": "internet",
       "kind": "news",
@@ -1617,23 +1627,6 @@
         "TRT World"
       ],
       "score": 1.32
-    },
-    {
-      "id": "63a6125d4564",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Japan Airlines outage hits Haneda check-in and boarding",
-      "url": "https://travellingforbusiness.co.uk/news/japan-airlines-outage-haneda/",
-      "source": "travellingforbusiness",
-      "publishedAt": "2026-12-08T14:30:00.000Z",
-      "latestAt": "2026-12-09T12:09:34.000Z",
-      "firstSeenAt": "2026-12-09T11:05:05.554Z",
-      "outlets": 2,
-      "outletNames": [
-        "travellingforbusiness",
-        "Dimsum Daily"
-      ],
-      "score": 1.31
     },
     {
       "id": "c82d8c047216",
