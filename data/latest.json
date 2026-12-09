@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-09T19:43:15.305Z",
+  "buildTime": "2026-12-09T19:58:23.686Z",
   "etDate": "2026-12-09",
-  "etStamp": "2026-12-09 14:43 ET",
+  "etStamp": "2026-12-09 14:58 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -37,21 +37,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1273,
-  "lastSuccessAt": "2026-12-09T19:43:15.305Z",
+  "headlinesRead": 1278,
+  "lastSuccessAt": "2026-12-09T19:58:23.686Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 42,
     "flights": 10,
     "weather": 4,
-    "grid": 8,
+    "grid": 9,
     "internet": 15,
     "sun": 4,
     "germs": 4,
     "earth": 4,
     "animals": 4,
-    "markets": 4,
-    "ai": 1
+    "markets": 4
   },
   "vital": {
     "quake": {
@@ -77,7 +76,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "TEB",
+          "hub": false,
+          "reason": "airport volume"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -173,57 +178,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 967,
+      "count": 964,
       "error": null,
-      "lastOkAt": "2026-12-09T19:43:15.305Z"
+      "lastOkAt": "2026-12-09T19:58:23.686Z"
     },
     "bing": {
       "ok": true,
-      "count": 274,
+      "count": 282,
       "error": null,
-      "lastOkAt": "2026-12-09T19:43:15.305Z"
+      "lastOkAt": "2026-12-09T19:58:23.686Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-09T19:28:11.062Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-09T19:43:15.305Z"
+      "lastOkAt": "2026-12-09T19:58:23.686Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T19:43:15.305Z"
+      "lastOkAt": "2026-12-09T19:58:23.686Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T19:43:15.305Z"
+      "lastOkAt": "2026-12-09T19:58:23.686Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-09T19:43:15.305Z"
+      "lastOkAt": "2026-12-09T19:58:23.686Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-09T19:43:15.305Z"
+      "lastOkAt": "2026-12-09T19:58:23.686Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T19:43:15.305Z"
+      "lastOkAt": "2026-12-09T19:58:23.686Z"
     },
     "x": {
       "ok": true,
@@ -236,13 +241,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T19:43:15.305Z"
+      "lastOkAt": "2026-12-09T19:58:23.686Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T19:43:15.305Z"
+      "lastOkAt": "2026-12-09T19:58:23.686Z"
     }
   },
   "stories": [
@@ -347,6 +352,29 @@
         "Bradenton Herald"
       ],
       "score": 3.61
+    },
+    {
+      "id": "sig:faa-stop:TEB:2026-12-09",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TEB (airport volume)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-09T19:58:23.686Z",
+      "latestAt": "2026-12-09T19:58:23.686Z",
+      "firstSeenAt": "2026-12-09T19:58:23.686Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TEB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "airport volume"
+      }
     },
     {
       "id": "sig:faa-stop:ALB:2026-12-09",
@@ -533,25 +561,6 @@
       "score": 2.23
     },
     {
-      "id": "39d99b8fba1e",
-      "cat": "weather",
-      "kind": "news",
-      "title": "NWS confirms total number of Alabama tornadoes over weekend",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGdkeVBlb1Y4eHNYeVVFdkRHSHpBcm9Td0dXcFpFbnFXaFlWMF8yZkZsZ2xNSzhTSXVOaXphS0VvRE54NWJueFgycV9xLTcyX1NFUlBYOHdYXzZKME9US0xySTBRdXI3XzVCdTBySzZra3hSaEg5cHdlRktqOElNaWNOZl9CZ2xKVVRKQmJsbkJIQTg0Wm1PVlJDQjg4T3ZCOG0xOFdpZjFCRUg3UWpEak0xSXBNTVd2c1dfdnRFZmVlQ2VNUlE?oc=5",
-      "source": "Montgomery Advertiser",
-      "publishedAt": "2026-12-09T18:03:30.000Z",
-      "latestAt": "2026-12-09T18:20:41.000Z",
-      "firstSeenAt": "2026-12-09T18:11:17.425Z",
-      "outlets": 2,
-      "outletNames": [
-        "Montgomery Advertiser",
-        "Gadsden Times"
-      ],
-      "score": 2,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
-    },
-    {
       "id": "bf13494be36f",
       "cat": "hacks",
       "kind": "news",
@@ -604,6 +613,25 @@
         "nynganobserver.com.au"
       ],
       "score": 2.41
+    },
+    {
+      "id": "39d99b8fba1e",
+      "cat": "weather",
+      "kind": "news",
+      "title": "NWS confirms total number of Alabama tornadoes over weekend",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGdkeVBlb1Y4eHNYeVVFdkRHSHpBcm9Td0dXcFpFbnFXaFlWMF8yZkZsZ2xNSzhTSXVOaXphS0VvRE54NWJueFgycV9xLTcyX1NFUlBYOHdYXzZKME9US0xySTBRdXI3XzVCdTBySzZra3hSaEg5cHdlRktqOElNaWNOZl9CZ2xKVVRKQmJsbkJIQTg0Wm1PVlJDQjg4T3ZCOG0xOFdpZjFCRUg3UWpEak0xSXBNTVd2c1dfdnRFZmVlQ2VNUlE?oc=5",
+      "source": "Montgomery Advertiser",
+      "publishedAt": "2026-12-09T18:03:30.000Z",
+      "latestAt": "2026-12-09T18:20:41.000Z",
+      "firstSeenAt": "2026-12-09T18:11:17.425Z",
+      "outlets": 2,
+      "outletNames": [
+        "Montgomery Advertiser",
+        "Gadsden Times"
+      ],
+      "score": 2,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "c7b50f0d9a63",
@@ -727,6 +755,23 @@
       "score": 1.73
     },
     {
+      "id": "9369c8cde047",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Erie County Correctional Facility using generator after power outage",
+      "url": "https://www.wivb.com/news/local-news/erie-county/erie-county-correctional-facility-using-generator-after-power-outage/",
+      "source": "WIVB News 4",
+      "publishedAt": "2026-12-09T11:43:00.000Z",
+      "latestAt": "2026-12-09T18:56:00.000Z",
+      "firstSeenAt": "2026-12-09T19:58:23.686Z",
+      "outlets": 2,
+      "outletNames": [
+        "WIVB News 4",
+        "Audacy"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "c737220cf117",
       "cat": "animals",
       "kind": "news",
@@ -778,35 +823,18 @@
       "score": 1.69
     },
     {
-      "id": "c84aaf856339",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Macy’s confirms 24-hour retail blackout to hit all 431 stores across the country – but there’s a ‘24/7 loophole’",
-      "url": "https://www.the-sun.com/money/17419464/macys-closed-christmas-day/",
-      "source": "The US Sun",
-      "publishedAt": "2026-12-09T02:28:00.000Z",
-      "latestAt": "2026-12-09T15:42:22.000Z",
-      "firstSeenAt": "2026-12-09T16:56:26.813Z",
-      "outlets": 2,
-      "outletNames": [
-        "The US Sun",
-        "The Sun"
-      ],
-      "score": 1.52
-    },
-    {
-      "id": "afac26061808",
+      "id": "a1c39c7b4ec3",
       "cat": "internet",
       "kind": "news",
-      "title": "Global Amadeus outage disrupts flights in Japan, Hong Kong, Egypt",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcDd6UUpaMlBsdXFTUUJ0cHAwRzRkcnNnV2RDb2ZZNjYxUGJPN1JFb19VSVROcjc3ajZucHJYR2VDSTBtLTdWQVBSamJHY2J4OTc0RDdEczF5V0xnY0JKSDMtdFJNN3l3ZXFQQlA4cC0yNDA1LUFuOU5TWkVGSmFsS1FIY1pkUGtycG9DZjZ2MWc0d1pTNUZv?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-12-09T12:15:52.000Z",
-      "latestAt": "2026-12-09T12:35:52.000Z",
-      "firstSeenAt": "2026-12-09T12:25:03.889Z",
+      "title": "NBC News Targeted by 'Sophisticated' Cyberattack as Critical System Experiences Major Outage",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQalROaEZFWUdLVWZBZEdReERCbVJzZlB3eENnRU8ydlpTMUtqdTZ3Qi15NjduVTViZXdhaFJ2WEt3T1UySVJfWDFfSERTMnBWcGJQNWhDcU16cDlQUFRpNWNWYklEbHFpM1lzMHlKdFhXY1VlZVF5MGc3eHdnVWJWTnVVS2pfUXFweWt3bDlwenJNcFhxUWZFWlBQY3J2bnJ1RXNvbmJieVRISWZxN3lueGJB?oc=5",
+      "source": "The Western Journal",
+      "publishedAt": "2026-12-09T19:51:00.000Z",
+      "latestAt": "2026-12-09T19:51:00.000Z",
+      "firstSeenAt": "2026-12-09T19:58:23.686Z",
       "outlets": 1,
       "outletNames": [
-        "https://www.thetraveler.org/"
+        "The Western Journal"
       ],
       "score": 1.4
     },
@@ -839,22 +867,6 @@
       "outlets": 1,
       "outletNames": [
         "finance.biggo.com"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "8fc9654c444f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "November Enplanements Soar Past 2,200 In November Despite Nationwide Ground Stop",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0VpaUxLSnpYLVpKR3BJZElZRGh1MERUNGZJdzI3aHRBZDVVbmRsaFdmeHlWSXU2LXQwUmFjalp6OFoxd0VXeTNfUFhCeHVYTzl5dWdveFBlZTJPbDBnWVVTZW9PeDNLXzgwWWlrZkxYX3lCNGFGYXdxY1RqclBHSlJnTHByQ3Rra0s1aUtPdElRelV1ODNadXFzSXpDVVlnVkR1amVuUzZYQW5xSmtBSE1wUkRKTEtU?oc=5",
-      "source": "KCCR-AM",
-      "publishedAt": "2026-12-09T00:51:30.000Z",
-      "latestAt": "2026-12-09T05:00:36.000Z",
-      "firstSeenAt": "2026-12-09T00:53:04.980Z",
-      "outlets": 1,
-      "outletNames": [
-        "KCCR-AM"
       ],
       "score": 1.4
     },
@@ -1102,6 +1114,23 @@
       "score": 1.73
     },
     {
+      "id": "5443bd4f50ff",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Liberty Mutual Faces Alleged Data Breach as Hackers Claim to Leak 257,000 Private Home Photos",
+      "url": "https://www.yahoo.com/news/us/articles/liberty-mutual-faces-alleged-data-193152768.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-09T11:31:00.000Z",
+      "latestAt": "2026-12-09T19:31:52.000Z",
+      "firstSeenAt": "2026-12-09T19:58:23.686Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "Gadget Review"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "822ae431f10f",
       "cat": "hacks",
       "kind": "news",
@@ -1238,21 +1267,37 @@
       "score": 1.6
     },
     {
-      "id": "c4a2b9dd36e9",
-      "cat": "hacks",
+      "id": "c84aaf856339",
+      "cat": "grid",
       "kind": "news",
-      "title": "Google patches flaw that exposed internal services to hackers",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeE8zVGU4SWxLX3E4TG9rbzRHaU1CZjNIZ0NSTEpPMXdZQUFaMHlpejllX3ZPSnRNbDVMYzRCam1vNkdXRURicTZpRzRvUVludVpodmFwdEJwQWtwLVE3RFdhcHN4Y1hscV8taFhCTHdDb3JHZXl4Nk9GSG9DdkdJWGxKRjg4OVE0VlZRS1ZYakNpalBTemx3NmRuWmozZw?oc=5",
-      "source": "Yahoo Tech",
-      "publishedAt": "2026-12-08T19:45:00.000Z",
-      "latestAt": "2026-12-08T19:45:00.000Z",
-      "firstSeenAt": "2026-12-09T11:39:53.668Z",
+      "title": "Macy’s confirms 24-hour retail blackout to hit all 431 stores across the country – but there’s a ‘24/7 loophole’",
+      "url": "https://www.the-sun.com/money/17419464/macys-closed-christmas-day/",
+      "source": "The US Sun",
+      "publishedAt": "2026-12-09T02:28:00.000Z",
+      "latestAt": "2026-12-09T15:42:22.000Z",
+      "firstSeenAt": "2026-12-09T16:56:26.813Z",
       "outlets": 2,
       "outletNames": [
-        "Yahoo Tech",
-        "TechRadar"
+        "The US Sun",
+        "The Sun"
       ],
-      "score": 1.47
+      "score": 1.52
+    },
+    {
+      "id": "afac26061808",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Global Amadeus outage disrupts flights in Japan, Hong Kong, Egypt",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcDd6UUpaMlBsdXFTUUJ0cHAwRzRkcnNnV2RDb2ZZNjYxUGJPN1JFb19VSVROcjc3ajZucHJYR2VDSTBtLTdWQVBSamJHY2J4OTc0RDdEczF5V0xnY0JKSDMtdFJNN3l3ZXFQQlA4cC0yNDA1LUFuOU5TWkVGSmFsS1FIY1pkUGtycG9DZjZ2MWc0d1pTNUZv?oc=5",
+      "source": "https://www.thetraveler.org/",
+      "publishedAt": "2026-12-09T12:15:52.000Z",
+      "latestAt": "2026-12-09T12:35:52.000Z",
+      "firstSeenAt": "2026-12-09T12:25:03.889Z",
+      "outlets": 1,
+      "outletNames": [
+        "https://www.thetraveler.org/"
+      ],
+      "score": 1.4
     },
     {
       "id": "4b8321294def",
@@ -1379,6 +1424,22 @@
       "outlets": 1,
       "outletNames": [
         "SC Media"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "8fc9654c444f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "November Enplanements Soar Past 2,200 In November Despite Nationwide Ground Stop",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0VpaUxLSnpYLVpKR3BJZElZRGh1MERUNGZJdzI3aHRBZDVVbmRsaFdmeHlWSXU2LXQwUmFjalp6OFoxd0VXeTNfUFhCeHVYTzl5dWdveFBlZTJPbDBnWVVTZW9PeDNLXzgwWWlrZkxYX3lCNGFGYXdxY1RqclBHSlJnTHByQ3Rra0s1aUtPdElRelV1ODNadXFzSXpDVVlnVkR1amVuUzZYQW5xSmtBSE1wUkRKTEtU?oc=5",
+      "source": "KCCR-AM",
+      "publishedAt": "2026-12-09T00:51:30.000Z",
+      "latestAt": "2026-12-09T05:00:36.000Z",
+      "firstSeenAt": "2026-12-09T00:53:04.980Z",
+      "outlets": 1,
+      "outletNames": [
+        "KCCR-AM"
       ],
       "score": 1.4
     },
@@ -1736,38 +1797,6 @@
       "score": 1.15
     },
     {
-      "id": "b1b98251d8f1",
-      "cat": "flights",
-      "kind": "news",
-      "title": "JAL and ANA warn of delays after nationwide airport system outage",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDUxUHpyTFhzQTh1XzNQN3ltSnpZQzBTRU5PTlQ0V0E5SlpzWjNGdEg3TnROQ3JDMXNtRVVKdTRCc3A1bDNQSHo2OXhoajl6U1MxSHBsNXp1VG02bUFvQURrX1kwNjNNaXpaV2ozZjVsamFpMVhnd0Q1SGZ4Ukp2TkppXzJURUpucFphaDloTVpPNkJabGM3TkJMQmQ?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-12-09T07:10:49.000Z",
-      "latestAt": "2026-12-09T10:05:49.000Z",
-      "firstSeenAt": "2026-12-09T18:41:23.911Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
-      ],
-      "score": 1.13
-    },
-    {
-      "id": "cabd6c4fc7bb",
-      "cat": "internet",
-      "kind": "news",
-      "title": "AI race without brakes: Apple outages, cyber threats raise questions over global financial stability",
-      "url": "https://www.cnbctv18.com/technology/cybersecurity-threats-global-ai-regulation-apple-outage-financial-sector-risks-20051640.htm",
-      "source": "CNBCTV18",
-      "publishedAt": "2026-12-09T06:50:00.000Z",
-      "latestAt": "2026-12-09T06:50:00.000Z",
-      "firstSeenAt": "2026-12-09T19:28:11.062Z",
-      "outlets": 1,
-      "outletNames": [
-        "CNBCTV18"
-      ],
-      "score": 1.11
-    },
-    {
       "id": "c3110dd8ed1c",
       "cat": "weather",
       "kind": "news",
@@ -1912,22 +1941,6 @@
       "trending": 5000,
       "trendTerm": "earthquake sf",
       "score": 0.99
-    },
-    {
-      "id": "3507a98f9d2f",
-      "cat": "ai",
-      "kind": "x",
-      "title": "Anthropic, $ANT, is down 0.3% today at $115.29. It's still up 12% this month. Options traders are leaning slightly defensive. The put/call ratio is 0.97, above its 30-day average of 0.90. The put wal…",
-      "url": "https://x.com/unusual_whales/status/2130390959687082243",
-      "source": "@unusual_whales on X",
-      "publishedAt": "2026-12-08T19:56:00.000Z",
-      "latestAt": "2026-12-08T19:56:00.000Z",
-      "firstSeenAt": "2026-12-08T20:52:10.537Z",
-      "outlets": 1,
-      "outletNames": [
-        "@unusual_whales on X"
-      ],
-      "score": 0.98
     },
     {
       "id": "573a55a2b814",
