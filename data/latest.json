@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-09T14:10:24.465Z",
+  "buildTime": "2026-12-09T14:25:33.795Z",
   "etDate": "2026-12-09",
-  "etStamp": "2026-12-09 09:10 ET",
+  "etStamp": "2026-12-09 09:25 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -37,13 +37,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1216,
-  "lastSuccessAt": "2026-12-09T14:10:24.465Z",
+  "headlinesRead": 1197,
+  "lastSuccessAt": "2026-12-09T14:25:33.795Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 46,
+    "hacks": 45,
     "internet": 15,
-    "flights": 10,
+    "flights": 11,
     "germs": 4,
     "grid": 4,
     "animals": 4,
@@ -78,7 +78,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "ALB",
+          "hub": false,
+          "reason": "OCL:"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -174,57 +180,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 913,
+      "count": 906,
       "error": null,
-      "lastOkAt": "2026-12-09T14:10:24.465Z"
+      "lastOkAt": "2026-12-09T14:25:33.795Z"
     },
     "bing": {
       "ok": true,
-      "count": 268,
-      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-09T14:10:24.465Z"
+      "count": 259,
+      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-09T14:25:33.795Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-09T11:24:52.216Z"
     },
     "hn": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-09T14:10:24.465Z"
+      "lastOkAt": "2026-12-09T14:25:33.795Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T14:10:24.465Z"
+      "lastOkAt": "2026-12-09T14:25:33.795Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T14:10:24.465Z"
+      "lastOkAt": "2026-12-09T14:25:33.795Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-09T14:10:24.465Z"
+      "lastOkAt": "2026-12-09T14:25:33.795Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-09T14:10:24.465Z"
+      "lastOkAt": "2026-12-09T14:25:33.795Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T14:10:24.465Z"
+      "lastOkAt": "2026-12-09T14:25:33.795Z"
     },
     "x": {
       "ok": true,
@@ -235,15 +241,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-09T14:10:24.465Z"
+      "lastOkAt": "2026-12-09T14:25:33.795Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T14:10:24.465Z"
+      "lastOkAt": "2026-12-09T14:25:33.795Z"
     }
   },
   "stories": [
@@ -255,7 +261,7 @@
       "url": "https://www.standard.co.uk/news/tech/cyber-security-government-whitehall-artificial-intelligence-department-for-work-and-pensions-b1308265.html",
       "source": "London Evening Standard",
       "publishedAt": "2026-12-08T21:59:00.000Z",
-      "latestAt": "2026-12-09T08:00:56.000Z",
+      "latestAt": "2026-12-09T13:46:00.000Z",
       "firstSeenAt": "2026-12-09T06:08:52.633Z",
       "outlets": 30,
       "outletNames": [
@@ -379,7 +385,7 @@
       "url": "https://www.thedailystar.net/news/world/news/system-outage-disrupts-flights-japan-hong-kong-4356626",
       "source": "The Daily Star",
       "publishedAt": "2026-12-08T15:14:00.000Z",
-      "latestAt": "2026-12-09T13:42:49.000Z",
+      "latestAt": "2026-12-09T14:10:05.000Z",
       "firstSeenAt": "2026-12-09T10:24:42.095Z",
       "outlets": 23,
       "outletNames": [
@@ -408,6 +414,29 @@
         "ABP Live English"
       ],
       "score": 3.76
+    },
+    {
+      "id": "sig:faa-stop:ALB:2026-12-09",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at ALB (OCL:)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-09T14:25:33.795Z",
+      "latestAt": "2026-12-09T14:25:33.795Z",
+      "firstSeenAt": "2026-12-09T14:25:33.795Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "ALB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "OCL:"
+      }
     },
     {
       "id": "sig:faa-stop:TEB:2026-12-08",
@@ -508,25 +537,6 @@
       "score": 2.23
     },
     {
-      "id": "d5237cd67f2a",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Second ground stop issued at Hartsfield-Jackson due to thunderstorms, FAA says",
-      "url": "https://www.11alive.com/article/news/local/second-ground-stop-issued-at-hartsfield-jackson-due-to-thunderstorms-faa-says/85-af98b480-c244-4bea-bdb2-d7927790032e",
-      "source": "11Alive.com",
-      "publishedAt": "2026-12-08T23:20:00.000Z",
-      "latestAt": "2026-12-08T23:20:00.000Z",
-      "firstSeenAt": "2026-12-08T23:37:44.123Z",
-      "outlets": 2,
-      "outletNames": [
-        "11Alive.com",
-        "Atlanta News First"
-      ],
-      "trending": 500,
-      "trendTerm": "delta air lines route cancellations",
-      "score": 1.99
-    },
-    {
       "id": "8f5174b13b0b",
       "cat": "grid",
       "kind": "news",
@@ -561,23 +571,21 @@
       "score": 1.88
     },
     {
-      "id": "f6b757c78d60",
-      "cat": "germs",
+      "id": "c737220cf117",
+      "cat": "animals",
       "kind": "news",
-      "title": "Five years later | Examining the 2021 tornado outbreak’s impact on Bremen, Ky.",
-      "url": "https://www.yahoo.com/news/videos/five-years-later-examining-2021-221934069.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-08T14:19:00.000Z",
-      "latestAt": "2026-12-08T22:19:34.000Z",
-      "firstSeenAt": "2026-12-08T22:22:35.461Z",
+      "title": "Search for escaped tiger enters fifth day; NSG commandos, kumkis deployed in Vandalur",
+      "url": "https://www.hindustantimes.com/cities/others/search-for-escaped-tiger-enters-fifth-day-nsg-commandos-kumkis-deployed-in-vandalur-101796790608187.html",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-08T20:30:00.000Z",
+      "latestAt": "2026-12-09T02:44:53.000Z",
+      "firstSeenAt": "2026-12-09T04:53:46.611Z",
       "outlets": 2,
       "outletNames": [
-        "WHAS11",
-        "Yahoo"
+        "Hindustan Times",
+        "Press Trust of India on MSN"
       ],
-      "score": 1.73,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
+      "score": 1.72
     },
     {
       "id": "bf13494be36f",
@@ -649,6 +657,25 @@
       "score": 2
     },
     {
+      "id": "d5237cd67f2a",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Second ground stop issued at Hartsfield-Jackson due to thunderstorms, FAA says",
+      "url": "https://www.11alive.com/article/news/local/second-ground-stop-issued-at-hartsfield-jackson-due-to-thunderstorms-faa-says/85-af98b480-c244-4bea-bdb2-d7927790032e",
+      "source": "11Alive.com",
+      "publishedAt": "2026-12-08T23:20:00.000Z",
+      "latestAt": "2026-12-08T23:20:00.000Z",
+      "firstSeenAt": "2026-12-08T23:37:44.123Z",
+      "outlets": 2,
+      "outletNames": [
+        "11Alive.com",
+        "Atlanta News First"
+      ],
+      "trending": 500,
+      "trendTerm": "delta air lines route cancellations",
+      "score": 1.99
+    },
+    {
       "id": "29b3df5f1831",
       "cat": "internet",
       "kind": "news",
@@ -664,40 +691,6 @@
         "WION"
       ],
       "score": 1.89
-    },
-    {
-      "id": "c737220cf117",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Search for escaped tiger enters fifth day; NSG commandos, kumkis deployed in Vandalur",
-      "url": "https://www.hindustantimes.com/cities/others/search-for-escaped-tiger-enters-fifth-day-nsg-commandos-kumkis-deployed-in-vandalur-101796790608187.html",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-08T20:30:00.000Z",
-      "latestAt": "2026-12-09T02:44:53.000Z",
-      "firstSeenAt": "2026-12-09T04:53:46.611Z",
-      "outlets": 2,
-      "outletNames": [
-        "Hindustan Times",
-        "Press Trust of India on MSN"
-      ],
-      "score": 1.72
-    },
-    {
-      "id": "80434696ee21",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Pinpoint Alert Day: WA power outage tracker",
-      "url": "https://www.yahoo.com/news/weather-news/articles/pinpoint-alert-day-wa-power-221246564.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-08T14:12:00.000Z",
-      "latestAt": "2026-12-08T22:12:46.000Z",
-      "firstSeenAt": "2026-12-08T22:37:37.336Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "KIRO 7 News Seattle"
-      ],
-      "score": 1.72
     },
     {
       "id": "a7caf01d4fe5",
@@ -782,22 +775,6 @@
       "score": 1.4
     },
     {
-      "id": "8fc9654c444f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "November Enplanements Soar Past 2,200 In November Despite Nationwide Ground Stop",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0VpaUxLSnpYLVpKR3BJZElZRGh1MERUNGZJdzI3aHRBZDVVbmRsaFdmeHlWSXU2LXQwUmFjalp6OFoxd0VXeTNfUFhCeHVYTzl5dWdveFBlZTJPbDBnWVVTZW9PeDNLXzgwWWlrZkxYX3lCNGFGYXdxY1RqclBHSlJnTHByQ3Rra0s1aUtPdElRelV1ODNadXFzSXpDVVlnVkR1amVuUzZYQW5xSmtBSE1wUkRKTEtU?oc=5",
-      "source": "KCCR-AM",
-      "publishedAt": "2026-12-09T00:51:30.000Z",
-      "latestAt": "2026-12-09T05:00:36.000Z",
-      "firstSeenAt": "2026-12-09T00:53:04.980Z",
-      "outlets": 1,
-      "outletNames": [
-        "KCCR-AM"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "a8f196b61356",
       "cat": "grid",
       "kind": "news",
@@ -876,6 +853,57 @@
         "Herald Business"
       ],
       "score": 1.19
+    },
+    {
+      "id": "7748dbb59b2e",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Solar storm face-off: Rocket Lab, Impulse Space vie for biggest slice of US$50m Nasa mission",
+      "url": "https://www.newstalkzb.co.nz/news/business/rocket-lab-wins-685m-nasa-contract-to-build-geospace-dynamics-constellation-spacecraft/",
+      "source": "Newstalk ZB",
+      "publishedAt": "2026-12-08T15:51:00.000Z",
+      "latestAt": "2026-12-09T05:51:00.000Z",
+      "firstSeenAt": "2026-12-09T01:22:58.551Z",
+      "outlets": 1,
+      "outletNames": [
+        "Newstalk ZB"
+      ],
+      "score": 1.18
+    },
+    {
+      "id": "654cd027309d",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Sydney's premium suburbs hardest hit by 2026 housing market plunge",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN3RSRUo2eVhsRWdBTTAyNTk4LVJMZkdfcmh3bjVqdDBON213UXRWUFE1YjlBME1nVDhBM0lHelVMdnVlSlNjcEFZbkhINGRLZ1lGTzhMUlNZWTNJbWpvS2FXellselpyOFRDbDhSVHVRZ2x0ODNzQ0pHTmNCZ25EMFVwVUJYUEVaSVE?oc=5",
+      "source": "Savings.com.au",
+      "publishedAt": "2026-12-09T14:02:15.000Z",
+      "latestAt": "2026-12-09T14:02:15.000Z",
+      "firstSeenAt": "2026-12-09T14:10:24.465Z",
+      "outlets": 1,
+      "outletNames": [
+        "Savings.com.au"
+      ],
+      "score": 1
+    },
+    {
+      "id": "9ecc1febc83c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australian bank confirms cyberattack, as supermarkets also fight hack",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/australian-bank-confirms-cyberattack-as-supermarkets-also-fight-hack",
+      "source": "The Star",
+      "publishedAt": "2026-12-09T00:02:00.000Z",
+      "latestAt": "2026-12-09T14:10:00.000Z",
+      "firstSeenAt": "2026-12-09T13:55:35.381Z",
+      "outlets": 4,
+      "outletNames": [
+        "The Malaysian Reserve",
+        "CNA",
+        "The Star",
+        "The Straits Times"
+      ],
+      "score": 2.31
     },
     {
       "id": "56a078ae58ea",
@@ -965,23 +993,6 @@
       "score": 2
     },
     {
-      "id": "9ecc1febc83c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australian bank confirms cyberattack, as supermarkets also fight hack",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQODZwSGtxdzM3c0ZTaEhjb3lST0lydTd6QlI5dUpNcjN3SUhTakNVbjJUTU45VzFaN0dtdFpVZWpOeE5LQ3ROaG56UHZxTkZEVDlsVHBFZzZ6MkFtbl9mZWZnQnhlcVBWeUlNUk1QZm5taGJROWZqSkM3QXJIZWdaS2FaVzlGWERtZzVJNVhoNFI3OEhVTkUwdWhpeE5WYVJMamhuVmRWSk91b0FVaUFBMlZn?oc=5",
-      "source": "The Malaysian Reserve",
-      "publishedAt": "2026-12-09T13:17:55.000Z",
-      "latestAt": "2026-12-09T13:28:00.000Z",
-      "firstSeenAt": "2026-12-09T13:55:35.381Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Malaysian Reserve",
-        "CNA"
-      ],
-      "score": 1.98
-    },
-    {
       "id": "451bbfbc9add",
       "cat": "hacks",
       "kind": "news",
@@ -1069,6 +1080,23 @@
       "score": 1.74
     },
     {
+      "id": "a8c4df7f4c22",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "How hackers target banks and customer accounts",
+      "url": "https://www.graphic.com.gh/business/business-news/how-hackers-target-banks-and-customer-accounts.html",
+      "source": "Daily Graphic",
+      "publishedAt": "2026-12-09T06:05:00.000Z",
+      "latestAt": "2026-12-09T14:07:34.000Z",
+      "firstSeenAt": "2026-12-09T14:10:24.465Z",
+      "outlets": 2,
+      "outletNames": [
+        "Graphic Online",
+        "Daily Graphic"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "924a5b89aa5f",
       "cat": "hacks",
       "kind": "news",
@@ -1154,23 +1182,6 @@
       "score": 1.67
     },
     {
-      "id": "5299dbb06124",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "LG Energy Restarts 13 of 15 Plants After Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOU8zSDgwR1R6aERabmc4djllN1hOU1FmRUZrWldRR3c4ZHJVVUlaZ3JWTlFsWkNFZjJrUnd4bXByY1l5R0dMYV9hNWhDalp5WXNmSjRYdnRXeGtrR3NIZjZwTmxVLUxIcXBqMDEtYWJHLWRnUnp5ZnFaMlh1dG5ya2UwNmxrOUVQXzMwWEFQQnhoZVk?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-12-09T04:05:14.000Z",
-      "latestAt": "2026-12-09T11:03:00.000Z",
-      "firstSeenAt": "2026-12-09T14:10:24.465Z",
-      "outlets": 2,
-      "outletNames": [
-        "shattered.io",
-        "Automotive News"
-      ],
-      "score": 1.66
-    },
-    {
       "id": "b21e80f7152e",
       "cat": "hacks",
       "kind": "news",
@@ -1237,23 +1248,6 @@
         "TechRadar"
       ],
       "score": 1.47
-    },
-    {
-      "id": "7e209dd248fd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nestlé targeted by hackers in cybersecurity ‘incident’",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSjB0azVXM2l2RHJIWlJHZFBmbV83eXRQUHREQjZsNjZWTHlUZDBPZnBiOXZodnpUVEMtZVhkM0tNUmUwem1wMXlqdjN5XzRWaVJ2dGlpckpKeVFUdzBCcUNtZ1NvNTZUam9xcnY1bjQ2UjNTN3A5S2hSSFRWcjM1TTFrRmdONHlNSnU0TnVMeUV3X2RyNUhEUFRjdk8?oc=5",
-      "source": "The Malaysian Reserve",
-      "publishedAt": "2026-12-08T14:16:22.000Z",
-      "latestAt": "2026-12-09T06:48:00.000Z",
-      "firstSeenAt": "2026-12-09T07:54:14.366Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Malaysian Reserve",
-        "TradingView"
-      ],
-      "score": 1.41
     },
     {
       "id": "4b8321294def",
@@ -1400,6 +1394,22 @@
       "score": 1.4
     },
     {
+      "id": "8fc9654c444f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "November Enplanements Soar Past 2,200 In November Despite Nationwide Ground Stop",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0VpaUxLSnpYLVpKR3BJZElZRGh1MERUNGZJdzI3aHRBZDVVbmRsaFdmeHlWSXU2LXQwUmFjalp6OFoxd0VXeTNfUFhCeHVYTzl5dWdveFBlZTJPbDBnWVVTZW9PeDNLXzgwWWlrZkxYX3lCNGFGYXdxY1RqclBHSlJnTHByQ3Rra0s1aUtPdElRelV1ODNadXFzSXpDVVlnVkR1amVuUzZYQW5xSmtBSE1wUkRKTEtU?oc=5",
+      "source": "KCCR-AM",
+      "publishedAt": "2026-12-09T00:51:30.000Z",
+      "latestAt": "2026-12-09T05:00:36.000Z",
+      "firstSeenAt": "2026-12-09T00:53:04.980Z",
+      "outlets": 1,
+      "outletNames": [
+        "KCCR-AM"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "6ba0220f69b7",
       "cat": "hacks",
       "kind": "news",
@@ -1461,22 +1471,6 @@
       "outlets": 1,
       "outletNames": [
         "The Times of India"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "87754e59d4cd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack shuts down LG Energy’s plants worldwide",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2J6YTNGejZIOEhEXzFVRzNTUHd0ekRzQ3NhdFk2UUhiWWxvcnd3WVR2aHRsajFOZFJ1SDUxR3JWX3hIMzdCZkxKcVFzQnhqdV90cXd1aG81OUFwdU5HTklhbEZlNTBsTVJGRUMwNjZjVEtwdnkwdi1Ga2stcFR0Rm9GRzVOQzlSSlBCeU1R?oc=5",
-      "source": "Business Insurance",
-      "publishedAt": "2026-12-08T14:22:09.000Z",
-      "latestAt": "2026-12-08T14:22:09.000Z",
-      "firstSeenAt": "2026-12-08T14:35:36.857Z",
-      "outlets": 1,
-      "outletNames": [
-        "Business Insurance"
       ],
       "score": 1.39
     },
@@ -1658,22 +1652,6 @@
       "score": 1.27
     },
     {
-      "id": "d472f78a41fd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Albanese government's extraordinary admission after Australia Post cyberattack as millions of Aussies are hit by hacking crisis: 'I found out through the media'",
-      "url": "https://www.dailymail.com/news/article-16355233/Albanese-governments-extraordinary-admission-Australia-Post-cyberattack-millions-Aussies-hit-hacking-crisis-media.html",
-      "source": "Daily Mail",
-      "publishedAt": "2026-12-08T14:24:00.000Z",
-      "latestAt": "2026-12-08T14:58:04.000Z",
-      "firstSeenAt": "2026-12-08T22:37:37.336Z",
-      "outlets": 1,
-      "outletNames": [
-        "Daily Mail"
-      ],
-      "score": 1.21
-    },
-    {
       "id": "45f540d70750",
       "cat": "internet",
       "kind": "news",
@@ -1706,22 +1684,6 @@
       "score": 1.18
     },
     {
-      "id": "7748dbb59b2e",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Solar storm face-off: Rocket Lab, Impulse Space vie for biggest slice of US$50m Nasa mission",
-      "url": "https://www.newstalkzb.co.nz/news/business/rocket-lab-wins-685m-nasa-contract-to-build-geospace-dynamics-constellation-spacecraft/",
-      "source": "Newstalk ZB",
-      "publishedAt": "2026-12-08T15:51:00.000Z",
-      "latestAt": "2026-12-09T05:51:00.000Z",
-      "firstSeenAt": "2026-12-09T01:22:58.551Z",
-      "outlets": 1,
-      "outletNames": [
-        "Newstalk ZB"
-      ],
-      "score": 1.18
-    },
-    {
       "id": "9391ee252383",
       "cat": "internet",
       "kind": "news",
@@ -1738,34 +1700,50 @@
       "score": 1.17
     },
     {
-      "id": "a8c4df7f4c22",
+      "id": "ddb1f54caebb",
       "cat": "hacks",
       "kind": "news",
-      "title": "How hackers target banks and customer accounts",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVllpWEM5M3dmMnRtQzYzeHlHWjFxOHhMbzNVUldmcGZ2dllrQUt0eUhkRG0xTXhlUWpjT0kyb1JnMWlvd2JWVi1yUFdHLVhxVlhjNEZxRkZldFVfMzRKZWtKNGlKOHlzZ2xQY2VBVUFTLXNpTTBaS2FZTnJYb29MaFFUdWNfaXVQcnJYbHFlWUJyMEtsaHl0d3R5Y3NoV2hJemJR?oc=5",
-      "source": "Graphic Online",
-      "publishedAt": "2026-12-09T14:07:34.000Z",
-      "latestAt": "2026-12-09T14:07:34.000Z",
-      "firstSeenAt": "2026-12-09T14:10:24.465Z",
+      "title": "AI Will Accelerate Ransomware Earlier in the Attack",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSFlLS1dySzdWZjJmczkyQnBwQm00YlJoN0VsbUxTaXJCaU5UVHpDOFpuVkFTV3VQZ0Q2M1Z2YUhUc29IbVBuc0NxZEZNTm5jZmJGRjJ2cjJOS3pGTXJOV2t4YUt5TV9yWjhuV1B0NUxoUEw5Q2xsUmxiZW1PeXFOVDNDYXd2dw?oc=5",
+      "source": "VMblog",
+      "publishedAt": "2026-12-09T14:19:42.000Z",
+      "latestAt": "2026-12-09T14:19:42.000Z",
+      "firstSeenAt": "2026-12-09T14:25:33.795Z",
       "outlets": 1,
       "outletNames": [
-        "Graphic Online"
+        "VMblog"
       ],
       "score": 1
     },
     {
-      "id": "654cd027309d",
-      "cat": "markets",
+      "id": "6013c1fcd4d0",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Sydney's premium suburbs hardest hit by 2026 housing market plunge",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN3RSRUo2eVhsRWdBTTAyNTk4LVJMZkdfcmh3bjVqdDBON213UXRWUFE1YjlBME1nVDhBM0lHelVMdnVlSlNjcEFZbkhINGRLZ1lGTzhMUlNZWTNJbWpvS2FXellselpyOFRDbDhSVHVRZ2x0ODNzQ0pHTmNCZ25EMFVwVUJYUEVaSVE?oc=5",
-      "source": "Savings.com.au",
-      "publishedAt": "2026-12-09T14:02:15.000Z",
-      "latestAt": "2026-12-09T14:02:15.000Z",
-      "firstSeenAt": "2026-12-09T14:10:24.465Z",
+      "title": "Data Breach Involving Insight CU Affects More Than 67,000 Individuals",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeFhib2s3RU5sb05pdnB1N3dPVGk4QVVfQ1V4SFBIOGhDSVFhTzAxemo4N1Uzb2Q2V2h5dXNQSTB5ME5HbzFXVnZYdEk4WkJHTWJmMTI0NEE5OHpQZk1pdTZxUHZEZE9wX25jSHJRNUtQcEc3ZjgySEFzT1ZIdkgzb3pKYm9GdGdxTUNkTWg5ejd5bG9Ic1F5WjhCeThGMlhYdWFLNGNBR0lEUQ?oc=5",
+      "source": "CUToday",
+      "publishedAt": "2026-12-09T14:12:11.000Z",
+      "latestAt": "2026-12-09T14:12:11.000Z",
+      "firstSeenAt": "2026-12-09T14:25:33.795Z",
       "outlets": 1,
       "outletNames": [
-        "Savings.com.au"
+        "CUToday"
+      ],
+      "score": 1
+    },
+    {
+      "id": "d9248507bf33",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Target Eight WordPress Plugins to Create Hidden Administrator Accounts",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UV2tLZ2ZxUXZWLW9LcU9obVZoMHVCN3lQaFY0OHVzU1B4cDhSU2g1OU1UbUZKWGNPcmpfZnBvSFVRYUdlRjFPNU1PSlUtX0ptYkN0OENwZTB4RTlzaGdkb1VDT2ZoeHVULXladGgwRjNfQ2piajBrdA?oc=5",
+      "source": "The 420.in",
+      "publishedAt": "2026-12-09T14:11:40.000Z",
+      "latestAt": "2026-12-09T14:11:40.000Z",
+      "firstSeenAt": "2026-12-09T14:25:33.795Z",
+      "outlets": 1,
+      "outletNames": [
+        "The 420.in"
       ],
       "score": 1
     },
@@ -1846,6 +1824,22 @@
       "outlets": 1,
       "outletNames": [
         "bath newseum"
+      ],
+      "score": 1
+    },
+    {
+      "id": "42318e6a5219",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Updated: Preliminary report on H5N1 highly pathogenic avian influenza in Utah mink, August 2026",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbDRPLWxhWW1oMlRSaGF5bXZ5SFNCZDRYc24yYTFhWkItUS1rTkE3X25UdTNaZjd3alYxM21nakZlZ1F0cHp5MUZBbGtUTkROQnk1M2pUQVNoTV93MEM1UC1zQTlPYnpBcGtYdUNqU3c4MVZheWlOX1hRbTFMMUdNWkxVcUFOWnlTSHJTc0ozRWJJUnh4Y3AwaW9YTFRTQlBidmR0Zm5LTk9VMFZwNzNZQ1pTeXBXQkhCVTZvU3BGYXh3UQ?oc=5",
+      "source": "Virological",
+      "publishedAt": "2026-12-08T19:41:29.000Z",
+      "latestAt": "2026-12-08T19:41:29.000Z",
+      "firstSeenAt": "2026-12-08T19:52:04.797Z",
+      "outlets": 1,
+      "outletNames": [
+        "Virological"
       ],
       "score": 1
     },
@@ -1932,6 +1926,22 @@
       "score": 0.98
     },
     {
+      "id": "e86d309a31df",
+      "cat": "grid",
+      "kind": "news",
+      "title": "This day in history: Cat caused big power outage. Jury criticized promise made by police to get confessions",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOEdFNVB1RFU1a053TW04a0VRN3lFM1FFOW9GNmpydmdUOWg4Vi1YV1hua1dhemJDNmNsRHkyTDRQNHNhU1Z1cDZuaXZMVmlPNlNiUnVCUkdha2xWb19DZnh5bVYzbkw5dUN5ZExZWUtTcjdDRlVVRXcyb0MtS3hTcS1oSmg4UFdSMTJTRW1xREZhdTdSMGhQMy1rZ2Ewdw?oc=5",
+      "source": "The Spokesman-Review",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "latestAt": "2026-12-09T10:00:00.000Z",
+      "firstSeenAt": "2026-12-09T14:25:33.795Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Spokesman-Review"
+      ],
+      "score": 0.93
+    },
+    {
       "id": "e0c1a999cbd6",
       "cat": "space",
       "kind": "news",
@@ -2005,7 +2015,7 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM1FVaXJ6SkpzSDVyTHUySzVLdEYtT2pjRE9UTnZjcUdkSXFrSWtyTFB2dk9PZ1Vfd3VzVTlScWR3Q2FzTWUwZGFWTEZQeGF0a0ZwUzJSTVFCU2NYUnY3M3NlZnltV0ZqUDBvRFhHV0wxMDctaEFvWXp0a1ZXSHB4ZA?oc=5",
       "source": "DW.com",
       "publishedAt": "2026-12-08T19:51:40.000Z",
-      "latestAt": "2026-12-08T19:51:40.000Z",
+      "latestAt": "2026-12-09T03:42:02.000Z",
       "firstSeenAt": "2026-12-09T13:55:35.381Z",
       "outlets": 1,
       "outletNames": [
