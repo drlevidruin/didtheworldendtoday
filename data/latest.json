@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-09T05:53:53.884Z",
+  "buildTime": "2026-12-09T06:08:52.633Z",
   "etDate": "2026-12-09",
-  "etStamp": "2026-12-09 00:53 ET",
+  "etStamp": "2026-12-09 01:08 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -36,8 +36,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1279,
-  "lastSuccessAt": "2026-12-09T05:53:53.884Z",
+  "headlinesRead": 1284,
+  "lastSuccessAt": "2026-12-09T06:08:52.633Z",
   "rollingFallback": false,
   "cats": {
     "internet": 10,
@@ -63,8 +63,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 1,
-      "time": "2026-12-09T00:00:00.000Z",
+      "value": 1.33,
+      "time": "2026-12-09T03:00:00.000Z",
       "max24": 1.67
     },
     "asteroid": {
@@ -80,7 +80,7 @@
       "groundStops": [],
       "nationwide": false,
       "groundDelays": 0,
-      "closures": 2,
+      "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
@@ -168,20 +168,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 966,
-      "error": null,
-      "lastOkAt": "2026-12-09T05:53:53.884Z"
+      "count": 969,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 25 of 26 queries)",
+      "lastOkAt": "2026-12-09T06:08:52.633Z"
     },
     "bing": {
       "ok": true,
-      "count": 272,
+      "count": 274,
       "error": null,
-      "lastOkAt": "2026-12-09T05:53:53.884Z"
+      "lastOkAt": "2026-12-09T06:08:52.633Z"
     },
     "gdelt": {
       "ok": false,
@@ -193,55 +193,56 @@
       "ok": true,
       "count": 11,
       "error": null,
-      "lastOkAt": "2026-12-09T05:53:53.884Z"
+      "lastOkAt": "2026-12-09T06:08:52.633Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T05:53:53.884Z"
+      "lastOkAt": "2026-12-09T06:08:52.633Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T05:53:53.884Z"
+      "lastOkAt": "2026-12-09T06:08:52.633Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-09T05:53:53.884Z"
+      "lastOkAt": "2026-12-09T06:08:52.633Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T05:53:53.884Z"
+      "lastOkAt": "2026-12-09T06:08:52.633Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T05:53:53.884Z"
+      "lastOkAt": "2026-12-09T06:08:52.633Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T05:53:53.884Z"
+      "lastOkAt": "2026-12-09T05:53:53.884Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T05:53:53.884Z"
+      "lastOkAt": "2026-12-09T06:08:52.633Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T05:53:53.884Z"
+      "lastOkAt": "2026-12-09T06:08:52.633Z"
     }
   },
   "stories": [
@@ -875,6 +876,24 @@
       "score": 2.24
     },
     {
+      "id": "0d749c868e2e",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Government launches new cyber plan to make UK ‘harder target’ for hackers",
+      "url": "https://www.standard.co.uk/news/tech/cyber-security-government-whitehall-artificial-intelligence-department-for-work-and-pensions-b1308265.html",
+      "source": "London Evening Standard",
+      "publishedAt": "2026-12-08T21:59:00.000Z",
+      "latestAt": "2026-12-09T06:01:52.000Z",
+      "firstSeenAt": "2026-12-09T06:08:52.633Z",
+      "outlets": 3,
+      "outletNames": [
+        "London Evening Standard",
+        "The Independent",
+        "Times & Star"
+      ],
+      "score": 2.23
+    },
+    {
       "id": "47be10380690",
       "cat": "hacks",
       "kind": "news",
@@ -1014,23 +1033,6 @@
         "Cybersecurity Dive"
       ],
       "score": 1.95
-    },
-    {
-      "id": "666ab6b628b3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "State Department, major international companies hit by cyberattacks",
-      "url": "https://www.aol.com/articles/state-department-major-international-companies-082038000.html",
-      "source": "AOL",
-      "publishedAt": "2026-12-08T06:00:00.000Z",
-      "latestAt": "2026-12-08T07:53:00.000Z",
-      "firstSeenAt": "2026-12-09T00:37:59.722Z",
-      "outlets": 2,
-      "outletNames": [
-        "Newsweek",
-        "AOL"
-      ],
-      "score": 1.93
     },
     {
       "id": "8e72a093ffb2",
