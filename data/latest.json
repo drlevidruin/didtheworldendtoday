@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-09T00:53:04.980Z",
+  "buildTime": "2026-12-09T01:07:58.953Z",
   "etDate": "2026-12-08",
-  "etStamp": "2026-12-08 19:53 ET",
+  "etStamp": "2026-12-08 20:07 ET",
   "score": 68,
   "fired": [
     "flights",
@@ -46,20 +46,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1262,
-  "lastSuccessAt": "2026-12-09T00:53:04.980Z",
+  "headlinesRead": 1251,
+  "lastSuccessAt": "2026-12-09T01:07:58.953Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 53,
-    "flights": 7,
+    "flights": 6,
     "space": 2,
     "germs": 4,
     "grid": 10,
     "markets": 4,
     "weather": 7,
+    "internet": 5,
     "animals": 4,
     "earth": 4,
-    "internet": 4,
     "ai": 1
   },
   "vital": {
@@ -166,91 +166,94 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Pakistan attacks Afghan site after terror attack on mine project"
+      ]
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 957,
+      "count": 950,
       "error": null,
-      "lastOkAt": "2026-12-09T00:53:04.980Z"
+      "lastOkAt": "2026-12-09T01:07:58.953Z"
     },
     "bing": {
       "ok": true,
-      "count": 265,
+      "count": 264,
       "error": null,
-      "lastOkAt": "2026-12-09T00:53:04.980Z"
+      "lastOkAt": "2026-12-09T01:07:58.953Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-08T21:52:29.609Z"
     },
     "hn": {
       "ok": true,
       "count": 11,
       "error": null,
-      "lastOkAt": "2026-12-09T00:53:04.980Z"
+      "lastOkAt": "2026-12-09T01:07:58.953Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T00:53:04.980Z"
+      "lastOkAt": "2026-12-09T01:07:58.953Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T00:53:04.980Z"
+      "lastOkAt": "2026-12-09T01:07:58.953Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-09T00:53:04.980Z"
+      "lastOkAt": "2026-12-09T01:07:58.953Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T00:53:04.980Z"
+      "lastOkAt": "2026-12-09T01:07:58.953Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T00:53:04.980Z"
+      "lastOkAt": "2026-12-09T01:07:58.953Z"
     },
     "x": {
       "ok": true,
-      "count": 3,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T00:53:04.980Z"
+      "lastOkAt": "2026-12-09T00:53:04.980Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 26,
       "error": null,
-      "lastOkAt": "2026-12-09T00:53:04.980Z"
+      "lastOkAt": "2026-12-09T01:07:58.953Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T00:53:04.980Z"
+      "lastOkAt": "2026-12-09T01:07:58.953Z"
     }
   },
   "stories": [
@@ -283,7 +286,7 @@
       "publishedAt": "2026-12-08T03:24:00.000Z",
       "latestAt": "2026-12-08T23:15:00.000Z",
       "firstSeenAt": "2026-12-08T17:21:25.775Z",
-      "outlets": 12,
+      "outlets": 14,
       "outletNames": [
         "TradingView",
         "StreetInsider",
@@ -296,9 +299,11 @@
         "WTVB",
         "Miami Herald",
         "Moneycontrol",
-        "Kansas City Star"
+        "Kansas City Star",
+        "AOL",
+        "The Lufkin Daily News"
       ],
-      "score": 3.52
+      "score": 3.69
     },
     {
       "id": "sig:faa-stop:TEB:2026-12-08",
@@ -738,6 +743,22 @@
       "score": 1.4
     },
     {
+      "id": "3bcef210aeb2",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Cloudflare Suffers Major Service Outage Disrupting Internet Services",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdHA3N2lMZXlCRTBvYkdRQmdweFEtNU9SLVdPRUFkY0h3dkxfYl9YNzVST2NIM3Z2VUROVm0xaS1PNjlNWVpGcjNxdG1qZnFkMTRVUk9Ud0pCSzdCMG81VkhrNnVPOVJzQUgzckl2ekUyQjRrUnBZUDdxb3NLNk45TWZYRDNlbnZSUDZzdkpDeTlEZw?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-09T00:55:00.000Z",
+      "latestAt": "2026-12-09T00:55:00.000Z",
+      "firstSeenAt": "2026-12-09T01:07:58.953Z",
+      "outlets": 1,
+      "outletNames": [
+        "Wisevoter"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "b006ea51f7fe",
       "cat": "weather",
       "kind": "news",
@@ -804,22 +825,6 @@
       "score": 1.38
     },
     {
-      "id": "e5cd786201d5",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Vandalur tiger escape LIVE: Massive search on for escaped T37 tiger in Chennai town; NSG's help sought",
-      "url": "https://www.hindustantimes.com/india-news/tiger-in-tamil-nadu-live-updates-chengalpattu-tiger-chennai-schools-closed-kelambakkam-vandalur-tn-forest-dept-101796699488267.html",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-08T01:19:00.000Z",
-      "latestAt": "2026-12-08T01:42:00.000Z",
-      "firstSeenAt": "2026-12-08T09:34:32.082Z",
-      "outlets": 1,
-      "outletNames": [
-        "Hindustan Times"
-      ],
-      "score": 1.21
-    },
-    {
       "id": "ba5a37acdbc9",
       "cat": "hacks",
       "kind": "news",
@@ -852,6 +857,27 @@
         "Mashable SEA"
       ],
       "score": 2.42
+    },
+    {
+      "id": "d534f23620d8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers breach US State Department payment system used by diplomats: Report",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYjR0Nl9mclhBTV9DVEdmVG14bUxnWS0yTXZ1SHkyX1FBZVNNRS05RU5FN0M5VTRHZWk3cFhYRGxaTkFWRnpPY3diUzhJdmtzR0FmeXpsOUFEdUNKQVlHYnVxVk1LNFNIdHlVZ0IybEswdmhjd0JSZVRfZ2NxZEJHVDlWSEQ0VkJCVWtvb3JUV0FIalVNUDFkYzc2NzNZRzhMYV9QTEd4ZVQwTTlfRmFKdDNSWDQ3SWtwSU5UbEVya0VrQdIByAFBVV95cUxNQmZrWlFRQ2lqTzI0WkxUQTdtVUtrNkxtbUREU1JkVmdSMEh1UUU1ZVpkTFRocnIwM3ZhWFZmdU02SUZqQ2p1SnNLMDZRUEVwZTFBdnhlR0VoUlpzaWpqb2VOZjdIaEhmeF9mbzY1d3JtUVlfQUdFMm9VTkRTbUt0Vk1VYk1RMldaS2ZqSkJ3bG91bWg2a0JfZVBMSnFDZXJ5V1BjNUhkWWRrMDhRS1BfcWN4cktlcjhsY2tFVFU3UV9lY0hFSE15Zg?oc=5",
+      "source": "The Indian Express",
+      "publishedAt": "2026-12-08T04:27:06.000Z",
+      "latestAt": "2026-12-08T15:56:00.000Z",
+      "firstSeenAt": "2026-12-09T01:07:58.953Z",
+      "outlets": 6,
+      "outletNames": [
+        "The Indian Express",
+        "logos-pres.md",
+        "Mezha",
+        "PYMNTS.com",
+        "Gadget Review",
+        "Yahoo"
+      ],
+      "score": 2.35
     },
     {
       "id": "9d8d4b713eb4",
@@ -1028,6 +1054,23 @@
         "Cyber Press"
       ],
       "score": 1.9
+    },
+    {
+      "id": "47be10380690",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AI fuels more cyber attacks as Australia Post breached",
+      "url": "https://www.msn.com/en-au/news/other/ai-fuels-more-cyber-attacks-as-australia-post-breached/ar-AA2j82ZG",
+      "source": "AAP Newsroom on MSN",
+      "publishedAt": "2026-12-08T16:39:01.000Z",
+      "latestAt": "2026-12-09T00:46:15.000Z",
+      "firstSeenAt": "2026-12-09T00:53:04.980Z",
+      "outlets": 2,
+      "outletNames": [
+        "Redland City Bulletin",
+        "AAP Newsroom on MSN"
+      ],
+      "score": 1.73
     },
     {
       "id": "b6a0c6fdeb0b",
@@ -1246,22 +1289,6 @@
       "outlets": 1,
       "outletNames": [
         "Geelong Advertiser"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "203f8ec26496",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Major Data Breach: 274 Million Accounts Exposed – More Than Your Last Dinner Order Was Accessed",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPblZJMzZQekNtMGE3Y01wOEo4YmQzNVdhSElreTB3MDFzMGlhTWRPTHMtUlpETERJaHFnb1FPM2VFYXY2anF0QW9pU2xWVFdJLWdPZEZKTzVzY1NCRE00VnNuMFk1bnN1Tm1BT2lZcEYzLXVkakVmUzdXRi15bjJRRWRmdHV6Ty1QTDFhY0ppT016RDM4ZnI4Vi1uMnkzM0FmRHczN1FMX0lkN3NpcUNrNWQ5T0JGdkVFU3k4TQ?oc=5",
-      "source": "South Pasadena News",
-      "publishedAt": "2026-12-08T01:01:12.000Z",
-      "latestAt": "2026-12-08T01:01:12.000Z",
-      "firstSeenAt": "2026-12-08T01:02:48.849Z",
-      "outlets": 1,
-      "outletNames": [
-        "South Pasadena News"
       ],
       "score": 1.4
     },
@@ -1555,6 +1582,22 @@
       "score": 1.21
     },
     {
+      "id": "e5cd786201d5",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Vandalur tiger escape LIVE: Massive search on for escaped T37 tiger in Chennai town; NSG's help sought",
+      "url": "https://www.hindustantimes.com/india-news/tiger-in-tamil-nadu-live-updates-chengalpattu-tiger-chennai-schools-closed-kelambakkam-vandalur-tn-forest-dept-101796699488267.html",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-08T01:19:00.000Z",
+      "latestAt": "2026-12-08T01:42:00.000Z",
+      "firstSeenAt": "2026-12-08T09:34:32.082Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hindustan Times"
+      ],
+      "score": 1.21
+    },
+    {
       "id": "4f7d824bc891",
       "cat": "hacks",
       "kind": "news",
@@ -1583,22 +1626,6 @@
       "outlets": 1,
       "outletNames": [
         "Yahoo Finance"
-      ],
-      "score": 1.2
-    },
-    {
-      "id": "5e37342c1bb2",
-      "cat": "earth",
-      "kind": "news",
-      "title": "This 7-mile-long lake was formed by a massive volcanic eruption",
-      "url": "https://www.msn.com/en-us/news/other/this-7-mile-long-lake-was-formed-by-a-massive-volcanic-eruption/vi-AA2j5Kq0",
-      "source": "Tread The Globe on MSN",
-      "publishedAt": "2026-12-08T00:56:54.000Z",
-      "latestAt": "2026-12-08T00:56:54.000Z",
-      "firstSeenAt": "2026-12-08T09:19:25.780Z",
-      "outlets": 1,
-      "outletNames": [
-        "Tread The Globe on MSN"
       ],
       "score": 1.2
     },
@@ -1667,6 +1694,24 @@
       "score": 1.01
     },
     {
+      "id": "94482760f695",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+      "url": "https://www.wsj.com/tech/cybersecurity/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack-61839607",
+      "source": "WSJ",
+      "publishedAt": "2026-12-09T00:50:00.000Z",
+      "latestAt": "2026-12-09T00:50:00.000Z",
+      "firstSeenAt": "2026-12-09T01:07:58.953Z",
+      "outlets": 1,
+      "outletNames": [
+        "WSJ"
+      ],
+      "trending": 200,
+      "trendTerm": "have i been pwned",
+      "score": 1
+    },
+    {
       "id": "38770ac211e6",
       "cat": "hacks",
       "kind": "news",
@@ -1695,22 +1740,6 @@
       "outlets": 1,
       "outletNames": [
         "Information Age | ACS"
-      ],
-      "score": 1
-    },
-    {
-      "id": "47be10380690",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI fuels more cyber attacks as Australia Post breached",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXZQbmhPME9xVGpVcjQwajQzNmtZUGRkUEhqdDJKOTlRM1duT05fZ3JOOTBkMUstMExoSHY1QjZGRjVKZFZISEU3S3hYM05kOWxsQXhHamZzWWlFOVpSaVhNa2xheWJmamVtTnhJOXhnMUNqbHlzT3dLN2IwRmtKME5nc1o4T2g4X056M3RqMWxURW95QThkVG5IWGxxU0pZY2RhTXQxMFF4NVlf?oc=5",
-      "source": "Redland City Bulletin",
-      "publishedAt": "2026-12-09T00:46:15.000Z",
-      "latestAt": "2026-12-09T00:46:15.000Z",
-      "firstSeenAt": "2026-12-09T00:53:04.980Z",
-      "outlets": 1,
-      "outletNames": [
-        "Redland City Bulletin"
       ],
       "score": 1
     },
@@ -1759,38 +1788,6 @@
       "outlets": 1,
       "outletNames": [
         "The Daily Targum"
-      ],
-      "score": 1
-    },
-    {
-      "id": "02e8609b6dea",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers take IVF records and home addresses. Then we’re told to watch for scams",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRzZYcnRDS0lBVEJUeE0tNFRNZlVhblMxay1tY0ZCQjI1dWQ1MXhQUTlYNGwzMjdqVVRIV0Z2U1JIeG5TRjduSWlwYWNXay1rUmtNNnFuVWoxemkxS1kyeVVITXBrQUo0MF9kSzBhYktZQUJtR0drdmJzbDhNM3NmWkJSX0NYQlFMcW5TR242UkxSMndMeVlZSVhRaEdIUUZ0Um1mUHJWbS0wVko2SnA1UXczOXB2MjliZVJGaEI5UQ?oc=5",
-      "source": "Women's Agenda",
-      "publishedAt": "2026-12-08T23:43:15.000Z",
-      "latestAt": "2026-12-08T23:43:15.000Z",
-      "firstSeenAt": "2026-12-08T23:52:48.954Z",
-      "outlets": 1,
-      "outletNames": [
-        "Women's Agenda"
-      ],
-      "score": 1
-    },
-    {
-      "id": "99234114365f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Delta Air Lines Route Cancellations hit 127 after Atlanta ground stop",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wLW5RamMxRlNVa2ZFbjlLTUR2T01UYk5aY21DUjVielc0eXlYOGhITzJlSDhBNUp6anlsSzR5QXJ0RTNTOGprRg?oc=5",
-      "source": "El-Balad.com",
-      "publishedAt": "2026-12-08T23:33:48.000Z",
-      "latestAt": "2026-12-08T23:33:48.000Z",
-      "firstSeenAt": "2026-12-08T23:37:44.123Z",
-      "outlets": 1,
-      "outletNames": [
-        "El-Balad.com"
       ],
       "score": 1
     },
@@ -1955,6 +1952,24 @@
         "Yahoo"
       ],
       "score": 0.8
+    },
+    {
+      "id": "59d54c5a4c01",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Magnitude 5.0 Earthquake Hits Indonesia’s Sumbawa, No Tsunami Threat To Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUTdzYm5CcnlJZmpLLW5jWFJsVlgzZjNqVDRabjMyN21SRW5sZkl2Zzlmbk42WUstXzlaMmVxTGxtYWFFMmdvVlB6OGQ4VVZZN1lTQTBPUlZEbm5oVW0xeGwxb0x3WTY3RlpZVjQtQ3MxWkQtRmg2MC1pOTNqZTFFcUwyNFB4Y0M4T2RrcEhEU2xYaFVydHo3OXhoTlRQSzRhY0JIWGI2Nm5YVW5vYzZuWTdrTGVubjczUkJrYnZwOUs?oc=5",
+      "source": "BusinessToday Malaysia",
+      "publishedAt": "2026-12-08T03:03:38.000Z",
+      "latestAt": "2026-12-08T03:03:38.000Z",
+      "firstSeenAt": "2026-12-09T01:07:58.953Z",
+      "outlets": 1,
+      "outletNames": [
+        "BusinessToday Malaysia"
+      ],
+      "score": 0.63,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
     }
   ]
 }
