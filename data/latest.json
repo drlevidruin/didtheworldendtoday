@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-09T19:11:29.649Z",
+  "buildTime": "2026-12-09T19:28:11.062Z",
   "etDate": "2026-12-09",
-  "etStamp": "2026-12-09 14:11 ET",
+  "etStamp": "2026-12-09 14:28 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -37,8 +37,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 841,
-  "lastSuccessAt": "2026-12-09T19:11:29.649Z",
+  "headlinesRead": 1268,
+  "lastSuccessAt": "2026-12-09T19:28:11.062Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 42,
@@ -168,80 +168,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 522,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 14 of 26 queries)",
-      "lastOkAt": "2026-12-09T19:11:29.649Z"
+      "count": 963,
+      "error": null,
+      "lastOkAt": "2026-12-09T19:28:11.062Z"
     },
     "bing": {
       "ok": true,
-      "count": 285,
+      "count": 273,
       "error": null,
-      "lastOkAt": "2026-12-09T19:11:29.649Z"
+      "lastOkAt": "2026-12-09T19:28:11.062Z"
     },
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
-      "lastOkAt": "2026-12-09T16:25:54.818Z"
+      "error": "timeout",
+      "lastOkAt": "2026-12-09T19:28:11.062Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-09T19:11:29.649Z"
+      "lastOkAt": "2026-12-09T19:28:11.062Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T19:11:29.649Z"
+      "lastOkAt": "2026-12-09T19:28:11.062Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T19:11:29.649Z"
+      "lastOkAt": "2026-12-09T19:28:11.062Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-09T19:11:29.649Z"
+      "lastOkAt": "2026-12-09T19:28:11.062Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T19:11:29.649Z"
+      "lastOkAt": "2026-12-09T19:28:11.062Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T19:11:29.649Z"
+      "lastOkAt": "2026-12-09T19:28:11.062Z"
     },
     "x": {
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T19:11:29.649Z"
+      "lastOkAt": "2026-12-09T19:11:29.649Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T19:11:29.649Z"
+      "lastOkAt": "2026-12-09T19:28:11.062Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T19:11:29.649Z"
+      "lastOkAt": "2026-12-09T19:28:11.062Z"
     }
   },
   "stories": [
@@ -298,9 +299,9 @@
       "url": "https://www.outlookindia.com/national/system-outage-hits-japan-and-hong-kong-116-flights-cancelled-check-ins-delayed",
       "source": "Outlook India",
       "publishedAt": "2026-12-08T20:11:00.000Z",
-      "latestAt": "2026-12-09T18:36:31.000Z",
+      "latestAt": "2026-12-09T19:00:55.000Z",
       "firstSeenAt": "2026-12-09T15:40:51.942Z",
-      "outlets": 22,
+      "outlets": 23,
       "outletNames": [
         "Outlook India",
         "The Straits Times",
@@ -323,9 +324,10 @@
         "RTL Today",
         "Insider Paper",
         "Aviation24.be",
-        "Agence France-Presse on MSN"
+        "Agence France-Presse on MSN",
+        "Avi-Go"
       ],
-      "score": 3.69
+      "score": 3.73
     },
     {
       "id": "8d196ead043a",
@@ -377,7 +379,7 @@
       "url": "https://www.yahoo.com/news/us/articles/relentless-blackouts-hit-us-virgin-170952935.html",
       "source": "Yahoo",
       "publishedAt": "2026-12-09T04:09:00.000Z",
-      "latestAt": "2026-12-09T17:09:52.000Z",
+      "latestAt": "2026-12-09T19:10:00.000Z",
       "firstSeenAt": "2026-12-09T17:26:13.111Z",
       "outlets": 9,
       "outletNames": [
@@ -391,6 +393,8 @@
         "WHIO TV",
         "104.5 WOKV"
       ],
+      "trending": 200,
+      "trendTerm": "rolling blackouts st thomas john",
       "score": 3.25
     },
     {
@@ -403,7 +407,7 @@
       "publishedAt": "2026-12-08T20:00:00.000Z",
       "latestAt": "2026-12-09T14:15:47.000Z",
       "firstSeenAt": "2026-12-09T17:56:24.200Z",
-      "outlets": 11,
+      "outlets": 13,
       "outletNames": [
         "news24.com.au",
         "Couriermail",
@@ -415,9 +419,11 @@
         "grafa.com",
         "The Australian",
         "Yahoo Finance Australia",
-        "7NEWS"
+        "7NEWS",
+        "nine.com.au on MSN",
+        "News.com.au"
       ],
-      "score": 2.83
+      "score": 2.98
     },
     {
       "id": "968cd16415eb",
@@ -549,7 +555,7 @@
       "url": "https://www.msn.com/en-us/news/other/hackers-behind-summer-water-utility-intrusions-used-automated-low-sophistication-malware-cybersecurity-firm-says/ar-AA2jd5I3",
       "source": "Reuters on MSN",
       "publishedAt": "2026-12-09T10:02:44.000Z",
-      "latestAt": "2026-12-09T17:17:05.000Z",
+      "latestAt": "2026-12-09T18:03:04.000Z",
       "firstSeenAt": "2026-12-09T18:26:20.440Z",
       "outlets": 4,
       "outletNames": [
@@ -568,7 +574,7 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/hargreaves-lansdown-customer-data-stolen-161358502.html",
       "source": "Yahoo Finance",
       "publishedAt": "2026-12-09T08:14:00.000Z",
-      "latestAt": "2026-12-09T18:24:40.000Z",
+      "latestAt": "2026-12-09T18:29:00.000Z",
       "firstSeenAt": "2026-12-09T17:56:24.200Z",
       "outlets": 4,
       "outletNames": [
@@ -770,23 +776,6 @@
       "score": 1.52
     },
     {
-      "id": "f2856cad6e88",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Two Japanese airlines report flight disruptions due to Amadeus system outage",
-      "url": "https://jen.jiji.com/partners/kazinform/20261209KAZ-2a1f0da7-8f9b-4b8f-8/",
-      "source": "jen.jiji",
-      "publishedAt": "2026-12-08T19:16:00.000Z",
-      "latestAt": "2026-12-09T12:34:37.000Z",
-      "firstSeenAt": "2026-12-09T12:40:07.864Z",
-      "outlets": 2,
-      "outletNames": [
-        "jen.jiji",
-        "Qazinform"
-      ],
-      "score": 1.42
-    },
-    {
       "id": "afac26061808",
       "cat": "internet",
       "kind": "news",
@@ -847,6 +836,22 @@
       "outlets": 1,
       "outletNames": [
         "KCCR-AM"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "a8f196b61356",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Major blackout cuts power to 20,000 across Geelong",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORy1MVjdOVDA1YzdIYXpMTk04NUdXU1BLNkI2WktkdzFNR0RqNmE4Q1pWZFJjLXFnRG5rdEtmZnFTWFN5NV9raklXS2YxLTluTlZ4cVJFeDNBR1E4OVFIdXByYkZlQmFlYTI5NE9YazNETXVqOXV3bjRCVExqaTRxM0pBMThWMHh4N2ZsUGlibnl3ZnlwNmRoY05DemhIeWlEenhyeU5peld6aWU4Z25adktzdENHRTROYnZLLVMtUEhCeGd3emxJVE11YzBidlV4RUxHNDlBTG5zMUZLMGN1UTJNQzJZYW5HLUEzN3BELTA2SGI1VmpMLTZyNDQ1eW85djdibFdFZWM2ZVk?oc=5",
+      "source": "Geelong Advertiser",
+      "publishedAt": "2026-12-08T22:18:52.000Z",
+      "latestAt": "2026-12-08T22:18:52.000Z",
+      "firstSeenAt": "2026-12-08T22:22:35.461Z",
+      "outlets": 1,
+      "outletNames": [
+        "Geelong Advertiser"
       ],
       "score": 1.4
     },
@@ -1083,7 +1088,7 @@
       "url": "https://www.msn.com/en-us/news/other/uks-hargreaves-hit-by-cyberattack-says-investments-are-safe/ar-AA2jdwLQ",
       "source": "Reuters on MSN",
       "publishedAt": "2026-12-08T21:59:00.000Z",
-      "latestAt": "2026-12-09T17:35:39.000Z",
+      "latestAt": "2026-12-09T17:36:56.000Z",
       "firstSeenAt": "2026-12-09T17:56:24.200Z",
       "outlets": 3,
       "outletNames": [
@@ -1375,29 +1380,13 @@
       "score": 1.4
     },
     {
-      "id": "a8f196b61356",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Major blackout cuts power to 20,000 across Geelong",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORy1MVjdOVDA1YzdIYXpMTk04NUdXU1BLNkI2WktkdzFNR0RqNmE4Q1pWZFJjLXFnRG5rdEtmZnFTWFN5NV9raklXS2YxLTluTlZ4cVJFeDNBR1E4OVFIdXByYkZlQmFlYTI5NE9YazNETXVqOXV3bjRCVExqaTRxM0pBMThWMHh4N2ZsUGlibnl3ZnlwNmRoY05DemhIeWlEenhyeU5peld6aWU4Z25adktzdENHRTROYnZLLVMtUEhCeGd3emxJVE11YzBidlV4RUxHNDlBTG5zMUZLMGN1UTJNQzJZYW5HLUEzN3BELTA2SGI1VmpMLTZyNDQ1eW85djdibFdFZWM2ZVk?oc=5",
-      "source": "Geelong Advertiser",
-      "publishedAt": "2026-12-08T22:18:52.000Z",
-      "latestAt": "2026-12-08T22:18:52.000Z",
-      "firstSeenAt": "2026-12-08T22:22:35.461Z",
-      "outlets": 1,
-      "outletNames": [
-        "Geelong Advertiser"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "4d976fcb0cbd",
       "cat": "internet",
       "kind": "news",
       "title": "'Crackgate to Global Outage': Why is Apple Having a Bad Year? | Vantage",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcm1UdG1DampLTnZ3UGgxdHBxcnFJcVJ3WXdKUTh1bnIyQ2FUeS1TUEYydndsWV93b2E5YWxZeWU1a0JnQmdtdUlKX3FQdGREMEp6TkZIX1Q1Y1ZPcEN2bzJWOUFXaVk1NlVza1NETmdhTm5zcHZVdWcwWnFlWk80dV9IaHJjNjVJZ2huMVdnamM1SnM1TWpYM09fcW1ySEpoSFo4NGVPMUR0WkhPT2pyc09WN3NqSWlPek1UUWJoUUpwMzhiLW5V?oc=5",
       "source": "Firstpost",
-      "publishedAt": "2026-12-09T18:10:26.000Z",
+      "publishedAt": "2026-12-09T18:07:40.000Z",
       "latestAt": "2026-12-09T18:10:26.000Z",
       "firstSeenAt": "2026-12-09T18:26:20.440Z",
       "outlets": 1,
@@ -1467,22 +1456,6 @@
       "outlets": 1,
       "outletNames": [
         "dailypress.net"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "ad87d2cbfba5",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Apple restores App Store, Apple Music after major outage; in-app purchase issues persist",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWx2WHBoVWpJRDNOTi1pQUt2SFlKN1RJMmpVa2pHaVdqOE5jeXZ1dDBqelFtX1ZsUGViQ05HVzZrNUtkTzZiZnBXOUtmVEY0R0lxWWNFVUk3aFBnMzdHaGxrZTlYdWNFTTkxQnVmamxoT1YxYjBnR1VkQ1pEaXJ6TXUweGhVN3RmUGNqWVpPckpuRkhjNHh2MHhITFFxS0ZaLW5hUDJ3dlFpamhlMXRSX0xudExhZXdsMmo3Q1NNd9IBzAFBVV95cUxNXzhLSmFUWVR1Z2M3UE9penU1ZUxDQi1ZY2ZJLWhLWXQ4dWRvdXhRX2o4ZEZVYWhxWmdDSEtrN3VrYXhlLXpGRnNpX3dEaXdJZHJpRlBDZ0wxYW1QdTB3WUo5aVdNVmJRUW5odldocGp2TURBREFndVg5N1NvcDE2RG96SzdJZGZEc0swc2dHc3l1MkxINFR5NlVFYThtWEZRV3BrcXYyczlCYW90Q3ZsdE1yT2lKWHRLOEJrN3NqYUtoZjNUQzhHRzVfczU?oc=5",
-      "source": "The Pioneer",
-      "publishedAt": "2026-12-09T03:55:18.000Z",
-      "latestAt": "2026-12-09T03:55:18.000Z",
-      "firstSeenAt": "2026-12-09T04:08:41.393Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Pioneer"
       ],
       "score": 1.39
     },
@@ -1696,38 +1669,6 @@
       "score": 1.32
     },
     {
-      "id": "d738d6ef3114",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Tigress bait, goats and Kumki elephants: Tamil Nadu’s massive plan to bring escaped tiger T-37 back 'alive'",
-      "url": "https://www.moneycontrol.com/city/tigress-bait-goats-and-kumki-elephants-tamil-nadu-s-massive-plan-to-bring-escaped-tiger-t-37-back-alive-article-14099310.html",
-      "source": "Moneycontrol",
-      "publishedAt": "2026-12-08T19:16:00.000Z",
-      "latestAt": "2026-12-08T19:16:00.000Z",
-      "firstSeenAt": "2026-12-09T03:23:30.494Z",
-      "outlets": 1,
-      "outletNames": [
-        "Moneycontrol"
-      ],
-      "score": 1.21
-    },
-    {
-      "id": "b1b98251d8f1",
-      "cat": "flights",
-      "kind": "news",
-      "title": "JAL and ANA warn of delays after nationwide airport system outage",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDUxUHpyTFhzQTh1XzNQN3ltSnpZQzBTRU5PTlQ0V0E5SlpzWjNGdEg3TnROQ3JDMXNtRVVKdTRCc3A1bDNQSHo2OXhoajl6U1MxSHBsNXp1VG02bUFvQURrX1kwNjNNaXpaV2ozZjVsamFpMVhnd0Q1SGZ4Ukp2TkppXzJURUpucFphaDloTVpPNkJabGM3TkJMQmQ?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-12-09T10:05:49.000Z",
-      "latestAt": "2026-12-09T10:05:49.000Z",
-      "firstSeenAt": "2026-12-09T18:41:23.911Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
-      ],
-      "score": 1.2
-    },
-    {
       "id": "0754edc50ed9",
       "cat": "germs",
       "kind": "news",
@@ -1774,6 +1715,54 @@
         "The New York Times"
       ],
       "score": 1.15
+    },
+    {
+      "id": "b1b98251d8f1",
+      "cat": "flights",
+      "kind": "news",
+      "title": "JAL and ANA warn of delays after nationwide airport system outage",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDUxUHpyTFhzQTh1XzNQN3ltSnpZQzBTRU5PTlQ0V0E5SlpzWjNGdEg3TnROQ3JDMXNtRVVKdTRCc3A1bDNQSHo2OXhoajl6U1MxSHBsNXp1VG02bUFvQURrX1kwNjNNaXpaV2ozZjVsamFpMVhnd0Q1SGZ4Ukp2TkppXzJURUpucFphaDloTVpPNkJabGM3TkJMQmQ?oc=5",
+      "source": "https://www.thetraveler.org/",
+      "publishedAt": "2026-12-09T07:10:49.000Z",
+      "latestAt": "2026-12-09T10:05:49.000Z",
+      "firstSeenAt": "2026-12-09T18:41:23.911Z",
+      "outlets": 1,
+      "outletNames": [
+        "https://www.thetraveler.org/"
+      ],
+      "score": 1.13
+    },
+    {
+      "id": "cabd6c4fc7bb",
+      "cat": "internet",
+      "kind": "news",
+      "title": "AI race without brakes: Apple outages, cyber threats raise questions over global financial stability",
+      "url": "https://www.cnbctv18.com/technology/cybersecurity-threats-global-ai-regulation-apple-outage-financial-sector-risks-20051640.htm",
+      "source": "CNBCTV18",
+      "publishedAt": "2026-12-09T06:50:00.000Z",
+      "latestAt": "2026-12-09T06:50:00.000Z",
+      "firstSeenAt": "2026-12-09T19:28:11.062Z",
+      "outlets": 1,
+      "outletNames": [
+        "CNBCTV18"
+      ],
+      "score": 1.11
+    },
+    {
+      "id": "147b9d67eebf",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Japan Airlines check-in system suffers major outage, disrupting security and boarding at Haneda Airport and airports across Japan",
+      "url": "https://www.dimsumdaily.hk/japan-airlines-check-in-system-suffers-major-outage-disrupting-security-and-boarding-at-haneda-airport-and-airports-across-japan/",
+      "source": "Dimsum Daily",
+      "publishedAt": "2026-12-09T06:05:00.000Z",
+      "latestAt": "2026-12-09T14:05:40.000Z",
+      "firstSeenAt": "2026-12-09T19:28:11.062Z",
+      "outlets": 1,
+      "outletNames": [
+        "Dimsum Daily"
+      ],
+      "score": 1.09
     },
     {
       "id": "c3110dd8ed1c",
@@ -1968,6 +1957,22 @@
         "Starlust.org"
       ],
       "score": 0.9
+    },
+    {
+      "id": "6ee6d8fe56b4",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Mystery Over Escaped Tiger Deepens In Chennai",
+      "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/mystery-over-escaped-tiger-deepens-in-chennai-2012470",
+      "source": "Deccan Chronicle",
+      "publishedAt": "2026-12-09T11:28:00.000Z",
+      "latestAt": "2026-12-09T11:28:00.000Z",
+      "firstSeenAt": "2026-12-09T19:28:11.062Z",
+      "outlets": 1,
+      "outletNames": [
+        "Deccan Chronicle"
+      ],
+      "score": 0.87
     },
     {
       "id": "60a045db474e",
