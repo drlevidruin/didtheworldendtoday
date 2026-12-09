@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-09T16:10:53.030Z",
+  "buildTime": "2026-12-09T16:25:54.818Z",
   "etDate": "2026-12-09",
-  "etStamp": "2026-12-09 11:10 ET",
+  "etStamp": "2026-12-09 11:25 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -36,13 +36,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1238,
-  "lastSuccessAt": "2026-12-09T16:10:53.030Z",
+  "headlinesRead": 1002,
+  "lastSuccessAt": "2026-12-09T16:25:54.818Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 43,
+    "hacks": 41,
     "flights": 12,
-    "internet": 16,
+    "internet": 18,
     "germs": 4,
     "grid": 6,
     "animals": 3,
@@ -173,57 +173,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 927,
-      "error": null,
-      "lastOkAt": "2026-12-09T16:10:53.030Z"
+      "count": 692,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 17 of 26 queries)",
+      "lastOkAt": "2026-12-09T16:25:54.818Z"
     },
     "bing": {
       "ok": true,
-      "count": 278,
+      "count": 279,
       "error": null,
-      "lastOkAt": "2026-12-09T16:10:53.030Z"
+      "lastOkAt": "2026-12-09T16:25:54.818Z"
     },
     "gdelt": {
-      "ok": false,
-      "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
-      "lastOkAt": "2026-12-09T11:24:52.216Z"
+      "ok": true,
+      "count": 1,
+      "error": "rate limited (HTTP 429)",
+      "lastOkAt": "2026-12-09T16:25:54.818Z"
     },
     "hn": {
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-09T16:10:53.030Z"
+      "lastOkAt": "2026-12-09T16:25:54.818Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T16:10:53.030Z"
+      "lastOkAt": "2026-12-09T16:25:54.818Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T16:10:53.030Z"
+      "lastOkAt": "2026-12-09T16:25:54.818Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-09T16:10:53.030Z"
+      "lastOkAt": "2026-12-09T16:25:54.818Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T16:10:53.030Z"
+      "lastOkAt": "2026-12-09T16:25:54.818Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T16:10:53.030Z"
+      "lastOkAt": "2026-12-09T16:25:54.818Z"
     },
     "x": {
       "ok": true,
@@ -234,15 +234,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-09T16:10:53.030Z"
+      "lastOkAt": "2026-12-09T16:25:54.818Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T16:10:53.030Z"
+      "lastOkAt": "2026-12-09T16:25:54.818Z"
     }
   },
   "stories": [
@@ -324,6 +324,40 @@
       "score": 3.88
     },
     {
+      "id": "5bf47dc07a7e",
+      "cat": "flights",
+      "kind": "news",
+      "title": "System Outage Hits Japan And Hong Kong: 116 Flights Cancelled, Check-Ins Delayed",
+      "url": "https://www.outlookindia.com/national/system-outage-hits-japan-and-hong-kong-116-flights-cancelled-check-ins-delayed",
+      "source": "Outlook India",
+      "publishedAt": "2026-12-08T20:11:00.000Z",
+      "latestAt": "2026-12-09T15:35:33.000Z",
+      "firstSeenAt": "2026-12-09T15:40:51.942Z",
+      "outlets": 19,
+      "outletNames": [
+        "Outlook India",
+        "The Straits Times",
+        "Hindustan Times on MSN",
+        "BeritaJejaring.co.id",
+        "Caixin Global",
+        "MillenniumPost",
+        "Business Travel News Europe",
+        "Newstrack English",
+        "Travel Tourister",
+        "Oherald",
+        "TVC News",
+        "ABP Live English",
+        "https://www.thetraveler.org/",
+        "Jagonews24",
+        "Yahoo News Singapore",
+        "Gulf News",
+        "Howl.Link",
+        "RFI",
+        "RTL Today"
+      ],
+      "score": 3.54
+    },
+    {
       "id": "sig:faa-stop:ALB:2026-12-09",
       "cat": "flights",
       "kind": "signal",
@@ -345,62 +379,6 @@
         "nationwide": false,
         "reason": "OCL:"
       }
-    },
-    {
-      "id": "sig:faa-stop:TEB:2026-12-08",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TEB (airspace volume)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-08T16:21:06.076Z",
-      "latestAt": "2026-12-08T16:21:06.076Z",
-      "firstSeenAt": "2026-12-08T16:21:06.076Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TEB",
-        "hub": false,
-        "nationwide": false,
-        "reason": "airspace volume"
-      }
-    },
-    {
-      "id": "5bf47dc07a7e",
-      "cat": "flights",
-      "kind": "news",
-      "title": "System Outage Hits Japan And Hong Kong: 116 Flights Cancelled, Check-Ins Delayed",
-      "url": "https://www.outlookindia.com/national/system-outage-hits-japan-and-hong-kong-116-flights-cancelled-check-ins-delayed",
-      "source": "Outlook India",
-      "publishedAt": "2026-12-08T20:11:00.000Z",
-      "latestAt": "2026-12-09T15:35:33.000Z",
-      "firstSeenAt": "2026-12-09T15:40:51.942Z",
-      "outlets": 18,
-      "outletNames": [
-        "Outlook India",
-        "The Straits Times",
-        "Hindustan Times on MSN",
-        "BeritaJejaring.co.id",
-        "Caixin Global",
-        "MillenniumPost",
-        "Business Travel News Europe",
-        "Newstrack English",
-        "Travel Tourister",
-        "Oherald",
-        "TVC News",
-        "ABP Live English",
-        "https://www.thetraveler.org/",
-        "Jagonews24",
-        "Yahoo News Singapore",
-        "Gulf News",
-        "Howl.Link",
-        "RFI"
-      ],
-      "score": 3.49
     },
     {
       "id": "bd5607cd9cfa",
@@ -493,6 +471,25 @@
         "SWI swissinfo.ch"
       ],
       "score": 2.23
+    },
+    {
+      "id": "d5237cd67f2a",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Second ground stop issued at Hartsfield-Jackson due to thunderstorms, FAA says",
+      "url": "https://www.11alive.com/article/news/local/second-ground-stop-issued-at-hartsfield-jackson-due-to-thunderstorms-faa-says/85-af98b480-c244-4bea-bdb2-d7927790032e",
+      "source": "11Alive.com",
+      "publishedAt": "2026-12-08T23:20:00.000Z",
+      "latestAt": "2026-12-08T23:20:00.000Z",
+      "firstSeenAt": "2026-12-08T23:37:44.123Z",
+      "outlets": 2,
+      "outletNames": [
+        "11Alive.com",
+        "Atlanta News First"
+      ],
+      "trending": 500,
+      "trendTerm": "delta air lines route cancellations",
+      "score": 1.99
     },
     {
       "id": "8f5174b13b0b",
@@ -615,25 +612,6 @@
       "score": 2
     },
     {
-      "id": "d5237cd67f2a",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Second ground stop issued at Hartsfield-Jackson due to thunderstorms, FAA says",
-      "url": "https://www.11alive.com/article/news/local/second-ground-stop-issued-at-hartsfield-jackson-due-to-thunderstorms-faa-says/85-af98b480-c244-4bea-bdb2-d7927790032e",
-      "source": "11Alive.com",
-      "publishedAt": "2026-12-08T23:20:00.000Z",
-      "latestAt": "2026-12-08T23:20:00.000Z",
-      "firstSeenAt": "2026-12-08T23:37:44.123Z",
-      "outlets": 2,
-      "outletNames": [
-        "11Alive.com",
-        "Atlanta News First"
-      ],
-      "trending": 500,
-      "trendTerm": "delta air lines route cancellations",
-      "score": 1.99
-    },
-    {
       "id": "29b3df5f1831",
       "cat": "internet",
       "kind": "news",
@@ -746,6 +724,22 @@
       "outlets": 1,
       "outletNames": [
         "finance.biggo.com"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "8fc9654c444f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "November Enplanements Soar Past 2,200 In November Despite Nationwide Ground Stop",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0VpaUxLSnpYLVpKR3BJZElZRGh1MERUNGZJdzI3aHRBZDVVbmRsaFdmeHlWSXU2LXQwUmFjalp6OFoxd0VXeTNfUFhCeHVYTzl5dWdveFBlZTJPbDBnWVVTZW9PeDNLXzgwWWlrZkxYX3lCNGFGYXdxY1RqclBHSlJnTHByQ3Rra0s1aUtPdElRelV1ODNadXFzSXpDVVlnVkR1amVuUzZYQW5xSmtBSE1wUkRKTEtU?oc=5",
+      "source": "KCCR-AM",
+      "publishedAt": "2026-12-09T00:51:30.000Z",
+      "latestAt": "2026-12-09T05:00:36.000Z",
+      "firstSeenAt": "2026-12-09T00:53:04.980Z",
+      "outlets": 1,
+      "outletNames": [
+        "KCCR-AM"
       ],
       "score": 1.4
     },
@@ -1319,22 +1313,6 @@
       "score": 1.4
     },
     {
-      "id": "8fc9654c444f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "November Enplanements Soar Past 2,200 In November Despite Nationwide Ground Stop",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0VpaUxLSnpYLVpKR3BJZElZRGh1MERUNGZJdzI3aHRBZDVVbmRsaFdmeHlWSXU2LXQwUmFjalp6OFoxd0VXeTNfUFhCeHVYTzl5dWdveFBlZTJPbDBnWVVTZW9PeDNLXzgwWWlrZkxYX3lCNGFGYXdxY1RqclBHSlJnTHByQ3Rra0s1aUtPdElRelV1ODNadXFzSXpDVVlnVkR1amVuUzZYQW5xSmtBSE1wUkRKTEtU?oc=5",
-      "source": "KCCR-AM",
-      "publishedAt": "2026-12-09T00:51:30.000Z",
-      "latestAt": "2026-12-09T05:00:36.000Z",
-      "firstSeenAt": "2026-12-09T00:53:04.980Z",
-      "outlets": 1,
-      "outletNames": [
-        "KCCR-AM"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "eda696394695",
       "cat": "hacks",
       "kind": "news",
@@ -1367,6 +1345,22 @@
       "score": 1.39
     },
     {
+      "id": "ad87d2cbfba5",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Apple restores App Store, Apple Music after major outage; in-app purchase issues persist",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWx2WHBoVWpJRDNOTi1pQUt2SFlKN1RJMmpVa2pHaVdqOE5jeXZ1dDBqelFtX1ZsUGViQ05HVzZrNUtkTzZiZnBXOUtmVEY0R0lxWWNFVUk3aFBnMzdHaGxrZTlYdWNFTTkxQnVmamxoT1YxYjBnR1VkQ1pEaXJ6TXUweGhVN3RmUGNqWVpPckpuRkhjNHh2MHhITFFxS0ZaLW5hUDJ3dlFpamhlMXRSX0xudExhZXdsMmo3Q1NNd9IBzAFBVV95cUxNXzhLSmFUWVR1Z2M3UE9penU1ZUxDQi1ZY2ZJLWhLWXQ4dWRvdXhRX2o4ZEZVYWhxWmdDSEtrN3VrYXhlLXpGRnNpX3dEaXdJZHJpRlBDZ0wxYW1QdTB3WUo5aVdNVmJRUW5odldocGp2TURBREFndVg5N1NvcDE2RG96SzdJZGZEc0swc2dHc3l1MkxINFR5NlVFYThtWEZRV3BrcXYyczlCYW90Q3ZsdE1yT2lKWHRLOEJrN3NqYUtoZjNUQzhHRzVfczU?oc=5",
+      "source": "The Pioneer",
+      "publishedAt": "2026-12-09T03:55:18.000Z",
+      "latestAt": "2026-12-09T03:55:18.000Z",
+      "firstSeenAt": "2026-12-09T04:08:41.393Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Pioneer"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "3bcef210aeb2",
       "cat": "internet",
       "kind": "news",
@@ -1379,22 +1373,6 @@
       "outlets": 1,
       "outletNames": [
         "Wisevoter"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "4c3cf66bf3ae",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattacks on Swiss companies surge, hit record high in November",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMFNrZDcyUmtBZ29xeTNNZ1RfS1BBcktIWENJOE1qeVYyVjhIaGRyYi1tOXloeThyZkNMejhjQWxHZUF0Ym1oMGg0R1hiMHlFLXNjalJRSjdzcDJPTHdWRlFxZjBhQXZMTDcwRmd5QXpYNUR5SUMyT3YySkZvTzYxek5zb0dVZWc2YzVjRm9rQXQ3VF9LZlFNRUhfT29iaVpnZ3Z3ekpuYlY0NHJva1p3OU9hSGZsN0FCaWstaDhwYnNsaVo0R09kU3oxQmVBd3V5ZTU1ZHAxNNIB3AFBVV95cUxOdVhIUk5BaEN5YmNpOVlrSGJqOWFhTHUySDF0Y293UWlFSHhoY2xHRlVONkk0OUVNZUJXbjRrWVQ0QU8wX0h2aGN2a0phMGl2WV9aQ2NSaS1xd3ZoMmxTaDNRVjBJVV9TaExQRjlvekwzVjBBNXc0NVpTaUd6RlFSdGxja3ZmUVQwdGdLVlJSdmd0VlJHYjJxaDN3cGsxTFFzTTBaanZKSGxqdmxtdWdzV2lhV2lzaU1TTVMwX01YWWpqQ3pLem9vQzFYOVBhb0NEWV81SjRkZjJ6U1lX?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-08T16:15:00.000Z",
-      "latestAt": "2026-12-08T16:15:00.000Z",
-      "firstSeenAt": "2026-12-08T16:36:04.440Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Times of India"
       ],
       "score": 1.39
     },
@@ -1429,6 +1407,22 @@
         "Escudo Digital"
       ],
       "score": 1.38
+    },
+    {
+      "id": "8fb286d459c9",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Major airline grounds all flights and cancels all operations",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWEcwSXVQVVVFZFYtRG0yUTY4Xy1nd2s5U2lxbTcxdE9zSVZ6bEh2V3B0UjJidXlxWm5ucUlhRnBQSjdSNExvSUQzSFZCZDJvRUlFTjFXem5kbnROdTg2Uzk1aFZEaXp0YVUyWV9ZSVFZcXVOTjVXMFhhWXZjS1AxVHJMYlRYVWdVb2VEd1lmT2V5cXk2Qkp5LTFHczI3YkhZYkl2V19BRjVIV012cldzVHRZQnlnSzBLalBtbmsydm16MWwxa1psOThaalpxN3hvSlRubTlGbC0zZjFqdmdVdXN4dnhuYW9z?oc=5",
+      "source": "The Nightly",
+      "publishedAt": "2026-12-09T15:16:05.000Z",
+      "latestAt": "2026-12-09T15:16:05.000Z",
+      "firstSeenAt": "2026-12-09T16:25:54.818Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Nightly"
+      ],
+      "score": 1.37
     },
     {
       "id": "3cfbb1000c22",
@@ -1655,6 +1649,22 @@
       "score": 1.19
     },
     {
+      "id": "0087c3421f63",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Japan faces major flight disruptions as Amadeus software goes down",
+      "url": "https://jang.com.pk/en/77507-japan-faces-major-flight-disruptions-as-amadeus-software-goes-down-news",
+      "source": "Daily Jang",
+      "publishedAt": "2026-12-09T07:10:00.000Z",
+      "latestAt": "2026-12-09T07:10:00.000Z",
+      "firstSeenAt": "2026-12-09T16:25:54.818Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Jang"
+      ],
+      "score": 1.18
+    },
+    {
       "id": "9391ee252383",
       "cat": "internet",
       "kind": "news",
@@ -1710,7 +1720,7 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcno2UXFLeTRROWZoRG44cmVZa24xYmdrQmtwS1d5UVQ2LXhmQkxDRkVnZ2FlcDBzTnlwSXg5M2c5NzMtNFN2WTFieThyUGUxdTBOR2d4SXpORWdyVVdIcmxBTlloT2IxRWdLVVdCWEZxMWM3VlE4bXNOVVpidFp0dngxdVVfcWZXbm0zX1BhZw?oc=5",
       "source": "City AM",
       "publishedAt": "2026-12-09T16:04:37.000Z",
-      "latestAt": "2026-12-09T16:04:37.000Z",
+      "latestAt": "2026-12-09T16:05:52.000Z",
       "firstSeenAt": "2026-12-09T16:10:53.030Z",
       "outlets": 1,
       "outletNames": [
@@ -1731,22 +1741,6 @@
       "outlets": 1,
       "outletNames": [
         "Newser"
-      ],
-      "score": 1
-    },
-    {
-      "id": "cfb155457a26",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjRnOXJJRlVldjRUQUNTWXd5dUJsSVZtT2FhcXljMGRKdjZQUDN2aWtIenBnMUxFeU1BOG9MZF9qd29pZ1lwMFBvZVdJM1R0bWt4T1BLQzMtaWtCN29ray1QWWVxOG03YjJIUjFkWTdPN3hPNXpRYk96Q0RaUVY1R1pMZ3MtV05xekw2SkZmMWhWSVY5V1VHc1J5WElGVGQxanNiaU9kelp4aVhsYTk4?oc=5",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-09T15:52:58.000Z",
-      "latestAt": "2026-12-09T15:52:58.000Z",
-      "firstSeenAt": "2026-12-09T16:10:53.030Z",
-      "outlets": 1,
-      "outletNames": [
-        "BleepingComputer"
       ],
       "score": 1
     },
