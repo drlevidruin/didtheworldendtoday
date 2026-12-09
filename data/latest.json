@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-09T07:24:12.419Z",
+  "buildTime": "2026-12-09T07:39:20.315Z",
   "etDate": "2026-12-09",
-  "etStamp": "2026-12-09 02:24 ET",
+  "etStamp": "2026-12-09 02:39 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -36,18 +36,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1293,
-  "lastSuccessAt": "2026-12-09T07:24:12.419Z",
+  "headlinesRead": 321,
+  "lastSuccessAt": "2026-12-09T07:39:20.315Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 11,
+    "internet": 12,
     "flights": 6,
     "germs": 4,
     "hacks": 47,
     "grid": 10,
-    "markets": 4,
-    "weather": 6,
     "animals": 4,
+    "markets": 3,
+    "weather": 6,
     "sun": 2,
     "earth": 4,
     "ai": 1,
@@ -154,14 +154,16 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine"
+      ]
     },
     "holdUntil": null,
     "reason": null
@@ -172,16 +174,16 @@
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 973,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "4 of 26 queries failed: HTTP 503 (gave up after 4 failures in a row)",
       "lastOkAt": "2026-12-09T07:24:12.419Z"
     },
     "bing": {
       "ok": true,
       "count": 279,
       "error": null,
-      "lastOkAt": "2026-12-09T07:24:12.419Z"
+      "lastOkAt": "2026-12-09T07:39:20.315Z"
     },
     "gdelt": {
       "ok": false,
@@ -191,39 +193,39 @@
     },
     "hn": {
       "ok": true,
-      "count": 11,
+      "count": 12,
       "error": null,
-      "lastOkAt": "2026-12-09T07:24:12.419Z"
+      "lastOkAt": "2026-12-09T07:39:20.315Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T07:24:12.419Z"
+      "lastOkAt": "2026-12-09T07:39:20.315Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T07:24:12.419Z"
+      "lastOkAt": "2026-12-09T07:39:20.315Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-09T07:24:12.419Z"
+      "lastOkAt": "2026-12-09T07:39:20.315Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T07:24:12.419Z"
+      "lastOkAt": "2026-12-09T07:39:20.315Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-09T07:24:12.419Z"
+      "lastOkAt": "2026-12-09T07:39:20.315Z"
     },
     "x": {
       "ok": true,
@@ -236,13 +238,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T07:24:12.419Z"
+      "lastOkAt": "2026-12-09T07:39:20.315Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-09T07:24:12.419Z"
+      "lastOkAt": "2026-12-09T07:39:20.315Z"
     }
   },
   "stories": [
@@ -454,6 +456,23 @@
       "score": 2.58
     },
     {
+      "id": "f59f4dfc1968",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+      "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-08T16:01:00.000Z",
+      "latestAt": "2026-12-08T22:39:00.000Z",
+      "firstSeenAt": "2026-12-09T07:09:03.853Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Guardian",
+        "AOL.co.uk"
+      ],
+      "score": 2.09
+    },
+    {
       "id": "d5237cd67f2a",
       "cat": "flights",
       "kind": "news",
@@ -505,25 +524,6 @@
         "gazetteherald"
       ],
       "score": 1.97
-    },
-    {
-      "id": "f6b757c78d60",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Five years later | Examining the 2021 tornado outbreak’s impact on Bremen, Ky.",
-      "url": "https://www.yahoo.com/news/videos/five-years-later-examining-2021-221934069.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-08T14:19:00.000Z",
-      "latestAt": "2026-12-08T22:19:00.000Z",
-      "firstSeenAt": "2026-12-08T22:22:35.461Z",
-      "outlets": 2,
-      "outletNames": [
-        "WHAS11",
-        "Yahoo"
-      ],
-      "score": 1.73,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
     },
     {
       "id": "2604461eafe3",
@@ -645,6 +645,25 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 1.88
+    },
+    {
+      "id": "f6b757c78d60",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Five years later | Examining the 2021 tornado outbreak’s impact on Bremen, Ky.",
+      "url": "https://www.yahoo.com/news/videos/five-years-later-examining-2021-221934069.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-08T14:19:00.000Z",
+      "latestAt": "2026-12-08T22:19:00.000Z",
+      "firstSeenAt": "2026-12-08T22:22:35.461Z",
+      "outlets": 2,
+      "outletNames": [
+        "WHAS11",
+        "Yahoo"
+      ],
+      "score": 1.73,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
     },
     {
       "id": "26037fa00427",
@@ -779,22 +798,6 @@
       "score": 1.4
     },
     {
-      "id": "4cc4e189987a",
-      "cat": "markets",
-      "kind": "news",
-      "title": "BIS Welcomes AI Market Selloff as Global Debt Risks Grow",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd1VLRlFubGlXdmczajR1Y2ZBUUIzUWtJMnZYWmdvVENNSnYtQnFLSVNNVGVka05ka2lld2xuZmtaM2hGcm5WYldCd1BhdHBrUVZIOHhFRkdRMG1CaVhxem1OWmM5UGFIM3FqclhrV3dvUEU1c1F6aFNzUXNGNTZhUmhNWlNxNkFJY0E?oc=5",
-      "source": "Serrari Group",
-      "publishedAt": "2026-12-08T07:36:48.000Z",
-      "latestAt": "2026-12-08T07:37:05.000Z",
-      "firstSeenAt": "2026-12-08T07:49:10.641Z",
-      "outlets": 1,
-      "outletNames": [
-        "Serrari Group"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "7b38d88940cb",
       "cat": "weather",
       "kind": "news",
@@ -845,24 +848,6 @@
         "The Oakland Press"
       ],
       "score": 2.3
-    },
-    {
-      "id": "f79a7cb97d83",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDVBc25RVHB0dzJ3a2swTl9IeDBMSXlQR25uWVdWVGsyYzJYVW5TQjltRDUzQ21fSmZBUjNkekZ6TUF0Q3U3OWhydGF0M2ktUzE5N29kRHctakdFUnh3YlJIMWxnVXY0N2Fqbk9lUXZfT2oxX29Rd0NlbjVSZXdEQkpWOTRUbnhfdEtiZHlxZEl6d1B3YUF1UEg1cHJjSFYwc2RxUktteE9JRWIzV1B2S9IBtgFBVV95cUxOcnpEbzNKTXMxR0ZBS1B4aGpNeS1WcmdkV1FxRk5KT0hjb0dkaDRaaElBZ0dGTkhDWVMzb2xRS1BrZEtYT1pKOTlBNWJzX2x5U2Rta05mTlhSb2pzSlBUd2ZUQ1I1WDJwY2U4dmxSaV8wLVlnOFc3ZDMwTy1vZjE4TUZVVmNpcmRxOTdJMlk5LWFWcEJnWFFXVkdhT2hFd1ZjdU5malJ1MFBUYXd6V1VaU1FlLTVLUQ?oc=5",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-08T07:36:09.000Z",
-      "latestAt": "2026-12-08T14:02:50.000Z",
-      "firstSeenAt": "2026-12-08T14:50:33.170Z",
-      "outlets": 3,
-      "outletNames": [
-        "BleepingComputer",
-        "The Hacker News",
-        "SC Media"
-      ],
-      "score": 2.27
     },
     {
       "id": "5c1615834105",
@@ -1108,23 +1093,6 @@
         "cedarnews.net"
       ],
       "score": 1.72
-    },
-    {
-      "id": "197f712040aa",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AGCO shares fall over 3% after cyberattack threatens 2026 results",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/agco-shares-fall-over-3-153300314.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-08T07:33:00.000Z",
-      "latestAt": "2026-12-08T15:33:00.000Z",
-      "firstSeenAt": "2026-12-08T16:06:02.748Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "Proactive financial news"
-      ],
-      "score": 1.71
     },
     {
       "id": "b21e80f7152e",
@@ -1695,22 +1663,6 @@
       "score": 1.21
     },
     {
-      "id": "f59f4dfc1968",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
-      "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-08T22:39:00.000Z",
-      "latestAt": "2026-12-08T22:39:00.000Z",
-      "firstSeenAt": "2026-12-09T07:09:03.853Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Guardian"
-      ],
-      "score": 1.2
-    },
-    {
       "id": "4f7d824bc891",
       "cat": "hacks",
       "kind": "news",
@@ -1759,6 +1711,38 @@
       "score": 1.19
     },
     {
+      "id": "0273e000883d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "November 2026 Cyber Attacks: Ransomware Hits Record 1,123",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdUxQelA3RHNZSjZ4Rndpa3Fhcmw1c2FEUGJENU9oak5sbWEwRkotZTRrNDFBaVYxd0RLVGlzVnZjeTFmczY4bXpCRjI1aXBZcnBia2xGeklnbGpOMVFGejBmRTJwb1dWWk9ZeTVfd1RzY0haS1ZaeEZkcWxtaTJza3Vrc0l5QVBIUnNVVTlUd3JxMVZDYmQ2aXJDVENPQmZnLXVlWFJhLUcyc3pDb2JZQll4M0JfaFdDVmR5N0piQ3JkcDhPLWljbHAzTVhOaDB1TTRtM3l1WlNEdw?oc=5",
+      "source": "Check Point Blog",
+      "publishedAt": "2026-12-08T13:00:20.000Z",
+      "latestAt": "2026-12-08T13:00:20.000Z",
+      "firstSeenAt": "2026-12-08T21:52:29.609Z",
+      "outlets": 1,
+      "outletNames": [
+        "Check Point Blog"
+      ],
+      "score": 1.19
+    },
+    {
+      "id": "778cdda76102",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australians warned to withdraw at least two weeks' worth of cash over fears cyberattacks could cripple payment systems nationwide",
+      "url": "https://www.dailymail.com/news/article-16352345/australia-woolworths-cyberattack-outage-cash-bank.html",
+      "source": "Daily Mail",
+      "publishedAt": "2026-12-08T16:01:00.000Z",
+      "latestAt": "2026-12-08T17:08:27.000Z",
+      "firstSeenAt": "2026-12-09T01:38:13.753Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Mail"
+      ],
+      "score": 1.18
+    },
+    {
       "id": "7748dbb59b2e",
       "cat": "sun",
       "kind": "news",
@@ -1773,6 +1757,22 @@
         "Newstalk ZB"
       ],
       "score": 1.18
+    },
+    {
+      "id": "9391ee252383",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft restores service to Outlook and Teams after global outage",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0lLcmJLVUNBS3U3ZDQzTjE3UnR3LTNNS1RDRV8xYlZiR1ZZSWJWRXZVVl8xME9YZEdFMmhZeVFNU3BpY3JIRnpIMlpSZk52NWJRTncxR1lQemh4UlZnWmtudnItcUFTQzJwLUpmWERaejVfMUtHenZCMlRKX1p4R2NkZDBQVndKTXlqODFmdDYzSTJMM09RMw?oc=5",
+      "source": "DD News",
+      "publishedAt": "2026-12-08T18:00:36.000Z",
+      "latestAt": "2026-12-08T18:00:36.000Z",
+      "firstSeenAt": "2026-12-09T03:53:30.758Z",
+      "outlets": 1,
+      "outletNames": [
+        "DD News"
+      ],
+      "score": 1.17
     },
     {
       "id": "45fa27b28e5b",
