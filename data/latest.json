@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-08T23:52:48.954Z",
+  "buildTime": "2026-12-09T00:01:48.384Z",
   "etDate": "2026-12-08",
-  "etStamp": "2026-12-08 18:52 ET",
+  "etStamp": "2026-12-08 19:01 ET",
   "score": 68,
   "fired": [
     "flights",
@@ -46,8 +46,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1283,
-  "lastSuccessAt": "2026-12-08T23:52:48.954Z",
+  "headlinesRead": 509,
+  "lastSuccessAt": "2026-12-09T00:01:48.384Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 52,
@@ -179,80 +179,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 969,
-      "error": null,
-      "lastOkAt": "2026-12-08T23:52:48.954Z"
+      "count": 211,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 4 of 26 queries)",
+      "lastOkAt": "2026-12-09T00:01:48.384Z"
     },
     "bing": {
       "ok": true,
-      "count": 271,
-      "error": null,
-      "lastOkAt": "2026-12-08T23:52:48.954Z"
+      "count": 257,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-09T00:01:48.384Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-08T21:52:29.609Z"
     },
     "hn": {
       "ok": true,
       "count": 11,
       "error": null,
-      "lastOkAt": "2026-12-08T23:52:48.954Z"
+      "lastOkAt": "2026-12-09T00:01:48.384Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T23:52:48.954Z"
+      "lastOkAt": "2026-12-09T00:01:48.384Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T23:52:48.954Z"
+      "lastOkAt": "2026-12-09T00:01:48.384Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-08T23:52:48.954Z"
+      "lastOkAt": "2026-12-09T00:01:48.384Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T23:52:48.954Z"
+      "lastOkAt": "2026-12-09T00:01:48.384Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T23:52:48.954Z"
+      "lastOkAt": "2026-12-09T00:01:48.384Z"
     },
     "x": {
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-08T23:52:48.954Z"
+      "lastOkAt": "2026-12-08T23:52:48.954Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-08T23:52:48.954Z"
+      "lastOkAt": "2026-12-09T00:01:48.384Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-08T23:52:48.954Z"
+      "lastOkAt": "2026-12-09T00:01:48.384Z"
     }
   },
   "stories": [
@@ -563,22 +564,24 @@
       "score": 3.06
     },
     {
-      "id": "666ab6b628b3",
+      "id": "cffd2a2d4d70",
       "cat": "hacks",
       "kind": "news",
-      "title": "State Department, major international companies hit by cyberattacks",
-      "url": "https://www.aol.com/articles/state-department-major-international-companies-082038000.html",
-      "source": "AOL",
-      "publishedAt": "2026-12-07T23:53:00.000Z",
-      "latestAt": "2026-12-08T07:53:00.000Z",
-      "firstSeenAt": "2026-12-08T10:49:44.149Z",
-      "outlets": 3,
+      "title": "Australia Post confirms hackers accessed 5 million customer records",
+      "url": "https://www.msn.com/en-au/news/news/australia-post-confirms-hackers-accessed-5-million-customer-records/ar-AA2j69j1",
+      "source": "The Sydney Morning Herald on MSN",
+      "publishedAt": "2026-12-08T01:47:02.000Z",
+      "latestAt": "2026-12-08T09:47:02.000Z",
+      "firstSeenAt": "2026-12-08T09:49:39.695Z",
+      "outlets": 5,
       "outletNames": [
-        "AOL",
-        "Newsweek",
-        "Yahoo"
+        "SMH.com.au",
+        "The Sydney Morning Herald on MSN",
+        "WAtoday",
+        "The Age",
+        "Brisbane Times"
       ],
-      "score": 2.96
+      "score": 2.88
     },
     {
       "id": "8f5174b13b0b",
@@ -828,26 +831,6 @@
         "Hindustan Times"
       ],
       "score": 1.21
-    },
-    {
-      "id": "cffd2a2d4d70",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australia Post confirms hackers accessed 5 million customer records",
-      "url": "https://www.msn.com/en-au/news/news/australia-post-confirms-hackers-accessed-5-million-customer-records/ar-AA2j69j1",
-      "source": "The Sydney Morning Herald on MSN",
-      "publishedAt": "2026-12-08T01:47:02.000Z",
-      "latestAt": "2026-12-08T09:47:02.000Z",
-      "firstSeenAt": "2026-12-08T09:49:39.695Z",
-      "outlets": 5,
-      "outletNames": [
-        "SMH.com.au",
-        "The Sydney Morning Herald on MSN",
-        "WAtoday",
-        "The Age",
-        "Brisbane Times"
-      ],
-      "score": 2.88
     },
     {
       "id": "2604461eafe3",
@@ -1860,6 +1843,22 @@
         "Financial Reporter"
       ],
       "score": 1
+    },
+    {
+      "id": "c434d3197c5d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "‘Cyberthreat’ at Highlands might compromise data, but experts say hackers want money over information",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDhyX0hEYTBRMUpQYXcxMWg3bEJiXzE1VU4tcWdFWTRNS2NyakRvc1d3TkNhdl94QXdPeVd6TmZzTU0wVHM3cXJpYk8zVk5RNmVUZVVkbnlDdTlqOVp0R2NCdm1GOFZMLXZUd1BSQnV5bTBOUndjTWdmc25MVXBUbV9DZk5BV0xjLTc5UG1zcUtfRVIyUmFCak53SGE0b3NGRDdpOUROT1VDZ014dlZMMUdRUnZjYV9jREV3RlMzZ0QyMzEtelVsc2tQYzV0Nm52NnFTbEh1S015VHhYSkd3Ng?oc=5",
+      "source": "TribLIVE.com",
+      "publishedAt": "2026-12-08T23:22:52.000Z",
+      "latestAt": "2026-12-08T23:22:52.000Z",
+      "firstSeenAt": "2026-12-09T00:01:48.384Z",
+      "outlets": 1,
+      "outletNames": [
+        "TribLIVE.com"
+      ],
+      "score": 0.99
     },
     {
       "id": "2137b379ccac",
