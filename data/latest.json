@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-10T15:16:38.554Z",
+  "buildTime": "2026-12-10T15:31:47.390Z",
   "etDate": "2026-12-10",
-  "etStamp": "2026-12-10 10:16 ET",
+  "etStamp": "2026-12-10 10:31 ET",
   "score": 86,
   "fired": [
     "flights",
@@ -52,18 +52,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1309,
-  "lastSuccessAt": "2026-12-10T15:16:38.554Z",
+  "headlinesRead": 1206,
+  "lastSuccessAt": "2026-12-10T15:31:47.390Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 53,
+    "hacks": 52,
     "flights": 6,
     "space": 4,
     "earth": 4,
     "ai": 6,
     "markets": 4,
     "weather": 5,
-    "germs": 4,
+    "germs": 5,
     "grid": 4,
     "sun": 2,
     "internet": 4,
@@ -170,7 +170,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -184,80 +184,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 983,
-      "error": null,
-      "lastOkAt": "2026-12-10T15:16:38.554Z"
+      "count": 882,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 22 of 26 queries)",
+      "lastOkAt": "2026-12-10T15:31:47.390Z"
     },
     "bing": {
       "ok": true,
-      "count": 289,
+      "count": 288,
       "error": null,
-      "lastOkAt": "2026-12-10T15:16:38.554Z"
+      "lastOkAt": "2026-12-10T15:31:47.390Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-10T03:14:38.008Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-10T15:16:38.554Z"
+      "lastOkAt": "2026-12-10T15:31:47.390Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T15:16:38.554Z"
+      "lastOkAt": "2026-12-10T15:31:47.390Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T15:16:38.554Z"
+      "lastOkAt": "2026-12-10T15:31:47.390Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-10T15:16:38.554Z"
+      "lastOkAt": "2026-12-10T15:31:47.390Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T15:16:38.554Z"
+      "lastOkAt": "2026-12-10T15:31:47.390Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T15:16:38.554Z"
+      "lastOkAt": "2026-12-10T15:31:47.390Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T15:16:38.554Z"
+      "lastOkAt": "2026-12-10T15:16:38.554Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T15:16:38.554Z"
+      "lastOkAt": "2026-12-10T15:31:47.390Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T15:16:38.554Z"
+      "lastOkAt": "2026-12-10T15:31:47.390Z"
     }
   },
   "stories": [
@@ -960,6 +961,24 @@
       "score": 2.43
     },
     {
+      "id": "db5ef6c9c0eb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nestlé targeted in ‘cybersecurity incident’ that exposed employee, consumer data",
+      "url": "https://www.newsnationnow.com/world/international-headlines/nestle-targeted-in-cybersecurity-incident-that-exposed-employee-consumer-data/",
+      "source": "NewsNation",
+      "publishedAt": "2026-12-10T07:10:00.000Z",
+      "latestAt": "2026-12-10T15:04:01.000Z",
+      "firstSeenAt": "2026-12-10T15:16:38.554Z",
+      "outlets": 3,
+      "outletNames": [
+        "WJTV",
+        "NewsNation",
+        "MyStateline"
+      ],
+      "score": 2.24
+    },
+    {
       "id": "43d303d9b057",
       "cat": "hacks",
       "kind": "news",
@@ -1082,24 +1101,6 @@
         "SQ Magazine"
       ],
       "score": 1.92
-    },
-    {
-      "id": "0788e120547e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nestlé confirms cyberattack after hackers demand US$80M",
-      "url": "https://www.cp24.com/news/world/2026/12/10/nestle-confirms-cyberattack-after-hackers-demand-us80m/",
-      "source": "CP24",
-      "publishedAt": "2026-12-09T22:30:39.000Z",
-      "latestAt": "2026-12-10T14:02:47.000Z",
-      "firstSeenAt": "2026-12-10T15:16:38.554Z",
-      "outlets": 3,
-      "outletNames": [
-        "AOL.com",
-        "CP24",
-        "Hindustan Times"
-      ],
-      "score": 1.86
     },
     {
       "id": "05392db2ed78",
@@ -1698,7 +1699,7 @@
       "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
       "source": "The Guardian",
       "publishedAt": "2026-12-10T05:54:00.000Z",
-      "latestAt": "2026-12-10T13:54:00.000Z",
+      "latestAt": "2026-12-10T14:26:00.000Z",
       "firstSeenAt": "2026-12-10T14:46:31.986Z",
       "outlets": 1,
       "outletNames": [
@@ -1757,6 +1758,72 @@
       "score": 1.04
     },
     {
+      "id": "f2ec3d740070",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "UK unveils National Cyber Action Plan to counter state-backed cyberattacks, ransomware and emerging AI-enabled threats",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNY0pwS2Fsd3ZZOFpaanRUVTNQaHlTOTluamE4aEhxNkpmaTVsWEZwUkhob2dnVmJ0Unp2UE8wZjgwMl9XeDFDNXdCWHhMMGd6MHRnczNIYWVlTkZFRjRrc2VGVDVMNS04RkdndUtXY0h1Y0szRXJ1bXFGRmM2bkFhZ0p2eXFacGdrVzBfR05rV05Sb25YLVllekJyOHhqMzlteENNb3N2VWVhY3k1ZzlWaURlbHFxUEpJVjk2Znh4M0plSEZkdWVaeGYzdmFJUG1kMzM5b3FjWlZIeVN0ZzJBYXBQRlpkM0hVZE5DdWU4aWZMN1U5N0szR19VM0VlVHpQOEp1aTVtaVRIVjB3VHc?oc=5",
+      "source": "Industrial Cyber",
+      "publishedAt": "2026-12-10T15:29:35.000Z",
+      "latestAt": "2026-12-10T15:29:35.000Z",
+      "firstSeenAt": "2026-12-10T15:31:47.390Z",
+      "outlets": 1,
+      "outletNames": [
+        "Industrial Cyber"
+      ],
+      "score": 1
+    },
+    {
+      "id": "1716d65232e1",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Team Kentucky announces premiere of 2021 tornado outbreak documentary",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWZGS0RoeVVfaGVXa2lYNWZReU9mcndpY3ZYaEVGMXNHdExxRkRQazhZMm9uaUtRY1hoTjJkUS02eTktc1N4aXNLSFJvWktkZHEydzRXLXlISl8zZ1lLQVJZNlFwV2U4RlY4aFpHTTF5d3A2TUlHVUF5VzhFQ3lUUDRJLVlhQ3BjamhicXAwVmFUanBhbnc?oc=5",
+      "source": "WNKY",
+      "publishedAt": "2026-12-10T15:24:04.000Z",
+      "latestAt": "2026-12-10T15:24:04.000Z",
+      "firstSeenAt": "2026-12-10T15:31:47.390Z",
+      "outlets": 1,
+      "outletNames": [
+        "WNKY"
+      ],
+      "score": 1,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
+    },
+    {
+      "id": "95d4b1f2d755",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers demand £62m cryptocurrency ransom after attacking Nestle",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHlrWHg0VWtSZFdtUzlhVC1vS2dDWjhzekgtb0MzY01fWWZjNklHNWZwS0ZTdVM1X0xoUS1UZU05VHlVY0RNTWhrZlZoVDdtX1Y3ZUdpeDdUblNRQ0l5al9oY25QLVNFUzBTY3J1NWFLQTlmQ2tpVUdUdkRSaFpDTXhWeE1CcHhLRzBfQW82NnBmMDg?oc=5",
+      "source": "The Independent",
+      "publishedAt": "2026-12-10T15:23:00.000Z",
+      "latestAt": "2026-12-10T15:23:00.000Z",
+      "firstSeenAt": "2026-12-10T15:31:47.390Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Independent"
+      ],
+      "score": 1
+    },
+    {
+      "id": "33978792ee25",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "1.2M Texans' data exposed in breach at financial tech company Avant",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM2UwX3NmYm1VMjJRSHdYVnB3RXk4LV85dllZd3hidmo0THJIaU9hT1Fsbjg1WDhoTTVvcGJXYXZYLVYtbGRqMW9sRWk4NGxvaC1YRnZVbXhia0lEbG0xNUVkMDUzSVkzMnlvMUwxSWhITm1hR05YXzBkQlZvZnl1U3lwSXhmSTNqdzZJbVpOU0hSVkxxekcxeGgwdDdkc2Fy?oc=5",
+      "source": "Houston Chronicle",
+      "publishedAt": "2026-12-10T15:21:47.000Z",
+      "latestAt": "2026-12-10T15:21:47.000Z",
+      "firstSeenAt": "2026-12-10T15:31:47.390Z",
+      "outlets": 1,
+      "outletNames": [
+        "Houston Chronicle"
+      ],
+      "score": 1
+    },
+    {
       "id": "5e149f62be98",
       "cat": "grid",
       "kind": "news",
@@ -1769,22 +1836,6 @@
       "outlets": 1,
       "outletNames": [
         "Bangladesh Sangbad Sangstha (BSS)"
-      ],
-      "score": 1
-    },
-    {
-      "id": "db5ef6c9c0eb",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nestlé targeted in ‘cybersecurity incident’ that exposed employee, consumer data",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVGRaRWluUFEtT0pkNi0tWE5ENEFCX1FRSmNlRXRVbzBHWnAwZlh0ZkhBQWRuLU92ek84Z2hBd1oyS2syS18wS0tsLUsxSnZNWnI3N1ZNSmxGZnZWemY3cGJyU0gtVXlwQlNwZE9pcWZRLWNjcXlaZVFTY21teVFxQmdLb2VlLUZSVEhnZnVueGY0dEFSWHNUVHFjc2tDdjhjY0lhTFZseDFacm82RDNPVWdPb9IBuAFBVV95cUxOSzcwOFYwN3FVc3ZoSGVGdENkY2VjM0VGYUxSa0JjbWRudFlLT054UmtMU3p5NmIxYUtJdFo4clN1b0dtZnQxWUd5MG9ZamRDMEdjTldBcDJuVFRuVkJzaEx4cTVRQk9SaThfWk1xcDhxZnNlRkkxMXE1LW42M0k4eXVVUjV5amE2clRSbnZHRXNISndVNTd3X3dnUm1WQXdqMFFObWV5ZjY5Nl92cDd4b05RREc1MFlW?oc=5",
-      "source": "WJTV",
-      "publishedAt": "2026-12-10T15:04:01.000Z",
-      "latestAt": "2026-12-10T15:04:01.000Z",
-      "firstSeenAt": "2026-12-10T15:16:38.554Z",
-      "outlets": 1,
-      "outletNames": [
-        "WJTV"
       ],
       "score": 1
     },
@@ -1833,56 +1884,6 @@
       "outlets": 1,
       "outletNames": [
         "The Record from Recorded Future News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2070325ca262",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Top Dem demands Kash Patel testify about FBI hacking incidents",
-      "url": "https://www.politico.com/live-updates/2026/12/10/congress/jamie-raskin-kash-patel-fbi-hacks-01203179",
-      "source": "Politico",
-      "publishedAt": "2026-12-10T14:30:00.000Z",
-      "latestAt": "2026-12-10T14:30:00.000Z",
-      "firstSeenAt": "2026-12-10T14:46:31.986Z",
-      "outlets": 1,
-      "outletNames": [
-        "Politico"
-      ],
-      "trending": 200,
-      "trendTerm": "fbi director kash patel",
-      "score": 1
-    },
-    {
-      "id": "d036c668e881",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "U.K. aims to ban cyberattack ransom payments",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzV3Wkp1ak1BWERFSWZOck1IMXp2dllLLVNTU0lSSUJzaWt2WWdrNjVKSmRHRkVUZDUtOFlVX2kxX1pYWFBucGFIc3BfNnBBXy1WZHBubEloNFZtUFFsNEJzRmh3ajk4VG04eWZ5Mk93TktzcWNtVTIzdVl4RUxlMzk1RVo?oc=5",
-      "source": "www.businessinsurance.com",
-      "publishedAt": "2026-12-10T14:28:40.000Z",
-      "latestAt": "2026-12-10T14:28:40.000Z",
-      "firstSeenAt": "2026-12-10T14:46:31.986Z",
-      "outlets": 1,
-      "outletNames": [
-        "www.businessinsurance.com"
-      ],
-      "score": 1
-    },
-    {
-      "id": "3b1b9bf4ff3e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "The State of Ransomware in Manufacturing and Production 2026",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMjhHY1ZqM0FFMUZoWURwa0szbC1EVVhGaTh0aUxGQ25rMFFKRG9IcmRTcWk0R2ZfZjdoRlA1elZYRnNlSUF0X052b0o4UHJNa1hIRVFySjhPbDhnaTEwbFRJMG53Z2IwcEVVT21uSFQtLUxLUnF5N0JSQUxTbVJFNlp4QkVrY00waVhRSlBLY0hoVUVnaExOYzF3?oc=5",
-      "source": "Sophos",
-      "publishedAt": "2026-12-10T14:02:15.000Z",
-      "latestAt": "2026-12-10T14:02:15.000Z",
-      "firstSeenAt": "2026-12-10T14:16:28.957Z",
-      "outlets": 1,
-      "outletNames": [
-        "Sophos"
       ],
       "score": 1
     },
