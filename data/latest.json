@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-10T17:19:06.810Z",
+  "buildTime": "2026-12-10T17:32:04.674Z",
   "etDate": "2026-12-10",
-  "etStamp": "2026-12-10 12:19 ET",
+  "etStamp": "2026-12-10 12:32 ET",
   "score": 86,
   "fired": [
     "flights",
@@ -52,8 +52,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 453,
-  "lastSuccessAt": "2026-12-10T17:19:06.810Z",
+  "headlinesRead": 380,
+  "lastSuccessAt": "2026-12-10T17:32:04.674Z",
   "rollingFallback": false,
   "cats": {
     "flights": 6,
@@ -184,80 +184,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 122,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 5 of 26 queries)",
-      "lastOkAt": "2026-12-10T17:19:06.810Z"
+      "count": 53,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 4 of 26 queries)",
+      "lastOkAt": "2026-12-10T17:32:04.674Z"
     },
     "bing": {
       "ok": true,
-      "count": 295,
+      "count": 292,
       "error": null,
-      "lastOkAt": "2026-12-10T17:19:06.810Z"
+      "lastOkAt": "2026-12-10T17:32:04.674Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-10T16:16:50.183Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-10T17:19:06.810Z"
+      "lastOkAt": "2026-12-10T17:32:04.674Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T17:19:06.810Z"
+      "lastOkAt": "2026-12-10T17:32:04.674Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T17:19:06.810Z"
+      "lastOkAt": "2026-12-10T17:32:04.674Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-10T17:19:06.810Z"
+      "lastOkAt": "2026-12-10T17:32:04.674Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T17:19:06.810Z"
+      "lastOkAt": "2026-12-10T17:32:04.674Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T17:19:06.810Z"
+      "lastOkAt": "2026-12-10T17:32:04.674Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T17:19:06.810Z"
+      "lastOkAt": "2026-12-10T17:19:06.810Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-10T17:19:06.810Z"
+      "lastOkAt": "2026-12-10T17:32:04.674Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T17:19:06.810Z"
+      "lastOkAt": "2026-12-10T17:32:04.674Z"
     }
   },
   "stories": [
@@ -713,7 +714,7 @@
       "title": "Stock market today: Dow drops 1,100 points, AI stocks plunge as CPI report reinforces interest rate concerns",
       "url": "https://www.msn.com/en-us/money/top-stocks/stock-market-today-dow-drops-1-100-points-ai-stocks-plunge-as-cpi-report-reinforces-interest-rate-concerns/ar-AA2jgKne",
       "source": "Investopedia on MSN",
-      "publishedAt": "2026-12-10T08:43:54.000Z",
+      "publishedAt": "2026-12-10T08:43:00.000Z",
       "latestAt": "2026-12-10T08:52:35.000Z",
       "firstSeenAt": "2026-12-10T17:19:06.810Z",
       "outlets": 2,
@@ -1093,23 +1094,6 @@
       "score": 1.82
     },
     {
-      "id": "d7100ffd44c0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack disrupts National Australia Bank's online services",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON3dLRmZNS2RzUTZDQU5iWkxBeVhON192RzVyTFBHZ3lnYjk5a2RMNjVfOU1lX3RxZk1oRXRGS3VaejByalNWLWhOZlJnMm1uT0haTXBpRk13M0JITm1sRlRsS3ZISGhNT1lVVkNnS3JxNjJhRlctQlJ4eGdQeVN2ZVBkV2xaWHZWem13LXhkN3ktU2J0X19ic2FPQmdXcHRF0gGwAUFVX3lxTE9DcU5OeDB5SDhReEtiNXdvWWRMbnM1dTZaZHdERERTRmtzQjlfcTNabGhaNnFqS0xvZGFCdnBPTWI2TmtiNThYOVo1THdpNXp3V0Rud3A3VW43blM4bXJORTJuUWl0cmg1RjVWVjhKNGpBNE5uWkE5MEZ0WTU0c1ItQ0ZHbE5GandTNjFwSzEwXzlMLW1ibU1pYW9TVWNieGYyNFJjMkJJaHVHdU92dEtr?oc=5",
-      "source": "US Muslims",
-      "publishedAt": "2026-12-09T17:31:10.000Z",
-      "latestAt": "2026-12-09T17:36:47.000Z",
-      "firstSeenAt": "2026-12-10T01:14:16.938Z",
-      "outlets": 2,
-      "outletNames": [
-        "US Muslims",
-        "Anadolu Ajansı"
-      ],
-      "score": 1.74
-    },
-    {
       "id": "a45e02c0701e",
       "cat": "hacks",
       "kind": "news",
@@ -1210,6 +1194,24 @@
         "Techzine Global"
       ],
       "score": 1.68
+    },
+    {
+      "id": "b08691b8dd0a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "About 1.7 million passengers' passport data stolen in Changi Airport cybersecurity incident",
+      "url": "https://www.asiaone.com/singapore/changi-airport-passenger-data-stolen-cybersecurity-incident",
+      "source": "AsiaOne",
+      "publishedAt": "2026-12-09T19:49:00.000Z",
+      "latestAt": "2026-12-10T07:41:00.000Z",
+      "firstSeenAt": "2026-12-10T17:32:04.674Z",
+      "outlets": 3,
+      "outletNames": [
+        "AsiaOne",
+        "BBC",
+        "Newswire"
+      ],
+      "score": 1.65
     },
     {
       "id": "6b8e812780f7",
@@ -1684,6 +1686,22 @@
       "score": 1.01
     },
     {
+      "id": "b1c5f231cc38",
+      "cat": "markets",
+      "kind": "news",
+      "title": "BREAKING: Dow PLUNGES on A.I. and interest rate concerns",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jeTBOVWZFWHMzeldjTU5WZXNkQjJKY0NlSnNJZm5HNU1kOURLMXl0TWg5VEtMZ1JOaGJkUkVQU2NQVGp3aW00UkR5emNfNnN4VkVKaVIwc2J3OGNoWjlB0gFcQVVfeXFMTkhkdjgwS3VNVjFzd2Rub3lsWVZ4Um52X2RlaDU0LU9VY1d0TlZHTk1CRzN3SUwtQ0pFUUZZMnRCVThmb1BkNnNrSGZxQzhGRE5rYmtqeURfWk14QkM?oc=5",
+      "source": "Modern Ghana",
+      "publishedAt": "2026-12-10T17:20:00.000Z",
+      "latestAt": "2026-12-10T17:20:00.000Z",
+      "firstSeenAt": "2026-12-10T17:32:04.674Z",
+      "outlets": 1,
+      "outletNames": [
+        "Modern Ghana"
+      ],
+      "score": 1
+    },
+    {
       "id": "972c2639c0ad",
       "cat": "internet",
       "kind": "news",
@@ -1924,22 +1942,6 @@
       "outlets": 1,
       "outletNames": [
         "The Cool Down"
-      ],
-      "score": 1
-    },
-    {
-      "id": "f8ba6fd80886",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Commission seeks trade ‘circuit breaker’ against China and US",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSm9XWlBpcnNDcE5hd0ZWN0xhOVV4dllONkg2SnhVMF9TNW1Cd2hpMldIbXowNzB1UWpsZ0V0LVZ2bjRheFhyRGtoUnhUS0RvNndGS1ZwTmh2Mk9jR0pxc3p5SFhGYzVNRTlPQ0dtOEhmQzZ3cFowUEx4dFB4d0ZLeUhhdmhRVmxoVHRvd0kzZTE?oc=5",
-      "source": "Crisis Monitor",
-      "publishedAt": "2026-12-10T02:35:53.000Z",
-      "latestAt": "2026-12-10T02:35:53.000Z",
-      "firstSeenAt": "2026-12-10T02:44:26.176Z",
-      "outlets": 1,
-      "outletNames": [
-        "Crisis Monitor"
       ],
       "score": 1
     },
