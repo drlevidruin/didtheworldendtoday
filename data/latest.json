@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-10T03:14:38.008Z",
+  "buildTime": "2026-12-10T03:29:46.900Z",
   "etDate": "2026-12-09",
-  "etStamp": "2026-12-09 22:14 ET",
+  "etStamp": "2026-12-09 22:29 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -44,16 +44,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1332,
-  "lastSuccessAt": "2026-12-10T03:14:38.008Z",
+  "headlinesRead": 1147,
+  "lastSuccessAt": "2026-12-10T03:29:46.900Z",
   "rollingFallback": false,
   "cats": {
     "flights": 6,
     "weather": 4,
     "grid": 8,
+    "hacks": 44,
     "earth": 4,
-    "hacks": 42,
-    "internet": 16,
+    "internet": 14,
     "sun": 4,
     "germs": 4,
     "animals": 4,
@@ -175,80 +175,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1011,
-      "error": null,
-      "lastOkAt": "2026-12-10T03:14:38.008Z"
+      "count": 826,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 23 of 26 queries)",
+      "lastOkAt": "2026-12-10T03:29:46.900Z"
     },
     "bing": {
       "ok": true,
-      "count": 279,
-      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-10T03:14:38.008Z"
+      "count": 285,
+      "error": null,
+      "lastOkAt": "2026-12-10T03:29:46.900Z"
     },
     "gdelt": {
-      "ok": true,
-      "count": 7,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "ok": false,
+      "count": 0,
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-10T03:14:38.008Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-10T03:14:38.008Z"
+      "lastOkAt": "2026-12-10T03:29:46.900Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T03:14:38.008Z"
+      "lastOkAt": "2026-12-10T03:29:46.900Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T03:14:38.008Z"
+      "lastOkAt": "2026-12-10T03:29:46.900Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-10T03:14:38.008Z"
+      "lastOkAt": "2026-12-10T03:29:46.900Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T03:14:38.008Z"
+      "lastOkAt": "2026-12-10T03:29:46.900Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T03:14:38.008Z"
+      "lastOkAt": "2026-12-10T03:29:46.900Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T03:14:38.008Z"
+      "lastOkAt": "2026-12-10T03:14:38.008Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T03:14:38.008Z"
+      "lastOkAt": "2026-12-10T03:29:46.900Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T03:14:38.008Z"
+      "lastOkAt": "2026-12-10T03:29:46.900Z"
     }
   },
   "stories": [
@@ -327,6 +328,66 @@
       "score": 3.74
     },
     {
+      "id": "05c254858b2e",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyber attack behind NAB online banking outage as two other major banks fend off attacks",
+      "url": "https://www.yourlifechoices.com.au/finance/cyber-attack-behind-nab-online-banking-outage-as-two-other-major-banks-fend-off-attacks/",
+      "source": "YourLifeChoices",
+      "publishedAt": "2026-12-09T06:28:44.000Z",
+      "latestAt": "2026-12-09T19:12:22.000Z",
+      "firstSeenAt": "2026-12-10T03:29:46.900Z",
+      "outlets": 8,
+      "outletNames": [
+        "News24",
+        "ABC News & Headlines – Australian Broadcasting Corporation",
+        "9Now",
+        "grafa.com",
+        "7NEWS",
+        "YourLifeChoices",
+        "The Mercury",
+        "The Weekly Times"
+      ],
+      "score": 3.64
+    },
+    {
+      "id": "1666e1c44c90",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Over 100 flights cancelled as Japan, Hong Kong airline ops hit by system outage",
+      "url": "https://www.msn.com/en-in/news/world/over-100-flights-cancelled-as-japan-hong-kong-airline-ops-hit-by-system-outage/ar-AA2jbUwt",
+      "source": "Hindustan Times on MSN",
+      "publishedAt": "2026-12-09T06:21:00.000Z",
+      "latestAt": "2026-12-09T21:31:17.000Z",
+      "firstSeenAt": "2026-12-10T03:29:46.900Z",
+      "outlets": 22,
+      "outletNames": [
+        "The Straits Times",
+        "Hindustan Times on MSN",
+        "Japan Today",
+        "BeritaJejaring.co.id",
+        "Gulf News",
+        "Caixin Global",
+        "Howl.Link",
+        "MillenniumPost",
+        "Business Travel News Europe",
+        "Newstrack English",
+        "Travel Tourister",
+        "Oherald",
+        "TVC News",
+        "RFI",
+        "https://www.thetraveler.org/",
+        "Outlook India",
+        "ABP Live English",
+        "Jagonews24",
+        "The Insight International",
+        "Aviation24.be",
+        "Avi-Go",
+        "Beinsure"
+      ],
+      "score": 3.54
+    },
+    {
       "id": "sig:faa-stop:TEB:2026-12-09",
       "cat": "flights",
       "kind": "signal",
@@ -347,29 +408,6 @@
         "hub": false,
         "nationwide": false,
         "reason": "airport volume"
-      }
-    },
-    {
-      "id": "sig:faa-stop:ALB:2026-12-09",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at ALB (OCL:)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-09T14:25:33.795Z",
-      "latestAt": "2026-12-09T14:25:33.795Z",
-      "firstSeenAt": "2026-12-09T14:25:33.795Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "ALB",
-        "hub": false,
-        "nationwide": false,
-        "reason": "OCL:"
       }
     },
     {
@@ -504,6 +542,29 @@
       "score": 2.78
     },
     {
+      "id": "sig:faa-stop:ALB:2026-12-09",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at ALB (OCL:)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-09T14:25:33.795Z",
+      "latestAt": "2026-12-09T14:25:33.795Z",
+      "firstSeenAt": "2026-12-09T14:25:33.795Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "ALB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "OCL:"
+      }
+    },
+    {
       "id": "e1c7765c803c",
       "cat": "hacks",
       "kind": "news",
@@ -557,6 +618,25 @@
       "score": 2.51
     },
     {
+      "id": "be78dc6720b4",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcDhhODNjUnZRYnBjVWRtOVNZaGw3VWI3emo2eUowX1lCNWc0RFN2WUVmZGp4bldaSmNrMlBhM0UzYVJIVThPR0hxYnhaTExFZkpkNUZHQy1YcGZWaVh3cG9IX283dnJaQjlrLWFsVWxPY3RWaTZ0bXBhRUs0M21kRUVrRGwxdHIxbGhaNDJjcWRVM2pSRnR1RE5LVEllS21DbTFFMXpmOVI3TFlLVXkyYnZfc3RnTHFPaFQ1OGM4SjlZMERlb0dtUUg2RmRHNzlWZWpIZFdmR3hnU2c3OFE?oc=5",
+      "source": "Dailyhunt",
+      "publishedAt": "2026-12-09T17:00:59.000Z",
+      "latestAt": "2026-12-10T00:58:27.000Z",
+      "firstSeenAt": "2026-12-10T03:14:38.008Z",
+      "outlets": 4,
+      "outletNames": [
+        "Dailyhunt",
+        "Mashable",
+        "Mashable SEA",
+        "SuaraGarut.ID"
+      ],
+      "score": 2.49
+    },
+    {
       "id": "8453837aee05",
       "cat": "hacks",
       "kind": "news",
@@ -605,23 +685,6 @@
       "outletNames": [
         "Space on MSN",
         "Dailymotion on MSN"
-      ],
-      "score": 2.39
-    },
-    {
-      "id": "bfd9d6c74030",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Munich Re slowly recovers from cyberattack that disrupted global systems",
-      "url": "https://www.yahoo.com/news/world/articles/munich-slowly-recovers-cyberattack-disrupted-161540883.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-09T08:15:00.000Z",
-      "latestAt": "2026-12-09T16:59:34.000Z",
-      "firstSeenAt": "2026-12-09T16:56:26.813Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "Cybersecurity Dive"
       ],
       "score": 2.39
     },
@@ -766,23 +829,6 @@
       "score": 1.9
     },
     {
-      "id": "29b3df5f1831",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Cloudflare Outage Today: Is Cloudflare Down in the US? Users Report Blocked WARP Errors, Failed Security Verification, API Problems as Apple Services Face Disruptions | Check Latest Status",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPenVCZlMzTjJSRnp0RGgzSWlXUHRaZHFIdm9LMUMxV3FnRmFEUUJwZWFiM2pMYU1aeXBmdDhlb29DNWhXOTQ5Qm9aZVhYWVlWbld5aEppNENRRUlFaFd5YmdFb2wxU01oQi1xWVFoVVlzc3JJX2NlRVZmRUN6MG5tbGhXd0Rna21lREFiNHZkY0JUQ09lNFFtSlpGcGNzX1kzUlJIZDV1dEJzbnY4WGxSazJDOENkVVZkeml1dndRQ1BGbl9KVVpjWDUza2RuOXJnMFY3MUN3OVVfTFV2Ym9EajBlQllmb3pGSmxVRGE2VlZ1QnpGbjcxSFZDbUV3MFd6bEF3ZDZNZW1hV3NqeXdvNDNCb3pRZUw0b0pZc2pmQldEZ1RmTG5JV3Y4OERNR3Y1MkhjVVJhV0RkbjB1alFyVGRkNkZ6VjI5cmxmb21JQWPSAdACQVVfeXFMT3p1QmZTM04yUkZ6dERoM0lpV1B0WmRxSHZvSzFDMVdxZ0ZhRFFCcGVhYjNqTGFNWnlwZnQ4ZW9vQzVoVzk0OUJvWmVYWFlZVm5XeWhKaTRDUUVJRWhXeWJnRW9sMVNNaEItcVlRaFVZc3NySV9jZUVWZkVDejBubWxoV3dEZ2ttZURBYjR2ZGNCVENPZTRRbUpaRnBjc19ZM1JSSGQ1dXRCc252OFhsUmsyQzhDZFVWZHppdXZ3UUNQRm5fSlVaY1g1M2tkbjlyZzBWNzFDdzlVX0xVdmJvRGowZUJZZm96RkpsVURhNlZWdUJ6Rm43MUhWQ21FdzBXemxBd2Q2TWVtYVdzanl3bzQzQm96UWVMNG9KWXNqZkJXRGdUZkxuSVd2ODhETUd2NTJIY1VSYVdEZG4wdWpRclRkZDZGelYyOXJsZm9tSUFj?oc=5",
-      "source": "The Sunday Guardian",
-      "publishedAt": "2026-12-09T03:16:50.000Z",
-      "latestAt": "2026-12-09T03:49:00.000Z",
-      "firstSeenAt": "2026-12-09T06:39:04.212Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Sunday Guardian",
-        "WION"
-      ],
-      "score": 1.89
-    },
-    {
       "id": "128162c5c09b",
       "cat": "grid",
       "kind": "news",
@@ -807,7 +853,7 @@
       "url": "https://www.msn.com/en-us/news/other/3-6-magnitude-earthquake-hits-south-of-san-francisco-usgs-says/ar-AA2jcw8k",
       "source": "KCRA Channel 3 on MSN",
       "publishedAt": "2026-12-09T09:57:00.000Z",
-      "latestAt": "2026-12-09T21:17:56.000Z",
+      "latestAt": "2026-12-09T22:20:14.000Z",
       "firstSeenAt": "2026-12-09T17:56:24.200Z",
       "outlets": 2,
       "outletNames": [
@@ -817,21 +863,21 @@
       "score": 1.73
     },
     {
-      "id": "126c2134e98d",
-      "cat": "grid",
+      "id": "bfd9d6c74030",
+      "cat": "hacks",
       "kind": "news",
-      "title": "FBI’s ‘Operation Blackout’ Hits Foreign Scam Centers",
-      "url": "https://www.theepochtimes.com/us/fbis-operation-blackout-hits-foreign-scam-centers-6134739",
-      "source": "The Epoch Times",
-      "publishedAt": "2026-12-09T11:47:00.000Z",
-      "latestAt": "2026-12-09T20:14:58.000Z",
-      "firstSeenAt": "2026-12-09T20:28:22.892Z",
+      "title": "Munich Re slowly recovers from cyberattack that disrupted global systems",
+      "url": "https://www.yahoo.com/news/world/articles/munich-slowly-recovers-cyberattack-disrupted-161540883.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-09T08:15:00.000Z",
+      "latestAt": "2026-12-09T16:59:34.000Z",
+      "firstSeenAt": "2026-12-09T16:56:26.813Z",
       "outlets": 2,
       "outletNames": [
-        "The Epoch Times",
-        "NTD News"
+        "Yahoo",
+        "Cybersecurity Dive"
       ],
-      "score": 1.71
+      "score": 2.39
     },
     {
       "id": "236334417f00",
@@ -925,6 +971,23 @@
         "Yahoo"
       ],
       "score": 2.15
+    },
+    {
+      "id": "90f5f2a9d611",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Crime Stoppers of York Region taking telephone-only tips following data breach, police say",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3U3TDZkemVwYzJmSno2bnV3Ym5pdDFxOXcwWDFCVXp3SFFrLU56Sm5yYWNnWjBvV3JpN3BVcjdGVmRoM1Iwc3E3SDFfM0tobEpFaTd1MHZMOUJobkJ5bjdNQkRERUlEcklXMXBtQ2loZE5zbGZUcEVhSHNGSnY1cG9Pb09RdVB3Z0NycURNWUNoR1N3UkFMcXg3eFI1cGZ4cEoxdDBSeVhoM3NQZGc?oc=5",
+      "source": "CBC",
+      "publishedAt": "2026-12-10T02:14:45.000Z",
+      "latestAt": "2026-12-10T03:12:00.000Z",
+      "firstSeenAt": "2026-12-10T03:29:46.900Z",
+      "outlets": 2,
+      "outletNames": [
+        "CBC",
+        "CityNews Toronto"
+      ],
+      "score": 1.96
     },
     {
       "id": "9f520f59ea7e",
@@ -1115,6 +1178,23 @@
       "score": 1.72
     },
     {
+      "id": "126c2134e98d",
+      "cat": "grid",
+      "kind": "news",
+      "title": "FBI’s ‘Operation Blackout’ Hits Foreign Scam Centers",
+      "url": "https://www.theepochtimes.com/us/fbis-operation-blackout-hits-foreign-scam-centers-6134739",
+      "source": "The Epoch Times",
+      "publishedAt": "2026-12-09T11:47:00.000Z",
+      "latestAt": "2026-12-09T20:14:58.000Z",
+      "firstSeenAt": "2026-12-09T20:28:22.892Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Epoch Times",
+        "NTD News"
+      ],
+      "score": 1.71
+    },
+    {
       "id": "cb6ad8a6e554",
       "cat": "hacks",
       "kind": "news",
@@ -1147,23 +1227,6 @@
         "FOX 2"
       ],
       "score": 1.7
-    },
-    {
-      "id": "be78dc6720b4",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcDhhODNjUnZRYnBjVWRtOVNZaGw3VWI3emo2eUowX1lCNWc0RFN2WUVmZGp4bldaSmNrMlBhM0UzYVJIVThPR0hxYnhaTExFZkpkNUZHQy1YcGZWaVh3cG9IX283dnJaQjlrLWFsVWxPY3RWaTZ0bXBhRUs0M21kRUVrRGwxdHIxbGhaNDJjcWRVM2pSRnR1RE5LVEllS21DbTFFMXpmOVI3TFlLVXkyYnZfc3RnTHFPaFQ1OGM4SjlZMERlb0dtUUg2RmRHNzlWZWpIZFdmR3hnU2c3OFE?oc=5",
-      "source": "Dailyhunt",
-      "publishedAt": "2026-12-09T18:00:48.000Z",
-      "latestAt": "2026-12-10T00:58:27.000Z",
-      "firstSeenAt": "2026-12-10T03:14:38.008Z",
-      "outlets": 2,
-      "outletNames": [
-        "Dailyhunt",
-        "Mashable"
-      ],
-      "score": 1.69
     },
     {
       "id": "0d114bac353c",
@@ -1751,36 +1814,20 @@
       "score": 1.09
     },
     {
-      "id": "86bcf1577676",
-      "cat": "internet",
+      "id": "bb3f78329da3",
+      "cat": "earth",
       "kind": "news",
-      "title": "Downdetector's Biggest Outages of 2026: Microsoft Tops the List",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LVW9yRFFmRkd2RVZ5UXJFWlhWWWpJUVhwME5uR0lPb0JCTzhCWVdWRzNQQ3QwM2RwUmx0alpUdldmU25HYlVkQ1dSRE9SVDQ0d1FkcGI1a0tnQzNXMTlCelVPMnJwT1JJeV9ndE45ZkM1R1BESmRWZnhn?oc=5",
-      "source": "ShiftDelete.Net",
-      "publishedAt": "2026-12-09T12:14:56.000Z",
-      "latestAt": "2026-12-09T12:14:56.000Z",
-      "firstSeenAt": "2026-12-10T02:14:23.341Z",
+      "title": "Magnitude 4.1 Quake Strikes Off Chiapas Coast as Region Stays Restless Since July's 7.4",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZW1VUHdtQWVUYXN3N0hHRHh0VEx4a3g2aklpUTlkMk9CZ3IyR2x3cjhFOWk0UjRpVnNIV3ltLWt0ek14cnYzNnBjNTQ2SUZRYUdEUHY2a0prQ0FKaTRYUmRMOVdIT0FSV0VGVHlPcWVzYVAtOUN3Z1RvMWZEaWlxblBNREZDUzVQVWRaZl95RmlXQjNEV0RTNFJjY3VISUU4bmNzZzF2c3h5OU5VdXU5R05aTHRxQQ?oc=5",
+      "source": "Latin Times",
+      "publishedAt": "2026-12-10T03:19:48.000Z",
+      "latestAt": "2026-12-10T03:19:48.000Z",
+      "firstSeenAt": "2026-12-10T03:29:46.900Z",
       "outlets": 1,
       "outletNames": [
-        "ShiftDelete.Net"
+        "Latin Times"
       ],
-      "score": 1.07
-    },
-    {
-      "id": "b692f6ec2f3c",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Global Flight Disruptions Due to Amadeus IT System Outage Affecting Korean Air and Asiana",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WNmZBcnFJVzgzcDJ6RTJ6LThDeERpbndoeExRS0hxR3NRSzVNajREVm12SW85TjZxQ1dPRjNRd1J5NWg1dHJvWkxQSVZHMjMzUk9LQjBnY0IzMzA?oc=5",
-      "source": "Aju Press",
-      "publishedAt": "2026-12-09T11:32:00.000Z",
-      "latestAt": "2026-12-09T11:32:00.000Z",
-      "firstSeenAt": "2026-12-10T03:14:38.008Z",
-      "outlets": 1,
-      "outletNames": [
-        "Aju Press"
-      ],
-      "score": 1.03
+      "score": 1
     },
     {
       "id": "f8ba6fd80886",
@@ -1827,22 +1874,6 @@
       "outlets": 1,
       "outletNames": [
         "music is to blame."
-      ],
-      "score": 1
-    },
-    {
-      "id": "8a89817a0248",
-      "cat": "earth",
-      "kind": "news",
-      "title": "San Mateo Co.: 3.6 Magnitude Earthquake Reported Off Coast Of Daly City, Colma",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEJRMHUwU0p2M1RaYmhBcll6Ni05VXhCVGg2cGN6WXNkWnZILTBFVE5WdDRIYzBaU1JaakV3Q05fWHdfQ21DTnVlWWJXNWJRaUJSRG5WdXA4U2E4MVpmTU9WTXI0a1MzNWZCTnpfM1I2Zm8tSmxTU2VWRFhxWmc2VUptX2wwOWl4a2dBSjhNSHVDSDFsVlJTQUlhV19SQjA1X2EyRDRR?oc=5",
-      "source": "SFGATE",
-      "publishedAt": "2026-12-09T16:41:33.000Z",
-      "latestAt": "2026-12-09T16:43:40.000Z",
-      "firstSeenAt": "2026-12-09T16:56:26.813Z",
-      "outlets": 1,
-      "outletNames": [
-        "SFGATE"
       ],
       "score": 1
     },
