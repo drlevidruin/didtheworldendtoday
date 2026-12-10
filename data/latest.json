@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-10T10:15:48.734Z",
+  "buildTime": "2026-12-10T10:30:59.559Z",
   "etDate": "2026-12-10",
-  "etStamp": "2026-12-10 05:15 ET",
+  "etStamp": "2026-12-10 05:30 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -51,8 +51,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1347,
-  "lastSuccessAt": "2026-12-10T10:15:48.734Z",
+  "headlinesRead": 334,
+  "lastSuccessAt": "2026-12-10T10:30:59.559Z",
   "rollingFallback": false,
   "cats": {
     "flights": 8,
@@ -169,34 +169,36 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Boy, 4, found dead in pond named by police"
+      ]
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 1011,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-10T10:15:48.734Z"
     },
     "bing": {
       "ok": true,
-      "count": 299,
+      "count": 298,
       "error": null,
-      "lastOkAt": "2026-12-10T10:15:48.734Z"
+      "lastOkAt": "2026-12-10T10:30:59.559Z"
     },
     "gdelt": {
       "ok": false,
@@ -208,55 +210,56 @@
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-10T10:15:48.734Z"
+      "lastOkAt": "2026-12-10T10:30:59.559Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T10:15:48.734Z"
+      "lastOkAt": "2026-12-10T10:30:59.559Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T10:15:48.734Z"
+      "lastOkAt": "2026-12-10T10:30:59.559Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-10T10:15:48.734Z"
+      "lastOkAt": "2026-12-10T10:30:59.559Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T10:15:48.734Z"
+      "lastOkAt": "2026-12-10T10:30:59.559Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T10:15:48.734Z"
+      "lastOkAt": "2026-12-10T10:30:59.559Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T10:15:48.734Z"
+      "lastOkAt": "2026-12-10T10:15:48.734Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T10:15:48.734Z"
+      "lastOkAt": "2026-12-10T10:30:59.559Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T10:15:48.734Z"
+      "lastOkAt": "2026-12-10T10:30:59.559Z"
     }
   },
   "stories": [
@@ -284,7 +287,7 @@
       }
     },
     {
-      "id": "dac343d327c8",
+      "id": "43304f9bda3f",
       "cat": "hacks",
       "kind": "news",
       "title": "Unemployment sites in multiple states hit by major cyberattacks",
@@ -783,23 +786,6 @@
       "score": 1.5
     },
     {
-      "id": "7fd25fe10b40",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Elephants join hunt for escaped tiger in India",
-      "url": "https://epaper.dawn.com/DetailImage.php?StoryImage=10_12_2026_011_004",
-      "source": "Dawn ePaper",
-      "publishedAt": "2026-12-09T10:30:00.000Z",
-      "latestAt": "2026-12-09T16:00:00.000Z",
-      "firstSeenAt": "2026-12-10T02:29:25.407Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Straits Times",
-        "Dawn ePaper"
-      ],
-      "score": 1.47
-    },
-    {
       "id": "768fa4702f7f",
       "cat": "internet",
       "kind": "news",
@@ -849,6 +835,22 @@
       "score": 1.4
     },
     {
+      "id": "4b8321294def",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Japan flight disruptions after major airport software outage",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVlQSWt6ZGRTdVBkTzZtZE5sWUk4bGZBT3pyZm5OLUZSQjRFVXNJSXdUOVFMVkdZZkljUmNzR2JsVE5hdkJqNC1mWXkwbWxBUThQQ1Y2SjhfT2hoZkRiS1dnUU9mYV9RTnRkbXRLcWtfSVBESXJCanpkN0pUNWxRc0pnZE9tbWJ5dU1KMTlpZ1ZBYlk?oc=5",
+      "source": "https://www.thetraveler.org/",
+      "publishedAt": "2026-12-09T10:35:49.000Z",
+      "latestAt": "2026-12-09T10:35:49.000Z",
+      "firstSeenAt": "2026-12-09T10:39:41.604Z",
+      "outlets": 1,
+      "outletNames": [
+        "https://www.thetraveler.org/"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "eb307d5d3d60",
       "cat": "hacks",
       "kind": "news",
@@ -883,6 +885,26 @@
         "CNA"
       ],
       "score": 2.23
+    },
+    {
+      "id": "dac343d327c8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says",
+      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "source": "Associated Press News",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "latestAt": "2026-12-10T01:00:00.000Z",
+      "firstSeenAt": "2026-12-10T01:29:14.476Z",
+      "outlets": 3,
+      "outletNames": [
+        "Associated Press News",
+        "Pioneer Press",
+        "Yahoo"
+      ],
+      "trending": 200,
+      "trendTerm": "state unemployment cyberattacks",
+      "score": 2.18
     },
     {
       "id": "84fab6fba073",
@@ -1107,24 +1129,6 @@
       "score": 1.63
     },
     {
-      "id": "1ef4ec328c0f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "FBI Warns AI Is Letting Hackers Strike in Under Three Hours",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbkFXa1p3Uk1jUkdYWk9ZN2VuZjdRWkNNVWdqQ0xRMkpYZndnLW1EZi1sNjgtYkd4SkhQU0pTbnBXcWRVbkgtRlJnaWxsdWdLU3Z0UzJPN2N1UGo5MnI3WU5Pbk8zZTZCMjZhdlAwdjd6S1dmRFRYUERreDJINXNpOFVwU0ZpSzRORG5uNHI0Y1U2dmc?oc=5",
-      "source": "Dawan Africa",
-      "publishedAt": "2026-12-09T10:18:14.000Z",
-      "latestAt": "2026-12-09T19:33:00.000Z",
-      "firstSeenAt": "2026-12-10T09:00:27.759Z",
-      "outlets": 3,
-      "outletNames": [
-        "Dawan Africa",
-        "The Tech Buzz",
-        "CNBC Africa"
-      ],
-      "score": 1.61
-    },
-    {
       "id": "f40b9b9e351e",
       "cat": "hacks",
       "kind": "news",
@@ -1187,22 +1191,6 @@
       "outlets": 1,
       "outletNames": [
         "Anadolu Ajansı"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "4b8321294def",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Japan flight disruptions after major airport software outage",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVlQSWt6ZGRTdVBkTzZtZE5sWUk4bGZBT3pyZm5OLUZSQjRFVXNJSXdUOVFMVkdZZkljUmNzR2JsVE5hdkJqNC1mWXkwbWxBUThQQ1Y2SjhfT2hoZkRiS1dnUU9mYV9RTnRkbXRLcWtfSVBESXJCanpkN0pUNWxRc0pnZE9tbWJ5dU1KMTlpZ1ZBYlk?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-12-09T10:35:49.000Z",
-      "latestAt": "2026-12-09T10:35:49.000Z",
-      "firstSeenAt": "2026-12-09T10:39:41.604Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
       ],
       "score": 1.4
     },
@@ -1951,6 +1939,22 @@
       "outlets": 1,
       "outletNames": [
         "Hokanews"
+      ],
+      "score": 1
+    },
+    {
+      "id": "f5c34de4330e",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Escaped pigs run through gas station in England as customers scramble to herd them",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbEdiTF83QW9VNHhwWEpHSU0tMUZrSGx3eDV4OXYwWm9GX0hCdFV0WENmcE9VVU9KR2loYnBSUXMwZzJiWE96Y0w5VmhKT3Jad200ZkpEY0NySktxN0kxalpWRmNGZ2pEWXVPQkRJTVpta0M1RXFiekkxNDJwSFlSaTN3?oc=5",
+      "source": "The Cool Down",
+      "publishedAt": "2026-12-10T04:30:00.000Z",
+      "latestAt": "2026-12-10T04:30:00.000Z",
+      "firstSeenAt": "2026-12-10T04:44:47.773Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Cool Down"
       ],
       "score": 1
     },
