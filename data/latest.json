@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-10T10:30:59.559Z",
+  "buildTime": "2026-12-10T10:45:52.903Z",
   "etDate": "2026-12-10",
-  "etStamp": "2026-12-10 05:30 ET",
+  "etStamp": "2026-12-10 05:45 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -51,20 +51,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 334,
-  "lastSuccessAt": "2026-12-10T10:30:59.559Z",
+  "headlinesRead": 424,
+  "lastSuccessAt": "2026-12-10T10:45:52.903Z",
   "rollingFallback": false,
   "cats": {
     "flights": 8,
     "hacks": 49,
-    "space": 4,
+    "space": 5,
     "grid": 4,
     "earth": 4,
     "germs": 4,
-    "internet": 8,
+    "internet": 6,
     "weather": 6,
     "ai": 4,
-    "markets": 4,
+    "markets": 5,
     "animals": 4,
     "sun": 1
   },
@@ -95,7 +95,7 @@
       "groundStops": [],
       "nationwide": false,
       "groundDelays": 0,
-      "closures": 3,
+      "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
@@ -116,8 +116,8 @@
         {
           "id": "openai",
           "name": "OpenAI",
-          "indicator": "minor",
-          "description": "Partial System Degradation"
+          "indicator": "none",
+          "description": "All Systems Operational"
         },
         {
           "id": "claude",
@@ -140,8 +140,8 @@
         {
           "id": "zoom",
           "name": "Zoom",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "minor",
+          "description": "Partially Degraded Service"
         },
         {
           "id": "coinbase",
@@ -169,16 +169,14 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "Boy, 4, found dead in pond named by police"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
@@ -189,16 +187,16 @@
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
-      "lastOkAt": "2026-12-10T10:15:48.734Z"
+      "ok": true,
+      "count": 93,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 3 of 26 queries)",
+      "lastOkAt": "2026-12-10T10:45:52.903Z"
     },
     "bing": {
       "ok": true,
-      "count": 298,
+      "count": 295,
       "error": null,
-      "lastOkAt": "2026-12-10T10:30:59.559Z"
+      "lastOkAt": "2026-12-10T10:45:52.903Z"
     },
     "gdelt": {
       "ok": false,
@@ -210,37 +208,37 @@
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-10T10:30:59.559Z"
+      "lastOkAt": "2026-12-10T10:45:52.903Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T10:30:59.559Z"
+      "lastOkAt": "2026-12-10T10:45:52.903Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T10:30:59.559Z"
+      "lastOkAt": "2026-12-10T10:45:52.903Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-10T10:30:59.559Z"
+      "lastOkAt": "2026-12-10T10:45:52.903Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T10:30:59.559Z"
+      "lastOkAt": "2026-12-10T10:45:52.903Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T10:30:59.559Z"
+      "lastOkAt": "2026-12-10T10:45:52.903Z"
     },
     "x": {
       "ok": true,
@@ -253,13 +251,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T10:30:59.559Z"
+      "lastOkAt": "2026-12-10T10:45:52.903Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T10:30:59.559Z"
+      "lastOkAt": "2026-12-10T10:45:52.903Z"
     }
   },
   "stories": [
@@ -803,6 +801,22 @@
       "score": 1.45
     },
     {
+      "id": "da5e3409f399",
+      "cat": "ai",
+      "kind": "news",
+      "title": "ChatGPT hit by global outage as OpenAI investigates web, Dots, and work errors",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3V3LUx0YjBqQXdOTnhFRFUtRjhJdkJvbDNCcXhSMGg2WkNESGpGd0JWbTZ6U0duT0lvMDdabUx4eVhWbExCaVhLSVFjdVFSSENsa2o0TElMVzhsZndNakF0aWExcXNJc3dRRWpKdHVMb0phb3cxWHFUUjdJY21fZEZ4TEhULWpFa3V4RXNQeUdfOWZkQjE5OW5Zc1h5TFgxQl81Ml91QWtqWEhaUm1WMQ?oc=5",
+      "source": "Adgully",
+      "publishedAt": "2026-12-10T10:44:00.000Z",
+      "latestAt": "2026-12-10T10:44:00.000Z",
+      "firstSeenAt": "2026-12-10T10:45:52.903Z",
+      "outlets": 1,
+      "outletNames": [
+        "Adgully"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "2bc1a2902344",
       "cat": "space",
       "kind": "news",
@@ -828,22 +842,6 @@
       "publishedAt": "2026-12-09T12:15:52.000Z",
       "latestAt": "2026-12-09T12:35:52.000Z",
       "firstSeenAt": "2026-12-09T12:25:03.889Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "4b8321294def",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Japan flight disruptions after major airport software outage",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVlQSWt6ZGRTdVBkTzZtZE5sWUk4bGZBT3pyZm5OLUZSQjRFVXNJSXdUOVFMVkdZZkljUmNzR2JsVE5hdkJqNC1mWXkwbWxBUThQQ1Y2SjhfT2hoZkRiS1dnUU9mYV9RTnRkbXRLcWtfSVBESXJCanpkN0pUNWxRc0pnZE9tbWJ5dU1KMTlpZ1ZBYlk?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-12-09T10:35:49.000Z",
-      "latestAt": "2026-12-09T10:35:49.000Z",
-      "firstSeenAt": "2026-12-09T10:39:41.604Z",
       "outlets": 1,
       "outletNames": [
         "https://www.thetraveler.org/"
@@ -885,26 +883,6 @@
         "CNA"
       ],
       "score": 2.23
-    },
-    {
-      "id": "dac343d327c8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says",
-      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
-      "source": "Associated Press News",
-      "publishedAt": "2026-12-09T16:00:00.000Z",
-      "latestAt": "2026-12-10T01:00:00.000Z",
-      "firstSeenAt": "2026-12-10T01:29:14.476Z",
-      "outlets": 3,
-      "outletNames": [
-        "Associated Press News",
-        "Pioneer Press",
-        "Yahoo"
-      ],
-      "trending": 200,
-      "trendTerm": "state unemployment cyberattacks",
-      "score": 2.18
     },
     {
       "id": "84fab6fba073",
@@ -1061,6 +1039,23 @@
       "score": 1.73
     },
     {
+      "id": "13f59e48f1b2",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Singapore's Changi Airport says data of 1.7 million passengers stolen in cyberattack",
+      "url": "https://www.aol.com/articles/singapores-changi-airport-says-data-101226000.html",
+      "source": "AOL",
+      "publishedAt": "2026-12-10T02:15:00.000Z",
+      "latestAt": "2026-12-10T02:19:00.000Z",
+      "firstSeenAt": "2026-12-10T10:45:52.903Z",
+      "outlets": 2,
+      "outletNames": [
+        "AOL",
+        "Moneycontrol"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "5443bd4f50ff",
       "cat": "hacks",
       "kind": "news",
@@ -1191,22 +1186,6 @@
       "outlets": 1,
       "outletNames": [
         "Anadolu Ajansı"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "fdb518dbea78",
-      "cat": "internet",
-      "kind": "news",
-      "title": "How Global IT Failures Keep Grounding Flights Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUJxOUJPQTlVRU5yY1Z4bnZTek54Q1ctNGhkN0tZdEljY19HZk9uZ2p3VnhmQTlOQ0RYNGNGT1F5VjN4ZDdRUGdmbGJjdF94Z25QWm43U3o0QWNZcXVEazY0SXliRFZYdDJwT3hyS3haR0lSRm1fSTZKVGRCUzRsNGVTaHNDdDlwcUFrRg?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-12-09T10:35:49.000Z",
-      "latestAt": "2026-12-09T10:35:49.000Z",
-      "firstSeenAt": "2026-12-09T10:39:41.604Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
       ],
       "score": 1.4
     },
@@ -1677,22 +1656,6 @@
       "score": 1
     },
     {
-      "id": "6162ad979c8a",
-      "cat": "ai",
-      "kind": "news",
-      "title": "ChatGPT down: OpenAI confirms error messages, ongoing issues",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5",
-      "source": "Mashable",
-      "publishedAt": "2026-12-10T10:09:40.000Z",
-      "latestAt": "2026-12-10T10:09:40.000Z",
-      "firstSeenAt": "2026-12-10T10:15:48.734Z",
-      "outlets": 1,
-      "outletNames": [
-        "Mashable"
-      ],
-      "score": 1
-    },
-    {
       "id": "8dc1fe298ac8",
       "cat": "hacks",
       "kind": "news",
@@ -1836,7 +1799,7 @@
       "outletNames": [
         "CBS News"
       ],
-      "trending": 2000,
+      "trending": 5000,
       "trendTerm": "tornado warning",
       "score": 1,
       "quiet": true,
@@ -1856,7 +1819,7 @@
       "outletNames": [
         "WOODTV.com"
       ],
-      "trending": 2000,
+      "trending": 5000,
       "trendTerm": "tornado warning",
       "score": 1,
       "quiet": true,
@@ -1955,6 +1918,38 @@
       "outlets": 1,
       "outletNames": [
         "The Cool Down"
+      ],
+      "score": 1
+    },
+    {
+      "id": "f8ba6fd80886",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Commission seeks trade ‘circuit breaker’ against China and US",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSm9XWlBpcnNDcE5hd0ZWN0xhOVV4dllONkg2SnhVMF9TNW1Cd2hpMldIbXowNzB1UWpsZ0V0LVZ2bjRheFhyRGtoUnhUS0RvNndGS1ZwTmh2Mk9jR0pxc3p5SFhGYzVNRTlPQ0dtOEhmQzZ3cFowUEx4dFB4d0ZLeUhhdmhRVmxoVHRvd0kzZTE?oc=5",
+      "source": "Crisis Monitor",
+      "publishedAt": "2026-12-10T02:35:53.000Z",
+      "latestAt": "2026-12-10T02:35:53.000Z",
+      "firstSeenAt": "2026-12-10T02:44:26.176Z",
+      "outlets": 1,
+      "outletNames": [
+        "Crisis Monitor"
+      ],
+      "score": 1
+    },
+    {
+      "id": "74c9bbbcee49",
+      "cat": "space",
+      "kind": "news",
+      "title": "Chinese spacecraft retrieves samples from asteroid orbiting alongside Earth",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzZQYk5VLTFRazczdGEtZE4wS1h2RnQyWS1qMUFHX3RYOWFyd0RnZVo2ZlUtQ0dsa2FLUkdVZHk5cHU1elpWQWdJZml5YmhXNmpUbVdDbXl3NHZyM1lZRkZldGp6bFV3SGg1VTUxUG1ud2VGeUVGUnVXeXNxak5HdFQyWThYU3ZUT29TVE9XVGxFRF9wbXhCcVJUS0lHRG8temE5TA?oc=5",
+      "source": "FlipItMoney",
+      "publishedAt": "2026-12-10T01:52:55.000Z",
+      "latestAt": "2026-12-10T01:52:55.000Z",
+      "firstSeenAt": "2026-12-10T01:59:17.299Z",
+      "outlets": 1,
+      "outletNames": [
+        "FlipItMoney"
       ],
       "score": 1
     },
