@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-10T15:31:47.390Z",
+  "buildTime": "2026-12-10T15:46:44.459Z",
   "etDate": "2026-12-10",
-  "etStamp": "2026-12-10 10:31 ET",
+  "etStamp": "2026-12-10 10:46 ET",
   "score": 86,
   "fired": [
     "flights",
@@ -52,8 +52,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1206,
-  "lastSuccessAt": "2026-12-10T15:31:47.390Z",
+  "headlinesRead": 324,
+  "lastSuccessAt": "2026-12-10T15:46:44.459Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 52,
@@ -170,7 +170,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -188,58 +188,58 @@
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 882,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 22 of 26 queries)",
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-10T15:31:47.390Z"
     },
     "bing": {
       "ok": true,
       "count": 288,
       "error": null,
-      "lastOkAt": "2026-12-10T15:31:47.390Z"
+      "lastOkAt": "2026-12-10T15:46:44.459Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-10T03:14:38.008Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-10T15:31:47.390Z"
+      "lastOkAt": "2026-12-10T15:46:44.459Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T15:31:47.390Z"
+      "lastOkAt": "2026-12-10T15:46:44.459Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T15:31:47.390Z"
+      "lastOkAt": "2026-12-10T15:46:44.459Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-10T15:31:47.390Z"
+      "lastOkAt": "2026-12-10T15:46:44.459Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T15:31:47.390Z"
+      "lastOkAt": "2026-12-10T15:46:44.459Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T15:31:47.390Z"
+      "lastOkAt": "2026-12-10T15:46:44.459Z"
     },
     "x": {
       "ok": true,
@@ -252,13 +252,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T15:31:47.390Z"
+      "lastOkAt": "2026-12-10T15:46:44.459Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T15:31:47.390Z"
+      "lastOkAt": "2026-12-10T15:46:44.459Z"
     }
   },
   "stories": [
@@ -1050,6 +1050,26 @@
         "Funds Europe"
       ],
       "score": 2.2
+    },
+    {
+      "id": "dac343d327c8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says",
+      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "source": "Associated Press News",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "latestAt": "2026-12-10T01:00:00.000Z",
+      "firstSeenAt": "2026-12-10T01:29:14.476Z",
+      "outlets": 3,
+      "outletNames": [
+        "Associated Press News",
+        "Pioneer Press",
+        "Yahoo"
+      ],
+      "trending": 200,
+      "trendTerm": "state unemployment cyberattacks",
+      "score": 2.18
     },
     {
       "id": "90f5f2a9d611",
@@ -1868,22 +1888,6 @@
       "outlets": 1,
       "outletNames": [
         "electrive.com"
-      ],
-      "score": 1
-    },
-    {
-      "id": "fcb846a820c8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gek5SWjQ4dXdRSWNSNmp4aklvT0RoVHB5RE4wYXhidTY0WmlZQ1VFM1pLSlpaR3kzY1plQjk1VVRHR21NX0VfUFNsOTg5LXNicXc3SWZfWlQ1NDlpbmtGZkptV2F2VGZiYlpGbUxZRzNvdw?oc=5",
-      "source": "The Record from Recorded Future News",
-      "publishedAt": "2026-12-10T14:34:34.000Z",
-      "latestAt": "2026-12-10T14:34:34.000Z",
-      "firstSeenAt": "2026-12-10T14:46:31.986Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Record from Recorded Future News"
       ],
       "score": 1
     },
