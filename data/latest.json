@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-10T22:17:52.346Z",
+  "buildTime": "2026-12-10T22:33:12.360Z",
   "etDate": "2026-12-10",
-  "etStamp": "2026-12-10 17:17 ET",
+  "etStamp": "2026-12-10 17:33 ET",
   "score": 86,
   "fired": [
     "flights",
@@ -52,15 +52,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1265,
-  "lastSuccessAt": "2026-12-10T22:17:52.346Z",
+  "headlinesRead": 1340,
+  "lastSuccessAt": "2026-12-10T22:33:12.360Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 5,
+    "flights": 6,
     "hacks": 51,
     "space": 4,
     "weather": 4,
-    "ai": 5,
+    "ai": 4,
     "markets": 5,
     "grid": 7,
     "germs": 4,
@@ -93,7 +93,13 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "CLT",
+          "hub": true,
+          "reason": "thunderstorms"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 2,
@@ -184,20 +190,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1010,
+      "count": 1009,
       "error": null,
-      "lastOkAt": "2026-12-10T22:17:52.346Z"
+      "lastOkAt": "2026-12-10T22:33:12.360Z"
     },
     "bing": {
       "ok": true,
-      "count": 223,
-      "error": "6 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-10T22:17:52.346Z"
+      "count": 299,
+      "error": null,
+      "lastOkAt": "2026-12-10T22:33:12.360Z"
     },
     "gdelt": {
       "ok": false,
@@ -209,59 +215,81 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-10T22:17:52.346Z"
+      "lastOkAt": "2026-12-10T22:33:12.360Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T22:17:52.346Z"
+      "lastOkAt": "2026-12-10T22:33:12.360Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T22:17:52.346Z"
+      "lastOkAt": "2026-12-10T22:33:12.360Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-10T22:17:52.346Z"
+      "lastOkAt": "2026-12-10T22:33:12.360Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-10T22:17:52.346Z"
+      "lastOkAt": "2026-12-10T22:33:12.360Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T22:17:52.346Z"
+      "lastOkAt": "2026-12-10T22:33:12.360Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-10T21:32:44.249Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-10T22:33:12.360Z"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-10T22:17:52.346Z"
+      "lastOkAt": "2026-12-10T22:33:12.360Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T22:17:52.346Z"
+      "lastOkAt": "2026-12-10T22:33:12.360Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:CLT:2026-12-10",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at CLT (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-10T22:33:12.360Z",
+      "latestAt": "2026-12-10T22:33:12.360Z",
+      "firstSeenAt": "2026-12-10T22:33:12.360Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "CLT",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
     {
       "id": "sig:faa-stop:EWR:2026-12-09",
       "cat": "flights",
@@ -420,22 +448,22 @@
       "score": 3.48
     },
     {
-      "id": "d44ce978f375",
+      "id": "40878f210336",
       "cat": "hacks",
       "kind": "news",
-      "title": "Greece Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDlvWTFGcUtZS1hRMjFXOGczTVZpTHFXc1F2YnBab2o4MFdJenh2WXdlbGNPY082UG1zOVpWVXpRRmt1S05kQUNzTFp0My1kR3N3MlcwZFpTX3ktQmMzR2lyMkpRNDlkSVhseFBZLV82cnhnMXJBQ0JQd2NtSUpycGZSZWZqX1o0LWwxQ1hfT3oyNDIteGV3ZTNMblZySGJ1VkE2SE5R?oc=5",
-      "source": "The Herald Journal",
-      "publishedAt": "2026-12-10T12:12:26.000Z",
-      "latestAt": "2026-12-10T13:02:07.000Z",
-      "firstSeenAt": "2026-12-10T12:31:10.191Z",
+      "title": "Microsoft issues emergency fix for critical software flaw under attack from hackers",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzF0bnpkaEtTSWc5STY3alJ4dnk1NUFSSW1TQVFpU25XU1ppM1FEMUI4Rk00dnVWN29hbUxjcjR5UFljWFNyeFlMZzVubnR0UXJSSG5aM3NFTFdSNml4VkFYLVU1dHF0N0FWUHFYeEd1RmNPSWg0QkZYNEdNelgzMDR3WjcySnkxOEZGYzRyTDJHcEtnYXFaOVgwQW5aOWVGcC1FUGVIVjNwZDVMSXhZTkk3QXFzRmh3Q3A0?oc=5",
+      "source": "Sky News",
+      "publishedAt": "2026-12-10T20:43:42.000Z",
+      "latestAt": "2026-12-10T22:06:07.000Z",
+      "firstSeenAt": "2026-12-10T21:02:42.004Z",
       "outlets": 5,
       "outletNames": [
-        "The Herald Journal",
-        "WV News",
-        "GazetteXtra",
-        "Goshen News",
-        "Daily News-Record"
+        "Sky News",
+        "Radio Royal",
+        "V2 Radio",
+        "Ticker News",
+        "Moneycontrol.com"
       ],
       "score": 3.3
     },
@@ -455,6 +483,24 @@
         "Newspoint on MSN"
       ],
       "score": 2.42
+    },
+    {
+      "id": "af4947e404e2",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Dow plunges 1,300 points as inflation and rate hikes squeeze AI",
+      "url": "https://www.msn.com/en-us/news/money/dow-plunges-1300-points-as-inflation-and-rate-hikes-squeeze-ai/ar-AA2jhNMY",
+      "source": "USA TODAY on MSN",
+      "publishedAt": "2026-12-10T10:03:00.000Z",
+      "latestAt": "2026-12-10T22:16:33.000Z",
+      "firstSeenAt": "2026-12-10T20:02:29.224Z",
+      "outlets": 3,
+      "outletNames": [
+        "USA TODAY on MSN",
+        "The Spokesman-Review",
+        "Central Oregon Daily"
+      ],
+      "score": 2.15
     },
     {
       "id": "331e0d5a3ff3",
@@ -492,38 +538,24 @@
       "score": 1.99
     },
     {
-      "id": "3f4ca9b32959",
-      "cat": "grid",
+      "id": "d44ce978f375",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Wednesday power outage near Milton-Freewater caused by car striking power pole",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkJKcFo4dnhUNGxJTW53akcyMTIyUkxWUkkzQzd6SWE1X3psSEhZTWtBai1yOENDUVR4NEtIRXhONXVSZW5aSU05V1ZnUl9Pc3RVUUg1Nk9zRU43NFgwUTBScGZqaEhmbGhsNU93aUF1Tk14YUR2MmM4TlQwZVpjZ3ZLTGR2TjF1aDM4MGNBNjdXZmNlN2hYdmlkVHN5dDNBY21waUxQVndRYkZ0blE?oc=5",
-      "source": "Elkhorn Media Group",
-      "publishedAt": "2026-12-10T17:56:01.000Z",
-      "latestAt": "2026-12-10T18:05:37.000Z",
-      "firstSeenAt": "2026-12-10T18:47:13.362Z",
-      "outlets": 2,
+      "title": "Greece Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDlvWTFGcUtZS1hRMjFXOGczTVZpTHFXc1F2YnBab2o4MFdJenh2WXdlbGNPY082UG1zOVpWVXpRRmt1S05kQUNzTFp0My1kR3N3MlcwZFpTX3ktQmMzR2lyMkpRNDlkSVhseFBZLV82cnhnMXJBQ0JQd2NtSUpycGZSZWZqX1o0LWwxQ1hfT3oyNDIteGV3ZTNMblZySGJ1VkE2SE5R?oc=5",
+      "source": "The Herald Journal",
+      "publishedAt": "2026-12-10T12:12:26.000Z",
+      "latestAt": "2026-12-10T13:02:07.000Z",
+      "firstSeenAt": "2026-12-10T12:31:10.191Z",
+      "outlets": 5,
       "outletNames": [
-        "Elkhorn Media Group",
-        "cedarnews.net"
+        "The Herald Journal",
+        "WV News",
+        "GazetteXtra",
+        "Goshen News",
+        "Daily News-Record"
       ],
-      "score": 1.97
-    },
-    {
-      "id": "c007d77f0e1a",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Double-crested cormorants test positive for bird flu",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDdvQ0tvNkJWR2otSDVNc01CbC1UMmVDMzM1eXV4aDhGREpGeDMzYUZzbURsakFtR0hMNFBpWC1fcTlIM1A3ZEJET2lmSG5wNkFnXzZ6dDlHU1NWZmhkVU4wVllNZEZRcW1SNjE0QkZwQTVON0lyZTBjMWlZaTg5bko2MnBkcFFPSDZOSXVR?oc=5",
-      "source": "KFOR",
-      "publishedAt": "2026-12-09T23:05:49.000Z",
-      "latestAt": "2026-12-09T23:05:49.000Z",
-      "firstSeenAt": "2026-12-09T23:59:02.602Z",
-      "outlets": 2,
-      "outletNames": [
-        "KFOR",
-        "Yahoo"
-      ],
-      "score": 1.97
+      "score": 3.3
     },
     {
       "id": "ec532be6b4ab",
@@ -565,38 +597,36 @@
       "score": 3.1
     },
     {
-      "id": "40878f210336",
-      "cat": "hacks",
+      "id": "3f4ca9b32959",
+      "cat": "grid",
       "kind": "news",
-      "title": "Microsoft issues emergency fix for critical software flaw under attack from hackers",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzF0bnpkaEtTSWc5STY3alJ4dnk1NUFSSW1TQVFpU25XU1ppM1FEMUI4Rk00dnVWN29hbUxjcjR5UFljWFNyeFlMZzVubnR0UXJSSG5aM3NFTFdSNml4VkFYLVU1dHF0N0FWUHFYeEd1RmNPSWg0QkZYNEdNelgzMDR3WjcySnkxOEZGYzRyTDJHcEtnYXFaOVgwQW5aOWVGcC1FUGVIVjNwZDVMSXhZTkk3QXFzRmh3Q3A0?oc=5",
-      "source": "Sky News",
-      "publishedAt": "2026-12-10T20:43:42.000Z",
-      "latestAt": "2026-12-10T22:06:07.000Z",
-      "firstSeenAt": "2026-12-10T21:02:42.004Z",
-      "outlets": 4,
-      "outletNames": [
-        "Sky News",
-        "Radio Royal",
-        "V2 Radio",
-        "Ticker News"
-      ],
-      "score": 2.98
-    },
-    {
-      "id": "573222974ca7",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird Flu found in double-crested cormorants at Grand Lake",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWml1c2lUcThPdW9PRy1ZRGxvS1l6NmZIc0hid0w1TUthdlc4QUM3TzlEN1EzUHJTbjlnby1pQmRtaUVDcXJJTWVpQzd0NzktSi1tZlJlSi11VlJYcVViSVRtcjdXRF80YXRVeWNxRGtQcnVHVVBMRzZNeU5BdFBfYktiZHA?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-09T22:31:40.000Z",
-      "latestAt": "2026-12-09T22:31:40.000Z",
-      "firstSeenAt": "2026-12-09T23:28:56.217Z",
+      "title": "Wednesday power outage near Milton-Freewater caused by car striking power pole",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkJKcFo4dnhUNGxJTW53akcyMTIyUkxWUkkzQzd6SWE1X3psSEhZTWtBai1yOENDUVR4NEtIRXhONXVSZW5aSU05V1ZnUl9Pc3RVUUg1Nk9zRU43NFgwUTBScGZqaEhmbGhsNU93aUF1Tk14YUR2MmM4TlQwZVpjZ3ZLTGR2TjF1aDM4MGNBNjdXZmNlN2hYdmlkVHN5dDNBY21waUxQVndRYkZ0blE?oc=5",
+      "source": "Elkhorn Media Group",
+      "publishedAt": "2026-12-10T17:56:01.000Z",
+      "latestAt": "2026-12-10T18:05:37.000Z",
+      "firstSeenAt": "2026-12-10T18:47:13.362Z",
       "outlets": 2,
       "outletNames": [
-        "Yahoo",
-        "KFOR"
+        "Elkhorn Media Group",
+        "cedarnews.net"
+      ],
+      "score": 1.97
+    },
+    {
+      "id": "c007d77f0e1a",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Double-crested cormorants test positive for bird flu",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDdvQ0tvNkJWR2otSDVNc01CbC1UMmVDMzM1eXV4aDhGREpGeDMzYUZzbURsakFtR0hMNFBpWC1fcTlIM1A3ZEJET2lmSG5wNkFnXzZ6dDlHU1NWZmhkVU4wVllNZEZRcW1SNjE0QkZwQTVON0lyZTBjMWlZaTg5bko2MnBkcFFPSDZOSXVR?oc=5",
+      "source": "KFOR",
+      "publishedAt": "2026-12-09T23:05:49.000Z",
+      "latestAt": "2026-12-09T23:05:49.000Z",
+      "firstSeenAt": "2026-12-09T23:59:02.602Z",
+      "outlets": 2,
+      "outletNames": [
+        "KFOR",
+        "Yahoo"
       ],
       "score": 1.97
     },
@@ -811,38 +841,42 @@
       "score": 1.69
     },
     {
-      "id": "af4947e404e2",
-      "cat": "markets",
+      "id": "c429a81ead3c",
+      "cat": "flights",
       "kind": "news",
-      "title": "Dow plunges 1,300 points as inflation and rate hikes squeeze AI",
-      "url": "https://www.msn.com/en-us/news/money/dow-plunges-1300-points-as-inflation-and-rate-hikes-squeeze-ai/ar-AA2jhNMY",
-      "source": "USA TODAY on MSN",
-      "publishedAt": "2026-12-10T10:03:00.000Z",
-      "latestAt": "2026-12-10T19:56:27.000Z",
-      "firstSeenAt": "2026-12-10T20:02:29.224Z",
-      "outlets": 2,
+      "title": "Ground stop at Newark airport lifted after fighter jet blows tire, blocking runway",
+      "url": "https://www.yahoo.com/news/videos/ground-stop-newark-airport-lifted-122400124.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-10T00:36:16.000Z",
+      "latestAt": "2026-12-10T12:24:00.000Z",
+      "firstSeenAt": "2026-12-10T22:33:12.360Z",
+      "outlets": 3,
       "outletNames": [
-        "USA TODAY on MSN",
-        "The Spokesman-Review"
+        "Times Now",
+        "Yahoo",
+        "CBS News"
       ],
-      "score": 1.67
+      "score": 1.64
     },
     {
-      "id": "5e149f62be98",
-      "cat": "grid",
+      "id": "e2ed33bacdc2",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Power outage to decrease next summer: Amit",
-      "url": "https://www.tbsnews.net/economy/energy/power-outage-decrease-next-summer-amit-1629726",
-      "source": "The Business Standard",
-      "publishedAt": "2026-12-10T02:11:00.000Z",
-      "latestAt": "2026-12-10T18:16:09.000Z",
-      "firstSeenAt": "2026-12-10T15:16:38.554Z",
-      "outlets": 2,
+      "title": "Czech interior ministry faces cyberattack, takes websites offline",
+      "url": "https://www.msn.com/en-us/news/other/czech-interior-ministry-faces-cyberattack-takes-websites-offline/ar-AA2jiHGm",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-10T13:13:04.000Z",
+      "latestAt": "2026-12-10T21:31:12.000Z",
+      "firstSeenAt": "2026-12-10T21:32:44.249Z",
+      "outlets": 5,
       "outletNames": [
-        "Bangladesh Sangbad Sangstha (BSS)",
-        "The Business Standard"
+        "Reuters on MSN",
+        "Anadolu Ajansı",
+        "WTVB",
+        "Yahoo",
+        "Yahoo News Singapore"
       ],
-      "score": 1.56
+      "score": 2.86
     },
     {
       "id": "3cad8e0ef374",
@@ -871,7 +905,7 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gek5SWjQ4dXdRSWNSNmp4aklvT0RoVHB5RE4wYXhidTY0WmlZQ1VFM1pLSlpaR3kzY1plQjk1VVRHR21NX0VfUFNsOTg5LXNicXc3SWZfWlQ1NDlpbmtGZkptV2F2VGZiYlpGbUxZRzNvdw?oc=5",
       "source": "The Record from Recorded Future News",
       "publishedAt": "2026-12-10T12:39:39.000Z",
-      "latestAt": "2026-12-10T21:55:25.000Z",
+      "latestAt": "2026-12-10T21:56:11.000Z",
       "firstSeenAt": "2026-12-10T18:17:12.716Z",
       "outlets": 4,
       "outletNames": [
@@ -903,25 +937,6 @@
         "GBC Ghana Online"
       ],
       "score": 2.59
-    },
-    {
-      "id": "e2ed33bacdc2",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Czech interior ministry faces cyberattack, takes websites offline",
-      "url": "https://www.msn.com/en-us/news/other/czech-interior-ministry-faces-cyberattack-takes-websites-offline/ar-AA2jiHGm",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-10T13:13:04.000Z",
-      "latestAt": "2026-12-10T21:31:12.000Z",
-      "firstSeenAt": "2026-12-10T21:32:44.249Z",
-      "outlets": 4,
-      "outletNames": [
-        "Reuters on MSN",
-        "Anadolu Ajansı",
-        "WTVB",
-        "Yahoo"
-      ],
-      "score": 2.58
     },
     {
       "id": "43d303d9b057",
@@ -983,27 +998,6 @@
       "score": 2.42
     },
     {
-      "id": "4633d9b53c5f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattacks affecting unemployment claims and government paychecks in multiple states",
-      "url": "https://www.kcci.com/article/cyberattacks-unemployment-claims-government-paychecks/74666595",
-      "source": "KCCI 8 News",
-      "publishedAt": "2026-12-09T22:30:00.000Z",
-      "latestAt": "2026-12-10T13:33:48.000Z",
-      "firstSeenAt": "2026-12-10T19:47:32.947Z",
-      "outlets": 6,
-      "outletNames": [
-        "KCCI 8 News",
-        "Daily Press",
-        "PennLive",
-        "Orange County Register",
-        "News10NBC",
-        "Associated Press News"
-      ],
-      "score": 2.31
-    },
-    {
       "id": "11b6a72ea17d",
       "cat": "hacks",
       "kind": "news",
@@ -1051,7 +1045,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHdMZlU0V1I1cWYyTDk1bmFzclI1UXhzWjAyd3NhZWNDN3dSVU9EemI3ZjQtcjRhMzE1dzd2Y2U5STB3cXFBUnFGZGRqSUhLbnBtaTFQeENOM0FobGoyc09BSDNQblVadDVjSzdiY1Y3bDh3dDNIUm5VOFdLOXp1azJJVENrMjAtRkgyd3NEVDgwSk54VmfSAZYBQVVfeXFMTjR3TGZVNFdSNXFmMkw5NW5hc3JSNVF4c1owMndzYWVjQzd3UlVPRHpiN2Y0LXI0YTMxNXc3dmNlOUkwd3FxQVJxRmRkaklIS25wbWkxUHhDTjNBaGxqMnNPQUgzUG5VWnQ1Y0s3YmNWN2w4d3QzSFJuVThXSzl6dWsySVRDazIwLUZIMndzRFQ4MEpOeFZn?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
       "publishedAt": "2026-12-10T13:48:00.000Z",
-      "latestAt": "2026-12-10T19:29:15.000Z",
+      "latestAt": "2026-12-10T22:32:09.000Z",
       "firstSeenAt": "2026-12-10T22:17:52.346Z",
       "outlets": 3,
       "outletNames": [
@@ -1060,6 +1054,24 @@
         "Rural Radio Network"
       ],
       "score": 2.22
+    },
+    {
+      "id": "c4d5a649fdac",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nestle Tells Staff That Hackers Have Stolen Some of Their Data",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzZ6OTBJMEVmRlUxb2N3X2Zuc0Zqb1BTLVdUczBfUTQ4RXhGRGhJNjV1M1BIVGNzX1U3elJ5TjFUa1VKckhheUFnNllXMlU2a0lpT1FnRUdHcHNLX2hWTW9KNFpVV0NBNFpDZXVqOU1TRnZ5Z2JQUzMzdjNjUi1CMjlLckk2WmkxU21kekRfZmY4eGFJRnB6T0FjSlpEb2dLYWlyWmpSenAwN050TjJ1QUg5NA?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-10T10:54:57.000Z",
+      "latestAt": "2026-12-10T16:02:55.000Z",
+      "firstSeenAt": "2026-12-10T22:33:12.360Z",
+      "outlets": 3,
+      "outletNames": [
+        "Bloomberg",
+        "London Evening Standard",
+        "The Straits Times"
+      ],
+      "score": 2.08
     },
     {
       "id": "cd866c86c82e",
@@ -1271,6 +1283,23 @@
       "score": 1.73
     },
     {
+      "id": "d86eac488ffb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nestle confirms cyberattack after hackers demand $80 million | World News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVdPN21GR0JIWkVidDdpekZ3a09ISEhOazM0aXVSSzFUR3hla01sMGxXR1J5MzdlaHVLU2FWYnJTZUtoREh5UFZxeXdKVTBSMDFqZ0VmU2tSVDJCalhwUHJsTnZHZVh2ZmU4X1R2ZWs0Y293dVJhRktrRDh5cXQzV183alBjQXN1Z3dvaE9FbUJ5R3JvX2F3aWJwM2k1dlRUVFNxTDFMTjZueXdkVEZ0aWM2amsxN0ZrUXlQdEtsb9IBxAFBVV95cUxQMEVhaVV2RnBtYnJpcFE1bGduWms0MFljRHVXdU1PVnd4d1N5bDVjNi1jekctRU5lb0kwbFVmT3VRNXVGaVRwUjFtdHFUWEczR092ekh3OVRXMWMxeG05a0FkaGVuZVM4SXM5OUNtZy1oajZ6dEszZU9KalRZSEUycGFQQ0VZLXBTY3BnUkl6ZXNtcjFEVFFhNV82dEwyb3V3WWhvUjBNdGROckVNRXNlcTYySWpIUFBCNzJHTnZrSTB5OTR1?oc=5",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-10T14:02:47.000Z",
+      "latestAt": "2026-12-10T17:26:25.000Z",
+      "firstSeenAt": "2026-12-10T22:33:12.360Z",
+      "outlets": 2,
+      "outletNames": [
+        "Hindustan Times",
+        "NDTV Profit"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "923c515a1c45",
       "cat": "hacks",
       "kind": "news",
@@ -1424,6 +1453,23 @@
       "score": 1.56
     },
     {
+      "id": "5e149f62be98",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage to decrease next summer: Amit",
+      "url": "https://www.tbsnews.net/economy/energy/power-outage-decrease-next-summer-amit-1629726",
+      "source": "The Business Standard",
+      "publishedAt": "2026-12-10T02:11:00.000Z",
+      "latestAt": "2026-12-10T18:16:09.000Z",
+      "firstSeenAt": "2026-12-10T15:16:38.554Z",
+      "outlets": 2,
+      "outletNames": [
+        "Bangladesh Sangbad Sangstha (BSS)",
+        "The Business Standard"
+      ],
+      "score": 1.56
+    },
+    {
       "id": "6d02d4479687",
       "cat": "hacks",
       "kind": "news",
@@ -1535,6 +1581,22 @@
         "FlipItMoney"
       ],
       "score": 1.4
+    },
+    {
+      "id": "460607ba1d00",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fenFKRWY5NVlYTDBzSW5OMXA0TlYyWlFneHBrVGhVNVZfaVZOVE1oRFE3ZU5KaXRqdGc0NkJqbmszMG9VMWl3YnpqdGhkWDJkcDZYQm95YW5RSWk2czFydlNtN2w2OGtCQlVMMUY0X05TUmR1Wm9HVkhB?oc=5",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-10T22:16:03.000Z",
+      "latestAt": "2026-12-10T22:16:03.000Z",
+      "firstSeenAt": "2026-12-10T22:33:12.360Z",
+      "outlets": 1,
+      "outletNames": [
+        "Decrypt"
+      ],
+      "score": 1.39
     },
     {
       "id": "a618c740a204",
@@ -1649,22 +1711,6 @@
       "score": 1.38
     },
     {
-      "id": "76f09d0a5223",
-      "cat": "flights",
-      "kind": "news",
-      "title": "United Airlines says it has a widespread system outage just days after nationwide ground stop",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ2w2Y3pneXhRZjhtVjMtQ0FLRkI5SF8xa09VZU9LTHJidTVRajlEOHp3S0JacERlLVR1ZHpkbkZsOVh3QUZlNlZpNzZqdlppQmlnZERzNDZzNE5tSFNQQTNjSDN0d2JINkcyUUtMazZxQW9UM1Y1eFBTU1ZzeDlDSkZheDdwNS0wQW44cTIxNDU1SXZiYzFvNFRTTWVBa2xqajRzUHQtME9Qam1SbFhkTE5FUWRoZExSX1JQdWx1cER5NDdacFJ4dkhmcU14SlZJSE1HdXNJTElKdXNndndSb1RQS0ROSC1JZ2ZtWlFtdHp4TzFGZnc?oc=5",
-      "source": "Boston 25 News",
-      "publishedAt": "2026-12-10T17:37:21.000Z",
-      "latestAt": "2026-12-10T17:37:21.000Z",
-      "firstSeenAt": "2026-12-10T18:32:09.786Z",
-      "outlets": 1,
-      "outletNames": [
-        "Boston 25 News"
-      ],
-      "score": 1.38
-    },
-    {
       "id": "a1379aad505b",
       "cat": "internet",
       "kind": "news",
@@ -1713,38 +1759,6 @@
       "score": 1.38
     },
     {
-      "id": "72c1793c3b36",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash data breach raises privacy concerns after reported exposure of millions of email addresses",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnQzZ0xJUVBQcVRWdHVKaWxCWUhCVWRHaEdWU2lYRDRoMEJVWEJlXzBXWXFubWNIaEtLN2xYc3gwbnZZY0FEdEkyakFQWDdTWmVZYVFqamlsTGZ4WjdjaDA4YXlRRTdwZkFKNXBuZ3JiUy1oaXhaMHUxNlRiMFpGTVlpalhFME91WVlaR190akh6NGFXYnB3?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-10T17:10:00.000Z",
-      "latestAt": "2026-12-10T17:10:00.000Z",
-      "firstSeenAt": "2026-12-10T18:17:12.716Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo"
-      ],
-      "score": 1.37
-    },
-    {
-      "id": "4cd5e8a39d05",
-      "cat": "ai",
-      "kind": "news",
-      "title": "Another global ChatGPT outage (resolved)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGN6NzUyNklVWkFyUUV4TTNnd3Nib0FpZ1dJRU52M09YM1R3WkdKOHliYmlySFFXUXEtTEhGZE84WGo1U2hiQ3lXc0FiYVdyVnhHT19mTUFyRTA4VmxYeGFVMTh2bUIzdHdHcmZ1MERHTUM2OWpDLTZIeU5Kd2p0TS1zSkkzcTZNblQ1Ym8zVG9SNGtESTgwVFB4c2ZtUQ?oc=5",
-      "source": "Marketing4eCommerce",
-      "publishedAt": "2026-12-10T14:22:37.000Z",
-      "latestAt": "2026-12-10T14:22:37.000Z",
-      "firstSeenAt": "2026-12-10T16:16:50.183Z",
-      "outlets": 1,
-      "outletNames": [
-        "Marketing4eCommerce"
-      ],
-      "score": 1.36
-    },
-    {
       "id": "d34faee7f306",
       "cat": "internet",
       "kind": "news",
@@ -1759,22 +1773,6 @@
         "Nigerian NewsDirect"
       ],
       "score": 1.34
-    },
-    {
-      "id": "111b503f9aae",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Inside the free AI hacking tool that can attack major companies in just minutes",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVkMwTm1mUlVMQlZQWXFBcW5NNi14Z2d1Uzl2Uk9wR1NaRUVzWUUyczVoUHpJbENlY2NYeDF5VzV6N0ExRnNseUZzUU1abWhQX256cjJkWmg4MUFOM3VoaEpMTjZJS0twa3JWbGhUSm9rSnFncEk2TVpfT2RXRUtfb1AzMklTUHFwamVrMU1QMlI1cmxFMEY2WTZ6Q3d6NXZfMktjQWtBeGt5MUVuM1lkRXdwN2U4bGtMWVZEYkcxOFlXTUVmb0VTZVNxQjkyaFA4LVE?oc=5",
-      "source": "SMH.com.au",
-      "publishedAt": "2026-12-10T03:45:34.000Z",
-      "latestAt": "2026-12-10T03:45:34.000Z",
-      "firstSeenAt": "2026-12-10T07:00:06.903Z",
-      "outlets": 1,
-      "outletNames": [
-        "SMH.com.au"
-      ],
-      "score": 1.32
     },
     {
       "id": "b8db499daa4e",
@@ -1839,6 +1837,40 @@
         "The Guardian"
       ],
       "score": 1.19
+    },
+    {
+      "id": "65ef16e5b648",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Strong earthquake prompts building evacuations in Caracas, Venezuela (Video)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUUdIanJPRFZyenF1MEZVQkcwNW13UVRIZ1pySDBRS20yTmZ6Q0ZVTjB1RjdCN2FoYXhzOVQ1c2tFVXVOVU1PR1hTTS1WY0c1bTNZdWFxamM1UGhGME16YlFqNXFGaWRmX09PN29za1p3V2ZkRTU4TkhIMHN0dFhqMVVZX3ZHQi10Tklzam1lZkJDbXgwUVJfZ1VkalhaZG96aHpudWlHN21Fb2NoTXhScnVPaGY?oc=5",
+      "source": "cedarnews.net",
+      "publishedAt": "2026-12-10T22:29:03.000Z",
+      "latestAt": "2026-12-10T22:29:03.000Z",
+      "firstSeenAt": "2026-12-10T22:33:12.360Z",
+      "outlets": 1,
+      "outletNames": [
+        "cedarnews.net"
+      ],
+      "score": 1,
+      "quiet": true,
+      "quietReason": "headline mentions evacuations"
+    },
+    {
+      "id": "af772f10cf4c",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Public Warned To Avoid Geese That Exhibit Bird Flu Symptoms",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOFBlM3d6WWt2RjVyUHJoMDNHazNlVWJWbHdmNV9qRXRJSFJLeTRXUmwyaFBtTzNGN0NJUmRCSFczRHVUMUl4Y1FoT3NwZ1Ayb2hic0RDd3Q5SWFXdkswdk9OcVA5bEo3MG1TN3ZIX2l0WFNyZnNRVTdwZ2JxLXlfWU01ckJPQ3FIaUNMNW1ENTN5QQ?oc=5",
+      "source": "Aberdeen Insider",
+      "publishedAt": "2026-12-10T22:18:16.000Z",
+      "latestAt": "2026-12-10T22:18:16.000Z",
+      "firstSeenAt": "2026-12-10T22:33:12.360Z",
+      "outlets": 1,
+      "outletNames": [
+        "Aberdeen Insider"
+      ],
+      "score": 1
     },
     {
       "id": "a2fe73ddce8a",
@@ -1985,22 +2017,6 @@
         "SpaceWeatherLive.com"
       ],
       "score": 0.83
-    },
-    {
-      "id": "3e86f9dd536d",
-      "cat": "earth",
-      "kind": "news",
-      "title": "4.9-Magnitude Myanmar Earthquake Shakes Guwahati and Manipur as Two Aftershocks Follow",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcEFDLVFSRkR5OWdxcjRncVhRcjUxdkpFd1U1U2MzU3BQV3M4NkN4NHp1eDNDQU1feTRsN3ZjX0xNTkNGWmRnV1NkT2hQaHc0WmV5Umk1ZC1wREZxS2RUNjVNLTlUSWx0bzZHRzBaNkxsUmJ4ZTRBSjE4ekRtNE04N0czcTByMGVmZC03YnhKbWtqV0xJY0VJT3FMZEI4dTBENFB4YUJhQzlZNUNWbFlteGJaMkRVLWZjRnBlbGU0T1h0dl9adlRUX29QUW9FMUpVYnk5TEQ3M053cGJOdDFUelp30gHvAUFVX3lxTE9FMTc5dlROVXkxQjl4ZUZGSk1FaFpvNjNfa2NpZ0NjckFXZUdpdmhNZEp2bUJETVpmZVJvYWlzN3NJMFhxUUFMM0o2YlhLMGxQdmprV1dDZzJ5SEUyMkEtbmhkeUdXd0xBTEI2QTNCUGtRN3VfZ2MxV1p1VHQ4aHpiSXNyaG91Rm14Zi1xVjJTN1I3d2VrbEF2bHBRZmJ1dDl6czdVSkZWdWl3VHlYSVUtaGptLVNJWjJBZ19nME5wTE4wX1ZDX2FjV1ptVVhsaTV5NUtHVDlSTmIxMFZ1U2ttMXpsQWxNWWlkMWJlSWpr?oc=5",
-      "source": "The Sentinel - of this Land, for its People",
-      "publishedAt": "2026-12-10T05:01:21.000Z",
-      "latestAt": "2026-12-10T05:01:21.000Z",
-      "firstSeenAt": "2026-12-10T19:32:24.073Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Sentinel - of this Land, for its People"
-      ],
-      "score": 0.76
     },
     {
       "id": "4f95028918cd",
