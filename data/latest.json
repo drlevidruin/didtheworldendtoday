@@ -1,15 +1,14 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-10T17:32:04.674Z",
+  "buildTime": "2026-12-10T17:47:06.814Z",
   "etDate": "2026-12-10",
-  "etStamp": "2026-12-10 12:32 ET",
-  "score": 86,
+  "etStamp": "2026-12-10 12:47 ET",
+  "score": 80,
   "fired": [
     "flights",
     "hacks",
     "internet",
     "space",
-    "sun",
     "earth",
     "markets",
     "ai",
@@ -30,7 +29,7 @@
       "points": 6
     }
   ],
-  "change": 14,
+  "change": 8,
   "yesterday": {
     "date": "2026-12-09",
     "score": 72,
@@ -52,20 +51,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 380,
-  "lastSuccessAt": "2026-12-10T17:32:04.674Z",
+  "headlinesRead": 326,
+  "lastSuccessAt": "2026-12-10T17:47:06.814Z",
   "rollingFallback": false,
   "cats": {
     "flights": 6,
-    "hacks": 47,
+    "hacks": 46,
     "space": 4,
     "weather": 7,
     "earth": 4,
     "ai": 7,
-    "markets": 5,
+    "markets": 7,
     "germs": 4,
     "grid": 4,
-    "sun": 2,
+    "sun": 1,
     "internet": 5,
     "animals": 5
   },
@@ -188,58 +187,58 @@
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 53,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 4 of 26 queries)",
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-10T17:32:04.674Z"
     },
     "bing": {
       "ok": true,
-      "count": 292,
+      "count": 291,
       "error": null,
-      "lastOkAt": "2026-12-10T17:32:04.674Z"
+      "lastOkAt": "2026-12-10T17:47:06.814Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-10T16:16:50.183Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-10T17:32:04.674Z"
+      "lastOkAt": "2026-12-10T17:47:06.814Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T17:32:04.674Z"
+      "lastOkAt": "2026-12-10T17:47:06.814Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T17:32:04.674Z"
+      "lastOkAt": "2026-12-10T17:47:06.814Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-10T17:32:04.674Z"
+      "lastOkAt": "2026-12-10T17:47:06.814Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T17:32:04.674Z"
+      "lastOkAt": "2026-12-10T17:47:06.814Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T17:32:04.674Z"
+      "lastOkAt": "2026-12-10T17:47:06.814Z"
     },
     "x": {
       "ok": true,
@@ -252,13 +251,13 @@
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-10T17:32:04.674Z"
+      "lastOkAt": "2026-12-10T17:47:06.814Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T17:32:04.674Z"
+      "lastOkAt": "2026-12-10T17:47:06.814Z"
     }
   },
   "stories": [
@@ -708,23 +707,6 @@
       "score": 1.72
     },
     {
-      "id": "331e0d5a3ff3",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Stock market today: Dow drops 1,100 points, AI stocks plunge as CPI report reinforces interest rate concerns",
-      "url": "https://www.msn.com/en-us/money/top-stocks/stock-market-today-dow-drops-1-100-points-ai-stocks-plunge-as-cpi-report-reinforces-interest-rate-concerns/ar-AA2jgKne",
-      "source": "Investopedia on MSN",
-      "publishedAt": "2026-12-10T08:43:00.000Z",
-      "latestAt": "2026-12-10T08:52:35.000Z",
-      "firstSeenAt": "2026-12-10T17:19:06.810Z",
-      "outlets": 2,
-      "outletNames": [
-        "Investopedia on MSN",
-        "MS NOW on MSN"
-      ],
-      "score": 1.71
-    },
-    {
       "id": "9675932770fc",
       "cat": "flights",
       "kind": "news",
@@ -740,6 +722,23 @@
         "Aviation Week Network"
       ],
       "score": 1.71
+    },
+    {
+      "id": "331e0d5a3ff3",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Stock market today: Dow drops 1,100 points, AI stocks plunge as CPI report reinforces interest rate concerns",
+      "url": "https://www.msn.com/en-us/money/top-stocks/stock-market-today-dow-drops-1-100-points-ai-stocks-plunge-as-cpi-report-reinforces-interest-rate-concerns/ar-AA2jgKne",
+      "source": "Investopedia on MSN",
+      "publishedAt": "2026-12-10T05:53:09.000Z",
+      "latestAt": "2026-12-10T08:52:35.000Z",
+      "firstSeenAt": "2026-12-10T17:19:06.810Z",
+      "outlets": 2,
+      "outletNames": [
+        "Investopedia on MSN",
+        "MS NOW on MSN"
+      ],
+      "score": 1.62
     },
     {
       "id": "ca73187acba0",
@@ -1075,23 +1074,6 @@
         "CyberSecurityNews"
       ],
       "score": 1.87
-    },
-    {
-      "id": "e442569d2fe6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "PAI Pharma Data Breach Exposes Social Security Numbers",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16VERld0c1ZV9OSmFzeVFhQWdmRG54LTAtWWtpWXZhZkc5Z1NRYnQ1MXlEN0UwRmdtckppbW8xQ2cyNkI1dmdoUC1NaEpyZUFXazJCd3otV1ByaTJJUUtnQnZfQ2U5eUIw?oc=5",
-      "source": "Claim Depot",
-      "publishedAt": "2026-12-09T17:45:59.000Z",
-      "latestAt": "2026-12-09T23:01:38.000Z",
-      "firstSeenAt": "2026-12-09T23:13:55.903Z",
-      "outlets": 2,
-      "outletNames": [
-        "Claim Depot",
-        "Los Cerritos Community News"
-      ],
-      "score": 1.82
     },
     {
       "id": "a45e02c0701e",
@@ -1470,6 +1452,22 @@
         "CRN Asia"
       ],
       "score": 1.23
+    },
+    {
+      "id": "6d02978b4ef9",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Wall Street bloodbath as Dow plunges 1,200 points and twin economic nightmares threaten to unleash fresh financial pain on millions of Americans",
+      "url": "https://www.dailymail.com/yourmoney/article-16360589/wall-street-dow-plunge-inflation-federal-reserve.html",
+      "source": "Daily Mail",
+      "publishedAt": "2026-12-10T09:37:00.000Z",
+      "latestAt": "2026-12-10T09:37:00.000Z",
+      "firstSeenAt": "2026-12-10T17:47:06.814Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Mail"
+      ],
+      "score": 1.21
     },
     {
       "id": "b16100ecba46",
@@ -1946,18 +1944,18 @@
       "score": 1
     },
     {
-      "id": "d6b5c0594244",
-      "cat": "sun",
+      "id": "f8ba6fd80886",
+      "cat": "markets",
       "kind": "news",
-      "title": "Beach Weather Bask In The ‘Solar Flare’",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUo5bENDSUZwUW8zSDRpa0daQW9yOUpvV0puWUdGNGE0R2dPeXZXV1d6bHZLWnBzREhuMGZPTHRkUGNwcXA3Tm5RLWtIUVQyTkc1b2tDX0FtVm5XVElzejhqUFJyMmcxUEl4akxaemdVT2gyWWlNMUJpSTVHenJBYjNXLVNHQQ?oc=5",
-      "source": "music is to blame.",
-      "publishedAt": "2026-12-09T17:36:48.000Z",
-      "latestAt": "2026-12-09T17:36:48.000Z",
-      "firstSeenAt": "2026-12-09T17:41:10.520Z",
+      "title": "Commission seeks trade ‘circuit breaker’ against China and US",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSm9XWlBpcnNDcE5hd0ZWN0xhOVV4dllONkg2SnhVMF9TNW1Cd2hpMldIbXowNzB1UWpsZ0V0LVZ2bjRheFhyRGtoUnhUS0RvNndGS1ZwTmh2Mk9jR0pxc3p5SFhGYzVNRTlPQ0dtOEhmQzZ3cFowUEx4dFB4d0ZLeUhhdmhRVmxoVHRvd0kzZTE?oc=5",
+      "source": "Crisis Monitor",
+      "publishedAt": "2026-12-10T02:35:53.000Z",
+      "latestAt": "2026-12-10T02:35:53.000Z",
+      "firstSeenAt": "2026-12-10T02:44:26.176Z",
       "outlets": 1,
       "outletNames": [
-        "music is to blame."
+        "Crisis Monitor"
       ],
       "score": 1
     },
