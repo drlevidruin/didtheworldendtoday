@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-10T19:47:32.947Z",
+  "buildTime": "2026-12-10T20:02:29.224Z",
   "etDate": "2026-12-10",
-  "etStamp": "2026-12-10 14:47 ET",
+  "etStamp": "2026-12-10 15:02 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -51,22 +51,22 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1270,
-  "lastSuccessAt": "2026-12-10T19:47:32.947Z",
+  "headlinesRead": 1254,
+  "lastSuccessAt": "2026-12-10T20:02:29.224Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 7,
-    "hacks": 51,
+    "flights": 6,
+    "hacks": 48,
     "space": 4,
-    "weather": 4,
-    "earth": 4,
+    "weather": 5,
     "ai": 6,
-    "markets": 4,
-    "grid": 7,
+    "markets": 6,
+    "grid": 8,
     "germs": 4,
     "sun": 1,
     "internet": 4,
-    "animals": 4
+    "animals": 4,
+    "earth": 4
   },
   "vital": {
     "quake": {
@@ -188,57 +188,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 952,
+      "count": 964,
       "error": null,
-      "lastOkAt": "2026-12-10T19:47:32.947Z"
+      "lastOkAt": "2026-12-10T20:02:29.224Z"
     },
     "bing": {
       "ok": true,
-      "count": 283,
-      "error": null,
-      "lastOkAt": "2026-12-10T19:47:32.947Z"
+      "count": 256,
+      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-10T20:02:29.224Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-10T16:16:50.183Z"
     },
     "hn": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-10T19:47:32.947Z"
+      "lastOkAt": "2026-12-10T20:02:29.224Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T19:47:32.947Z"
+      "lastOkAt": "2026-12-10T20:02:29.224Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T19:47:32.947Z"
+      "lastOkAt": "2026-12-10T20:02:29.224Z"
     },
     "jpl": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-10T19:47:32.947Z"
+      "lastOkAt": "2026-12-10T20:02:29.224Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T19:47:32.947Z"
+      "lastOkAt": "2026-12-10T20:02:29.224Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T19:47:32.947Z"
+      "lastOkAt": "2026-12-10T20:02:29.224Z"
     },
     "x": {
       "ok": true,
@@ -251,13 +251,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T19:47:32.947Z"
+      "lastOkAt": "2026-12-10T20:02:29.224Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T19:47:32.947Z"
+      "lastOkAt": "2026-12-10T20:02:29.224Z"
     }
   },
   "stories": [
@@ -408,29 +408,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:TEB:2026-12-09",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TEB (airport volume)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-09T19:58:23.686Z",
-      "latestAt": "2026-12-09T19:58:23.686Z",
-      "firstSeenAt": "2026-12-09T19:58:23.686Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TEB",
-        "hub": false,
-        "nationwide": false,
-        "reason": "airport volume"
-      }
-    },
-    {
       "id": "27a52978d4d9",
       "cat": "weather",
       "kind": "news",
@@ -468,25 +445,6 @@
         "Daily News-Record"
       ],
       "score": 3.3
-    },
-    {
-      "id": "08138a62e8c4",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Kilauea volcano LIVE: Eruption in Hawaii (Video)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0ZJTFFPX3BlZmxzemR1NTBMT3FEQUR0OF90UTZTYm1WMkFNSXBlakM0T1Q4Q01XQ3k0NUpHcEdLMWdlVWV3cl9WczJOdlRXTlhlVGZpYXpWQWt2ZTVXTzNvUEVzdXU3RW02eEhYb1pES2JYNW1seFVNR1dBa3U5TFR5MnU4SXFHeGdCcURmZnc?oc=5",
-      "source": "Social News XYZ",
-      "publishedAt": "2026-12-09T19:50:05.000Z",
-      "latestAt": "2026-12-10T08:09:19.000Z",
-      "firstSeenAt": "2026-12-09T20:43:25.917Z",
-      "outlets": 4,
-      "outletNames": [
-        "Social News XYZ",
-        "swiowanewssource.com",
-        "Daily Gate City",
-        "Shoreline Media Group"
-      ],
-      "score": 2.96
     },
     {
       "id": "afa4021a71d9",
@@ -539,6 +497,40 @@
         "TronWeekly"
       ],
       "score": 1.99
+    },
+    {
+      "id": "3f4ca9b32959",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Wednesday power outage near Milton-Freewater caused by car striking power pole",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkJKcFo4dnhUNGxJTW53akcyMTIyUkxWUkkzQzd6SWE1X3psSEhZTWtBai1yOENDUVR4NEtIRXhONXVSZW5aSU05V1ZnUl9Pc3RVUUg1Nk9zRU43NFgwUTBScGZqaEhmbGhsNU93aUF1Tk14YUR2MmM4TlQwZVpjZ3ZLTGR2TjF1aDM4MGNBNjdXZmNlN2hYdmlkVHN5dDNBY21waUxQVndRYkZ0blE?oc=5",
+      "source": "Elkhorn Media Group",
+      "publishedAt": "2026-12-10T17:56:01.000Z",
+      "latestAt": "2026-12-10T18:05:37.000Z",
+      "firstSeenAt": "2026-12-10T18:47:13.362Z",
+      "outlets": 2,
+      "outletNames": [
+        "Elkhorn Media Group",
+        "cedarnews.net"
+      ],
+      "score": 1.97
+    },
+    {
+      "id": "c007d77f0e1a",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Double-crested cormorants test positive for bird flu",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDdvQ0tvNkJWR2otSDVNc01CbC1UMmVDMzM1eXV4aDhGREpGeDMzYUZzbURsakFtR0hMNFBpWC1fcTlIM1A3ZEJET2lmSG5wNkFnXzZ6dDlHU1NWZmhkVU4wVllNZEZRcW1SNjE0QkZwQTVON0lyZTBjMWlZaTg5bko2MnBkcFFPSDZOSXVR?oc=5",
+      "source": "KFOR",
+      "publishedAt": "2026-12-09T23:05:49.000Z",
+      "latestAt": "2026-12-09T23:05:49.000Z",
+      "firstSeenAt": "2026-12-09T23:59:02.602Z",
+      "outlets": 2,
+      "outletNames": [
+        "KFOR",
+        "Yahoo"
+      ],
+      "score": 1.97
     },
     {
       "id": "ec532be6b4ab",
@@ -597,40 +589,6 @@
         "The New York Times"
       ],
       "score": 2.87
-    },
-    {
-      "id": "3f4ca9b32959",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Wednesday power outage near Milton-Freewater caused by car striking power pole",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkJKcFo4dnhUNGxJTW53akcyMTIyUkxWUkkzQzd6SWE1X3psSEhZTWtBai1yOENDUVR4NEtIRXhONXVSZW5aSU05V1ZnUl9Pc3RVUUg1Nk9zRU43NFgwUTBScGZqaEhmbGhsNU93aUF1Tk14YUR2MmM4TlQwZVpjZ3ZLTGR2TjF1aDM4MGNBNjdXZmNlN2hYdmlkVHN5dDNBY21waUxQVndRYkZ0blE?oc=5",
-      "source": "Elkhorn Media Group",
-      "publishedAt": "2026-12-10T17:56:01.000Z",
-      "latestAt": "2026-12-10T18:05:37.000Z",
-      "firstSeenAt": "2026-12-10T18:47:13.362Z",
-      "outlets": 2,
-      "outletNames": [
-        "Elkhorn Media Group",
-        "cedarnews.net"
-      ],
-      "score": 1.97
-    },
-    {
-      "id": "c007d77f0e1a",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Double-crested cormorants test positive for bird flu",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDdvQ0tvNkJWR2otSDVNc01CbC1UMmVDMzM1eXV4aDhGREpGeDMzYUZzbURsakFtR0hMNFBpWC1fcTlIM1A3ZEJET2lmSG5wNkFnXzZ6dDlHU1NWZmhkVU4wVllNZEZRcW1SNjE0QkZwQTVON0lyZTBjMWlZaTg5bko2MnBkcFFPSDZOSXVR?oc=5",
-      "source": "KFOR",
-      "publishedAt": "2026-12-09T23:05:49.000Z",
-      "latestAt": "2026-12-09T23:05:49.000Z",
-      "firstSeenAt": "2026-12-09T23:59:02.602Z",
-      "outlets": 2,
-      "outletNames": [
-        "KFOR",
-        "Yahoo"
-      ],
-      "score": 1.97
     },
     {
       "id": "573222974ca7",
@@ -737,6 +695,23 @@
         "KOCO"
       ],
       "score": 1.88
+    },
+    {
+      "id": "af4947e404e2",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Dow plunges 1,300 points as inflation and rate hikes squeeze AI",
+      "url": "https://www.msn.com/en-us/news/money/dow-plunges-1300-points-as-inflation-and-rate-hikes-squeeze-ai/ar-AA2jhNMY",
+      "source": "USA TODAY on MSN",
+      "publishedAt": "2026-12-10T11:54:34.000Z",
+      "latestAt": "2026-12-10T19:56:27.000Z",
+      "firstSeenAt": "2026-12-10T20:02:29.224Z",
+      "outlets": 2,
+      "outletNames": [
+        "USA TODAY on MSN",
+        "The Spokesman-Review"
+      ],
+      "score": 1.73
     },
     {
       "id": "39ebf8c41935",
@@ -856,6 +831,23 @@
       "score": 1.4
     },
     {
+      "id": "e18cd3fe8e13",
+      "cat": "markets",
+      "kind": "news",
+      "title": "West Kelowna RCMP Wraps Up Project Circuit Breaker With 11 Arrests and 27 Tickets",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFVNZm5TQzZMbW9WS3NiWU9mcDNBWV9HX2ZOVW5iSVY2YVhvZzFXeHUya1Ywa0Q2Zk4zYjRjOWJUeml6dEN0Q1FXamI5ZjN0Q09Jekd1Z2Z6cFFBYkJLSDlwSVV5bEtSQzhMQXBNbGg2c3BPRlNUYnMxOG1laWkzdEY3OVB6QzdfY1dzWHpYeHd6YUx2WHV2a1BpWllZTmZD?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-09T20:55:00.000Z",
+      "latestAt": "2026-12-09T21:08:43.000Z",
+      "firstSeenAt": "2026-12-10T15:01:38.425Z",
+      "outlets": 2,
+      "outletNames": [
+        "Wisevoter",
+        "AM 1150"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "3cad8e0ef374",
       "cat": "hacks",
       "kind": "news",
@@ -873,31 +865,6 @@
         "BusinessMirror"
       ],
       "score": 2.84
-    },
-    {
-      "id": "b08691b8dd0a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "About 1.7 million passengers' passport data stolen in Changi Airport cybersecurity incident",
-      "url": "https://www.asiaone.com/singapore/changi-airport-passenger-data-stolen-cybersecurity-incident",
-      "source": "AsiaOne",
-      "publishedAt": "2026-12-09T19:49:00.000Z",
-      "latestAt": "2026-12-10T17:37:23.000Z",
-      "firstSeenAt": "2026-12-10T17:32:04.674Z",
-      "outlets": 10,
-      "outletNames": [
-        "AsiaOne",
-        "BBC",
-        "Newswire",
-        "Open Magazine",
-        "Startup Fortune",
-        "Livemint",
-        "MLQ.ai",
-        "Digg",
-        "3News",
-        "GBC Ghana Online"
-      ],
-      "score": 2.76
     },
     {
       "id": "43d303d9b057",
@@ -972,6 +939,25 @@
         "The Record from Recorded Future News",
         "SQ Magazine",
         "Hackread"
+      ],
+      "score": 2.34
+    },
+    {
+      "id": "4633d9b53c5f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattacks affecting unemployment claims and government paychecks in multiple states",
+      "url": "https://www.kcci.com/article/cyberattacks-unemployment-claims-government-paychecks/74666595",
+      "source": "KCCI 8 News",
+      "publishedAt": "2026-12-10T06:31:00.000Z",
+      "latestAt": "2026-12-10T11:33:00.000Z",
+      "firstSeenAt": "2026-12-10T19:47:32.947Z",
+      "outlets": 4,
+      "outletNames": [
+        "KCCI 8 News",
+        "Daily Press",
+        "PennLive",
+        "Orange County Register"
       ],
       "score": 2.34
     },
@@ -1119,23 +1105,6 @@
       "score": 1.87
     },
     {
-      "id": "d86eac488ffb",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nestle confirms cyberattack after hackers demand $80 million | World News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVdPN21GR0JIWkVidDdpekZ3a09ISEhOazM0aXVSSzFUR3hla01sMGxXR1J5MzdlaHVLU2FWYnJTZUtoREh5UFZxeXdKVTBSMDFqZ0VmU2tSVDJCalhwUHJsTnZHZVh2ZmU4X1R2ZWs0Y293dVJhRktrRDh5cXQzV183alBjQXN1Z3dvaE9FbUJ5R3JvX2F3aWJwM2k1dlRUVFNxTDFMTjZueXdkVEZ0aWM2amsxN0ZrUXlQdEtsb9IBxAFBVV95cUxQMEVhaVV2RnBtYnJpcFE1bGduWms0MFljRHVXdU1PVnd4d1N5bDVjNi1jekctRU5lb0kwbFVmT3VRNXVGaVRwUjFtdHFUWEczR092ekh3OVRXMWMxeG05a0FkaGVuZVM4SXM5OUNtZy1oajZ6dEszZU9KalRZSEUycGFQQ0VZLXBTY3BnUkl6ZXNtcjFEVFFhNV82dEwyb3V3WWhvUjBNdGROckVNRXNlcTYySWpIUFBCNzJHTnZrSTB5OTR1?oc=5",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-10T14:02:47.000Z",
-      "latestAt": "2026-12-10T17:26:25.000Z",
-      "firstSeenAt": "2026-12-10T19:47:32.947Z",
-      "outlets": 2,
-      "outletNames": [
-        "Hindustan Times",
-        "NDTV Profit"
-      ],
-      "score": 1.81
-    },
-    {
       "id": "4fe32d182ea2",
       "cat": "hacks",
       "kind": "news",
@@ -1221,23 +1190,6 @@
       "score": 1.73
     },
     {
-      "id": "4633d9b53c5f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattacks affecting unemployment claims and government paychecks in multiple states",
-      "url": "https://www.kcci.com/article/cyberattacks-unemployment-claims-government-paychecks/74666595",
-      "source": "KCCI 8 News",
-      "publishedAt": "2026-12-10T11:15:00.000Z",
-      "latestAt": "2026-12-10T11:32:00.000Z",
-      "firstSeenAt": "2026-12-10T19:47:32.947Z",
-      "outlets": 2,
-      "outletNames": [
-        "KCCI 8 News",
-        "Daily Press"
-      ],
-      "score": 1.72
-    },
-    {
       "id": "8f52c27836bb",
       "cat": "hacks",
       "kind": "news",
@@ -1268,23 +1220,6 @@
       "outletNames": [
         "FoodNavigator.com",
         "Confectionery News"
-      ],
-      "score": 1.71
-    },
-    {
-      "id": "41569e1b4257",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "No financial information accessed in BC post-secondary application portal data breach: officials",
-      "url": "https://www.msn.com/en-ca/news/other/no-financial-information-accessed-in-bc-post-secondary-application-portal-data-breach-officials/ar-AA2jeVxX",
-      "source": "CBC.ca on MSN",
-      "publishedAt": "2026-12-09T19:53:22.000Z",
-      "latestAt": "2026-12-10T03:59:57.000Z",
-      "firstSeenAt": "2026-12-10T04:29:43.322Z",
-      "outlets": 2,
-      "outletNames": [
-        "CBC.ca on MSN",
-        "Yahoo News Canada"
       ],
       "score": 1.71
     },
@@ -1469,23 +1404,6 @@
       "outlets": 1,
       "outletNames": [
         "Anadolu Ajansı"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "e18cd3fe8e13",
-      "cat": "markets",
-      "kind": "news",
-      "title": "West Kelowna RCMP Wraps Up Project Circuit Breaker With 11 Arrests and 27 Tickets",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFVNZm5TQzZMbW9WS3NiWU9mcDNBWV9HX2ZOVW5iSVY2YVhvZzFXeHUya1Ywa0Q2Zk4zYjRjOWJUeml6dEN0Q1FXamI5ZjN0Q09Jekd1Z2Z6cFFBYkJLSDlwSVV5bEtSQzhMQXBNbGg2c3BPRlNUYnMxOG1laWkzdEY3OVB6QzdfY1dzWHpYeHd6YUx2WHV2a1BpWllZTmZD?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "2026-12-09T20:55:00.000Z",
-      "latestAt": "2026-12-09T21:08:43.000Z",
-      "firstSeenAt": "2026-12-10T15:01:38.425Z",
-      "outlets": 2,
-      "outletNames": [
-        "Wisevoter",
-        "AM 1150"
       ],
       "score": 1.4
     },
@@ -1714,38 +1632,6 @@
       "score": 1.32
     },
     {
-      "id": "c82d8c047216",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjZ4LU0tZWduNGV3a1lQLTVkdC1kQktIbkN1YmFKX05sSFZHYV8xR2VWa0lnZHhDNmhsZVdsY2ROODFpSWVjRWFHOUd0TWtLdlFuSFRuM0doYXp6eXRHak5rZ19wRm1YYXRUcERjM09zNTBwVDFGRGY5WHBjblpkN0huekY3UVlhNmhGT0tLRHItdnlZ?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-09T19:52:30.000Z",
-      "latestAt": "2026-12-09T19:52:30.000Z",
-      "firstSeenAt": "2026-12-10T00:29:05.662Z",
-      "outlets": 1,
-      "outletNames": [
-        "The New York Times"
-      ],
-      "score": 1.29
-    },
-    {
-      "id": "3c44dbbe0b42",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Escaped man-eating tiger evades massive search operation in south India for fourth day",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYV8yNUV5RE0tdXhwOGxNa0xsTFU2dVZHUmhyaG5EZjA1VG5tR0dONzRqZUxvRlhlQjdzODJxLXpZdU9mOWVKWHlnZ0I0N2hkTTJXOWR0TngyU0VRd0VFUGpDZENvSllaMEhXLWJEMXJ5bVc1enZhRFlzNnJqS09oS2lCZkZXOHJDdi1tRVVTcXhqWThYbmJOYlF3dHBsS0lneC05Rkg1blNBTmNvV0wtWlYyOA?oc=5",
-      "source": "SSBCrack",
-      "publishedAt": "2026-12-09T20:02:13.000Z",
-      "latestAt": "2026-12-09T20:02:13.000Z",
-      "firstSeenAt": "2026-12-10T02:14:23.341Z",
-      "outlets": 1,
-      "outletNames": [
-        "SSBCrack"
-      ],
-      "score": 1.26
-    },
-    {
       "id": "6f19ea8fc32d",
       "cat": "hacks",
       "kind": "news",
@@ -1801,7 +1687,7 @@
       "url": "https://www.cnet.com/tech/microsoft-outlook-crash-was-the-biggest-tech-outage-of-2026-what-else-made-the-list/",
       "source": "CNET",
       "publishedAt": "2026-12-10T10:11:00.000Z",
-      "latestAt": "2026-12-10T10:11:00.000Z",
+      "latestAt": "2026-12-10T18:11:24.000Z",
       "firstSeenAt": "2026-12-10T18:32:09.786Z",
       "outlets": 1,
       "outletNames": [
@@ -1906,6 +1792,72 @@
       "score": 1.19
     },
     {
+      "id": "78692455cc9e",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Record El Niño could bring tornadoes, flooding to Florida this winter",
+      "url": "https://www.usatoday.com/story/news/state/2026/12/10/weather-el-nino-florida-winter-tornadoes-flooding-rain/93144361007/",
+      "source": "USA TODAY",
+      "publishedAt": "2026-12-10T03:34:00.000Z",
+      "latestAt": "2026-12-10T03:34:00.000Z",
+      "firstSeenAt": "2026-12-10T20:02:29.224Z",
+      "outlets": 1,
+      "outletNames": [
+        "USA TODAY"
+      ],
+      "score": 1.02,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
+    },
+    {
+      "id": "1f499ee62f08",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Eskom announces a 9-hour power outage in parts of Gauteng on Friday",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUGJKRzQwZW5GMkMyYVZLT181d1NiTnlrRE1lLUJiSXJOclItWmdxdk9CYnpoNjNIcWN5TlljOVM1UkpuLWNiM1pMT3lDbm52RjVtaHNhQlcwaGhXcHByZDJERkhOOTNHYzVCNGxOamFFUXpabkdqeW81Nm1Zc1pRcEJNWFE3c2xxS3JsR1d4RF9WMGdfREpEeGhmWi05ekNQQkRSVUtjTks?oc=5",
+      "source": "The South African",
+      "publishedAt": "2026-12-10T19:54:17.000Z",
+      "latestAt": "2026-12-10T19:54:17.000Z",
+      "firstSeenAt": "2026-12-10T20:02:29.224Z",
+      "outlets": 1,
+      "outletNames": [
+        "The South African"
+      ],
+      "score": 1
+    },
+    {
+      "id": "5ed3d6e712e2",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "CISA wants companies to plant decoys that catch AI hackers",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zWEVXN2tvdlpCbHdVZ0JaWXNOZGZ3dDBBMnZINEsxZlZBcjVJRW9yOHlpRDE3VkczSGJqRUlYOFRnendwTUEzRjBTR2lYVWlaUkE4bmtnYlNoNTlmbk5QRl9jOGY2ZTdnZFRUeHFDZWRoU09GUnBCc3ZWT05iOU0?oc=5",
+      "source": "Quartz",
+      "publishedAt": "2026-12-10T19:53:31.000Z",
+      "latestAt": "2026-12-10T19:53:31.000Z",
+      "firstSeenAt": "2026-12-10T20:02:29.224Z",
+      "outlets": 1,
+      "outletNames": [
+        "Quartz"
+      ],
+      "score": 1
+    },
+    {
+      "id": "8aad0ef96d95",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Why Is Inspire Medical (INSP) Stock Down Today? Market Selloff, Truist Target Cut",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTlVZFlnanZSakx3aXZSREF6QXF4SDVNSEhiVkM2azFwMXVBaWM3NEJsS3hMUkhPWWFfandYTE5FVUFrdXYzMW0xY0JnbFVLMmNSVlU2bUNsZDdOejRMM0RaZTJndWxVemo4ZGtUZ29DcHlvbGdlbzRPOUN1ZU5ITEdhc3g5N1B3VHNHWUJTQ01iVVBLYmV5WkFXU1p5UTNWbV9wTXhXMVRhbzZqU04wUWNTWXVsRUE?oc=5",
+      "source": "GuruFocus",
+      "publishedAt": "2026-12-10T19:51:03.000Z",
+      "latestAt": "2026-12-10T19:51:03.000Z",
+      "firstSeenAt": "2026-12-10T20:02:29.224Z",
+      "outlets": 1,
+      "outletNames": [
+        "GuruFocus"
+      ],
+      "score": 1
+    },
+    {
       "id": "7519cab3a493",
       "cat": "germs",
       "kind": "news",
@@ -1974,6 +1926,22 @@
       "score": 1
     },
     {
+      "id": "f5c34de4330e",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Escaped pigs run through gas station in England as customers scramble to herd them",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbEdiTF83QW9VNHhwWEpHSU0tMUZrSGx3eDV4OXYwWm9GX0hCdFV0WENmcE9VVU9KR2loYnBSUXMwZzJiWE96Y0w5VmhKT3Jad200ZkpEY0NySktxN0kxalpWRmNGZ2pEWXVPQkRJTVpta0M1RXFiekkxNDJwSFlSaTN3?oc=5",
+      "source": "The Cool Down",
+      "publishedAt": "2026-12-10T04:30:00.000Z",
+      "latestAt": "2026-12-10T04:30:00.000Z",
+      "firstSeenAt": "2026-12-10T04:44:47.773Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Cool Down"
+      ],
+      "score": 1
+    },
+    {
       "id": "d86213b966d9",
       "cat": "earth",
       "kind": "news",
@@ -2020,6 +1988,24 @@
         "The Sentinel - of this Land, for its People"
       ],
       "score": 0.76
+    },
+    {
+      "id": "a34fd26e12a5",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Weak mag. 2.4 earthquake - Kitsap County, 8.3 mi west of Edmonds, Snohomish County, Washington, United States, on Wednesday, Dec 9, 2026, at 06:29 pm (GMT -8)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVTV1d3JpR3F5NWJTS3R3a3gzUnRDcVlmVE1WNkpLVDBFeGRVejhUUzdXaDBMS1FuRFRXSV9rNlA2X2NLaUp3WXprajdmOWp5Q25LTC1meEducVNOMXBsR1A3RHc1U0xhU1FDZWs1b3B0WmxUYWtqVnhrT1l0VkpEOGR1QUJKcFl3cF9tMFVKXzJuQ2toWlNUcTdab3VvaWEzbWtFUUM0VEQyeUJ3ZHI2Q2s2cEdCLUtlUlZySFI4TQ?oc=5",
+      "source": "Volcano Discovery",
+      "publishedAt": "2026-12-10T02:39:37.000Z",
+      "latestAt": "2026-12-10T02:39:37.000Z",
+      "firstSeenAt": "2026-12-10T20:02:29.224Z",
+      "outlets": 1,
+      "outletNames": [
+        "Volcano Discovery"
+      ],
+      "score": 0.71,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     }
   ]
 }
