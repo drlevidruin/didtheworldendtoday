@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-10T05:59:59.808Z",
+  "buildTime": "2026-12-10T06:15:02.068Z",
   "etDate": "2026-12-10",
-  "etStamp": "2026-12-10 00:59 ET",
+  "etStamp": "2026-12-10 01:15 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -51,15 +51,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 907,
-  "lastSuccessAt": "2026-12-10T05:59:59.808Z",
+  "headlinesRead": 1334,
+  "lastSuccessAt": "2026-12-10T06:15:02.068Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 6,
+    "flights": 7,
     "weather": 5,
     "hacks": 45,
     "space": 4,
-    "grid": 7,
+    "grid": 6,
     "earth": 4,
     "internet": 12,
     "sun": 3,
@@ -78,8 +78,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 2,
-      "time": "2026-12-10T00:00:00.000Z",
+      "value": 2.33,
+      "time": "2026-12-10T03:00:00.000Z",
       "max24": 2.67
     },
     "asteroid": {
@@ -95,7 +95,7 @@
       "groundStops": [],
       "nationwide": false,
       "groundDelays": 0,
-      "closures": 2,
+      "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
@@ -183,81 +183,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 599,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 16 of 26 queries)",
-      "lastOkAt": "2026-12-10T05:59:59.808Z"
+      "count": 1012,
+      "error": null,
+      "lastOkAt": "2026-12-10T06:15:02.068Z"
     },
     "bing": {
       "ok": true,
-      "count": 277,
+      "count": 286,
       "error": null,
-      "lastOkAt": "2026-12-10T05:59:59.808Z"
+      "lastOkAt": "2026-12-10T06:15:02.068Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-10T03:14:38.008Z"
     },
     "hn": {
       "ok": true,
-      "count": 2,
+      "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-10T05:59:59.808Z"
+      "lastOkAt": "2026-12-10T06:15:02.068Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T05:59:59.808Z"
+      "lastOkAt": "2026-12-10T06:15:02.068Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T05:59:59.808Z"
+      "lastOkAt": "2026-12-10T06:15:02.068Z"
     },
     "jpl": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-10T05:59:59.808Z"
+      "lastOkAt": "2026-12-10T06:15:02.068Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T05:59:59.808Z"
+      "lastOkAt": "2026-12-10T06:15:02.068Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T05:59:59.808Z"
+      "lastOkAt": "2026-12-10T06:15:02.068Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-10T05:14:53.595Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-10T06:15:02.068Z"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T05:59:59.808Z"
+      "lastOkAt": "2026-12-10T06:15:02.068Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-10T05:59:59.808Z"
+      "lastOkAt": "2026-12-10T06:15:02.068Z"
     }
   },
   "stories": [
@@ -294,15 +293,16 @@
       "publishedAt": "2026-12-09T07:43:00.000Z",
       "latestAt": "2026-12-09T15:45:14.000Z",
       "firstSeenAt": "2026-12-09T16:10:53.030Z",
-      "outlets": 5,
+      "outlets": 6,
       "outletNames": [
         "The Florida Times-Union",
         "Yahoo",
         "Tallahassee Democrat",
         "Bradenton Herald",
-        "AOL"
+        "AOL",
+        "Treasure Coast News"
       ],
-      "score": 3.99
+      "score": 4.31
     },
     {
       "id": "e1c7765c803c",
@@ -323,6 +323,30 @@
         "Daily Maverick on MSN"
       ],
       "score": 3.54
+    },
+    {
+      "id": "sig:asteroid:2026-XE4:2026-12-11",
+      "cat": "space",
+      "kind": "signal",
+      "title": "Asteroid 2026 XE4 passes at 0.95 lunar distances, about the size of a bus",
+      "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XE4",
+      "source": "NASA/JPL",
+      "publishedAt": "2026-12-10T06:15:02.068Z",
+      "latestAt": "2026-12-10T06:15:02.068Z",
+      "firstSeenAt": "2026-12-10T06:15:02.068Z",
+      "outlets": 1,
+      "outletNames": [
+        "NASA/JPL"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "asteroid",
+        "des": "2026 XE4",
+        "ld": 0.953,
+        "sizeM": 7.1,
+        "size": "a bus",
+        "at": "2026-12-11T12:14:00.000Z"
+      }
     },
     {
       "id": "sig:asteroid:2026-XZ2:2026-12-09",
@@ -642,24 +666,6 @@
       "score": 2.19
     },
     {
-      "id": "abfbaa93416c",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage hits Pitt County Sheriff’s Office",
-      "url": "https://www.yahoo.com/news/articles/power-outage-hits-pitt-county-140537628.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-09T06:05:00.000Z",
-      "latestAt": "2026-12-09T14:23:00.000Z",
-      "firstSeenAt": "2026-12-09T15:25:40.360Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "WNCT",
-        "Wisevoter"
-      ],
-      "score": 2.18
-    },
-    {
       "id": "3f46d91e0a58",
       "cat": "internet",
       "kind": "news",
@@ -702,7 +708,7 @@
       "title": "NWS confirms total number of Alabama tornadoes over weekend",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGdkeVBlb1Y4eHNYeVVFdkRHSHpBcm9Td0dXcFpFbnFXaFlWMF8yZkZsZ2xNSzhTSXVOaXphS0VvRE54NWJueFgycV9xLTcyX1NFUlBYOHdYXzZKME9US0xySTBRdXI3XzVCdTBySzZra3hSaEg5cHdlRktqOElNaWNOZl9CZ2xKVVRKQmJsbkJIQTg0Wm1PVlJDQjg4T3ZCOG0xOFdpZjFCRUg3UWpEak0xSXBNTVd2c1dfdnRFZmVlQ2VNUlE?oc=5",
       "source": "Montgomery Advertiser",
-      "publishedAt": "2026-12-09T18:03:30.000Z",
+      "publishedAt": "2026-12-09T17:51:52.000Z",
       "latestAt": "2026-12-09T18:20:41.000Z",
       "firstSeenAt": "2026-12-09T18:11:17.425Z",
       "outlets": 2,
@@ -710,7 +716,7 @@
         "Montgomery Advertiser",
         "Gadsden Times"
       ],
-      "score": 2,
+      "score": 1.99,
       "quiet": true,
       "quietReason": "headline mentions tornadoes"
     },
@@ -1124,7 +1130,7 @@
       "url": "https://www.msn.com/en-us/news/other/wisconsin-unemployment-portal-offline-tonight-state-cites-maintenance-amid-cyberattack-re/ar-AA2jeIqX",
       "source": "WLUK FOX 11 on MSN",
       "publishedAt": "2026-12-09T18:16:42.000Z",
-      "latestAt": "2026-12-10T02:19:29.000Z",
+      "latestAt": "2026-12-10T02:22:59.000Z",
       "firstSeenAt": "2026-12-10T02:29:25.407Z",
       "outlets": 2,
       "outletNames": [
@@ -1147,23 +1153,6 @@
       "outletNames": [
         "TheStreet",
         "GBHackers News"
-      ],
-      "score": 1.73
-    },
-    {
-      "id": "a8c4df7f4c22",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "How hackers target banks and customer accounts",
-      "url": "https://www.graphic.com.gh/business/business-news/how-hackers-target-banks-and-customer-accounts.html",
-      "source": "Daily Graphic",
-      "publishedAt": "2026-12-09T06:05:00.000Z",
-      "latestAt": "2026-12-09T14:07:56.000Z",
-      "firstSeenAt": "2026-12-09T14:10:24.465Z",
-      "outlets": 2,
-      "outletNames": [
-        "Graphic Online",
-        "Daily Graphic"
       ],
       "score": 1.73
     },
@@ -1236,6 +1225,24 @@
       "score": 1.68
     },
     {
+      "id": "f4418f35b8ba",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwSFFEaWdsUG0tVzVnWXowS1lBZ2MwYXNMcHJjdHpDakFfX2FIMlFUUEZkc1ZLM0k2NmpObmxqWmhEZ29GMHhPQjJmQWZoOFhZQmRRaXA5QzloRzVkMlpJQVNfeUZPd3FKYnY1Qk1mSEQtUV91NnlNVTBn0gF_QVVfeXFMT1hCNEhsVmNGY2wxa0VfdC16NjBCblU2ZldFMVhlX3lFNU1MemNNbnFfcDdYNkEtWU0tZHVfaTJ1R2Q2YlJxM3RRMGlKc0pMYnV5THJpSm5tOXlIcVFCQ3l2RDZUSFcxb3ZadWZZUmtsMDF0OVg3TFdqczJudk14RQ?oc=5",
+      "source": "CNBC",
+      "publishedAt": "2026-12-09T08:41:12.000Z",
+      "latestAt": "2026-12-09T13:30:39.000Z",
+      "firstSeenAt": "2026-12-10T06:15:02.068Z",
+      "outlets": 3,
+      "outletNames": [
+        "CNBC",
+        "Dawan Africa",
+        "The Tech Buzz"
+      ],
+      "score": 1.66
+    },
+    {
       "id": "6aa961fa67f8",
       "cat": "weather",
       "kind": "news",
@@ -1304,23 +1311,6 @@
         "CryptoRank"
       ],
       "score": 1.45
-    },
-    {
-      "id": "0d749c868e2e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Government launches new cyber plan to make UK ‘harder target’ for hackers",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVUhZWkMxQ1VKWktEaTItTU55OEhTb3VwZVRFSU1aRF8xMFktcWlud1NkTEJNWDFZV01MQlJoZkJHcGVPbW1vVUhBUGwzX3FpVWJBOXYtUEZzMWtXaUdGdXBIX1BiY19ZYmNPY1B1b2dWQmVaM3BEVExaRi1TSThSRVpucDFIN05IdHA3dkc4U3lyRnI3RWo0NzdJWkg1MllZTXlSX0pEMTNzdGhQbFJCaEhMTEtqWjJGbWtRVVFLMDlfSFhJMjhnQ1RtZGNTS3N2Yl82Y0I0QVdqTXM?oc=5",
-      "source": "London Evening Standard",
-      "publishedAt": "2026-12-09T06:02:17.000Z",
-      "latestAt": "2026-12-09T17:09:00.000Z",
-      "firstSeenAt": "2026-12-09T22:43:47.870Z",
-      "outlets": 2,
-      "outletNames": [
-        "London Evening Standard",
-        "ITVX"
-      ],
-      "score": 1.44
     },
     {
       "id": "5f07f10c8747",
@@ -1676,22 +1666,6 @@
       "score": 1.34
     },
     {
-      "id": "c82d8c047216",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjZ4LU0tZWduNGV3a1lQLTVkdC1kQktIbkN1YmFKX05sSFZHYV8xR2VWa0lnZHhDNmhsZVdsY2ROODFpSWVjRWFHOUd0TWtLdlFuSFRuM0doYXp6eXRHak5rZ19wRm1YYXRUcERjM09zNTBwVDFGRGY5WHBjblpkN0huekY3UVlhNmhGT0tLRHItdnlZ?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-09T19:52:30.000Z",
-      "latestAt": "2026-12-09T19:52:30.000Z",
-      "firstSeenAt": "2026-12-10T00:29:05.662Z",
-      "outlets": 1,
-      "outletNames": [
-        "The New York Times"
-      ],
-      "score": 1.29
-    },
-    {
       "id": "3c44dbbe0b42",
       "cat": "animals",
       "kind": "news",
@@ -1722,6 +1696,22 @@
         "CBS News"
       ],
       "score": 1.21
+    },
+    {
+      "id": "7d0e4f9860d2",
+      "cat": "animals",
+      "kind": "news",
+      "title": "A massive hunt is underway in Tamil Nadu for escaped tiger T37 using diverse tracking methods",
+      "url": "https://www.indiatoday.in/india/video/massive-hunt-for-escaped-tiger-t37-in-tamil-nadu-ytvd-3058216-2026-12-10",
+      "source": "India Today",
+      "publishedAt": "2026-12-09T21:50:00.000Z",
+      "latestAt": "2026-12-09T21:50:00.000Z",
+      "firstSeenAt": "2026-12-10T06:15:02.068Z",
+      "outlets": 1,
+      "outletNames": [
+        "India Today"
+      ],
+      "score": 1.2
     },
     {
       "id": "8a6ae2e69d0c",
@@ -1792,6 +1782,22 @@
       "score": 1.03
     },
     {
+      "id": "147b9d67eebf",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Japan Airlines check-in system suffers major outage, disrupting security and boarding at Haneda Airport and airports across Japan",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMUlENG9QNUIycGJLOXlBUFFTMnRiUlN3STFfRjUzbEZRSGxFLUFGd2U5S1BPZU9yVklrODFpTTdMZ05fdWlTV3N1b0hXcXJISUNPazlKdXZIRUpVY1NRbUVzZmJ4WFJ3NUpZM1hUVVZ1WlpvNmVyZDBjMm5mcHc1WFZYUWQtYjVyMFZIMkxDMHM1QndPR254UHhUWnNTY3VubXJYQm9ObUhMRmNybXVWX0dOVEdiX3I3R2prZmdGOFhNbEx1NUU4bDhZbWFBWmhvdGgtQVloMEltMHhUc2dEWk1HR1pVVV81UzNOcA?oc=5",
+      "source": "Dimsum Daily",
+      "publishedAt": "2026-12-09T14:05:40.000Z",
+      "latestAt": "2026-12-09T14:05:40.000Z",
+      "firstSeenAt": "2026-12-10T06:15:02.068Z",
+      "outlets": 1,
+      "outletNames": [
+        "Dimsum Daily"
+      ],
+      "score": 1.02
+    },
+    {
       "id": "b692f6ec2f3c",
       "cat": "flights",
       "kind": "news",
@@ -1806,6 +1812,54 @@
         "Aju Press"
       ],
       "score": 1.02
+    },
+    {
+      "id": "c82d8c047216",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjZ4LU0tZWduNGV3a1lQLTVkdC1kQktIbkN1YmFKX05sSFZHYV8xR2VWa0lnZHhDNmhsZVdsY2ROODFpSWVjRWFHOUd0TWtLdlFuSFRuM0doYXp6eXRHak5rZ19wRm1YYXRUcERjM09zNTBwVDFGRGY5WHBjblpkN0huekY3UVlhNmhGT0tLRHItdnlZ?oc=5",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-09T08:03:16.000Z",
+      "latestAt": "2026-12-09T19:52:30.000Z",
+      "firstSeenAt": "2026-12-10T00:29:05.662Z",
+      "outlets": 1,
+      "outletNames": [
+        "The New York Times"
+      ],
+      "score": 1.02
+    },
+    {
+      "id": "86316c7919f5",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Tether’s Excess Reserves Decline to Just Over $6 Billion Following Crypto Market Selloff",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSFVyRnpwalVfZGhIR18tMGhjcWlKV0dGQWNsS2dsSzlyMzdWV255UVNOZXE5TWFia1lMOTVXcVNsbTV3emNISDhqajNFN0lzUTZlWW5oRC1JbzM1RnhPN0podE5icjg2TmF1OTNpODJvQVNaX0MwQWhRcHQ2bGM1NHJrTQ?oc=5",
+      "source": "Hokanews",
+      "publishedAt": "2026-12-10T06:10:00.000Z",
+      "latestAt": "2026-12-10T06:10:00.000Z",
+      "firstSeenAt": "2026-12-10T06:15:02.068Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hokanews"
+      ],
+      "score": 1
+    },
+    {
+      "id": "3d883b60e04c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Press Conference on Recent Cyberattack Scheduled for Thursday",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcTVWOUtVMjI0cGdfNHZRU3h1Y19CLW9ocUk1a25LVnp0ZzhVS0hsQ243dmpkcl9vaTNYdDJUbnc3R1VkcEpwaWpLUDlqc3dhNHdfS2hIUkVXRkFtN1BPNFZ0RVhhSnlXVUdmSUZDU21nNDhuckY3X3NnaGZfRm01ZmJQYnRQWE1GOVM2ZnBxaFc5ZWhEV21TTQ?oc=5",
+      "source": "tovima.com",
+      "publishedAt": "2026-12-10T06:05:04.000Z",
+      "latestAt": "2026-12-10T06:05:04.000Z",
+      "firstSeenAt": "2026-12-10T06:15:02.068Z",
+      "outlets": 1,
+      "outletNames": [
+        "tovima.com"
+      ],
+      "score": 1
     },
     {
       "id": "f5c34de4330e",
@@ -1888,38 +1942,6 @@
       "score": 1
     },
     {
-      "id": "91ae5c42cd36",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Rivian Shares Face Steeper Risks in Market Sell-Offs",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mY1hvbF9Kdmh4WU5jcUJWZkY4eEx4VGgzbFlVSG1RVTB1QVppNWFYNlFRanpiRDdvU2pUbDVFdzQzRDA3Vzg1ay1lbnRVM09Oc2RjSUI4bHJSQUFBQWRFZERTSWtVZWVvbmxWaVVR?oc=5",
-      "source": "Demokratis.co.id",
-      "publishedAt": "2026-12-09T13:37:44.000Z",
-      "latestAt": "2026-12-09T13:37:44.000Z",
-      "firstSeenAt": "2026-12-09T13:55:35.381Z",
-      "outlets": 1,
-      "outletNames": [
-        "Demokratis.co.id"
-      ],
-      "score": 1
-    },
-    {
-      "id": "eaf8e659baae",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Military joins search for escaped tiger that has closed Indian villages",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnVmSWdwLTVja21YWmF2NHBzWTVzM1VSYkppcXpkVld5WFg0MmxxU3VhVDBjektmTXBPU1JGVmFqNXY4dkZZbWpBYWlCYmpsMEFiWGYtRVJkdEllWHRMM3BaN0QwNUJnMmk3eklNWTgzRmNtOS1QcVVKMHZSYUlHN0FSTWZfN3NPU1Y5bHRn?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "publishedAt": "2026-12-09T11:39:59.000Z",
-      "latestAt": "2026-12-09T11:39:59.000Z",
-      "firstSeenAt": "2026-12-09T11:55:00.038Z",
-      "outlets": 1,
-      "outletNames": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
-      ],
-      "score": 1
-    },
-    {
       "id": "3e86f9dd536d",
       "cat": "earth",
       "kind": "news",
@@ -1934,22 +1956,6 @@
         "The Sentinel - of this Land, for its People"
       ],
       "score": 0.99
-    },
-    {
-      "id": "97b95247594c",
-      "cat": "space",
-      "kind": "news",
-      "title": "Asteroids thought to have brought water to Earth cooked up their own carbon",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdGJydmxycFZDaDAtajVpMndjcmJhQVdWNjlwV0lOOU9jQ0NoczROVVpDS3I2VkM1V19HSnhNLU9nUnc1bm95Vzh0UHJYcS1sOEhrSDNPOEUyN1lnUGJ2c3gwZzNIejFGY3hMOUVaUGtiNGs3bXpZNDVkdUtuYTZzZEFLRjJObWFXMFRRQVg3NDJ4eHJVM1JwUDlEZ3JmV1da?oc=5",
-      "source": "YaleNews",
-      "publishedAt": "2026-12-09T19:00:00.000Z",
-      "latestAt": "2026-12-09T19:00:00.000Z",
-      "firstSeenAt": "2026-12-09T20:13:21.743Z",
-      "outlets": 1,
-      "outletNames": [
-        "YaleNews"
-      ],
-      "score": 0.98
     },
     {
       "id": "4c288111adfa",
