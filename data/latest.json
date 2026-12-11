@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-11T18:51:17.194Z",
+  "buildTime": "2026-12-11T19:06:20.015Z",
   "etDate": "2026-12-11",
-  "etStamp": "2026-12-11 13:51 ET",
+  "etStamp": "2026-12-11 14:06 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -45,18 +45,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1276,
-  "lastSuccessAt": "2026-12-11T18:51:17.194Z",
+  "headlinesRead": 303,
+  "lastSuccessAt": "2026-12-11T19:06:20.015Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 56,
+    "hacks": 57,
     "flights": 4,
     "earth": 4,
     "internet": 5,
-    "grid": 5,
-    "animals": 4,
+    "grid": 4,
     "markets": 7,
     "germs": 4,
+    "animals": 4,
     "weather": 10,
     "space": 1
   },
@@ -177,20 +177,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 1027,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-11T18:51:17.194Z"
     },
     "bing": {
       "ok": true,
-      "count": 210,
-      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-11T18:51:17.194Z"
+      "count": 266,
+      "error": null,
+      "lastOkAt": "2026-12-11T19:06:20.015Z"
     },
     "gdelt": {
       "ok": false,
@@ -202,55 +202,56 @@
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-11T18:51:17.194Z"
+      "lastOkAt": "2026-12-11T19:06:20.015Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T18:51:17.194Z"
+      "lastOkAt": "2026-12-11T19:06:20.015Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T18:51:17.194Z"
+      "lastOkAt": "2026-12-11T19:06:20.015Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T18:51:17.194Z"
+      "lastOkAt": "2026-12-11T19:06:20.015Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T18:51:17.194Z"
+      "lastOkAt": "2026-12-11T19:06:20.015Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T18:51:17.194Z"
+      "lastOkAt": "2026-12-11T19:06:20.015Z"
     },
     "x": {
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T18:51:17.194Z"
+      "lastOkAt": "2026-12-11T18:51:17.194Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T18:51:17.194Z"
+      "lastOkAt": "2026-12-11T19:06:20.015Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T18:51:17.194Z"
+      "lastOkAt": "2026-12-11T19:06:20.015Z"
     }
   },
   "stories": [
@@ -361,29 +362,6 @@
       "score": 4.12
     },
     {
-      "id": "sig:faa-stop:TEB:2026-12-10",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TEB (airport volume)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-10T19:02:17.283Z",
-      "latestAt": "2026-12-10T19:02:17.283Z",
-      "firstSeenAt": "2026-12-10T19:02:17.283Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TEB",
-        "hub": false,
-        "nationwide": false,
-        "reason": "airport volume"
-      }
-    },
-    {
       "id": "148714a5eed2",
       "cat": "earth",
       "kind": "news",
@@ -436,26 +414,6 @@
         "Bangladesh Post"
       ],
       "score": 2.54
-    },
-    {
-      "id": "8bfb8cfe2355",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
-      "url": "https://apnews.com/article/india-tiger-escape-memes-901ad2be7bbbec1633e7a31adffcaa13",
-      "source": "Associated Press News",
-      "publishedAt": "2026-12-10T18:52:00.000Z",
-      "latestAt": "2026-12-11T15:12:57.000Z",
-      "firstSeenAt": "2026-12-11T11:04:56.919Z",
-      "outlets": 5,
-      "outletNames": [
-        "Associated Press News",
-        "Yahoo",
-        "Hartford Courant",
-        "Boston Herald",
-        "ABC News"
-      ],
-      "score": 2.42
     },
     {
       "id": "6bda376559dc",
@@ -528,6 +486,40 @@
       "score": 1.99
     },
     {
+      "id": "dfd5e0f529fd",
+      "cat": "earth",
+      "kind": "news",
+      "title": "4.8-Magnitude Earthquake Hits Arunachal Pradesh, Tremors Felt in Assam",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWlxS3owZ2Z5LXFXdUMtTlhiaXBjcjhQNTBpd0tLSTRLX0FqLUhWdkc0Rm9BRjVrUXlzZTAtUm5jSkFmak9wNmdQR2I5S0pUcC1BS2dlY1V1VVVjbU1iaDUxa2tqaG80eFdSRm0tTksydk9DM04tRnB2dzVHOHUxMFBsd0MtTTZ5ZGVJOWJoY3EtWDNPNEktd185c1REY1ViY2lnc1dLSGxLN1FMLXFFTmtUVk5hZ9IBuwFBVV95cUxQdUVIdWNzLTZCTElnR3JFc3h3aTl3YTVBdmI0anBlaDJkd2FoaVVyaHFTdFlLdEJLUnAxN3dwMXJtZ2V2MzYxRGhPMm1zOXFDME0wOGpudzZSWTNVdkRuMXpwelBPVGg5RERUUkc3dElpOHhpaGpMMVFDR0JGS1RFQlhNczFTbHpDbXRYTjJ5c3JqNEZxLVRMMVpZRWlBbU9ZMkpwVTFHNV82dTBUTHFjZ1JXT0gtQ2NvWUpN?oc=5",
+      "source": "Deccan Chronicle",
+      "publishedAt": "2026-12-11T10:55:52.000Z",
+      "latestAt": "2026-12-11T13:41:00.000Z",
+      "firstSeenAt": "2026-12-11T11:04:56.919Z",
+      "outlets": 2,
+      "outletNames": [
+        "Deccan Chronicle",
+        "Mid-Day"
+      ],
+      "score": 1.99
+    },
+    {
+      "id": "7b234bd39460",
+      "cat": "grid",
+      "kind": "news",
+      "title": "AEP reports power outage near Kibler and Main on Dec. 11",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGhhX0ZsNWQwUFJmTHU5amdSeDc0TjM0UUNiV2g0QkdMd1I5b2V0ajhVNTF2LXRkT0ZmUHI0RDNBOHF5cVRWZ3lGVGRFZ1kwUktjT1AwWmR1UHNWczlEVDZ2NmxOTG9YTGx5eUIydzRHX2xnbVdCdlZwOUVpYnN2WllGMzdpYzlUVXhJYXpINWNlTFB5UUVnV2d2VUg4UQ?oc=5",
+      "source": "Bluffton Icon",
+      "publishedAt": "2026-12-11T13:37:25.000Z",
+      "latestAt": "2026-12-11T13:48:46.000Z",
+      "firstSeenAt": "2026-12-11T14:05:30.408Z",
+      "outlets": 2,
+      "outletNames": [
+        "Bluffton Icon",
+        "cedarnews.net"
+      ],
+      "score": 1.98
+    },
+    {
       "id": "e8e0e17fa168",
       "cat": "hacks",
       "kind": "news",
@@ -591,40 +583,6 @@
       "score": 3.26
     },
     {
-      "id": "dfd5e0f529fd",
-      "cat": "earth",
-      "kind": "news",
-      "title": "4.8-Magnitude Earthquake Hits Arunachal Pradesh, Tremors Felt in Assam",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWlxS3owZ2Z5LXFXdUMtTlhiaXBjcjhQNTBpd0tLSTRLX0FqLUhWdkc0Rm9BRjVrUXlzZTAtUm5jSkFmak9wNmdQR2I5S0pUcC1BS2dlY1V1VVVjbU1iaDUxa2tqaG80eFdSRm0tTksydk9DM04tRnB2dzVHOHUxMFBsd0MtTTZ5ZGVJOWJoY3EtWDNPNEktd185c1REY1ViY2lnc1dLSGxLN1FMLXFFTmtUVk5hZ9IBuwFBVV95cUxQdUVIdWNzLTZCTElnR3JFc3h3aTl3YTVBdmI0anBlaDJkd2FoaVVyaHFTdFlLdEJLUnAxN3dwMXJtZ2V2MzYxRGhPMm1zOXFDME0wOGpudzZSWTNVdkRuMXpwelBPVGg5RERUUkc3dElpOHhpaGpMMVFDR0JGS1RFQlhNczFTbHpDbXRYTjJ5c3JqNEZxLVRMMVpZRWlBbU9ZMkpwVTFHNV82dTBUTHFjZ1JXT0gtQ2NvWUpN?oc=5",
-      "source": "Deccan Chronicle",
-      "publishedAt": "2026-12-11T10:55:52.000Z",
-      "latestAt": "2026-12-11T13:41:00.000Z",
-      "firstSeenAt": "2026-12-11T11:04:56.919Z",
-      "outlets": 2,
-      "outletNames": [
-        "Deccan Chronicle",
-        "Mid-Day"
-      ],
-      "score": 1.99
-    },
-    {
-      "id": "7b234bd39460",
-      "cat": "grid",
-      "kind": "news",
-      "title": "AEP reports power outage near Kibler and Main on Dec. 11",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGhhX0ZsNWQwUFJmTHU5amdSeDc0TjM0UUNiV2g0QkdMd1I5b2V0ajhVNTF2LXRkT0ZmUHI0RDNBOHF5cVRWZ3lGVGRFZ1kwUktjT1AwWmR1UHNWczlEVDZ2NmxOTG9YTGx5eUIydzRHX2xnbVdCdlZwOUVpYnN2WllGMzdpYzlUVXhJYXpINWNlTFB5UUVnV2d2VUg4UQ?oc=5",
-      "source": "Bluffton Icon",
-      "publishedAt": "2026-12-11T13:37:25.000Z",
-      "latestAt": "2026-12-11T13:48:46.000Z",
-      "firstSeenAt": "2026-12-11T14:05:30.408Z",
-      "outlets": 2,
-      "outletNames": [
-        "Bluffton Icon",
-        "cedarnews.net"
-      ],
-      "score": 1.98
-    },
-    {
       "id": "d5286314e404",
       "cat": "germs",
       "kind": "news",
@@ -674,23 +632,6 @@
         "Yahoo"
       ],
       "score": 1.72
-    },
-    {
-      "id": "80434696ee21",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Pinpoint Alert Day: WA power outage tracker",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON24xTDdKUkxseVpjVmhkakkzTHMxTHE4NUF4d1AwNmFPMEVoaE1jRWV4clFydXlrcjBheGdwb05wUmJPYk1nUUo1WVlTblhyc3hsQnJPenJwTUV2NEU5ei1adFZEUGRVTzZ3WDBFU3ZJTnhpM01uTkM0WTNHZS1PVFhHU216QU1idGxaenFHUUhxNERNOEE?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-10T18:58:23.000Z",
-      "latestAt": "2026-12-11T06:29:00.000Z",
-      "firstSeenAt": "2026-12-11T05:19:12.279Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "KIRO 7 News Seattle"
-      ],
-      "score": 1.66
     },
     {
       "id": "31573992786c",
@@ -839,6 +780,54 @@
         "Ynetnews"
       ],
       "score": 1.38
+    },
+    {
+      "id": "e20991a3ae18",
+      "cat": "weather",
+      "kind": "news",
+      "title": "VT Headlines: Lake Champlain at record high water temperature",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQXzU5dGdTZlpzRVhtbzBZeDl5b2ZlM291eXNoRkQ2ZWJ0TWVHbGZGU09yV3YteHRfWm11SE12YWY3VDZfcHpISGlFV003RDhpMVMtT2tqYUJpN29NMFdBRmpPS05NODBUVnJLaTVHSEVxX1I0bmc5eVhoYjN4YlZiWnJlUkhDOFpEcUc2WFF1V1ZoSkpLbHdXQjZ1d9IBoAFBVV95cUxObk9jRTZORERYNzdCdGw0cVBTUDRaMFlOYlByNjR0aDhYemJHMVd5MndGRzNXTHhqaVBHTEpIaW8xUk8xcXltT3pOemM2YlktSG1DWHU5NEVHLVNjdkstVTdqR3luaGxJNDlqazMzU2NwcHZieHNLbjJ4bENWVnRodUNLLU1qX0RKanBOcDNrUko0eXlnaUtLTm44VVR0Wk1x?oc=5",
+      "source": "Vermont Daily Chronicle",
+      "publishedAt": "2026-12-11T16:31:30.000Z",
+      "latestAt": "2026-12-11T16:31:30.000Z",
+      "firstSeenAt": "2026-12-11T17:36:01.556Z",
+      "outlets": 1,
+      "outletNames": [
+        "Vermont Daily Chronicle"
+      ],
+      "score": 1.37
+    },
+    {
+      "id": "359e1cc3d178",
+      "cat": "weather",
+      "kind": "news",
+      "title": "DeBriefed 11 December 2026: Record heat in 2027 | IPCC skirts financial ‘precipice’ | Panama and the ‘petroleum mafia’",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcURBbG1ycENOTlFjcFN5X0ZRaXZyaUZjOFl5SHc3bW5sRGs4ajlJTXJ4UmRxQXJqUjBrQkF3eUQzMmpMZEFiWXY3SzRTcVpoeU93Tlg0a0x2LUprS05pN2w2ZUY3U3VnVHp6bXZrWjJSMkI5aTJVYXhiT0RVQlFjQjRCdklfVXRfMktjcERlc0ZHcXBmM2RRMVBPN0VJQmdyTVd5VWlpbjFXUGQxMmhaYWoxQm9LUFBvU25zMg?oc=5",
+      "source": "Carbon Brief",
+      "publishedAt": "2026-12-11T14:47:31.000Z",
+      "latestAt": "2026-12-11T14:47:31.000Z",
+      "firstSeenAt": "2026-12-11T16:05:48.136Z",
+      "outlets": 1,
+      "outletNames": [
+        "Carbon Brief"
+      ],
+      "score": 1.37
+    },
+    {
+      "id": "3ab5dfb6a1f1",
+      "cat": "internet",
+      "kind": "news",
+      "title": "2026 in review: Microsoft, YouTube, Meta lead biggest service outages globally, says Ookla",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYXl0bkJWUXlCSHlQcVgyY25sOUdZcU50OWR3OFY1N3UxbXVhUmpXVFYwVXFNSU5BQzM0WEpyRWRrdFZESm42Und3cG1FV01udWdiNE93TUxwanpybkxlVHJpd0h2Mi1RSnRHY3cwZ2Znd1hIZk5fQlBaTm5HWjlERU4telI5cHRubGhYU0pvaWNQSVdmUHV3WV9QTVgxVC1CWDlnNElqczl1T25ISkUtSU5IckZKT2ViNmhKOUZiYWw5V0R2blVWX1kwbUQ0RFVIbVpJeGN3eDhvaTZsR0otZ1dmVHlRdjcweXIyWER3dTjSAfABQVVfeXFMTWF5dG5CVlF5Qkh5UHFYMmNubDlHWXFOdDlkdzhWNTd1MW11YVJqV1RWMFVxTUlOQUMzNFhKckVka3RWREpuNlJ3d3BtRVdNbnVnYjRPd01McGp6cm5MZVRyaXdIdjItUUp0R2N3MGdmZ3dYSGZOX0JQWk5uR1o5REVOLXpSOXB0bmxoWFNKb2ljUElXZlB1d1lfUE1YMVQtQlg5ZzRJanM5dU9uSEpFLUlOSHJGSk9lYjZoSjlGYmFsOVdEdm5VVl9ZMG1ENERVSG1aSXhjd3g4b2k2bEdKLWdXZlR5UXY3MHlyMlhEd3U4?oc=5",
+      "source": "ET Telecom",
+      "publishedAt": "2026-12-11T05:43:58.000Z",
+      "latestAt": "2026-12-11T05:43:58.000Z",
+      "firstSeenAt": "2026-12-11T07:04:20.729Z",
+      "outlets": 1,
+      "outletNames": [
+        "ET Telecom"
+      ],
+      "score": 1.37
     },
     {
       "id": "595dbd08da92",
@@ -1556,38 +1545,6 @@
       "score": 1.38
     },
     {
-      "id": "d4114aee09a6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "CYFIRMA Reports Record 1,439 Ransomware Claims in November 2026 · cyber.hendryadrian.com",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9KYXhsZ1NoRzJfdV9IbDFZTUVVN0lSdzE1cXg5Ml9tejNsN3QyamdfaUdKYnhGamtwYnFZ?oc=5",
-      "source": "Howl.Link",
-      "publishedAt": "2026-12-10T18:56:26.000Z",
-      "latestAt": "2026-12-10T18:56:26.000Z",
-      "firstSeenAt": "2026-12-10T19:47:32.947Z",
-      "outlets": 1,
-      "outletNames": [
-        "Howl.Link"
-      ],
-      "score": 1.38
-    },
-    {
-      "id": "e20991a3ae18",
-      "cat": "weather",
-      "kind": "news",
-      "title": "VT Headlines: Lake Champlain at record high water temperature",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQXzU5dGdTZlpzRVhtbzBZeDl5b2ZlM291eXNoRkQ2ZWJ0TWVHbGZGU09yV3YteHRfWm11SE12YWY3VDZfcHpISGlFV003RDhpMVMtT2tqYUJpN29NMFdBRmpPS05NODBUVnJLaTVHSEVxX1I0bmc5eVhoYjN4YlZiWnJlUkhDOFpEcUc2WFF1V1ZoSkpLbHdXQjZ1d9IBoAFBVV95cUxObk9jRTZORERYNzdCdGw0cVBTUDRaMFlOYlByNjR0aDhYemJHMVd5MndGRzNXTHhqaVBHTEpIaW8xUk8xcXltT3pOemM2YlktSG1DWHU5NEVHLVNjdkstVTdqR3luaGxJNDlqazMzU2NwcHZieHNLbjJ4bENWVnRodUNLLU1qX0RKanBOcDNrUko0eXlnaUtLTm44VVR0Wk1x?oc=5",
-      "source": "Vermont Daily Chronicle",
-      "publishedAt": "2026-12-11T16:31:30.000Z",
-      "latestAt": "2026-12-11T16:31:30.000Z",
-      "firstSeenAt": "2026-12-11T17:36:01.556Z",
-      "outlets": 1,
-      "outletNames": [
-        "Vermont Daily Chronicle"
-      ],
-      "score": 1.37
-    },
-    {
       "id": "89bf57b2aea7",
       "cat": "hacks",
       "kind": "news",
@@ -1600,38 +1557,6 @@
       "outlets": 1,
       "outletNames": [
         "Yahoo"
-      ],
-      "score": 1.37
-    },
-    {
-      "id": "359e1cc3d178",
-      "cat": "weather",
-      "kind": "news",
-      "title": "DeBriefed 11 December 2026: Record heat in 2027 | IPCC skirts financial ‘precipice’ | Panama and the ‘petroleum mafia’",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcURBbG1ycENOTlFjcFN5X0ZRaXZyaUZjOFl5SHc3bW5sRGs4ajlJTXJ4UmRxQXJqUjBrQkF3eUQzMmpMZEFiWXY3SzRTcVpoeU93Tlg0a0x2LUprS05pN2w2ZUY3U3VnVHp6bXZrWjJSMkI5aTJVYXhiT0RVQlFjQjRCdklfVXRfMktjcERlc0ZHcXBmM2RRMVBPN0VJQmdyTVd5VWlpbjFXUGQxMmhaYWoxQm9LUFBvU25zMg?oc=5",
-      "source": "Carbon Brief",
-      "publishedAt": "2026-12-11T14:47:31.000Z",
-      "latestAt": "2026-12-11T14:47:31.000Z",
-      "firstSeenAt": "2026-12-11T16:05:48.136Z",
-      "outlets": 1,
-      "outletNames": [
-        "Carbon Brief"
-      ],
-      "score": 1.37
-    },
-    {
-      "id": "3ab5dfb6a1f1",
-      "cat": "internet",
-      "kind": "news",
-      "title": "2026 in review: Microsoft, YouTube, Meta lead biggest service outages globally, says Ookla",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYXl0bkJWUXlCSHlQcVgyY25sOUdZcU50OWR3OFY1N3UxbXVhUmpXVFYwVXFNSU5BQzM0WEpyRWRrdFZESm42Und3cG1FV01udWdiNE93TUxwanpybkxlVHJpd0h2Mi1RSnRHY3cwZ2Znd1hIZk5fQlBaTm5HWjlERU4telI5cHRubGhYU0pvaWNQSVdmUHV3WV9QTVgxVC1CWDlnNElqczl1T25ISkUtSU5IckZKT2ViNmhKOUZiYWw5V0R2blVWX1kwbUQ0RFVIbVpJeGN3eDhvaTZsR0otZ1dmVHlRdjcweXIyWER3dTjSAfABQVVfeXFMTWF5dG5CVlF5Qkh5UHFYMmNubDlHWXFOdDlkdzhWNTd1MW11YVJqV1RWMFVxTUlOQUMzNFhKckVka3RWREpuNlJ3d3BtRVdNbnVnYjRPd01McGp6cm5MZVRyaXdIdjItUUp0R2N3MGdmZ3dYSGZOX0JQWk5uR1o5REVOLXpSOXB0bmxoWFNKb2ljUElXZlB1d1lfUE1YMVQtQlg5ZzRJanM5dU9uSEpFLUlOSHJGSk9lYjZoSjlGYmFsOVdEdm5VVl9ZMG1ENERVSG1aSXhjd3g4b2k2bEdKLWdXZlR5UXY3MHlyMlhEd3U4?oc=5",
-      "source": "ET Telecom",
-      "publishedAt": "2026-12-11T05:43:58.000Z",
-      "latestAt": "2026-12-11T05:43:58.000Z",
-      "firstSeenAt": "2026-12-11T07:04:20.729Z",
-      "outlets": 1,
-      "outletNames": [
-        "ET Telecom"
       ],
       "score": 1.37
     },
@@ -1893,6 +1818,38 @@
       "score": 1.24
     },
     {
+      "id": "91fd873b5313",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
+      "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-11T10:49:00.000Z",
+      "latestAt": "2026-12-11T10:49:00.000Z",
+      "firstSeenAt": "2026-12-11T19:06:20.015Z",
+      "outlets": 1,
+      "outletNames": [
+        "Al Jazeera"
+      ],
+      "score": 1.21
+    },
+    {
+      "id": "318a4968a2a4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Leaked memo reveals full scale of Woolworths store chaos after massive cyber attack",
+      "url": "https://www.theaustralian.com.au/business/leaked-memo-reveals-full-scale-of-woolworths-store-chaos-after-massive-cyber-attack/news-story/2cd1f447a5d436dea5dc5fd63652c8bb",
+      "source": "The Australian",
+      "publishedAt": "2026-12-10T19:16:00.000Z",
+      "latestAt": "2026-12-10T19:16:00.000Z",
+      "firstSeenAt": "2026-12-11T04:33:52.544Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Australian"
+      ],
+      "score": 1.18
+    },
+    {
       "id": "197a02076926",
       "cat": "flights",
       "kind": "news",
@@ -2003,6 +1960,38 @@
         "Demócrata"
       ],
       "score": 1
+    },
+    {
+      "id": "aa46dce22187",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Vandalur Zoo Tiger Darted, Escapes Into Dense Bushes",
+      "url": "https://www.deccanchronicle.com/nation/vandalur-tiger-struck-by-tranquiliser-dart-flees-back-into-dense-forest-2012835",
+      "source": "Deccan Chronicle",
+      "publishedAt": "2026-12-10T20:32:00.000Z",
+      "latestAt": "2026-12-10T20:32:00.000Z",
+      "firstSeenAt": "2026-12-11T04:33:52.544Z",
+      "outlets": 1,
+      "outletNames": [
+        "Deccan Chronicle"
+      ],
+      "score": 0.87
+    },
+    {
+      "id": "eedf6d3db759",
+      "cat": "flights",
+      "kind": "news",
+      "title": "SpiceJet flights grounded until December 17 despite ₹5,500 cr infusion",
+      "url": "https://www.newsbytesapp.com/news/business/spicejet-flights-grounded-until-december-17-despite-rs5500-cr-infusion/tldr",
+      "source": "NewsBytes",
+      "publishedAt": "2026-12-11T06:06:00.000Z",
+      "latestAt": "2026-12-11T06:06:00.000Z",
+      "firstSeenAt": "2026-12-11T19:06:20.015Z",
+      "outlets": 1,
+      "outletNames": [
+        "NewsBytes"
+      ],
+      "score": 0.78
     }
   ]
 }
