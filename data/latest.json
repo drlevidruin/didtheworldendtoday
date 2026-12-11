@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-11T03:48:48.064Z",
+  "buildTime": "2026-12-11T04:03:49.547Z",
   "etDate": "2026-12-10",
-  "etStamp": "2026-12-10 22:48 ET",
+  "etStamp": "2026-12-10 23:03 ET",
   "score": 86,
   "fired": [
     "flights",
@@ -52,8 +52,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1421,
-  "lastSuccessAt": "2026-12-11T03:48:48.064Z",
+  "headlinesRead": 794,
+  "lastSuccessAt": "2026-12-11T04:03:49.547Z",
   "rollingFallback": false,
   "cats": {
     "flights": 9,
@@ -184,80 +184,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1097,
-      "error": null,
-      "lastOkAt": "2026-12-11T03:48:48.064Z"
+      "count": 471,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 12 of 26 queries)",
+      "lastOkAt": "2026-12-11T04:03:49.547Z"
     },
     "bing": {
       "ok": true,
-      "count": 289,
+      "count": 291,
       "error": null,
-      "lastOkAt": "2026-12-11T03:48:48.064Z"
+      "lastOkAt": "2026-12-11T04:03:49.547Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-11T02:33:31.677Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-11T03:48:48.064Z"
+      "lastOkAt": "2026-12-11T04:03:49.547Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T03:48:48.064Z"
+      "lastOkAt": "2026-12-11T04:03:49.547Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T03:48:48.064Z"
+      "lastOkAt": "2026-12-11T04:03:49.547Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T03:48:48.064Z"
+      "lastOkAt": "2026-12-11T04:03:49.547Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T03:48:48.064Z"
+      "lastOkAt": "2026-12-11T04:03:49.547Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T03:48:48.064Z"
+      "lastOkAt": "2026-12-11T04:03:49.547Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T03:48:48.064Z"
+      "lastOkAt": "2026-12-11T03:48:48.064Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 27,
       "error": null,
-      "lastOkAt": "2026-12-11T03:48:48.064Z"
+      "lastOkAt": "2026-12-11T04:03:49.547Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T03:48:48.064Z"
+      "lastOkAt": "2026-12-11T04:03:49.547Z"
     }
   },
   "stories": [
@@ -556,6 +557,34 @@
       "score": 3.3
     },
     {
+      "id": "f7c4efc86b5b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Foreign Adversary Hacked Two US Cyber Command Networks, NBC Reports",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-10/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports",
+      "source": "U.S. News & World Report",
+      "publishedAt": "2026-12-10T04:11:00.000Z",
+      "latestAt": "2026-12-11T04:02:10.000Z",
+      "firstSeenAt": "2026-12-10T18:32:09.786Z",
+      "outlets": 10,
+      "outletNames": [
+        "Yahoo",
+        "The Jerusalem Post",
+        "Forbes",
+        "MSN",
+        "shattered.io",
+        "U.S. News & World Report",
+        "MLQ.ai",
+        "@Reuters on X",
+        "Reuters",
+        "The SOFX Report"
+      ],
+      "xUrl": "https://x.com/Reuters/status/2131139508716343539",
+      "trending": 200,
+      "trendTerm": "us cyber command hacked",
+      "score": 3.29
+    },
+    {
       "id": "919e8a6cf282",
       "cat": "hacks",
       "kind": "news",
@@ -574,24 +603,6 @@
         "TechRadar"
       ],
       "score": 3.2
-    },
-    {
-      "id": "ec532be6b4ab",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Greece trying to ‘plug holes’ after major cyberattack",
-      "url": "https://www.channelnewsasia.com/world/greece-cyberattack-tax-logins-foreign-justice-ministries-6702021",
-      "source": "CNA",
-      "publishedAt": "2026-12-10T04:34:00.000Z",
-      "latestAt": "2026-12-10T14:00:47.000Z",
-      "firstSeenAt": "2026-12-10T12:31:10.191Z",
-      "outlets": 3,
-      "outletNames": [
-        "Macau Business",
-        "CNA",
-        "The Malaysian Reserve"
-      ],
-      "score": 3.14
     },
     {
       "id": "4b202e880356",
@@ -849,6 +860,24 @@
       "score": 1.39
     },
     {
+      "id": "ec532be6b4ab",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Greece trying to ‘plug holes’ after major cyberattack",
+      "url": "https://www.channelnewsasia.com/world/greece-cyberattack-tax-logins-foreign-justice-ministries-6702021",
+      "source": "CNA",
+      "publishedAt": "2026-12-10T04:34:00.000Z",
+      "latestAt": "2026-12-10T14:00:47.000Z",
+      "firstSeenAt": "2026-12-10T12:31:10.191Z",
+      "outlets": 3,
+      "outletNames": [
+        "Macau Business",
+        "CNA",
+        "The Malaysian Reserve"
+      ],
+      "score": 3.14
+    },
+    {
       "id": "db5ef6c9c0eb",
       "cat": "hacks",
       "kind": "news",
@@ -911,28 +940,6 @@
       "score": 2.85
     },
     {
-      "id": "f7c4efc86b5b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
-      "url": "https://www.yahoo.com/news/us/articles/foreign-hackers-reportedly-breached-u-174735084.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-10T09:47:00.000Z",
-      "latestAt": "2026-12-11T00:25:35.000Z",
-      "firstSeenAt": "2026-12-10T18:32:09.786Z",
-      "outlets": 5,
-      "outletNames": [
-        "Yahoo",
-        "The Jerusalem Post",
-        "Forbes",
-        "MSN",
-        "shattered.io"
-      ],
-      "trending": 200,
-      "trendTerm": "us cyber command hacked",
-      "score": 2.84
-    },
-    {
       "id": "fcb846a820c8",
       "cat": "hacks",
       "kind": "news",
@@ -940,7 +947,7 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gek5SWjQ4dXdRSWNSNmp4aklvT0RoVHB5RE4wYXhidTY0WmlZQ1VFM1pLSlpaR3kzY1plQjk1VVRHR21NX0VfUFNsOTg5LXNicXc3SWZfWlQ1NDlpbmtGZkptV2F2VGZiYlpGbUxZRzNvdw?oc=5",
       "source": "The Record from Recorded Future News",
       "publishedAt": "2026-12-10T12:39:39.000Z",
-      "latestAt": "2026-12-10T21:56:11.000Z",
+      "latestAt": "2026-12-10T22:30:35.000Z",
       "firstSeenAt": "2026-12-10T18:17:12.716Z",
       "outlets": 4,
       "outletNames": [
@@ -991,29 +998,6 @@
         "GB News on MSN"
       ],
       "score": 2.54
-    },
-    {
-      "id": "11b6a72ea17d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Foreign Adversary Hacked Two US Cyber Command Networks, NBC Reports",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-10/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports",
-      "source": "U.S. News & World Report",
-      "publishedAt": "2026-12-10T04:11:00.000Z",
-      "latestAt": "2026-12-11T01:40:03.000Z",
-      "firstSeenAt": "2026-12-10T19:17:21.787Z",
-      "outlets": 5,
-      "outletNames": [
-        "U.S. News & World Report",
-        "MLQ.ai",
-        "@Reuters on X",
-        "Reuters",
-        "Yahoo"
-      ],
-      "xUrl": "https://x.com/Reuters/status/2131139508716343539",
-      "trending": 200,
-      "trendTerm": "us cyber command hacked",
-      "score": 2.49
     },
     {
       "id": "c4d5a649fdac",
@@ -1270,7 +1254,7 @@
       "url": "https://www.msn.com/en-us/technology/cybersecurity/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy/ar-AA2jjvrE",
       "source": "Reuters on MSN",
       "publishedAt": "2026-12-10T19:12:13.000Z",
-      "latestAt": "2026-12-11T03:12:13.000Z",
+      "latestAt": "2026-12-11T03:13:23.000Z",
       "firstSeenAt": "2026-12-11T03:48:48.064Z",
       "outlets": 2,
       "outletNames": [
@@ -1706,6 +1690,22 @@
         "The Guardian"
       ],
       "score": 1.25
+    },
+    {
+      "id": "51281435f511",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Chinese hackers use AI to target 290 organizations in sweeping global campaign, CrowdStrike says",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmlVakoybk9wdlU4bGZyWV9rZzRzRno1eDNJbmY1eFNaSVRleFlFbTB2YVFsMUI1SVRGbjFaMXBIbW42MENJNWNKM2xoc0ZTRzNic1VwbnNZcmt6UUFLN2hkVGthYkxhTUFIenUxYktjUUhaWjUwXzNIZlVMQ1BYaGJRTUtDaEtfaFZCXzFCSGtOR0pVLXFRaV9hcVhYTlZ2djJpRjBuR2xrOEJfWjlPUWljNEFodEh5bGc?oc=5",
+      "source": "NBC News",
+      "publishedAt": "2026-12-10T21:00:41.000Z",
+      "latestAt": "2026-12-10T21:00:41.000Z",
+      "firstSeenAt": "2026-12-11T04:03:49.547Z",
+      "outlets": 1,
+      "outletNames": [
+        "NBC News"
+      ],
+      "score": 1.24
     },
     {
       "id": "b8db499daa4e",
