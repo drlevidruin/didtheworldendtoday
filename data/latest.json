@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-11T09:34:46.687Z",
+  "buildTime": "2026-12-11T09:49:52.364Z",
   "etDate": "2026-12-11",
-  "etStamp": "2026-12-11 04:34 ET",
+  "etStamp": "2026-12-11 04:49 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -46,12 +46,12 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1408,
-  "lastSuccessAt": "2026-12-11T09:34:46.687Z",
+  "headlinesRead": 1413,
+  "lastSuccessAt": "2026-12-11T09:49:52.364Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 48,
-    "flights": 5,
+    "flights": 7,
+    "hacks": 45,
     "weather": 6,
     "markets": 5,
     "grid": 8,
@@ -59,7 +59,7 @@
     "animals": 4,
     "germs": 4,
     "earth": 4,
-    "internet": 8,
+    "internet": 9,
     "space": 2,
     "sun": 2
   },
@@ -178,118 +178,83 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
       "count": 1088,
       "error": null,
-      "lastOkAt": "2026-12-11T09:34:46.687Z"
+      "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "bing": {
       "ok": true,
-      "count": 284,
+      "count": 289,
       "error": null,
-      "lastOkAt": "2026-12-11T09:34:46.687Z"
+      "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
-      "lastOkAt": "2026-12-11T07:49:29.075Z"
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-11T09:34:46.687Z"
+      "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T09:34:46.687Z"
+      "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T09:34:46.687Z"
+      "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T09:34:46.687Z"
+      "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T09:34:46.687Z"
+      "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T09:34:46.687Z"
+      "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T08:49:35.692Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "trends": {
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-11T09:34:46.687Z"
+      "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T09:34:46.687Z"
+      "lastOkAt": "2026-12-11T09:49:52.364Z"
     }
   },
   "stories": [
-    {
-      "id": "0d975671e487",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nestlé confirms cyberattack exposed sensitive employee, customer and partner data",
-      "url": "https://www.foxbusiness.com/technology/nestle-confirms-cyberattack-exposed-sensitive-employee-customer-partner-data",
-      "source": "Fox Business",
-      "publishedAt": "2026-12-10T09:37:49.000Z",
-      "latestAt": "2026-12-11T05:34:49.000Z",
-      "firstSeenAt": "2026-12-10T15:59:06.234Z",
-      "outlets": 19,
-      "outletNames": [
-        "Quartz",
-        "CyberSecurityNews",
-        "FoodNavigator.com",
-        "Confectionery News",
-        "Fox Business",
-        "BleepingComputer",
-        "Yahoo",
-        "SWI swissinfo.ch",
-        "Howl.Link",
-        "Mexico Business News",
-        "LiveNOW from FOX",
-        "FOX 5 New York",
-        "FOX 35 Orlando",
-        "FOX 13 Tampa Bay",
-        "FOX 5 Atlanta",
-        "FOX 9 Minneapolis-St. Paul",
-        "FOX 13 Seattle",
-        "FOX 29 Philadelphia",
-        "GBHackers News"
-      ],
-      "score": 4.69
-    },
     {
       "id": "sig:faa-stop:CLT:2026-12-10",
       "cat": "flights",
@@ -379,6 +344,26 @@
         "nationwide": false,
         "reason": "airport volume"
       }
+    },
+    {
+      "id": "d44ce978f375",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Greece Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDlvWTFGcUtZS1hRMjFXOGczTVZpTHFXc1F2YnBab2o4MFdJenh2WXdlbGNPY082UG1zOVpWVXpRRmt1S05kQUNzTFp0My1kR3N3MlcwZFpTX3ktQmMzR2lyMkpRNDlkSVhseFBZLV82cnhnMXJBQ0JQd2NtSUpycGZSZWZqX1o0LWwxQ1hfT3oyNDIteGV3ZTNMblZySGJ1VkE2SE5R?oc=5",
+      "source": "The Herald Journal",
+      "publishedAt": "2026-12-10T12:12:26.000Z",
+      "latestAt": "2026-12-10T13:02:07.000Z",
+      "firstSeenAt": "2026-12-10T12:31:10.191Z",
+      "outlets": 5,
+      "outletNames": [
+        "The Herald Journal",
+        "WV News",
+        "GazetteXtra",
+        "Goshen News",
+        "Daily News-Record"
+      ],
+      "score": 3.3
     },
     {
       "id": "106e81e5cb89",
@@ -523,26 +508,6 @@
       "score": 1.74
     },
     {
-      "id": "d44ce978f375",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Greece Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDlvWTFGcUtZS1hRMjFXOGczTVZpTHFXc1F2YnBab2o4MFdJenh2WXdlbGNPY082UG1zOVpWVXpRRmt1S05kQUNzTFp0My1kR3N3MlcwZFpTX3ktQmMzR2lyMkpRNDlkSVhseFBZLV82cnhnMXJBQ0JQd2NtSUpycGZSZWZqX1o0LWwxQ1hfT3oyNDIteGV3ZTNMblZySGJ1VkE2SE5R?oc=5",
-      "source": "The Herald Journal",
-      "publishedAt": "2026-12-10T12:12:26.000Z",
-      "latestAt": "2026-12-10T13:02:07.000Z",
-      "firstSeenAt": "2026-12-10T12:31:10.191Z",
-      "outlets": 5,
-      "outletNames": [
-        "The Herald Journal",
-        "WV News",
-        "GazetteXtra",
-        "Goshen News",
-        "Daily News-Record"
-      ],
-      "score": 3.3
-    },
-    {
       "id": "e2ed33bacdc2",
       "cat": "hacks",
       "kind": "news",
@@ -565,24 +530,45 @@
       "score": 3.28
     },
     {
-      "id": "919e8a6cf282",
+      "id": "05392db2ed78",
       "cat": "hacks",
       "kind": "news",
-      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdDFvZmZSajBkUnBCYUJ3MGU5QkJHN19zamR5TVc4OXQ4MjFnQ3FCaVFPRnBtazE4U01pNnhINXhRaHVYWVhPbURoQlY4VkVqTE5VX0EwenFYWTRkQVBqQkM2bGpmdWNoYlhxc2hTanMwVV9PdjF2WG4yeHQyaDYwbmI0bW9vWFNvZFRBZENmcGVMUjFybmNkbnJQNHRqY1ZvZ043a2NBY0toY2szR0lfX19lVVhuY2dJ0gG-AUFVX3lxTFBKdno0Q2ZkanhfNEhuMXNXRGlqRFB5SWRwS1kyamtYc1QtNFBZRTl5SXJLY25ic1h5VV96NFJWSEdZZ0NuMHNaLVhLVUJaV3F0RGp5enNKNlFXM1NuQVVEUEtxNTA5OWRhblRZMGhWd00zaDR4Q0U4UFg1UGhKR3l6WWhENTJtYVpISmk0cXNCenhvS1dRcnM3Sm9ZRTVRb1UxNmI0ZmV1Z1ctdFIxalRqN0NoeWRhVVVORmZ1aWc?oc=5",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-10T09:44:22.000Z",
-      "latestAt": "2026-12-10T22:35:50.000Z",
-      "firstSeenAt": "2026-12-10T12:01:04.838Z",
+      "title": "Nestlé says it was hit by cyberattack, impacting some consumer data",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHdMZlU0V1I1cWYyTDk1bmFzclI1UXhzWjAyd3NhZWNDN3dSVU9EemI3ZjQtcjRhMzE1dzd2Y2U5STB3cXFBUnFGZGRqSUhLbnBtaTFQeENOM0FobGoyc09BSDNQblVadDVjSzdiY1Y3bDh3dDNIUm5VOFdLOXp1azJJVENrMjAtRkgyd3NEVDgwSk54VmfSAZYBQVVfeXFMTjR3TGZVNFdSNXFmMkw5NW5hc3JSNVF4c1owMndzYWVjQzd3UlVPRHpiN2Y0LXI0YTMxNXc3dmNlOUkwd3FxQVJxRmRkaklIS25wbWkxUHhDTjNBaGxqMnNPQUgzUG5VWnQ1Y0s3YmNWN2w4d3QzSFJuVThXSzl6dWsySVRDazIwLUZIMndzRFQ4MEpOeFZn?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-10T13:48:00.000Z",
+      "latestAt": "2026-12-10T22:32:09.000Z",
+      "firstSeenAt": "2026-12-10T22:17:52.346Z",
+      "outlets": 6,
+      "outletNames": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "ABC7 Bay Area",
+        "Rural Radio Network",
+        "ABC11 News",
+        "ABC7 Los Angeles",
+        "ABC13 Houston"
+      ],
+      "score": 3.08
+    },
+    {
+      "id": "cfec197b93e3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach",
+      "url": "https://www.msn.com/en-us/news/other/rakuten-securities-to-pay-27-million-customers-12-each-over-data-breach/ar-AA2jlkC5",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-11T00:48:40.000Z",
+      "latestAt": "2026-12-11T09:06:25.000Z",
+      "firstSeenAt": "2026-12-11T09:19:42.237Z",
       "outlets": 5,
       "outletNames": [
-        "BleepingComputer",
-        "SQ Magazine",
-        "KarloBag.eu",
-        "SC Media",
-        "TechRadar"
+        "TradingView",
+        "Reuters",
+        "93.3 The Drive",
+        "The Mighty 790 KFGO",
+        "WKZO"
       ],
-      "score": 3.2
+      "score": 2.85
     },
     {
       "id": "babad629a9d1",
@@ -635,6 +621,23 @@
         "fox23maine.com"
       ],
       "score": 1.73
+    },
+    {
+      "id": "7d187cef2ce2",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Nasdaq futures down as stock market selloff seems set to continue",
+      "url": "https://www.msn.com/en-us/money/top-stocks/nasdaq-futures-down-as-stock-market-selloff-seems-set-to-continue/ar-AA2jkYkI",
+      "source": "The Wall Street Journal on MSN",
+      "publishedAt": "2026-12-11T01:33:00.000Z",
+      "latestAt": "2026-12-11T09:35:00.000Z",
+      "firstSeenAt": "2026-12-11T09:49:52.364Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Wall Street Journal on MSN",
+        "WSJ"
+      ],
+      "score": 1.72
     },
     {
       "id": "0fe2d7a4b423",
@@ -705,25 +708,6 @@
         "Yahoo News UK"
       ],
       "score": 1.69
-    },
-    {
-      "id": "bdda2fec856a",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-rate-hike-reality-174636432.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-10T09:45:00.000Z",
-      "latestAt": "2026-12-10T22:40:00.000Z",
-      "firstSeenAt": "2026-12-10T23:18:03.010Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "CNN"
-      ],
-      "trending": 20000,
-      "trendTerm": "dow jones industrial average",
-      "score": 1.55
     },
     {
       "id": "2885fbbe4b3c",
@@ -840,42 +824,22 @@
       "score": 1.38
     },
     {
-      "id": "cfec197b93e3",
+      "id": "0379790fdfcc",
       "cat": "hacks",
       "kind": "news",
-      "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach",
-      "url": "https://www.msn.com/en-us/news/other/rakuten-securities-to-pay-27-million-customers-12-each-over-data-breach/ar-AA2jlkC5",
+      "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+      "url": "https://www.msn.com/en-us/technology/cybersecurity/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy/ar-AA2jjvrE",
       "source": "Reuters on MSN",
-      "publishedAt": "2026-12-11T00:48:40.000Z",
-      "latestAt": "2026-12-11T09:06:25.000Z",
-      "firstSeenAt": "2026-12-11T09:19:42.237Z",
+      "publishedAt": "2026-12-10T19:12:13.000Z",
+      "latestAt": "2026-12-11T07:08:56.000Z",
+      "firstSeenAt": "2026-12-11T03:48:48.064Z",
       "outlets": 5,
       "outletNames": [
-        "TradingView",
-        "Reuters",
-        "93.3 The Drive",
-        "The Mighty 790 KFGO",
-        "WKZO"
-      ],
-      "score": 2.85
-    },
-    {
-      "id": "05392db2ed78",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nestlé says it was hit by cyberattack, impacting some consumer data",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHdMZlU0V1I1cWYyTDk1bmFzclI1UXhzWjAyd3NhZWNDN3dSVU9EemI3ZjQtcjRhMzE1dzd2Y2U5STB3cXFBUnFGZGRqSUhLbnBtaTFQeENOM0FobGoyc09BSDNQblVadDVjSzdiY1Y3bDh3dDNIUm5VOFdLOXp1azJJVENrMjAtRkgyd3NEVDgwSk54VmfSAZYBQVVfeXFMTjR3TGZVNFdSNXFmMkw5NW5hc3JSNVF4c1owMndzYWVjQzd3UlVPRHpiN2Y0LXI0YTMxNXc3dmNlOUkwd3FxQVJxRmRkaklIS25wbWkxUHhDTjNBaGxqMnNPQUgzUG5VWnQ1Y0s3YmNWN2w4d3QzSFJuVThXSzl6dWsySVRDazIwLUZIMndzRFQ4MEpOeFZn?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-10T13:48:00.000Z",
-      "latestAt": "2026-12-10T22:32:09.000Z",
-      "firstSeenAt": "2026-12-10T22:17:52.346Z",
-      "outlets": 5,
-      "outletNames": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "ABC7 Bay Area",
-        "Rural Radio Network",
-        "ABC11 News",
-        "ABC7 Los Angeles"
+        "Reuters on MSN",
+        "The Lufkin Daily News",
+        "Firstpost",
+        "Investing.com",
+        "CNA"
       ],
       "score": 2.85
     },
@@ -938,25 +902,6 @@
         "Ticker News"
       ],
       "score": 2.66
-    },
-    {
-      "id": "0379790fdfcc",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
-      "url": "https://www.msn.com/en-us/technology/cybersecurity/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy/ar-AA2jjvrE",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-10T19:12:13.000Z",
-      "latestAt": "2026-12-11T07:08:56.000Z",
-      "firstSeenAt": "2026-12-11T03:48:48.064Z",
-      "outlets": 4,
-      "outletNames": [
-        "Reuters on MSN",
-        "The Lufkin Daily News",
-        "Firstpost",
-        "Investing.com"
-      ],
-      "score": 2.57
     },
     {
       "id": "bc22632e8bc0",
@@ -1208,26 +1153,6 @@
         "MLQ.ai"
       ],
       "score": 1.98
-    },
-    {
-      "id": "b08691b8dd0a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "1.7 million passengers' data stolen in Singapore Changi Airport hack",
-      "url": "https://www.jagonews24.com/en/international/news/99434",
-      "source": "Jagonews24",
-      "publishedAt": "2026-12-10T09:49:01.000Z",
-      "latestAt": "2026-12-11T09:00:00.000Z",
-      "firstSeenAt": "2026-12-11T04:48:56.586Z",
-      "outlets": 3,
-      "outletNames": [
-        "AsiaOne.com",
-        "Jagonews24",
-        "BBC"
-      ],
-      "trending": 1000,
-      "trendTerm": "singapore",
-      "score": 1.77
     },
     {
       "id": "479c6503157a",
@@ -1801,6 +1726,54 @@
         "India Today on MSN"
       ],
       "score": 1.21
+    },
+    {
+      "id": "6ba7558e9bd6",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft Outlook Crash Was the Biggest Tech Outage of 2026. What Else Made the List?",
+      "url": "https://www.cnet.com/tech/microsoft-outlook-crash-was-the-biggest-tech-outage-of-2026-what-else-made-the-list/",
+      "source": "CNET",
+      "publishedAt": "2026-12-10T10:11:00.000Z",
+      "latestAt": "2026-12-10T18:11:24.000Z",
+      "firstSeenAt": "2026-12-10T18:32:09.786Z",
+      "outlets": 1,
+      "outletNames": [
+        "CNET"
+      ],
+      "score": 1.21
+    },
+    {
+      "id": "76f09d0a5223",
+      "cat": "flights",
+      "kind": "news",
+      "title": "United Airlines says it has a widespread system outage just days after nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ2w2Y3pneXhRZjhtVjMtQ0FLRkI5SF8xa09VZU9LTHJidTVRajlEOHp3S0JacERlLVR1ZHpkbkZsOVh3QUZlNlZpNzZqdlppQmlnZERzNDZzNE5tSFNQQTNjSDN0d2JINkcyUUtMazZxQW9UM1Y1eFBTU1ZzeDlDSkZheDdwNS0wQW44cTIxNDU1SXZiYzFvNFRTTWVBa2xqajRzUHQtME9Qam1SbFhkTE5FUWRoZExSX1JQdWx1cER5NDdacFJ4dkhmcU14SlZJSE1HdXNJTElKdXNndndSb1RQS0ROSC1JZ2ZtWlFtdHp4TzFGZnc?oc=5",
+      "source": "Boston 25 News",
+      "publishedAt": "2026-12-10T17:37:21.000Z",
+      "latestAt": "2026-12-10T17:54:48.000Z",
+      "firstSeenAt": "2026-12-11T03:03:41.061Z",
+      "outlets": 1,
+      "outletNames": [
+        "Boston 25 News"
+      ],
+      "score": 1.18
+    },
+    {
+      "id": "3a1210584b34",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Local couple ties the knot at airport during nationwide ground stop",
+      "url": "https://oanow.com/news/local/article_604bb3f7-d698-41cf-af3c-418bf6c6d35c.html",
+      "source": "Opelika-Auburn News",
+      "publishedAt": "2026-12-10T16:11:00.000Z",
+      "latestAt": "2026-12-11T00:16:55.000Z",
+      "firstSeenAt": "2026-12-11T03:18:43.551Z",
+      "outlets": 1,
+      "outletNames": [
+        "Opelika-Auburn News"
+      ],
+      "score": 1.14
     },
     {
       "id": "4cd5e8a39d05",
