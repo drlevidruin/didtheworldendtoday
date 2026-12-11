@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-11T22:36:59.474Z",
+  "buildTime": "2026-12-11T22:52:05.921Z",
   "etDate": "2026-12-11",
-  "etStamp": "2026-12-11 17:36 ET",
-  "score": 54,
+  "etStamp": "2026-12-11 17:52 ET",
+  "score": 60,
   "fired": [
     "flights",
     "hacks",
@@ -15,8 +15,14 @@
     "weather",
     "animals"
   ],
-  "bumps": [],
-  "change": -32,
+  "bumps": [
+    {
+      "key": "faa",
+      "label": "Ground stop at a major hub",
+      "points": 6
+    }
+  ],
+  "change": -26,
   "yesterday": {
     "date": "2026-12-10",
     "score": 86,
@@ -39,19 +45,19 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1248,
-  "lastSuccessAt": "2026-12-11T22:36:59.474Z",
+  "headlinesRead": 1239,
+  "lastSuccessAt": "2026-12-11T22:52:05.921Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 58,
+    "flights": 4,
+    "hacks": 59,
     "earth": 4,
     "internet": 4,
     "grid": 5,
     "markets": 8,
     "germs": 4,
     "animals": 4,
-    "weather": 7,
-    "flights": 4,
+    "weather": 6,
     "space": 1,
     "sun": 1
   },
@@ -79,7 +85,13 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "SAN",
+          "hub": true,
+          "reason": "RWY"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -159,33 +171,31 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "Police responding to shooting at Milwaukee Islamic center. At least 1 person is dead, AP reports"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 956,
+      "count": 958,
       "error": null,
-      "lastOkAt": "2026-12-11T22:36:59.474Z"
+      "lastOkAt": "2026-12-11T22:52:05.921Z"
     },
     "bing": {
       "ok": true,
-      "count": 258,
+      "count": 247,
       "error": null,
-      "lastOkAt": "2026-12-11T22:36:59.474Z"
+      "lastOkAt": "2026-12-11T22:52:05.921Z"
     },
     "gdelt": {
       "ok": false,
@@ -197,59 +207,81 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-11T22:36:59.474Z"
+      "lastOkAt": "2026-12-11T22:52:05.921Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T22:36:59.474Z"
+      "lastOkAt": "2026-12-11T22:52:05.921Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T22:36:59.474Z"
+      "lastOkAt": "2026-12-11T22:52:05.921Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T22:36:59.474Z"
+      "lastOkAt": "2026-12-11T22:52:05.921Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T22:36:59.474Z"
+      "lastOkAt": "2026-12-11T22:52:05.921Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T22:36:59.474Z"
+      "lastOkAt": "2026-12-11T22:52:05.921Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-11T21:51:46.440Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-11T22:52:05.921Z"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-11T22:36:59.474Z"
+      "lastOkAt": "2026-12-11T22:52:05.921Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T22:36:59.474Z"
+      "lastOkAt": "2026-12-11T22:52:05.921Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:SAN:2026-12-11",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SAN (RWY)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-11T22:52:05.921Z",
+      "latestAt": "2026-12-11T22:52:05.921Z",
+      "firstSeenAt": "2026-12-11T22:52:05.921Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SAN",
+        "hub": true,
+        "nationwide": false,
+        "reason": "RWY"
+      }
+    },
     {
       "id": "e8e0e17fa168",
       "cat": "hacks",
@@ -479,23 +511,6 @@
       "score": 1.98
     },
     {
-      "id": "d5286314e404",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Urgent bird flu warning hits LA County as H5 virus turns up at live-bird market",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQkp5SXpRWmtobkVxRVZ0ci1fdWpfSjhMdmVOSGk3Y3VGR2JlNXpaUlBTMF9nNnRlWTRTTTY4N24wdG5YWXBtOTFlNlBnNl9MRnRwdWhvQ3hHbDRmWk5hSjY1b1VRX1hxcmRXQkpZWlRNdzBSMV9zTFZCVHRDeXJyZTdMOS1HUHprSVlOWFgtbkx6eGFlb2c?oc=5",
-      "source": "The Independent",
-      "publishedAt": "2026-12-11T15:55:00.000Z",
-      "latestAt": "2026-12-11T15:55:06.000Z",
-      "firstSeenAt": "2026-12-11T16:50:57.911Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Independent",
-        "AOL.co.uk"
-      ],
-      "score": 1.97
-    },
-    {
       "id": "6c05420d1dda",
       "cat": "hacks",
       "kind": "news",
@@ -560,6 +575,23 @@
         "WSAU"
       ],
       "score": 3.31
+    },
+    {
+      "id": "d5286314e404",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Urgent bird flu warning hits LA County as H5 virus turns up at live-bird market",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQkp5SXpRWmtobkVxRVZ0ci1fdWpfSjhMdmVOSGk3Y3VGR2JlNXpaUlBTMF9nNnRlWTRTTTY4N24wdG5YWXBtOTFlNlBnNl9MRnRwdWhvQ3hHbDRmWk5hSjY1b1VRX1hxcmRXQkpZWlRNdzBSMV9zTFZCVHRDeXJyZTdMOS1HUHprSVlOWFgtbkx6eGFlb2c?oc=5",
+      "source": "The Independent",
+      "publishedAt": "2026-12-11T15:55:00.000Z",
+      "latestAt": "2026-12-11T15:55:06.000Z",
+      "firstSeenAt": "2026-12-11T16:50:57.911Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Independent",
+        "AOL.co.uk"
+      ],
+      "score": 1.97
     },
     {
       "id": "8bfb8cfe2355",
@@ -796,22 +828,6 @@
       "score": 1.37
     },
     {
-      "id": "bc683736a0ce",
-      "cat": "weather",
-      "kind": "news",
-      "title": "News4 First Alert Weather Extra: December Record Heat",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaHA3R0xzRmJ4TnFVbWh0ejFOWFk2YUVjZTdpU2N3bGJ4OW53aFUxb1kzUXZfeUZjRTJSVnNob05SRFJQTG9ya1hWQWJBUUtGVnBDanJUOWR5NjRIYlRPckpQeUlscmc0alNNcU5VNWFIY2w2aUZsV0xkRWEzanJoVENKUXhBSklCWlFVa29aWHlMSm5rNVE?oc=5",
-      "source": "WTVY",
-      "publishedAt": "2026-12-10T23:28:46.000Z",
-      "latestAt": "2026-12-10T23:28:46.000Z",
-      "firstSeenAt": "2026-12-11T00:48:14.245Z",
-      "outlets": 1,
-      "outletNames": [
-        "WTVY"
-      ],
-      "score": 1.37
-    },
-    {
       "id": "037d618cf280",
       "cat": "hacks",
       "kind": "news",
@@ -819,7 +835,7 @@
       "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
       "source": "The New York Times",
       "publishedAt": "2026-12-11T11:53:00.000Z",
-      "latestAt": "2026-12-11T22:11:30.000Z",
+      "latestAt": "2026-12-11T22:20:00.000Z",
       "firstSeenAt": "2026-12-11T20:36:48.390Z",
       "outlets": 6,
       "outletNames": [
@@ -830,7 +846,30 @@
         "StateScoop",
         "WBAL-TV"
       ],
+      "trending": 1000,
+      "trendTerm": "maryland state of emergency",
       "score": 3.06
+    },
+    {
+      "id": "c48979c05c4d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Maryland Declares State Of Emergency After Cyberattacks Throttle Government Agencies",
+      "url": "https://www.huffpost.com/entry/maryland-cyberattacks-state-of-emergency-ai_n_6b1c5038e4b09299d34998ce",
+      "source": "HuffPost",
+      "publishedAt": "2026-12-11T11:19:48.000Z",
+      "latestAt": "2026-12-11T21:57:00.000Z",
+      "firstSeenAt": "2026-12-11T21:36:44.134Z",
+      "outlets": 6,
+      "outletNames": [
+        "HuffPost",
+        "Associated Press News on MSN",
+        "The Epoch Times",
+        "Insider on MSN",
+        "Business Insider",
+        "Yahoo"
+      ],
+      "score": 2.97
     },
     {
       "id": "fc0b3cffe305",
@@ -871,26 +910,6 @@
         "Beinsure"
       ],
       "score": 2.84
-    },
-    {
-      "id": "c48979c05c4d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Maryland Declares State Of Emergency After Cyberattacks Throttle Government Agencies",
-      "url": "https://www.huffpost.com/entry/maryland-cyberattacks-state-of-emergency-ai_n_6b1c5038e4b09299d34998ce",
-      "source": "HuffPost",
-      "publishedAt": "2026-12-11T11:19:48.000Z",
-      "latestAt": "2026-12-11T21:57:00.000Z",
-      "firstSeenAt": "2026-12-11T21:36:44.134Z",
-      "outlets": 5,
-      "outletNames": [
-        "HuffPost",
-        "Associated Press News on MSN",
-        "The Epoch Times",
-        "Insider on MSN",
-        "Business Insider"
-      ],
-      "score": 2.75
     },
     {
       "id": "058be4a9e24c",
@@ -1215,6 +1234,23 @@
         "Yahoo"
       ],
       "score": 1.9
+    },
+    {
+      "id": "d329f4f6596a",
+      "cat": "hacks",
+      "kind": "x",
+      "title": "Ryanair passenger data exposed in third-party payment provider breach",
+      "url": "https://x.com/Reuters/status/2131514428466037221",
+      "source": "@Reuters on X",
+      "publishedAt": "2026-12-11T19:18:59.000Z",
+      "latestAt": "2026-12-11T22:20:16.000Z",
+      "firstSeenAt": "2026-12-11T22:52:05.921Z",
+      "outlets": 2,
+      "outletNames": [
+        "Reuters",
+        "@Reuters on X"
+      ],
+      "score": 1.88
     },
     {
       "id": "b742b30cfe88",
@@ -1655,6 +1691,22 @@
       "score": 1.37
     },
     {
+      "id": "bc683736a0ce",
+      "cat": "weather",
+      "kind": "news",
+      "title": "News4 First Alert Weather Extra: December Record Heat",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaHA3R0xzRmJ4TnFVbWh0ejFOWFk2YUVjZTdpU2N3bGJ4OW53aFUxb1kzUXZfeUZjRTJSVnNob05SRFJQTG9ya1hWQWJBUUtGVnBDanJUOWR5NjRIYlRPckpQeUlscmc0alNNcU5VNWFIY2w2aUZsV0xkRWEzanJoVENKUXhBSklCWlFVa29aWHlMSm5rNVE?oc=5",
+      "source": "WTVY",
+      "publishedAt": "2026-12-10T23:28:46.000Z",
+      "latestAt": "2026-12-10T23:28:46.000Z",
+      "firstSeenAt": "2026-12-11T00:48:14.245Z",
+      "outlets": 1,
+      "outletNames": [
+        "WTVY"
+      ],
+      "score": 1.37
+    },
+    {
       "id": "8d2c22057439",
       "cat": "weather",
       "kind": "news",
@@ -1800,22 +1852,6 @@
         "VOCO News"
       ],
       "score": 1.21
-    },
-    {
-      "id": "a28da90dcb34",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Record High Temperatures Expected Saturday",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2VUVERHcEtheDQ1N1VxSzJoU2xvYkE1NHk0YVlHaUhxLUVUZ0p0Qklod2REZGxpVE16OWZ0bF9neU5PdWpwb1FaRE03N1I5YmhhMWtZdTF3SDBieGsyazN1LUJzdDZjZEh6ckxHc0NudmZ4cVBqUXlhSDRONDdtVnRUSl95QzQxWFhVY09KSEY?oc=5",
-      "source": "WMTV 15 NEWS",
-      "publishedAt": "2026-12-11T12:22:12.000Z",
-      "latestAt": "2026-12-11T12:51:00.000Z",
-      "firstSeenAt": "2026-12-11T22:36:59.474Z",
-      "outlets": 1,
-      "outletNames": [
-        "WMTV 15 NEWS"
-      ],
-      "score": 1.16
     },
     {
       "id": "c9b33ed3fc96",
@@ -1978,22 +2014,6 @@
         "The Economic Times"
       ],
       "score": 0.86
-    },
-    {
-      "id": "eedf6d3db759",
-      "cat": "flights",
-      "kind": "news",
-      "title": "SpiceJet flights grounded until December 17 despite ₹5,500 cr infusion",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcHhyOWJPRERjQ0Z2bUhQd0Nmb0g0Ny1aQmttQlZJT1ItNmNMb2JMNTRHTkNyVzBKb3AtWDlGZWdjc094WElCNVlXNGVvMWd2bGREdkZGQXlvb0F5MUw4SEd4cnJ4ZWlJbmRpVUFGQ0doNHFkdnAwaHUzVjRyUl83dnRvejcyUlpHYXJFaUplNzBKem5fMHZSalVoNjZONXMwZDlBM01OMFgwTlBWNUZEWWFIOUJCLU5IREE?oc=5",
-      "source": "NewsBytes",
-      "publishedAt": "2026-12-11T08:36:39.000Z",
-      "latestAt": "2026-12-11T08:36:39.000Z",
-      "firstSeenAt": "2026-12-11T22:36:59.474Z",
-      "outlets": 1,
-      "outletNames": [
-        "NewsBytes"
-      ],
-      "score": 0.77
     }
   ]
 }
