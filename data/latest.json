@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-11T15:50:44.981Z",
+  "buildTime": "2026-12-11T16:05:48.136Z",
   "etDate": "2026-12-11",
-  "etStamp": "2026-12-11 10:50 ET",
+  "etStamp": "2026-12-11 11:05 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -45,20 +45,19 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1366,
-  "lastSuccessAt": "2026-12-11T15:50:44.981Z",
+  "headlinesRead": 1077,
+  "lastSuccessAt": "2026-12-11T16:05:48.136Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 51,
-    "flights": 4,
+    "flights": 6,
     "internet": 6,
     "earth": 4,
-    "grid": 8,
+    "grid": 7,
     "animals": 4,
-    "weather": 10,
     "markets": 7,
     "germs": 4,
-    "sun": 1,
+    "weather": 10,
     "ai": 1
   },
   "vital": {
@@ -88,7 +87,7 @@
       "groundStops": [],
       "nationwide": false,
       "groundDelays": 0,
-      "closures": 2,
+      "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
@@ -176,80 +175,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1057,
-      "error": null,
-      "lastOkAt": "2026-12-11T15:50:44.981Z"
+      "count": 785,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 18 of 26 queries)",
+      "lastOkAt": "2026-12-11T16:05:48.136Z"
     },
     "bing": {
       "ok": true,
-      "count": 272,
-      "error": null,
-      "lastOkAt": "2026-12-11T15:50:44.981Z"
+      "count": 256,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-11T16:05:48.136Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-11T15:50:44.981Z"
+      "lastOkAt": "2026-12-11T16:05:48.136Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T15:50:44.981Z"
+      "lastOkAt": "2026-12-11T16:05:48.136Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T15:50:44.981Z"
+      "lastOkAt": "2026-12-11T16:05:48.136Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T15:50:44.981Z"
+      "lastOkAt": "2026-12-11T16:05:48.136Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T15:50:44.981Z"
+      "lastOkAt": "2026-12-11T16:05:48.136Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T15:50:44.981Z"
+      "lastOkAt": "2026-12-11T16:05:48.136Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T15:50:44.981Z"
+      "lastOkAt": "2026-12-11T15:50:44.981Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-11T15:50:44.981Z"
+      "lastOkAt": "2026-12-11T16:05:48.136Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T15:50:44.981Z"
+      "lastOkAt": "2026-12-11T16:05:48.136Z"
     }
   },
   "stories": [
@@ -452,23 +452,6 @@
       "score": 2.54
     },
     {
-      "id": "106e81e5cb89",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Dashcam captures driver entering massive dust storm on highway",
-      "url": "https://www.msn.com/en-us/weather/meteorology/dashcam-captures-driver-entering-massive-dust-storm-on-highway/vi-AA2jiPWi",
-      "source": "Caters Clips on MSN",
-      "publishedAt": "2026-12-10T16:00:41.000Z",
-      "latestAt": "2026-12-11T00:00:00.000Z",
-      "firstSeenAt": "2026-12-11T02:48:41.304Z",
-      "outlets": 2,
-      "outletNames": [
-        "Caters Clips on MSN",
-        "Yahoo"
-      ],
-      "score": 2.3
-    },
-    {
       "id": "6bda376559dc",
       "cat": "markets",
       "kind": "news",
@@ -524,6 +507,46 @@
       "quietReason": "headline mentions tornado"
     },
     {
+      "id": "4e722188f500",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bangladeshi researchers develop new tech to detect genetic mutations of bird flu",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uVzVTZFhlWUpFT05kbFVBeFBuS3JZZjJUd21PN3psb3dFdUlCOExjTFZQSXZsZFh5QVQxTmxrR2Zad1Bua0YyVURkdVVBMXcxdXRNSEVhXzBLUQ?oc=5",
+      "source": "Bangladesh Sangbad Sangstha (BSS)",
+      "publishedAt": "2026-12-11T13:52:43.000Z",
+      "latestAt": "2026-12-11T14:22:22.000Z",
+      "firstSeenAt": "2026-12-11T14:05:30.408Z",
+      "outlets": 2,
+      "outletNames": [
+        "Bangladesh Sangbad Sangstha (BSS)",
+        "Dhaka Tribune"
+      ],
+      "score": 1.99
+    },
+    {
+      "id": "f1a19f6848e1",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers demand $80M ransom from Nestle after stealing 3,60,000 files in massive data breach",
+      "url": "https://news.meaww.com/hackers-demand-80m-ransom-from-nestle-after-stealing-3-60-000-files-in-massive-data-breach",
+      "source": "MEAWW News",
+      "publishedAt": "2026-12-10T20:42:03.000Z",
+      "latestAt": "2026-12-11T12:58:13.000Z",
+      "firstSeenAt": "2026-12-11T15:20:44.343Z",
+      "outlets": 8,
+      "outletNames": [
+        "TradingView",
+        "The Block",
+        "grafa.com",
+        "Coinpaper",
+        "Benzinga",
+        "Kotak Neo",
+        "Bitdefender",
+        "MEAWW News"
+      ],
+      "score": 3.86
+    },
+    {
       "id": "e8e0e17fa168",
       "cat": "hacks",
       "kind": "news",
@@ -531,7 +554,7 @@
       "url": "https://apnews.com/article/nigeria-immigration-breach-a82c296bab52506a727f79530b0c07d3",
       "source": "Associated Press News",
       "publishedAt": "2026-12-10T21:38:00.000Z",
-      "latestAt": "2026-12-11T14:40:00.000Z",
+      "latestAt": "2026-12-11T15:00:00.000Z",
       "firstSeenAt": "2026-12-11T12:35:17.762Z",
       "outlets": 13,
       "outletNames": [
@@ -574,63 +597,6 @@
         "WTVB"
       ],
       "score": 3.27
-    },
-    {
-      "id": "0379790fdfcc",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
-      "url": "https://www.msn.com/en-us/technology/cybersecurity/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy/ar-AA2jjvrE",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-10T19:12:13.000Z",
-      "latestAt": "2026-12-11T13:31:04.000Z",
-      "firstSeenAt": "2026-12-11T03:48:48.064Z",
-      "outlets": 7,
-      "outletNames": [
-        "Reuters on MSN",
-        "The Lufkin Daily News",
-        "Firstpost",
-        "Investing.com",
-        "CNA",
-        "Free Press Kashmir",
-        "Insurance Journal"
-      ],
-      "score": 3.26
-    },
-    {
-      "id": "df09a5047d34",
-      "cat": "grid",
-      "kind": "news",
-      "title": "BART service halted between Colma, SFO due to power outage at San Bruno station",
-      "url": "https://abc7news.com/post/bart-service-halted-between-colma-sfo-due-power-outage-san-bruno-station/20144509/",
-      "source": "ABC7 News",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "latestAt": "2026-12-11T04:42:35.000Z",
-      "firstSeenAt": "2026-12-11T03:03:41.061Z",
-      "outlets": 3,
-      "outletNames": [
-        "ABC7 News",
-        "ABC7 Bay Area",
-        "cedarnews.net"
-      ],
-      "score": 2.11
-    },
-    {
-      "id": "4e722188f500",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bangladeshi researchers develop new tech to detect genetic mutations of bird flu",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uVzVTZFhlWUpFT05kbFVBeFBuS3JZZjJUd21PN3psb3dFdUlCOExjTFZQSXZsZFh5QVQxTmxrR2Zad1Bua0YyVURkdVVBMXcxdXRNSEVhXzBLUQ?oc=5",
-      "source": "Bangladesh Sangbad Sangstha (BSS)",
-      "publishedAt": "2026-12-11T13:52:43.000Z",
-      "latestAt": "2026-12-11T14:22:22.000Z",
-      "firstSeenAt": "2026-12-11T14:05:30.408Z",
-      "outlets": 2,
-      "outletNames": [
-        "Bangladesh Sangbad Sangstha (BSS)",
-        "Dhaka Tribune"
-      ],
-      "score": 1.99
     },
     {
       "id": "dfd5e0f529fd",
@@ -705,25 +671,6 @@
       "quietReason": "headline mentions flooding"
     },
     {
-      "id": "d35a031613af",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Stocks plunge amid AI, inflation jitters",
-      "url": "https://abcnews.com/video/138842768/",
-      "source": "ABC News",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "latestAt": "2026-12-11T12:40:42.000Z",
-      "firstSeenAt": "2026-12-11T12:50:16.473Z",
-      "outlets": 4,
-      "outletNames": [
-        "ABC News",
-        "ABC News - Breaking News, Latest News and Videos",
-        "Yahoo",
-        "Good Morning America"
-      ],
-      "score": 1.96
-    },
-    {
       "id": "babad629a9d1",
       "cat": "grid",
       "kind": "news",
@@ -775,23 +722,6 @@
       "score": 1.79
     },
     {
-      "id": "42925718913c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Los Angeles County urges precautions after bird flu detections",
-      "url": "https://www.nbclosangeles.com/news/local/los-angeles-county-urges-precautions-after-bird-flu-detections/3981625/",
-      "source": "NBC Los Angeles",
-      "publishedAt": "2026-12-10T15:57:00.000Z",
-      "latestAt": "2026-12-10T23:56:44.000Z",
-      "firstSeenAt": "2026-12-10T23:48:07.854Z",
-      "outlets": 2,
-      "outletNames": [
-        "MyNewsLA.com",
-        "NBC Los Angeles"
-      ],
-      "score": 1.74
-    },
-    {
       "id": "d5bbaf22ffbf",
       "cat": "animals",
       "kind": "news",
@@ -826,6 +756,23 @@
       "score": 1.72
     },
     {
+      "id": "80434696ee21",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Pinpoint Alert Day: WA power outage tracker",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON24xTDdKUkxseVpjVmhkakkzTHMxTHE4NUF4d1AwNmFPMEVoaE1jRWV4clFydXlrcjBheGdwb05wUmJPYk1nUUo1WVlTblhyc3hsQnJPenJwTUV2NEU5ei1adFZEUGRVTzZ3WDBFU3ZJTnhpM01uTkM0WTNHZS1PVFhHU216QU1idGxaenFHUUhxNERNOEE?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-10T18:58:23.000Z",
+      "latestAt": "2026-12-11T06:29:00.000Z",
+      "firstSeenAt": "2026-12-11T05:19:12.279Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "KIRO 7 News Seattle"
+      ],
+      "score": 1.66
+    },
+    {
       "id": "28380e6a0842",
       "cat": "markets",
       "kind": "news",
@@ -857,6 +804,78 @@
         "CryptoPotato"
       ],
       "score": 1.4
+    },
+    {
+      "id": "eaebf292d876",
+      "cat": "weather",
+      "kind": "news",
+      "title": "West Palm Beach ties record high temperature as December heat hits 87 degrees",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2VoME84RkdMRU8yQWdka2thYk9kbEFHaHduV0U4bllKSXpQWnp2SWdJdFlnNzltclFtYzJINGg0dkYyV2dNcUh0d2V4WkFJUFZpVHFRemQ0TENtbVZxU0pQV2tDWU1fR3oxM2RJbXIzNGdlclc3Z1VPOG45M0dzckFYU0stVGRJSDVEY0dHbHhRQQ?oc=5",
+      "source": "WPBF",
+      "publishedAt": "2026-12-11T11:42:00.000Z",
+      "latestAt": "2026-12-11T11:42:00.000Z",
+      "firstSeenAt": "2026-12-11T12:20:19.019Z",
+      "outlets": 1,
+      "outletNames": [
+        "WPBF"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "b006ea51f7fe",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Philly may see record-high temperatures in the coming days",
+      "url": "https://www.inquirer.com/weather/el-nino-philadelphia-weather-forecast-record-warmth-20261204.html",
+      "source": "Inquirer.com",
+      "publishedAt": "2026-12-11T09:50:00.000Z",
+      "latestAt": "2026-12-11T09:50:00.000Z",
+      "firstSeenAt": "2026-12-11T10:04:49.884Z",
+      "outlets": 1,
+      "outletNames": [
+        "Inquirer.com"
+      ],
+      "trending": 200,
+      "trendTerm": "weather philadelphia",
+      "score": 1.39
+    },
+    {
+      "id": "0a8f784467bd",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Some power restored in West Kelowna, as one of two major outages remains",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGRJMnY3UGpqd2l4cnUwOGV0VDBvQWttY1hVZnF1MnZzcXdva2piQnRmS1QtNGhZM1dNc08zZHlqdDJNRllFUWdfOU9TeTdIX3NBRjh2OW10Q0YxS2x1TjI0N3FVXzBXbjZPTDU5WHI4b3Fyb0xJOHJQOWszdVpEOTg2Nm5nTjFXRGV5V0tjNzUtZEZWQV9fbzZ2T2lLOXp4Vy1ZSXE0cGpaQzBxSGZEWW51aU5GaUhnYkF4NDNn?oc=5",
+      "source": "Castanet",
+      "publishedAt": "2026-12-11T03:21:31.000Z",
+      "latestAt": "2026-12-11T03:21:31.000Z",
+      "firstSeenAt": "2026-12-11T03:48:48.064Z",
+      "outlets": 1,
+      "outletNames": [
+        "Castanet"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "0379790fdfcc",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+      "url": "https://www.msn.com/en-us/technology/cybersecurity/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy/ar-AA2jjvrE",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-10T19:12:13.000Z",
+      "latestAt": "2026-12-11T13:31:04.000Z",
+      "firstSeenAt": "2026-12-11T03:48:48.064Z",
+      "outlets": 7,
+      "outletNames": [
+        "Reuters on MSN",
+        "The Lufkin Daily News",
+        "Firstpost",
+        "Investing.com",
+        "CNA",
+        "Free Press Kashmir",
+        "Insurance Journal"
+      ],
+      "score": 3.26
     },
     {
       "id": "fc0b3cffe305",
@@ -932,28 +951,6 @@
       "score": 2.63
     },
     {
-      "id": "f1a19f6848e1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nestlé Confirms Data Breach as Hackers Demand $80 Million in Bitcoin, Monero",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaGM4eXlVTDZoUlJQTUVuRFE0QXI3RzlGTHdmRDZNZG45cWROWnZGbnkzTmUxSjYybWZYeTZxaDRkc1pCY3lIa0ZMLXRxcHU1aG5QTGxzUy1GVlY2RE5xaU42S0NMa3VVZTVfdENzTHNPYWpkaTJVcXpNZWRuQ2lVbEFqcEItNFJIQzhGS0lDUkN5ampKSzJQMTRVS25DSnd4QTdpNGtfRFFLbEE1NUJFVjdUYUJQWU1id2NaalZXaFk1UkhYTk9CR0lQWnE3WHpualE?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-10T20:42:03.000Z",
-      "latestAt": "2026-12-11T12:58:13.000Z",
-      "firstSeenAt": "2026-12-11T15:20:44.343Z",
-      "outlets": 7,
-      "outletNames": [
-        "TradingView",
-        "The Block",
-        "grafa.com",
-        "Coinpaper",
-        "Benzinga",
-        "Kotak Neo",
-        "Bitdefender"
-      ],
-      "score": 2.62
-    },
-    {
       "id": "29435c787cd0",
       "cat": "hacks",
       "kind": "news",
@@ -1026,23 +1023,6 @@
       "score": 2.29
     },
     {
-      "id": "d85632a6077f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australia says cyber threats 'accelerated' by AI after major hacks",
-      "url": "https://www.yahoo.com/news/world/articles/australia-says-cyber-threats-accelerated-021912035.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "latestAt": "2026-12-11T02:23:27.000Z",
-      "firstSeenAt": "2026-12-11T03:33:42.698Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "France 24"
-      ],
-      "score": 2.26
-    },
-    {
       "id": "5072fb9899bd",
       "cat": "hacks",
       "kind": "news",
@@ -1094,42 +1074,6 @@
         "The Chronicle"
       ],
       "score": 2.23
-    },
-    {
-      "id": "9df14d3d9d69",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "112 New Jersey residents had personal info compromised in cyberattack",
-      "url": "https://6abc.com/post/112-new-jersey-residents-had-personal-info-compromised-cyberattack/20144366/",
-      "source": "6abc Action News",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "latestAt": "2026-12-11T02:07:25.000Z",
-      "firstSeenAt": "2026-12-11T02:18:32.230Z",
-      "outlets": 3,
-      "outletNames": [
-        "6abc Action News",
-        "6abc Philadelphia",
-        "Yahoo"
-      ],
-      "score": 2.14
-    },
-    {
-      "id": "612f0bd69aed",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Meghan Markle and Prince Harry’s Passports Exposed in Apparent Data Breach",
-      "url": "https://www.yahoo.com/news/world/articles/meghan-markle-prince-harry-passports-021342960.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "latestAt": "2026-12-11T02:13:42.000Z",
-      "firstSeenAt": "2026-12-11T04:48:56.586Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "People.com",
-        "AOL"
-      ],
-      "score": 2.03
     },
     {
       "id": "cd866c86c82e",
@@ -1253,6 +1197,23 @@
         "Anadolu Ajansı"
       ],
       "score": 1.87
+    },
+    {
+      "id": "ec2f5785d676",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Microsoft Issues Emergency Fix as Hackers Exploit Windows Web Server Flaw",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTkh1ZVZlVmpJSTdmODM3aUNQbjNobjFaNG5UelpvNXlCUE5WcjhaQ0VONmhSOGF3QnhKSWRnamlzWDg5SDNxYkI0XzJLTlpuZlQxSC1SWG5BQWZ0QWJ3eEZMRmN4SU9iQUhSR3B0UU9YUzdOQ2pGTzRyc1ZZMjVOMzNSSThKdw?oc=5",
+      "source": "Yahoo News UK",
+      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "latestAt": "2026-12-11T09:00:00.000Z",
+      "firstSeenAt": "2026-12-11T16:05:48.136Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo News UK",
+        "Yahoo"
+      ],
+      "score": 1.76
     },
     {
       "id": "479c6503157a",
@@ -1391,23 +1352,6 @@
       "score": 1.69
     },
     {
-      "id": "80434696ee21",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Pinpoint Alert Day: WA power outage tracker",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON24xTDdKUkxseVpjVmhkakkzTHMxTHE4NUF4d1AwNmFPMEVoaE1jRWV4clFydXlrcjBheGdwb05wUmJPYk1nUUo1WVlTblhyc3hsQnJPenJwTUV2NEU5ei1adFZEUGRVTzZ3WDBFU3ZJTnhpM01uTkM0WTNHZS1PVFhHU216QU1idGxaenFHUUhxNERNOEE?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-10T18:58:23.000Z",
-      "latestAt": "2026-12-11T06:29:00.000Z",
-      "firstSeenAt": "2026-12-11T05:19:12.279Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "KIRO 7 News Seattle"
-      ],
-      "score": 1.66
-    },
-    {
       "id": "c80600d522ff",
       "cat": "hacks",
       "kind": "news",
@@ -1423,23 +1367,6 @@
         "ad-hoc-news.de"
       ],
       "score": 1.5
-    },
-    {
-      "id": "922b38f3fe50",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Harness report finds AI agents causing repeat security incidents",
-      "url": "https://www.expresscomputer.in/news/harness-report-finds-ai-agents-causing-repeat-security-incidents/142326/",
-      "source": "Express Computer",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "latestAt": "2026-12-10T23:09:00.000Z",
-      "firstSeenAt": "2026-12-11T07:49:29.075Z",
-      "outlets": 2,
-      "outletNames": [
-        "Express Computer",
-        "PCQuest"
-      ],
-      "score": 1.47
     },
     {
       "id": "2fe0c6921f07",
@@ -1522,40 +1449,6 @@
       "score": 1.39
     },
     {
-      "id": "eaebf292d876",
-      "cat": "weather",
-      "kind": "news",
-      "title": "West Palm Beach ties record high temperature as December heat hits 87 degrees",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2VoME84RkdMRU8yQWdka2thYk9kbEFHaHduV0U4bllKSXpQWnp2SWdJdFlnNzltclFtYzJINGg0dkYyV2dNcUh0d2V4WkFJUFZpVHFRemQ0TENtbVZxU0pQV2tDWU1fR3oxM2RJbXIzNGdlclc3Z1VPOG45M0dzckFYU0stVGRJSDVEY0dHbHhRQQ?oc=5",
-      "source": "WPBF",
-      "publishedAt": "2026-12-11T11:42:00.000Z",
-      "latestAt": "2026-12-11T11:42:00.000Z",
-      "firstSeenAt": "2026-12-11T12:20:19.019Z",
-      "outlets": 1,
-      "outletNames": [
-        "WPBF"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "b006ea51f7fe",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Philly may see record-high temperatures in the coming days",
-      "url": "https://www.inquirer.com/weather/el-nino-philadelphia-weather-forecast-record-warmth-20261204.html",
-      "source": "Inquirer.com",
-      "publishedAt": "2026-12-11T09:50:00.000Z",
-      "latestAt": "2026-12-11T09:50:00.000Z",
-      "firstSeenAt": "2026-12-11T10:04:49.884Z",
-      "outlets": 1,
-      "outletNames": [
-        "Inquirer.com"
-      ],
-      "trending": 200,
-      "trendTerm": "weather philadelphia",
-      "score": 1.39
-    },
-    {
       "id": "dd795ecbba84",
       "cat": "hacks",
       "kind": "news",
@@ -1568,22 +1461,6 @@
       "outlets": 1,
       "outletNames": [
         "SSBCrack"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "0a8f784467bd",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Some power restored in West Kelowna, as one of two major outages remains",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGRJMnY3UGpqd2l4cnUwOGV0VDBvQWttY1hVZnF1MnZzcXdva2piQnRmS1QtNGhZM1dNc08zZHlqdDJNRllFUWdfOU9TeTdIX3NBRjh2OW10Q0YxS2x1TjI0N3FVXzBXbjZPTDU5WHI4b3Fyb0xJOHJQOWszdVpEOTg2Nm5nTjFXRGV5V0tjNzUtZEZWQV9fbzZ2T2lLOXp4Vy1ZSXE0cGpaQzBxSGZEWW51aU5GaUhnYkF4NDNn?oc=5",
-      "source": "Castanet",
-      "publishedAt": "2026-12-11T03:21:31.000Z",
-      "latestAt": "2026-12-11T03:21:31.000Z",
-      "firstSeenAt": "2026-12-11T03:48:48.064Z",
-      "outlets": 1,
-      "outletNames": [
-        "Castanet"
       ],
       "score": 1.39
     },
@@ -1698,6 +1575,38 @@
         "Nacionale"
       ],
       "score": 1.38
+    },
+    {
+      "id": "89bf57b2aea7",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Bill Gates Expects a Major AI Cyberattack Almost Every Week in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlJtMjQ5aktULURSU1p4TU53Z1htdEpPb3A5b0RGanB3RnctMjhmM0JLcDhWOWRoSWhfMkZkYzZ3azJxeUlXaE9OQ21IWWV5R0tnRWNvVzM4ZkstdWdhc2hDcDl2cEZfRDhhVHAwcnphYU04LUdYdFpYX3VueXpEUEtrZXNhRFRh?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-11T15:00:00.000Z",
+      "latestAt": "2026-12-11T15:00:00.000Z",
+      "firstSeenAt": "2026-12-11T16:05:48.136Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
+      ],
+      "score": 1.37
+    },
+    {
+      "id": "359e1cc3d178",
+      "cat": "weather",
+      "kind": "news",
+      "title": "DeBriefed 11 December 2026: Record heat in 2027 | IPCC skirts financial ‘precipice’ | Panama and the ‘petroleum mafia’",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcURBbG1ycENOTlFjcFN5X0ZRaXZyaUZjOFl5SHc3bW5sRGs4ajlJTXJ4UmRxQXJqUjBrQkF3eUQzMmpMZEFiWXY3SzRTcVpoeU93Tlg0a0x2LUprS05pN2w2ZUY3U3VnVHp6bXZrWjJSMkI5aTJVYXhiT0RVQlFjQjRCdklfVXRfMktjcERlc0ZHcXBmM2RRMVBPN0VJQmdyTVd5VWlpbjFXUGQxMmhaYWoxQm9LUFBvU25zMg?oc=5",
+      "source": "Carbon Brief",
+      "publishedAt": "2026-12-11T14:47:31.000Z",
+      "latestAt": "2026-12-11T14:47:31.000Z",
+      "firstSeenAt": "2026-12-11T16:05:48.136Z",
+      "outlets": 1,
+      "outletNames": [
+        "Carbon Brief"
+      ],
+      "score": 1.37
     },
     {
       "id": "823189cebe2c",
@@ -1924,6 +1833,87 @@
       "score": 1.24
     },
     {
+      "id": "20943a00b41f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cisco patches new zero-day in Secure Email Gateway, urges users to apply the fix",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjBWMF9QM2FhRTdnemZGU0ZfcHEtNTV5TkFMR014ZWtISENHQVpVbHhHbzRGV2dFTlFEdjgxc2dIV1Q2bkxBakU5UlNBTUpqUHN4YWxRVG5xcnJhZlNMeGJaOGZHSHM4by1FOUZSVW5oY3BXVXFYamM1Q2ZsUjNtbnlTbEQ2TU9TcTVMRUZtckZ2MWV2dmZVRWZuNDlWbjZ0bUxxWHdfVFp2M3ZmSGdWWkgwTWxMNGRLM0E?oc=5",
+      "source": "TechRadar",
+      "publishedAt": "2026-12-10T16:25:38.000Z",
+      "latestAt": "2026-12-10T17:00:24.000Z",
+      "firstSeenAt": "2026-12-11T16:05:48.136Z",
+      "outlets": 2,
+      "outletNames": [
+        "TechRadar",
+        "shattered.io"
+      ],
+      "score": 1.21
+    },
+    {
+      "id": "244e792ed791",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Stock Market Today: Major Indexes Tick Higher in Early Trading After AI Sell-Off, Remain on Track for Big Weekly Losses",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899",
+      "source": "Investopedia",
+      "publishedAt": "2026-12-11T06:59:00.000Z",
+      "latestAt": "2026-12-11T06:59:00.000Z",
+      "firstSeenAt": "2026-12-11T16:05:48.136Z",
+      "outlets": 1,
+      "outletNames": [
+        "Investopedia"
+      ],
+      "score": 1.19
+    },
+    {
+      "id": "76f09d0a5223",
+      "cat": "flights",
+      "kind": "news",
+      "title": "United Airlines says it has a widespread system outage just days after nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ2w2Y3pneXhRZjhtVjMtQ0FLRkI5SF8xa09VZU9LTHJidTVRajlEOHp3S0JacERlLVR1ZHpkbkZsOVh3QUZlNlZpNzZqdlppQmlnZERzNDZzNE5tSFNQQTNjSDN0d2JINkcyUUtMazZxQW9UM1Y1eFBTU1ZzeDlDSkZheDdwNS0wQW44cTIxNDU1SXZiYzFvNFRTTWVBa2xqajRzUHQtME9Qam1SbFhkTE5FUWRoZExSX1JQdWx1cER5NDdacFJ4dkhmcU14SlZJSE1HdXNJTElKdXNndndSb1RQS0ROSC1JZ2ZtWlFtdHp4TzFGZnc?oc=5",
+      "source": "Boston 25 News",
+      "publishedAt": "2026-12-10T17:37:21.000Z",
+      "latestAt": "2026-12-10T17:54:48.000Z",
+      "firstSeenAt": "2026-12-11T03:03:41.061Z",
+      "outlets": 1,
+      "outletNames": [
+        "Boston 25 News"
+      ],
+      "score": 1.18
+    },
+    {
+      "id": "3a1210584b34",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Local couple ties the knot at airport during nationwide ground stop",
+      "url": "https://oanow.com/news/local/article_604bb3f7-d698-41cf-af3c-418bf6c6d35c.html",
+      "source": "Opelika-Auburn News",
+      "publishedAt": "2026-12-10T16:11:00.000Z",
+      "latestAt": "2026-12-11T00:16:55.000Z",
+      "firstSeenAt": "2026-12-11T03:18:43.551Z",
+      "outlets": 1,
+      "outletNames": [
+        "Opelika-Auburn News"
+      ],
+      "score": 1.14
+    },
+    {
+      "id": "726af7f3edb0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Principal cyberattack: ‘we will not sacrifice security for speed’",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMm5ZdjFtZVVtZTY3eUlDYlA4UkFGcnhBQTZhYXptenZMNFgxMjNNRi1UN3JzWS1MVkZ2ck5YYXF2QXVsWEIwUTYyRzhoTFcwOTlQSHE0Z21ZNGVkUHlTcFNRMFFFT1BnSVdfTUE4MXpYVjVic01RNTdWcUlxSlhodGVBUDg?oc=5",
+      "source": "The Next Web",
+      "publishedAt": "2026-12-11T15:53:43.000Z",
+      "latestAt": "2026-12-11T15:53:43.000Z",
+      "firstSeenAt": "2026-12-11T16:05:48.136Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Next Web"
+      ],
+      "score": 1
+    },
+    {
       "id": "203b7c1cedcb",
       "cat": "germs",
       "kind": "news",
@@ -1988,20 +1978,20 @@
       "score": 1
     },
     {
-      "id": "4f95028918cd",
-      "cat": "sun",
+      "id": "4b9b7dd52ef7",
+      "cat": "germs",
       "kind": "news",
-      "title": "NASA picks Rocket Lab to build a space weather spacecraft that will launch from Mahia in New Zealand",
-      "url": "https://newswire.co.nz/2026/12/nasa-rocket-lab-space-weather-gdc-spacecraft-mahia/",
-      "source": "newswire",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "latestAt": "2026-12-10T16:00:00.000Z",
-      "firstSeenAt": "2026-12-11T02:18:32.230Z",
+      "title": "SCV News | Public Health Reminds People to Take Precautions Following H5 Bird Flu Detections",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSmZFX2UzNGgxX0otVzJwMlJRZVRaZ3MxUWxsOW5kZ3RCaTFsY0xPYXdZOG91ZzFWNmdzblpQdFcyTUFYaWZzWlRrOUxsVFg0M3dqSU82UmprelZuU3U3TjN2M1hKV3B4Rk9hZS1SeUhScGZlbTBZelNPbVJsdnljVGY3dmhobThtZTgzM25Ia2ZtNElmaGpzTVY0RHpRT1gxWDJOYg?oc=5",
+      "source": "SCVNews.com",
+      "publishedAt": "2026-12-11T00:33:02.000Z",
+      "latestAt": "2026-12-11T00:35:56.000Z",
+      "firstSeenAt": "2026-12-11T00:48:14.245Z",
       "outlets": 1,
       "outletNames": [
-        "newswire"
+        "SCVNews.com"
       ],
-      "score": 0.83
+      "score": 1
     },
     {
       "id": "b3a7ddd68c86",
