@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-11T05:49:05.710Z",
+  "buildTime": "2026-12-11T06:04:08.187Z",
   "etDate": "2026-12-11",
-  "etStamp": "2026-12-11 00:49 ET",
+  "etStamp": "2026-12-11 01:04 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -52,8 +52,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1416,
-  "lastSuccessAt": "2026-12-11T05:49:05.710Z",
+  "headlinesRead": 438,
+  "lastSuccessAt": "2026-12-11T06:04:08.187Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 49,
@@ -184,80 +184,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1093,
-      "error": null,
-      "lastOkAt": "2026-12-11T05:49:05.710Z"
+      "count": 116,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 3 of 26 queries)",
+      "lastOkAt": "2026-12-11T06:04:08.187Z"
     },
     "bing": {
       "ok": true,
-      "count": 288,
+      "count": 286,
       "error": null,
-      "lastOkAt": "2026-12-11T05:49:05.710Z"
+      "lastOkAt": "2026-12-11T06:04:08.187Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-11T02:33:31.677Z"
     },
     "hn": {
       "ok": true,
-      "count": 5,
+      "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-11T05:49:05.710Z"
+      "lastOkAt": "2026-12-11T06:04:08.187Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T05:49:05.710Z"
+      "lastOkAt": "2026-12-11T06:04:08.187Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T05:49:05.710Z"
+      "lastOkAt": "2026-12-11T06:04:08.187Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T05:49:05.710Z"
+      "lastOkAt": "2026-12-11T06:04:08.187Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T05:49:05.710Z"
+      "lastOkAt": "2026-12-11T06:04:08.187Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T05:49:05.710Z"
+      "lastOkAt": "2026-12-11T06:04:08.187Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T05:49:05.710Z"
+      "lastOkAt": "2026-12-11T05:49:05.710Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T05:49:05.710Z"
+      "lastOkAt": "2026-12-11T06:04:08.187Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T05:49:05.710Z"
+      "lastOkAt": "2026-12-11T06:04:08.187Z"
     }
   },
   "stories": [
@@ -874,29 +875,6 @@
       "score": 2.85
     },
     {
-      "id": "37025de5836c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
-      "source": "Associated Press News",
-      "publishedAt": "2026-12-10T05:58:00.000Z",
-      "latestAt": "2026-12-10T23:07:10.000Z",
-      "firstSeenAt": "2026-12-11T00:03:24.668Z",
-      "outlets": 8,
-      "outletNames": [
-        "Associated Press News",
-        "InformNNY",
-        "ABC7 New York",
-        "ABC11 News",
-        "WISN 12 News",
-        "ABC7 Los Angeles",
-        "WFMY News 2",
-        "Orange County Register"
-      ],
-      "score": 2.79
-    },
-    {
       "id": "fcb846a820c8",
       "cat": "hacks",
       "kind": "news",
@@ -1041,6 +1019,24 @@
         "The Chronicle"
       ],
       "score": 2.23
+    },
+    {
+      "id": "0379790fdfcc",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+      "url": "https://www.msn.com/en-us/technology/cybersecurity/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy/ar-AA2jjvrE",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-10T19:12:13.000Z",
+      "latestAt": "2026-12-11T04:08:25.000Z",
+      "firstSeenAt": "2026-12-11T03:48:48.064Z",
+      "outlets": 3,
+      "outletNames": [
+        "Reuters on MSN",
+        "The Lufkin Daily News",
+        "Firstpost"
+      ],
+      "score": 2.21
     },
     {
       "id": "0610a189e977",
@@ -1251,23 +1247,6 @@
         "WUSA9"
       ],
       "score": 1.72
-    },
-    {
-      "id": "0379790fdfcc",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
-      "url": "https://www.msn.com/en-us/technology/cybersecurity/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy/ar-AA2jjvrE",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-10T19:12:13.000Z",
-      "latestAt": "2026-12-11T04:08:25.000Z",
-      "firstSeenAt": "2026-12-11T03:48:48.064Z",
-      "outlets": 2,
-      "outletNames": [
-        "Reuters on MSN",
-        "The Lufkin Daily News"
-      ],
-      "score": 1.71
     },
     {
       "id": "923c515a1c45",
@@ -1776,6 +1755,22 @@
         "CRN Asia"
       ],
       "score": 1.23
+    },
+    {
+      "id": "07c8816b8045",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Albanese to demand AI bosses fight worldwide cyberattack surge",
+      "url": "https://www.msn.com/en-au/news/other/albanese-to-demand-ai-bosses-fight-worldwide-cyberattack-surge/ar-AA2jjhle",
+      "source": "The Sydney Morning Herald on MSN",
+      "publishedAt": "2026-12-10T21:43:29.000Z",
+      "latestAt": "2026-12-10T21:43:29.000Z",
+      "firstSeenAt": "2026-12-11T06:04:08.187Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Sydney Morning Herald on MSN"
+      ],
+      "score": 1.21
     },
     {
       "id": "6ba7558e9bd6",
