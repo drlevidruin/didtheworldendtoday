@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-11T14:35:45.572Z",
+  "buildTime": "2026-12-11T14:50:37.943Z",
   "etDate": "2026-12-11",
-  "etStamp": "2026-12-11 09:35 ET",
+  "etStamp": "2026-12-11 09:50 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -45,16 +45,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1109,
-  "lastSuccessAt": "2026-12-11T14:35:45.572Z",
+  "headlinesRead": 1363,
+  "lastSuccessAt": "2026-12-11T14:50:37.943Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 50,
-    "flights": 6,
-    "internet": 8,
+    "hacks": 51,
+    "flights": 5,
+    "internet": 7,
     "grid": 8,
     "weather": 10,
-    "markets": 4,
+    "markets": 5,
     "germs": 4,
     "earth": 4,
     "animals": 4,
@@ -176,81 +176,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 798,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 19 of 26 queries)",
-      "lastOkAt": "2026-12-11T14:35:45.572Z"
+      "count": 1063,
+      "error": null,
+      "lastOkAt": "2026-12-11T14:50:37.943Z"
     },
     "bing": {
       "ok": true,
-      "count": 278,
+      "count": 267,
       "error": null,
-      "lastOkAt": "2026-12-11T14:35:45.572Z"
+      "lastOkAt": "2026-12-11T14:50:37.943Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-11T09:49:52.364Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-11T14:35:45.572Z"
+      "lastOkAt": "2026-12-11T14:50:37.943Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T14:35:45.572Z"
+      "lastOkAt": "2026-12-11T14:50:37.943Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T14:35:45.572Z"
+      "lastOkAt": "2026-12-11T14:50:37.943Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T14:35:45.572Z"
+      "lastOkAt": "2026-12-11T14:50:37.943Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T14:35:45.572Z"
+      "lastOkAt": "2026-12-11T14:50:37.943Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T14:35:45.572Z"
+      "lastOkAt": "2026-12-11T14:50:37.943Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T13:50:22.380Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-11T14:50:37.943Z"
     },
     "trends": {
       "ok": true,
       "count": 27,
       "error": null,
-      "lastOkAt": "2026-12-11T14:35:45.572Z"
+      "lastOkAt": "2026-12-11T14:50:37.943Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T14:35:45.572Z"
+      "lastOkAt": "2026-12-11T14:50:37.943Z"
     }
   },
   "stories": [
@@ -489,6 +488,23 @@
       "score": 2.11
     },
     {
+      "id": "4e722188f500",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bangladeshi researchers develop new tech to detect genetic mutations of bird flu",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uVzVTZFhlWUpFT05kbFVBeFBuS3JZZjJUd21PN3psb3dFdUlCOExjTFZQSXZsZFh5QVQxTmxrR2Zad1Bua0YyVURkdVVBMXcxdXRNSEVhXzBLUQ?oc=5",
+      "source": "Bangladesh Sangbad Sangstha (BSS)",
+      "publishedAt": "2026-12-11T13:52:43.000Z",
+      "latestAt": "2026-12-11T14:22:22.000Z",
+      "firstSeenAt": "2026-12-11T14:05:30.408Z",
+      "outlets": 2,
+      "outletNames": [
+        "Bangladesh Sangbad Sangstha (BSS)",
+        "Dhaka Tribune"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "148714a5eed2",
       "cat": "earth",
       "kind": "news",
@@ -506,21 +522,30 @@
       "score": 1.99
     },
     {
-      "id": "dfd5e0f529fd",
-      "cat": "earth",
+      "id": "e8e0e17fa168",
+      "cat": "hacks",
       "kind": "news",
-      "title": "4.8-Magnitude Earthquake Hits Arunachal Pradesh, Tremors Felt in Assam",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWlxS3owZ2Z5LXFXdUMtTlhiaXBjcjhQNTBpd0tLSTRLX0FqLUhWdkc0Rm9BRjVrUXlzZTAtUm5jSkFmak9wNmdQR2I5S0pUcC1BS2dlY1V1VVVjbU1iaDUxa2tqaG80eFdSRm0tTksydk9DM04tRnB2dzVHOHUxMFBsd0MtTTZ5ZGVJOWJoY3EtWDNPNEktd185c1REY1ViY2lnc1dLSGxLN1FMLXFFTmtUVk5hZ9IBuwFBVV95cUxQdUVIdWNzLTZCTElnR3JFc3h3aTl3YTVBdmI0anBlaDJkd2FoaVVyaHFTdFlLdEJLUnAxN3dwMXJtZ2V2MzYxRGhPMm1zOXFDME0wOGpudzZSWTNVdkRuMXpwelBPVGg5RERUUkc3dElpOHhpaGpMMVFDR0JGS1RFQlhNczFTbHpDbXRYTjJ5c3JqNEZxLVRMMVpZRWlBbU9ZMkpwVTFHNV82dTBUTHFjZ1JXT0gtQ2NvWUpN?oc=5",
-      "source": "Deccan Chronicle",
-      "publishedAt": "2026-12-11T10:55:52.000Z",
-      "latestAt": "2026-12-11T13:41:00.000Z",
-      "firstSeenAt": "2026-12-11T11:04:56.919Z",
-      "outlets": 2,
+      "title": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
+      "url": "https://apnews.com/article/nigeria-immigration-breach-a82c296bab52506a727f79530b0c07d3",
+      "source": "Associated Press News",
+      "publishedAt": "2026-12-10T21:38:00.000Z",
+      "latestAt": "2026-12-11T14:20:34.000Z",
+      "firstSeenAt": "2026-12-11T12:35:17.762Z",
+      "outlets": 11,
       "outletNames": [
-        "Deccan Chronicle",
-        "Mid-Day"
+        "NBC News",
+        "CBS News",
+        "Reuters",
+        "Associated Press News",
+        "Pioneer Press",
+        "The Mercury News",
+        "Orlando Sentinel",
+        "Sun Sentinel",
+        "The Denver Post",
+        "The Boston Globe",
+        "The Morning Call"
       ],
-      "score": 1.99
+      "score": 3.35
     },
     {
       "id": "0379790fdfcc",
@@ -530,7 +555,7 @@
       "url": "https://www.msn.com/en-us/technology/cybersecurity/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy/ar-AA2jjvrE",
       "source": "Reuters on MSN",
       "publishedAt": "2026-12-10T19:12:13.000Z",
-      "latestAt": "2026-12-11T12:29:21.000Z",
+      "latestAt": "2026-12-11T13:31:04.000Z",
       "firstSeenAt": "2026-12-11T03:48:48.064Z",
       "outlets": 7,
       "outletNames": [
@@ -566,22 +591,21 @@
       "score": 3.08
     },
     {
-      "id": "e8e0e17fa168",
-      "cat": "hacks",
+      "id": "dfd5e0f529fd",
+      "cat": "earth",
       "kind": "news",
-      "title": "Harry and Meghan among millions whose passport data may have been breached",
-      "url": "https://www.nbcnews.com/world/africa/nigeria-confirms-data-breach-passports-royals-appear-posted-online-rcna614039",
-      "source": "NBC News",
-      "publishedAt": "2026-12-11T03:07:00.000Z",
-      "latestAt": "2026-12-11T12:36:31.000Z",
-      "firstSeenAt": "2026-12-11T12:35:17.762Z",
-      "outlets": 3,
+      "title": "4.8-Magnitude Earthquake Hits Arunachal Pradesh, Tremors Felt in Assam",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWlxS3owZ2Z5LXFXdUMtTlhiaXBjcjhQNTBpd0tLSTRLX0FqLUhWdkc0Rm9BRjVrUXlzZTAtUm5jSkFmak9wNmdQR2I5S0pUcC1BS2dlY1V1VVVjbU1iaDUxa2tqaG80eFdSRm0tTksydk9DM04tRnB2dzVHOHUxMFBsd0MtTTZ5ZGVJOWJoY3EtWDNPNEktd185c1REY1ViY2lnc1dLSGxLN1FMLXFFTmtUVk5hZ9IBuwFBVV95cUxQdUVIdWNzLTZCTElnR3JFc3h3aTl3YTVBdmI0anBlaDJkd2FoaVVyaHFTdFlLdEJLUnAxN3dwMXJtZ2V2MzYxRGhPMm1zOXFDME0wOGpudzZSWTNVdkRuMXpwelBPVGg5RERUUkc3dElpOHhpaGpMMVFDR0JGS1RFQlhNczFTbHpDbXRYTjJ5c3JqNEZxLVRMMVpZRWlBbU9ZMkpwVTFHNV82dTBUTHFjZ1JXT0gtQ2NvWUpN?oc=5",
+      "source": "Deccan Chronicle",
+      "publishedAt": "2026-12-11T10:55:52.000Z",
+      "latestAt": "2026-12-11T13:41:00.000Z",
+      "firstSeenAt": "2026-12-11T11:04:56.919Z",
+      "outlets": 2,
       "outletNames": [
-        "NBC News",
-        "CBS News",
-        "Reuters"
+        "Deccan Chronicle",
+        "Mid-Day"
       ],
-      "score": 3.05
+      "score": 1.99
     },
     {
       "id": "7b234bd39460",
@@ -760,23 +784,6 @@
       "score": 1.72
     },
     {
-      "id": "8371677949a2",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Venezuela says no significant damage from shallow quake, logged as 4.6 magnitude by USGS",
-      "url": "https://www.msn.com/en-us/news/other/venezuela-says-no-significant-damage-from-shallow-quake-logged-as-46-magnitude-by-usgs/ar-AA2jiN8H",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-10T14:49:05.000Z",
-      "latestAt": "2026-12-10T22:49:35.000Z",
-      "firstSeenAt": "2026-12-10T23:18:03.010Z",
-      "outlets": 2,
-      "outletNames": [
-        "Devdiscourse",
-        "Reuters on MSN"
-      ],
-      "score": 1.72
-    },
-    {
       "id": "2885fbbe4b3c",
       "cat": "internet",
       "kind": "news",
@@ -792,6 +799,23 @@
         "Insider Paper"
       ],
       "score": 1.52
+    },
+    {
+      "id": "28380e6a0842",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Inflation stays elevated in November, Dow plunges 1,500 points",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mWFlublZoc3ZzdnB2MzBXZmpTdGRGdjI0X3ByeDRtY0FHSlpsSk1XZE5QNzliX1ZVajQ2blAyNzUtTU1ZOFExMGJEeldreHBqMjZVMDVGVFhFdDgwcnB6Z1M3NkRXT1ByZUdXRE8zWS1Vdk1SWXRGdl9tS2l0UQ?oc=5",
+      "source": "AOL.com",
+      "publishedAt": "2026-12-10T21:37:52.000Z",
+      "latestAt": "2026-12-10T21:38:37.000Z",
+      "firstSeenAt": "2026-12-11T14:50:37.943Z",
+      "outlets": 2,
+      "outletNames": [
+        "AOL.com",
+        "ABC7 New York"
+      ],
+      "score": 1.43
     },
     {
       "id": "eaebf292d876",
@@ -828,22 +852,6 @@
       "score": 1.39
     },
     {
-      "id": "0a8f784467bd",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Some power restored in West Kelowna, as one of two major outages remains",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGRJMnY3UGpqd2l4cnUwOGV0VDBvQWttY1hVZnF1MnZzcXdva2piQnRmS1QtNGhZM1dNc08zZHlqdDJNRllFUWdfOU9TeTdIX3NBRjh2OW10Q0YxS2x1TjI0N3FVXzBXbjZPTDU5WHI4b3Fyb0xJOHJQOWszdVpEOTg2Nm5nTjFXRGV5V0tjNzUtZEZWQV9fbzZ2T2lLOXp4Vy1ZSXE0cGpaQzBxSGZEWW51aU5GaUhnYkF4NDNn?oc=5",
-      "source": "Castanet",
-      "publishedAt": "2026-12-11T03:21:31.000Z",
-      "latestAt": "2026-12-11T03:21:31.000Z",
-      "firstSeenAt": "2026-12-11T03:48:48.064Z",
-      "outlets": 1,
-      "outletNames": [
-        "Castanet"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "fc0b3cffe305",
       "cat": "hacks",
       "kind": "news",
@@ -864,26 +872,21 @@
       "score": 2.87
     },
     {
-      "id": "24c51f8974ba",
+      "id": "2c853953c801",
       "cat": "hacks",
       "kind": "news",
-      "title": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
-      "url": "https://apnews.com/article/nigeria-immigration-breach-a82c296bab52506a727f79530b0c07d3",
-      "source": "Associated Press News",
-      "publishedAt": "2026-12-10T21:38:00.000Z",
-      "latestAt": "2026-12-11T14:18:43.000Z",
-      "firstSeenAt": "2026-12-11T12:50:16.473Z",
-      "outlets": 7,
+      "title": "Indiana’s unemployment insurance system targeted during nationwide cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdUdsRmVTTGJ0R18weW5fZzR5RnRCSGlkOWdpcGNRRURub2lGZXRfOEZiVHVSVzZna1VhN2g0am1BUi15Z0FpM0owYTBmWl8tUl9CQ2ZLZURxQ3BQSlJ5UmZzcFVTcWg2NEx3REFJd3QzVFVKblliY3Q0aGNNN2ZTd2JWeDRPeld1SGU3ZmNmaGd2a29MUU05X21rQVdfY0I4MGJF0gGoAUFVX3lxTFBqaGo2NnVCMi1oTWh2c0FTWEE1RVcxZVk5N3BYekNVWVEwZmlIa2s3cHNwckY1Skhpc29jaEpLR2xGNnQ3SlRBcWI3cjRMVVgxRnFkX0V3TDNRWDlrWnpUekRDaGkwSDZHTjNZYlE3UFlKZEVDeG1UWDlnNGk2MFZBVGZ3MDVqVUJqU25RRFVpeUY4TXF1MmJTa0xCUkotSC1TRnZxdkNoQg?oc=5",
+      "source": "Fox 59",
+      "publishedAt": "2026-12-10T18:35:00.000Z",
+      "latestAt": "2026-12-11T08:34:35.000Z",
+      "firstSeenAt": "2026-12-10T19:17:21.787Z",
+      "outlets": 2,
       "outletNames": [
-        "Associated Press News",
-        "Pioneer Press",
-        "The Mercury News",
-        "Orlando Sentinel",
-        "Sun Sentinel",
-        "The Denver Post",
-        "The Boston Globe"
+        "Fox 59",
+        "WANE 15"
       ],
-      "score": 2.84
+      "score": 2.77
     },
     {
       "id": "6ca63068eb5d",
@@ -901,6 +904,28 @@
         "The Times of India"
       ],
       "score": 2.71
+    },
+    {
+      "id": "f1a19f6848e1",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTFJ1Mi1JdUdtVGY5YjJHRkNvb1REM0E5a3AwS0ZlZE5uSWpsZEhRNG95QnBrWF9SY1ozSGZYWGJEdDFwUlFHdzQ2Wl9uN1h2bEJ2RzNZQ2pMZElyUXEyUTNZUFNjOFFaQnFWYlRLeUdxYkJ0TVpEVmNqUmw0bjhxOHZ5M3k5djRmeFdKVTcwb0c3b0k5MUt4R1JNb1pFX19wQlB3RURDRTJWdWI0UktPdUpUa2t3akJ3dUd5NDhhT2ZMdw?oc=5",
+      "source": "The Block",
+      "publishedAt": "2026-12-10T21:01:00.000Z",
+      "latestAt": "2026-12-11T12:58:13.000Z",
+      "firstSeenAt": "2026-12-11T14:50:37.943Z",
+      "outlets": 7,
+      "outletNames": [
+        "The Block",
+        "Bitcoin News",
+        "Coinpaper",
+        "TradingView",
+        "Benzinga",
+        "Kotak Neo",
+        "Bitdefender"
+      ],
+      "score": 2.68
     },
     {
       "id": "29435c787cd0",
@@ -1307,6 +1332,23 @@
       "score": 1.72
     },
     {
+      "id": "676748bbd25c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Stop Telling Websites the Truth: A Privacy Hack That Works",
+      "url": "https://uk.pcmag.com/security/11480/stop-telling-websites-the-truth-a-privacy-hack-that-works",
+      "source": "PCMag UK",
+      "publishedAt": "2026-12-11T06:09:00.000Z",
+      "latestAt": "2026-12-11T06:09:00.000Z",
+      "firstSeenAt": "2026-12-11T14:50:37.943Z",
+      "outlets": 2,
+      "outletNames": [
+        "PCMag UK",
+        "PCMag"
+      ],
+      "score": 1.71
+    },
+    {
       "id": "2eac3c3ab50a",
       "cat": "hacks",
       "kind": "news",
@@ -1471,6 +1513,22 @@
       "score": 1.39
     },
     {
+      "id": "0a8f784467bd",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Some power restored in West Kelowna, as one of two major outages remains",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGRJMnY3UGpqd2l4cnUwOGV0VDBvQWttY1hVZnF1MnZzcXdva2piQnRmS1QtNGhZM1dNc08zZHlqdDJNRllFUWdfOU9TeTdIX3NBRjh2OW10Q0YxS2x1TjI0N3FVXzBXbjZPTDU5WHI4b3Fyb0xJOHJQOWszdVpEOTg2Nm5nTjFXRGV5V0tjNzUtZEZWQV9fbzZ2T2lLOXp4Vy1ZSXE0cGpaQzBxSGZEWW51aU5GaUhnYkF4NDNn?oc=5",
+      "source": "Castanet",
+      "publishedAt": "2026-12-11T03:21:31.000Z",
+      "latestAt": "2026-12-11T03:21:31.000Z",
+      "firstSeenAt": "2026-12-11T03:48:48.064Z",
+      "outlets": 1,
+      "outletNames": [
+        "Castanet"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "06e20578d0ad",
       "cat": "flights",
       "kind": "news",
@@ -1485,22 +1543,6 @@
         "Wisevoter"
       ],
       "score": 1.39
-    },
-    {
-      "id": "a28da90dcb34",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Record High Temperatures Expected Saturday",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcTNmckRXYkdwck50VGRlSnRmQXRycXVBM1hQLXBOUy1YN3pGalVybjRCNUl5LUtGalNOc1l5UDJPcmxHZF90SnVnZmtoNWp2cDVnUmkwVFAyNjdwWFVWbDNIdTdRVEV3SlJJellIbTlwZHJMV2t2N2drc1ljdm1vN09Hb1NHRXh6?oc=5",
-      "source": "WMTV 15 NEWS",
-      "publishedAt": "2026-12-11T12:22:12.000Z",
-      "latestAt": "2026-12-11T12:51:00.000Z",
-      "firstSeenAt": "2026-12-11T13:05:15.252Z",
-      "outlets": 1,
-      "outletNames": [
-        "WMTV 15 NEWS"
-      ],
-      "score": 1.38
     },
     {
       "id": "f2229b1b83bf",
@@ -1563,22 +1605,6 @@
       "outlets": 1,
       "outletNames": [
         "Howl.Link"
-      ],
-      "score": 1.38
-    },
-    {
-      "id": "2c853953c801",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Indiana’s unemployment insurance system targeted during nationwide cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdUdsRmVTTGJ0R18weW5fZzR5RnRCSGlkOWdpcGNRRURub2lGZXRfOEZiVHVSVzZna1VhN2g0am1BUi15Z0FpM0owYTBmWl8tUl9CQ2ZLZURxQ3BQSlJ5UmZzcFVTcWg2NEx3REFJd3QzVFVKblliY3Q0aGNNN2ZTd2JWeDRPeld1SGU3ZmNmaGd2a29MUU05X21rQVdfY0I4MGJF0gGoAUFVX3lxTFBqaGo2NnVCMi1oTWh2c0FTWEE1RVcxZVk5N3BYekNVWVEwZmlIa2s3cHNwckY1Skhpc29jaEpLR2xGNnQ3SlRBcWI3cjRMVVgxRnFkX0V3TDNRWDlrWnpUekRDaGkwSDZHTjNZYlE3UFlKZEVDeG1UWDlnNGk2MFZBVGZ3MDVqVUJqU25RRFVpeUY4TXF1MmJTa0xCUkotSC1TRnZxdkNoQg?oc=5",
-      "source": "Fox 59",
-      "publishedAt": "2026-12-10T18:35:00.000Z",
-      "latestAt": "2026-12-10T18:35:00.000Z",
-      "firstSeenAt": "2026-12-10T19:17:21.787Z",
-      "outlets": 1,
-      "outletNames": [
-        "Fox 59"
       ],
       "score": 1.38
     },
@@ -1823,6 +1849,23 @@
       "score": 1.24
     },
     {
+      "id": "bdeda8c352fa",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nestle Says Hackers Stole Employee, Consumer Data in Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Fbkh1UVZKWC1VRDZuREozZ25NUFE4RS13WkhESHJPbTIzYjVLRnZIb1hBdXdoQ1FjU3R1TDdOREJuU2xNSEU1eWNpWDVZVzdXaUdoSDBQQ2pMOU1hX0liYm9uVmNoTVBSdW5aMXhfV2FLcFRCcmktN1ROYzczUQ?oc=5",
+      "source": "Insurance Journal",
+      "publishedAt": "2026-12-10T15:58:58.000Z",
+      "latestAt": "2026-12-11T06:15:29.000Z",
+      "firstSeenAt": "2026-12-11T14:50:37.943Z",
+      "outlets": 2,
+      "outletNames": [
+        "Insurance Journal",
+        "Arise News"
+      ],
+      "score": 1.24
+    },
+    {
       "id": "76f09d0a5223",
       "cat": "flights",
       "kind": "news",
@@ -1839,66 +1882,34 @@
       "score": 1.18
     },
     {
-      "id": "3a1210584b34",
-      "cat": "flights",
+      "id": "a28da90dcb34",
+      "cat": "weather",
       "kind": "news",
-      "title": "Local couple ties the knot at airport during nationwide ground stop",
-      "url": "https://oanow.com/news/local/article_604bb3f7-d698-41cf-af3c-418bf6c6d35c.html",
-      "source": "Opelika-Auburn News",
-      "publishedAt": "2026-12-10T16:11:00.000Z",
-      "latestAt": "2026-12-11T00:16:55.000Z",
-      "firstSeenAt": "2026-12-11T03:18:43.551Z",
+      "title": "Record High Temperatures Expected Saturday",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcTNmckRXYkdwck50VGRlSnRmQXRycXVBM1hQLXBOUy1YN3pGalVybjRCNUl5LUtGalNOc1l5UDJPcmxHZF90SnVnZmtoNWp2cDVnUmkwVFAyNjdwWFVWbDNIdTdRVEV3SlJJellIbTlwZHJMV2t2N2drc1ljdm1vN09Hb1NHRXh6?oc=5",
+      "source": "WMTV 15 NEWS",
+      "publishedAt": "2026-12-11T02:22:12.000Z",
+      "latestAt": "2026-12-11T12:51:00.000Z",
+      "firstSeenAt": "2026-12-11T13:05:15.252Z",
       "outlets": 1,
       "outletNames": [
-        "Opelika-Auburn News"
+        "WMTV 15 NEWS"
       ],
-      "score": 1.14
+      "score": 1.15
     },
     {
-      "id": "c3a2fae85257",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Their CEO Was ‘Worried’ About Bitcoin: Changpeng Zhao Mocks Cloudflare CEO as Major Outage Disrupts Internet Services",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTkJqSmlvRk16Ujl1bi1zanJJWVBJbXVTWi1FSnJMb3RMQ20tLWx2b3hfNFpyMVcxMEdzSDJ2bnVLTlNaanVFenZYOTJfcktZSU80UmNRZW1FRkdCeTU4VzQ0SHpfLVdqWi1oS3VlMDVja3Jfb092T2FIcFBMckdfbGxpUEtfTmZsWnpEOVp6ajczb3l2SFRlTFZZRQ?oc=5",
-      "source": "Yahoo Tech",
-      "publishedAt": "2026-12-10T23:00:07.000Z",
-      "latestAt": "2026-12-10T23:00:07.000Z",
-      "firstSeenAt": "2026-12-11T14:35:45.572Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo Tech"
-      ],
-      "score": 1.04
-    },
-    {
-      "id": "1b1bfad9077b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Spain's transplant organization suffers cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdk5xbk05VGxjeV9COVUyQWs2VC1MeFQ5LWJ4N2R1QnkwWnpsYThhUEl2MDRtWkJ6TnRSNTctNElhb1hXN0lyRVB5NHVwSUJqU1pQOXZHdnRkbW5lSE5tb3BnZzE5NGZlZmFIeDBFYWxVWnJJUksyS1lDWElEVDBBV3h6X0RLcnF1UGRwclNwbFVrRjlob2x2RjFxWk0?oc=5",
-      "source": "Breakingthenews.net",
-      "publishedAt": "2026-12-11T14:28:00.000Z",
-      "latestAt": "2026-12-11T14:28:00.000Z",
-      "firstSeenAt": "2026-12-11T14:35:45.572Z",
-      "outlets": 1,
-      "outletNames": [
-        "Breakingthenews.net"
-      ],
-      "score": 1
-    },
-    {
-      "id": "4e722188f500",
+      "id": "203b7c1cedcb",
       "cat": "germs",
       "kind": "news",
-      "title": "Bangladeshi researchers develop new tech to detect genetic mutations of bird flu",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uVzVTZFhlWUpFT05kbFVBeFBuS3JZZjJUd21PN3psb3dFdUlCOExjTFZQSXZsZFh5QVQxTmxrR2Zad1Bua0YyVURkdVVBMXcxdXRNSEVhXzBLUQ?oc=5",
-      "source": "Bangladesh Sangbad Sangstha (BSS)",
-      "publishedAt": "2026-12-11T13:52:43.000Z",
-      "latestAt": "2026-12-11T13:52:43.000Z",
-      "firstSeenAt": "2026-12-11T14:05:30.408Z",
+      "title": "Costco recall: Cheese sold in Canada may be contaminated",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaU1SNjBHdHZtUXVHcVBwd25aZEJtWEF2Y2FEU2xWOUcwaUhaMjBaalBNVkVfWTNuWDNta2dhT1F1RTJ5MTdTbjdtNHd0dHBDSUVDVDkxYlpNLV9xOEw4anZ2QUxodlhQbWFRUmNmM25ycFREOEV1amJQYjZtQ1dhakJfcUdfUmM?oc=5",
+      "source": "insauga.com",
+      "publishedAt": "2026-12-11T14:38:07.000Z",
+      "latestAt": "2026-12-11T14:38:07.000Z",
+      "firstSeenAt": "2026-12-11T14:50:37.943Z",
       "outlets": 1,
       "outletNames": [
-        "Bangladesh Sangbad Sangstha (BSS)"
+        "insauga.com"
       ],
       "score": 1
     },
@@ -1935,22 +1946,20 @@
       "score": 1
     },
     {
-      "id": "612201cd5274",
-      "cat": "germs",
+      "id": "cabbfcc41807",
+      "cat": "earth",
       "kind": "news",
-      "title": "Five years after tornado outbreak, Dawson Springs is still trying to bring residents back",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZndGbnY2aTYtZUJxd2lweUlqVDIwLVI2Q2Vtdk1hSHJLeERyeFJaTzZ6d3VXYVlFQzMzaVBpMVlhYnV6Rk5XU0Y0eXduelMtVm5TQVJVR0hKMnZhUFQycW5YTmdaV2txVEVXV0ZhLUU0eU42d2ZjZ00zdlZPeTYtNTdQcE9xbTFuWWI0ellHaExxcWhTRW5PX1dfZjNvVnlnLS1QcWFmNF9mZzR5R0lWUXJtVlJUeEFwZnhoSEVfTmw3N0RQMHBN?oc=5",
-      "source": "WKMS",
-      "publishedAt": "2026-12-11T10:03:18.000Z",
-      "latestAt": "2026-12-11T12:03:20.000Z",
-      "firstSeenAt": "2026-12-11T10:19:49.463Z",
+      "title": "Venezuela does not report damage of magnitude following a 4.6-magnitude earthquake felt in Caracas",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc1ZtczdKWUdWRlNhQkJxYWMzVW9ZN214MVJnN3hEaVpyT2FfRUJjVWtqZzhfLXRwMGUtMXp0U05VRXU0NUJNODc3V2c0RHFKTUFnc3FsN0V5UVB6bGZwY25Db2JnV05TSml5eTFSWF8wNkRlYkhEWVdTYzlXMURvSm1RaDA2Y2tKSkMwY1ZPS1F6ekRhSTVPZTFhcjlvTkcxeFk3ZmZQMWZySHdVZG5MMm5OU0hjblN6dkZHQ0l4eC0tUi1yWHZCV3I4ZWNKRDlBVTRMdDFFOGnSAd4BQVVfeXFMTW1JV2stb0dQd3RhZ1Nlb2tnNk41MHZuQkRVRlFuanRCOW5nYjFqVmZfX3lLeXVHVXNRTjdFNDRYRUhRTTNiRXhteVI0eDhMTllhTlR6dkJqTEk3N3F2TkpXbDNtQVhtNU92aFBqdjh5NXZncHNJREpkUVYyRmNBUEM4Mlp3aWg0dDJpWmwzMEItQlhZczNiN09TTG1fLW9tMHdZd2lBYjlhNE9WVUNIMVROSHNxeU82Vi0zVXRKeTNHMkNZZmdpaFp6LXpWNEdFbjdUY3oyeFlyMXRMYjJn?oc=5",
+      "source": "Demócrata",
+      "publishedAt": "2026-12-11T01:10:31.000Z",
+      "latestAt": "2026-12-11T01:10:31.000Z",
+      "firstSeenAt": "2026-12-11T01:18:21.367Z",
       "outlets": 1,
       "outletNames": [
-        "WKMS"
+        "Demócrata"
       ],
-      "score": 1,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
+      "score": 1
     },
     {
       "id": "d121a5c045bb",
