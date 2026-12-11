@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-11T06:04:08.187Z",
+  "buildTime": "2026-12-11T06:19:09.949Z",
   "etDate": "2026-12-11",
-  "etStamp": "2026-12-11 01:04 ET",
-  "score": 80,
+  "etStamp": "2026-12-11 01:19 ET",
+  "score": 72,
   "fired": [
     "flights",
     "hacks",
     "internet",
-    "space",
+    "sun",
     "earth",
     "markets",
     "ai",
@@ -19,17 +19,12 @@
   ],
   "bumps": [
     {
-      "key": "asteroid",
-      "label": "Asteroid inside 1 lunar distance",
-      "points": 8
-    },
-    {
       "key": "faa",
       "label": "Ground stop at a major hub",
       "points": 6
     }
   ],
-  "change": -6,
+  "change": -14,
   "yesterday": {
     "date": "2026-12-10",
     "score": 86,
@@ -52,13 +47,12 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 438,
-  "lastSuccessAt": "2026-12-11T06:04:08.187Z",
+  "headlinesRead": 1408,
+  "lastSuccessAt": "2026-12-11T06:19:09.949Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 49,
     "flights": 5,
-    "space": 3,
     "markets": 5,
     "weather": 5,
     "grid": 8,
@@ -67,7 +61,8 @@
     "germs": 4,
     "earth": 4,
     "internet": 7,
-    "sun": 2
+    "space": 2,
+    "sun": 3
   },
   "vital": {
     "quake": {
@@ -79,8 +74,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 3,
-      "time": "2026-12-11T00:00:00.000Z",
+      "value": 2,
+      "time": "2026-12-11T03:00:00.000Z",
       "max24": 3
     },
     "asteroid": {
@@ -189,57 +184,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 116,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 3 of 26 queries)",
-      "lastOkAt": "2026-12-11T06:04:08.187Z"
+      "count": 1087,
+      "error": null,
+      "lastOkAt": "2026-12-11T06:19:09.949Z"
     },
     "bing": {
       "ok": true,
-      "count": 286,
+      "count": 285,
       "error": null,
-      "lastOkAt": "2026-12-11T06:04:08.187Z"
+      "lastOkAt": "2026-12-11T06:19:09.949Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-11T02:33:31.677Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-11T06:04:08.187Z"
+      "lastOkAt": "2026-12-11T06:19:09.949Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T06:04:08.187Z"
+      "lastOkAt": "2026-12-11T06:19:09.949Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T06:04:08.187Z"
+      "lastOkAt": "2026-12-11T06:19:09.949Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T06:04:08.187Z"
+      "lastOkAt": "2026-12-11T06:19:09.949Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T06:04:08.187Z"
+      "lastOkAt": "2026-12-11T06:19:09.949Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T06:04:08.187Z"
+      "lastOkAt": "2026-12-11T06:19:09.949Z"
     },
     "x": {
       "ok": true,
@@ -252,13 +247,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T06:04:08.187Z"
+      "lastOkAt": "2026-12-11T06:19:09.949Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T06:04:08.187Z"
+      "lastOkAt": "2026-12-11T06:19:09.949Z"
     }
   },
   "stories": [
@@ -364,30 +359,6 @@
       }
     },
     {
-      "id": "sig:asteroid:2026-XE4:2026-12-11",
-      "cat": "space",
-      "kind": "signal",
-      "title": "Asteroid 2026 XE4 passes at 0.95 lunar distances, about the size of a bus",
-      "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XE4",
-      "source": "NASA/JPL",
-      "publishedAt": "2026-12-10T06:15:02.068Z",
-      "latestAt": "2026-12-10T06:15:02.068Z",
-      "firstSeenAt": "2026-12-10T06:15:02.068Z",
-      "outlets": 1,
-      "outletNames": [
-        "NASA/JPL"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "asteroid",
-        "des": "2026 XE4",
-        "ld": 0.953,
-        "sizeM": 7.1,
-        "size": "a bus",
-        "at": "2026-12-11T12:14:00.000Z"
-      }
-    },
-    {
       "id": "d44ce978f375",
       "cat": "hacks",
       "kind": "news",
@@ -481,23 +452,6 @@
       "score": 2.11
     },
     {
-      "id": "4b202e880356",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Tether says excess reserves have fallen to above $6B after crypto selloff",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbk1jZjBEUVhSRlRBeUVWTTVkWGl1NW52Zm5xajRPWWdfTFM0Z1F3dzc4UGNaMHoySWZOMllYNnlraGVhRXRsRDlhT04yTmlIR3NXLTNYOEMtdG1hbGJsY2ZVNHBNNTcyd3p6U2V1RUxhWXZuNXVBYTBwN285S1MyNmJ6SVV1MHpLWjdFeHJGaWRuQnlHRjdfUA?oc=5",
-      "source": "Crypto News",
-      "publishedAt": "2026-12-10T06:18:00.000Z",
-      "latestAt": "2026-12-10T11:30:00.000Z",
-      "firstSeenAt": "2026-12-10T06:30:05.246Z",
-      "outlets": 2,
-      "outletNames": [
-        "Crypto News",
-        "TronWeekly"
-      ],
-      "score": 1.99
-    },
-    {
       "id": "3f4ca9b32959",
       "cat": "grid",
       "kind": "news",
@@ -534,6 +488,40 @@
       "score": 1.96,
       "quiet": true,
       "quietReason": "headline mentions flooding"
+    },
+    {
+      "id": "4749387cb99e",
+      "cat": "ai",
+      "kind": "news",
+      "title": "OpenAI Outage Tools Help Users Check ChatGPT Status",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53UFdwUE54MEtmZ1NSNVNydGF2T2pLbHktU3lGU1U1dldGM1JHRllNaDBUcFVRcy1QY3hfVmt4S3dxVHRvS3Zfc3ZPbFI4T3NaNGRSeTQtQnViWVJqU0VTTUNqMGdzaDFzUV9R?oc=5",
+      "source": "SuaraGarut.ID",
+      "publishedAt": "2026-12-10T10:19:30.000Z",
+      "latestAt": "2026-12-10T10:49:56.000Z",
+      "firstSeenAt": "2026-12-10T11:30:59.207Z",
+      "outlets": 2,
+      "outletNames": [
+        "SuaraGarut.ID",
+        "The Sunday Guardian"
+      ],
+      "score": 1.96
+    },
+    {
+      "id": "d0b77054d615",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Man-eating tiger that escaped from Chennai zoo hit with tranquiliser dart, but flees into forest",
+      "url": "https://www.theweek.in/news/india/2026/12/11/man-eating-tiger-that-escaped-from-chennai-zoo-hit-with-tranquiliser-dart-but-flees-into-forest.html",
+      "source": "The Week",
+      "publishedAt": "2026-12-10T20:25:00.000Z",
+      "latestAt": "2026-12-11T02:16:00.000Z",
+      "firstSeenAt": "2026-12-11T02:48:41.304Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Times of India",
+        "The Week"
+      ],
+      "score": 1.79
     },
     {
       "id": "919e8a6cf282",
@@ -598,23 +586,6 @@
       "score": 3.09
     },
     {
-      "id": "4749387cb99e",
-      "cat": "ai",
-      "kind": "news",
-      "title": "OpenAI Outage Tools Help Users Check ChatGPT Status",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53UFdwUE54MEtmZ1NSNVNydGF2T2pLbHktU3lGU1U1dldGM1JHRllNaDBUcFVRcy1QY3hfVmt4S3dxVHRvS3Zfc3ZPbFI4T3NaNGRSeTQtQnViWVJqU0VTTUNqMGdzaDFzUV9R?oc=5",
-      "source": "SuaraGarut.ID",
-      "publishedAt": "2026-12-10T10:19:30.000Z",
-      "latestAt": "2026-12-10T10:49:56.000Z",
-      "firstSeenAt": "2026-12-10T11:30:59.207Z",
-      "outlets": 2,
-      "outletNames": [
-        "SuaraGarut.ID",
-        "The Sunday Guardian"
-      ],
-      "score": 1.96
-    },
-    {
       "id": "babad629a9d1",
       "cat": "grid",
       "kind": "news",
@@ -630,23 +601,6 @@
         "wwmtarc"
       ],
       "score": 1.95
-    },
-    {
-      "id": "d0b77054d615",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Man-eating tiger that escaped from Chennai zoo hit with tranquiliser dart, but flees into forest",
-      "url": "https://www.theweek.in/news/india/2026/12/11/man-eating-tiger-that-escaped-from-chennai-zoo-hit-with-tranquiliser-dart-but-flees-into-forest.html",
-      "source": "The Week",
-      "publishedAt": "2026-12-10T20:25:00.000Z",
-      "latestAt": "2026-12-11T02:16:00.000Z",
-      "firstSeenAt": "2026-12-11T02:48:41.304Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Times of India",
-        "The Week"
-      ],
-      "score": 1.79
     },
     {
       "id": "42925718913c",
@@ -855,6 +809,38 @@
       "score": 1.39
     },
     {
+      "id": "06e20578d0ad",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Atlanta Couple Marries at Airport During FAA Nationwide Ground Stop",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajFyS1QzTUViVlFyWXhjVGEtWXFOVm1XeTc1V3VqX1NQSlYyWGI2aUFsdHI5UnA3bXBkbWc1ZW05VjNKNlZtM1ZmVEtyYjNvaDVoS2syVV9vSkpiaGZqa1JLY0dZbUlBNmdfUXlYT3NTXzJmQ19rWEpLTFRxZF9STnZCNjRwYXB2NVBiRlEyU05wUVJtMTNKZWJkSFV2Vk5K?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-11T00:46:00.000Z",
+      "latestAt": "2026-12-11T00:46:00.000Z",
+      "firstSeenAt": "2026-12-11T01:03:22.089Z",
+      "outlets": 1,
+      "outletNames": [
+        "Wisevoter"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "49281ffb5ecb",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft services back online after global outage",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qUHM0VzBNQnVHbjBtaEpKVzRJOFVJU3QtdWVtTV9LS2kzNWpSZ1BLc0xfM0lSMVVQTk1ETlZUNEpsSFZhZ1lMXzZWT0ZpX3hsUDVsYVNsUGxBaEx2c24wRm9sS2tBOWlZUVpyTw?oc=5",
+      "source": "Ynetnews",
+      "publishedAt": "2026-12-10T23:05:30.000Z",
+      "latestAt": "2026-12-10T23:05:30.000Z",
+      "firstSeenAt": "2026-12-11T00:03:24.668Z",
+      "outlets": 1,
+      "outletNames": [
+        "Ynetnews"
+      ],
+      "score": 1.38
+    },
+    {
       "id": "05392db2ed78",
       "cat": "hacks",
       "kind": "news",
@@ -892,6 +878,25 @@
         "Security Affairs"
       ],
       "score": 2.72
+    },
+    {
+      "id": "4fe32d182ea2",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack at Singapore’s Changi Airport exposes data of 1.7M passengers",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUnROak9la05kWldCX0NZLXJTNXo1OWhXQW14eEJhcGl3elN4WEdsakhUT1BnRWEzUU01U0lJTzNZcG52VUVaSERCZ2pCRjRHWkx4SjREaGIwZEFaRDBkQVhWSHVXaHE1WDdBSUZxOTVvN1VDNV9oMjdFbldJMWJzODhUbENuVUE4ZFhBMGpsTk9pUFdKSkNQbGh6eERoNFVTMWQ0T2NuRERPbUl0ZXFB0gG_AUFVX3lxTE5OUXlsb0lVbF94UzVjMEhReUV3UTNiZ09KTmg5b1ZOYzNTWVZiOUJKSmk3cGJWY09uTVJiTnBXRDVDU3N2bTN2ZDRJUWNiT2ZYUjF3QmVmcVJ6WHZ5cXlKZXZlMjFFS21pRGhpRzd2WmhuWFFOT3BWY0Mxc2tqM1pZeVdIUUVMTHoyemVTU3JYUDZadEM5OEtHZENlUWxBdC1XSUpLZzJIZjJRN3M5NjVidmgtT1E3UHpVV0U2eVQw?oc=5",
+      "source": "US Muslims",
+      "publishedAt": "2026-12-10T11:38:28.000Z",
+      "latestAt": "2026-12-11T05:58:42.000Z",
+      "firstSeenAt": "2026-12-10T18:32:09.786Z",
+      "outlets": 4,
+      "outletNames": [
+        "US Muslims",
+        "Anadolu Ajansı",
+        "South China Morning Post",
+        "Ticker News"
+      ],
+      "score": 2.66
     },
     {
       "id": "bc22632e8bc0",
@@ -949,6 +954,26 @@
       "score": 2.41
     },
     {
+      "id": "818916de5e47",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nestlé confirms data breach as hackers demand ransom",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcGd6UkRnX19HVkZ0ZUNreERiMmJnMUhTNG51VzhpZ0VqYmhJQmhTYTJyWjItSVk2LURMUXpjUmxsTmtaQjZUWGEzZVA4Zk1qa3NsM0pMUmtqbE4xQWxrNWJzMjhMRFlEblZ3bjQxcl82cVo3OEJJc2ZEUXBXTFhYZ3NCWkFTd09TcldmZDQ0YkdiQ2hDbFJtaDN3?oc=5",
+      "source": "RetailDetail EU",
+      "publishedAt": "2026-12-10T12:06:09.000Z",
+      "latestAt": "2026-12-11T06:02:25.000Z",
+      "firstSeenAt": "2026-12-11T05:19:12.279Z",
+      "outlets": 5,
+      "outletNames": [
+        "RetailDetail EU",
+        "Euronews.com",
+        "The Block",
+        "grafa.com",
+        "Coinpaper"
+      ],
+      "score": 2.37
+    },
+    {
       "id": "f7c4efc86b5b",
       "cat": "hacks",
       "kind": "news",
@@ -967,24 +992,6 @@
         "The SOFX Report"
       ],
       "score": 2.35
-    },
-    {
-      "id": "4fe32d182ea2",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack at Singapore’s Changi Airport exposes data of 1.7M passengers",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUnROak9la05kWldCX0NZLXJTNXo1OWhXQW14eEJhcGl3elN4WEdsakhUT1BnRWEzUU01U0lJTzNZcG52VUVaSERCZ2pCRjRHWkx4SjREaGIwZEFaRDBkQVhWSHVXaHE1WDdBSUZxOTVvN1VDNV9oMjdFbldJMWJzODhUbENuVUE4ZFhBMGpsTk9pUFdKSkNQbGh6eERoNFVTMWQ0T2NuRERPbUl0ZXFB0gG_AUFVX3lxTE5OUXlsb0lVbF94UzVjMEhReUV3UTNiZ09KTmg5b1ZOYzNTWVZiOUJKSmk3cGJWY09uTVJiTnBXRDVDU3N2bTN2ZDRJUWNiT2ZYUjF3QmVmcVJ6WHZ5cXlKZXZlMjFFS21pRGhpRzd2WmhuWFFOT3BWY0Mxc2tqM1pZeVdIUUVMTHoyemVTU3JYUDZadEM5OEtHZENlUWxBdC1XSUpLZzJIZjJRN3M5NjVidmgtT1E3UHpVV0U2eVQw?oc=5",
-      "source": "US Muslims",
-      "publishedAt": "2026-12-10T11:38:28.000Z",
-      "latestAt": "2026-12-11T03:39:02.000Z",
-      "firstSeenAt": "2026-12-10T18:32:09.786Z",
-      "outlets": 3,
-      "outletNames": [
-        "US Muslims",
-        "Anadolu Ajansı",
-        "South China Morning Post"
-      ],
-      "score": 2.29
     },
     {
       "id": "d85632a6077f",
@@ -1071,25 +1078,6 @@
         "6abc Action News",
         "6abc Philadelphia",
         "Yahoo"
-      ],
-      "score": 2.14
-    },
-    {
-      "id": "818916de5e47",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nestlé confirms data breach as hackers demand ransom",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcGd6UkRnX19HVkZ0ZUNreERiMmJnMUhTNG51VzhpZ0VqYmhJQmhTYTJyWjItSVk2LURMUXpjUmxsTmtaQjZUWGEzZVA4Zk1qa3NsM0pMUmtqbE4xQWxrNWJzMjhMRFlEblZ3bjQxcl82cVo3OEJJc2ZEUXBXTFhYZ3NCWkFTd09TcldmZDQ0YkdiQ2hDbFJtaDN3?oc=5",
-      "source": "RetailDetail EU",
-      "publishedAt": "2026-12-10T12:06:09.000Z",
-      "latestAt": "2026-12-11T00:42:12.000Z",
-      "firstSeenAt": "2026-12-11T05:19:12.279Z",
-      "outlets": 4,
-      "outletNames": [
-        "RetailDetail EU",
-        "Euronews.com",
-        "The Block",
-        "grafa.com"
       ],
       "score": 2.14
     },
@@ -1317,6 +1305,24 @@
       "score": 1.67
     },
     {
+      "id": "de71bd1e410f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nestlé Confirms Cyberattack As Hackers Claim To Have Stolen Employee And Consumer Data",
+      "url": "https://www.arise.tv/nestle-confirms-cyberattack-as-hackers-claim-to-have-stolen-employee-and-consumer-data/",
+      "source": "Arise News",
+      "publishedAt": "2026-12-10T09:02:00.000Z",
+      "latestAt": "2026-12-11T06:10:29.000Z",
+      "firstSeenAt": "2026-12-11T06:19:09.949Z",
+      "outlets": 3,
+      "outletNames": [
+        "Arise News",
+        "SecurityWeek",
+        "Mexico Business News"
+      ],
+      "score": 1.67
+    },
+    {
       "id": "4975b8eaaf19",
       "cat": "hacks",
       "kind": "news",
@@ -1517,22 +1523,6 @@
       "score": 1.39
     },
     {
-      "id": "06e20578d0ad",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Atlanta Couple Marries at Airport During FAA Nationwide Ground Stop",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajFyS1QzTUViVlFyWXhjVGEtWXFOVm1XeTc1V3VqX1NQSlYyWGI2aUFsdHI5UnA3bXBkbWc1ZW05VjNKNlZtM1ZmVEtyYjNvaDVoS2syVV9vSkpiaGZqa1JLY0dZbUlBNmdfUXlYT3NTXzJmQ19rWEpLTFRxZF9STnZCNjRwYXB2NVBiRlEyU05wUVJtMTNKZWJkSFV2Vk5K?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "2026-12-11T00:46:00.000Z",
-      "latestAt": "2026-12-11T00:46:00.000Z",
-      "firstSeenAt": "2026-12-11T01:03:22.089Z",
-      "outlets": 1,
-      "outletNames": [
-        "Wisevoter"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "a618c740a204",
       "cat": "hacks",
       "kind": "news",
@@ -1563,22 +1553,6 @@
         "The Courier Mail"
       ],
       "score": 1.39
-    },
-    {
-      "id": "49281ffb5ecb",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft services back online after global outage",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qUHM0VzBNQnVHbjBtaEpKVzRJOFVJU3QtdWVtTV9LS2kzNWpSZ1BLc0xfM0lSMVVQTk1ETlZUNEpsSFZhZ1lMXzZWT0ZpX3hsUDVsYVNsUGxBaEx2c24wRm9sS2tBOWlZUVpyTw?oc=5",
-      "source": "Ynetnews",
-      "publishedAt": "2026-12-10T23:05:30.000Z",
-      "latestAt": "2026-12-10T23:05:30.000Z",
-      "firstSeenAt": "2026-12-11T00:03:24.668Z",
-      "outlets": 1,
-      "outletNames": [
-        "Ynetnews"
-      ],
-      "score": 1.38
     },
     {
       "id": "d4114aee09a6",
@@ -1693,6 +1667,22 @@
       "score": 1.33
     },
     {
+      "id": "9f7ba96d893a",
+      "cat": "markets",
+      "kind": "news",
+      "title": "US MARKET CLOSE | Dow Plunges Nearly 1,600 Points in Biggest One-Day Drop in Over a Month as AI Funding Concerns Intensify; Nvidia Nears Year Low",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPQzhkQ1ZUN3pRVjRzdkF2RWg3akRwdUdoYmhUQ2taT1h3ZWphTHkzREhKUjgtb1B4VDh1M3h3amNhVWRYNDBqb2VVZnVJZUNLcFZTMW80d0dFUjZrYmpwelZHQmhKLWR4d1ZJWUVtVXlhNkw4ZlZvalZ5Y1dpdzg1RzZYMnRuUEo1LXltblNLUlA0ZHpkVkZHM2ZtLTEwSll5N21IQnhYWW9VeHFzaFpsN3BhWlRtbFR5TzQtTXBySWxhMFc5MGJCOU50dnhFMXdibFlId2NsVjJjSWUtT0hINlYwTWpqRVR2Q1dUZTExTDdMN3lyRGlEZ18tNW9vbGJ4WjB4YldtNlRQVkFHNk82bWI1WGh5cWxYYjJESFRzMkd1bHhXclFqMzRYZ19iQQ?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-11T01:04:28.000Z",
+      "latestAt": "2026-12-11T01:04:28.000Z",
+      "firstSeenAt": "2026-12-11T06:19:09.949Z",
+      "outlets": 1,
+      "outletNames": [
+        "TradingView"
+      ],
+      "score": 1.28
+    },
+    {
       "id": "c3a2fae85257",
       "cat": "internet",
       "kind": "news",
@@ -1787,22 +1777,6 @@
         "CNET"
       ],
       "score": 1.21
-    },
-    {
-      "id": "962dfcfafbaa",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Major data breach exposes passport details of PM Modi, Prince Harry, Macron",
-      "url": "https://www.msn.com/en-in/news/other/major-data-breach-exposes-passport-details-of-pm-modi-prince-harry-macron/ar-AA2jkaaa",
-      "source": "India Today on MSN",
-      "publishedAt": "2026-12-10T20:13:25.000Z",
-      "latestAt": "2026-12-10T20:13:25.000Z",
-      "firstSeenAt": "2026-12-11T05:04:04.163Z",
-      "outlets": 1,
-      "outletNames": [
-        "India Today on MSN"
-      ],
-      "score": 1.19
     },
     {
       "id": "4cd5e8a39d05",
@@ -2013,6 +1987,22 @@
         "Planetary Science Institute"
       ],
       "score": 0.77
+    },
+    {
+      "id": "4ee4e22b5039",
+      "cat": "sun",
+      "kind": "news",
+      "title": "☀️ Solar Activity: Kp Index, Solar Wind, Flares and Aurora Forecast",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tXzFhTUtNbHNxTU9TY3RzNlVLVFVpYklvRnZnS3BEcE5NSWlwNm1BUWJJbi1iTnluTkJiWVBaT1dGOTdLTTFIdXBldHlMZ3FfT0ptQ1FPUWZ4M05tSGJONEdLVTdEbU8w?oc=5",
+      "source": "Planete-info",
+      "publishedAt": "2026-12-10T07:33:41.000Z",
+      "latestAt": "2026-12-10T07:33:41.000Z",
+      "firstSeenAt": "2026-12-11T06:19:09.949Z",
+      "outlets": 1,
+      "outletNames": [
+        "Planete-info"
+      ],
+      "score": 0.62
     }
   ]
 }
