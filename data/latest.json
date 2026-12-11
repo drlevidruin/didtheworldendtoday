@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-11T12:05:08.338Z",
+  "buildTime": "2026-12-11T12:20:19.019Z",
   "etDate": "2026-12-11",
-  "etStamp": "2026-12-11 07:05 ET",
+  "etStamp": "2026-12-11 07:20 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -46,13 +46,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 789,
-  "lastSuccessAt": "2026-12-11T12:05:08.338Z",
+  "headlinesRead": 1370,
+  "lastSuccessAt": "2026-12-11T12:20:19.019Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 46,
+    "hacks": 45,
     "flights": 8,
-    "weather": 8,
+    "weather": 9,
     "markets": 5,
     "grid": 8,
     "animals": 4,
@@ -72,8 +72,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 0.67,
-      "time": "2026-12-11T06:00:00.000Z",
+      "value": 1.33,
+      "time": "2026-12-11T09:00:00.000Z",
       "max24": 3
     },
     "asteroid": {
@@ -83,7 +83,7 @@
       "sizeM": 7.1,
       "size": "a bus",
       "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XE4",
-      "upcoming": true
+      "upcoming": false
     },
     "faa": {
       "groundStops": [],
@@ -110,8 +110,8 @@
         {
           "id": "openai",
           "name": "OpenAI",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "minor",
+          "description": "Partial System Degradation"
         },
         {
           "id": "claude",
@@ -182,15 +182,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 471,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 12 of 26 queries)",
-      "lastOkAt": "2026-12-11T12:05:08.338Z"
+      "count": 1065,
+      "error": null,
+      "lastOkAt": "2026-12-11T12:20:19.019Z"
     },
     "bing": {
       "ok": true,
-      "count": 281,
+      "count": 269,
       "error": null,
-      "lastOkAt": "2026-12-11T12:05:08.338Z"
+      "lastOkAt": "2026-12-11T12:20:19.019Z"
     },
     "gdelt": {
       "ok": false,
@@ -200,39 +200,39 @@
     },
     "hn": {
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-11T12:05:08.338Z"
+      "lastOkAt": "2026-12-11T12:20:19.019Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T12:05:08.338Z"
+      "lastOkAt": "2026-12-11T12:20:19.019Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T12:05:08.338Z"
+      "lastOkAt": "2026-12-11T12:20:19.019Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T12:05:08.338Z"
+      "lastOkAt": "2026-12-11T12:20:19.019Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T12:05:08.338Z"
+      "lastOkAt": "2026-12-11T12:20:19.019Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T12:05:08.338Z"
+      "lastOkAt": "2026-12-11T12:20:19.019Z"
     },
     "x": {
       "ok": true,
@@ -245,13 +245,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T12:05:08.338Z"
+      "lastOkAt": "2026-12-11T12:20:19.019Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T12:05:08.338Z"
+      "lastOkAt": "2026-12-11T12:20:19.019Z"
     }
   },
   "stories": [
@@ -339,7 +339,7 @@
       "publishedAt": "2026-12-11T00:56:00.000Z",
       "latestAt": "2026-12-11T10:28:24.000Z",
       "firstSeenAt": "2026-12-11T10:34:56.851Z",
-      "outlets": 11,
+      "outlets": 13,
       "outletNames": [
         "The Canadian Press on MSN",
         "KSAT",
@@ -351,9 +351,11 @@
         "Traverse City Record-Eagle",
         "Herald Bulletin",
         "AP News",
-        "NBC News"
+        "NBC News",
+        "goSkagit",
+        "Eagle-Tribune"
       ],
-      "score": 3.74
+      "score": 3.94
     },
     {
       "id": "sig:faa-stop:TEB:2026-12-10",
@@ -517,26 +519,6 @@
       "score": 1.74
     },
     {
-      "id": "d44ce978f375",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Greece Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDlvWTFGcUtZS1hRMjFXOGczTVZpTHFXc1F2YnBab2o4MFdJenh2WXdlbGNPY082UG1zOVpWVXpRRmt1S05kQUNzTFp0My1kR3N3MlcwZFpTX3ktQmMzR2lyMkpRNDlkSVhseFBZLV82cnhnMXJBQ0JQd2NtSUpycGZSZWZqX1o0LWwxQ1hfT3oyNDIteGV3ZTNMblZySGJ1VkE2SE5R?oc=5",
-      "source": "The Herald Journal",
-      "publishedAt": "2026-12-10T12:12:26.000Z",
-      "latestAt": "2026-12-10T13:02:07.000Z",
-      "firstSeenAt": "2026-12-10T12:31:10.191Z",
-      "outlets": 5,
-      "outletNames": [
-        "The Herald Journal",
-        "WV News",
-        "GazetteXtra",
-        "Goshen News",
-        "Daily News-Record"
-      ],
-      "score": 3.3
-    },
-    {
       "id": "e2ed33bacdc2",
       "cat": "hacks",
       "kind": "news",
@@ -557,6 +539,27 @@
         "CNA"
       ],
       "score": 3.28
+    },
+    {
+      "id": "cfec197b93e3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach",
+      "url": "https://www.msn.com/en-us/news/other/rakuten-securities-to-pay-27-million-customers-12-each-over-data-breach/ar-AA2jlkC5",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-11T00:48:40.000Z",
+      "latestAt": "2026-12-11T11:07:07.000Z",
+      "firstSeenAt": "2026-12-11T09:19:42.237Z",
+      "outlets": 6,
+      "outletNames": [
+        "TradingView",
+        "Reuters",
+        "93.3 The Drive",
+        "The Mighty 790 KFGO",
+        "WKZO",
+        "hi99.com"
+      ],
+      "score": 3.08
     },
     {
       "id": "05392db2ed78",
@@ -789,6 +792,22 @@
       "score": 1.4
     },
     {
+      "id": "eaebf292d876",
+      "cat": "weather",
+      "kind": "news",
+      "title": "West Palm Beach ties record high temperature as December heat hits 87 degrees",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2VoME84RkdMRU8yQWdka2thYk9kbEFHaHduV0U4bllKSXpQWnp2SWdJdFlnNzltclFtYzJINGg0dkYyV2dNcUh0d2V4WkFJUFZpVHFRemQ0TENtbVZxU0pQV2tDWU1fR3oxM2RJbXIzNGdlclc3Z1VPOG45M0dzckFYU0stVGRJSDVEY0dHbHhRQQ?oc=5",
+      "source": "WPBF",
+      "publishedAt": "2026-12-11T11:42:00.000Z",
+      "latestAt": "2026-12-11T11:42:00.000Z",
+      "firstSeenAt": "2026-12-11T12:20:19.019Z",
+      "outlets": 1,
+      "outletNames": [
+        "WPBF"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "b006ea51f7fe",
       "cat": "weather",
       "kind": "news",
@@ -823,22 +842,6 @@
       "score": 1.39
     },
     {
-      "id": "06e20578d0ad",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Atlanta Couple Marries at Airport During FAA Nationwide Ground Stop",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajFyS1QzTUViVlFyWXhjVGEtWXFOVm1XeTc1V3VqX1NQSlYyWGI2aUFsdHI5UnA3bXBkbWc1ZW05VjNKNlZtM1ZmVEtyYjNvaDVoS2syVV9vSkpiaGZqa1JLY0dZbUlBNmdfUXlYT3NTXzJmQ19rWEpLTFRxZF9STnZCNjRwYXB2NVBiRlEyU05wUVJtMTNKZWJkSFV2Vk5K?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "2026-12-11T00:46:00.000Z",
-      "latestAt": "2026-12-11T00:46:00.000Z",
-      "firstSeenAt": "2026-12-11T01:03:22.089Z",
-      "outlets": 1,
-      "outletNames": [
-        "Wisevoter"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "0379790fdfcc",
       "cat": "hacks",
       "kind": "news",
@@ -860,26 +863,6 @@
       "score": 3.07
     },
     {
-      "id": "cfec197b93e3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach",
-      "url": "https://www.msn.com/en-us/news/other/rakuten-securities-to-pay-27-million-customers-12-each-over-data-breach/ar-AA2jlkC5",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-11T00:48:40.000Z",
-      "latestAt": "2026-12-11T09:06:25.000Z",
-      "firstSeenAt": "2026-12-11T09:19:42.237Z",
-      "outlets": 5,
-      "outletNames": [
-        "TradingView",
-        "Reuters",
-        "93.3 The Drive",
-        "The Mighty 790 KFGO",
-        "WKZO"
-      ],
-      "score": 2.85
-    },
-    {
       "id": "fcb846a820c8",
       "cat": "hacks",
       "kind": "news",
@@ -897,6 +880,23 @@
         "Security Affairs"
       ],
       "score": 2.72
+    },
+    {
+      "id": "6ca63068eb5d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YREtGTl9rYlFTbWJ3OHdVLWxTa0ZncG5ZWFFFNC1HMXhFT1FGeGJmNC1DUFE0c2l5eFkzRW9DQm5uTEpNRnA3QjNsYUtXTmdQR2tTUTJHcFc3NW5lM05id2oyRUF4VXJyaXFQQjIweE9Kdw?oc=5",
+      "source": "The Record from Recorded Future News",
+      "publishedAt": "2026-12-11T09:56:00.000Z",
+      "latestAt": "2026-12-11T11:37:30.000Z",
+      "firstSeenAt": "2026-12-11T11:50:05.039Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Record from Recorded Future News",
+        "The Times of India"
+      ],
+      "score": 2.71
     },
     {
       "id": "bc22632e8bc0",
@@ -1304,23 +1304,6 @@
       "score": 1.66
     },
     {
-      "id": "f94a03338a7b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack behind Arizona state payroll issue, Associated Press reports",
-      "url": "https://www.yahoo.com/news/us/articles/cyberattack-behind-arizona-state-payroll-201158349.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-10T12:11:00.000Z",
-      "latestAt": "2026-12-10T20:11:58.000Z",
-      "firstSeenAt": "2026-12-11T00:48:14.245Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "FOX 10 Phoenix"
-      ],
-      "score": 1.58
-    },
-    {
       "id": "922b38f3fe50",
       "cat": "hacks",
       "kind": "news",
@@ -1338,20 +1321,21 @@
       "score": 1.47
     },
     {
-      "id": "6ca63068eb5d",
+      "id": "f21ed87cc3c7",
       "cat": "hacks",
       "kind": "news",
-      "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YREtGTl9rYlFTbWJ3OHdVLWxTa0ZncG5ZWFFFNC1HMXhFT1FGeGJmNC1DUFE0c2l5eFkzRW9DQm5uTEpNRnA3QjNsYUtXTmdQR2tTUTJHcFc3NW5lM05id2oyRUF4VXJyaXFQQjIweE9Kdw?oc=5",
-      "source": "The Record from Recorded Future News",
-      "publishedAt": "2026-12-11T11:37:30.000Z",
-      "latestAt": "2026-12-11T11:37:30.000Z",
-      "firstSeenAt": "2026-12-11T11:50:05.039Z",
-      "outlets": 1,
+      "title": "AI Cyberattack: Kansas unemployment services still offline",
+      "url": "https://hayspost.com/posts/eb3230b5-5e50-48a8-b0da-b44697a1b079",
+      "source": "Hays Post",
+      "publishedAt": "2026-12-10T20:00:00.000Z",
+      "latestAt": "2026-12-11T12:04:09.000Z",
+      "firstSeenAt": "2026-12-11T12:20:19.019Z",
+      "outlets": 2,
       "outletNames": [
-        "The Record from Recorded Future News"
+        "Hays Post",
+        "JC Post"
       ],
-      "score": 1.4
+      "score": 1.46
     },
     {
       "id": "435dd43d5179",
@@ -1386,6 +1370,22 @@
       "score": 1.4
     },
     {
+      "id": "053b85cab188",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Albanese Calls AI a Major Factor in Global Cyberattack Surge",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdVA3ZV9mMUZDZXlfNGlZVUk3UUhmc3hJN3N1dUZ2N1U2N3FsMmtxR1IxNVVSc0hfMzFkbjZsZTVGNGM3RGhjaEhuVGswcTdUdGtsclI3WFh6WHFfQmhyUGRhY2hCTy1fRmlwQ0FYLTdmSFNBVFNqUnhFSE54dzVMa0ZZSVVuc0EySUE?oc=5",
+      "source": "Unite.AI",
+      "publishedAt": "2026-12-11T12:06:03.000Z",
+      "latestAt": "2026-12-11T12:06:03.000Z",
+      "firstSeenAt": "2026-12-11T12:20:19.019Z",
+      "outlets": 1,
+      "outletNames": [
+        "Unite.AI"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "dd795ecbba84",
       "cat": "hacks",
       "kind": "news",
@@ -1398,6 +1398,22 @@
       "outlets": 1,
       "outletNames": [
         "SSBCrack"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "06e20578d0ad",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Atlanta Couple Marries at Airport During FAA Nationwide Ground Stop",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajFyS1QzTUViVlFyWXhjVGEtWXFOVm1XeTc1V3VqX1NQSlYyWGI2aUFsdHI5UnA3bXBkbWc1ZW05VjNKNlZtM1ZmVEtyYjNvaDVoS2syVV9vSkpiaGZqa1JLY0dZbUlBNmdfUXlYT3NTXzJmQ19rWEpLTFRxZF9STnZCNjRwYXB2NVBiRlEyU05wUVJtMTNKZWJkSFV2Vk5K?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-11T00:46:00.000Z",
+      "latestAt": "2026-12-11T00:46:00.000Z",
+      "firstSeenAt": "2026-12-11T01:03:22.089Z",
+      "outlets": 1,
+      "outletNames": [
+        "Wisevoter"
       ],
       "score": 1.39
     },
@@ -1706,6 +1722,22 @@
       "score": 1.21
     },
     {
+      "id": "cf669dece594",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "UK launches probe into claims Prince Harry and Meghan Markle's passports exposed in major data breach",
+      "url": "https://www.hindustantimes.com/world-news/us-news/uk-launches-probe-into-claims-prince-harry-and-meghan-markles-passports-exposed-in-global-data-breach-101796988359198.html",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-11T03:43:00.000Z",
+      "latestAt": "2026-12-11T03:43:00.000Z",
+      "firstSeenAt": "2026-12-11T12:20:19.019Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hindustan Times"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "10376c6d5678",
       "cat": "weather",
       "kind": "news",
@@ -1713,7 +1745,7 @@
       "url": "https://www.wptv.com/weather/forecast-south-florida-weather-swings-from-record-heat-to-chilly-mornings-then-severe-storm-threat-next-week",
       "source": "WPTV",
       "publishedAt": "2026-12-11T03:28:00.000Z",
-      "latestAt": "2026-12-11T03:28:00.000Z",
+      "latestAt": "2026-12-11T11:42:57.000Z",
       "firstSeenAt": "2026-12-11T12:05:08.338Z",
       "outlets": 1,
       "outletNames": [
@@ -1802,22 +1834,6 @@
       "score": 1.05
     },
     {
-      "id": "51281435f511",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Chinese hackers use AI to target 290 organizations in sweeping global campaign, CrowdStrike says",
-      "url": "https://www.nbcnews.com/tech/security/chinese-hackers-use-ai-artex-290-organizations-sweeping-global-campai-rcna613896",
-      "source": "NBC News",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "latestAt": "2026-12-10T21:00:41.000Z",
-      "firstSeenAt": "2026-12-11T04:03:49.547Z",
-      "outlets": 1,
-      "outletNames": [
-        "NBC News"
-      ],
-      "score": 1.05
-    },
-    {
       "id": "c53e0a150709",
       "cat": "earth",
       "kind": "news",
@@ -1830,22 +1846,6 @@
       "outlets": 1,
       "outletNames": [
         "NewsBytes"
-      ],
-      "score": 1
-    },
-    {
-      "id": "20d713a03c5f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "U.S. cyberattack on retirement giant raises alarm for Canadian advisors",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbmhKMTE0c2N6QW5iMlI4dnAyTVloWU83UXRBXzQ4UndMN29reWJfSEtBRUdkQkZ1SjhoN0tCekRTbjVJY3A0RjVjRFV5S3JWNjdyMEJOUWV2QXVRaE5NaWxRTGZrTzVhWGhmSWFiSEtDaER1OElWcUlNS2JBRUQ2dXpqMXpEbnRsejM3SGVGS3p1dmFJRHF1a3dHMkhWZkR1a1pYWUlwV2pYS2RBTWJ4NWtqMXBQSnFnLVJ1Zk1CeG9TQl9HN01naQ?oc=5",
-      "source": "Wealth Professional",
-      "publishedAt": "2026-12-11T11:37:56.000Z",
-      "latestAt": "2026-12-11T11:37:56.000Z",
-      "firstSeenAt": "2026-12-11T11:50:05.039Z",
-      "outlets": 1,
-      "outletNames": [
-        "Wealth Professional"
       ],
       "score": 1
     },
