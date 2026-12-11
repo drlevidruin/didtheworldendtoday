@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-11T02:33:31.677Z",
+  "buildTime": "2026-12-11T02:48:41.304Z",
   "etDate": "2026-12-10",
-  "etStamp": "2026-12-10 21:33 ET",
+  "etStamp": "2026-12-10 21:48 ET",
   "score": 86,
   "fired": [
     "flights",
@@ -52,17 +52,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1409,
-  "lastSuccessAt": "2026-12-11T02:33:31.677Z",
+  "headlinesRead": 1401,
+  "lastSuccessAt": "2026-12-11T02:48:41.304Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 8,
+    "flights": 7,
     "hacks": 50,
     "space": 4,
     "markets": 5,
+    "weather": 6,
     "grid": 5,
     "ai": 4,
-    "weather": 5,
     "germs": 4,
     "earth": 4,
     "sun": 3,
@@ -184,81 +184,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1082,
+      "count": 1075,
       "error": null,
-      "lastOkAt": "2026-12-11T02:33:31.677Z"
+      "lastOkAt": "2026-12-11T02:48:41.304Z"
     },
     "bing": {
       "ok": true,
-      "count": 292,
+      "count": 291,
       "error": null,
-      "lastOkAt": "2026-12-11T02:33:31.677Z"
+      "lastOkAt": "2026-12-11T02:48:41.304Z"
     },
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-11T02:33:31.677Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-11T02:33:31.677Z"
+      "lastOkAt": "2026-12-11T02:48:41.304Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T02:33:31.677Z"
+      "lastOkAt": "2026-12-11T02:48:41.304Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T02:33:31.677Z"
+      "lastOkAt": "2026-12-11T02:48:41.304Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T02:33:31.677Z"
+      "lastOkAt": "2026-12-11T02:48:41.304Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T02:33:31.677Z"
+      "lastOkAt": "2026-12-11T02:48:41.304Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T02:33:31.677Z"
+      "lastOkAt": "2026-12-11T02:48:41.304Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T01:48:30.601Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-11T02:48:41.304Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T02:33:31.677Z"
+      "lastOkAt": "2026-12-11T02:48:41.304Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T02:33:31.677Z"
+      "lastOkAt": "2026-12-11T02:48:41.304Z"
     }
   },
   "stories": [
@@ -412,7 +411,7 @@
       "publishedAt": "2026-12-10T05:21:00.000Z",
       "latestAt": "2026-12-11T00:40:00.000Z",
       "firstSeenAt": "2026-12-10T17:19:06.810Z",
-      "outlets": 7,
+      "outlets": 8,
       "outletNames": [
         "Investopedia on MSN",
         "MS NOW on MSN",
@@ -420,9 +419,10 @@
         "Yahoo Finance",
         "TipRanks",
         "Central Oregon Daily",
-        "ABC News on MSN"
+        "ABC News on MSN",
+        "Yahoo"
       ],
-      "score": 3.05
+      "score": 3.2
     },
     {
       "id": "af4947e404e2",
@@ -443,6 +443,23 @@
         "Yahoo Finance"
       ],
       "score": 2.69
+    },
+    {
+      "id": "106e81e5cb89",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Dashcam captures driver entering massive dust storm on highway",
+      "url": "https://www.msn.com/en-us/weather/meteorology/dashcam-captures-driver-entering-massive-dust-storm-on-highway/vi-AA2jiPWi",
+      "source": "Caters Clips on MSN",
+      "publishedAt": "2026-12-10T16:00:41.000Z",
+      "latestAt": "2026-12-11T00:00:00.000Z",
+      "firstSeenAt": "2026-12-11T02:48:41.304Z",
+      "outlets": 2,
+      "outletNames": [
+        "Caters Clips on MSN",
+        "Yahoo"
+      ],
+      "score": 2.3
     },
     {
       "id": "50d8303001a5",
@@ -516,23 +533,6 @@
         "The Sunday Guardian"
       ],
       "score": 1.96
-    },
-    {
-      "id": "babad629a9d1",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Nearly 6,000 Plainwell, Otsego-area customers without power",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTDB3TXBWNE1ETS15OHo2eDhNTm5KZWhaOEZESkkwaGFGTmJjSnRwWHpRcThGQlp4VHJCaW5nTWV2N2R0TGVaUTVkaVBtYXR5UUVpcHdTdzRwV3ZPTUtaaFNqMVpaVWNWZTgyRkJkQ2dvQTMyQ19oNWhHa0w0Ym9CQjJ4RTBuMWVYUk9Ca09wYml6QXQ2RGZoQjBNbFozMmlwVEFkeU5ya0F0elF2LUt5dFNneGU0MEhjeDFDU01lcFRIbGhmU2pzNTZsMVpHUHU1OVoxdQ?oc=5",
-      "source": "WWMT",
-      "publishedAt": "2026-12-10T16:48:55.000Z",
-      "latestAt": "2026-12-10T18:22:30.000Z",
-      "firstSeenAt": "2026-12-10T18:17:12.716Z",
-      "outlets": 2,
-      "outletNames": [
-        "WWMT",
-        "wwmtarc"
-      ],
-      "score": 1.95
     },
     {
       "id": "d44ce978f375",
@@ -610,6 +610,23 @@
       "score": 1.99
     },
     {
+      "id": "babad629a9d1",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Nearly 6,000 Plainwell, Otsego-area customers without power",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTDB3TXBWNE1ETS15OHo2eDhNTm5KZWhaOEZESkkwaGFGTmJjSnRwWHpRcThGQlp4VHJCaW5nTWV2N2R0TGVaUTVkaVBtYXR5UUVpcHdTdzRwV3ZPTUtaaFNqMVpaVWNWZTgyRkJkQ2dvQTMyQ19oNWhHa0w0Ym9CQjJ4RTBuMWVYUk9Ca09wYml6QXQ2RGZoQjBNbFozMmlwVEFkeU5ya0F0elF2LUt5dFNneGU0MEhjeDFDU01lcFRIbGhmU2pzNTZsMVpHUHU1OVoxdQ?oc=5",
+      "source": "WWMT",
+      "publishedAt": "2026-12-10T16:48:55.000Z",
+      "latestAt": "2026-12-10T18:22:30.000Z",
+      "firstSeenAt": "2026-12-10T18:17:12.716Z",
+      "outlets": 2,
+      "outletNames": [
+        "WWMT",
+        "wwmtarc"
+      ],
+      "score": 1.95
+    },
+    {
       "id": "e6b46c8a86cb",
       "cat": "weather",
       "kind": "news",
@@ -651,7 +668,7 @@
       "url": "https://www.msn.com/en-us/news/other/1-7-magnitude-earthquake-recorded-in-otisfield/ar-AA2jikTf",
       "source": "WGME on MSN",
       "publishedAt": "2026-12-10T12:34:14.000Z",
-      "latestAt": "2026-12-11T00:13:48.000Z",
+      "latestAt": "2026-12-11T02:37:32.000Z",
       "firstSeenAt": "2026-12-10T20:47:37.599Z",
       "outlets": 2,
       "outletNames": [
@@ -827,22 +844,6 @@
       "outlets": 1,
       "outletNames": [
         "Ynetnews"
-      ],
-      "score": 1.38
-    },
-    {
-      "id": "9c5f49306615",
-      "cat": "weather",
-      "kind": "news",
-      "title": "El Nino nears peak as Met Office forecasts record heat in 2027",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlR3VVNGSVdZdzdNR0o1VmNtSlh6bU5ycDJFcHJJTW5pMFhKNFhjNGt2bzE3ZkRpWVY4UnpYOU1TVm1CTE05LVpNOWJFX2IyM3U2aVVqNnFIazcwYVkzZm93OHdFODFhU3hneDVwRmVXSWxRbVE3V2JJMFc0MFpZSzlZNlNwVy1EYmhOYmtha00wQ3REbzVRN05EM29sX29tbE1YbFRodGU?oc=5",
-      "source": "Quantum Commodity Intelligence",
-      "publishedAt": "2026-12-10T17:26:56.000Z",
-      "latestAt": "2026-12-10T17:29:56.000Z",
-      "firstSeenAt": "2026-12-10T18:17:12.716Z",
-      "outlets": 1,
-      "outletNames": [
-        "Quantum Commodity Intelligence"
       ],
       "score": 1.38
     },
@@ -1403,7 +1404,7 @@
       "url": "https://6abc.com/post/112-new-jersey-residents-had-personal-info-compromised-cyberattack/20144366/",
       "source": "6abc Action News",
       "publishedAt": "2026-12-10T16:00:00.000Z",
-      "latestAt": "2026-12-11T02:06:54.000Z",
+      "latestAt": "2026-12-11T02:07:25.000Z",
       "firstSeenAt": "2026-12-11T02:18:32.230Z",
       "outlets": 2,
       "outletNames": [
@@ -1479,6 +1480,23 @@
         "FOX 10 Phoenix"
       ],
       "score": 1.58
+    },
+    {
+      "id": "d86eac488ffb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nestle confirms cyberattack after hackers demand $80 million | World News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVdPN21GR0JIWkVidDdpekZ3a09ISEhOazM0aXVSSzFUR3hla01sMGxXR1J5MzdlaHVLU2FWYnJTZUtoREh5UFZxeXdKVTBSMDFqZ0VmU2tSVDJCalhwUHJsTnZHZVh2ZmU4X1R2ZWs0Y293dVJhRktrRDh5cXQzV183alBjQXN1Z3dvaE9FbUJ5R3JvX2F3aWJwM2k1dlRUVFNxTDFMTjZueXdkVEZ0aWM2amsxN0ZrUXlQdEtsb9IBxAFBVV95cUxQMEVhaVV2RnBtYnJpcFE1bGduWms0MFljRHVXdU1PVnd4d1N5bDVjNi1jekctRU5lb0kwbFVmT3VRNXVGaVRwUjFtdHFUWEczR092ekh3OVRXMWMxeG05a0FkaGVuZVM4SXM5OUNtZy1oajZ6dEszZU9KalRZSEUycGFQQ0VZLXBTY3BnUkl6ZXNtcjFEVFFhNV82dEwyb3V3WWhvUjBNdGROckVNRXNlcTYySWpIUFBCNzJHTnZrSTB5OTR1?oc=5",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-10T14:02:47.000Z",
+      "latestAt": "2026-12-10T17:26:25.000Z",
+      "firstSeenAt": "2026-12-11T02:48:41.304Z",
+      "outlets": 2,
+      "outletNames": [
+        "Hindustan Times",
+        "NDTV Profit"
+      ],
+      "score": 1.57
     },
     {
       "id": "51994329781f",
@@ -1590,6 +1608,22 @@
       "outlets": 1,
       "outletNames": [
         "Fox 59"
+      ],
+      "score": 1.38
+    },
+    {
+      "id": "9c5f49306615",
+      "cat": "weather",
+      "kind": "news",
+      "title": "El Nino nears peak as Met Office forecasts record heat in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlR3VVNGSVdZdzdNR0o1VmNtSlh6bU5ycDJFcHJJTW5pMFhKNFhjNGt2bzE3ZkRpWVY4UnpYOU1TVm1CTE05LVpNOWJFX2IyM3U2aVVqNnFIazcwYVkzZm93OHdFODFhU3hneDVwRmVXSWxRbVE3V2JJMFc0MFpZSzlZNlNwVy1EYmhOYmtha00wQ3REbzVRN05EM29sX29tbE1YbFRodGU?oc=5",
+      "source": "Quantum Commodity Intelligence",
+      "publishedAt": "2026-12-10T17:26:56.000Z",
+      "latestAt": "2026-12-10T17:29:56.000Z",
+      "firstSeenAt": "2026-12-10T18:17:12.716Z",
+      "outlets": 1,
+      "outletNames": [
+        "Quantum Commodity Intelligence"
       ],
       "score": 1.38
     },
@@ -1740,23 +1774,6 @@
       "score": 1.23
     },
     {
-      "id": "643a3d7757cd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "url": "https://www.bbc.com/news/articles/cmde1j27l2r8o",
-      "source": "BBC",
-      "publishedAt": "2026-12-10T03:25:00.000Z",
-      "latestAt": "2026-12-10T15:09:00.000Z",
-      "firstSeenAt": "2026-12-11T02:33:31.677Z",
-      "outlets": 2,
-      "outletNames": [
-        "BBC",
-        "AsiaOne.com"
-      ],
-      "score": 1.23
-    },
-    {
       "id": "6ba7558e9bd6",
       "cat": "internet",
       "kind": "news",
@@ -1787,22 +1804,6 @@
         "Los Angeles Times"
       ],
       "score": 1.21
-    },
-    {
-      "id": "76f09d0a5223",
-      "cat": "flights",
-      "kind": "news",
-      "title": "United Airlines says it has a widespread system outage just days after nationwide ground stop",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ2w2Y3pneXhRZjhtVjMtQ0FLRkI5SF8xa09VZU9LTHJidTVRajlEOHp3S0JacERlLVR1ZHpkbkZsOVh3QUZlNlZpNzZqdlppQmlnZERzNDZzNE5tSFNQQTNjSDN0d2JINkcyUUtMazZxQW9UM1Y1eFBTU1ZzeDlDSkZheDdwNS0wQW44cTIxNDU1SXZiYzFvNFRTTWVBa2xqajRzUHQtME9Qam1SbFhkTE5FUWRoZExSX1JQdWx1cER5NDdacFJ4dkhmcU14SlZJSE1HdXNJTElKdXNndndSb1RQS0ROSC1JZ2ZtWlFtdHp4TzFGZnc?oc=5",
-      "source": "Boston 25 News",
-      "publishedAt": "2026-12-10T17:37:21.000Z",
-      "latestAt": "2026-12-10T17:37:21.000Z",
-      "firstSeenAt": "2026-12-11T02:33:31.677Z",
-      "outlets": 1,
-      "outletNames": [
-        "Boston 25 News"
-      ],
-      "score": 1.19
     },
     {
       "id": "4cd5e8a39d05",
@@ -1951,20 +1952,20 @@
       "score": 1
     },
     {
-      "id": "326e2ce3c05f",
+      "id": "d0b77054d615",
       "cat": "animals",
       "kind": "news",
-      "title": "Runaway Kangaroo On the Loose",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUDh3TlRQQ1RGOVF6YnlVa2xsZFJNbzRFekstTUVxVjc5ZWJuZ0ZCb3hBMGZpa3ZnTjNoV1BLcnUwRTNCVmgyRG1fRXpuS0hMd1FoS2EwblZ6eWI2MEk1dFd2dnJqa2QwTHo3ZnUtdHVyQVpvcVI4OEl6dHNFUWE1N1dfaEJ1NkFvbVdDc2pqcXFQdw?oc=5",
-      "source": "WeatherBug",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "latestAt": "2026-12-10T17:00:00.000Z",
-      "firstSeenAt": "2026-12-11T00:33:18.913Z",
+      "title": "Man-eating tiger that escaped from Chennai zoo hit with tranquiliser dart; several trackers deployed",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMnZ1YmpneFdaUFlnQnl2RGVRUWY0RFE5Sk1FeVQ5a3Zzc1FlQkkxMzJHUTZXVFJDcTZYMDN4S1dQaHZ4QXd0cDN6b05TVlJsS3U3RndxQTVnc19wNTBlazFyczRFLVo4SUFNVEV2RVhfQWo3SVBtSERlanRHLXo0TmtmekxJd2cyN3FJakh4X1A3dHBiVnF6bTNZODYxLXZqeU4zZWdZYXlvcWJDbnVZOXVMTWpvcVlWWWkzdE5teW5MakNldlR0LXpfdkNha190U1F2Q1R1bjFQc0xUNlEycU9lOGtQbk53RmRiOEVkWFkySzVBNXBaQmJnYXVyc0xINld3N9IBigJBVV95cUxOZWhDaDJwN29qRWJ2N0E3Y2FfMFQ1MzhTZ0Y3cWZ0ZXJSV2MtdVlnOWo2MjlJdnoyT1h1UkpsZ19sZ0hpUVpmdzZlaDNYV2J0QWJzXzFuTEZvcFJUQTQ5cklNRlZvWndxb1JKZS1uVDV2ZlpvRWhMX2NhMkIxTzJBcTc2RFkyY2MtbGhpNkh0SXpYRTMxWTh2dWE5aXU1anB5bnl3YjdLYU9fRmVOYnQxNHdCbkh1YU9CUzR1WVNoeFpvS0NJYUp1eWRybUNZYlZLeXJveUJBUnVBYVpiZnVHUGdLd0xoTUktZ0M3Z0Ezb1NETFhFYk90WG1Fcy04VThyYi0zWl8zR0RkZw?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-11T02:16:00.000Z",
+      "latestAt": "2026-12-11T02:16:00.000Z",
+      "firstSeenAt": "2026-12-11T02:48:41.304Z",
       "outlets": 1,
       "outletNames": [
-        "WeatherBug"
+        "The Times of India"
       ],
-      "score": 0.87
+      "score": 0.99
     },
     {
       "id": "4f95028918cd",
