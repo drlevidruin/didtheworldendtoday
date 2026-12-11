@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-11T20:36:48.390Z",
+  "buildTime": "2026-12-11T20:51:43.415Z",
   "etDate": "2026-12-11",
-  "etStamp": "2026-12-11 15:36 ET",
+  "etStamp": "2026-12-11 15:51 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -45,19 +45,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1131,
-  "lastSuccessAt": "2026-12-11T20:36:48.390Z",
+  "headlinesRead": 1305,
+  "lastSuccessAt": "2026-12-11T20:51:43.415Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 60,
     "flights": 4,
+    "hacks": 58,
     "earth": 4,
     "internet": 4,
     "grid": 4,
-    "markets": 7,
+    "markets": 8,
     "germs": 4,
     "animals": 4,
     "weather": 8,
+    "sun": 1,
     "space": 1
   },
   "vital": {
@@ -164,33 +165,31 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 832,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 23 of 26 queries)",
-      "lastOkAt": "2026-12-11T20:36:48.390Z"
+      "count": 998,
+      "error": null,
+      "lastOkAt": "2026-12-11T20:51:43.415Z"
     },
     "bing": {
       "ok": true,
-      "count": 266,
+      "count": 271,
       "error": null,
-      "lastOkAt": "2026-12-11T20:36:48.390Z"
+      "lastOkAt": "2026-12-11T20:51:43.415Z"
     },
     "gdelt": {
       "ok": false,
@@ -202,87 +201,58 @@
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-11T20:36:48.390Z"
+      "lastOkAt": "2026-12-11T20:51:43.415Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T20:36:48.390Z"
+      "lastOkAt": "2026-12-11T20:51:43.415Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T20:36:48.390Z"
+      "lastOkAt": "2026-12-11T20:51:43.415Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T20:36:48.390Z"
+      "lastOkAt": "2026-12-11T20:51:43.415Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T20:36:48.390Z"
+      "lastOkAt": "2026-12-11T20:51:43.415Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T20:36:48.390Z"
+      "lastOkAt": "2026-12-11T20:51:43.415Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T19:51:31.883Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-11T20:51:43.415Z"
     },
     "trends": {
       "ok": true,
-      "count": 27,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T20:36:48.390Z"
+      "lastOkAt": "2026-12-11T20:51:43.415Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T20:36:48.390Z"
+      "lastOkAt": "2026-12-11T20:51:43.415Z"
     }
   },
   "stories": [
-    {
-      "id": "f1a19f6848e1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers demand $80M ransom from Nestle after stealing 3,60,000 files in massive data breach",
-      "url": "https://news.meaww.com/hackers-demand-80m-ransom-from-nestle-after-stealing-3-60-000-files-in-massive-data-breach",
-      "source": "MEAWW News",
-      "publishedAt": "2026-12-10T20:42:03.000Z",
-      "latestAt": "2026-12-11T17:00:25.000Z",
-      "firstSeenAt": "2026-12-11T15:20:44.343Z",
-      "outlets": 13,
-      "outletNames": [
-        "TradingView",
-        "The Block",
-        "grafa.com",
-        "Coinpaper",
-        "Benzinga",
-        "Kotak Neo",
-        "Bitdefender",
-        "MEAWW News",
-        "Bitcoin News",
-        "Techlicious",
-        "Crypto News Australia",
-        "Pulse Ghana",
-        "ForkLog"
-      ],
-      "score": 4.54
-    },
     {
       "id": "sig:faa-stop:CLT:2026-12-10",
       "cat": "flights",
@@ -305,31 +275,6 @@
         "nationwide": false,
         "reason": "thunderstorms"
       }
-    },
-    {
-      "id": "40878f210336",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Microsoft issues emergency fix for critical software flaw under attack from hackers",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzF0bnpkaEtTSWc5STY3alJ4dnk1NUFSSW1TQVFpU25XU1ppM1FEMUI4Rk00dnVWN29hbUxjcjR5UFljWFNyeFlMZzVubnR0UXJSSG5aM3NFTFdSNml4VkFYLVU1dHF0N0FWUHFYeEd1RmNPSWg0QkZYNEdNelgzMDR3WjcySnkxOEZGYzRyTDJHcEtnYXFaOVgwQW5aOWVGcC1FUGVIVjNwZDVMSXhZTkk3QXFzRmh3Q3A0?oc=5",
-      "source": "Sky News",
-      "publishedAt": "2026-12-10T20:43:42.000Z",
-      "latestAt": "2026-12-11T11:16:08.000Z",
-      "firstSeenAt": "2026-12-10T21:02:42.004Z",
-      "outlets": 10,
-      "outletNames": [
-        "Sky News",
-        "Radio Royal",
-        "V2 Radio",
-        "Ticker News",
-        "Moneycontrol.com",
-        "NDTV",
-        "Analytics India Magazine",
-        "Yahoo",
-        "Yahoo News UK",
-        "Nairametrics"
-      ],
-      "score": 4.3
     },
     {
       "id": "70c8235e4242",
@@ -360,6 +305,44 @@
         "The Daily Reflector"
       ],
       "score": 4.12
+    },
+    {
+      "id": "e8e0e17fa168",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Harry and Meghan among millions whose passport data may have been breached",
+      "url": "https://www.usatoday.com/story/news/world/2026/12/11/uk-passport-data-breach-royals/93191308007/",
+      "source": "USA TODAY",
+      "publishedAt": "2026-12-11T05:33:00.000Z",
+      "latestAt": "2026-12-11T17:02:00.000Z",
+      "firstSeenAt": "2026-12-11T17:36:01.556Z",
+      "outlets": 5,
+      "outletNames": [
+        "USA TODAY",
+        "CBS News",
+        "azcentral.com and The Arizona Republic",
+        "Honolulu Star-Advertiser",
+        "Detroit Free Press"
+      ],
+      "score": 3.72
+    },
+    {
+      "id": "823189cebe2c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Passports Of Royals, US Politicians And Celebrities Exposed In Global Data Breach",
+      "url": "https://www.huffpost.com/entry/passports-of-royals-us-politicians-and-celebrities-exposed-in-global-data-breach_n_6b1c4986e4b09299d3497cb1",
+      "source": "HuffPost",
+      "publishedAt": "2026-12-11T10:48:00.000Z",
+      "latestAt": "2026-12-11T16:13:54.000Z",
+      "firstSeenAt": "2026-12-11T13:20:19.543Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "CNN",
+        "HuffPost"
+      ],
+      "score": 3.47
     },
     {
       "id": "148714a5eed2",
@@ -520,44 +503,6 @@
       "score": 1.98
     },
     {
-      "id": "e8e0e17fa168",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Harry and Meghan among millions whose passport data may have been breached",
-      "url": "https://www.usatoday.com/story/news/world/2026/12/11/uk-passport-data-breach-royals/93191308007/",
-      "source": "USA TODAY",
-      "publishedAt": "2026-12-11T05:33:00.000Z",
-      "latestAt": "2026-12-11T17:02:00.000Z",
-      "firstSeenAt": "2026-12-11T17:36:01.556Z",
-      "outlets": 5,
-      "outletNames": [
-        "USA TODAY",
-        "CBS News",
-        "azcentral.com and The Arizona Republic",
-        "Honolulu Star-Advertiser",
-        "Detroit Free Press"
-      ],
-      "score": 3.72
-    },
-    {
-      "id": "823189cebe2c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Passports Of Royals, US Politicians And Celebrities Exposed In Global Data Breach",
-      "url": "https://www.huffpost.com/entry/passports-of-royals-us-politicians-and-celebrities-exposed-in-global-data-breach_n_6b1c4986e4b09299d3497cb1",
-      "source": "HuffPost",
-      "publishedAt": "2026-12-11T10:48:00.000Z",
-      "latestAt": "2026-12-11T16:13:54.000Z",
-      "firstSeenAt": "2026-12-11T13:20:19.543Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "CNN",
-        "HuffPost"
-      ],
-      "score": 3.47
-    },
-    {
       "id": "595dbd08da92",
       "cat": "hacks",
       "kind": "news",
@@ -576,6 +521,50 @@
         "WSAU"
       ],
       "score": 3.31
+    },
+    {
+      "id": "6c05420d1dda",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Kicking the 'F' Out of Florida's Court Systems Lead to Cybersecurity Breakthrough: NACABAR Chair Jay Lewis Farrow Reveals Findings",
+      "url": "https://finance.yahoo.com/technology/ai/articles/hackers-kicking-f-floridas-court-181500716.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-11T10:15:00.000Z",
+      "latestAt": "2026-12-11T18:26:00.000Z",
+      "firstSeenAt": "2026-12-11T18:36:16.778Z",
+      "outlets": 7,
+      "outletNames": [
+        "Corsicana Daily Sun",
+        "FinanzNachrichten.de",
+        "Yahoo Finance",
+        "GazetteXtra",
+        "The Batesville Daily Guard",
+        "StreetInsider",
+        "itemonline.com"
+      ],
+      "score": 3.28
+    },
+    {
+      "id": "cfec197b93e3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach",
+      "url": "https://www.msn.com/en-us/news/other/rakuten-securities-to-pay-27-million-customers-12-each-over-data-breach/ar-AA2jlkC5",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-11T00:48:40.000Z",
+      "latestAt": "2026-12-11T11:07:07.000Z",
+      "firstSeenAt": "2026-12-11T09:19:42.237Z",
+      "outlets": 7,
+      "outletNames": [
+        "TradingView",
+        "Reuters",
+        "93.3 The Drive",
+        "The Mighty 790 KFGO",
+        "WKZO",
+        "hi99.com",
+        "WTVB"
+      ],
+      "score": 3.27
     },
     {
       "id": "d5286314e404",
@@ -825,50 +814,6 @@
       "score": 1.37
     },
     {
-      "id": "6c05420d1dda",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Kicking the 'F' Out of Florida's Court Systems Lead to Cybersecurity Breakthrough: NACABAR Chair Jay Lewis Farrow Reveals Findings",
-      "url": "https://finance.yahoo.com/technology/ai/articles/hackers-kicking-f-floridas-court-181500716.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-11T10:15:00.000Z",
-      "latestAt": "2026-12-11T18:26:00.000Z",
-      "firstSeenAt": "2026-12-11T18:36:16.778Z",
-      "outlets": 7,
-      "outletNames": [
-        "Corsicana Daily Sun",
-        "FinanzNachrichten.de",
-        "Yahoo Finance",
-        "GazetteXtra",
-        "The Batesville Daily Guard",
-        "StreetInsider",
-        "itemonline.com"
-      ],
-      "score": 3.28
-    },
-    {
-      "id": "cfec197b93e3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach",
-      "url": "https://www.msn.com/en-us/news/other/rakuten-securities-to-pay-27-million-customers-12-each-over-data-breach/ar-AA2jlkC5",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-11T00:48:40.000Z",
-      "latestAt": "2026-12-11T11:07:07.000Z",
-      "firstSeenAt": "2026-12-11T09:19:42.237Z",
-      "outlets": 7,
-      "outletNames": [
-        "TradingView",
-        "Reuters",
-        "93.3 The Drive",
-        "The Mighty 790 KFGO",
-        "WKZO",
-        "hi99.com",
-        "WTVB"
-      ],
-      "score": 3.27
-    },
-    {
       "id": "fc0b3cffe305",
       "cat": "hacks",
       "kind": "news",
@@ -887,6 +832,26 @@
         "Sacramento Bee"
       ],
       "score": 2.87
+    },
+    {
+      "id": "22d012ad6e7c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Up to 500,000 Ryanair passengers impacted by data breach",
+      "url": "https://www.corkbeo.ie/news/up-500000-ryanair-passengers-impacted-35046183",
+      "source": "Cork Beo",
+      "publishedAt": "2026-12-11T11:55:00.000Z",
+      "latestAt": "2026-12-11T20:36:30.000Z",
+      "firstSeenAt": "2026-12-11T20:36:48.390Z",
+      "outlets": 5,
+      "outletNames": [
+        "Cork Beo",
+        "BleepingComputer",
+        "The Independent",
+        "The Guardian",
+        "Beinsure"
+      ],
+      "score": 2.84
     },
     {
       "id": "6ca63068eb5d",
@@ -1086,6 +1051,25 @@
       "score": 2.21
     },
     {
+      "id": "24c51f8974ba",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
+      "url": "https://apnews.com/article/nigeria-immigration-breach-a82c296bab52506a727f79530b0c07d3",
+      "source": "Associated Press News",
+      "publishedAt": "2026-12-11T00:56:00.000Z",
+      "latestAt": "2026-12-11T12:38:57.000Z",
+      "firstSeenAt": "2026-12-11T20:36:48.390Z",
+      "outlets": 4,
+      "outletNames": [
+        "Associated Press News",
+        "The Boston Globe",
+        "The Denver Post",
+        "Pioneer Press"
+      ],
+      "score": 2.02
+    },
+    {
       "id": "8d7ca4641eaa",
       "cat": "hacks",
       "kind": "news",
@@ -1240,24 +1224,6 @@
       "score": 1.75
     },
     {
-      "id": "24c51f8974ba",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
-      "url": "https://apnews.com/article/nigeria-immigration-breach-a82c296bab52506a727f79530b0c07d3",
-      "source": "Associated Press News",
-      "publishedAt": "2026-12-11T00:56:00.000Z",
-      "latestAt": "2026-12-11T12:38:57.000Z",
-      "firstSeenAt": "2026-12-11T20:36:48.390Z",
-      "outlets": 3,
-      "outletNames": [
-        "Associated Press News",
-        "The Boston Globe",
-        "The Denver Post"
-      ],
-      "score": 1.74
-    },
-    {
       "id": "7f3ac6568190",
       "cat": "hacks",
       "kind": "news",
@@ -1358,23 +1324,6 @@
         "TradingView"
       ],
       "score": 1.72
-    },
-    {
-      "id": "22d012ad6e7c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Up to 500,000 Ryanair passengers impacted by data breach",
-      "url": "https://www.corkbeo.ie/news/up-500000-ryanair-passengers-impacted-35046183",
-      "source": "Cork Beo",
-      "publishedAt": "2026-12-11T11:55:00.000Z",
-      "latestAt": "2026-12-11T20:16:48.000Z",
-      "firstSeenAt": "2026-12-11T20:36:48.390Z",
-      "outlets": 2,
-      "outletNames": [
-        "Cork Beo",
-        "BleepingComputer"
-      ],
-      "score": 1.71
     },
     {
       "id": "037d618cf280",
@@ -1852,6 +1801,39 @@
         "WMTV 15 NEWS"
       ],
       "score": 1.32
+    },
+    {
+      "id": "d49a5bba8838",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Dow Plunges 1587 Points as AI Fears Rattle Wall Street",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFeEVEMnFBYlJqMEV4LUxWS2UxRm5RWGtVc2d5bTZZZDByYjl5bVM5a0hjYVVXTkJ2anVmd0NRazBSeUtyS0hGV29iTHlidEVFQUs3T3Naamd6c2VKZEpqbQ?oc=5",
+      "source": "Peradaban.id",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "latestAt": "2026-12-11T04:43:32.000Z",
+      "firstSeenAt": "2026-12-11T20:51:43.415Z",
+      "outlets": 2,
+      "outletNames": [
+        "Peradaban.id",
+        "VOCO News"
+      ],
+      "score": 1.27
+    },
+    {
+      "id": "c46058b9658b",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Northern lights appeared as far south as Florida during an extraordinary solar storm in 1859 that disrupte",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOLUdHRXplTlR2YzgzaG9DSngzTW14bWd6REdRZW4wdDV0LWpUZlgtWkJSMmM4YlJUTHQwZFZWYnBQUGZuSXFyc1RUYWc3WGx0dW41U2k3TDFzVlVZV2dqQ3VoVEZZNjJNd1JFQzJhbkhFUVRoQ0FsMTJfdTkxVjV4aUNvZVZrZFpSaFI2M0V4NFREOS16MWxMNU5hS0hpdWRHbXRfYXR4N1gzVElfcDgzRkNCREQ4dDdBRHhjSVJVUnI5TG1rc3B5bjAyYXlYNWdDUXNLOEJOdGUxanVUckRaN3FFOWxyZGtod050cFhSRjhxOE1TT1k3ajAwZGlQVjIwc2FWbVdWcE5vUUFkNkQzc3ZndHdxcDVtYl9OaXN3eWVxd28tT2dKQ0wzYTBLcGRwcHN0SWt3MHRHTkhmcTVRcFVCcVg1XzJ1RGY0cdIB0gJBVV95cUxPdHhpZ0NVYWltYzFyWF94MmNNeThYNXl6dUtNQnpaXzlWZWlnZWc5ejVkRHZhWVJkQVgwazJzRGJ2N1NLT0o5VjBMUUM2SWJrZDZZeUJNWGlSMktPRGY2RUstNTN6ekxzM0Vyc2E2dVJQRngzYXFDd01EQzU2R1NRUzhzOEhQblpXa2dHbE5kSHZnaVdoV3haU1hQR2FhUFpqdzVINVpYZWdyNWo1TnBnNEhRUFNaVWNIZ1E5cEIzOEJqdlFTWFdnT0h3OEJqY01jTVFnY3MzNnNuckZHdmJzLWRhT09BZWRLZWNfRENJcHBQTEJfT1VCdE01d2dPRHoyeDBicFI3VmFWajlya1I1MUZ4dW54R3UxTE4yNHZCWnB5UkpQR0dITkFzMkRlcVN4a3p0OFpUbmNxemRPTUlNT0hmWFJ6eTF0emgxWU5nTG1KUQ?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-11T20:39:42.000Z",
+      "latestAt": "2026-12-11T20:39:42.000Z",
+      "firstSeenAt": "2026-12-11T20:51:43.415Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Economic Times"
+      ],
+      "score": 1
     },
     {
       "id": "4a4dda89c57e",
