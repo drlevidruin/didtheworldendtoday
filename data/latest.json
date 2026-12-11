@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-11T20:21:39.395Z",
+  "buildTime": "2026-12-11T20:36:48.390Z",
   "etDate": "2026-12-11",
-  "etStamp": "2026-12-11 15:21 ET",
+  "etStamp": "2026-12-11 15:36 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -45,17 +45,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 292,
-  "lastSuccessAt": "2026-12-11T20:21:39.395Z",
+  "headlinesRead": 1131,
+  "lastSuccessAt": "2026-12-11T20:36:48.390Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 58,
+    "hacks": 60,
     "flights": 4,
     "earth": 4,
     "internet": 4,
     "grid": 4,
-    "markets": 8,
-    "germs": 5,
+    "markets": 7,
+    "germs": 4,
     "animals": 4,
     "weather": 8,
     "space": 1
@@ -161,14 +161,16 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing"
+      ]
     },
     "holdUntil": null,
     "reason": null
@@ -179,16 +181,16 @@
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "4 of 26 queries failed: HTTP 503 (gave up after 4 failures in a row)",
-      "lastOkAt": "2026-12-11T20:06:28.566Z"
+      "ok": true,
+      "count": 832,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 23 of 26 queries)",
+      "lastOkAt": "2026-12-11T20:36:48.390Z"
     },
     "bing": {
       "ok": true,
-      "count": 259,
+      "count": 266,
       "error": null,
-      "lastOkAt": "2026-12-11T20:21:39.395Z"
+      "lastOkAt": "2026-12-11T20:36:48.390Z"
     },
     "gdelt": {
       "ok": false,
@@ -200,37 +202,37 @@
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-11T20:21:39.395Z"
+      "lastOkAt": "2026-12-11T20:36:48.390Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T20:21:39.395Z"
+      "lastOkAt": "2026-12-11T20:36:48.390Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T20:21:39.395Z"
+      "lastOkAt": "2026-12-11T20:36:48.390Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-11T20:21:39.395Z"
+      "lastOkAt": "2026-12-11T20:36:48.390Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T20:21:39.395Z"
+      "lastOkAt": "2026-12-11T20:36:48.390Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-11T20:21:39.395Z"
+      "lastOkAt": "2026-12-11T20:36:48.390Z"
     },
     "x": {
       "ok": true,
@@ -243,13 +245,13 @@
       "ok": true,
       "count": 27,
       "error": null,
-      "lastOkAt": "2026-12-11T20:21:39.395Z"
+      "lastOkAt": "2026-12-11T20:36:48.390Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-11T20:21:39.395Z"
+      "lastOkAt": "2026-12-11T20:36:48.390Z"
     }
   },
   "stories": [
@@ -593,23 +595,6 @@
       "score": 1.97
     },
     {
-      "id": "d0b77054d615",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Man-eating tiger that escaped from Chennai zoo hit with tranquiliser dart, but flees into forest",
-      "url": "https://www.theweek.in/news/india/2026/12/11/man-eating-tiger-that-escaped-from-chennai-zoo-hit-with-tranquiliser-dart-but-flees-into-forest.html",
-      "source": "The Week",
-      "publishedAt": "2026-12-10T20:25:00.000Z",
-      "latestAt": "2026-12-11T02:16:00.000Z",
-      "firstSeenAt": "2026-12-11T02:48:41.304Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Times of India",
-        "The Week"
-      ],
-      "score": 1.79
-    },
-    {
       "id": "d5bbaf22ffbf",
       "cat": "animals",
       "kind": "news",
@@ -824,6 +809,44 @@
       "score": 1.37
     },
     {
+      "id": "3ab5dfb6a1f1",
+      "cat": "internet",
+      "kind": "news",
+      "title": "2026 in review: Microsoft, YouTube, Meta lead biggest service outages globally, says Ookla",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYXl0bkJWUXlCSHlQcVgyY25sOUdZcU50OWR3OFY1N3UxbXVhUmpXVFYwVXFNSU5BQzM0WEpyRWRrdFZESm42Und3cG1FV01udWdiNE93TUxwanpybkxlVHJpd0h2Mi1RSnRHY3cwZ2Znd1hIZk5fQlBaTm5HWjlERU4telI5cHRubGhYU0pvaWNQSVdmUHV3WV9QTVgxVC1CWDlnNElqczl1T25ISkUtSU5IckZKT2ViNmhKOUZiYWw5V0R2blVWX1kwbUQ0RFVIbVpJeGN3eDhvaTZsR0otZ1dmVHlRdjcweXIyWER3dTjSAfABQVVfeXFMTWF5dG5CVlF5Qkh5UHFYMmNubDlHWXFOdDlkdzhWNTd1MW11YVJqV1RWMFVxTUlOQUMzNFhKckVka3RWREpuNlJ3d3BtRVdNbnVnYjRPd01McGp6cm5MZVRyaXdIdjItUUp0R2N3MGdmZ3dYSGZOX0JQWk5uR1o5REVOLXpSOXB0bmxoWFNKb2ljUElXZlB1d1lfUE1YMVQtQlg5ZzRJanM5dU9uSEpFLUlOSHJGSk9lYjZoSjlGYmFsOVdEdm5VVl9ZMG1ENERVSG1aSXhjd3g4b2k2bEdKLWdXZlR5UXY3MHlyMlhEd3U4?oc=5",
+      "source": "ET Telecom",
+      "publishedAt": "2026-12-11T05:43:58.000Z",
+      "latestAt": "2026-12-11T05:43:58.000Z",
+      "firstSeenAt": "2026-12-11T07:04:20.729Z",
+      "outlets": 1,
+      "outletNames": [
+        "ET Telecom"
+      ],
+      "score": 1.37
+    },
+    {
+      "id": "6c05420d1dda",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Kicking the 'F' Out of Florida's Court Systems Lead to Cybersecurity Breakthrough: NACABAR Chair Jay Lewis Farrow Reveals Findings",
+      "url": "https://finance.yahoo.com/technology/ai/articles/hackers-kicking-f-floridas-court-181500716.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-11T10:15:00.000Z",
+      "latestAt": "2026-12-11T18:26:00.000Z",
+      "firstSeenAt": "2026-12-11T18:36:16.778Z",
+      "outlets": 7,
+      "outletNames": [
+        "Corsicana Daily Sun",
+        "FinanzNachrichten.de",
+        "Yahoo Finance",
+        "GazetteXtra",
+        "The Batesville Daily Guard",
+        "StreetInsider",
+        "itemonline.com"
+      ],
+      "score": 3.28
+    },
+    {
       "id": "cfec197b93e3",
       "cat": "hacks",
       "kind": "news",
@@ -844,27 +867,6 @@
         "WTVB"
       ],
       "score": 3.27
-    },
-    {
-      "id": "6c05420d1dda",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Kicking the 'F' Out of Florida's Court Systems Lead to Cybersecurity Breakthrough: NACABAR Chair Jay Lewis Farrow Reveals Findings",
-      "url": "https://finance.yahoo.com/technology/ai/articles/hackers-kicking-f-floridas-court-181500716.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-11T10:15:00.000Z",
-      "latestAt": "2026-12-11T18:26:00.000Z",
-      "firstSeenAt": "2026-12-11T18:36:16.778Z",
-      "outlets": 6,
-      "outletNames": [
-        "Corsicana Daily Sun",
-        "FinanzNachrichten.de",
-        "Yahoo Finance",
-        "GazetteXtra",
-        "The Batesville Daily Guard",
-        "StreetInsider"
-      ],
-      "score": 3.09
     },
     {
       "id": "fc0b3cffe305",
@@ -1238,6 +1240,24 @@
       "score": 1.75
     },
     {
+      "id": "24c51f8974ba",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
+      "url": "https://apnews.com/article/nigeria-immigration-breach-a82c296bab52506a727f79530b0c07d3",
+      "source": "Associated Press News",
+      "publishedAt": "2026-12-11T00:56:00.000Z",
+      "latestAt": "2026-12-11T12:38:57.000Z",
+      "firstSeenAt": "2026-12-11T20:36:48.390Z",
+      "outlets": 3,
+      "outletNames": [
+        "Associated Press News",
+        "The Boston Globe",
+        "The Denver Post"
+      ],
+      "score": 1.74
+    },
+    {
       "id": "7f3ac6568190",
       "cat": "hacks",
       "kind": "news",
@@ -1340,6 +1360,40 @@
       "score": 1.72
     },
     {
+      "id": "22d012ad6e7c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Up to 500,000 Ryanair passengers impacted by data breach",
+      "url": "https://www.corkbeo.ie/news/up-500000-ryanair-passengers-impacted-35046183",
+      "source": "Cork Beo",
+      "publishedAt": "2026-12-11T11:55:00.000Z",
+      "latestAt": "2026-12-11T20:16:48.000Z",
+      "firstSeenAt": "2026-12-11T20:36:48.390Z",
+      "outlets": 2,
+      "outletNames": [
+        "Cork Beo",
+        "BleepingComputer"
+      ],
+      "score": 1.71
+    },
+    {
+      "id": "037d618cf280",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-11T11:53:00.000Z",
+      "latestAt": "2026-12-11T19:53:47.000Z",
+      "firstSeenAt": "2026-12-11T20:36:48.390Z",
+      "outlets": 2,
+      "outletNames": [
+        "The New York Times",
+        "WMAR 2 News Baltimore"
+      ],
+      "score": 1.71
+    },
+    {
       "id": "676748bbd25c",
       "cat": "hacks",
       "kind": "news",
@@ -1389,6 +1443,25 @@
         "CNN"
       ],
       "score": 1.69
+    },
+    {
+      "id": "ae745de61299",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Deloitte US Payroll Data Hacked in September Cyber Incident",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-11T11:03:00.000Z",
+      "latestAt": "2026-12-11T19:50:00.000Z",
+      "firstSeenAt": "2026-12-11T20:36:48.390Z",
+      "outlets": 2,
+      "outletNames": [
+        "Bloomberg",
+        "TradingView"
+      ],
+      "trending": 500,
+      "trendTerm": "deloitte",
+      "score": 1.68
     },
     {
       "id": "175d246073c9",
@@ -1604,22 +1677,6 @@
       "score": 1.37
     },
     {
-      "id": "3ab5dfb6a1f1",
-      "cat": "internet",
-      "kind": "news",
-      "title": "2026 in review: Microsoft, YouTube, Meta lead biggest service outages globally, says Ookla",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYXl0bkJWUXlCSHlQcVgyY25sOUdZcU50OWR3OFY1N3UxbXVhUmpXVFYwVXFNSU5BQzM0WEpyRWRrdFZESm42Und3cG1FV01udWdiNE93TUxwanpybkxlVHJpd0h2Mi1RSnRHY3cwZ2Znd1hIZk5fQlBaTm5HWjlERU4telI5cHRubGhYU0pvaWNQSVdmUHV3WV9QTVgxVC1CWDlnNElqczl1T25ISkUtSU5IckZKT2ViNmhKOUZiYWw5V0R2blVWX1kwbUQ0RFVIbVpJeGN3eDhvaTZsR0otZ1dmVHlRdjcweXIyWER3dTjSAfABQVVfeXFMTWF5dG5CVlF5Qkh5UHFYMmNubDlHWXFOdDlkdzhWNTd1MW11YVJqV1RWMFVxTUlOQUMzNFhKckVka3RWREpuNlJ3d3BtRVdNbnVnYjRPd01McGp6cm5MZVRyaXdIdjItUUp0R2N3MGdmZ3dYSGZOX0JQWk5uR1o5REVOLXpSOXB0bmxoWFNKb2ljUElXZlB1d1lfUE1YMVQtQlg5ZzRJanM5dU9uSEpFLUlOSHJGSk9lYjZoSjlGYmFsOVdEdm5VVl9ZMG1ENERVSG1aSXhjd3g4b2k2bEdKLWdXZlR5UXY3MHlyMlhEd3U4?oc=5",
-      "source": "ET Telecom",
-      "publishedAt": "2026-12-11T05:43:58.000Z",
-      "latestAt": "2026-12-11T05:43:58.000Z",
-      "firstSeenAt": "2026-12-11T07:04:20.729Z",
-      "outlets": 1,
-      "outletNames": [
-        "ET Telecom"
-      ],
-      "score": 1.37
-    },
-    {
       "id": "bc683736a0ce",
       "cat": "weather",
       "kind": "news",
@@ -1797,55 +1854,6 @@
       "score": 1.32
     },
     {
-      "id": "d49a5bba8838",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Dow Plunges 1587 Points as AI Fears Rattle Wall Street",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFeEVEMnFBYlJqMEV4LUxWS2UxRm5RWGtVc2d5bTZZZDByYjl5bVM5a0hjYVVXTkJ2anVmd0NRazBSeUtyS0hGV29iTHlidEVFQUs3T3Naamd6c2VKZEpqbQ?oc=5",
-      "source": "Peradaban.id",
-      "publishedAt": "2026-12-10T23:00:00.000Z",
-      "latestAt": "2026-12-11T04:43:32.000Z",
-      "firstSeenAt": "2026-12-11T19:36:28.017Z",
-      "outlets": 2,
-      "outletNames": [
-        "Peradaban.id",
-        "VOCO News"
-      ],
-      "score": 1.31
-    },
-    {
-      "id": "3ca2e666a7bb",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack exposes passports of millions, including Harry, Meghan and world leaders",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHpnaDBkbkxNa0dvRHBHOURCLV9KQ2l6MUEzd0NteFhOQkQ4MUE0UWg5VElROGdFVGFGVVVSTWlac0U0SngzSkNUSDJqdnp3ZFFoaDd3NUItUmQ3N29lUGR5akhHd3MtOWlXTFdoUFVRd1VhUmx5ZHFmdHVtMW9kelVtclBkV2RfNVBzRmVDNVpzZnJwaGgwRzdn?oc=5",
-      "source": "Nacionale",
-      "publishedAt": "2026-12-11T13:20:29.000Z",
-      "latestAt": "2026-12-11T13:20:29.000Z",
-      "firstSeenAt": "2026-12-11T17:51:08.342Z",
-      "outlets": 1,
-      "outletNames": [
-        "Nacionale"
-      ],
-      "score": 1.29
-    },
-    {
-      "id": "51281435f511",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Chinese hackers use AI to target 290 organizations in sweeping global campaign, CrowdStrike says",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmlVakoybk9wdlU4bGZyWV9rZzRzRno1eDNJbmY1eFNaSVRleFlFbTB2YVFsMUI1SVRGbjFaMXBIbW42MENJNWNKM2xoc0ZTRzNic1VwbnNZcmt6UUFLN2hkVGthYkxhTUFIenUxYktjUUhaWjUwXzNIZlVMQ1BYaGJRTUtDaEtfaFZCXzFCSGtOR0pVLXFRaV9hcVhYTlZ2djJpRjBuR2xrOEJfWjlPUWljNEFodEh5bGc?oc=5",
-      "source": "NBC News",
-      "publishedAt": "2026-12-10T21:00:41.000Z",
-      "latestAt": "2026-12-10T21:00:41.000Z",
-      "firstSeenAt": "2026-12-11T04:03:49.547Z",
-      "outlets": 1,
-      "outletNames": [
-        "NBC News"
-      ],
-      "score": 1.24
-    },
-    {
       "id": "4a4dda89c57e",
       "cat": "germs",
       "kind": "news",
@@ -1942,22 +1950,6 @@
       "score": 1
     },
     {
-      "id": "4b9b7dd52ef7",
-      "cat": "germs",
-      "kind": "news",
-      "title": "SCV News | Public Health Reminds People to Take Precautions Following H5 Bird Flu Detections",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSmZFX2UzNGgxX0otVzJwMlJRZVRaZ3MxUWxsOW5kZ3RCaTFsY0xPYXdZOG91ZzFWNmdzblpQdFcyTUFYaWZzWlRrOUxsVFg0M3dqSU82UmprelZuU3U3TjN2M1hKV3B4Rk9hZS1SeUhScGZlbTBZelNPbVJsdnljVGY3dmhobThtZTgzM25Ia2ZtNElmaGpzTVY0RHpRT1gxWDJOYg?oc=5",
-      "source": "SCVNews.com",
-      "publishedAt": "2026-12-11T00:33:02.000Z",
-      "latestAt": "2026-12-11T00:35:56.000Z",
-      "firstSeenAt": "2026-12-11T00:48:14.245Z",
-      "outlets": 1,
-      "outletNames": [
-        "SCVNews.com"
-      ],
-      "score": 1
-    },
-    {
       "id": "d85212b7fdc9",
       "cat": "space",
       "kind": "news",
@@ -1972,6 +1964,22 @@
         "IFLScience"
       ],
       "score": 0.96
+    },
+    {
+      "id": "ae125a59ebc2",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Pink Floyd's inflatable pig broke loose, drifted toward Heathrow, and scared some cows",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DN28ybmphUXNWbEd5TFlXOWluWkhCdWtzMFNrbTlEZEhraEZaMHhUOUdmU3B5OHhlRmQ0eDUzMVljQ0E4cllFMGVtb0NtaGUxN3pkVkdlT0tadHhLa2VxQk5PYkxFRTUwMnVOVHBSa9IBdEFVX3lxTE45SnBWQ2h5MTVncWNuLXp5X0xiRUNOd0VBNndvbHJyZWl6R0M3VE9kMG1qb1dvNmJIQ2RuaDNfbFVZakM1TW9YOUljckx2TzBHU1NTTjVfeGxuaVZfQWxJeFVRRHJlN3VNRHJSVy11dklONEFV?oc=5",
+      "source": "Boing Boing",
+      "publishedAt": "2026-12-11T17:15:00.000Z",
+      "latestAt": "2026-12-11T17:15:00.000Z",
+      "firstSeenAt": "2026-12-11T20:36:48.390Z",
+      "outlets": 1,
+      "outletNames": [
+        "Boing Boing"
+      ],
+      "score": 0.94
     },
     {
       "id": "35ecb5725109",
