@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-12T23:25:37.679Z",
+  "buildTime": "2026-12-12T23:40:35.983Z",
   "etDate": "2026-12-12",
-  "etStamp": "2026-12-12 18:25 ET",
-  "score": 66,
+  "etStamp": "2026-12-12 18:40 ET",
+  "score": 72,
   "fired": [
     "flights",
     "hacks",
@@ -14,7 +14,8 @@
     "markets",
     "grid",
     "germs",
-    "weather"
+    "weather",
+    "animals"
   ],
   "bumps": [
     {
@@ -23,7 +24,7 @@
       "points": 6
     }
   ],
-  "change": 6,
+  "change": 12,
   "yesterday": {
     "date": "2026-12-11",
     "score": 60,
@@ -43,21 +44,21 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1061,
-  "lastSuccessAt": "2026-12-12T23:25:37.679Z",
+  "headlinesRead": 1056,
+  "lastSuccessAt": "2026-12-12T23:40:35.983Z",
   "rollingFallback": false,
   "cats": {
     "flights": 6,
-    "hacks": 60,
+    "hacks": 58,
     "germs": 4,
-    "internet": 4,
+    "internet": 5,
     "sun": 4,
     "markets": 5,
     "grid": 4,
     "weather": 4,
     "space": 3,
     "earth": 4,
-    "animals": 2
+    "animals": 3
   },
   "vital": {
     "quake": {
@@ -84,11 +85,6 @@
     },
     "faa": {
       "groundStops": [
-        {
-          "airport": "TEB",
-          "hub": false,
-          "reason": "VIP"
-        },
         {
           "airport": "CDW",
           "hub": false,
@@ -187,81 +183,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 799,
+      "count": 794,
       "error": null,
-      "lastOkAt": "2026-12-12T23:25:37.679Z"
+      "lastOkAt": "2026-12-12T23:40:35.983Z"
     },
     "bing": {
       "ok": true,
-      "count": 231,
+      "count": 228,
       "error": null,
-      "lastOkAt": "2026-12-12T23:25:37.679Z"
+      "lastOkAt": "2026-12-12T23:40:35.983Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-12T23:25:37.679Z"
+      "lastOkAt": "2026-12-12T23:40:35.983Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T23:25:37.679Z"
+      "lastOkAt": "2026-12-12T23:40:35.983Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T23:25:37.679Z"
+      "lastOkAt": "2026-12-12T23:40:35.983Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T23:25:37.679Z"
+      "lastOkAt": "2026-12-12T23:40:35.983Z"
     },
     "faa": {
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-12T23:25:37.679Z"
+      "lastOkAt": "2026-12-12T23:40:35.983Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T23:25:37.679Z"
+      "lastOkAt": "2026-12-12T23:40:35.983Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-12T22:40:25.331Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-12T23:40:35.983Z"
     },
     "trends": {
       "ok": true,
-      "count": 28,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T23:25:37.679Z"
+      "lastOkAt": "2026-12-12T23:40:35.983Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T23:25:37.679Z"
+      "lastOkAt": "2026-12-12T23:40:35.983Z"
     }
   },
   "stories": [
@@ -312,6 +307,32 @@
       }
     },
     {
+      "id": "6bb3d9ebc229",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Deloitte Confirms Data Breach After Hackers Access US Employees Social Security Numbers, Bank Details: Report",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTkpJYXVWYTBVV2xTc1RtYTZvdkF0dGFiNU1SQWFES2ZpUG1NMmZ5a1E2ZVJpX3JhSU9laDlvOE1YRlNSUDNSMjJfSTA4LVI4cUVGekp0Qk5KOTZJZ1U3OVNGSHRzbjFuZVViZ011VGpSR1Bod2kyY1JXakpQVWZiWnJSLTdSejdLUWsxWW1pczUzejdOVmZEZ1NBbVpyMVdfWDM0ZWF1ekNXUmxiSEotRTRSTGpoNWdIY1NobHc2WWw4bmJqRXdwaENNaGxLZG5Td1ZSeHFXcksxcS030gHiAUFVX3lxTFB5S21MSllFNF9lMHU2WDFyVHh2Tk9XSWhXdHZfU29nMTBnQVBEWTExX0JCQ2t6Y3JBQTJCSFNSRk13VDFxZWpkMnBRQmNYMERGSmx1X3hUUTlJTnlxVWJLQ21lVDM2UXhVLXdHdXp2ZzZZQS1xM09Wc0NIdUp0WWZqcTFzcG5qQkxpU2ZlbWNWci1xRjNtWXVqVWg0SXp0RmFFekxmM2VxNU1PakJUVTVvcEQ4VUhjYTFrUkl0V240bnZzMmNIVk0yWUY5MWtnRTlqYjVWTUQwdmtnTUgweEZjdWc?oc=5",
+      "source": "Free Press Journal",
+      "publishedAt": "2026-12-12T04:33:17.000Z",
+      "latestAt": "2026-12-12T21:30:02.000Z",
+      "firstSeenAt": "2026-12-12T14:39:18.776Z",
+      "outlets": 11,
+      "outletNames": [
+        "India Today",
+        "The Statesman",
+        "WION",
+        "Livemint",
+        "Zee Business",
+        "Briefs Finance",
+        "digital terminal",
+        "Free Press Journal",
+        "IBTimes India",
+        "LinkedIn",
+        "CyberSecurityNews"
+      ],
+      "score": 3.71
+    },
+    {
       "id": "sig:faa-stop:CDW:2026-12-12",
       "cat": "flights",
       "kind": "signal",
@@ -356,28 +377,6 @@
       ],
       "xUrl": "https://x.com/Reuters/status/2131786184422576179",
       "score": 3.29
-    },
-    {
-      "id": "6bb3d9ebc229",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Deloitte hacked, payroll records and personal data of employees exposed in breach",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNVhVZ0ZnS1ptT1JwTlZ4TEI0WlFtVURtY2loaHl3d0ZUcEFwOGFOVVFiVWprWHUxUlhrdEpqREpidERXS2N3NlVoQzFERDZ0eDQtbGY5bFZxM2RRb1hnR2VhMG51M0hrZjR6Tkg4d0RFQjZ1MGpFd0wwbDBMUVc0WlJfWnhTamxQYWJwb05remplYUQtRXhYZVlLVDJMa2VUWXp6ckItOEl6TXU0RFVDYmVPd1ctUmRuemotSmNZREE2Qnd6N09GMVBxenBZU29RRTRMMm95TmxaOXpOTW5CQdIB5gFBVV95cUxQb0JwLVJLNnZ6MzFUM1RiMnFTX0NBZTZWTi00N0U4NzMxdHJoYXZIRkpsTWpEN3RKelhjMUpZX0NqY2ZaLV82YXdROF9oOVcwbFhTVzFZeWJ2TDBfVGxtdjNzRXdubmxMR1dWMU05a2FnNXNJVU5YM3pzZkxZc2JJQ2tTYl9WN29LTE10eG0wcks4V2hxYThCUzRZTTVpUEtBR1VzUnYxZTVjaVR0S05vb2l0MXlSV3ZJQld3VWFIMVMxbkNsbXAtMWJsNFZibG5hTjNFSE1sejZDVTRrTDRjczlKSDBCdw?oc=5",
-      "source": "India Today",
-      "publishedAt": "2026-12-12T05:34:11.000Z",
-      "latestAt": "2026-12-12T21:16:00.000Z",
-      "firstSeenAt": "2026-12-12T14:39:18.776Z",
-      "outlets": 7,
-      "outletNames": [
-        "India Today",
-        "The Statesman",
-        "WION",
-        "Livemint",
-        "Zee Business",
-        "Briefs Finance",
-        "digital terminal"
-      ],
-      "score": 3.23
     },
     {
       "id": "e4ba05eed102",
@@ -946,44 +945,6 @@
       "score": 2.51
     },
     {
-      "id": "4baf441554cc",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Wizz Air and Jet2 among companies affected by data breaches",
-      "url": "https://www.yahoo.com/news/world/articles/wizz-air-jet2-among-companies-073338752.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-11T23:34:00.000Z",
-      "latestAt": "2026-12-12T18:32:34.000Z",
-      "firstSeenAt": "2026-12-12T12:23:58.060Z",
-      "outlets": 4,
-      "outletNames": [
-        "Yahoo",
-        "The Irish News",
-        "London Evening Standard",
-        "Sky News"
-      ],
-      "score": 2.36
-    },
-    {
-      "id": "4878bd083028",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Deloitte Confirms Data Breach After Hackers Access US Employees Social Security Numbers, Bank Details: Report",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTkpJYXVWYTBVV2xTc1RtYTZvdkF0dGFiNU1SQWFES2ZpUG1NMmZ5a1E2ZVJpX3JhSU9laDlvOE1YRlNSUDNSMjJfSTA4LVI4cUVGekp0Qk5KOTZJZ1U3OVNGSHRzbjFuZVViZ011VGpSR1Bod2kyY1JXakpQVWZiWnJSLTdSejdLUWsxWW1pczUzejdOVmZEZ1NBbVpyMVdfWDM0ZWF1ekNXUmxiSEotRTRSTGpoNWdIY1NobHc2WWw4bmJqRXdwaENNaGxLZG5Td1ZSeHFXcksxcS030gHiAUFVX3lxTFB5S21MSllFNF9lMHU2WDFyVHh2Tk9XSWhXdHZfU29nMTBnQVBEWTExX0JCQ2t6Y3JBQTJCSFNSRk13VDFxZWpkMnBRQmNYMERGSmx1X3hUUTlJTnlxVWJLQ21lVDM2UXhVLXdHdXp2ZzZZQS1xM09Wc0NIdUp0WWZqcTFzcG5qQkxpU2ZlbWNWci1xRjNtWXVqVWg0SXp0RmFFekxmM2VxNU1PakJUVTVvcEQ4VUhjYTFrUkl0V240bnZzMmNIVk0yWUY5MWtnRTlqYjVWTUQwdmtnTUgweEZjdWc?oc=5",
-      "source": "Free Press Journal",
-      "publishedAt": "2026-12-12T04:33:17.000Z",
-      "latestAt": "2026-12-12T21:30:02.000Z",
-      "firstSeenAt": "2026-12-12T19:09:58.025Z",
-      "outlets": 4,
-      "outletNames": [
-        "Free Press Journal",
-        "IBTimes India",
-        "LinkedIn",
-        "CyberSecurityNews"
-      ],
-      "score": 2.27
-    },
-    {
       "id": "082ddc370365",
       "cat": "hacks",
       "kind": "news",
@@ -1532,6 +1493,22 @@
       "score": 1.09
     },
     {
+      "id": "738cc6f26b59",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Big call after major Aus bank outage",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1U0lCR3RseXhuX2JCSXNPUUo0Ri0yMEZiQXl5SE1FVmN6dkRJOFpLNnBPWXFaX3o1NERKUm1kcWxGNVFhR19RelFtYWpQcDRnZE1PV0RFWDh3N1B4RE9BMWREZ0I0LVF5UGNTNVlfNDgzNEJv?oc=5",
+      "source": "Yahoo News Australia",
+      "publishedAt": "2026-12-12T09:21:31.000Z",
+      "latestAt": "2026-12-12T09:21:31.000Z",
+      "firstSeenAt": "2026-12-12T23:40:35.983Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo News Australia"
+      ],
+      "score": 1.07
+    },
+    {
       "id": "b14bfe6d097e",
       "cat": "hacks",
       "kind": "news",
@@ -1564,22 +1541,6 @@
       "score": 1.03
     },
     {
-      "id": "3546ea4bcaa3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Samsung could be facing a major data breach involving thousands of internal files",
-      "url": "https://www.digitaltrends.com/computing/samsung-cyberattack-data-breach/",
-      "source": "Digital Trends",
-      "publishedAt": "2026-12-11T23:32:00.000Z",
-      "latestAt": "2026-12-12T15:32:30.000Z",
-      "firstSeenAt": "2026-12-12T15:39:25.435Z",
-      "outlets": 1,
-      "outletNames": [
-        "Digital Trends"
-      ],
-      "score": 1.02
-    },
-    {
       "id": "5793a611ad00",
       "cat": "hacks",
       "kind": "news",
@@ -1594,6 +1555,22 @@
         "Peradaban.id"
       ],
       "score": 1.01
+    },
+    {
+      "id": "ea3e9aeb5ce3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kansas unemployment system remains offline after recent cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWXoxdXl4U25fN2xYV3d4ZEhIekdmd3dROUhYLVVRQjItUUZoQm4tdDVvSkdic1c3b0RtNnB2eDhTWUxpX01WbVY5MUo0SWZNSjNoamFvZ0VlbEVWWHVQaHd6WF91NkhJUnVBWnNSQ3V2R0VoUEVvS0s2ekZneVlrMGdpQmdLRGlxaDR4MHdtb01LSHlsRU5pOFNCUEpkLUE4YlHSAbYBQVVfeXFMTmpqUDJ1blhJRVNCbjg3SF82T0FOMUFkSGpMYldVUlhiVzZ6SzE4ZkVPeTRQbnNSd2gwSkVZWmZoZWR3dDVQMWhPRHRfMFRlYWczQl9HRGxnUDR4b1N2VXBJZGNYZWswYlY5M2tiRlNTN0FFZkNZRkU1b2RkNUU2Rkd3azR1TVFQWkh5U1A1ZTQ4WTlnNjBkcGRubzkxdnZpWkJaMmk4WTdud3hrSThZdkFtak1GWnc?oc=5",
+      "source": "WIBW",
+      "publishedAt": "2026-12-12T23:26:00.000Z",
+      "latestAt": "2026-12-12T23:26:00.000Z",
+      "firstSeenAt": "2026-12-12T23:40:35.983Z",
+      "outlets": 1,
+      "outletNames": [
+        "WIBW"
+      ],
+      "score": 1
     },
     {
       "id": "5ed3d6e712e2",
@@ -1756,6 +1733,22 @@
       "score": 1
     },
     {
+      "id": "2b0bf71b1486",
+      "cat": "internet",
+      "kind": "x",
+      "title": "User reports indicate problems with Rocket League since 6:03 PM EST.",
+      "url": "https://x.com/downdetector/status/2131890031585362113",
+      "source": "@downdetector on X",
+      "publishedAt": "2026-12-12T23:12:46.000Z",
+      "latestAt": "2026-12-12T23:12:46.000Z",
+      "firstSeenAt": "2026-12-12T23:40:35.983Z",
+      "outlets": 1,
+      "outletNames": [
+        "@downdetector on X"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "7be8e7b9289d",
       "cat": "weather",
       "kind": "news",
@@ -1822,22 +1815,6 @@
       "score": 0.99
     },
     {
-      "id": "7f06bb5197e6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Maryland Declares Emergency After Cyberattack Disrupts Unemployment System",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04ZUtjdVB1NDU0cFBEVzFsbFVsNDNiSm8xLTEwdUJxODlOVWJnM2tqWVN3ejhFcmhJdnp1SHdwRTdtellLUVVFTTk1c0lodWVkaUR3aTUxb0Z3QzdXOTQ4bng1LWdmX196eTZwb2pUQjQ0c1djNVFGVE93?oc=5",
-      "source": "Limapagi",
-      "publishedAt": "2026-12-12T22:30:00.000Z",
-      "latestAt": "2026-12-12T22:30:00.000Z",
-      "firstSeenAt": "2026-12-12T23:25:37.679Z",
-      "outlets": 1,
-      "outletNames": [
-        "Limapagi"
-      ],
-      "score": 0.98
-    },
-    {
       "id": "73c4461fda41",
       "cat": "germs",
       "kind": "news",
@@ -1868,6 +1845,22 @@
         "Planete-info"
       ],
       "score": 0.98
+    },
+    {
+      "id": "b6aa46047d3e",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Kangaroo escapes from owner's home in Spring, returned home safely, Precinct 4 says",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVloyZGhnY0IwNEVMWkI5MDVRZGw0TWhOZ2F5TXFZNEV6TFdMbWxxd0EyeG1jX3M0WDh2ZVJTNkRfc1JPM1lVUWdfNnVzenNIQXJNZVROMHlOcDhtVkxlVnBsUkVFWnNyRnFTU1FKR2ozMGxadUl6cXQ5OGlxeVdiTENpRHdpb3pCOHZJOE5vMmFEdXptZlhXTTA1N2ZJTkY4dTFV?oc=5",
+      "source": "ABC13 Houston",
+      "publishedAt": "2026-12-12T21:55:57.000Z",
+      "latestAt": "2026-12-12T21:55:57.000Z",
+      "firstSeenAt": "2026-12-12T23:40:35.983Z",
+      "outlets": 1,
+      "outletNames": [
+        "ABC13 Houston"
+      ],
+      "score": 0.97
     },
     {
       "id": "994ba9487c33",
