@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-12T17:24:41.439Z",
+  "buildTime": "2026-12-12T17:39:44.441Z",
   "etDate": "2026-12-12",
-  "etStamp": "2026-12-12 12:24 ET",
+  "etStamp": "2026-12-12 12:39 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -44,17 +44,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1117,
-  "lastSuccessAt": "2026-12-12T17:24:41.439Z",
+  "headlinesRead": 1057,
+  "lastSuccessAt": "2026-12-12T17:39:44.441Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
-    "hacks": 60,
+    "hacks": 59,
     "animals": 4,
     "germs": 4,
     "grid": 4,
     "markets": 4,
-    "internet": 5,
+    "internet": 6,
     "weather": 4,
     "space": 3,
     "earth": 4,
@@ -158,7 +158,7 @@
   },
   "quiet": {
     "quiet": true,
-    "why": "hold",
+    "why": "auto",
     "note": "",
     "manual": {
       "quiet": false,
@@ -170,34 +170,35 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 2,
+      "matched": 3,
       "tripAt": 3,
-      "tripped": false,
-      "reason": null,
+      "tripped": true,
+      "reason": "3 of the top 30 headlines match mass-casualty terms",
       "matches": [
         "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center",
+        "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
         "Russians attack public transport in Zaporizhzhia for second time in one day: 20 killed and 16 injured – photos, video"
       ]
     },
-    "holdUntil": "2026-12-12T23:09:41.580Z",
-    "reason": "holding quiet until 2026-12-12T23:09:41.580Z after an automatic trip"
+    "holdUntil": "2026-12-12T23:39:44.441Z",
+    "reason": "3 of the top 30 headlines match mass-casualty terms"
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
       "count": 837,
       "error": null,
-      "lastOkAt": "2026-12-12T17:24:41.439Z"
+      "lastOkAt": "2026-12-12T17:39:44.441Z"
     },
     "bing": {
       "ok": true,
-      "count": 248,
-      "error": null,
-      "lastOkAt": "2026-12-12T17:24:41.439Z"
+      "count": 188,
+      "error": "6 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-12T17:39:44.441Z"
     },
     "gdelt": {
       "ok": false,
@@ -209,55 +210,56 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-12T17:24:41.439Z"
+      "lastOkAt": "2026-12-12T17:39:44.441Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T17:24:41.439Z"
+      "lastOkAt": "2026-12-12T17:39:44.441Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T17:24:41.439Z"
+      "lastOkAt": "2026-12-12T17:39:44.441Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T17:24:41.439Z"
+      "lastOkAt": "2026-12-12T17:39:44.441Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-12T17:24:41.439Z"
+      "lastOkAt": "2026-12-12T17:39:44.441Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T17:24:41.439Z"
+      "lastOkAt": "2026-12-12T17:39:44.441Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T17:24:41.439Z"
+      "lastOkAt": "2026-12-12T17:24:41.439Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T17:24:41.439Z"
+      "lastOkAt": "2026-12-12T17:39:44.441Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T17:24:41.439Z"
+      "lastOkAt": "2026-12-12T17:39:44.441Z"
     }
   },
   "stories": [
@@ -331,32 +333,6 @@
       }
     },
     {
-      "id": "90637d5f1d6b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.graphic.com.gh/tech-news/ryanair-and-jet2-hit-by-data-breach-on-575-000-passengers.html",
-      "source": "Daily Graphic",
-      "publishedAt": "2026-12-12T02:32:00.000Z",
-      "latestAt": "2026-12-12T11:14:55.000Z",
-      "firstSeenAt": "2026-12-12T10:53:41.232Z",
-      "outlets": 11,
-      "outletNames": [
-        "Daily Graphic",
-        "Gulf News",
-        "BBC",
-        "Sky News",
-        "Ticker News",
-        "Manchester Evening News",
-        "Daily Record on MSN",
-        "Yahoo Finance UK",
-        "London Evening Standard",
-        "content.api.pressassociation.io on MSN",
-        "The Irish News on MSN"
-      ],
-      "score": 3.84
-    },
-    {
       "id": "1f16844f4737",
       "cat": "hacks",
       "kind": "news",
@@ -396,6 +372,27 @@
       ],
       "xUrl": "https://x.com/Reuters/status/2131786184422576179",
       "score": 3.09
+    },
+    {
+      "id": "e4ba05eed102",
+      "cat": "hacks",
+      "kind": "x",
+      "title": "Data breach hits European airlines including Ryanair and Wizz Air",
+      "url": "https://x.com/Reuters/status/2131577294044942626",
+      "source": "@Reuters on X",
+      "publishedAt": "2026-12-11T18:21:00.000Z",
+      "latestAt": "2026-12-12T16:06:16.000Z",
+      "firstSeenAt": "2026-12-12T02:52:32.520Z",
+      "outlets": 6,
+      "outletNames": [
+        "Reuters",
+        "@Reuters on X",
+        "CNA",
+        "The Jerusalem Post",
+        "StreetInsider",
+        "Yahoo News Singapore"
+      ],
+      "score": 3.08
     },
     {
       "id": "36f221fe6da8",
@@ -543,27 +540,6 @@
       }
     },
     {
-      "id": "e4ba05eed102",
-      "cat": "hacks",
-      "kind": "x",
-      "title": "Data breach hits European airlines including Ryanair and Wizz Air",
-      "url": "https://x.com/Reuters/status/2131577294044942626",
-      "source": "@Reuters on X",
-      "publishedAt": "2026-12-11T18:21:00.000Z",
-      "latestAt": "2026-12-12T16:06:16.000Z",
-      "firstSeenAt": "2026-12-12T02:52:32.520Z",
-      "outlets": 6,
-      "outletNames": [
-        "Reuters",
-        "@Reuters on X",
-        "CNA",
-        "The Jerusalem Post",
-        "StreetInsider",
-        "Yahoo News Singapore"
-      ],
-      "score": 3.08
-    },
-    {
       "id": "56d01af25b9a",
       "cat": "hacks",
       "kind": "news",
@@ -596,6 +572,28 @@
         "SC Media UK"
       ],
       "score": 2.79
+    },
+    {
+      "id": "43ffb3f8c859",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
+      "url": "https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041",
+      "source": "CNA",
+      "publishedAt": "2026-12-11T23:42:00.000Z",
+      "latestAt": "2026-12-12T15:10:06.000Z",
+      "firstSeenAt": "2026-12-12T13:39:08.859Z",
+      "outlets": 6,
+      "outletNames": [
+        "www.marketscreener.com",
+        "Reuters",
+        "CNA",
+        "Global Banking & Finance Review",
+        "AOL",
+        "@Reuters on X"
+      ],
+      "xUrl": "https://x.com/Reuters/status/2131768564172394565",
+      "score": 2.75
     },
     {
       "id": "0e13591fad1c",
@@ -662,6 +660,22 @@
       "score": 1.3
     },
     {
+      "id": "167afb538399",
+      "cat": "weather",
+      "kind": "news",
+      "title": "U.S. weather disasters inflict $50.3 billion in losses as nation experiences record heat",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOEJIaXdYVXhaZFZZNWdvdXcwM3dBU2tIeF9fajBWb09lX2ZqbG80REN5cVVBbTRYVm1QZWwzczh4MDZaeVRsTmdpcVNrTURWUU95Y2Rta0wxS01MdnlRcWhndGlDWjI3MW16N2kwVDEzQjB1TXNrOXRiNGt3U0Z1cVJQaVlsM01ObjFxc29UQTZvV0g0RDI3NWRMWHNfT2VwSzJKU0F5OFVvT0NfZFR1LVI1Rm93YmpMYzZ3?oc=5",
+      "source": "njtoday.news",
+      "publishedAt": "2026-12-12T09:24:00.000Z",
+      "latestAt": "2026-12-12T09:24:00.000Z",
+      "firstSeenAt": "2026-12-12T17:39:44.441Z",
+      "outlets": 1,
+      "outletNames": [
+        "njtoday.news"
+      ],
+      "score": 1.21
+    },
+    {
       "id": "fa1ef2615d4c",
       "cat": "internet",
       "kind": "news",
@@ -692,6 +706,22 @@
         "Ynetnews"
       ],
       "score": 1.19
+    },
+    {
+      "id": "cd3d16a376bc",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft 365 hit by desktop sign-in outage under incident OP1589375",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXzF5TVlGd0RhQXJ3VnV0SkNpTERueTAyNUh2TFRmd2pIbnNlQXp2a2VkRFlrVXBlOHhlMGNnMEE5NHVZaHdJbHRTdk9zc3pqSVg5NEZ0eDVoVFZ1WVZlWHBUS0VKRWpkRUpQR3ZvX1U4NWFSanFvdFJjSGtNV0ZDVk1Md2w1bFprWjgyZjl3YlZOdzQ?oc=5",
+      "source": "MLQ.ai",
+      "publishedAt": "2026-12-12T17:37:41.000Z",
+      "latestAt": "2026-12-12T17:37:41.000Z",
+      "firstSeenAt": "2026-12-12T17:39:44.441Z",
+      "outlets": 1,
+      "outletNames": [
+        "MLQ.ai"
+      ],
+      "score": 1
     },
     {
       "id": "f6148c167ecf",
@@ -788,62 +818,6 @@
         "Manx Radio"
       ],
       "score": 1
-    },
-    {
-      "id": "850ba8cf139d",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Oklahoma scientists study hail to improve damage forecasts, infrastructure",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaTFxYlFWQ0wzOVhldHlfNTh5OXdXR29tR2drYmYzbUFWR1VVSEU0T3dpdHhyMWVGMy1mU0ZkUkdDOE5PdEhfUGtBU0sxcm1ZejFudXBFNldCYkppdzR0YS1ULUQyX2w2X2wzNkRIMU4weHhWYWI3MTdhQmdMdWthYnRNQWhXemVLUGRIcTk5dlNUS0h3ZE9vWVQ4QXUtMlBpQ0dWeFhCTHZ4RHRlWmxZZQ?oc=5",
-      "source": "The Journal Record",
-      "publishedAt": "2026-12-12T11:26:15.000Z",
-      "latestAt": "2026-12-12T11:26:15.000Z",
-      "firstSeenAt": "2026-12-12T11:38:59.910Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Journal Record"
-      ],
-      "score": 1
-    },
-    {
-      "id": "baecb0945558",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Why Arm Holdings (NASDAQ:ARM) Tumbled on the Nasdaq-100: The Chip Designer Was Caught in the AI-Financing Scare",
-      "url": "https://kalkine.com/news/artificial-intelligence/why-arm-holdings-nasdaqarm-tumbled-on-the-nasdaq-100-the-chip-designer-was-caught-in-the-ai-financing-scare",
-      "source": "kalkine.com",
-      "publishedAt": "2026-12-12T08:10:00.000Z",
-      "latestAt": "2026-12-12T08:10:00.000Z",
-      "firstSeenAt": "2026-12-12T08:23:22.619Z",
-      "outlets": 1,
-      "outletNames": [
-        "kalkine.com"
-      ],
-      "trending": 100,
-      "trendTerm": "arm stock",
-      "score": 1
-    },
-    {
-      "id": "43ffb3f8c859",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
-      "url": "https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041",
-      "source": "CNA",
-      "publishedAt": "2026-12-11T23:42:00.000Z",
-      "latestAt": "2026-12-12T15:10:06.000Z",
-      "firstSeenAt": "2026-12-12T13:39:08.859Z",
-      "outlets": 6,
-      "outletNames": [
-        "www.marketscreener.com",
-        "Reuters",
-        "CNA",
-        "Global Banking & Finance Review",
-        "AOL",
-        "@Reuters on X"
-      ],
-      "xUrl": "https://x.com/Reuters/status/2131768564172394565",
-      "score": 2.75
     },
     {
       "id": "a337642ec5bb",
@@ -1736,6 +1710,24 @@
       "score": 1
     },
     {
+      "id": "baecb0945558",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Why Arm Holdings (NASDAQ:ARM) Tumbled on the Nasdaq-100: The Chip Designer Was Caught in the AI-Financing Scare",
+      "url": "https://kalkine.com/news/artificial-intelligence/why-arm-holdings-nasdaqarm-tumbled-on-the-nasdaq-100-the-chip-designer-was-caught-in-the-ai-financing-scare",
+      "source": "kalkine.com",
+      "publishedAt": "2026-12-12T08:10:00.000Z",
+      "latestAt": "2026-12-12T08:10:00.000Z",
+      "firstSeenAt": "2026-12-12T08:23:22.619Z",
+      "outlets": 1,
+      "outletNames": [
+        "kalkine.com"
+      ],
+      "trending": 100,
+      "trendTerm": "arm stock",
+      "score": 1
+    },
+    {
       "id": "c4c35c791856",
       "cat": "earth",
       "kind": "news",
@@ -1846,6 +1838,22 @@
         "Aurora News"
       ],
       "score": 0.92
+    },
+    {
+      "id": "63e6599296ad",
+      "cat": "markets",
+      "kind": "news",
+      "title": "US markets wobble, bank stocks plunge into bear territory as fed hike interest rates",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaE5vN1VWa2d4UW1LMmJKS21LRlY4MGtOSURTckVTTHhvOHN4bDhsVXd3TThvOHdSNHp4bUxqVDA2Z1Jzbm1KUjdYei1aYVMwbFJ0czk4MEdsaDlTSllpODA2X2ZaZFNtQ2J0RWMwN0FEM1FQQzU3ZlJuaWpfVDFKdHpBb2pzMXl1WWZ0RlpLd1JaY1JKX2ZqVmVn0gGfAUFVX3lxTE1IVm85OXlzdktPS2c0NXJld3oyTVMxSnJSYTRXNXNSWjZfbTIyeXYwZ3lRLWt0aXNuajBGVVBlNnhuU2lKOFZibkJmQ2pNaXM1TVU4d2hmdHlQR0daMVM4Z3RVbXVzcHppR0NTcEZ0YjNWRzFpSnkwdV9VcFQ0dDJ4VFNnMUxVUnNOQTFscWRFREtUeDFUSWtKdHd1bFFiaw?oc=5",
+      "source": "WION",
+      "publishedAt": "2026-12-12T11:43:00.000Z",
+      "latestAt": "2026-12-12T11:43:00.000Z",
+      "firstSeenAt": "2026-12-12T17:39:44.441Z",
+      "outlets": 1,
+      "outletNames": [
+        "WION"
+      ],
+      "score": 0.9
     },
     {
       "id": "20361c93823b",
@@ -1960,22 +1968,6 @@
         "Yahoo Sports"
       ],
       "score": 0.68
-    },
-    {
-      "id": "27226c3aa0e6",
-      "cat": "markets",
-      "kind": "news",
-      "title": "NVDA Leads Sharp Market Selloff as AI Debt and Rate Fears Mount",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVGp5cHN1dGgzT1BfMjJDYzlOc2ZDWjhSTlh5ZXNySjBkWHpCZDJ6NFFwX2hXbTkwM04wTlF0bXdXbXB1bTNMSk5BZ3NiVm90Q09RMEEwNERYVDRRSjZlSGJRN3ROYXN5ZTJpaVpkTDNUcGN0V1kycXVBRjNqWHV4Y3VjZERjR002bVE0MlFfaWJXb1o1R1pxTzhYWlZiU3lMUFRSYg?oc=5",
-      "source": "GuruFocus",
-      "publishedAt": "2026-12-11T17:48:14.000Z",
-      "latestAt": "2026-12-11T17:48:14.000Z",
-      "firstSeenAt": "2026-12-12T15:39:25.435Z",
-      "outlets": 1,
-      "outletNames": [
-        "GuruFocus"
-      ],
-      "score": 0.64
     }
   ]
 }
