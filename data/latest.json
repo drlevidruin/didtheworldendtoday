@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-12T17:09:41.580Z",
+  "buildTime": "2026-12-12T17:24:41.439Z",
   "etDate": "2026-12-12",
-  "etStamp": "2026-12-12 12:09 ET",
+  "etStamp": "2026-12-12 12:24 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -44,8 +44,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1089,
-  "lastSuccessAt": "2026-12-12T17:09:41.580Z",
+  "headlinesRead": 1117,
+  "lastSuccessAt": "2026-12-12T17:24:41.439Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
@@ -158,7 +158,7 @@
   },
   "quiet": {
     "quiet": true,
-    "why": "auto",
+    "why": "hold",
     "note": "",
     "manual": {
       "quiet": false,
@@ -170,35 +170,34 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 3,
+      "matched": 2,
       "tripAt": 3,
-      "tripped": true,
-      "reason": "3 of the top 30 headlines match mass-casualty terms",
+      "tripped": false,
+      "reason": null,
       "matches": [
-        "Live updates: 11 killed and more than 1,600 injured after blasts rip through Serbian explosives factory",
-        "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
+        "Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center",
         "Russians attack public transport in Zaporizhzhia for second time in one day: 20 killed and 16 injured – photos, video"
       ]
     },
     "holdUntil": "2026-12-12T23:09:41.580Z",
-    "reason": "3 of the top 30 headlines match mass-casualty terms"
+    "reason": "holding quiet until 2026-12-12T23:09:41.580Z after an automatic trip"
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 838,
+      "count": 837,
       "error": null,
-      "lastOkAt": "2026-12-12T17:09:41.580Z"
+      "lastOkAt": "2026-12-12T17:24:41.439Z"
     },
     "bing": {
       "ok": true,
-      "count": 219,
-      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-12T17:09:41.580Z"
+      "count": 248,
+      "error": null,
+      "lastOkAt": "2026-12-12T17:24:41.439Z"
     },
     "gdelt": {
       "ok": false,
@@ -210,56 +209,55 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-12T17:09:41.580Z"
+      "lastOkAt": "2026-12-12T17:24:41.439Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T17:09:41.580Z"
+      "lastOkAt": "2026-12-12T17:24:41.439Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T17:09:41.580Z"
+      "lastOkAt": "2026-12-12T17:24:41.439Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T17:09:41.580Z"
+      "lastOkAt": "2026-12-12T17:24:41.439Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-12T17:09:41.580Z"
+      "lastOkAt": "2026-12-12T17:24:41.439Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T17:09:41.580Z"
+      "lastOkAt": "2026-12-12T17:24:41.439Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T16:24:30.555Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-12T17:24:41.439Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T17:09:41.580Z"
+      "lastOkAt": "2026-12-12T17:24:41.439Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T17:09:41.580Z"
+      "lastOkAt": "2026-12-12T17:24:41.439Z"
     }
   },
   "stories": [
@@ -487,6 +485,23 @@
       "score": 1.62
     },
     {
+      "id": "6389f58d214b",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Trouble in paradise: Power outages plague US Virgin Islands",
+      "url": "https://www.yahoo.com/news/us/articles/trouble-paradise-power-outages-plague-110151958.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-12T03:01:00.000Z",
+      "latestAt": "2026-12-12T05:14:02.000Z",
+      "firstSeenAt": "2026-12-12T17:24:41.439Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "USA TODAY on MSN"
+      ],
+      "score": 1.52
+    },
+    {
       "id": "a10b91f667d6",
       "cat": "weather",
       "kind": "news",
@@ -502,22 +517,6 @@
       ],
       "trending": 200,
       "trendTerm": "orlando weather",
-      "score": 1.39
-    },
-    {
-      "id": "10376c6d5678",
-      "cat": "weather",
-      "kind": "news",
-      "title": "FORECAST: South Florida weather swings from record heat to chilly mornings, then severe storm threat next week",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWW9CS2Z0TDBMQXFEQ2lKOEw3a0NvNjlxU2dlTms0d0lWWEhuNFJvb1Z1RXpDUG5vbWtsZ0Q0UmFoRGdWSUtHZmIxRXN4M2I1OUJiYmQyWFhTaGpwU0d6aDdZcjJXMmh4SncwaEhnUUNRdGVKRjRtNG9CazFlMWYycTdpUWs5VnhtYU5hNVRtSnh0UWMzVnh2TDVWV09mMnVNdV9FUU5EYU52QlJLZTh0WlowUUhTX2FyYktFUm1YZW1ibGoweU5RUXpqM05PRUxBejNv?oc=5",
-      "source": "WPTV",
-      "publishedAt": "2026-12-11T23:00:09.000Z",
-      "latestAt": "2026-12-11T23:00:09.000Z",
-      "firstSeenAt": "2026-12-11T23:37:05.779Z",
-      "outlets": 1,
-      "outletNames": [
-        "WPTV"
-      ],
       "score": 1.39
     },
     {
@@ -615,6 +614,22 @@
       "score": 1.39
     },
     {
+      "id": "10376c6d5678",
+      "cat": "weather",
+      "kind": "news",
+      "title": "FORECAST: South Florida weather swings from record heat to chilly mornings, then severe storm threat next week",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWW9CS2Z0TDBMQXFEQ2lKOEw3a0NvNjlxU2dlTms0d0lWWEhuNFJvb1Z1RXpDUG5vbWtsZ0Q0UmFoRGdWSUtHZmIxRXN4M2I1OUJiYmQyWFhTaGpwU0d6aDdZcjJXMmh4SncwaEhnUUNRdGVKRjRtNG9CazFlMWYycTdpUWs5VnhtYU5hNVRtSnh0UWMzVnh2TDVWV09mMnVNdV9FUU5EYU52QlJLZTh0WlowUUhTX2FyYktFUm1YZW1ibGoweU5RUXpqM05PRUxBejNv?oc=5",
+      "source": "WPTV",
+      "publishedAt": "2026-12-11T23:00:09.000Z",
+      "latestAt": "2026-12-11T23:00:09.000Z",
+      "firstSeenAt": "2026-12-11T23:37:05.779Z",
+      "outlets": 1,
+      "outletNames": [
+        "WPTV"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "841fce1f7b0f",
       "cat": "weather",
       "kind": "news",
@@ -677,6 +692,22 @@
         "Ynetnews"
       ],
       "score": 1.19
+    },
+    {
+      "id": "f6148c167ecf",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Winter weather brings flight cancellations, power outages to Saskatchewan",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3lmQnZqc0xRREpPdURtQ09qVWlvZkdCbm0xTmlPNnlNemJXeEtJemhFajNRSVpWcEhCYVNUdTZ4X3lsV1hSRFVkUDRZdGNhNTBta0h4VFBFNElSbGV6ZUdBZWthMUQ5TmZDdlAxdGxGY1Y3WElPWmNRU0lYS21zRzdRWEc3azJFbUJ5MkVwMEN0YUVETXhaRXYzRDFQamF4WlVINWlPZkQtUkdfQ1l2dExzcl8?oc=5",
+      "source": "CTV News",
+      "publishedAt": "2026-12-12T17:11:39.000Z",
+      "latestAt": "2026-12-12T17:11:39.000Z",
+      "firstSeenAt": "2026-12-12T17:24:41.439Z",
+      "outlets": 1,
+      "outletNames": [
+        "CTV News"
+      ],
+      "score": 1
     },
     {
       "id": "2bb5ffc5e0a4",
@@ -790,38 +821,6 @@
       ],
       "trending": 100,
       "trendTerm": "arm stock",
-      "score": 1
-    },
-    {
-      "id": "c4c35c791856",
-      "cat": "earth",
-      "kind": "news",
-      "title": "4.8-magnitude earthquake strikes Azerbaijan's Neftchala district",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbGZCOWhMVzlGZVpPWGdSVzlja1phVlJPYWRGRmRhVVJ6Y2Vfbkk4N2lxbEZ0V2V1b251dzBGYlpBRVBIcDlTdjh5TkxaNDRfcXBpRUZpOGp4THN3SEE2SFdSQ05QVzY4cFdNT1dtSFFJT0k2U0lkeEs1eThsS1p3TDdKVnp0YnRnNnBlREpYeFQ2eVl0NUlSSHFn?oc=5",
-      "source": "Report.az",
-      "publishedAt": "2026-12-12T07:26:13.000Z",
-      "latestAt": "2026-12-12T08:02:00.000Z",
-      "firstSeenAt": "2026-12-12T07:38:24.320Z",
-      "outlets": 1,
-      "outletNames": [
-        "Report.az"
-      ],
-      "score": 1
-    },
-    {
-      "id": "c6ee075dbb32",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Jigawa targets 9MW power supply to end 15-year blackout in three LGs",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT2ZzcV9EWjdXd3V3VDVaUWE0eGEtSmprN0c5OHA5RXVvbGtEYy1YdjhFQ2QwbG1mYkhTVF9uTm80UFBzUnVnTXluTTRBQ2QwWnVXVWpoRm5kRDlBZnhzNDRqY3RMV3hCR182QWFDRzJpRlZqdDhXVEpzTGxkSEtPZUJPMkstd1U0c3FCNnFnR0p1THNza3R3aHRwRVoydThuX2VfUXlFTlFISXhtMDlNSk1lTmY1dkswUk5DeGtxQ25nNkRtSnZFWHVaMA?oc=5",
-      "source": "Punch Newspapers",
-      "publishedAt": "2026-12-12T05:58:08.000Z",
-      "latestAt": "2026-12-12T06:02:22.000Z",
-      "firstSeenAt": "2026-12-12T06:08:00.960Z",
-      "outlets": 1,
-      "outletNames": [
-        "Punch Newspapers"
-      ],
       "score": 1
     },
     {
@@ -999,6 +998,23 @@
       "score": 2
     },
     {
+      "id": "a5fb4228152f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "NJ Labor Cyberattack Hits 112; Phone, Paper Claims Stay Open",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZlNzdkIxNlhrZkxjbHlmLUtkSEVRNUZxNXNSLUR2cFhSMHRaR2RteUVrZHFKZi1qNG5OTlVaSERNajFyelE1SjJ6NVFFcWhvS19Qb3l6bklTV0t5T0U0anAxaHRUQ0pzTWMwTDYyNlpsQnVjM2g1RW9sWE1QYVZmOWZaNjR5Mjg?oc=5",
+      "source": "thesunpapers.com",
+      "publishedAt": "2026-12-12T16:37:52.000Z",
+      "latestAt": "2026-12-12T16:37:52.000Z",
+      "firstSeenAt": "2026-12-12T16:54:47.964Z",
+      "outlets": 2,
+      "outletNames": [
+        "thesunpapers.com",
+        "The Sun Newspapers"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "fed3544fb37f",
       "cat": "hacks",
       "kind": "news",
@@ -1006,7 +1022,7 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa01Oekwta3J1YzduT2Q3dXRFUklDRnc2Nmlacm1veWhhTEtaOGxwREFNMkdnVmE3bUZwLU1Vd2NjQnhEcTNrc0l3a2xNdnczWGZaclAzZ0xKbDRrelpSUDBIdGtGOHFiSFFhcWkwbEpZdHZ0VEF3WUVtUEs1TkMtZGNR?oc=5",
       "source": "The Hacker News",
       "publishedAt": "2026-12-12T10:10:00.000Z",
-      "latestAt": "2026-12-12T11:19:05.000Z",
+      "latestAt": "2026-12-12T11:22:36.000Z",
       "firstSeenAt": "2026-12-12T10:23:43.017Z",
       "outlets": 2,
       "outletNames": [
@@ -1177,7 +1193,7 @@
       "url": "https://www.msn.com/en-au/news/other/nearly-600-000-travellers-have-data-breached-in-airline-cyber-attacks/ar-AA2jooqc",
       "source": "MSN",
       "publishedAt": "2026-12-12T04:11:00.000Z",
-      "latestAt": "2026-12-12T04:11:12.000Z",
+      "latestAt": "2026-12-12T12:11:00.000Z",
       "firstSeenAt": "2026-12-12T12:23:58.060Z",
       "outlets": 2,
       "outletNames": [
@@ -1528,6 +1544,22 @@
       "score": 1.02
     },
     {
+      "id": "5793a611ad00",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "CrowdStrike Links Chinese Hackers to Global AI Espionage Campaign",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOMkRsRE9VQzZYUnN6ZUlEa0xUU01kb1U3RnUzY0JIbUVoTjR0c0pzMWE0Q3lFQVN0amVrTWdHTUplTGR2ZXBGOTdGN0Rwb3kyOUpBYzJSczQySHpUZjM1VndDajQ1YVU?oc=5",
+      "source": "Peradaban.id",
+      "publishedAt": "2026-12-12T00:42:06.000Z",
+      "latestAt": "2026-12-12T00:42:06.000Z",
+      "firstSeenAt": "2026-12-12T17:24:41.439Z",
+      "outlets": 1,
+      "outletNames": [
+        "Peradaban.id"
+      ],
+      "score": 1.01
+    },
+    {
       "id": "155558e1acf3",
       "cat": "hacks",
       "kind": "news",
@@ -1540,22 +1572,6 @@
       "outlets": 1,
       "outletNames": [
         "SQ Magazine"
-      ],
-      "score": 1
-    },
-    {
-      "id": "a5fb4228152f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "NJ Labor Cyberattack Hits 112; Phone, Paper Claims Stay Open",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZlNzdkIxNlhrZkxjbHlmLUtkSEVRNUZxNXNSLUR2cFhSMHRaR2RteUVrZHFKZi1qNG5OTlVaSERNajFyelE1SjJ6NVFFcWhvS19Qb3l6bklTV0t5T0U0anAxaHRUQ0pzTWMwTDYyNlpsQnVjM2g1RW9sWE1QYVZmOWZaNjR5Mjg?oc=5",
-      "source": "thesunpapers.com",
-      "publishedAt": "2026-12-12T16:37:52.000Z",
-      "latestAt": "2026-12-12T16:37:52.000Z",
-      "firstSeenAt": "2026-12-12T16:54:47.964Z",
-      "outlets": 1,
-      "outletNames": [
-        "thesunpapers.com"
       ],
       "score": 1
     },
@@ -1604,22 +1620,6 @@
       "outlets": 1,
       "outletNames": [
         "Security Boulevard"
-      ],
-      "score": 1
-    },
-    {
-      "id": "4e6220110a7d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Samsung Electronics Hit by Data Breach as Thousands of Documents Leak and Cybersecurity Risks Grow",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZGlBaEZTLUNkWjVPTEl2OFlQTHZPUkFjb0oxRERrUUMyV1I1OEhpMFlPOHlsQ1M5RzZNQU1Ydi1RcnBoVkhWRTRwLUt3NjdITzNhenljR19WYXkyVjZRc1FlaWY4WGk0a243dWxHUE1EcDVpZnlvSGNiNzNZNTZ5MUZ0UzdUZDFYNDJIRFNEZF9CcWVCTVB1c000XzhpMHl1S3RmdnRDXzF4Nnh4Wko1TkdTeG5Wc2NzaVpsZmhIVlEyVldVa0drMjJvQ05yc2dyR3lYWW1lS0V6dm8?oc=5",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-12T16:15:06.000Z",
-      "latestAt": "2026-12-12T16:15:06.000Z",
-      "firstSeenAt": "2026-12-12T16:24:30.555Z",
-      "outlets": 1,
-      "outletNames": [
-        "Benzinga"
       ],
       "score": 1
     },
@@ -1736,6 +1736,22 @@
       "score": 1
     },
     {
+      "id": "c4c35c791856",
+      "cat": "earth",
+      "kind": "news",
+      "title": "4.8-magnitude earthquake strikes Azerbaijan's Neftchala district",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbGZCOWhMVzlGZVpPWGdSVzlja1phVlJPYWRGRmRhVVJ6Y2Vfbkk4N2lxbEZ0V2V1b251dzBGYlpBRVBIcDlTdjh5TkxaNDRfcXBpRUZpOGp4THN3SEE2SFdSQ05QVzY4cFdNT1dtSFFJT0k2U0lkeEs1eThsS1p3TDdKVnp0YnRnNnBlREpYeFQ2eVl0NUlSSHFn?oc=5",
+      "source": "Report.az",
+      "publishedAt": "2026-12-12T07:26:13.000Z",
+      "latestAt": "2026-12-12T08:02:00.000Z",
+      "firstSeenAt": "2026-12-12T07:38:24.320Z",
+      "outlets": 1,
+      "outletNames": [
+        "Report.az"
+      ],
+      "score": 1
+    },
+    {
       "id": "4a4dda89c57e",
       "cat": "germs",
       "kind": "news",
@@ -1800,22 +1816,6 @@
       "score": 0.98
     },
     {
-      "id": "da5d0a55284b",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Tarrant County Power Outages — 23 Without Power",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KYzQwX3pmSGFUQnlQaW5NN2tTOHhwOGh3NEVDRGZXN1pLZUQtclVrUHI5dHJtU1ZwVVZqYlJlUkdJQVpfaHVmSWJDYnJNRWFqaVhnWGs3OW5qZjJUUE1tdjJuNVFaUHNxSDVHNw?oc=5",
-      "source": "Electric Choice",
-      "publishedAt": "2026-12-12T13:19:01.000Z",
-      "latestAt": "2026-12-12T13:19:01.000Z",
-      "firstSeenAt": "2026-12-12T16:24:30.555Z",
-      "outlets": 1,
-      "outletNames": [
-        "Electric Choice"
-      ],
-      "score": 0.95
-    },
-    {
       "id": "59b296f1ce60",
       "cat": "space",
       "kind": "news",
@@ -1828,22 +1828,6 @@
       "outlets": 1,
       "outletNames": [
         "ESA"
-      ],
-      "score": 0.94
-    },
-    {
-      "id": "ae125a59ebc2",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Pink Floyd's inflatable pig broke loose, drifted toward Heathrow, and scared some cows",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DN28ybmphUXNWbEd5TFlXOWluWkhCdWtzMFNrbTlEZEhraEZaMHhUOUdmU3B5OHhlRmQ0eDUzMVljQ0E4cllFMGVtb0NtaGUxN3pkVkdlT0tadHhLa2VxQk5PYkxFRTUwMnVOVHBSa9IBdEFVX3lxTE45SnBWQ2h5MTVncWNuLXp5X0xiRUNOd0VBNndvbHJyZWl6R0M3VE9kMG1qb1dvNmJIQ2RuaDNfbFVZakM1TW9YOUljckx2TzBHU1NTTjVfeGxuaVZfQWxJeFVRRHJlN3VNRHJSVy11dklONEFV?oc=5",
-      "source": "Boing Boing",
-      "publishedAt": "2026-12-11T17:15:00.000Z",
-      "latestAt": "2026-12-11T17:15:00.000Z",
-      "firstSeenAt": "2026-12-11T20:36:48.390Z",
-      "outlets": 1,
-      "outletNames": [
-        "Boing Boing"
       ],
       "score": 0.94
     },
@@ -1960,6 +1944,22 @@
         "Tyler Morning Telegraph"
       ],
       "score": 0.76
+    },
+    {
+      "id": "b1e345e0ba75",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Tiger on the loose in Chennai: Matthew Hayden jokes about becoming 'snacks' for an apex predator ahead of BBL clash",
+      "url": "https://sports.yahoo.com/cricket/articles/tiger-loose-chennai-matthew-hayden-060522059.html",
+      "source": "Yahoo Sports",
+      "publishedAt": "2026-12-11T22:04:00.000Z",
+      "latestAt": "2026-12-11T22:04:00.000Z",
+      "firstSeenAt": "2026-12-12T17:24:41.439Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo Sports"
+      ],
+      "score": 0.68
     },
     {
       "id": "27226c3aa0e6",
