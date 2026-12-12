@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-12T14:09:18.066Z",
+  "buildTime": "2026-12-12T14:24:16.501Z",
   "etDate": "2026-12-12",
-  "etStamp": "2026-12-12 09:09 ET",
+  "etStamp": "2026-12-12 09:24 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -43,8 +43,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1166,
-  "lastSuccessAt": "2026-12-12T14:09:18.066Z",
+  "headlinesRead": 1090,
+  "lastSuccessAt": "2026-12-12T14:24:16.501Z",
   "rollingFallback": false,
   "cats": {
     "flights": 4,
@@ -56,7 +56,8 @@
     "weather": 6,
     "internet": 5,
     "earth": 4,
-    "space": 4
+    "space": 3,
+    "sun": 1
   },
   "vital": {
     "quake": {
@@ -176,20 +177,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 870,
+      "count": 869,
       "error": null,
-      "lastOkAt": "2026-12-12T14:09:18.066Z"
+      "lastOkAt": "2026-12-12T14:24:16.501Z"
     },
     "bing": {
       "ok": true,
-      "count": 263,
-      "error": null,
-      "lastOkAt": "2026-12-12T14:09:18.066Z"
+      "count": 188,
+      "error": "7 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
+      "lastOkAt": "2026-12-12T14:24:16.501Z"
     },
     "gdelt": {
       "ok": false,
@@ -201,55 +202,56 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-12T14:09:18.066Z"
+      "lastOkAt": "2026-12-12T14:24:16.501Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T14:09:18.066Z"
+      "lastOkAt": "2026-12-12T14:24:16.501Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T14:09:18.066Z"
+      "lastOkAt": "2026-12-12T14:24:16.501Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T14:09:18.066Z"
+      "lastOkAt": "2026-12-12T14:24:16.501Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T14:09:18.066Z"
+      "lastOkAt": "2026-12-12T14:24:16.501Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T14:09:18.066Z"
+      "lastOkAt": "2026-12-12T14:24:16.501Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T14:09:18.066Z"
+      "lastOkAt": "2026-12-12T14:09:18.066Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T14:09:18.066Z"
+      "lastOkAt": "2026-12-12T14:24:16.501Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T14:09:18.066Z"
+      "lastOkAt": "2026-12-12T14:24:16.501Z"
     }
   },
   "stories": [
@@ -858,23 +860,6 @@
       "score": 2.03
     },
     {
-      "id": "43ffb3f8c859",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTDVhTEJBRlNRRjFpNVItcWNqNXZVLWVlYXJxdEhidlBXYTdpZGdDNWI0c2pRZTBBM3BXeFkwVXJKZnJiZmFBdmJoVmkxOFpaR1NYcUNSc0pFSllJR0FfQVZzdmdKcmhBcDk2TDIxLUF3V2E3ZEpRU0pjTmVrdzN1dkxGUkNwRVV5WG5SM2xfVHpKT1A0VjQ1eXVDU0wzLTdFVndzeXZxV08ycTdLY0FFcTAtWUJLeV9kelh3dEUyazdhTnZT?oc=5",
-      "source": "www.marketscreener.com",
-      "publishedAt": "2026-12-12T13:35:19.000Z",
-      "latestAt": "2026-12-12T13:43:44.000Z",
-      "firstSeenAt": "2026-12-12T13:39:08.859Z",
-      "outlets": 2,
-      "outletNames": [
-        "www.marketscreener.com",
-        "Reuters"
-      ],
-      "score": 2
-    },
-    {
       "id": "9d1b51df5852",
       "cat": "hacks",
       "kind": "news",
@@ -944,6 +929,24 @@
       "score": 1.99
     },
     {
+      "id": "43ffb3f8c859",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
+      "url": "https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041",
+      "source": "CNA",
+      "publishedAt": "2026-12-11T23:42:00.000Z",
+      "latestAt": "2026-12-12T13:43:44.000Z",
+      "firstSeenAt": "2026-12-12T13:39:08.859Z",
+      "outlets": 3,
+      "outletNames": [
+        "www.marketscreener.com",
+        "Reuters",
+        "CNA"
+      ],
+      "score": 1.98
+    },
+    {
       "id": "10a1029eb797",
       "cat": "hacks",
       "kind": "news",
@@ -974,6 +977,24 @@
       "outletNames": [
         "Business Standard",
         "Malay Mail"
+      ],
+      "score": 1.96
+    },
+    {
+      "id": "a337642ec5bb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "UK Atomic Energy Authority hit by cyber incident",
+      "url": "https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-6712016",
+      "source": "CNA",
+      "publishedAt": "2026-12-11T22:53:00.000Z",
+      "latestAt": "2026-12-12T12:32:33.000Z",
+      "firstSeenAt": "2026-12-12T13:24:16.731Z",
+      "outlets": 3,
+      "outletNames": [
+        "Sky News",
+        "CNA",
+        "Moneycontrol"
       ],
       "score": 1.96
     },
@@ -1112,23 +1133,6 @@
         "Yahoo"
       ],
       "score": 1.73
-    },
-    {
-      "id": "ecebb7640a7c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Maryland issues state of emergency for unemployment cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZmc5M0Z3TDUwZm9zc2xhZjV1ZGZrQ1F1SUhMc1dBWFN1UjhVZlduX3BzbTR1WWNjcmtIRG9MTjI3cUxLcFVpVWdRbjZOakhIVkU1cUpMc3FlWks1QlJMWjEyd2kzS1NIUVpJcW5jMUpIb3ZTM0tjOFhuNFJZZmxEYTM4bHA1dnhSUU53R2l6NjRJTzFzWjFQeXZmbnU2Q2s?oc=5",
-      "source": "WBAL-TV",
-      "publishedAt": "2026-12-12T04:11:00.000Z",
-      "latestAt": "2026-12-12T08:00:49.000Z",
-      "firstSeenAt": "2026-12-12T14:09:18.066Z",
-      "outlets": 2,
-      "outletNames": [
-        "WBAL-TV",
-        "Greenwich Time"
-      ],
-      "score": 1.67
     },
     {
       "id": "a36e8b690972",
@@ -1356,6 +1360,22 @@
         "Mississauga.com"
       ],
       "score": 1.16
+    },
+    {
+      "id": "35c07735d12b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Prince Harry, Meghan And World Leaders’ Passports Exposed In Global Security Breach",
+      "url": "https://www.tampafp.com/prince-harry-meghan-and-world-leaders-passports-exposed-in-global-security-breach/",
+      "source": "Tampa Free Press",
+      "publishedAt": "2026-12-12T01:03:00.000Z",
+      "latestAt": "2026-12-12T01:03:00.000Z",
+      "firstSeenAt": "2026-12-12T14:24:16.501Z",
+      "outlets": 1,
+      "outletNames": [
+        "Tampa Free Press"
+      ],
+      "score": 1.09
     },
     {
       "id": "81f1a621ef7b",
@@ -1744,22 +1764,6 @@
       "score": 0.99
     },
     {
-      "id": "a337642ec5bb",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Ryanair, Wizz Air, Jet2, Gumtree and UK Atomic Energy Authority among latest organisations hit by cyber attacks",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTHBjTEtQTU1IQ2g1aVpTZTRQWXA3MjVDb2NvN280bG1qWDdXU0tWcmdGNzhHb2d0ZlNRRUJpV1IxUDBJTGYwVFExSEgzanhuendpYktZenM5TFRwNzBKX2lnTHE0QzJnb2J5VXFqQjFNdnBYTU5oNExxTm5BbHpvbmZ4amVVSGN3SkdxWlJrVVctZw?oc=5",
-      "source": "Sky News",
-      "publishedAt": "2026-12-12T12:32:33.000Z",
-      "latestAt": "2026-12-12T12:32:33.000Z",
-      "firstSeenAt": "2026-12-12T13:24:16.731Z",
-      "outlets": 1,
-      "outletNames": [
-        "Sky News"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "cc72ce10fe16",
       "cat": "space",
       "kind": "news",
@@ -1776,20 +1780,20 @@
       "score": 0.99
     },
     {
-      "id": "d85212b7fdc9",
-      "cat": "space",
+      "id": "4ee4e22b5039",
+      "cat": "sun",
       "kind": "news",
-      "title": "Five New Near-Earth Asteroids Discovered Among Trove Of 6,200 New Objects From Rubin Observatory",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbklnQnZvZnlNTzhiQVVrWDJiSHBLRlI1UHdLVUxYSlJxQ2JZbFJ3dnEwTWhtWnFuRVlRV18zNEdUZHg1QVEwOFZsc0JFaTdKOGllSFgzREN0aHlZM2tESFYyTE03eG41ODZqelVkbW9wVVY2RDlHZ1hJTkJ3a3dpRE5va3hnMzgyVjFiOUZUMEhPcGlTVWhTbEphb1VvNzNuZ0U2cXJzbU5HdXlLWDlYRjg1X0QtcTZJS3VKZ2dRS2xWSWFYRVZV?oc=5",
-      "source": "IFLScience",
-      "publishedAt": "2026-12-11T14:19:01.000Z",
-      "latestAt": "2026-12-11T16:23:54.000Z",
-      "firstSeenAt": "2026-12-11T16:35:50.826Z",
+      "title": "☀️ Solar Activity: Kp Index, Solar Wind, Flares and Aurora Forecast",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tXzFhTUtNbHNxTU9TY3RzNlVLVFVpYklvRnZnS3BEcE5NSWlwNm1BUWJJbi1iTnluTkJiWVBaT1dGOTdLTTFIdXBldHlMZ3FfT0ptQ1FPUWZ4M05tSGJONEdLVTdEbU8w?oc=5",
+      "source": "Planete-info",
+      "publishedAt": "2026-12-12T13:26:20.000Z",
+      "latestAt": "2026-12-12T13:26:20.000Z",
+      "firstSeenAt": "2026-12-12T14:24:16.501Z",
       "outlets": 1,
       "outletNames": [
-        "IFLScience"
+        "Planete-info"
       ],
-      "score": 0.96
+      "score": 0.98
     },
     {
       "id": "59b296f1ce60",
