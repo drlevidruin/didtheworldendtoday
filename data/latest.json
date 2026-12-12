@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-12T22:55:31.325Z",
+  "buildTime": "2026-12-12T23:10:31.723Z",
   "etDate": "2026-12-12",
-  "etStamp": "2026-12-12 17:55 ET",
+  "etStamp": "2026-12-12 18:10 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -43,16 +43,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1049,
-  "lastSuccessAt": "2026-12-12T22:55:31.325Z",
+  "headlinesRead": 1051,
+  "lastSuccessAt": "2026-12-12T23:10:31.723Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 5,
-    "hacks": 61,
+    "flights": 6,
+    "hacks": 59,
+    "germs": 4,
     "internet": 5,
     "sun": 4,
-    "germs": 4,
-    "markets": 4,
+    "markets": 5,
     "grid": 4,
     "weather": 4,
     "space": 3,
@@ -93,6 +93,11 @@
           "airport": "EWR",
           "hub": true,
           "reason": "airport volume"
+        },
+        {
+          "airport": "CDW",
+          "hub": false,
+          "reason": "VIP"
         }
       ],
       "nationwide": false,
@@ -194,55 +199,55 @@
       "ok": true,
       "count": 794,
       "error": null,
-      "lastOkAt": "2026-12-12T22:55:31.325Z"
+      "lastOkAt": "2026-12-12T23:10:31.723Z"
     },
     "bing": {
       "ok": true,
       "count": 224,
       "error": null,
-      "lastOkAt": "2026-12-12T22:55:31.325Z"
+      "lastOkAt": "2026-12-12T23:10:31.723Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-12T22:55:31.325Z"
+      "lastOkAt": "2026-12-12T23:10:31.723Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T22:55:31.325Z"
+      "lastOkAt": "2026-12-12T23:10:31.723Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T22:55:31.325Z"
+      "lastOkAt": "2026-12-12T23:10:31.723Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T22:55:31.325Z"
+      "lastOkAt": "2026-12-12T23:10:31.723Z"
     },
     "faa": {
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-12T22:55:31.325Z"
+      "lastOkAt": "2026-12-12T23:10:31.723Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T22:55:31.325Z"
+      "lastOkAt": "2026-12-12T23:10:31.723Z"
     },
     "x": {
       "ok": true,
@@ -253,15 +258,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 28,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T22:55:31.325Z"
+      "lastOkAt": "2026-12-12T23:10:31.723Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T22:55:31.325Z"
+      "lastOkAt": "2026-12-12T23:10:31.723Z"
     }
   },
   "stories": [
@@ -331,15 +336,15 @@
       "score": 3.52
     },
     {
-      "id": "sig:faa-stop:TEB:2026-12-12",
+      "id": "sig:faa-stop:CDW:2026-12-12",
       "cat": "flights",
       "kind": "signal",
-      "title": "FAA ground stop at TEB (VIP)",
+      "title": "FAA ground stop at CDW (VIP)",
       "url": "https://nasstatus.faa.gov/",
       "source": "FAA",
-      "publishedAt": "2026-12-12T22:55:31.325Z",
-      "latestAt": "2026-12-12T22:55:31.325Z",
-      "firstSeenAt": "2026-12-12T22:55:31.325Z",
+      "publishedAt": "2026-12-12T23:10:31.723Z",
+      "latestAt": "2026-12-12T23:10:31.723Z",
+      "firstSeenAt": "2026-12-12T23:10:31.723Z",
       "outlets": 1,
       "outletNames": [
         "FAA"
@@ -347,7 +352,7 @@
       "score": 3.5,
       "signal": {
         "type": "faa-ground-stop",
-        "airport": "TEB",
+        "airport": "CDW",
         "hub": false,
         "nationwide": false,
         "reason": "VIP"
@@ -397,6 +402,24 @@
         "digital terminal"
       ],
       "score": 3.23
+    },
+    {
+      "id": "287e895520f0",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Another case of bird flu confirmed",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN19qTDZpdkxuSUhmTU5HVXVEX1dyS1F5ZUd6QTR4Y0ZYT0lodjQ2YVZkTlpMTDRUOUQ1VTFrb3M1WG5hajVuNUJxSDd6aWNkRDJObVgtRzlZV0puYTliM0VhWGloNklETWphUGp2TnVENVRzeVJJWTRSSFVCZlVMVFBiQnlQNWxvU09n?oc=5",
+      "source": "Manx Radio",
+      "publishedAt": "2026-12-12T12:31:00.000Z",
+      "latestAt": "2026-12-12T18:15:35.000Z",
+      "firstSeenAt": "2026-12-12T23:10:31.723Z",
+      "outlets": 3,
+      "outletNames": [
+        "Manx Radio",
+        "3FM Isle of Man",
+        "BBC"
+      ],
+      "score": 2.13
     },
     {
       "id": "7e5d58c5ec8b",
@@ -502,20 +525,27 @@
       "score": 1.39
     },
     {
-      "id": "10376c6d5678",
-      "cat": "weather",
-      "kind": "news",
-      "title": "FORECAST: South Florida weather swings from record heat to chilly mornings, then severe storm threat next week",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWW9CS2Z0TDBMQXFEQ2lKOEw3a0NvNjlxU2dlTms0d0lWWEhuNFJvb1Z1RXpDUG5vbWtsZ0Q0UmFoRGdWSUtHZmIxRXN4M2I1OUJiYmQyWFhTaGpwU0d6aDdZcjJXMmh4SncwaEhnUUNRdGVKRjRtNG9CazFlMWYycTdpUWs5VnhtYU5hNVRtSnh0UWMzVnh2TDVWV09mMnVNdV9FUU5EYU52QlJLZTh0WlowUUhTX2FyYktFUm1YZW1ibGoweU5RUXpqM05PRUxBejNv?oc=5",
-      "source": "WPTV",
-      "publishedAt": "2026-12-11T23:00:09.000Z",
-      "latestAt": "2026-12-11T23:00:09.000Z",
-      "firstSeenAt": "2026-12-11T23:37:05.779Z",
+      "id": "sig:faa-stop:TEB:2026-12-12",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TEB (VIP)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-12T22:55:31.325Z",
+      "latestAt": "2026-12-12T22:55:31.325Z",
+      "firstSeenAt": "2026-12-12T22:55:31.325Z",
       "outlets": 1,
       "outletNames": [
-        "WPTV"
+        "FAA"
       ],
-      "score": 1.39
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TEB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "VIP"
+      }
     },
     {
       "id": "sig:faa-stop:AUS:2026-12-12",
@@ -649,22 +679,6 @@
       "score": 1.3
     },
     {
-      "id": "c9328e2b8800",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Like Microsoft, Massive AT&T outage also happened because of a bad update",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aLUtEU2pmTDE3Q3NISmc3cFJ5SlMzT1hlazAyNWZXYTd0Y0l6SEJ2cDRjQ1dkVHU0NkEzYjJZWktrcDhZWEVnZmpWeGp6SmttNzNnNi0wckdxNnBBWm5DaUoxNnc3VTg?oc=5",
-      "source": "Mashable",
-      "publishedAt": "2026-12-11T23:00:00.000Z",
-      "latestAt": "2026-12-11T23:00:00.000Z",
-      "firstSeenAt": "2026-12-12T03:07:33.706Z",
-      "outlets": 1,
-      "outletNames": [
-        "Mashable"
-      ],
-      "score": 1.3
-    },
-    {
       "id": "167afb538399",
       "cat": "weather",
       "kind": "news",
@@ -695,6 +709,22 @@
         "ETV Bharat"
       ],
       "score": 1.21
+    },
+    {
+      "id": "4f9293078aca",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Circuit Breaker Sentencing: Bold Last Chance for 30 Young Offenders",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WTTBUWEhWMUNCUllJNUN5c2l5VHNGS3YwQUFJYU5oc050ejhSejFFb182STcyUGx5QktpRkNkYTJwODFHNlBqRG5XdFNTZFJkRzY1dzFDSVZFR3NYOThzeUs0cDdtQWhMOWRlVzVaYUNEb0dheU52TEF6Unk?oc=5",
+      "source": "NewsCop",
+      "publishedAt": "2026-12-12T23:00:13.000Z",
+      "latestAt": "2026-12-12T23:00:13.000Z",
+      "firstSeenAt": "2026-12-12T23:10:31.723Z",
+      "outlets": 1,
+      "outletNames": [
+        "NewsCop"
+      ],
+      "score": 1
     },
     {
       "id": "9ef3789e2054",
@@ -806,24 +836,6 @@
       "outletNames": [
         "NDTV Profit"
       ],
-      "score": 1
-    },
-    {
-      "id": "baecb0945558",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Why Arm Holdings (NASDAQ:ARM) Tumbled on the Nasdaq-100: The Chip Designer Was Caught in the AI-Financing Scare",
-      "url": "https://kalkine.com/news/artificial-intelligence/why-arm-holdings-nasdaqarm-tumbled-on-the-nasdaq-100-the-chip-designer-was-caught-in-the-ai-financing-scare",
-      "source": "kalkine.com",
-      "publishedAt": "2026-12-12T08:10:00.000Z",
-      "latestAt": "2026-12-12T08:10:00.000Z",
-      "firstSeenAt": "2026-12-12T08:23:22.619Z",
-      "outlets": 1,
-      "outletNames": [
-        "kalkine.com"
-      ],
-      "trending": 100,
-      "trendTerm": "arm stock",
       "score": 1
     },
     {
@@ -976,6 +988,25 @@
       "score": 2.36
     },
     {
+      "id": "4878bd083028",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Deloitte Confirms Data Breach After Hackers Access US Employees Social Security Numbers, Bank Details: Report",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTkpJYXVWYTBVV2xTc1RtYTZvdkF0dGFiNU1SQWFES2ZpUG1NMmZ5a1E2ZVJpX3JhSU9laDlvOE1YRlNSUDNSMjJfSTA4LVI4cUVGekp0Qk5KOTZJZ1U3OVNGSHRzbjFuZVViZ011VGpSR1Bod2kyY1JXakpQVWZiWnJSLTdSejdLUWsxWW1pczUzejdOVmZEZ1NBbVpyMVdfWDM0ZWF1ekNXUmxiSEotRTRSTGpoNWdIY1NobHc2WWw4bmJqRXdwaENNaGxLZG5Td1ZSeHFXcksxcS030gHiAUFVX3lxTFB5S21MSllFNF9lMHU2WDFyVHh2Tk9XSWhXdHZfU29nMTBnQVBEWTExX0JCQ2t6Y3JBQTJCSFNSRk13VDFxZWpkMnBRQmNYMERGSmx1X3hUUTlJTnlxVWJLQ21lVDM2UXhVLXdHdXp2ZzZZQS1xM09Wc0NIdUp0WWZqcTFzcG5qQkxpU2ZlbWNWci1xRjNtWXVqVWg0SXp0RmFFekxmM2VxNU1PakJUVTVvcEQ4VUhjYTFrUkl0V240bnZzMmNIVk0yWUY5MWtnRTlqYjVWTUQwdmtnTUgweEZjdWc?oc=5",
+      "source": "Free Press Journal",
+      "publishedAt": "2026-12-12T04:33:17.000Z",
+      "latestAt": "2026-12-12T21:30:02.000Z",
+      "firstSeenAt": "2026-12-12T19:09:58.025Z",
+      "outlets": 4,
+      "outletNames": [
+        "Free Press Journal",
+        "IBTimes India",
+        "LinkedIn",
+        "CyberSecurityNews"
+      ],
+      "score": 2.27
+    },
+    {
       "id": "082ddc370365",
       "cat": "hacks",
       "kind": "news",
@@ -991,24 +1022,6 @@
         "Yahoo"
       ],
       "score": 2.17
-    },
-    {
-      "id": "4878bd083028",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Deloitte Confirms Data Breach After Hackers Access US Employees Social Security Numbers, Bank Details: Report",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTkpJYXVWYTBVV2xTc1RtYTZvdkF0dGFiNU1SQWFES2ZpUG1NMmZ5a1E2ZVJpX3JhSU9laDlvOE1YRlNSUDNSMjJfSTA4LVI4cUVGekp0Qk5KOTZJZ1U3OVNGSHRzbjFuZVViZ011VGpSR1Bod2kyY1JXakpQVWZiWnJSLTdSejdLUWsxWW1pczUzejdOVmZEZ1NBbVpyMVdfWDM0ZWF1ekNXUmxiSEotRTRSTGpoNWdIY1NobHc2WWw4bmJqRXdwaENNaGxLZG5Td1ZSeHFXcksxcS030gHiAUFVX3lxTFB5S21MSllFNF9lMHU2WDFyVHh2Tk9XSWhXdHZfU29nMTBnQVBEWTExX0JCQ2t6Y3JBQTJCSFNSRk13VDFxZWpkMnBRQmNYMERGSmx1X3hUUTlJTnlxVWJLQ21lVDM2UXhVLXdHdXp2ZzZZQS1xM09Wc0NIdUp0WWZqcTFzcG5qQkxpU2ZlbWNWci1xRjNtWXVqVWg0SXp0RmFFekxmM2VxNU1PakJUVTVvcEQ4VUhjYTFrUkl0V240bnZzMmNIVk0yWUY5MWtnRTlqYjVWTUQwdmtnTUgweEZjdWc?oc=5",
-      "source": "Free Press Journal",
-      "publishedAt": "2026-12-12T06:25:00.000Z",
-      "latestAt": "2026-12-12T21:30:02.000Z",
-      "firstSeenAt": "2026-12-12T19:09:58.025Z",
-      "outlets": 3,
-      "outletNames": [
-        "Free Press Journal",
-        "IBTimes India",
-        "LinkedIn"
-      ],
-      "score": 2.04
     },
     {
       "id": "a5fb4228152f",
@@ -1430,38 +1443,6 @@
       "score": 1.36
     },
     {
-      "id": "bb2f810e42f9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Major domain name bug allowed hackers to register malicious domains",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCT0JaTjgtV0N1dV9EYU0xaTZiY0ZJZDd3cTNZOE8xbktGUDYxc2FBYTlxZG1aZkk0WmRjMkNrbUhDMHo0V0x3ZFJhUkZOZk5nUjFQOG9VNlJaWjFzMk45UWs3bk4?oc=5",
-      "source": "Mashable",
-      "publishedAt": "2026-12-11T23:00:00.000Z",
-      "latestAt": "2026-12-11T23:00:00.000Z",
-      "firstSeenAt": "2026-12-12T05:22:52.957Z",
-      "outlets": 1,
-      "outletNames": [
-        "Mashable"
-      ],
-      "score": 1.25
-    },
-    {
-      "id": "37e4a78a506e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Microsoft's president says AI could cause a major cyberattack on the power grid within 60 days",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWtXUlYyVzY4akk4R3EwYkZBYlJlNlBZLVVfM3JKOTZpNHM5Mll4TGNnOGlHWUtmMkJFQWRkTkNsRWVHcWExNjlqZHNKRTV6TG9SWFMzTDVvVVRVX1E2VGNwaEZwUmoxV2p1d1ltZXBnUTlHVkxwaDZIWWVuWGJGa1NfSTB1b29rb295blhxRnpGeUFBSXF5dW9UYmp4eGFxM0E?oc=5",
-      "source": "TechSpot",
-      "publishedAt": "2026-12-11T23:05:00.000Z",
-      "latestAt": "2026-12-11T23:05:00.000Z",
-      "firstSeenAt": "2026-12-12T05:52:58.439Z",
-      "outlets": 1,
-      "outletNames": [
-        "TechSpot"
-      ],
-      "score": 1.24
-    },
-    {
       "id": "d28e2814c62e",
       "cat": "hacks",
       "kind": "news",
@@ -1734,6 +1715,24 @@
       "score": 1
     },
     {
+      "id": "baecb0945558",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Why Arm Holdings (NASDAQ:ARM) Tumbled on the Nasdaq-100: The Chip Designer Was Caught in the AI-Financing Scare",
+      "url": "https://kalkine.com/news/artificial-intelligence/why-arm-holdings-nasdaqarm-tumbled-on-the-nasdaq-100-the-chip-designer-was-caught-in-the-ai-financing-scare",
+      "source": "kalkine.com",
+      "publishedAt": "2026-12-12T08:10:00.000Z",
+      "latestAt": "2026-12-12T08:10:00.000Z",
+      "firstSeenAt": "2026-12-12T08:23:22.619Z",
+      "outlets": 1,
+      "outletNames": [
+        "kalkine.com"
+      ],
+      "trending": 100,
+      "trendTerm": "arm stock",
+      "score": 1
+    },
+    {
       "id": "c4c35c791856",
       "cat": "earth",
       "kind": "news",
@@ -1774,6 +1773,22 @@
       "source": "@downdetector on X",
       "publishedAt": "2026-12-12T03:51:43.000Z",
       "latestAt": "2026-12-12T03:51:43.000Z",
+      "firstSeenAt": "2026-12-12T03:52:51.565Z",
+      "outlets": 1,
+      "outletNames": [
+        "@downdetector on X"
+      ],
+      "score": 1
+    },
+    {
+      "id": "e4e8810976af",
+      "cat": "internet",
+      "kind": "x",
+      "title": "User reports indicate problems with Fortnite since 10:29 PM EST.",
+      "url": "https://x.com/downdetector/status/2131594064088682539",
+      "source": "@downdetector on X",
+      "publishedAt": "2026-12-12T03:36:42.000Z",
+      "latestAt": "2026-12-12T03:36:42.000Z",
       "firstSeenAt": "2026-12-12T03:52:51.565Z",
       "outlets": 1,
       "outletNames": [
@@ -1846,22 +1861,6 @@
       "score": 0.98
     },
     {
-      "id": "5c25332163fc",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Up to 10 hours without power: Ukrenergo announced the power outage schedules for December 13",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2JiMmQ2dkRRY0ZrN2xmcElibFlrVUZ5aUhFa3dnajJqN2ZXWDgyU2l6VjV1ampPN1lZUjBhdXEzMzM2OHlIel85OEd4YjRnTFJscmc5UUdHV193cDlRbS1YVHU5MWIzWjZKSG5JdFF0SVNLTUpiVDFfQWJjQTNUWEhhdlo4dk1VX1RsTUoyV2ItYTVWcWlnSlkzV3hxNTh6WmVWaUE4aUJXd3hmOEE?oc=5",
-      "source": "UA.NEWS",
-      "publishedAt": "2026-12-12T21:01:52.000Z",
-      "latestAt": "2026-12-12T21:01:52.000Z",
-      "firstSeenAt": "2026-12-12T22:55:31.325Z",
-      "outlets": 1,
-      "outletNames": [
-        "UA.NEWS"
-      ],
-      "score": 0.97
-    },
-    {
       "id": "994ba9487c33",
       "cat": "earth",
       "kind": "news",
@@ -1892,6 +1891,38 @@
         "Wisevoter"
       ],
       "score": 0.93
+    },
+    {
+      "id": "d2dfc0b67b9d",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Update: 8,000+ North Islanders brace for 3-day power outage through Sunday",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON0NBT0dLVzR2dlhJTEI5WTRlbzVWaFY1N1AwTnYtNTk2QTBsSzBqQ3hNQ3ZwRENQWkhPZ0Jvc2ZINUQtQU1mdHBaa1NEWGxHdWVWWXNmdGdsaDltbmhZdnA2V3haMTI4T3NpWGV0TWtTQXhMeWJzd1RYTkxmZnhQbzdFcTNwNllxcTNYOVhHdWRMU1hOQmc?oc=5",
+      "source": "CHEK News",
+      "publishedAt": "2026-12-12T18:10:17.000Z",
+      "latestAt": "2026-12-12T18:10:17.000Z",
+      "firstSeenAt": "2026-12-12T23:10:31.723Z",
+      "outlets": 1,
+      "outletNames": [
+        "CHEK News"
+      ],
+      "score": 0.92
+    },
+    {
+      "id": "281e9afef36a",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Orange alert for severe storms in Argentina: electrical and hail risk",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeWpyWDhjcUZyRHpmS0JKS1B2WEJ1b19BZ0RtQjhBeGR1SmwtbEtIVDNJb2dzRnVILTdXcmRzclVKRExPdkp4cS1HRFlnV1lXWTRQT1NIRHNYYVZYWTRFQzltSE5IQVRHQVhyUjJxWnIzUWZ1bzJJY1FwcFREbkxNeUYwWXZMTHZ0UGJreVpMZkszTzJaUUxKYmRxZFlZRnJPNEU2b25Qdw?oc=5",
+      "source": "Foro3D",
+      "publishedAt": "2026-12-12T18:01:05.000Z",
+      "latestAt": "2026-12-12T18:01:05.000Z",
+      "firstSeenAt": "2026-12-12T23:10:31.723Z",
+      "outlets": 1,
+      "outletNames": [
+        "Foro3D"
+      ],
+      "score": 0.91
     },
     {
       "id": "698325d8a026",
@@ -1948,7 +1979,7 @@
       "title": "Two further cases of bird flu confirmed at farms in East Yorkshire and Lincolnshire",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORUpNa3hYM1dXSldJVEx1QW12Z1VtVnN4b05IVEF4VWxkNS1NZUdsMmRJT0tTR1g4ZDdVMElJTDhaMDBGRmszeklJRWdYZ1prbWttbENXbkdLUmY0X0JxeERaaVdwVEJtSEtUelBZSXZFb0FwWUlpbVJzQ2FLdFFzcGFJUQ?oc=5",
       "source": "Rayo",
-      "publishedAt": "2026-12-12T07:09:15.000Z",
+      "publishedAt": "2026-12-12T07:06:07.000Z",
       "latestAt": "2026-12-12T07:09:15.000Z",
       "firstSeenAt": "2026-12-12T22:40:25.331Z",
       "outlets": 1,
@@ -1956,24 +1987,6 @@
         "Rayo"
       ],
       "score": 0.74
-    },
-    {
-      "id": "bf536e671c1e",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Breaking down the storm ingredients that fueled the December 2021 tornado outbreak",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM3BqXzRneDYyNGdQcGhJa1BTazhYc3MxTkgyUGI4dzJHQmJNN1JKYnJDSm5YX1dnalNDSGNkX1lsM04yVHRsWUw2dzZ0WHZvSTJZak1oejNKZnUzTG5zYUY2VGlkdEpaMnFOZkxERHp4cmRXV1pvSWZEd183dHNTblplaHNCRWJNSWlFdXlKMmZxak5WM2hIV3pDclR3ajJnOHRxSjFocXJJbndSSWZyUGZrOA?oc=5",
-      "source": "WBKO",
-      "publishedAt": "2026-12-12T02:23:00.000Z",
-      "latestAt": "2026-12-12T02:23:00.000Z",
-      "firstSeenAt": "2026-12-12T22:55:31.325Z",
-      "outlets": 1,
-      "outletNames": [
-        "WBKO"
-      ],
-      "score": 0.66,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
     }
   ]
 }
