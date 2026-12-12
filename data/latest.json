@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-12T11:08:49.925Z",
+  "buildTime": "2026-12-12T11:23:49.173Z",
   "etDate": "2026-12-12",
-  "etStamp": "2026-12-12 06:08 ET",
+  "etStamp": "2026-12-12 06:23 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -43,8 +43,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1179,
-  "lastSuccessAt": "2026-12-12T11:08:49.925Z",
+  "headlinesRead": 1153,
+  "lastSuccessAt": "2026-12-12T11:23:49.173Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 59,
@@ -176,80 +176,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 889,
+      "count": 886,
       "error": null,
-      "lastOkAt": "2026-12-12T11:08:49.925Z"
+      "lastOkAt": "2026-12-12T11:23:49.173Z"
     },
     "bing": {
       "ok": true,
-      "count": 258,
-      "error": null,
-      "lastOkAt": "2026-12-12T11:08:49.925Z"
+      "count": 233,
+      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-12T11:23:49.173Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-12T09:38:32.882Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-12T11:08:49.925Z"
+      "lastOkAt": "2026-12-12T11:23:49.173Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T11:08:49.925Z"
+      "lastOkAt": "2026-12-12T11:23:49.173Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T11:08:49.925Z"
+      "lastOkAt": "2026-12-12T11:23:49.173Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-12T11:08:49.925Z"
+      "lastOkAt": "2026-12-12T11:23:49.173Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T11:08:49.925Z"
+      "lastOkAt": "2026-12-12T11:23:49.173Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T11:08:49.925Z"
+      "lastOkAt": "2026-12-12T11:23:49.173Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T11:08:49.925Z"
+      "lastOkAt": "2026-12-12T11:08:49.925Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 28,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T11:08:49.925Z"
+      "lastOkAt": "2026-12-12T11:23:49.173Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T11:08:49.925Z"
+      "lastOkAt": "2026-12-12T11:23:49.173Z"
     }
   },
   "stories": [
@@ -261,9 +262,9 @@
       "url": "https://www.corkbeo.ie/news/up-500000-ryanair-passengers-impacted-35046183",
       "source": "Cork Beo",
       "publishedAt": "2026-12-11T11:55:00.000Z",
-      "latestAt": "2026-12-12T10:51:42.000Z",
+      "latestAt": "2026-12-12T10:56:52.000Z",
       "firstSeenAt": "2026-12-11T18:36:16.778Z",
-      "outlets": 25,
+      "outlets": 26,
       "outletNames": [
         "TradingView",
         "Reuters",
@@ -289,9 +290,10 @@
         "NDTV",
         "REFORM.news",
         "The Malaysian Reserve",
-        "PYOK"
+        "PYOK",
+        "connexionfrance"
       ],
-      "score": 5.01
+      "score": 5.07
     },
     {
       "id": "sig:faa-stop:SAN:2026-12-12",
@@ -369,6 +371,27 @@
       "score": 3.42
     },
     {
+      "id": "90637d5f1d6b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.graphic.com.gh/tech-news/ryanair-and-jet2-hit-by-data-breach-on-575-000-passengers.html",
+      "source": "Daily Graphic",
+      "publishedAt": "2026-12-12T02:32:00.000Z",
+      "latestAt": "2026-12-12T10:46:09.000Z",
+      "firstSeenAt": "2026-12-12T10:53:41.232Z",
+      "outlets": 6,
+      "outletNames": [
+        "Daily Graphic",
+        "Gulf News",
+        "BBC",
+        "Sky News",
+        "Ticker News",
+        "Manchester Evening News"
+      ],
+      "score": 3.09
+    },
+    {
       "id": "148714a5eed2",
       "cat": "earth",
       "kind": "news",
@@ -386,26 +409,6 @@
         "Daily Ausaf"
       ],
       "score": 2.99
-    },
-    {
-      "id": "90637d5f1d6b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.graphic.com.gh/tech-news/ryanair-and-jet2-hit-by-data-breach-on-575-000-passengers.html",
-      "source": "Daily Graphic",
-      "publishedAt": "2026-12-12T02:32:00.000Z",
-      "latestAt": "2026-12-12T10:46:09.000Z",
-      "firstSeenAt": "2026-12-12T10:53:41.232Z",
-      "outlets": 5,
-      "outletNames": [
-        "Daily Graphic",
-        "Gulf News",
-        "BBC",
-        "Sky News",
-        "Ticker News"
-      ],
-      "score": 2.86
     },
     {
       "id": "1d8caa7d48ab",
@@ -908,24 +911,6 @@
       "score": 2.23
     },
     {
-      "id": "bc7708027ced",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Abbott notifies customers of data breach involving personal health information",
-      "url": "https://www.msn.com/en-us/news/other/abbott-notifies-customers-of-data-breach-involving-personal-health-information/ar-AA2jn41Y",
-      "source": "WSYX ABC 6 on MSN",
-      "publishedAt": "2026-12-11T11:21:09.000Z",
-      "latestAt": "2026-12-11T21:46:19.000Z",
-      "firstSeenAt": "2026-12-11T19:36:28.017Z",
-      "outlets": 3,
-      "outletNames": [
-        "WSYX ABC 6 on MSN",
-        "WSYX",
-        "cwcolumbus.com"
-      ],
-      "score": 2.23
-    },
-    {
       "id": "32722ba7ae5f",
       "cat": "hacks",
       "kind": "news",
@@ -944,6 +929,25 @@
       "score": 2.05
     },
     {
+      "id": "3cc2c37c676c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Warning bigger breaches coming as state battles cyber attack tsunami",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYmRuRUNPR0ZGUnY1NzZSS1lpUER2c1Z4UTNjX2c4TTB3QVRTZ2l5WUNyS3pWMm9zNDd5N2JiaUVNcm5XWUFZbU9LczdlSlp1SnpoMVZGV1lDdDRpOW1vNEZaQnVZN3h6WnRiS3J3bTY4MGIzTmQ0NUkzaUZsdjcwdFhTRmtrX1dLU0ZlR1FYOFRIRG5MdWNkVnVYcnFVQmw5ZVppRjREV1hKeTdNZlU3ZXpWczZPcWdDUll6UGNVbFhoVkhiWHZhZFdiekVlanB2cnAtNjM0QzAwWjRtZUJUTW9FdE94YS1RUUpyanhtanRwUzVmX2dVX25iTkRpWkNaaVZIVkwyTlFFazZYMUNkY3dtelVKVG5u?oc=5",
+      "source": "Townsville Bulletin",
+      "publishedAt": "2026-12-12T11:02:46.000Z",
+      "latestAt": "2026-12-12T11:04:26.000Z",
+      "firstSeenAt": "2026-12-12T11:08:49.925Z",
+      "outlets": 2,
+      "outletNames": [
+        "Townsville Bulletin",
+        "The Courier Mail"
+      ],
+      "score": 2,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
+    },
+    {
       "id": "a3f79ea72d96",
       "cat": "hacks",
       "kind": "news",
@@ -959,6 +963,23 @@
         "Juneau Independent"
       ],
       "score": 2
+    },
+    {
+      "id": "fed3544fb37f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa01Oekwta3J1YzduT2Q3dXRFUklDRnc2Nmlacm1veWhhTEtaOGxwREFNMkdnVmE3bUZwLU1Vd2NjQnhEcTNrc0l3a2xNdnczWGZaclAzZ0xKbDRrelpSUDBIdGtGOHFiSFFhcWkwbEpZdHZ0VEF3WUVtUEs1TkMtZGNR?oc=5",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-12T10:10:00.000Z",
+      "latestAt": "2026-12-12T11:19:05.000Z",
+      "firstSeenAt": "2026-12-12T10:23:43.017Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Hacker News",
+        "MLQ.ai"
+      ],
+      "score": 1.99
     },
     {
       "id": "10a1029eb797",
@@ -1095,23 +1116,6 @@
         "Yahoo"
       ],
       "score": 1.73
-    },
-    {
-      "id": "560f443ed1d3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Huntington investigates claim that hackers breached systems",
-      "url": "https://finance.yahoo.com/technology/ai/articles/huntington-investigates-claim-hackers-breached-192209453.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-11T11:22:00.000Z",
-      "latestAt": "2026-12-11T19:22:09.000Z",
-      "firstSeenAt": "2026-12-11T19:51:31.883Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "American Banker"
-      ],
-      "score": 1.72
     },
     {
       "id": "c681f8e91212",
@@ -1373,6 +1377,22 @@
       "score": 1.24
     },
     {
+      "id": "29435c787cd0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nigeria says AI has blocked millions of cyber-attacks after passport data breach",
+      "url": "https://www.graphic.com.gh/tech-news/nigeria-says-ai-has-blocked-millions-of-cyber-attacks-after-passport-data-breach.html",
+      "source": "Daily Graphic",
+      "publishedAt": "2026-12-12T02:59:00.000Z",
+      "latestAt": "2026-12-12T02:59:00.000Z",
+      "firstSeenAt": "2026-12-12T11:23:49.173Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Graphic"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "767856e64e65",
       "cat": "hacks",
       "kind": "news",
@@ -1387,24 +1407,6 @@
         "Vanguard"
       ],
       "score": 1.13
-    },
-    {
-      "id": "3cc2c37c676c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Warning bigger breaches coming as state battles cyber attack tsunami",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYmRuRUNPR0ZGUnY1NzZSS1lpUER2c1Z4UTNjX2c4TTB3QVRTZ2l5WUNyS3pWMm9zNDd5N2JiaUVNcm5XWUFZbU9LczdlSlp1SnpoMVZGV1lDdDRpOW1vNEZaQnVZN3h6WnRiS3J3bTY4MGIzTmQ0NUkzaUZsdjcwdFhTRmtrX1dLU0ZlR1FYOFRIRG5MdWNkVnVYcnFVQmw5ZVppRjREV1hKeTdNZlU3ZXpWczZPcWdDUll6UGNVbFhoVkhiWHZhZFdiekVlanB2cnAtNjM0QzAwWjRtZUJUTW9FdE94YS1RUUpyanhtanRwUzVmX2dVX25iTkRpWkNaaVZIVkwyTlFFazZYMUNkY3dtelVKVG5u?oc=5",
-      "source": "Townsville Bulletin",
-      "publishedAt": "2026-12-12T11:02:46.000Z",
-      "latestAt": "2026-12-12T11:02:46.000Z",
-      "firstSeenAt": "2026-12-12T11:08:49.925Z",
-      "outlets": 1,
-      "outletNames": [
-        "Townsville Bulletin"
-      ],
-      "score": 1,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "cf9503d4073b",
@@ -1451,22 +1453,6 @@
       "outlets": 1,
       "outletNames": [
         "DNE Africa"
-      ],
-      "score": 1
-    },
-    {
-      "id": "fed3544fb37f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa01Oekwta3J1YzduT2Q3dXRFUklDRnc2Nmlacm1veWhhTEtaOGxwREFNMkdnVmE3bUZwLU1Vd2NjQnhEcTNrc0l3a2xNdnczWGZaclAzZ0xKbDRrelpSUDBIdGtGOHFiSFFhcWkwbEpZdHZ0VEF3WUVtUEs1TkMtZGNR?oc=5",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-12T10:10:00.000Z",
-      "latestAt": "2026-12-12T10:10:00.000Z",
-      "firstSeenAt": "2026-12-12T10:23:43.017Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Hacker News"
       ],
       "score": 1
     },
@@ -1761,22 +1747,6 @@
       "score": 1
     },
     {
-      "id": "5d9b33be165f",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Even a tranquilizer dart couldn't stop the tiger that escaped in India! A 300-person team is searching the forest.",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa0o1aDFjb2E2NXBoekJxZ0Uxdl9ZcE5HX25XaEJPWjhPdTMtUmJKV09FNTUxT28tXzZCblFvTHB3MklFYTN1MmxaN00zNTk5cUFBQjlkdzRsY1RJOWxvd3pjZjlReUJjV29oT3IyMEROczYzSVgyVUY3akRiOGFWejRaTmZ0eVU?oc=5",
-      "source": "Haberler.com",
-      "publishedAt": "2026-12-11T11:14:53.000Z",
-      "latestAt": "2026-12-11T11:14:53.000Z",
-      "firstSeenAt": "2026-12-11T11:19:59.617Z",
-      "outlets": 1,
-      "outletNames": [
-        "Haberler.com"
-      ],
-      "score": 1
-    },
-    {
       "id": "cc72ce10fe16",
       "cat": "space",
       "kind": "news",
@@ -1821,6 +1791,22 @@
       "outlets": 1,
       "outletNames": [
         "CoinCodex"
+      ],
+      "score": 0.98
+    },
+    {
+      "id": "4ee84e6138cd",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Maryland declares emergency after cyberattack hits insurance system",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1dUUWtuUmdVTTNYcmVjaGVDZkRTNU5iMm1HWXdEcWRZU2UzYlpsdDR4ZmNfbmFZSFBUWmpINll5VGNWSFdnZDdjYnRjT09lQmFtd1FqY2xkclBmUXZlZEg2WU1zbmhiQzZUQzY2dXBfUVYxWDVpX2hMN0ZDcHE2TmVfN0xrR1J6a252cDAzSEpfSWk0UEFSY0ZPTEJKaktLMUpjc3hJazZiaDFieE10Z3MydXFaczFrMGsxbWtuZFdqUjVTVkxUREZEWETSAdIBQVVfeXFMUGJGb3NjNTNFYlVwdkFsYTMyXzVfTjkwNVA5eXM3ckdyZ19tbkdhLU45RHJISWFNelhWRTRBQURGQWFfRUUtS2tYa2xzWEZJSFFjVWhmRFRGZWFnNFVqeFRpSVo2QjFsX0t0QWx1b2VDbjQwTzJZTnJ6UW8xQ3NmNnNYaHUzYkNoNzNkZlJBSUk3V0hNaVBSYWdlMHU0OUpLN2RfVU1ZVmtlVFdjV2VpLXNyVjhvenhHMjRRdWdlYlhUQTFKVTQxNUhGeVhfSXE4M3pB?oc=5",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-12T03:57:49.000Z",
+      "latestAt": "2026-12-12T03:57:49.000Z",
+      "firstSeenAt": "2026-12-12T04:52:47.708Z",
+      "outlets": 1,
+      "outletNames": [
+        "Business Standard"
       ],
       "score": 0.98
     },
@@ -1953,6 +1939,22 @@
       "score": 0.84,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
+    },
+    {
+      "id": "b1e345e0ba75",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Tiger on the loose in Chennai: Matthew Hayden jokes about becoming 'snacks' for an apex predator ahead of BBL clash",
+      "url": "https://sports.yahoo.com/cricket/articles/tiger-loose-chennai-matthew-hayden-060522059.html",
+      "source": "Yahoo Sports",
+      "publishedAt": "2026-12-11T22:04:00.000Z",
+      "latestAt": "2026-12-11T22:04:00.000Z",
+      "firstSeenAt": "2026-12-12T11:23:49.173Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo Sports"
+      ],
+      "score": 0.78
     },
     {
       "id": "6de510491b77",
