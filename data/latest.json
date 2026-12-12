@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-12T22:10:30.741Z",
+  "buildTime": "2026-12-12T22:25:35.580Z",
   "etDate": "2026-12-12",
-  "etStamp": "2026-12-12 17:10 ET",
+  "etStamp": "2026-12-12 17:25 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -43,21 +43,21 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 269,
-  "lastSuccessAt": "2026-12-12T22:10:30.741Z",
+  "headlinesRead": 1078,
+  "lastSuccessAt": "2026-12-12T22:25:35.580Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
-    "hacks": 60,
+    "hacks": 61,
     "germs": 4,
-    "internet": 6,
-    "grid": 4,
+    "internet": 5,
     "sun": 4,
     "markets": 4,
-    "weather": 5,
+    "grid": 4,
+    "weather": 4,
     "space": 3,
     "earth": 4,
-    "animals": 1
+    "animals": 2
   },
   "vital": {
     "quake": {
@@ -83,7 +83,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "EWR",
+          "hub": true,
+          "reason": "airport volume"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 2,
@@ -160,14 +166,16 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Blasts at Serbian explosives plant kill 11, injure more than 1,700"
+      ]
     },
     "holdUntil": "2026-12-12T23:54:45.651Z",
     "reason": "holding quiet until 2026-12-12T23:54:45.651Z after an automatic trip"
@@ -178,58 +186,58 @@
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "4 of 26 queries failed: HTTP 503 (gave up after 4 failures in a row)",
-      "lastOkAt": "2026-12-12T21:55:27.844Z"
+      "ok": true,
+      "count": 798,
+      "error": null,
+      "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "bing": {
       "ok": true,
-      "count": 235,
+      "count": 241,
       "error": null,
-      "lastOkAt": "2026-12-12T22:10:30.741Z"
+      "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "gdelt": {
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 5,
       "error": "network error: UND_ERR_CONNECT_TIMEOUT",
-      "lastOkAt": "2026-12-12T20:25:20.894Z"
+      "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-12T22:10:30.741Z"
+      "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T22:10:30.741Z"
+      "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T22:10:30.741Z"
+      "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T22:10:30.741Z"
+      "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-12T22:10:30.741Z"
+      "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T22:10:30.741Z"
+      "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "x": {
       "ok": true,
@@ -242,13 +250,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T22:10:30.741Z"
+      "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T22:10:30.741Z"
+      "lastOkAt": "2026-12-12T22:25:35.580Z"
     }
   },
   "stories": [
@@ -348,19 +356,20 @@
       "url": "https://www.msn.com/en-us/money/general/virgin-atlantic-says-around-100-customers-affected-by-payment-data-breach-ft-reports/ar-AA2jpZxO",
       "source": "Reuters on MSN",
       "publishedAt": "2026-12-12T06:25:45.000Z",
-      "latestAt": "2026-12-12T20:30:09.000Z",
+      "latestAt": "2026-12-12T21:39:07.000Z",
       "firstSeenAt": "2026-12-12T14:39:18.776Z",
-      "outlets": 6,
+      "outlets": 7,
       "outletNames": [
         "StreetInsider",
         "Global Banking & Finance Review",
         "Reuters on MSN",
         "Devdiscourse",
         "TradingView",
-        "@Reuters on X"
+        "@Reuters on X",
+        "101 WIXX"
       ],
       "xUrl": "https://x.com/Reuters/status/2131786184422576179",
-      "score": 3.09
+      "score": 3.29
     },
     {
       "id": "6bb3d9ebc229",
@@ -439,23 +448,6 @@
       "score": 1.95
     },
     {
-      "id": "cde80743d119",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Community College of Rhode Island cancels classes in Warwick because of power outage",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNalozTDVSSUJEZGhsQmtMOWk1ekE1Y0lRU3FHOVk1SEFYRi1FMlM5WHZiUm9sdm1Bd0tWS1RSel9BNWNQT1ZXa3VzZzYtb0wyMlhLOE5QdWlBc0ZGUExOX044UUxoWDVGOHZoWUZKb1JSanhXRHVhbjNKVVRQZ0ZtS1I5NkFQZVVnbFA0bElvVV9UcC1TckwweTFpRFBiMi0zUGVPeXljN0ZTemRZVHJISGhYdHBoWUNJd0ZKdjlVcTZ6MnVEUzVxRkFockhVNTdyQUtSX3ZQNA?oc=5",
-      "source": "WLNE-TV (ABC6)",
-      "publishedAt": "2026-12-11T22:17:38.000Z",
-      "latestAt": "2026-12-12T02:02:01.000Z",
-      "firstSeenAt": "2026-12-12T02:07:29.274Z",
-      "outlets": 2,
-      "outletNames": [
-        "WLNE-TV (ABC6)",
-        "WJAR"
-      ],
-      "score": 1.87
-    },
-    {
       "id": "75c00368c23d",
       "cat": "sun",
       "kind": "news",
@@ -507,6 +499,23 @@
       "score": 1.63
     },
     {
+      "id": "6389f58d214b",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Trouble in paradise: Power outages plague US Virgin Islands",
+      "url": "https://www.yahoo.com/news/us/articles/trouble-paradise-power-outages-plague-110151958.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-12T03:01:00.000Z",
+      "latestAt": "2026-12-12T05:14:02.000Z",
+      "firstSeenAt": "2026-12-12T17:24:41.439Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "USA TODAY on MSN"
+      ],
+      "score": 1.52
+    },
+    {
       "id": "sig:faa-stop:AUS:2026-12-12",
       "cat": "flights",
       "kind": "signal",
@@ -549,6 +558,29 @@
       "score": 2.93
     },
     {
+      "id": "43ffb3f8c859",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
+      "url": "https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041",
+      "source": "CNA",
+      "publishedAt": "2026-12-11T23:42:00.000Z",
+      "latestAt": "2026-12-12T21:39:07.000Z",
+      "firstSeenAt": "2026-12-12T13:39:08.859Z",
+      "outlets": 7,
+      "outletNames": [
+        "www.marketscreener.com",
+        "Reuters",
+        "CNA",
+        "Global Banking & Finance Review",
+        "AOL",
+        "@Reuters on X",
+        "101 WIXX"
+      ],
+      "xUrl": "https://x.com/Reuters/status/2131768564172394565",
+      "score": 2.92
+    },
+    {
       "id": "56d01af25b9a",
       "cat": "hacks",
       "kind": "news",
@@ -564,40 +596,6 @@
         "Yahoo Finance"
       ],
       "score": 2.79
-    },
-    {
-      "id": "89ea0c6ef812",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Major UK retailers face website outages amid suspected ransomware attack",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVR3LTczT3VYOWp5ZHNXXzBlbzNpTG9iRDhLUHA5Qy1VbkhkamJlV1JjR09PeFJfSWRXaHI1aDRGbGlFblV6aUpHLVFWRVAyNjBrMlBDcEFGeDdRcndmY0daWUdpc2Jwb2VfV3lZQnB4cWZHS1ZVSXBiREx6Y3ZaMFNnbkw2RDJKSVdLeWVwYWNPRl81VVB3QS1iTElfbUR4MWEyTg?oc=5",
-      "source": "SC Media",
-      "publishedAt": "2026-12-11T22:52:32.000Z",
-      "latestAt": "2026-12-12T01:00:01.000Z",
-      "firstSeenAt": "2026-12-11T23:06:57.646Z",
-      "outlets": 2,
-      "outletNames": [
-        "SC Media",
-        "SC Media UK"
-      ],
-      "score": 2.79
-    },
-    {
-      "id": "6389f58d214b",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Trouble in paradise: Power outages plague US Virgin Islands",
-      "url": "https://www.yahoo.com/news/us/articles/trouble-paradise-power-outages-plague-110151958.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-12T03:01:00.000Z",
-      "latestAt": "2026-12-12T05:14:02.000Z",
-      "firstSeenAt": "2026-12-12T17:24:41.439Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "USA TODAY on MSN"
-      ],
-      "score": 1.52
     },
     {
       "id": "0e13591fad1c",
@@ -811,6 +809,39 @@
       "score": 1
     },
     {
+      "id": "41bb539299de",
+      "cat": "space",
+      "kind": "news",
+      "title": "China collects ‘Mini-Moon' asteroid samples, becoming third nation to do so",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFpsNkhXUndpbUFibGZZSlpLVG9SLWIySzNtSUwxTzRTU2RBNkx5TFRVN2xtSWlBd1JOSmZ2akhUc3ZsLXdoTm9QcWNQZXlPbnhNMlp0YUZZXzlEQ05RYjVDWTR3WXduTFlVT1JHRVZJWnpaRzBha2Zaem5BV0VvemVOZk9DMDlIMTBTU3ZHNGpZalloM1dhUEZ4S1hxbnhfVjJ4WFhyTXk?oc=5",
+      "source": "Geo News",
+      "publishedAt": "2026-12-12T14:31:00.000Z",
+      "latestAt": "2026-12-12T14:31:00.000Z",
+      "firstSeenAt": "2026-12-12T14:39:18.776Z",
+      "outlets": 1,
+      "outletNames": [
+        "Geo News"
+      ],
+      "score": 1
+    },
+    {
+      "id": "89ea0c6ef812",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Major UK retailers face website outages amid suspected ransomware attack",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVR3LTczT3VYOWp5ZHNXXzBlbzNpTG9iRDhLUHA5Qy1VbkhkamJlV1JjR09PeFJfSWRXaHI1aDRGbGlFblV6aUpHLVFWRVAyNjBrMlBDcEFGeDdRcndmY0daWUdpc2Jwb2VfV3lZQnB4cWZHS1ZVSXBiREx6Y3ZaMFNnbkw2RDJKSVdLeWVwYWNPRl81VVB3QS1iTElfbUR4MWEyTg?oc=5",
+      "source": "SC Media",
+      "publishedAt": "2026-12-11T22:52:32.000Z",
+      "latestAt": "2026-12-12T01:00:01.000Z",
+      "firstSeenAt": "2026-12-11T23:06:57.646Z",
+      "outlets": 2,
+      "outletNames": [
+        "SC Media",
+        "SC Media UK"
+      ],
+      "score": 2.79
+    },
+    {
       "id": "2c9302ac30b0",
       "cat": "hacks",
       "kind": "news",
@@ -826,28 +857,6 @@
         "cwibc.co.id"
       ],
       "score": 2.78
-    },
-    {
-      "id": "43ffb3f8c859",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
-      "url": "https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041",
-      "source": "CNA",
-      "publishedAt": "2026-12-11T23:42:00.000Z",
-      "latestAt": "2026-12-12T19:20:04.000Z",
-      "firstSeenAt": "2026-12-12T13:39:08.859Z",
-      "outlets": 6,
-      "outletNames": [
-        "www.marketscreener.com",
-        "Reuters",
-        "CNA",
-        "Global Banking & Finance Review",
-        "AOL",
-        "@Reuters on X"
-      ],
-      "xUrl": "https://x.com/Reuters/status/2131768564172394565",
-      "score": 2.75
     },
     {
       "id": "78fbb82a5974",
@@ -1218,6 +1227,23 @@
         "LinkedIn"
       ],
       "score": 1.73
+    },
+    {
+      "id": "63e8460a4f42",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+      "url": "https://www.wafb.com/2026/12/12/social-security-administration-cuts-off-some-computer-connections-states-amid-cyberattacks/",
+      "source": "WAFB Channel 9",
+      "publishedAt": "2026-12-12T13:22:00.000Z",
+      "latestAt": "2026-12-12T21:09:00.000Z",
+      "firstSeenAt": "2026-12-12T22:25:35.580Z",
+      "outlets": 2,
+      "outletNames": [
+        "WAFB Channel 9",
+        "PennLive.com"
+      ],
+      "score": 1.7
     },
     {
       "id": "626593ff3358",
@@ -1706,22 +1732,6 @@
       "score": 1
     },
     {
-      "id": "41bb539299de",
-      "cat": "space",
-      "kind": "news",
-      "title": "China collects ‘Mini-Moon' asteroid samples, becoming third nation to do so",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFpsNkhXUndpbUFibGZZSlpLVG9SLWIySzNtSUwxTzRTU2RBNkx5TFRVN2xtSWlBd1JOSmZ2akhUc3ZsLXdoTm9QcWNQZXlPbnhNMlp0YUZZXzlEQ05RYjVDWTR3WXduTFlVT1JHRVZJWnpaRzBha2Zaem5BV0VvemVOZk9DMDlIMTBTU3ZHNGpZalloM1dhUEZ4S1hxbnhfVjJ4WFhyTXk?oc=5",
-      "source": "Geo News",
-      "publishedAt": "2026-12-12T14:31:00.000Z",
-      "latestAt": "2026-12-12T14:31:00.000Z",
-      "firstSeenAt": "2026-12-12T14:39:18.776Z",
-      "outlets": 1,
-      "outletNames": [
-        "Geo News"
-      ],
-      "score": 1
-    },
-    {
       "id": "7b220d33a919",
       "cat": "earth",
       "kind": "news",
@@ -1804,42 +1814,6 @@
       "score": 1
     },
     {
-      "id": "e4e8810976af",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with Fortnite since 10:29 PM EST.",
-      "url": "https://x.com/downdetector/status/2131594064088682539",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-12-12T03:36:42.000Z",
-      "latestAt": "2026-12-12T03:36:42.000Z",
-      "firstSeenAt": "2026-12-12T03:52:51.565Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
-      ],
-      "score": 1
-    },
-    {
-      "id": "489a24d9f063",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Timeline: Severe storms, possible tornadoes threaten Central Florida Sunday and Monday",
-      "url": "https://www.fox35orlando.com/news/timeline-severe-storms-possible-tornadoes-threaten-central-florida-sunday-monday",
-      "source": "FOX 35 Orlando",
-      "publishedAt": "2026-12-12T21:40:00.000Z",
-      "latestAt": "2026-12-12T21:40:00.000Z",
-      "firstSeenAt": "2026-12-12T22:10:30.741Z",
-      "outlets": 1,
-      "outletNames": [
-        "FOX 35 Orlando"
-      ],
-      "trending": 2000,
-      "trendTerm": "central florida weather forecast",
-      "score": 0.99,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
-    },
-    {
       "id": "b9aff880e859",
       "cat": "sun",
       "kind": "news",
@@ -1904,36 +1878,52 @@
       "score": 0.98
     },
     {
-      "id": "fad4407e3e19",
+      "id": "994ba9487c33",
       "cat": "earth",
       "kind": "news",
-      "title": "Strong Earthquake in Azerbaijan: Tremors Felt in Neighboring Areas",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUxocDZGM29SZ3VKNnBmS1FOOFhKZ1NKZVFNd2taYnhXOS1iYmxsM2xwZHNZa3BsTXFjZ244U0Jla3dhSjdORFJFNHFTZUhBX0FQdkZvZG5vUjdaUlE2RlY4QjMzNE16WEZtY3NPbENNdi1HWjRjR0V0ekJBQVd6OGMzcHRGVUpZcjZjdzQ4SE92TmxNWHBhSld6dXF1SEs4M3F3X2poU3haZw?oc=5",
-      "source": "Aurora News",
-      "publishedAt": "2026-12-12T07:49:17.000Z",
-      "latestAt": "2026-12-12T07:49:17.000Z",
-      "firstSeenAt": "2026-12-12T12:39:03.884Z",
+      "title": "DEVELOPING STORY: An ongoing moderately explosive eruption at Kanlaon Volcano in Negros Island, is being recorded according to an announcement by PHIVOLCS, posted at 4:41 AM, Dec. 13. Details soon at www.gmanetwork.com/news.",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZG5lb3FjS2hrWmU4TWlTUEpMSURzb0ZaQXZuZUJTRUF1Z3c2YzUzOXBKNzhpaVlvT1NjaFhpMVk5SkV2d2NNSUNPUXBsZjdteGpyVVFmWG0wcWU5b2dVVjdmNGJPMjd5QTVEejMzMGt5ZmhhVFJlNGJVYjA5UVFGaXQ0V3RWOEVIb2FUblEzOXFLNldwNW9DaDJvVmxFcm5TaG1PQllFakJDMEdtUFN6WlJDeXB1aWl2aHRvaVdqODlYcXZWMVhSOXQ3UThQd0NUOHc?oc=5",
+      "source": "Facebook",
+      "publishedAt": "2026-12-12T20:49:05.000Z",
+      "latestAt": "2026-12-12T20:49:05.000Z",
+      "firstSeenAt": "2026-12-12T22:25:35.580Z",
       "outlets": 1,
       "outletNames": [
-        "Aurora News"
+        "Facebook"
       ],
-      "score": 0.92
+      "score": 0.97
     },
     {
-      "id": "8ebfe02cac30",
+      "id": "192ea1deb35b",
       "cat": "grid",
       "kind": "news",
-      "title": "Homeowner waits 20 years to install a standby generator, then finds joy in a power outage",
-      "url": "https://www.thecooldown.com/green-home/homeowner-standby-generator-power-outage-joy/",
-      "source": "The Cool Down",
-      "publishedAt": "2026-12-12T13:47:00.000Z",
-      "latestAt": "2026-12-12T21:47:00.000Z",
-      "firstSeenAt": "2026-12-12T21:55:27.844Z",
+      "title": "Severe Weather Leaves Thousands Without Power on Northern Vancouver Island for a Second Day",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVpVT09PN0hnWHNpSlpxeDd4bmdMNDVlRlhlRnR0b0wzbXNBTEJFdmxRM2NYbDRrcWpXU1ZhZVJvc1lyaDdad2pnSTVPVnU5ZEMxc05GS3RrSTkzT2JBX01WNmMzd1g5OFViaUk0ZzRsVjRNdXZnbklBeC0wWDZDQjNueEhPN00xZjdBaWMyRGlLWmRnSkw0eDdB?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-12T18:31:00.000Z",
+      "latestAt": "2026-12-12T18:31:00.000Z",
+      "firstSeenAt": "2026-12-12T22:25:35.580Z",
       "outlets": 1,
       "outletNames": [
-        "The Cool Down"
+        "Wisevoter"
       ],
-      "score": 0.86
+      "score": 0.93
+    },
+    {
+      "id": "d2dfc0b67b9d",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Update: 8,000+ North Islanders brace for 3-day power outage through Sunday",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON0NBT0dLVzR2dlhJTEI5WTRlbzVWaFY1N1AwTnYtNTk2QTBsSzBqQ3hNQ3ZwRENQWkhPZ0Jvc2ZINUQtQU1mdHBaa1NEWGxHdWVWWXNmdGdsaDltbmhZdnA2V3haMTI4T3NpWGV0TWtTQXhMeWJzd1RYTkxmZnhQbzdFcTNwNllxcTNYOVhHdWRMU1hOQmc?oc=5",
+      "source": "CHEK News",
+      "publishedAt": "2026-12-12T18:10:17.000Z",
+      "latestAt": "2026-12-12T18:10:17.000Z",
+      "firstSeenAt": "2026-12-12T22:25:35.580Z",
+      "outlets": 1,
+      "outletNames": [
+        "CHEK News"
+      ],
+      "score": 0.93
     },
     {
       "id": "698325d8a026",
@@ -1966,6 +1956,22 @@
         "Sky News"
       ],
       "score": 0.86
+    },
+    {
+      "id": "90122782d31c",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Escaped kangaroo in Canada finds forever home at East Texas sanctuary",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc05hTXRQcVo2NG5tSVRkZ3NwWjI0Y1dTem5oaWxsVGhuNXk2WjgybzVySEEySkx3NTZHbDZQblU2VG1CeHRXZXc5OXR2dEhHX0JmRUtNZURsRjVJdXFxSjJRVkZkc0xjTzY0MmJMZ09xVlk3Vkl1SkZWTEJjbEticHZQRmFFZ0Mxa1Z4T3M4cVprNVB1MDdCeVJPQzNhNWstbnYyYzd4Zw?oc=5",
+      "source": "Tyler Morning Telegraph",
+      "publishedAt": "2026-12-12T11:47:09.000Z",
+      "latestAt": "2026-12-12T11:47:09.000Z",
+      "firstSeenAt": "2026-12-12T22:25:35.580Z",
+      "outlets": 1,
+      "outletNames": [
+        "Tyler Morning Telegraph"
+      ],
+      "score": 0.82
     }
   ]
 }
