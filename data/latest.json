@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-12T20:25:20.894Z",
+  "buildTime": "2026-12-12T20:40:10.647Z",
   "etDate": "2026-12-12",
-  "etStamp": "2026-12-12 15:25 ET",
+  "etStamp": "2026-12-12 15:40 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -44,8 +44,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1085,
-  "lastSuccessAt": "2026-12-12T20:25:20.894Z",
+  "headlinesRead": 1037,
+  "lastSuccessAt": "2026-12-12T20:40:10.647Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
@@ -177,80 +177,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 800,
+      "count": 796,
       "error": null,
-      "lastOkAt": "2026-12-12T20:25:20.894Z"
+      "lastOkAt": "2026-12-12T20:40:10.647Z"
     },
     "bing": {
       "ok": true,
-      "count": 253,
-      "error": null,
-      "lastOkAt": "2026-12-12T20:25:20.894Z"
+      "count": 210,
+      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-12T20:40:10.647Z"
     },
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-12T20:25:20.894Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-12T20:25:20.894Z"
+      "lastOkAt": "2026-12-12T20:40:10.647Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T20:25:20.894Z"
+      "lastOkAt": "2026-12-12T20:40:10.647Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T20:25:20.894Z"
+      "lastOkAt": "2026-12-12T20:40:10.647Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T20:25:20.894Z"
+      "lastOkAt": "2026-12-12T20:40:10.647Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T20:25:20.894Z"
+      "lastOkAt": "2026-12-12T20:40:10.647Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T20:25:20.894Z"
+      "lastOkAt": "2026-12-12T20:40:10.647Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-12T20:25:20.894Z"
+      "lastOkAt": "2026-12-12T20:25:20.894Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-12T20:25:20.894Z"
+      "lastOkAt": "2026-12-12T20:40:10.647Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-12T20:25:20.894Z"
+      "lastOkAt": "2026-12-12T20:40:10.647Z"
     }
   },
   "stories": [
@@ -350,7 +351,7 @@
       "url": "https://www.msn.com/en-us/money/general/virgin-atlantic-says-around-100-customers-affected-by-payment-data-breach-ft-reports/ar-AA2jpZxO",
       "source": "Reuters on MSN",
       "publishedAt": "2026-12-12T06:25:45.000Z",
-      "latestAt": "2026-12-12T16:20:07.000Z",
+      "latestAt": "2026-12-12T19:52:45.000Z",
       "firstSeenAt": "2026-12-12T14:39:18.776Z",
       "outlets": 6,
       "outletNames": [
@@ -878,7 +879,7 @@
       "url": "https://www.adn.com/politics/2026/12/12/alaska-government-payment-system-taken-down-as-precaution-amid-multi-state-cyberattack/",
       "source": "Anchorage Daily News",
       "publishedAt": "2026-12-12T00:18:24.000Z",
-      "latestAt": "2026-12-12T11:37:00.000Z",
+      "latestAt": "2026-12-12T11:47:00.000Z",
       "firstSeenAt": "2026-12-12T00:22:13.028Z",
       "outlets": 3,
       "outletNames": [
@@ -1322,6 +1323,23 @@
       "score": 1.62
     },
     {
+      "id": "423e1ee300fc",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFMtdE9taFlzeTFyLTc2WUpwN3dsU1NvelJDMUhzN3ZMdXRnYjVHZ2VDckNlbTM2QkJ0WWgydjdqdzFkWXAzQlVMU2RoWUtoN3owY2hqYWtPb3pHT3ZjWVhSeE1pVVJ3Q3kxVU56U2ZqaDNDMU8yWE94bVdkNWFISEhhTWVuLWFBMmdERlBHNzBfOVBsSjdPZmtxTE5TNXlnOHFYZUFtbUt2UdIBrwFBVV95cUxQdEgxblFHZXFHZXhxOXdSUUtmYkZXTnFveTZmVmNuMHBucGoweWIyOHRKdnd6YmR2TDVvc0hwY2JPZGZRMEsxNWxJVDkxUllaejlwSUZxN1BXbDNGSHJPdGlaVmlrcktBMENYZWVvdGh6djhQRlZvemhVRFpzWktwMm1hclFGaG90bHJnbGVvdXZxOTltZ19UNnVFMVRyamxMeGU0YjBvVDFwdHlIb0NR?oc=5",
+      "source": "CNBC",
+      "publishedAt": "2026-12-12T09:02:13.000Z",
+      "latestAt": "2026-12-12T15:51:31.000Z",
+      "firstSeenAt": "2026-12-12T20:40:10.647Z",
+      "outlets": 2,
+      "outletNames": [
+        "CNBC",
+        "Reuters"
+      ],
+      "score": 1.61
+    },
+    {
       "id": "4878bd083028",
       "cat": "hacks",
       "kind": "news",
@@ -1433,23 +1451,6 @@
         "UG Diplomat"
       ],
       "score": 1.36
-    },
-    {
-      "id": "60dd2beeec87",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Maryland Declares a State of Emergency Over AI-Powered Cyberattacks",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYTdrekk1clVrOFcxR2h3b0lKZjAwMDlqYUVQcmJrRzN3THlXcU1fWDhjNGhnNTBUVksta25KczlkT2dFQVp5bEpJNFR6S3VicjFzODYtRzFHZU9SOVUtNW9BaExtdVQwRDAzblhEV01aSFRfXzVpdTFmbTA5OVRDaTNIVGtjbUQ2Vnlwd1ozWUYxbkhTSFVEMVQwcVlLZS1yUlQzcg?oc=5",
-      "source": "Business Insider",
-      "publishedAt": "2026-12-11T21:57:00.000Z",
-      "latestAt": "2026-12-11T22:52:00.000Z",
-      "firstSeenAt": "2026-12-12T20:10:04.239Z",
-      "outlets": 2,
-      "outletNames": [
-        "Business Insider",
-        "The Independent"
-      ],
-      "score": 1.26
     },
     {
       "id": "bb2f810e42f9",
@@ -1644,6 +1645,38 @@
       "score": 1.01
     },
     {
+      "id": "54fa3061205d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Poland’s LOT airline hit by data breach as cyberattacks target European carriers",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRTJ3SFV4b0pTOXUycFlMeDVZOElSU3VteDVjVkE1Vmh1dV9VT25zS1JDaFpUbWtDV0paeGo4emptdkhVYndaLUdWYkc5UkxQLXJDQm1vZ3RBTEkxVVFaWWd6UklTbWJLcjN5bVRhS3ZPZmpuaU41NUhKcWVybVQ0TWZUaUJzNjloUkhUZnhSOGU?oc=5",
+      "source": "TVP World",
+      "publishedAt": "2026-12-12T20:32:50.000Z",
+      "latestAt": "2026-12-12T20:32:50.000Z",
+      "firstSeenAt": "2026-12-12T20:40:10.647Z",
+      "outlets": 1,
+      "outletNames": [
+        "TVP World"
+      ],
+      "score": 1
+    },
+    {
+      "id": "e0eddf525e6e",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Data breach at Avant exposes personal information of 11 million people",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY21vV0g0REc2NmRxY21UZWZBZkpxNDFySFZIQkI1Y21vVWlja2lyOF9DUnFneGplUTR5aWlXNXRmS1RwWTQwbGRQOWMxLXVSMnFucXVGT215TUZpdTRZMVhEY2ExeWlCazNDLUp6Vk1qWU5ON05DMVh4MldKbThaVHlTY3BndnVqbVFnWHd5SGpZZDFZVUdaOGtMaUh0cEwtQlE?oc=5",
+      "source": "SC Media",
+      "publishedAt": "2026-12-12T20:32:47.000Z",
+      "latestAt": "2026-12-12T20:32:47.000Z",
+      "firstSeenAt": "2026-12-12T20:40:10.647Z",
+      "outlets": 1,
+      "outletNames": [
+        "SC Media"
+      ],
+      "score": 1
+    },
+    {
       "id": "5ed3d6e712e2",
       "cat": "hacks",
       "kind": "news",
@@ -1704,38 +1737,6 @@
       "outlets": 1,
       "outletNames": [
         "Hackread"
-      ],
-      "score": 1
-    },
-    {
-      "id": "23dd09db589f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "BEACON unemployment system cyberattack Maryland emergency declaration",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXZFdThJMk54UHNTWVFDUkluUHdRMXc0eldHM2ZOa3dHdU5mMmlsclhnclh2cGxoQkF1OUhyUnBnaUdYdWVFUTl2TlNuV3ljRVVneUx2WXd2ajBsY3o4b2s4NWpuZi1UaUIycWg0RUxadkl3THJkak9xTk5vSmc2OTJCTzVnTFlKRkpLM0wyMEE3Nnl5Ulg0MXdjX2cwT0VOUjM4?oc=5",
-      "source": "Startup Fortune",
-      "publishedAt": "2026-12-12T18:42:46.000Z",
-      "latestAt": "2026-12-12T18:42:46.000Z",
-      "firstSeenAt": "2026-12-12T18:54:51.023Z",
-      "outlets": 1,
-      "outletNames": [
-        "Startup Fortune"
-      ],
-      "score": 1
-    },
-    {
-      "id": "881ed767f994",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Saturday Security: Avant Data Breach — Nearly 11 Million People Affected",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTdzQXRVeDVlTVoxY1FNb2dRX0kxVGRNZXFhWEc5UHgtem1uMC1jZ1NTOGtBQU9DazdSVXJxanBOSXlfenBvTk1nZVNqMUZSN25CWUZQVWpqUEZBd1ZhZ3ZrWDBabEhyeTFVTGtZRkc0X0dScW9HRWx5Q3N1V0NSakpla2JFT2Qxb2J6TExpMS1tYUFjR01vNzBRUkpKRFdpNnltUEU2bVJzMXhx?oc=5",
-      "source": "Security Boulevard",
-      "publishedAt": "2026-12-12T18:24:25.000Z",
-      "latestAt": "2026-12-12T18:24:25.000Z",
-      "firstSeenAt": "2026-12-12T18:39:51.844Z",
-      "outlets": 1,
-      "outletNames": [
-        "Security Boulevard"
       ],
       "score": 1
     },
