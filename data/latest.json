@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-13T14:27:56.750Z",
+  "buildTime": "2026-12-13T14:42:48.447Z",
   "etDate": "2026-12-13",
-  "etStamp": "2026-12-13 09:27 ET",
+  "etStamp": "2026-12-13 09:42 ET",
   "score": 74,
   "fired": [
     "flights",
@@ -50,15 +50,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 967,
-  "lastSuccessAt": "2026-12-13T14:27:56.750Z",
+  "headlinesRead": 896,
+  "lastSuccessAt": "2026-12-13T14:42:48.447Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 10,
+    "flights": 9,
     "space": 3,
     "animals": 4,
     "markets": 5,
-    "hacks": 54,
+    "hacks": 55,
     "weather": 4,
     "germs": 4,
     "earth": 4,
@@ -181,20 +181,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 709,
+      "count": 706,
       "error": null,
-      "lastOkAt": "2026-12-13T14:27:56.750Z"
+      "lastOkAt": "2026-12-13T14:42:48.447Z"
     },
     "bing": {
       "ok": true,
-      "count": 226,
-      "error": null,
-      "lastOkAt": "2026-12-13T14:27:56.750Z"
+      "count": 158,
+      "error": "6 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-13T14:42:48.447Z"
     },
     "gdelt": {
       "ok": false,
@@ -206,55 +206,56 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-13T14:27:56.750Z"
+      "lastOkAt": "2026-12-13T14:42:48.447Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T14:27:56.750Z"
+      "lastOkAt": "2026-12-13T14:42:48.447Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T14:27:56.750Z"
+      "lastOkAt": "2026-12-13T14:42:48.447Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-13T14:27:56.750Z"
+      "lastOkAt": "2026-12-13T14:42:48.447Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T14:27:56.750Z"
+      "lastOkAt": "2026-12-13T14:42:48.447Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T14:27:56.750Z"
+      "lastOkAt": "2026-12-13T14:42:48.447Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T14:27:56.750Z"
+      "lastOkAt": "2026-12-13T14:27:56.750Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-13T14:27:56.750Z"
+      "lastOkAt": "2026-12-13T14:42:48.447Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-13T14:27:56.750Z"
+      "lastOkAt": "2026-12-13T14:42:48.447Z"
     }
   },
   "stories": [
@@ -466,24 +467,6 @@
       "score": 2.41
     },
     {
-      "id": "9603d80591c7",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI-assisted hackers breach 81 US government servers in 13 hours",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkZHUzQxQUdUS1hwV19LaWZzOFFYSjBLMzVOWnVaNXZzd1h1cDRheGowQnZMWHpUZHpJb2hSREk0ZmNPTFgxWEFtMnp6MHNQa1gwcUNuUzU3OWgwRTg1VGVQeEVZc0NvVWI2VHBWckd3MXJXWmpLY0ppTzJWZ2xQTkFOVWZhaGRfY2tLUg?oc=5",
-      "source": "Latest news from Azerbaijan",
-      "publishedAt": "2026-12-13T05:45:46.000Z",
-      "latestAt": "2026-12-13T13:45:14.000Z",
-      "firstSeenAt": "2026-12-13T12:42:30.319Z",
-      "outlets": 3,
-      "outletNames": [
-        "Latest news from Azerbaijan",
-        "Altcoin Buzz",
-        "UkrMedia News"
-      ],
-      "score": 2.29
-    },
-    {
       "id": "a6824ddcd039",
       "cat": "animals",
       "kind": "news",
@@ -519,27 +502,21 @@
       "score": 2.18
     },
     {
-      "id": "sig:faa-stop:AUS:2026-12-12",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at AUS (runway construction)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-12T14:39:18.776Z",
-      "latestAt": "2026-12-12T14:39:18.776Z",
-      "firstSeenAt": "2026-12-12T14:39:18.776Z",
-      "outlets": 1,
+      "id": "6f3ce51e3619",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Samsung Electronics Hit by Major Data Breach as Hackers Leak 10GB of Internal Documents",
+      "url": "https://www.ibtimes.sg/samsung-electronics-hit-by-major-data-breach-hackers-leak-10gb-internal-documents-97445",
+      "source": "International Business Times Singapore",
+      "publishedAt": "2026-12-12T17:56:00.000Z",
+      "latestAt": "2026-12-13T07:56:04.000Z",
+      "firstSeenAt": "2026-12-13T08:11:51.590Z",
+      "outlets": 2,
       "outletNames": [
-        "FAA"
+        "International Business Times, Singapore Edition",
+        "International Business Times Singapore"
       ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "AUS",
-        "hub": false,
-        "nationwide": false,
-        "reason": "runway construction"
-      }
+      "score": 2.13
     },
     {
       "id": "f7feab65dbc9",
@@ -558,23 +535,6 @@
         "Urban Acres"
       ],
       "score": 2.16
-    },
-    {
-      "id": "6f3ce51e3619",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Samsung Electronics Hit by Major Data Breach as Hackers Leak 10GB of Internal Documents",
-      "url": "https://www.ibtimes.sg/samsung-electronics-hit-by-major-data-breach-hackers-leak-10gb-internal-documents-97445",
-      "source": "International Business Times Singapore",
-      "publishedAt": "2026-12-12T17:56:00.000Z",
-      "latestAt": "2026-12-13T07:56:04.000Z",
-      "firstSeenAt": "2026-12-13T08:11:51.590Z",
-      "outlets": 2,
-      "outletNames": [
-        "International Business Times, Singapore Edition",
-        "International Business Times Singapore"
-      ],
-      "score": 2.13
     },
     {
       "id": "efec81178ceb",
@@ -646,6 +606,23 @@
       "score": 1.99
     },
     {
+      "id": "a5fb4228152f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "NJ Labor Cyberattack Hits 112; Phone, Paper Claims Stay Open",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZlNzdkIxNlhrZkxjbHlmLUtkSEVRNUZxNXNSLUR2cFhSMHRaR2RteUVrZHFKZi1qNG5OTlVaSERNajFyelE1SjJ6NVFFcWhvS19Qb3l6bklTV0t5T0U0anAxaHRUQ0pzTWMwTDYyNlpsQnVjM2g1RW9sWE1QYVZmOWZaNjR5Mjg?oc=5",
+      "source": "thesunpapers.com",
+      "publishedAt": "2026-12-12T16:37:52.000Z",
+      "latestAt": "2026-12-12T16:37:52.000Z",
+      "firstSeenAt": "2026-12-12T16:54:47.964Z",
+      "outlets": 2,
+      "outletNames": [
+        "thesunpapers.com",
+        "The Sun Newspapers"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "034d246f4fe1",
       "cat": "earth",
       "kind": "news",
@@ -679,6 +656,23 @@
         "Yahoo"
       ],
       "score": 1.76
+    },
+    {
+      "id": "e48ed47c3c6e",
+      "cat": "flights",
+      "kind": "news",
+      "title": "IT system outage: What DGCA told airlines on dealing with possible disruptions — ‘Inform within two hours’",
+      "url": "https://www.livemint.com/news/india/it-system-outage-what-dgca-told-airlines-on-dealing-with-possible-disruptions-inform-within-two-hours-11797153203251.html",
+      "source": "Mint",
+      "publishedAt": "2026-12-13T01:29:00.000Z",
+      "latestAt": "2026-12-13T09:29:28.000Z",
+      "firstSeenAt": "2026-12-13T09:42:11.956Z",
+      "outlets": 2,
+      "outletNames": [
+        "Mint",
+        "Livemint"
+      ],
+      "score": 1.73
     },
     {
       "id": "1da475264953",
@@ -781,6 +775,22 @@
       "score": 1.37
     },
     {
+      "id": "564bb1d0dc52",
+      "cat": "space",
+      "kind": "news",
+      "title": "Asteroid shape can swing nuclear deflection fivefold, Sandia study finds",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM3VIbWVpd3BHb2JzWUtnWE1KNGRnQlhQZG5TaXVvUnRsT25ESllsM0ZnSFREUnRHWU5QeHJrelBKUE5kVVAzNV9nSHB3VDF2dlRlRFpEWXRLTUxOVldsdXFGWWRBUTdUWG03azBQcUo1ejF6S0Q4dE85SmYtUWpXcUlzUmtyd3hiTmt0QjRBWHVMUzAwYUIw?oc=5",
+      "source": "MLQ.ai",
+      "publishedAt": "2026-12-13T14:27:38.000Z",
+      "latestAt": "2026-12-13T14:27:38.000Z",
+      "firstSeenAt": "2026-12-13T14:42:48.447Z",
+      "outlets": 1,
+      "outletNames": [
+        "MLQ.ai"
+      ],
+      "score": 1
+    },
+    {
       "id": "45c1c8cceb48",
       "cat": "grid",
       "kind": "news",
@@ -813,39 +823,6 @@
       "score": 1
     },
     {
-      "id": "fca3a437533a",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Nearly 5,000 without power in St. John the Baptist Parish",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPVzdKOTNaWXlqbU82Sm0yQmw4UXFrOEVYdlQ1cFBRVmhYV1Ntcl9xbjEzUzNJd1gxUkFjaWtfSDQ1akNQSi1NSTdXczFPUFVLcnlIZVNYbU42NkUxTFV3Y2JWM0ZYTHc5RlpkVGdjT2tDUGFfb3drNFZqV295RXhEd1FnUlpnNUdMZExLanpFNHotYTl0bmxYWmVzOUg3TjlSQTRqWU40bU8yS0Z2UnEtZW1fUnNNM3pNdU9uYjAzaWtqWFRyVDhka2FmNDZYVEs4TjRhNkMzU1l5aEVNbTlINFRRbi1jUTFNOGtMVzZNLXhfblBiQXRENjBmSWd5V0IzMGlITGRXT09obmZ3Qll1Ti1qNldCWWZZc1ZfVWxCb2kyVGw5NWt4T2xaVTRGTG05dmdqNDRuOVV3X1U?oc=5",
-      "source": "wwltv.com",
-      "publishedAt": "2026-12-13T13:03:01.000Z",
-      "latestAt": "2026-12-13T13:03:01.000Z",
-      "firstSeenAt": "2026-12-13T13:12:38.420Z",
-      "outlets": 1,
-      "outletNames": [
-        "wwltv.com"
-      ],
-      "score": 1
-    },
-    {
-      "id": "a5fb4228152f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "NJ Labor Cyberattack Hits 112; Phone, Paper Claims Stay Open",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZlNzdkIxNlhrZkxjbHlmLUtkSEVRNUZxNXNSLUR2cFhSMHRaR2RteUVrZHFKZi1qNG5OTlVaSERNajFyelE1SjJ6NVFFcWhvS19Qb3l6bklTV0t5T0U0anAxaHRUQ0pzTWMwTDYyNlpsQnVjM2g1RW9sWE1QYVZmOWZaNjR5Mjg?oc=5",
-      "source": "thesunpapers.com",
-      "publishedAt": "2026-12-12T16:37:52.000Z",
-      "latestAt": "2026-12-12T16:37:52.000Z",
-      "firstSeenAt": "2026-12-12T16:54:47.964Z",
-      "outlets": 2,
-      "outletNames": [
-        "thesunpapers.com",
-        "The Sun Newspapers"
-      ],
-      "score": 1.99
-    },
-    {
       "id": "dcb5363f641c",
       "cat": "hacks",
       "kind": "news",
@@ -862,23 +839,6 @@
         "Yahoo Tech"
       ],
       "score": 1.9
-    },
-    {
-      "id": "e48ed47c3c6e",
-      "cat": "flights",
-      "kind": "news",
-      "title": "IT system outage: What DGCA told airlines on dealing with possible disruptions — ‘Inform within two hours’",
-      "url": "https://www.livemint.com/news/india/it-system-outage-what-dgca-told-airlines-on-dealing-with-possible-disruptions-inform-within-two-hours-11797153203251.html",
-      "source": "Mint",
-      "publishedAt": "2026-12-13T01:29:00.000Z",
-      "latestAt": "2026-12-13T09:29:28.000Z",
-      "firstSeenAt": "2026-12-13T09:42:11.956Z",
-      "outlets": 2,
-      "outletNames": [
-        "Mint",
-        "Livemint"
-      ],
-      "score": 1.73
     },
     {
       "id": "66bd65113f78",
@@ -1158,6 +1118,38 @@
       "score": 1.2
     },
     {
+      "id": "f408fae3fcf9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "ANA Units Halt Member, Other Services over Cyberattack Attempts",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uSkhBM0lBRENJNjktOWJDZFdyLW9EaGI5eENwSnlpczhMcHF1WlE1QUw0dUtQY0xia1l5bXdubDdGMjBEYnJUVUdwZnFEZnlXcGxnMXI5dTFjWXh5Ty1nUjh5QQ?oc=5",
+      "source": "jiji press",
+      "publishedAt": "2026-12-13T14:40:57.000Z",
+      "latestAt": "2026-12-13T14:40:57.000Z",
+      "firstSeenAt": "2026-12-13T14:42:48.447Z",
+      "outlets": 1,
+      "outletNames": [
+        "jiji press"
+      ],
+      "score": 1
+    },
+    {
+      "id": "55a20a3effb4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Marks & Spencer Cyberattack Disrupted Online Services for Weeks",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaTFlU0Q2TTVpZlJlZnBrc0E0NnlJcVZmb1hRM2YxR1pJOFdNNE1nblJZUVlHMEdRZ2NyRjFMcW9MalNORW9JdVZtTTZjZWtmY29tYkxBN2FCY2ZucGJMTVdBQ1l1Z21MNmpYQ2pUc3gxbXVWS2o3REJnMF9JVnkxMEhzZHR2dUlPaWdF?oc=5",
+      "source": "Oz Arab Media",
+      "publishedAt": "2026-12-13T14:31:01.000Z",
+      "latestAt": "2026-12-13T14:31:01.000Z",
+      "firstSeenAt": "2026-12-13T14:42:48.447Z",
+      "outlets": 1,
+      "outletNames": [
+        "Oz Arab Media"
+      ],
+      "score": 1
+    },
+    {
       "id": "5d597679531a",
       "cat": "hacks",
       "kind": "news",
@@ -1186,6 +1178,22 @@
       "outlets": 1,
       "outletNames": [
         "Eurogamer.net"
+      ],
+      "score": 1
+    },
+    {
+      "id": "fca3a437533a",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Nearly 5,000 without power in St. John the Baptist Parish",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPVzdKOTNaWXlqbU82Sm0yQmw4UXFrOEVYdlQ1cFBRVmhYV1Ntcl9xbjEzUzNJd1gxUkFjaWtfSDQ1akNQSi1NSTdXczFPUFVLcnlIZVNYbU42NkUxTFV3Y2JWM0ZYTHc5RlpkVGdjT2tDUGFfb3drNFZqV295RXhEd1FnUlpnNUdMZExLanpFNHotYTl0bmxYWmVzOUg3TjlSQTRqWU40bU8yS0Z2UnEtZW1fUnNNM3pNdU9uYjAzaWtqWFRyVDhka2FmNDZYVEs4TjRhNkMzU1l5aEVNbTlINFRRbi1jUTFNOGtMVzZNLXhfblBiQXRENjBmSWd5V0IzMGlITGRXT09obmZ3Qll1Ti1qNldCWWZZc1ZfVWxCb2kyVGw5NWt4T2xaVTRGTG05dmdqNDRuOVV3X1U?oc=5",
+      "source": "wwltv.com",
+      "publishedAt": "2026-12-13T13:03:01.000Z",
+      "latestAt": "2026-12-13T13:03:01.000Z",
+      "firstSeenAt": "2026-12-13T13:12:38.420Z",
+      "outlets": 1,
+      "outletNames": [
+        "wwltv.com"
       ],
       "score": 1
     },
@@ -1844,22 +1852,6 @@
       "outlets": 1,
       "outletNames": [
         "samaa tv"
-      ],
-      "score": 1
-    },
-    {
-      "id": "41bb539299de",
-      "cat": "space",
-      "kind": "news",
-      "title": "China collects ‘Mini-Moon' asteroid samples, becoming third nation to do so",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFpsNkhXUndpbUFibGZZSlpLVG9SLWIySzNtSUwxTzRTU2RBNkx5TFRVN2xtSWlBd1JOSmZ2akhUc3ZsLXdoTm9QcWNQZXlPbnhNMlp0YUZZXzlEQ05RYjVDWTR3WXduTFlVT1JHRVZJWnpaRzBha2Zaem5BV0VvemVOZk9DMDlIMTBTU3ZHNGpZalloM1dhUEZ4S1hxbnhfVjJ4WFhyTXk?oc=5",
-      "source": "Geo News",
-      "publishedAt": "2026-12-12T14:31:00.000Z",
-      "latestAt": "2026-12-12T14:31:00.000Z",
-      "firstSeenAt": "2026-12-12T14:39:18.776Z",
-      "outlets": 1,
-      "outletNames": [
-        "Geo News"
       ],
       "score": 1
     },
