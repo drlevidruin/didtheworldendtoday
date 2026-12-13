@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "score": 68,
+  "score": 74,
   "fired": [
     "flights",
     "hacks",
@@ -18,10 +18,38 @@
       "key": "asteroid",
       "label": "Asteroid inside 1 lunar distance",
       "points": 8
+    },
+    {
+      "key": "faa",
+      "label": "Ground stop at a major hub",
+      "points": 6
     }
   ],
-  "change": -12,
+  "change": -6,
   "stories": [
+    {
+      "id": "sig:faa-stop:IAH:2026-12-13",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at IAH (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-13T21:43:52.174Z",
+      "latestAt": "2026-12-13T21:43:52.174Z",
+      "firstSeenAt": "2026-12-13T21:43:52.174Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "IAH",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
     {
       "id": "sig:faa-stop:TEB:2026-12-13",
       "cat": "flights",
@@ -87,29 +115,6 @@
       "signal": {
         "type": "faa-ground-stop",
         "airport": "CDW",
-        "hub": false,
-        "nationwide": false,
-        "reason": "VIP"
-      }
-    },
-    {
-      "id": "sig:faa-stop:TEB:2026-12-12",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TEB (VIP)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-12T22:55:31.325Z",
-      "latestAt": "2026-12-12T22:55:31.325Z",
-      "firstSeenAt": "2026-12-12T22:55:31.325Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TEB",
         "hub": false,
         "nationwide": false,
         "reason": "VIP"
@@ -284,6 +289,29 @@
       "score": 1.76
     },
     {
+      "id": "sig:faa-stop:TEB:2026-12-12",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TEB (VIP)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-12T22:55:31.325Z",
+      "latestAt": "2026-12-12T22:55:31.325Z",
+      "firstSeenAt": "2026-12-12T22:55:31.325Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TEB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "VIP"
+      }
+    },
+    {
       "id": "6f3ce51e3619",
       "cat": "hacks",
       "kind": "news",
@@ -371,23 +399,6 @@
       "score": 1.99
     },
     {
-      "id": "e48ed47c3c6e",
-      "cat": "flights",
-      "kind": "news",
-      "title": "IT system outage: What DGCA told airlines on dealing with possible disruptions — ‘Inform within two hours’",
-      "url": "https://www.livemint.com/news/india/it-system-outage-what-dgca-told-airlines-on-dealing-with-possible-disruptions-inform-within-two-hours-11797153203251.html",
-      "source": "Mint",
-      "publishedAt": "2026-12-13T01:29:00.000Z",
-      "latestAt": "2026-12-13T09:29:28.000Z",
-      "firstSeenAt": "2026-12-13T09:42:11.956Z",
-      "outlets": 2,
-      "outletNames": [
-        "Mint",
-        "Livemint"
-      ],
-      "score": 1.73
-    },
-    {
       "id": "da99696e0046",
       "cat": "grid",
       "kind": "news",
@@ -470,6 +481,22 @@
         "Afloat"
       ],
       "score": 1.4
+    },
+    {
+      "id": "791233f1f16a",
+      "cat": "internet",
+      "kind": "news",
+      "title": "IndiGo operations hit by global Microsoft outage on July 19",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGVZTkJIMENZamdWVXY4WXhfWXRyb1RkaC1TQzJabjhtdjBicmNCRXpiOHpXVVFReE1pczIzQkZVcmFsZ3NsYzlQcTh5NElQVDFvQmkxWUJKSGowNHJpdTJJeHc4ek1VblVFaDRuWVdXRjU0NFoxZ1h4amoyUjJyek5JZzdDSFJMcEd3VkxFekxsQQ?oc=5",
+      "source": "https://www.thetraveler.org/",
+      "publishedAt": "2026-12-13T21:10:55.000Z",
+      "latestAt": "2026-12-13T21:10:55.000Z",
+      "firstSeenAt": "2026-12-13T21:43:52.174Z",
+      "outlets": 1,
+      "outletNames": [
+        "https://www.thetraveler.org/"
+      ],
+      "score": 1.39
     },
     {
       "id": "035ee5487b23",
@@ -570,22 +597,6 @@
       "score": 1
     },
     {
-      "id": "2a5f65ce4efb",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with since 11:21 AM EST.",
-      "url": "https://x.com/downdetector/status/2132151530581012886",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-12-13T16:31:53.000Z",
-      "latestAt": "2026-12-13T16:31:53.000Z",
-      "firstSeenAt": "2026-12-13T16:43:05.905Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
-      ],
-      "score": 1
-    },
-    {
       "id": "f7037d723694",
       "cat": "hacks",
       "kind": "news",
@@ -618,6 +629,58 @@
         "The Independent"
       ],
       "score": 1.99
+    },
+    {
+      "id": "8214b32ebc83",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Regional Australia Bank investigates cyberattack and potential data breach",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOamtrLVd3LTc5SHZQV3hPVEZEVnVkQXpCNTJqQ1J6V3otT3NaMEFSRXJvYWpyQU5IUzF5eVZWWjgxUGhQUEhtRnhJUFVoeDFQbFAxaVNZRlk0bmdOQ1prN1h2WjNXV2RNcF8xaVRXOUlLRVVmUnFPUm1kNXZEOTFRXzBzTnNDeXlKcWJURg?oc=5",
+      "source": "Beinsure",
+      "publishedAt": "2026-12-13T19:52:58.000Z",
+      "latestAt": "2026-12-13T21:22:15.000Z",
+      "firstSeenAt": "2026-12-13T21:28:45.374Z",
+      "outlets": 2,
+      "outletNames": [
+        "Beinsure",
+        "Banking Day"
+      ],
+      "score": 1.95
+    },
+    {
+      "id": "9603d80591c7",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AI-assisted hackers breach 81 US government servers in 13 hours",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkZHUzQxQUdUS1hwV19LaWZzOFFYSjBLMzVOWnVaNXZzd1h1cDRheGowQnZMWHpUZHpJb2hSREk0ZmNPTFgxWEFtMnp6MHNQa1gwcUNuUzU3OWgwRTg1VGVQeEVZc0NvVWI2VHBWckd3MXJXWmpLY0ppTzJWZ2xQTkFOVWZhaGRfY2tLUg?oc=5",
+      "source": "Latest news from Azerbaijan",
+      "publishedAt": "2026-12-13T05:45:46.000Z",
+      "latestAt": "2026-12-13T13:45:14.000Z",
+      "firstSeenAt": "2026-12-13T21:43:52.174Z",
+      "outlets": 3,
+      "outletNames": [
+        "Latest news from Azerbaijan",
+        "Altcoin Buzz",
+        "UkrMedia News"
+      ],
+      "score": 1.9
+    },
+    {
+      "id": "e48ed47c3c6e",
+      "cat": "flights",
+      "kind": "news",
+      "title": "IT system outage: What DGCA told airlines on dealing with possible disruptions — ‘Inform within two hours’",
+      "url": "https://www.livemint.com/news/india/it-system-outage-what-dgca-told-airlines-on-dealing-with-possible-disruptions-inform-within-two-hours-11797153203251.html",
+      "source": "Mint",
+      "publishedAt": "2026-12-13T01:29:00.000Z",
+      "latestAt": "2026-12-13T09:29:28.000Z",
+      "firstSeenAt": "2026-12-13T09:42:11.956Z",
+      "outlets": 2,
+      "outletNames": [
+        "Mint",
+        "Livemint"
+      ],
+      "score": 1.73
     },
     {
       "id": "cdd28891951f",
@@ -881,6 +944,38 @@
       "score": 1.2
     },
     {
+      "id": "a2eb5bceb874",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Mississippi DOT probes possible data breach as Pear gang claims 164 TB",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHlWcnlydzJTbmdGZk4zUTVCVEVqX0tjLXI4eTEzVUFpS0tIRFFiRDM1VHlQOU5PcnBmNkxhX2tZV3hndFI5bHN4dTN2emh4ZnZYbXRKRFdSWnpxSlZOY0tVQnBTUG9IalhVc0ZvZXVfaXFEeE5lZlg1OWNZald0ZWYxNkZWLVZOT0JaTy1XSjZsN1ZJb3c?oc=5",
+      "source": "MLQ.ai",
+      "publishedAt": "2026-12-13T21:32:38.000Z",
+      "latestAt": "2026-12-13T21:32:38.000Z",
+      "firstSeenAt": "2026-12-13T21:43:52.174Z",
+      "outlets": 1,
+      "outletNames": [
+        "MLQ.ai"
+      ],
+      "score": 1
+    },
+    {
+      "id": "b511a8975583",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australians urged to have cyberattack plans in place",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWUNWSHdmbGdyWUFXNGJ6a1FKN0pRZDdPWUNhcmhBeGZKZ2M0dU9uMllDQnAyOEVUa25IZkh6ZV82N2xiTDIxRlJTVk1CbzMxTHRYd1EyYk5QZC1PQXIzeldVejJnZGJLMmFScGJGaTI3LWlrQUdxZ2g1eEFhdFNYZUJhcV90c0s5dDg3Z00zQm9SdWFDeEdnbFpyZ1Fwd25wWV9PeURCbUlJVGpLQXowcjE5TjRVNklkQUlXbmc1Z1hPYUoyUFE?oc=5",
+      "source": "Capital Brief",
+      "publishedAt": "2026-12-13T21:29:34.000Z",
+      "latestAt": "2026-12-13T21:29:34.000Z",
+      "firstSeenAt": "2026-12-13T21:43:52.174Z",
+      "outlets": 1,
+      "outletNames": [
+        "Capital Brief"
+      ],
+      "score": 1
+    },
+    {
       "id": "303340b4ab40",
       "cat": "hacks",
       "kind": "news",
@@ -893,22 +988,6 @@
       "outlets": 1,
       "outletNames": [
         "ImmigCanada Immigration Consulting Services"
-      ],
-      "score": 1
-    },
-    {
-      "id": "8214b32ebc83",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Regional Australia Bank investigates cyberattack and potential data breach",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOamtrLVd3LTc5SHZQV3hPVEZEVnVkQXpCNTJqQ1J6V3otT3NaMEFSRXJvYWpyQU5IUzF5eVZWWjgxUGhQUEhtRnhJUFVoeDFQbFAxaVNZRlk0bmdOQ1prN1h2WjNXV2RNcF8xaVRXOUlLRVVmUnFPUm1kNXZEOTFRXzBzTnNDeXlKcWJURg?oc=5",
-      "source": "Beinsure",
-      "publishedAt": "2026-12-13T21:22:15.000Z",
-      "latestAt": "2026-12-13T21:22:15.000Z",
-      "firstSeenAt": "2026-12-13T21:28:45.374Z",
-      "outlets": 1,
-      "outletNames": [
-        "Beinsure"
       ],
       "score": 1
     },
@@ -935,7 +1014,7 @@
       "title": "Data Breach Website Blog Form",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKMDBxcEVaNkNPZi1raHRDVlpKOTA3U0RaX24wTjJYRHJMdU5nY3A1VmlyRkJ5OVEzazVWQ1hIcV9teXo4Tzlqdkswbk9pQ3BhWUV3NC00VWRuWG5wLTRLNF9ubHdOaFp4bzJiOC1vdGtBZXB3TXJhdi11VkdKQQ?oc=5",
       "source": "Strauss Borrelli PLLC",
-      "publishedAt": "2026-12-13T21:06:38.000Z",
+      "publishedAt": "2026-12-13T21:05:13.000Z",
       "latestAt": "2026-12-13T21:06:38.000Z",
       "firstSeenAt": "2026-12-13T21:13:43.740Z",
       "outlets": 1,
@@ -1021,6 +1100,22 @@
       "outlets": 1,
       "outletNames": [
         "bdnews24.com"
+      ],
+      "score": 1
+    },
+    {
+      "id": "2a5f65ce4efb",
+      "cat": "internet",
+      "kind": "x",
+      "title": "User reports indicate problems with since 11:21 AM EST.",
+      "url": "https://x.com/downdetector/status/2132151530581012886",
+      "source": "@downdetector on X",
+      "publishedAt": "2026-12-13T16:31:53.000Z",
+      "latestAt": "2026-12-13T16:31:53.000Z",
+      "firstSeenAt": "2026-12-13T16:43:05.905Z",
+      "outlets": 1,
+      "outletNames": [
+        "@downdetector on X"
       ],
       "score": 1
     },
@@ -1477,86 +1572,6 @@
       "quietReason": "headline mentions flood"
     },
     {
-      "id": "aff298c1c8f0",
-      "cat": "markets",
-      "kind": "news",
-      "title": "4 penny stocks plunge up to 73% in six months",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMHgxdUZHS2wzbFMydzRhRkZDT19HX0JJVklHZkNtVjd4VHB1eWFBQS00VHd6dHpUYl9CdGxLUDNPR0JySzRmNWtKckkzbEhURjNaSThWZHNSSEQ1TUdVVDY0bXNUaEV3eGJ6cU5ELUFnNV85cXFoTTA0Z1BBeDFnVWUwV1ozeUhWV2V3ZVUxQ0NpMkZCTHVCbUJrTmN4dTl1QWFPaG5wVkQyTTJ3RUgtQm1aUlJXMHM?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-13T04:44:35.000Z",
-      "latestAt": "2026-12-13T08:31:31.000Z",
-      "firstSeenAt": "2026-12-13T04:56:25.438Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Economic Times"
-      ],
-      "score": 1
-    },
-    {
-      "id": "5a7f9582346c",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Is Outlook Down Right Now? 3 Ways to Check in a Minute",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01VWp5Zk1IcGREb3hvaFZYVlhRNk1mVDN1X3RVZkpSSk51LUVGaWlndTE1cGMweWN2SFBxSmNoN0k0SGxnQUpjSEU0TEdyMWR6aHVBdTdhYXlFa0dU?oc=5",
-      "source": "Digital Boom",
-      "publishedAt": "2026-12-13T04:29:40.000Z",
-      "latestAt": "2026-12-13T04:29:40.000Z",
-      "firstSeenAt": "2026-12-13T04:41:31.118Z",
-      "outlets": 1,
-      "outletNames": [
-        "Digital Boom"
-      ],
-      "score": 1
-    },
-    {
-      "id": "0d95fd89e0e9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "3 held in AI-enabled Rs 26-crore cyberattack on fintech company",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS3p0UTB5bWN1N0ZfdGwwc0NwUVFsR1pHdGdvQk5iNF9sRGRDX21veXpLY01kYTRwQUxZUEhIWS03ZjBDUnJwSl9nQTFhN05Ic3V3eFI4bzJzSVNSRWJlYjVFTUljSHNuY2c2SG5oa0xJVVRHUjBmd1hTU3JyOFVRSGdOdFdIbmp3UC0xVF9ITjd2V05FQmZmVGE5X2JXaVhYUE44a3Q1c0xodmFmNTYzdV91TTlHOFQ2Q0d1aUlYN2TSAc4BQVVfeXFMTUh5Q3FzTWo5RHpEYnlJTGx1OFF1X200eml2cWp4aVQ2WFA3YWtJa01tTTF0bVlJemNyNnRCdy1tVTh2TE5RNXBwcWdzdDVieC1VMkM1eWdtT3lTdXE5Z2N1UnZ5blNyYnkwOHpMMXpjaFdONDY2b19vVU5pZ2lEbUF5anRtUGZaSnJ1NDVFOF9YcnV6V1dINGd3MVBuZVRzRERMR3V0Skc0VXFqVEllaDBwbkJGUm5xaWZKcGQ2NzRvbU80Qmxpc1o2SEhEMVE?oc=5",
-      "source": "The New Indian Express",
-      "publishedAt": "2026-12-13T04:26:58.000Z",
-      "latestAt": "2026-12-13T04:26:58.000Z",
-      "firstSeenAt": "2026-12-13T04:41:31.118Z",
-      "outlets": 1,
-      "outletNames": [
-        "The New Indian Express"
-      ],
-      "score": 1
-    },
-    {
-      "id": "936e6d96175d",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Amadeus outage disrupts over 100 Japan flights and Hong Kong check-in",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzhQYXptbVVWaTNaN0lOZDJXbDdlZ24wOGhvWndxRTIwLXRRX3FSTVBOc2pJM2FLN0dnbG1HbE95djltRjJMZTVubWRNbThEY055d05TT1RBYmF1ampfNkRMLTY4Tmg5TFV4LXBWanJjNGxjdXYta3FOQVBHd3JoUEk2UnVKMmQ1MG9SZEJxNkJKVW95Wlp1R1kxbVZBM2M?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-12-13T04:10:53.000Z",
-      "latestAt": "2026-12-13T04:10:53.000Z",
-      "firstSeenAt": "2026-12-13T04:26:18.284Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2a6ee93d2f86",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australia Cyberattacks: One Every 6 Minutes, 15 Firms Hit",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXBERkI1RmtfSkVCXzFTMS04bG5wUkwyemVtRktxYkpNM3Z0YUlGakg5WEpJTU5WVlZZVVVrZmxrN0RpaER4U1pFVlFhd2E4Uko4ZmV1UUxIbnhoYWNXdUVPWUUzcFZ5N3k5LXZuYmhSMnFpSlZxY05PcFpUZXNaaFhfenN4NjZfLXVUN1hMbjNYM3ZTdnc?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-12-13T03:55:53.000Z",
-      "latestAt": "2026-12-13T03:55:59.000Z",
-      "firstSeenAt": "2026-12-13T04:11:27.229Z",
-      "outlets": 1,
-      "outletNames": [
-        "shattered.io"
-      ],
-      "score": 1
-    },
-    {
       "id": "1d0ae7af38ca",
       "cat": "germs",
       "kind": "news",
@@ -1703,5 +1718,5 @@
       "score": 0.66
     }
   ],
-  "updatedAt": "2026-12-13T21:28:45.374Z"
+  "updatedAt": "2026-12-13T21:43:52.174Z"
 }
