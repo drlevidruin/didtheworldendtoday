@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "score": 72,
+  "score": 80,
   "fired": [
     "flights",
     "hacks",
@@ -16,12 +16,17 @@
   ],
   "bumps": [
     {
+      "key": "asteroid",
+      "label": "Asteroid inside 1 lunar distance",
+      "points": 8
+    },
+    {
       "key": "faa",
       "label": "Ground stop at a major hub",
       "points": 6
     }
   ],
-  "change": 12,
+  "change": 20,
   "stories": [
     {
       "id": "sig:faa-stop:EWR:2026-12-12",
@@ -94,6 +99,30 @@
         "CyberSecurityNews"
       ],
       "score": 3.71
+    },
+    {
+      "id": "sig:asteroid:2026-XT4:2026-12-13",
+      "cat": "space",
+      "kind": "signal",
+      "title": "Asteroid 2026 XT4 passes at 0.59 lunar distances, about the size of a bus",
+      "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XT4",
+      "source": "NASA/JPL",
+      "publishedAt": "2026-12-13T00:10:46.244Z",
+      "latestAt": "2026-12-13T00:10:46.244Z",
+      "firstSeenAt": "2026-12-13T00:10:46.244Z",
+      "outlets": 1,
+      "outletNames": [
+        "NASA/JPL"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "asteroid",
+        "des": "2026 XT4",
+        "ld": 0.59,
+        "sizeM": 10.1,
+        "size": "a bus",
+        "at": "2026-12-14T01:00:00.000Z"
+      }
     },
     {
       "id": "sig:faa-stop:CDW:2026-12-12",
@@ -264,24 +293,6 @@
       "score": 1.52
     },
     {
-      "id": "a10b91f667d6",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Major cold snap headed to Central Florida",
-      "url": "https://www.wftv.com/news/local/cold-front-brings-rainfall-sharp-cooldown-central-florida/KYAUUBPCWND4DND7EF2LZQSTXI/",
-      "source": "WFTV",
-      "publishedAt": "2026-12-12T11:50:00.000Z",
-      "latestAt": "2026-12-12T11:50:00.000Z",
-      "firstSeenAt": "2026-12-12T12:23:58.060Z",
-      "outlets": 1,
-      "outletNames": [
-        "WFTV"
-      ],
-      "trending": 200,
-      "trendTerm": "orlando weather",
-      "score": 1.39
-    },
-    {
       "id": "sig:faa-stop:TEB:2026-12-12",
       "cat": "flights",
       "kind": "signal",
@@ -395,6 +406,24 @@
       "outletNames": [
         "TheTravel"
       ],
+      "score": 1.39
+    },
+    {
+      "id": "a10b91f667d6",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Major cold snap headed to Central Florida",
+      "url": "https://www.wftv.com/news/local/cold-front-brings-rainfall-sharp-cooldown-central-florida/KYAUUBPCWND4DND7EF2LZQSTXI/",
+      "source": "WFTV",
+      "publishedAt": "2026-12-12T11:50:00.000Z",
+      "latestAt": "2026-12-12T11:50:00.000Z",
+      "firstSeenAt": "2026-12-12T12:23:58.060Z",
+      "outlets": 1,
+      "outletNames": [
+        "WFTV"
+      ],
+      "trending": 200,
+      "trendTerm": "orlando weather",
       "score": 1.39
     },
     {
@@ -549,7 +578,7 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXp4VTlYQ3dUdDEyMUlMWGhadjdQSlVNSUFXTVYzYnFOeldrXzVsQVc3RXJsZE43aVUzdWxIdXoyWlZXRmJsNU11Z3BVRF80TDZVSUhqX1kzTFNfOHA2WnZ1cDBJQjBsR3JLekRoeFljOG04NFJaUkVkaHNuYVVtdERIZ3dDTHpDa2RQTkEwQ1ZKeWxpTTNRbzZyWE9zaU5ucUw5RGgtSQ?oc=5",
       "source": "samaa tv",
       "publishedAt": "2026-12-12T17:43:49.000Z",
-      "latestAt": "2026-12-12T19:52:30.000Z",
+      "latestAt": "2026-12-12T21:35:35.000Z",
       "firstSeenAt": "2026-12-12T17:54:45.651Z",
       "outlets": 1,
       "outletNames": [
@@ -570,22 +599,6 @@
       "outlets": 1,
       "outletNames": [
         "Geo News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "7b220d33a919",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Blast So Powerful It Triggered 2.8 Magnitude Earthquake: Shocking Footages Emerge Of Serbia's Factory Explosion",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRTBoZXRKMVFSVjBKb3d6ektfVktabzF5SUx5ZXlSZk5fNnlIeWtURnI5RWdHZHZvREhqaDVocFEtSm1sMzhKd3FVdVRZOU5kdzRfYW9ZOUpiT0gxTFRWTnlpSWRtNTU2TklVUlJOQ2R1U3VuUFlCcUEwS29wZkU1OVk5ekdBcWxWam00aGVtUXZ1UFlwbDRqZmJMUmw4RHQyUFVSY0VFakFsZTNvWF9ybEVJamFsSm5fZWYzWTB3SkxpMjd0enc?oc=5",
-      "source": "NDTV Profit",
-      "publishedAt": "2026-12-12T13:36:17.000Z",
-      "latestAt": "2026-12-12T13:36:17.000Z",
-      "firstSeenAt": "2026-12-12T13:54:08.532Z",
-      "outlets": 1,
-      "outletNames": [
-        "NDTV Profit"
       ],
       "score": 1
     },
@@ -681,6 +694,25 @@
         "paddleyourownkanoo.com"
       ],
       "score": 2.51
+    },
+    {
+      "id": "c1603e17bb51",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Deloitte cyberattack: Hackers access US employees’ payroll records, personal data exposed",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMTVGNXFyZWZELUZyMkVFYlNzZ0d5WkxlZ3ktd2gzalhOOXR4SkJfeVVEeGFmeEhkOW11X010OU9PR3RpMVdCOFJlRGM4d0I3MGp5N2dPTTZYYUdtLW9YM0FhLUJkOVc3c2dXbWU2aGlzZGRoM0QxZmFmUmFSRGFXb2JGM1kyeHBoMXZYRk1BRUsyYjVVaHBLbERnSmV5bHFTNXRSNk5WdGpERjhPenJwTnBYVDU5MXhYb0xvTXhaclBXeDI1TkxKaVhXUW1QcFhEc0ZFQVgyb9IB3AFBVV95cUxNbVBJQ0RJcFRaejZCTmxMYTJ0ZmZxWmhlQ2FSY3lKN2JQVGh4WWc2VkdpY3NObnVpaTBxT1djdXY1TG1UNENFcUZuTnBEMXhQX1lWanVWZThRT0JCaVl1cXRqNXNqb1lGVldLWTNBbXpGYld4U09OQ2tiY2U4RW1wMElYamlhczIxTmg0VjZNNkFIZGxBT2NfeDZpelZRUmRrc3hKNm1GN01VS0d2MjdIZGdRNFhaQ3R3ci1qNGhOdi1Hb05jemFVNldvQnQzQWJUWkNqalRtcS16eHZO?oc=5",
+      "source": "The Statesman",
+      "publishedAt": "2026-12-12T09:25:00.000Z",
+      "latestAt": "2026-12-12T11:43:52.000Z",
+      "firstSeenAt": "2026-12-13T00:10:46.244Z",
+      "outlets": 4,
+      "outletNames": [
+        "The Statesman",
+        "Zee Business",
+        "WION",
+        "digital terminal"
+      ],
+      "score": 2.26
     },
     {
       "id": "082ddc370365",
@@ -938,6 +970,23 @@
       "score": 1.69
     },
     {
+      "id": "43ffb3f8c859",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHFZQThrdEhDTkpieDhuYjFBVk5zMjFYRzUwS1B0S1VMVXRoWFR6blRYazlxYmM5ZUJ3TlYyS3dvbnFULXppaGFJRVJub1FxWEZ0Z0tVRHlOdmxZcjNkekZPVzJYT2hiY0FBLUdiM3dHZjhIQzkwMnZnX2FDWXJXUXBFMGxpYVY2Y2ZHQ2pVbWZnYkpoVDNRdDFnSGw5bnZXclJCTm05WjFLSG91anRNRWpWR2RIUWtURzQ0?oc=5",
+      "source": "CNA",
+      "publishedAt": "2026-12-12T13:42:21.000Z",
+      "latestAt": "2026-12-12T13:43:44.000Z",
+      "firstSeenAt": "2026-12-13T00:10:46.244Z",
+      "outlets": 2,
+      "outletNames": [
+        "CNA",
+        "Reuters"
+      ],
+      "score": 1.65
+    },
+    {
       "id": "c992f36055c7",
       "cat": "hacks",
       "kind": "news",
@@ -1151,6 +1200,22 @@
       "score": 1.21
     },
     {
+      "id": "3546ea4bcaa3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Samsung could be facing a major data breach involving thousands of internal files",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mUTFtbEgyanFwMk9NMUM3OWQ3WjkxYjR3ZU9NLXBidDBZMld6dm16UkZmNkpmVWlLWG1CZlB1alRId2hXOGtIdjlKWk1UNVBwTW8tRFVLeGpFVk1iOGRjMTRqNTlFUElwNlQ0bkRDb0tERFRxWDgxNHpVNE8?oc=5",
+      "source": "Digital Trends",
+      "publishedAt": "2026-12-12T15:32:30.000Z",
+      "latestAt": "2026-12-12T15:32:30.000Z",
+      "firstSeenAt": "2026-12-13T00:10:46.244Z",
+      "outlets": 1,
+      "outletNames": [
+        "Digital Trends"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "33647dd29682",
       "cat": "hacks",
       "kind": "news",
@@ -1302,7 +1367,7 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zWEVXN2tvdlpCbHdVZ0JaWXNOZGZ3dDBBMnZINEsxZlZBcjVJRW9yOHlpRDE3VkczSGJqRUlYOFRnendwTUEzRjBTR2lYVWlaUkE4bmtnYlNoNTlmbk5QRl9jOGY2ZTdnZFRUeHFDZWRoU09GUnBCc3ZWT05iOU0?oc=5",
       "source": "Quartz",
       "publishedAt": "2026-12-12T22:30:54.000Z",
-      "latestAt": "2026-12-12T22:30:54.000Z",
+      "latestAt": "2026-12-13T00:00:54.000Z",
       "firstSeenAt": "2026-12-12T22:40:25.331Z",
       "outlets": 1,
       "outletNames": [
@@ -1391,6 +1456,22 @@
       "score": 1
     },
     {
+      "id": "7b220d33a919",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Blast So Powerful It Triggered 2.8 Magnitude Earthquake: Shocking Footages Emerge Of Serbia's Factory Explosion",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRTBoZXRKMVFSVjBKb3d6ektfVktabzF5SUx5ZXlSZk5fNnlIeWtURnI5RWdHZHZvREhqaDVocFEtSm1sMzhKd3FVdVRZOU5kdzRfYW9ZOUpiT0gxTFRWTnlpSWRtNTU2TklVUlJOQ2R1U3VuUFlCcUEwS29wZkU1OVk5ekdBcWxWam00aGVtUXZ1UFlwbDRqZmJMUmw4RHQyUFVSY0VFakFsZTNvWF9ybEVJamFsSm5fZWYzWTB3SkxpMjd0enc?oc=5",
+      "source": "NDTV Profit",
+      "publishedAt": "2026-12-12T13:36:17.000Z",
+      "latestAt": "2026-12-12T13:36:17.000Z",
+      "firstSeenAt": "2026-12-12T13:54:08.532Z",
+      "outlets": 1,
+      "outletNames": [
+        "NDTV Profit"
+      ],
+      "score": 1
+    },
+    {
       "id": "baecb0945558",
       "cat": "markets",
       "kind": "news",
@@ -1473,22 +1554,6 @@
       "score": 1
     },
     {
-      "id": "2b0bf71b1486",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with Rocket League since 6:03 PM EST.",
-      "url": "https://x.com/downdetector/status/2131890031585362113",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-12-12T23:12:46.000Z",
-      "latestAt": "2026-12-12T23:12:46.000Z",
-      "firstSeenAt": "2026-12-12T23:40:35.983Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "7be8e7b9289d",
       "cat": "weather",
       "kind": "news",
@@ -1539,22 +1604,6 @@
       "score": 0.99
     },
     {
-      "id": "207100d19876",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Names, contact details of 500,000 Ryanair passengers exposed in cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ1UtbTExek9LTVlVSVFmbEx3MTd6SlVHMVh4VVlrdTBRN09EbWg0azI4Z1Jhb0N6OXFhMDVxT2w2ZnZxdGdzLUpnZGtWRnVaMzZiaERaVVNZQmVTMnotV2c2MS00b0pYYmRxRE5PZjRYQkxsT1lBTkRaRkxuSkFIdEtPYjM2RHdybUh5YUxHZUVRWXliN3kxcjVWYVFzS3U0dVhFcWU0R0psOU84Q0ZVdzVYRmRQSXc3VHlCSnYtYWxhTzBSb2NpU3lYc25KM3ZOUXdaZWNtZlFUOVJv0gHiAUFVX3lxTE92VFlJN01ad0FxbTNMUV9meWZQRmtWeUZKXzV5cEhMaVktMF9uaW56MWdRSmpKZFZuNDl1TWViZ3BucXBRQ19EclNaU0Ezc3ZMU3lMa0ZpQXdhMEpUb0lLb3Q5WGNzMEhYX2ZpOFp6UEcxRkJ1TTFOSy0zM0JCTmZQWTFPTlE1NlpEcGJPVURINE1sTHh1Z1NQM2ZRVmtTQjd5OWR0WnM0cERTZm9UUDNBTmktT1gxYWJpaWk3RFc1eE9wNjVjT21oS1BLMHN1NGVYc19tZ2FGaFIzdGxNalM3VkE?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-12T04:03:00.000Z",
-      "latestAt": "2026-12-12T04:03:00.000Z",
-      "firstSeenAt": "2026-12-12T04:52:47.708Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Times of India"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "73c4461fda41",
       "cat": "germs",
       "kind": "news",
@@ -1583,22 +1632,6 @@
       "outlets": 1,
       "outletNames": [
         "Planete-info"
-      ],
-      "score": 0.98
-    },
-    {
-      "id": "8be6cc31e329",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Woolworths Shelves Thin Out as Stores Feel Cyberattack Effects",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlRvN3c4a0tkSkZoY0JCbUtTYVRxRmNnWmRlWE42Z2l2UWxUTlNpb204WVVibTRtRnJYcHJ2cGdGeXU1VThIazliQkxmU3JIWUEtQ2pwMG9UVEp6aU5sb015WHhCY3lVRzZrY0xKeWNYb1pkZ2Z5MjNhNy05Q3RORS1heEJ4dmZKM1R2aWVLMEgyQjRKQnJsN3Z5N2F5cDZpOTF3dUpOa0hIRXY1LTZXeWlSaw?oc=5",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-12T03:56:00.000Z",
-      "latestAt": "2026-12-12T03:56:00.000Z",
-      "firstSeenAt": "2026-12-12T04:52:47.708Z",
-      "outlets": 1,
-      "outletNames": [
-        "Bloomberg"
       ],
       "score": 0.98
     },
@@ -1649,22 +1682,6 @@
         "UA.NEWS"
       ],
       "score": 0.96
-    },
-    {
-      "id": "202c9728a473",
-      "cat": "germs",
-      "kind": "news",
-      "title": "France Restricts Poultry as Bird Flu Cases Rise Across Europe",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1la1I3TWdPazZOdnJvTDV4N3N2aXlKR1dkMTlrTGU3dUw4bmRmaDd6UzdySmFnQ0dNcG1LVDRGaG5kRXFDYTBJcEFUel9QR3dQREVzOXNZZVZidnlYQ3I5X01veDNsX3RZYm84?oc=5",
-      "source": "cwibc.co.id",
-      "publishedAt": "2026-12-12T21:11:00.000Z",
-      "latestAt": "2026-12-12T21:11:00.000Z",
-      "firstSeenAt": "2026-12-12T23:55:47.407Z",
-      "outlets": 1,
-      "outletNames": [
-        "cwibc.co.id"
-      ],
-      "score": 0.95
     },
     {
       "id": "192ea1deb35b",
@@ -1731,5 +1748,5 @@
       "score": 0.82
     }
   ],
-  "updatedAt": "2026-12-12T23:55:47.407Z"
+  "updatedAt": "2026-12-13T00:10:46.244Z"
 }
