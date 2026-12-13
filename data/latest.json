@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-13T04:56:25.438Z",
-  "etDate": "2026-12-12",
-  "etStamp": "2026-12-12 23:56 ET",
+  "buildTime": "2026-12-13T05:11:24.684Z",
+  "etDate": "2026-12-13",
+  "etStamp": "2026-12-13 00:11 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -29,14 +29,16 @@
       "points": 6
     }
   ],
-  "change": 20,
+  "change": 0,
   "yesterday": {
-    "date": "2026-12-11",
-    "score": 60,
+    "date": "2026-12-12",
+    "score": 80,
     "fired": [
       "flights",
       "hacks",
       "internet",
+      "space",
+      "sun",
       "earth",
       "markets",
       "grid",
@@ -49,13 +51,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 990,
-  "lastSuccessAt": "2026-12-13T04:56:25.438Z",
+  "headlinesRead": 1008,
+  "lastSuccessAt": "2026-12-13T05:11:24.684Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 8,
+    "flights": 7,
     "space": 4,
-    "hacks": 54,
+    "hacks": 55,
     "animals": 5,
     "germs": 4,
     "sun": 4,
@@ -170,13 +172,11 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "Blast at Serbia explosives factory kills 11 and injures more than 1,700"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
@@ -188,15 +188,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 747,
+      "count": 748,
       "error": null,
-      "lastOkAt": "2026-12-13T04:56:25.438Z"
+      "lastOkAt": "2026-12-13T05:11:24.684Z"
     },
     "bing": {
       "ok": true,
-      "count": 209,
+      "count": 226,
       "error": null,
-      "lastOkAt": "2026-12-13T04:56:25.438Z"
+      "lastOkAt": "2026-12-13T05:11:24.684Z"
     },
     "gdelt": {
       "ok": false,
@@ -208,37 +208,37 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-13T04:56:25.438Z"
+      "lastOkAt": "2026-12-13T05:11:24.684Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T04:56:25.438Z"
+      "lastOkAt": "2026-12-13T05:11:24.684Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T04:56:25.438Z"
+      "lastOkAt": "2026-12-13T05:11:24.684Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-13T04:56:25.438Z"
+      "lastOkAt": "2026-12-13T05:11:24.684Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T04:56:25.438Z"
+      "lastOkAt": "2026-12-13T05:11:24.684Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T04:56:25.438Z"
+      "lastOkAt": "2026-12-13T05:11:24.684Z"
     },
     "x": {
       "ok": true,
@@ -251,13 +251,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-13T04:56:25.438Z"
+      "lastOkAt": "2026-12-13T05:11:24.684Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-13T04:56:25.438Z"
+      "lastOkAt": "2026-12-13T05:11:24.684Z"
     }
   },
   "stories": [
@@ -282,29 +282,6 @@
         "hub": true,
         "nationwide": false,
         "reason": "air show"
-      }
-    },
-    {
-      "id": "sig:faa-stop:SAN:2026-12-12",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SAN (airport volume)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-12T05:07:51.899Z",
-      "latestAt": "2026-12-12T05:07:51.899Z",
-      "firstSeenAt": "2026-12-12T05:07:51.899Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SAN",
-        "hub": true,
-        "nationwide": false,
-        "reason": "airport volume"
       }
     },
     {
@@ -355,6 +332,29 @@
       }
     },
     {
+      "id": "sig:faa-stop:TEB:2026-12-12",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TEB (VIP)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-12T22:55:31.325Z",
+      "latestAt": "2026-12-12T22:55:31.325Z",
+      "firstSeenAt": "2026-12-12T22:55:31.325Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TEB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "VIP"
+      }
+    },
+    {
       "id": "bd16b3d94e36",
       "cat": "hacks",
       "kind": "news",
@@ -364,7 +364,7 @@
       "publishedAt": "2026-12-12T06:25:45.000Z",
       "latestAt": "2026-12-12T21:39:07.000Z",
       "firstSeenAt": "2026-12-12T14:39:18.776Z",
-      "outlets": 7,
+      "outlets": 8,
       "outletNames": [
         "StreetInsider",
         "Global Banking & Finance Review",
@@ -372,10 +372,11 @@
         "Devdiscourse",
         "TradingView",
         "@Reuters on X",
-        "101 WIXX"
+        "101 WIXX",
+        "SRN News"
       ],
       "xUrl": "https://x.com/Reuters/status/2131786184422576179",
-      "score": 3.29
+      "score": 3.45
     },
     {
       "id": "2f30224959a9",
@@ -524,29 +525,6 @@
         "Cebu Daily News on MSN"
       ],
       "score": 1.69
-    },
-    {
-      "id": "sig:faa-stop:TEB:2026-12-12",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TEB (VIP)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-12T22:55:31.325Z",
-      "latestAt": "2026-12-12T22:55:31.325Z",
-      "firstSeenAt": "2026-12-12T22:55:31.325Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TEB",
-        "hub": false,
-        "nationwide": false,
-        "reason": "VIP"
-      }
     },
     {
       "id": "sig:faa-stop:AUS:2026-12-12",
@@ -763,6 +741,22 @@
       "score": 1.21
     },
     {
+      "id": "0e13591fad1c",
+      "cat": "flights",
+      "kind": "news",
+      "title": "US air passenger complaints are now key to airline scrutiny over nationwide ground stop under one-off DOT policy",
+      "url": "https://www.msn.com/en-us/news/other/us-air-passenger-complaints-are-now-key-to-airline-scrutiny-over-nationwide-ground-stop-under-one-off-dot-policy/ar-AA2jriCa",
+      "source": "TheTravel on MSN",
+      "publishedAt": "2026-12-12T07:23:08.000Z",
+      "latestAt": "2026-12-12T15:23:08.000Z",
+      "firstSeenAt": "2026-12-12T15:39:25.435Z",
+      "outlets": 1,
+      "outletNames": [
+        "TheTravel"
+      ],
+      "score": 1.21
+    },
+    {
       "id": "fa1ef2615d4c",
       "cat": "internet",
       "kind": "news",
@@ -877,23 +871,6 @@
         "paddleyourownkanoo.com"
       ],
       "score": 2.51
-    },
-    {
-      "id": "082ddc370365",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Bill Gates Warns Massive AI-Fueled Cyberattacks Will Ramp Up as He’s Pressed on ‘Nightmare Scenario’",
-      "url": "https://www.mediaite.com/media/tv/bill-gates-warns-massive-ai-fueled-cyberattacks-will-ramp-up-as-hes-pressed-on-nightmare-scenario/",
-      "source": "Mediaite",
-      "publishedAt": "2026-12-12T05:01:00.000Z",
-      "latestAt": "2026-12-12T10:01:00.000Z",
-      "firstSeenAt": "2026-12-12T18:24:59.877Z",
-      "outlets": 2,
-      "outletNames": [
-        "Mediaite",
-        "Yahoo"
-      ],
-      "score": 2.17
     },
     {
       "id": "c1603e17bb51",
@@ -1349,22 +1326,6 @@
       "score": 1.21
     },
     {
-      "id": "0e13591fad1c",
-      "cat": "flights",
-      "kind": "news",
-      "title": "US air passenger complaints are now key to airline scrutiny over nationwide ground stop under one-off DOT policy",
-      "url": "https://www.msn.com/en-us/news/other/us-air-passenger-complaints-are-now-key-to-airline-scrutiny-over-nationwide-ground-stop-under-one-off-dot-policy/ar-AA2jriCa",
-      "source": "TheTravel on MSN",
-      "publishedAt": "2026-12-12T07:23:08.000Z",
-      "latestAt": "2026-12-12T15:23:08.000Z",
-      "firstSeenAt": "2026-12-12T15:39:25.435Z",
-      "outlets": 1,
-      "outletNames": [
-        "TheTravel"
-      ],
-      "score": 1.21
-    },
-    {
       "id": "07f19545bde4",
       "cat": "hacks",
       "kind": "news",
@@ -1443,6 +1404,22 @@
         "International Business Times, Singapore Edition"
       ],
       "score": 1.05
+    },
+    {
+      "id": "2c853953c801",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Indiana’s unemployment insurance system targeted during nationwide cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0dVWVpNZXpFdndPeU9GNlhLeWJOQldJZURlVHFEZEZvU1JlRDZrUU16c3ZiSkNjenFkM3A2c0JfRDFNNFJhRlFQeUdZeDl2MnVMb0pxUWpzNGVCTjExR1ctUjd6QnFrdmRqb0I1V2RpZFAxcnRRNWJ2V1IxQ0N4YnJfZFdsZ0tWT01LREZkOFpuWGNkUEVOWWRuOFBrYzJXLXNzTElfeGN6bU5fWFh3dUJqaTY1WVHSAbwBQVVfeXFMTTJXWmpxaUpNM29qUFJRellfTDN4cUV6SXRwRk1kUGlhQzA3WHlCZC1qVV9wN19nLURGd3BNdUptOTFYaVo2aDFFM3l5SG5LRUlNOXo5eDZPa1V2Vmw1XzJpYkVKWnB2c2xkZFV6QVBadk5YN19oSk1FR21Sa01VMWZhTUFBR2hrMWk3bS0xTko3TkNsQXBwaC1LVG8ybFAxZHRmM1EtOVdoTmFsNS1RckNORF94UUJVNGRTekU?oc=5",
+      "source": "Eyewitness News (WEHT/WTVW)",
+      "publishedAt": "2026-12-12T13:54:25.000Z",
+      "latestAt": "2026-12-12T13:54:25.000Z",
+      "firstSeenAt": "2026-12-13T05:11:24.684Z",
+      "outlets": 1,
+      "outletNames": [
+        "Eyewitness News (WEHT/WTVW)"
+      ],
+      "score": 1.04
     },
     {
       "id": "738cc6f26b59",
@@ -1829,6 +1806,38 @@
       "score": 1
     },
     {
+      "id": "cf346a2fc521",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Manchester Power Outage Cuts Electricity to 263 Properties",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nQjVNYTFfWDZ5V3RwblVFWHRmOVRZNDgwOFZwSlJ2VC0wUmg4a0VFcnQ2NG5PbFVkM09LeGYxYTdVLVNHMk9KV3ByWkJCU1J5VG1URVBlTzFHSmZTUjV4S1AtVHYwMVhFa3Q5LTJRRVo?oc=5",
+      "source": "Demokratis.co.id",
+      "publishedAt": "2026-12-13T04:48:29.000Z",
+      "latestAt": "2026-12-13T04:48:29.000Z",
+      "firstSeenAt": "2026-12-13T05:11:24.684Z",
+      "outlets": 1,
+      "outletNames": [
+        "Demokratis.co.id"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "cbfd525b0ff3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hundreds of Scots join Asos legal action after hackers accessed personal information",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2RmczYtUkN2RUkzYzlIeHJNdHZTanFyNUJFenI2MTFVSUNjUVRNVEtkVEJBOWgzYWN6LW9ubmt3OHRXNU85MGYzQXpTYlVYWFRmS3hCaUo0SF9Tcm8wQnFIbVVfNVJvVWRCa1dLWHl1SzNUOEd5YlVNT3JoQldQYkVwQ2JHOFNTTE5GbEFTb21zUdIBlwFBVV95cUxQUEg0OWptS0EtT0ZhZ0hMUHctSVRMVENqenl4clBkamZkbC1ORUxZbTAzU0E4M0RzaS1wbHRpTFM0QUppczBUTEtSdzdMak5jTGYxVWhHS29yWlk5VTVRR2c1RnhWZXg1d0h4WXcxMkhYbEhNOG1hdlVydUI2ZU5tR0xTRFd2ZVdoUjNFRDRQanpmOTh2TU5v?oc=5",
+      "source": "Daily Record",
+      "publishedAt": "2026-12-13T04:30:00.000Z",
+      "latestAt": "2026-12-13T04:30:00.000Z",
+      "firstSeenAt": "2026-12-13T05:11:24.684Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Record"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "4bcf8ddfddea",
       "cat": "grid",
       "kind": "news",
@@ -1909,22 +1918,6 @@
         "Around Prague"
       ],
       "score": 0.99
-    },
-    {
-      "id": "41da2a2a2096",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Ratlam Power Cut: Four-Hour Electricity Shutdown on Sunday, Over 25 Areas",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelJtU3FoUXFCdm1wekVqZzg0dzJFME10dFotNWo2TmtBNDktakRVaHcwOEdhOHVFSWpKUmt2YnNpSk1udlM0VXdjTjdMMDdnRzlBS0N5T1hSaTJ6YXhtSk1oMHVGaWQ5TzNGQUNsM3JJMTBDVTJQR3N6TGNVMjNkSHRvVmlxNzlock5rc3FWZFNwSnFodGx0YW1LUkpMdw?oc=5",
-      "source": "Udaipur Kiran",
-      "publishedAt": "2026-12-13T02:08:27.000Z",
-      "latestAt": "2026-12-13T02:08:27.000Z",
-      "firstSeenAt": "2026-12-13T03:11:11.404Z",
-      "outlets": 1,
-      "outletNames": [
-        "Udaipur Kiran"
-      ],
-      "score": 0.98
     },
     {
       "id": "4ee4e22b5039",
