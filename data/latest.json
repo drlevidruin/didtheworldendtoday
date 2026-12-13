@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-13T02:26:01.729Z",
+  "buildTime": "2026-12-13T02:41:11.289Z",
   "etDate": "2026-12-12",
-  "etStamp": "2026-12-12 21:26 ET",
+  "etStamp": "2026-12-12 21:41 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -49,16 +49,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 969,
-  "lastSuccessAt": "2026-12-13T02:26:01.729Z",
+  "headlinesRead": 341,
+  "lastSuccessAt": "2026-12-13T02:41:11.289Z",
   "rollingFallback": false,
   "cats": {
     "flights": 6,
     "hacks": 57,
     "space": 4,
+    "animals": 4,
     "germs": 4,
     "internet": 4,
-    "animals": 4,
     "sun": 4,
     "markets": 4,
     "weather": 4,
@@ -170,31 +170,33 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Serbia declares three days of mourning after explosives factory blast kills 11 and injures over 1,770"
+      ]
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 765,
-      "error": null,
-      "lastOkAt": "2026-12-13T02:26:01.729Z"
+      "count": 72,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
+      "lastOkAt": "2026-12-13T02:41:11.289Z"
     },
     "bing": {
       "ok": true,
-      "count": 170,
-      "error": "7 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-13T02:26:01.729Z"
+      "count": 235,
+      "error": null,
+      "lastOkAt": "2026-12-13T02:41:11.289Z"
     },
     "gdelt": {
       "ok": false,
@@ -206,56 +208,55 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-13T02:26:01.729Z"
+      "lastOkAt": "2026-12-13T02:41:11.289Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T02:26:01.729Z"
+      "lastOkAt": "2026-12-13T02:41:11.289Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T02:26:01.729Z"
+      "lastOkAt": "2026-12-13T02:41:11.289Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-13T02:26:01.729Z"
+      "lastOkAt": "2026-12-13T02:41:11.289Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T02:26:01.729Z"
+      "lastOkAt": "2026-12-13T02:41:11.289Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T02:26:01.729Z"
+      "lastOkAt": "2026-12-13T02:41:11.289Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T01:40:55.565Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-13T02:41:11.289Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-13T02:26:01.729Z"
+      "lastOkAt": "2026-12-13T02:41:11.289Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-13T02:26:01.729Z"
+      "lastOkAt": "2026-12-13T02:41:11.289Z"
     }
   },
   "stories": [
@@ -402,6 +403,27 @@
       "score": 3.29
     },
     {
+      "id": "2f30224959a9",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Man-Eating Tiger That Escaped From Vandalur Zoo \"Safely Recaptured Alive\"",
+      "url": "https://www.ndtv.com/india-news/man-eating-tiger-that-escaped-from-vandalur-zoo-safely-recaptured-alive-12456272",
+      "source": "NDTV",
+      "publishedAt": "2026-12-12T16:00:00.000Z",
+      "latestAt": "2026-12-12T18:37:00.000Z",
+      "firstSeenAt": "2026-12-13T00:25:48.950Z",
+      "outlets": 6,
+      "outletNames": [
+        "NDTV",
+        "The Times of India on MSN",
+        "The New Indian Express on MSN",
+        "thedailyjagran.com",
+        "Scroll.in",
+        "The Week"
+      ],
+      "score": 3.08
+    },
+    {
       "id": "78fbb82a5974",
       "cat": "hacks",
       "kind": "news",
@@ -459,40 +481,6 @@
       "score": 1.95
     },
     {
-      "id": "2f30224959a9",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Man-Eating Tiger That Escaped From Vandalur Zoo \"Safely Recaptured Alive\"",
-      "url": "https://www.ndtv.com/india-news/man-eating-tiger-that-escaped-from-vandalur-zoo-safely-recaptured-alive-12456272",
-      "source": "NDTV",
-      "publishedAt": "2026-12-12T16:16:00.000Z",
-      "latestAt": "2026-12-12T16:31:40.000Z",
-      "firstSeenAt": "2026-12-13T00:25:48.950Z",
-      "outlets": 2,
-      "outletNames": [
-        "NDTV",
-        "The Times of India on MSN"
-      ],
-      "score": 1.73
-    },
-    {
-      "id": "b3dd2f96dfae",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Escaped tiger recaptured alive at Vandalur Zoo after eight-day search",
-      "url": "https://www.msn.com/en-in/news/other/escaped-tiger-recaptured-alive-at-vandalur-zoo-after-eight-day-search/ar-AA2jqp48",
-      "source": "The New Indian Express on MSN",
-      "publishedAt": "2026-12-12T17:44:49.000Z",
-      "latestAt": "2026-12-12T17:53:00.000Z",
-      "firstSeenAt": "2026-12-13T02:10:58.725Z",
-      "outlets": 2,
-      "outletNames": [
-        "The New Indian Express on MSN",
-        "thedailyjagran.com"
-      ],
-      "score": 1.72
-    },
-    {
       "id": "75c00368c23d",
       "cat": "sun",
       "kind": "news",
@@ -525,6 +513,23 @@
         "KELOLAND.com"
       ],
       "score": 1.7
+    },
+    {
+      "id": "861bd59811ce",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Hawkish Fed Signals Trigger Dollar Rally and Market Sell-Off",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtd1ZxeGFEd09qSFptQmdZV2ZRVkY1Zk1SWnl1YkRuQ2FXWlRoTFo2cjhkYm1fX282bVhEWk1NZjR5VlQ1dUxHdEN5dmNrNVRNeVppdllfYWFVOXM3QVRuMlNxcjE5Uk0?oc=5",
+      "source": "cwibc.co.id",
+      "publishedAt": "2026-12-12T04:07:31.000Z",
+      "latestAt": "2026-12-12T04:14:45.000Z",
+      "firstSeenAt": "2026-12-12T15:09:29.434Z",
+      "outlets": 2,
+      "outletNames": [
+        "cwibc.co.id",
+        "Limapagi"
+      ],
+      "score": 1.63
     },
     {
       "id": "sig:faa-stop:TEB:2026-12-12",
@@ -627,23 +632,6 @@
         "Chronicle Live"
       ],
       "score": 2.57
-    },
-    {
-      "id": "861bd59811ce",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Hawkish Fed Signals Trigger Dollar Rally and Market Sell-Off",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtd1ZxeGFEd09qSFptQmdZV2ZRVkY1Zk1SWnl1YkRuQ2FXWlRoTFo2cjhkYm1fX282bVhEWk1NZjR5VlQ1dUxHdEN5dmNrNVRNeVppdllfYWFVOXM3QVRuMlNxcjE5Uk0?oc=5",
-      "source": "cwibc.co.id",
-      "publishedAt": "2026-12-12T04:07:31.000Z",
-      "latestAt": "2026-12-12T04:14:45.000Z",
-      "firstSeenAt": "2026-12-12T15:09:29.434Z",
-      "outlets": 2,
-      "outletNames": [
-        "cwibc.co.id",
-        "Limapagi"
-      ],
-      "score": 1.63
     },
     {
       "id": "0e13591fad1c",
@@ -836,6 +824,22 @@
       "outlets": 1,
       "outletNames": [
         "The Watchers - Watching the world evolve and transform"
+      ],
+      "score": 1
+    },
+    {
+      "id": "8b3745a2e16d",
+      "cat": "grid",
+      "kind": "news",
+      "title": "‘Large bird’ causes widespread power outages in Northern Virginia",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZl9BUV9JdWF5cnZRb21rWGJKZ3I0aEstRjg3bnFuWEFYVW1zQi1zTTRKMDRyNzJ6cUFhRHdBNjc1THJlM3BhanVXZlc3dHVubmo3ZVNlNmpkR0ZBOXhtcFFtMXdmc3ZQYjlJZ1czdV8wcTloWjdYc3ZGdHFqbVFvOGxxMlQ5YzZHNnRjQ3VyekVpNWp4eDFnZ1lVRVVtU2c?oc=5",
+      "source": "WTOP News",
+      "publishedAt": "2026-12-12T18:51:27.000Z",
+      "latestAt": "2026-12-12T18:51:27.000Z",
+      "firstSeenAt": "2026-12-12T18:54:51.023Z",
+      "outlets": 1,
+      "outletNames": [
+        "WTOP News"
       ],
       "score": 1
     },
@@ -1332,22 +1336,6 @@
       "score": 1.38
     },
     {
-      "id": "3459c24bf884",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Massive Cyberattack Leaks Passport Data Of World Leaders Including PM Modi's: Report",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHFtVlF0WHhzSGpqNmdzdVRfV2VrQ2E1aWwwenZUVnhHdzgwc3gyVzRJVlRUYVJxVXE0ajVqa0QzM1dDelRNb19tMXB4cEwtQkdsMzBSU0dfUkN2N08zb0Y0VnZqTDByaVNuaEFtQlJqQnJyc0ZXQkdrcWVTR1liSzNnRGJXb3VCb1FjLTU2cGdOVGs4MS1rX043c1JFMFR1bHBOLUc1UFlOMG55SnU5M0E1X0xhTDk4dzgxRk43YXR5QQ?oc=5",
-      "source": "NDTV Profit",
-      "publishedAt": "2026-12-12T02:29:47.000Z",
-      "latestAt": "2026-12-12T02:29:47.000Z",
-      "firstSeenAt": "2026-12-12T03:37:37.946Z",
-      "outlets": 1,
-      "outletNames": [
-        "NDTV Profit"
-      ],
-      "score": 1.37
-    },
-    {
       "id": "31c6f31566f1",
       "cat": "hacks",
       "kind": "news",
@@ -1685,22 +1673,6 @@
       "score": 1
     },
     {
-      "id": "8b3745a2e16d",
-      "cat": "grid",
-      "kind": "news",
-      "title": "‘Large bird’ causes widespread power outages in Northern Virginia",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZl9BUV9JdWF5cnZRb21rWGJKZ3I0aEstRjg3bnFuWEFYVW1zQi1zTTRKMDRyNzJ6cUFhRHdBNjc1THJlM3BhanVXZlc3dHVubmo3ZVNlNmpkR0ZBOXhtcFFtMXdmc3ZQYjlJZ1czdV8wcTloWjdYc3ZGdHFqbVFvOGxxMlQ5YzZHNnRjQ3VyekVpNWp4eDFnZ1lVRVVtU2c?oc=5",
-      "source": "WTOP News",
-      "publishedAt": "2026-12-12T18:51:27.000Z",
-      "latestAt": "2026-12-12T18:51:27.000Z",
-      "firstSeenAt": "2026-12-12T18:54:51.023Z",
-      "outlets": 1,
-      "outletNames": [
-        "WTOP News"
-      ],
-      "score": 1
-    },
-    {
       "id": "cbbb8b897fb3",
       "cat": "earth",
       "kind": "news",
@@ -1761,6 +1733,22 @@
       "outlets": 1,
       "outletNames": [
         "Report.az"
+      ],
+      "score": 1
+    },
+    {
+      "id": "db4744c3f1dd",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "LG Energy Solution Cyberattack: 87 Hours Down, Chips Next?",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaFVha3dwU0lWRmpYeVJqZ0FtcWNVangzcXJrbzhhckZHY2h6SUJUMWNqZ2N6LXZOSHJSVi1XWE1HWUtWQkU2cHpXcFU3TXF0RDdHSXVCRHFHaml5d3R4ZG1BUElGUklySF9zNTN1cHptNmVlZjRUbTEzY0hWdE9idU9hSG1ud3ExWEtZSVh0WUNqQWV4Qkw4TXdObw?oc=5",
+      "source": "shattered.io",
+      "publishedAt": "2026-12-12T04:00:49.000Z",
+      "latestAt": "2026-12-12T04:00:49.000Z",
+      "firstSeenAt": "2026-12-12T04:07:42.350Z",
+      "outlets": 1,
+      "outletNames": [
+        "shattered.io"
       ],
       "score": 1
     },
@@ -1961,6 +1949,22 @@
         "karlobag"
       ],
       "score": 0.86
+    },
+    {
+      "id": "119e83d7906f",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+      "source": "BBC",
+      "publishedAt": "2026-12-12T16:00:00.000Z",
+      "latestAt": "2026-12-12T16:00:00.000Z",
+      "firstSeenAt": "2026-12-13T02:41:11.289Z",
+      "outlets": 1,
+      "outletNames": [
+        "BBC"
+      ],
+      "score": 0.82
     },
     {
       "id": "b35755495b85",
