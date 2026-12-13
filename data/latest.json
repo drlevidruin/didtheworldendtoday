@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-13T00:40:54.028Z",
+  "buildTime": "2026-12-13T00:55:45.311Z",
   "etDate": "2026-12-12",
-  "etStamp": "2026-12-12 19:40 ET",
+  "etStamp": "2026-12-12 19:55 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -49,21 +49,22 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 563,
-  "lastSuccessAt": "2026-12-13T00:40:54.028Z",
+  "headlinesRead": 1061,
+  "lastSuccessAt": "2026-12-13T00:55:45.311Z",
   "rollingFallback": false,
   "cats": {
     "flights": 6,
-    "hacks": 57,
+    "hacks": 56,
     "space": 4,
     "germs": 4,
     "internet": 4,
     "sun": 4,
     "markets": 5,
-    "grid": 4,
     "weather": 4,
+    "grid": 4,
     "earth": 4,
-    "animals": 4
+    "animals": 4,
+    "ai": 1
   },
   "vital": {
     "quake": {
@@ -188,80 +189,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 296,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 5 of 26 queries)",
-      "lastOkAt": "2026-12-13T00:40:54.028Z"
+      "count": 785,
+      "error": null,
+      "lastOkAt": "2026-12-13T00:55:45.311Z"
     },
     "bing": {
       "ok": true,
-      "count": 234,
+      "count": 243,
       "error": null,
-      "lastOkAt": "2026-12-13T00:40:54.028Z"
+      "lastOkAt": "2026-12-13T00:55:45.311Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-12T22:25:35.580Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-13T00:40:54.028Z"
+      "lastOkAt": "2026-12-13T00:55:45.311Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T00:40:54.028Z"
+      "lastOkAt": "2026-12-13T00:55:45.311Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T00:40:54.028Z"
+      "lastOkAt": "2026-12-13T00:55:45.311Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-13T00:40:54.028Z"
+      "lastOkAt": "2026-12-13T00:55:45.311Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-13T00:40:54.028Z"
+      "lastOkAt": "2026-12-13T00:55:45.311Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T00:40:54.028Z"
+      "lastOkAt": "2026-12-13T00:55:45.311Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T00:40:54.028Z"
+      "lastOkAt": "2026-12-13T00:40:54.028Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-13T00:40:54.028Z"
+      "lastOkAt": "2026-12-13T00:55:45.311Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-13T00:40:54.028Z"
+      "lastOkAt": "2026-12-13T00:55:45.311Z"
     }
   },
   "stories": [
@@ -513,21 +515,22 @@
       "score": 1.63
     },
     {
-      "id": "6389f58d214b",
-      "cat": "grid",
+      "id": "a10b91f667d6",
+      "cat": "weather",
       "kind": "news",
-      "title": "Trouble in paradise: Power outages plague US Virgin Islands",
-      "url": "https://www.yahoo.com/news/us/articles/trouble-paradise-power-outages-plague-110151958.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-12T03:01:00.000Z",
-      "latestAt": "2026-12-12T05:14:02.000Z",
-      "firstSeenAt": "2026-12-12T17:24:41.439Z",
-      "outlets": 2,
+      "title": "Major cold snap headed to Central Florida",
+      "url": "https://www.wftv.com/news/local/cold-front-brings-rainfall-sharp-cooldown-central-florida/KYAUUBPCWND4DND7EF2LZQSTXI/",
+      "source": "WFTV",
+      "publishedAt": "2026-12-12T11:50:00.000Z",
+      "latestAt": "2026-12-12T11:50:00.000Z",
+      "firstSeenAt": "2026-12-12T12:23:58.060Z",
+      "outlets": 1,
       "outletNames": [
-        "Yahoo",
-        "USA TODAY on MSN"
+        "WFTV"
       ],
-      "score": 1.52
+      "trending": 200,
+      "trendTerm": "orlando weather",
+      "score": 1.39
     },
     {
       "id": "sig:faa-stop:TEB:2026-12-12",
@@ -576,6 +579,27 @@
       }
     },
     {
+      "id": "78fbb82a5974",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+      "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-12T06:02:00.000Z",
+      "latestAt": "2026-12-12T12:53:00.000Z",
+      "firstSeenAt": "2026-12-12T18:54:51.023Z",
+      "outlets": 6,
+      "outletNames": [
+        "Al Jazeera",
+        "Firstpost",
+        "MLQ.ai",
+        "AOL",
+        "The Times of Israel",
+        "CNA"
+      ],
+      "score": 2.82
+    },
+    {
       "id": "56d01af25b9a",
       "cat": "hacks",
       "kind": "news",
@@ -593,41 +617,24 @@
       "score": 2.79
     },
     {
-      "id": "2c9302ac30b0",
+      "id": "3cc2c37c676c",
       "cat": "hacks",
       "kind": "news",
-      "title": "CrowdStrike Links Chinese Hackers to 290 Global Targets",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SeWhlTkFTa2M4ZEZsSmtVUTNNa1lHMmp0b1pLNlhnSVFLby15YkJ0NHNhY0pGcDRFNVhPYktja05JUHZzN04xZmwwX3hVLTZRNEhJeXgwTkM0U1pjUmM3YWV2R3gwZTdOQUhpSWI5QldYeDdPdlVaag?oc=5",
-      "source": "Limapagi",
-      "publishedAt": "2026-12-12T00:41:16.000Z",
-      "latestAt": "2026-12-12T00:43:48.000Z",
-      "firstSeenAt": "2026-12-12T01:07:16.368Z",
-      "outlets": 2,
+      "title": "Warning bigger breaches coming as state battles cyber attack tsunami",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYmRuRUNPR0ZGUnY1NzZSS1lpUER2c1Z4UTNjX2c4TTB3QVRTZ2l5WUNyS3pWMm9zNDd5N2JiaUVNcm5XWUFZbU9LczdlSlp1SnpoMVZGV1lDdDRpOW1vNEZaQnVZN3h6WnRiS3J3bTY4MGIzTmQ0NUkzaUZsdjcwdFhTRmtrX1dLU0ZlR1FYOFRIRG5MdWNkVnVYcnFVQmw5ZVppRjREV1hKeTdNZlU3ZXpWczZPcWdDUll6UGNVbFhoVkhiWHZhZFdiekVlanB2cnAtNjM0QzAwWjRtZUJUTW9FdE94YS1RUUpyanhtanRwUzVmX2dVX25iTkRpWkNaaVZIVkwyTlFFazZYMUNkY3dtelVKVG5u?oc=5",
+      "source": "Townsville Bulletin",
+      "publishedAt": "2026-12-12T11:02:46.000Z",
+      "latestAt": "2026-12-12T11:07:54.000Z",
+      "firstSeenAt": "2026-12-12T11:08:49.925Z",
+      "outlets": 3,
       "outletNames": [
-        "Limapagi",
-        "cwibc.co.id"
+        "Townsville Bulletin",
+        "The Courier Mail",
+        "Gold Coast Bulletin"
       ],
-      "score": 2.78
-    },
-    {
-      "id": "78fbb82a5974",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
-      "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-12T06:02:00.000Z",
-      "latestAt": "2026-12-12T12:22:36.000Z",
-      "firstSeenAt": "2026-12-12T18:54:51.023Z",
-      "outlets": 5,
-      "outletNames": [
-        "Al Jazeera",
-        "Firstpost",
-        "MLQ.ai",
-        "AOL",
-        "The Times of Israel"
-      ],
-      "score": 2.61
+      "score": 2.58,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "0e13591fad1c",
@@ -643,24 +650,6 @@
       "outletNames": [
         "TheTravel"
       ],
-      "score": 1.39
-    },
-    {
-      "id": "a10b91f667d6",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Major cold snap headed to Central Florida",
-      "url": "https://www.wftv.com/news/local/cold-front-brings-rainfall-sharp-cooldown-central-florida/KYAUUBPCWND4DND7EF2LZQSTXI/",
-      "source": "WFTV",
-      "publishedAt": "2026-12-12T11:50:00.000Z",
-      "latestAt": "2026-12-12T11:50:00.000Z",
-      "firstSeenAt": "2026-12-12T12:23:58.060Z",
-      "outlets": 1,
-      "outletNames": [
-        "WFTV"
-      ],
-      "trending": 200,
-      "trendTerm": "orlando weather",
       "score": 1.39
     },
     {
@@ -840,24 +829,20 @@
       "score": 1
     },
     {
-      "id": "3cc2c37c676c",
-      "cat": "hacks",
+      "id": "7b220d33a919",
+      "cat": "earth",
       "kind": "news",
-      "title": "Warning bigger breaches coming as state battles cyber attack tsunami",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYmRuRUNPR0ZGUnY1NzZSS1lpUER2c1Z4UTNjX2c4TTB3QVRTZ2l5WUNyS3pWMm9zNDd5N2JiaUVNcm5XWUFZbU9LczdlSlp1SnpoMVZGV1lDdDRpOW1vNEZaQnVZN3h6WnRiS3J3bTY4MGIzTmQ0NUkzaUZsdjcwdFhTRmtrX1dLU0ZlR1FYOFRIRG5MdWNkVnVYcnFVQmw5ZVppRjREV1hKeTdNZlU3ZXpWczZPcWdDUll6UGNVbFhoVkhiWHZhZFdiekVlanB2cnAtNjM0QzAwWjRtZUJUTW9FdE94YS1RUUpyanhtanRwUzVmX2dVX25iTkRpWkNaaVZIVkwyTlFFazZYMUNkY3dtelVKVG5u?oc=5",
-      "source": "Townsville Bulletin",
-      "publishedAt": "2026-12-12T11:02:46.000Z",
-      "latestAt": "2026-12-12T11:07:54.000Z",
-      "firstSeenAt": "2026-12-12T11:08:49.925Z",
-      "outlets": 3,
+      "title": "Blast So Powerful It Triggered 2.8 Magnitude Earthquake: Shocking Footages Emerge Of Serbia's Factory Explosion",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRTBoZXRKMVFSVjBKb3d6ektfVktabzF5SUx5ZXlSZk5fNnlIeWtURnI5RWdHZHZvREhqaDVocFEtSm1sMzhKd3FVdVRZOU5kdzRfYW9ZOUpiT0gxTFRWTnlpSWRtNTU2TklVUlJOQ2R1U3VuUFlCcUEwS29wZkU1OVk5ekdBcWxWam00aGVtUXZ1UFlwbDRqZmJMUmw4RHQyUFVSY0VFakFsZTNvWF9ybEVJamFsSm5fZWYzWTB3SkxpMjd0enc?oc=5",
+      "source": "NDTV Profit",
+      "publishedAt": "2026-12-12T13:36:17.000Z",
+      "latestAt": "2026-12-12T13:36:17.000Z",
+      "firstSeenAt": "2026-12-12T13:54:08.532Z",
+      "outlets": 1,
       "outletNames": [
-        "Townsville Bulletin",
-        "The Courier Mail",
-        "Gold Coast Bulletin"
+        "NDTV Profit"
       ],
-      "score": 2.58,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
+      "score": 1
     },
     {
       "id": "89654bf73906",
@@ -1257,6 +1242,23 @@
       "score": 1.52
     },
     {
+      "id": "fb3b6d6db7c6",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Deloitte US payroll records accessed in September cyberattack, employee data compromised",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaklJX0VraDBSam9VLW5va3BpVFctMlRuWVh5V1Z1UDZtQVlXNWVaTEZqeUl4aWxJOXZBcjZoYjBibEo3cWpyYkwwUDhyUG9Ybm9oUzhDMjZMeGl2N3p1cVVuU3ZwNDFxMUdVbzZEcmZRbFNmdjYtdFNoYXVaUVctM3JXT2dna2dhTjBiRG51T2NEbkJyU0dScHJoM2dzcmlLZXItVVV5bW1kOEZBeTVRdFVWU01FajZqcDJSZERvZi02WGszT0F1UXRJdUIwb2xIa0VkRHZTTHN2ak3SAeABQVVfeXFMTnhJT2pFdDJvNmZOZG9pLXhyZGpncmRxZm9lUlBlbUlYb0NwWmxIMWp4eEhjaW9qUlB0UFdMM2Nhd1RyV1QwVGtWMXZlRWxlQTdEV3JaaEFGd3dpUkl2b2dwZEZQNU9NYi1BZHVWRVFyTXlWaDBIRWJ6Nzg2Z1JWd1JheXFSb3ZHY0JETlc5SFcwUThIcjcyTE1tR05MbTdXR29zdUEwNmlIRVJ0S0FwM1R2YUFYd2ZDdHVSN193cnVvby1ZaU5FekZKZU1RNElkelB0QXhPWTRyaGhNZnhjYUY?oc=5",
+      "source": "Storyboard18",
+      "publishedAt": "2026-12-12T07:31:02.000Z",
+      "latestAt": "2026-12-12T08:23:44.000Z",
+      "firstSeenAt": "2026-12-13T00:55:45.311Z",
+      "outlets": 2,
+      "outletNames": [
+        "Storyboard18",
+        "https://www.big4news.com/"
+      ],
+      "score": 1.42
+    },
+    {
       "id": "9605bdbafb9a",
       "cat": "hacks",
       "kind": "news",
@@ -1351,6 +1353,23 @@
         "UG Diplomat"
       ],
       "score": 1.36
+    },
+    {
+      "id": "ecebb7640a7c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Maryland Declares State of Emergency After AI-Driven Cyberattack Takes Down Unemployment Portal",
+      "url": "https://thetechhacker.com/news/maryland-state-of-emergency-beacon-unemployment-cyberattack/",
+      "source": "Thetechhacker",
+      "publishedAt": "2026-12-12T04:11:00.000Z",
+      "latestAt": "2026-12-12T09:48:00.000Z",
+      "firstSeenAt": "2026-12-13T00:55:45.311Z",
+      "outlets": 2,
+      "outletNames": [
+        "WBAL-TV",
+        "Thetechhacker"
+      ],
+      "score": 1.31
     },
     {
       "id": "d28e2814c62e",
@@ -1529,22 +1548,6 @@
       "score": 1.03
     },
     {
-      "id": "5793a611ad00",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "CrowdStrike Links Chinese Hackers to Global AI Espionage Campaign",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOMkRsRE9VQzZYUnN6ZUlEa0xUU01kb1U3RnUzY0JIbUVoTjR0c0pzMWE0Q3lFQVN0amVrTWdHTUplTGR2ZXBGOTdGN0Rwb3kyOUpBYzJSczQySHpUZjM1VndDajQ1YVU?oc=5",
-      "source": "Peradaban.id",
-      "publishedAt": "2026-12-12T00:42:06.000Z",
-      "latestAt": "2026-12-12T00:42:06.000Z",
-      "firstSeenAt": "2026-12-12T17:24:41.439Z",
-      "outlets": 1,
-      "outletNames": [
-        "Peradaban.id"
-      ],
-      "score": 1.01
-    },
-    {
       "id": "5ed3d6e712e2",
       "cat": "hacks",
       "kind": "news",
@@ -1637,22 +1640,6 @@
       "outlets": 1,
       "outletNames": [
         "SC Media"
-      ],
-      "score": 1
-    },
-    {
-      "id": "7b220d33a919",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Blast So Powerful It Triggered 2.8 Magnitude Earthquake: Shocking Footages Emerge Of Serbia's Factory Explosion",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRTBoZXRKMVFSVjBKb3d6ektfVktabzF5SUx5ZXlSZk5fNnlIeWtURnI5RWdHZHZvREhqaDVocFEtSm1sMzhKd3FVdVRZOU5kdzRfYW9ZOUpiT0gxTFRWTnlpSWRtNTU2TklVUlJOQ2R1U3VuUFlCcUEwS29wZkU1OVk5ekdBcWxWam00aGVtUXZ1UFlwbDRqZmJMUmw4RHQyUFVSY0VFakFsZTNvWF9ybEVJamFsSm5fZWYzWTB3SkxpMjd0enc?oc=5",
-      "source": "NDTV Profit",
-      "publishedAt": "2026-12-12T13:36:17.000Z",
-      "latestAt": "2026-12-12T13:36:17.000Z",
-      "firstSeenAt": "2026-12-12T13:54:08.532Z",
-      "outlets": 1,
-      "outletNames": [
-        "NDTV Profit"
       ],
       "score": 1
     },
@@ -1853,22 +1840,6 @@
       "score": 0.98
     },
     {
-      "id": "8be6cc31e329",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Woolworths Shelves Thin Out as Stores Feel Cyberattack Effects",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlRvN3c4a0tkSkZoY0JCbUtTYVRxRmNnWmRlWE42Z2l2UWxUTlNpb204WVVibTRtRnJYcHJ2cGdGeXU1VThIazliQkxmU3JIWUEtQ2pwMG9UVEp6aU5sb015WHhCY3lVRzZrY0xKeWNYb1pkZ2Z5MjNhNy05Q3RORS1heEJ4dmZKM1R2aWVLMEgyQjRKQnJsN3Z5N2F5cDZpOTF3dUpOa0hIRXY1LTZXeWlSaw?oc=5",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-12T03:56:00.000Z",
-      "latestAt": "2026-12-12T03:56:00.000Z",
-      "firstSeenAt": "2026-12-12T04:52:47.708Z",
-      "outlets": 1,
-      "outletNames": [
-        "Bloomberg"
-      ],
-      "score": 0.98
-    },
-    {
       "id": "b6aa46047d3e",
       "cat": "animals",
       "kind": "news",
@@ -1917,6 +1888,24 @@
       "score": 0.96
     },
     {
+      "id": "fa9cef5a468c",
+      "cat": "grid",
+      "kind": "news",
+      "title": "ONS points to wildfires as the initial cause of the blackout that hit the Northern region.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaFpld0tMZ2lwbW5PME40bHEwWWEyTzREeDR0UFVQdjMweE5QM01SU0NWZ1IyNk9BQ2hVNUZNQjZBdk8yeG1HMUU0a05mX3J6RjhUNXFPTDV4Z0lZMnJ5TU51WFk0Tmk4LXpNZ1ZmWEJpa2VNYVBpcExYMHVnMmpUZkp1bUZkNGJVNzlFdERFcTM0SWxKTnc?oc=5",
+      "source": "Canal Solar",
+      "publishedAt": "2026-12-12T20:00:00.000Z",
+      "latestAt": "2026-12-12T20:00:00.000Z",
+      "firstSeenAt": "2026-12-13T00:55:45.311Z",
+      "outlets": 1,
+      "outletNames": [
+        "Canal Solar"
+      ],
+      "score": 0.92,
+      "quiet": true,
+      "quietReason": "headline mentions wildfires"
+    },
+    {
       "id": "2f30224959a9",
       "cat": "animals",
       "kind": "news",
@@ -1924,7 +1913,7 @@
       "url": "https://www.ndtv.com/india-news/man-eating-tiger-that-escaped-from-vandalur-zoo-safely-recaptured-alive-12456272",
       "source": "NDTV",
       "publishedAt": "2026-12-12T16:16:00.000Z",
-      "latestAt": "2026-12-12T16:25:38.000Z",
+      "latestAt": "2026-12-12T16:31:40.000Z",
       "firstSeenAt": "2026-12-13T00:25:48.950Z",
       "outlets": 1,
       "outletNames": [
@@ -1963,6 +1952,22 @@
         "Sky News"
       ],
       "score": 0.86
+    },
+    {
+      "id": "b35755495b85",
+      "cat": "ai",
+      "kind": "news",
+      "title": "Rogue AI agents are not the real danger for markets",
+      "url": "https://www.afr.com/world/north-america/rogue-ai-agents-are-not-the-real-danger-for-markets-20261213-p61m03",
+      "source": "Australian Financial Review",
+      "publishedAt": "2026-12-12T13:52:00.000Z",
+      "latestAt": "2026-12-12T13:52:00.000Z",
+      "firstSeenAt": "2026-12-13T00:55:45.311Z",
+      "outlets": 1,
+      "outletNames": [
+        "Australian Financial Review"
+      ],
+      "score": 0.82
     },
     {
       "id": "90122782d31c",
