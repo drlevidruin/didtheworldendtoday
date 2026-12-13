@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-13T23:14:14.021Z",
+  "buildTime": "2026-12-13T23:29:02.993Z",
   "etDate": "2026-12-13",
-  "etStamp": "2026-12-13 18:14 ET",
+  "etStamp": "2026-12-13 18:29 ET",
   "score": 74,
   "fired": [
     "flights",
@@ -50,15 +50,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 956,
-  "lastSuccessAt": "2026-12-13T23:14:14.021Z",
+  "headlinesRead": 970,
+  "lastSuccessAt": "2026-12-13T23:29:02.993Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 9,
+    "flights": 10,
     "hacks": 50,
+    "internet": 8,
     "space": 3,
     "markets": 4,
-    "internet": 9,
     "earth": 4,
     "animals": 4,
     "weather": 7,
@@ -96,9 +96,9 @@
           "reason": "thunderstorms"
         },
         {
-          "airport": "AUS",
-          "hub": false,
-          "reason": "thunderstorms"
+          "airport": "DFW",
+          "hub": true,
+          "reason": "STAFFING"
         },
         {
           "airport": "FLL",
@@ -201,57 +201,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 692,
+      "count": 694,
       "error": null,
-      "lastOkAt": "2026-12-13T23:14:14.021Z"
+      "lastOkAt": "2026-12-13T23:29:02.993Z"
     },
     "bing": {
       "ok": true,
-      "count": 233,
+      "count": 234,
       "error": null,
-      "lastOkAt": "2026-12-13T23:14:14.021Z"
+      "lastOkAt": "2026-12-13T23:29:02.993Z"
     },
     "gdelt": {
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 11,
       "error": "rate limited (HTTP 429)",
-      "lastOkAt": "2026-12-13T17:58:14.900Z"
+      "lastOkAt": "2026-12-13T23:29:02.993Z"
     },
     "hn": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-13T23:14:14.021Z"
+      "lastOkAt": "2026-12-13T23:29:02.993Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T23:14:14.021Z"
+      "lastOkAt": "2026-12-13T23:29:02.993Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T23:14:14.021Z"
+      "lastOkAt": "2026-12-13T23:29:02.993Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-13T23:14:14.021Z"
+      "lastOkAt": "2026-12-13T23:29:02.993Z"
     },
     "faa": {
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-13T23:14:14.021Z"
+      "lastOkAt": "2026-12-13T23:29:02.993Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-13T23:14:14.021Z"
+      "lastOkAt": "2026-12-13T23:29:02.993Z"
     },
     "x": {
       "ok": true,
@@ -264,16 +264,39 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-13T23:14:14.021Z"
+      "lastOkAt": "2026-12-13T23:29:02.993Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-13T23:14:14.021Z"
+      "lastOkAt": "2026-12-13T23:29:02.993Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:DFW:2026-12-13",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at DFW (STAFFING)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-13T23:29:02.993Z",
+      "latestAt": "2026-12-13T23:29:02.993Z",
+      "firstSeenAt": "2026-12-13T23:29:02.993Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "DFW",
+        "hub": true,
+        "nationwide": false,
+        "reason": "STAFFING"
+      }
+    },
     {
       "id": "sig:faa-stop:FLL:2026-12-13",
       "cat": "flights",
@@ -321,29 +344,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:IAH:2026-12-13",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at IAH (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-13T21:43:52.174Z",
-      "latestAt": "2026-12-13T21:43:52.174Z",
-      "firstSeenAt": "2026-12-13T21:43:52.174Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "IAH",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
       "id": "e70430e1ec45",
       "cat": "hacks",
       "kind": "news",
@@ -351,9 +351,9 @@
       "url": "https://www.wlbt.com/2026/12/13/mdot-investigating-after-cybersecurity-incident-possible-data-breach/",
       "source": "WLBT",
       "publishedAt": "2026-12-13T13:24:00.000Z",
-      "latestAt": "2026-12-13T21:47:49.000Z",
+      "latestAt": "2026-12-13T23:11:00.000Z",
       "firstSeenAt": "2026-12-13T20:43:47.753Z",
-      "outlets": 12,
+      "outlets": 15,
       "outletNames": [
         "DeSoto County News",
         "WXXV News 25",
@@ -366,9 +366,31 @@
         "AZ Family",
         "WDBJ7",
         "KLTV.com",
-        "WTVG"
+        "WTVG",
+        "WTOK",
+        "KBTX News 3",
+        "Hawaii News Now"
       ],
-      "score": 4.02
+      "score": 4.31
+    },
+    {
+      "id": "06941576547c",
+      "cat": "internet",
+      "kind": "news",
+      "title": "IndiGo reports technical disruptions amid global Microsoft outage as Azure storage issues hit multiple regions",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUEJSdUt4UEF5dW5EZVM2bHBycWplTnNuX3VvZ25EWTZMUER1S0tHWjU3akZyNmFkaEVJZUg5X0hVM0EtdHpzQUhIUktVeDJWV1JIN00zMDZYYzdNWjZOQkNfMVp4U2tNYjVQVFpCUEc3UmlCckZMeWJMRE42OHM2MjAzZFZJZGt3OE40MnlzNlNEX2pHQUthTHYyLXRIUTlnemNxWTBaeEJJa05hQ3ZoczF4WmdjbG92ZEVhWVVqYzZRMnptMlNjWU9UbkZFaEtKNTkzR0JrMklQSVRsMk1DallMQXFLZGQ2WWc?oc=5",
+      "source": "www.indiagazette.com",
+      "publishedAt": "2026-12-13T18:01:00.000Z",
+      "latestAt": "2026-12-13T23:22:38.000Z",
+      "firstSeenAt": "2026-12-13T22:44:01.747Z",
+      "outlets": 4,
+      "outletNames": [
+        "Digital Boom",
+        "www.indiagazette.com",
+        "https://www.indiagazette.com/",
+        "Ticker News"
+      ],
+      "score": 3.87
     },
     {
       "id": "sig:asteroid:2026-XT4:2026-12-13",
@@ -454,23 +476,6 @@
       "score": 2.68
     },
     {
-      "id": "3931ccc6f7a4",
-      "cat": "internet",
-      "kind": "news",
-      "title": "IndiGo reports technical disruptions amid global Microsoft outage as Azure storage issues hit multiple regions",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUEJSdUt4UEF5dW5EZVM2bHBycWplTnNuX3VvZ25EWTZMUER1S0tHWjU3akZyNmFkaEVJZUg5X0hVM0EtdHpzQUhIUktVeDJWV1JIN00zMDZYYzdNWjZOQkNfMVp4U2tNYjVQVFpCUEc3UmlCckZMeWJMRE42OHM2MjAzZFZJZGt3OE40MnlzNlNEX2pHQUthTHYyLXRIUTlnemNxWTBaeEJJa05hQ3ZoczF4WmdjbG92ZEVhWVVqYzZRMnptMlNjWU9UbkZFaEtKNTkzR0JrMklQSVRsMk1DallMQXFLZGQ2WWc?oc=5",
-      "source": "www.indiagazette.com",
-      "publishedAt": "2026-12-13T18:01:00.000Z",
-      "latestAt": "2026-12-13T18:01:00.000Z",
-      "firstSeenAt": "2026-12-13T22:44:01.747Z",
-      "outlets": 2,
-      "outletNames": [
-        "www.indiagazette.com",
-        "https://www.indiagazette.com/"
-      ],
-      "score": 2.58
-    },
-    {
       "id": "034d246f4fe1",
       "cat": "earth",
       "kind": "news",
@@ -539,6 +544,29 @@
         "Yahoo"
       ],
       "score": 1.76
+    },
+    {
+      "id": "sig:faa-stop:IAH:2026-12-13",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at IAH (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-13T21:43:52.174Z",
+      "latestAt": "2026-12-13T21:43:52.174Z",
+      "firstSeenAt": "2026-12-13T21:43:52.174Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "IAH",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
     },
     {
       "id": "sig:faa-stop:AUS:2026-12-13",
@@ -621,24 +649,6 @@
         "International Business Times Singapore"
       ],
       "score": 2.32
-    },
-    {
-      "id": "f7feab65dbc9",
-      "cat": "flights",
-      "kind": "news",
-      "title": "IT outage advisory: DGCA orders airline contingency plans; carriers must report disruptions within two hours",
-      "url": "https://www.msn.com/en-in/technology/general/it-outage-advisory-dgca-orders-airline-contingency-plans-carriers-must-report-disruptions-within-two-hours/ar-AA2jrVZW",
-      "source": "The Times of India on MSN",
-      "publishedAt": "2026-12-13T01:30:00.000Z",
-      "latestAt": "2026-12-13T11:22:57.000Z",
-      "firstSeenAt": "2026-12-13T11:27:20.760Z",
-      "outlets": 3,
-      "outletNames": [
-        "The Times of India on MSN",
-        "urbanacres.in",
-        "Urban Acres"
-      ],
-      "score": 2.16
     },
     {
       "id": "eebcc072c650",
@@ -824,22 +834,6 @@
       "score": 1
     },
     {
-      "id": "06941576547c",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Azure Outage: Storage Failure Hits Services in Multiple Regions, Microsoft Says Recovery Will Take Hours",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwNkJFWlJUcklqNEFuZXZRcDRWcEM1NGhZelBPeUVJeXh5eHlkNXJEUi1ITG1fdTdVUjVnd0M3Z3RnT2JNTmxlZTJWM0pBUXFmdjFaYzZ3?oc=5",
-      "source": "Digital Boom",
-      "publishedAt": "2026-12-13T22:34:03.000Z",
-      "latestAt": "2026-12-13T22:34:03.000Z",
-      "firstSeenAt": "2026-12-13T22:44:01.747Z",
-      "outlets": 1,
-      "outletNames": [
-        "Digital Boom"
-      ],
-      "score": 1
-    },
-    {
       "id": "7e8b54312fe4",
       "cat": "animals",
       "kind": "news",
@@ -854,6 +848,40 @@
         "NPR"
       ],
       "score": 1
+    },
+    {
+      "id": "6b167e5e5d9a",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft Azure Storage Outage: Host Agent Bug Hits Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRlVRT0F5NmdIM0U2ZGY3QXNBZm9lN3ZyeTRZRm0xckNZYmFRcHZ5YzFUekNRWDJfM1d5cHRrcngtcHVuajJFdkJIX3lSbkc0UXNHR1lLY1BOejdWYzZoZGNIQXoweVJ1Y09wbVB3d3hobmM0Rk04Y3c1MTNSYlhvY3MxSXQzMmJhVnZFZG1lSGRLdWVsaXQ3bXJNVk1nT3BuQmkya1RNa1JMcXVKUnoyNDhQdw?oc=5",
+      "source": "PaidFreeDroid",
+      "publishedAt": "2026-12-13T21:44:17.000Z",
+      "latestAt": "2026-12-13T21:44:17.000Z",
+      "firstSeenAt": "2026-12-13T21:58:54.379Z",
+      "outlets": 1,
+      "outletNames": [
+        "PaidFreeDroid"
+      ],
+      "score": 1
+    },
+    {
+      "id": "f7feab65dbc9",
+      "cat": "flights",
+      "kind": "news",
+      "title": "IT outage advisory: DGCA orders airline contingency plans; carriers must report disruptions within two hours",
+      "url": "https://www.msn.com/en-in/technology/general/it-outage-advisory-dgca-orders-airline-contingency-plans-carriers-must-report-disruptions-within-two-hours/ar-AA2jrVZW",
+      "source": "The Times of India on MSN",
+      "publishedAt": "2026-12-13T01:30:00.000Z",
+      "latestAt": "2026-12-13T11:22:57.000Z",
+      "firstSeenAt": "2026-12-13T11:27:20.760Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Times of India on MSN",
+        "urbanacres.in",
+        "Urban Acres"
+      ],
+      "score": 2.16
     },
     {
       "id": "8361689d5c63",
@@ -922,6 +950,23 @@
         "The Independent"
       ],
       "score": 1.99
+    },
+    {
+      "id": "9af30e0be519",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Woolworths reveals $180m sales hit from cyberattack",
+      "url": "https://www.afr.com/companies/retail/woolworths-reveals-180m-sales-hit-from-cyberattack-20261214-p61m6m",
+      "source": "Australian Financial Review",
+      "publishedAt": "2026-12-13T15:04:00.000Z",
+      "latestAt": "2026-12-13T23:14:00.000Z",
+      "firstSeenAt": "2026-12-13T23:14:14.021Z",
+      "outlets": 2,
+      "outletNames": [
+        "AFR",
+        "Australian Financial Review"
+      ],
+      "score": 1.73
     },
     {
       "id": "4eae54159fef",
@@ -1024,23 +1069,6 @@
         "Times Online"
       ],
       "score": 1.46
-    },
-    {
-      "id": "dcb5363f641c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Project probes use of ocean sound to halt hackers",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3vpykl70qo",
-      "source": "BBC",
-      "publishedAt": "2026-12-12T23:24:00.000Z",
-      "latestAt": "2026-12-13T07:24:36.000Z",
-      "firstSeenAt": "2026-12-13T16:28:03.801Z",
-      "outlets": 2,
-      "outletNames": [
-        "BBC",
-        "Yahoo Tech"
-      ],
-      "score": 1.43
     },
     {
       "id": "bc4fbc1c9545",
@@ -1269,6 +1297,22 @@
       "score": 1.2
     },
     {
+      "id": "e5bdfe74b022",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattacks hit US unemployment systems, Maryland declares emergency",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWERoV0NiMFVBdU5xWE0tNEE4MU5selVqWUEwUTRuaTZFd1JENC16eWNHT2t6MlRGV0t6bC1DRkdtT2JiSXdCM21TOE15R25VN1EtMkQ3V3luSVluMVVJd3pSU3lwTDd5TjNtYnQ0WlFucV9YMmdzN2d6Z2FmV3ZZQjh5cmJzSUZvRm16SHRLaW83OUlXWmpOWnFKbnNLSDhQYU03c09Td180U2JEZHAw?oc=5",
+      "source": "India's News.Net",
+      "publishedAt": "2026-12-13T23:15:53.000Z",
+      "latestAt": "2026-12-13T23:15:53.000Z",
+      "firstSeenAt": "2026-12-13T23:29:02.993Z",
+      "outlets": 1,
+      "outletNames": [
+        "India's News.Net"
+      ],
+      "score": 1
+    },
+    {
       "id": "a1ce8e0ad084",
       "cat": "hacks",
       "kind": "news",
@@ -1281,22 +1325,6 @@
       "outlets": 1,
       "outletNames": [
         "News24"
-      ],
-      "score": 1
-    },
-    {
-      "id": "9af30e0be519",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Woolworths reveals $180m sales hit from cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUEV3dFVkdkxjcUlOQWlSMi1sWFppMTJUX1prMG0tWkl2TURsQXFseGIzZWZvbWIyVjJ5RXc1azRnQlY4aEowR1lRNmREQWVhbnozZXM4V1h4SjJRN0JJR1FPNUhpMDZialpqR0NYTGtfMG9WM3BVZUE3MndycV9iaEhOdDFkdGZWUV8yWWx1cXM5SHlJQ1BHNkN6RnZqQkN2SWh4YnhB?oc=5",
-      "source": "AFR",
-      "publishedAt": "2026-12-13T23:04:00.000Z",
-      "latestAt": "2026-12-13T23:04:00.000Z",
-      "firstSeenAt": "2026-12-13T23:14:14.021Z",
-      "outlets": 1,
-      "outletNames": [
-        "AFR"
       ],
       "score": 1
     },
@@ -1329,22 +1357,6 @@
       "outlets": 1,
       "outletNames": [
         "Sophos"
-      ],
-      "score": 1
-    },
-    {
-      "id": "6b167e5e5d9a",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft Azure Storage Outage: Host Agent Bug Hits Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRlVRT0F5NmdIM0U2ZGY3QXNBZm9lN3ZyeTRZRm0xckNZYmFRcHZ5YzFUekNRWDJfM1d5cHRrcngtcHVuajJFdkJIX3lSbkc0UXNHR1lLY1BOejdWYzZoZGNIQXoweVJ1Y09wbVB3d3hobmM0Rk04Y3c1MTNSYlhvY3MxSXQzMmJhVnZFZG1lSGRLdWVsaXQ3bXJNVk1nT3BuQmkya1RNa1JMcXVKUnoyNDhQdw?oc=5",
-      "source": "PaidFreeDroid",
-      "publishedAt": "2026-12-13T21:44:17.000Z",
-      "latestAt": "2026-12-13T21:44:17.000Z",
-      "firstSeenAt": "2026-12-13T21:58:54.379Z",
-      "outlets": 1,
-      "outletNames": [
-        "PaidFreeDroid"
       ],
       "score": 1
     },
