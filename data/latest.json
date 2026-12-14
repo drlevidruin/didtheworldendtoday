@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-14T14:16:25.769Z",
+  "buildTime": "2026-12-14T14:31:37.313Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 09:16 ET",
+  "etStamp": "2026-12-14 09:31 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -44,13 +44,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 56,
-  "lastSuccessAt": "2026-12-14T14:16:25.769Z",
+  "headlinesRead": 426,
+  "lastSuccessAt": "2026-12-14T14:31:37.313Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 30,
-    "internet": 20,
-    "flights": 18,
+    "internet": 17,
+    "hacks": 32,
+    "flights": 20,
     "sun": 3,
     "weather": 4,
     "earth": 5,
@@ -58,8 +58,8 @@
     "germs": 4,
     "markets": 4,
     "animals": 4,
-    "space": 2,
-    "ai": 2
+    "ai": 2,
+    "space": 1
   },
   "vital": {
     "quake": {
@@ -168,16 +168,15 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 2,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "Earthquake in northwest China kills at least 61, damages thousands of houses",
-        "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large"
+        "Scores killed as earthquake strikes mountainous Chinese region"
       ]
     },
     "holdUntil": null,
@@ -185,83 +184,131 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
-      "lastOkAt": "2026-12-14T14:01:31.614Z"
+      "ok": true,
+      "count": 114,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 3 of 26 queries)",
+      "lastOkAt": "2026-12-14T14:31:37.313Z"
     },
     "bing": {
       "ok": true,
-      "count": 23,
-      "error": "4 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
-      "lastOkAt": "2026-12-14T14:16:25.769Z"
+      "count": 279,
+      "error": null,
+      "lastOkAt": "2026-12-14T14:31:37.313Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-14T02:14:37.131Z"
     },
     "hn": {
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-14T14:16:25.769Z"
+      "lastOkAt": "2026-12-14T14:31:37.313Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T14:16:25.769Z"
+      "lastOkAt": "2026-12-14T14:31:37.313Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T14:16:25.769Z"
+      "lastOkAt": "2026-12-14T14:31:37.313Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T14:16:25.769Z"
+      "lastOkAt": "2026-12-14T14:31:37.313Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T14:16:25.769Z"
+      "lastOkAt": "2026-12-14T14:31:37.313Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T14:16:25.769Z"
+      "lastOkAt": "2026-12-14T14:31:37.313Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T14:16:25.769Z"
+      "lastOkAt": "2026-12-14T14:16:25.769Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-14T14:16:25.769Z"
+      "lastOkAt": "2026-12-14T14:31:37.313Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T14:16:25.769Z"
+      "lastOkAt": "2026-12-14T14:31:37.313Z"
     }
   },
   "stories": [
+    {
+      "id": "07ee3fde7b11",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Meta says global outage was not 'cyberattack' as services recover",
+      "url": "https://www.anews.com.tr/world/2026/12/14/meta-says-global-outage-was-not-cyberattack-as-services-recover",
+      "source": "anews",
+      "publishedAt": "2026-12-13T18:05:00.000Z",
+      "latestAt": "2026-12-14T13:37:16.000Z",
+      "firstSeenAt": "2026-12-14T04:59:54.616Z",
+      "outlets": 32,
+      "outletNames": [
+        "Business Today",
+        "NDTV on MSN",
+        "Limapagi",
+        "Daily Observer",
+        "The Indian Express",
+        "PaidFreeDroid",
+        "Deccan Chronicle",
+        "Firstpost",
+        "Yahoo",
+        "Muscat Daily",
+        "Yahoo Finance",
+        "New York Post",
+        "The Jerusalem Post on MSN",
+        "NBC News",
+        "Reuters on MSN",
+        "Hindustan Times",
+        "Legit.ng on MSN",
+        "NDTV Profit",
+        "India Today",
+        "Demokratis.co.id",
+        "Anadolu Ajansı",
+        "CNA",
+        "The Times of India",
+        "Arabian Business",
+        "The Economic Times",
+        "The New Indian Express",
+        "NST Online",
+        "Deccan Herald",
+        "The Observer Post",
+        "Happy Mag",
+        "The Rising Nepal",
+        "Ynetnews"
+      ],
+      "score": 6.87
+    },
     {
       "id": "ea3b84c782c8",
       "cat": "hacks",
@@ -307,53 +354,6 @@
         "Mathrubhumi English"
       ],
       "score": 6.62
-    },
-    {
-      "id": "07ee3fde7b11",
-      "cat": "internet",
-      "kind": "news",
-      "title": "WhatsApp, Instagram and Facebook down: Users report widespread disruption across Meta platforms",
-      "url": "https://www.businesstoday.in/technology/news/story/whatsapp-and-instagram-down-users-report-widespread-disruption-across-meta-platforms-573007-2026-12-14",
-      "source": "Business Today",
-      "publishedAt": "2026-12-13T20:44:00.000Z",
-      "latestAt": "2026-12-14T11:25:56.000Z",
-      "firstSeenAt": "2026-12-14T04:59:54.616Z",
-      "outlets": 32,
-      "outletNames": [
-        "Business Today",
-        "NDTV on MSN",
-        "Limapagi",
-        "Daily Observer",
-        "The Indian Express",
-        "PaidFreeDroid",
-        "Deccan Chronicle",
-        "Firstpost",
-        "Yahoo",
-        "Muscat Daily",
-        "Yahoo Finance",
-        "New York Post",
-        "The Jerusalem Post on MSN",
-        "NBC News",
-        "Reuters on MSN",
-        "Hindustan Times",
-        "Legit.ng on MSN",
-        "NDTV Profit",
-        "India Today",
-        "Demokratis.co.id",
-        "Anadolu Ajansı",
-        "CNA",
-        "The Times of India",
-        "Arabian Business",
-        "The Economic Times",
-        "The New Indian Express",
-        "NST Online",
-        "Deccan Herald",
-        "The Observer Post",
-        "Happy Mag",
-        "The Rising Nepal",
-        "Ynetnews"
-      ],
-      "score": 5.17
     },
     {
       "id": "47212f9917b5",
@@ -504,28 +504,27 @@
       "score": 4.45
     },
     {
-      "id": "ee61e3362c6c",
+      "id": "de93a57c9dd1",
       "cat": "hacks",
       "kind": "news",
-      "title": "Australia's Woolworths says cyberattack costs millions in sales",
-      "url": "https://www.news.com.au/breaking-news/australias-woolworths-says-cyberattack-costs-millions-in-sales/news-story/00e5edaad6b8590e41702442d1a7e540",
-      "source": "news.com.au",
-      "publishedAt": "2026-12-13T14:28:00.000Z",
-      "latestAt": "2026-12-14T10:20:02.000Z",
-      "firstSeenAt": "2026-12-14T04:44:51.720Z",
-      "outlets": 9,
+      "title": "Hackers hit Australian targets in increasing attacks",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1ZCaUxGQWxudUxSRXB6a0hZLWhfVms2R1Z3VkZNMG1tR2NXLWJINlF1eTdWWVBHLTBDeFVTZXlrMjAwQXJ3LUN6TEZSX3FScjg3Sm03ZGRzbkVYdjhtb1FQTTdTRlNHWm8tY3RPTzNObFgyYWhiNkU4dTQxbWZDb1ZTem4tSVhYenBJWl9jZElhV3I3bi1fbkxqSGJ2eEFGWklYVkFiUGpZVW9oVElvdQ?oc=5",
+      "source": "Eastern Riverina Chronicle",
+      "publishedAt": "2026-12-14T04:18:54.000Z",
+      "latestAt": "2026-12-14T04:32:48.000Z",
+      "firstSeenAt": "2026-12-14T04:29:54.087Z",
+      "outlets": 8,
       "outletNames": [
-        "news.com.au",
-        "The Straits Times",
-        "Winnipeg Sun",
-        "Arab News",
-        "ET Retail",
-        "Japan Today",
-        "Hürriyet Daily News",
-        "Tech Xplore",
-        "Iraqi News"
+        "Eastern Riverina Chronicle",
+        "The Senior",
+        "Narromine News",
+        "The Maitland Mercury",
+        "The Courier | Ballarat, VIC",
+        "Port Macquarie News",
+        "Newcastle Herald",
+        "Daily Liberal"
       ],
-      "score": 4.45
+      "score": 3.99
     },
     {
       "id": "7fd12a16cd0f",
@@ -537,15 +536,16 @@
       "publishedAt": "2026-12-14T02:42:00.000Z",
       "latestAt": "2026-12-14T11:02:12.000Z",
       "firstSeenAt": "2026-12-14T11:00:49.706Z",
-      "outlets": 5,
+      "outlets": 6,
       "outletNames": [
         "The Columbus Dispatch",
         "The Des Moines Register",
         "The Detroit News",
         "Detroit Free Press",
-        "The Palm Beach Post"
+        "The Palm Beach Post",
+        "The Tennessean"
       ],
-      "score": 2.86
+      "score": 3.09
     },
     {
       "id": "bdacbb3be171",
@@ -671,29 +671,6 @@
       }
     },
     {
-      "id": "de93a57c9dd1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers hit Australian targets in increasing attacks",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1ZCaUxGQWxudUxSRXB6a0hZLWhfVms2R1Z3VkZNMG1tR2NXLWJINlF1eTdWWVBHLTBDeFVTZXlrMjAwQXJ3LUN6TEZSX3FScjg3Sm03ZGRzbkVYdjhtb1FQTTdTRlNHWm8tY3RPTzNObFgyYWhiNkU4dTQxbWZDb1ZTem4tSVhYenBJWl9jZElhV3I3bi1fbkxqSGJ2eEFGWklYVkFiUGpZVW9oVElvdQ?oc=5",
-      "source": "Eastern Riverina Chronicle",
-      "publishedAt": "2026-12-14T04:18:54.000Z",
-      "latestAt": "2026-12-14T04:32:48.000Z",
-      "firstSeenAt": "2026-12-14T04:29:54.087Z",
-      "outlets": 8,
-      "outletNames": [
-        "Eastern Riverina Chronicle",
-        "The Senior",
-        "Narromine News",
-        "The Maitland Mercury",
-        "The Courier | Ballarat, VIC",
-        "Port Macquarie News",
-        "Newcastle Herald",
-        "Daily Liberal"
-      ],
-      "score": 3.99
-    },
-    {
       "id": "088de123f1fb",
       "cat": "hacks",
       "kind": "news",
@@ -738,26 +715,6 @@
       "score": 3.55
     },
     {
-      "id": "dc0bc02ba4db",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Instagram, WhatsApp, Facebook down in major global Meta outage",
-      "url": "https://ca.news.yahoo.com/instagram-whatsapp-facebook-down-major-062058683.html",
-      "source": "Yahoo News Canada",
-      "publishedAt": "2026-12-13T22:20:00.000Z",
-      "latestAt": "2026-12-14T06:48:44.000Z",
-      "firstSeenAt": "2026-12-14T12:46:13.959Z",
-      "outlets": 5,
-      "outletNames": [
-        "Yahoo News Canada",
-        "Euronews on MSN",
-        "Newspoint on MSN",
-        "Newsband",
-        "MLQ.ai"
-      ],
-      "score": 3.53
-    },
-    {
       "id": "f3af4c969989",
       "cat": "hacks",
       "kind": "news",
@@ -783,6 +740,24 @@
       "score": 3.52
     },
     {
+      "id": "cb4db4945937",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "EVE Online Suffers Major Data Breach, Compromising User Info",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzAzdzdVV09lbElFTFBURk5XQ1pvNUJfck5LcjNfRDlwMWM5RzByclp4QmVOelBNQ1N4cFVmenZ6NUpYXzVZMjFRTXZKbU9HNTNPNFVieTdRUnNoMjNQUkFwUkR5YWdoLTlWeE1ybWYzbTZSVG9WbDdtdW5hZmtLR1o0SGllSmtTbkVVbFRHblZhaW1YcEhoTlNLQVlxLXB6TmVPUDdxdHI2MWFyZDhaWHRPNXNjZjNEVVVOcQ?oc=5",
+      "source": "Kotaku",
+      "publishedAt": "2026-12-13T17:10:34.000Z",
+      "latestAt": "2026-12-14T03:38:43.000Z",
+      "firstSeenAt": "2026-12-13T22:28:52.293Z",
+      "outlets": 3,
+      "outletNames": [
+        "Kotaku",
+        "Digital Boom",
+        "SC Media"
+      ],
+      "score": 3.3
+    },
+    {
       "id": "9e4c9e0eedbf",
       "cat": "internet",
       "kind": "news",
@@ -798,6 +773,23 @@
         "https://www.thetraveler.org/"
       ],
       "score": 2.67
+    },
+    {
+      "id": "b6da907a61df",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft Azure hit by global outage affecting over 60 regions including Malaysia",
+      "url": "https://www.msn.com/en-my/lifestyle/other/microsoft-azure-hit-by-global-outage-affecting-over-60-regions-including-malaysia/ar-AA2jupB1",
+      "source": "SoyaCincau on MSN",
+      "publishedAt": "2026-12-13T19:59:30.000Z",
+      "latestAt": "2026-12-14T04:00:05.000Z",
+      "firstSeenAt": "2026-12-14T04:14:45.897Z",
+      "outlets": 2,
+      "outletNames": [
+        "SoyaCincau",
+        "Newswav"
+      ],
+      "score": 2.41
     },
     {
       "id": "004c8baa84d4",
@@ -1023,24 +1015,6 @@
       }
     },
     {
-      "id": "cb4db4945937",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "EVE Online Suffers Major Data Breach, Compromising User Info",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzAzdzdVV09lbElFTFBURk5XQ1pvNUJfck5LcjNfRDlwMWM5RzByclp4QmVOelBNQ1N4cFVmenZ6NUpYXzVZMjFRTXZKbU9HNTNPNFVieTdRUnNoMjNQUkFwUkR5YWdoLTlWeE1ybWYzbTZSVG9WbDdtdW5hZmtLR1o0SGllSmtTbkVVbFRHblZhaW1YcEhoTlNLQVlxLXB6TmVPUDdxdHI2MWFyZDhaWHRPNXNjZjNEVVVOcQ?oc=5",
-      "source": "Kotaku",
-      "publishedAt": "2026-12-13T17:10:34.000Z",
-      "latestAt": "2026-12-14T03:38:43.000Z",
-      "firstSeenAt": "2026-12-13T22:28:52.293Z",
-      "outlets": 3,
-      "outletNames": [
-        "Kotaku",
-        "Digital Boom",
-        "SC Media"
-      ],
-      "score": 3.3
-    },
-    {
       "id": "6ecfc6dea2c9",
       "cat": "hacks",
       "kind": "news",
@@ -1141,23 +1115,6 @@
       "score": 2.79
     },
     {
-      "id": "b6da907a61df",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft Azure hit by global outage affecting over 60 regions including Malaysia",
-      "url": "https://www.msn.com/en-my/lifestyle/other/microsoft-azure-hit-by-global-outage-affecting-over-60-regions-including-malaysia/ar-AA2jupB1",
-      "source": "SoyaCincau on MSN",
-      "publishedAt": "2026-12-13T19:59:30.000Z",
-      "latestAt": "2026-12-14T04:00:05.000Z",
-      "firstSeenAt": "2026-12-14T04:14:45.897Z",
-      "outlets": 2,
-      "outletNames": [
-        "SoyaCincau",
-        "Newswav"
-      ],
-      "score": 2.41
-    },
-    {
       "id": "ae45c1892826",
       "cat": "internet",
       "kind": "news",
@@ -1207,6 +1164,26 @@
         "Asianet Newsable on MSN"
       ],
       "score": 2.33
+    },
+    {
+      "id": "2910980e3f4b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kotak Mahindra Bank Outage: UPI, Net Banking Impacted",
+      "url": "https://money.rediff.com/news/market/kotak-mahindra-bank-outage-upi-net-banking-impacted/60006820261214",
+      "source": "Rediff Money",
+      "publishedAt": "2026-12-13T19:05:00.000Z",
+      "latestAt": "2026-12-14T06:34:13.000Z",
+      "firstSeenAt": "2026-12-14T13:46:16.381Z",
+      "outlets": 5,
+      "outletNames": [
+        "Rediff Money",
+        "Moneycontrol",
+        "Mathrubhumi English",
+        "The Hindu BusinessLine",
+        "APAC Media"
+      ],
+      "score": 2.29
     },
     {
       "id": "66aec2404d8a",
@@ -1335,25 +1312,6 @@
       "score": 2.18
     },
     {
-      "id": "2910980e3f4b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Kotak Mahindra Bank Outage: UPI, Net Banking Impacted",
-      "url": "https://money.rediff.com/news/market/kotak-mahindra-bank-outage-upi-net-banking-impacted/60006820261214",
-      "source": "Rediff Money",
-      "publishedAt": "2026-12-13T19:05:00.000Z",
-      "latestAt": "2026-12-14T04:52:00.000Z",
-      "firstSeenAt": "2026-12-14T13:46:16.381Z",
-      "outlets": 4,
-      "outletNames": [
-        "Rediff Money",
-        "Moneycontrol",
-        "Mathrubhumi English",
-        "The Hindu BusinessLine"
-      ],
-      "score": 2.07
-    },
-    {
       "id": "2c8e3d011cc9",
       "cat": "flights",
       "kind": "news",
@@ -1456,23 +1414,6 @@
       "score": 1.97
     },
     {
-      "id": "730fd0c032e4",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMTAtMjRPMFVBeGF0c1RlNTBWQ20zSnBNbnY3V2Z5NzhJWm4xdzFwVWVITEVOWkVPR0x1d1V3UkxHcGNydXktMVpOUzd2U0JaV0VMTEZmc2hqc2lJeFhaRnBXQXZfbFgtb3RNNVlLRlVHNzBIa3JJV1RLU2ZQRkdaWThQYnFDclhtaWN1SF81OFRpaTBSeVlnTWJRdTBNeXoyaUFF?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-14T12:19:33.000Z",
-      "latestAt": "2026-12-14T12:24:44.000Z",
-      "firstSeenAt": "2026-12-14T13:46:16.381Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "The Globe and Mail"
-      ],
-      "score": 1.95
-    },
-    {
       "id": "42964c1d0665",
       "cat": "hacks",
       "kind": "news",
@@ -1505,23 +1446,6 @@
         "The Times of India"
       ],
       "score": 1.91
-    },
-    {
-      "id": "96a01916408d",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Meta says global outage was not 'cyberattack' as services recover",
-      "url": "https://www.anews.com.tr/world/2026/12/14/meta-says-global-outage-was-not-cyberattack-as-services-recover",
-      "source": "anews",
-      "publishedAt": "2026-12-13T18:05:00.000Z",
-      "latestAt": "2026-12-14T13:10:05.000Z",
-      "firstSeenAt": "2026-12-14T13:31:20.692Z",
-      "outlets": 2,
-      "outletNames": [
-        "anews",
-        "Anadolu Ajansı"
-      ],
-      "score": 1.89
     },
     {
       "id": "ee960f4e8bae",
@@ -1608,23 +1532,6 @@
         "International Business Times UK"
       ],
       "score": 1.73
-    },
-    {
-      "id": "24d8b2471900",
-      "cat": "internet",
-      "kind": "news",
-      "title": "'Not cyber attack': Meta after Facebook, Instagram and WhatsApp face outage",
-      "url": "https://www.msn.com/en-in/news/other/not-cyber-attack-meta-after-facebook-instagram-and-whatsapp-face-outage/ar-AA2jwlzq",
-      "source": "NDTV on MSN",
-      "publishedAt": "2026-12-14T05:15:48.000Z",
-      "latestAt": "2026-12-14T06:03:00.000Z",
-      "firstSeenAt": "2026-12-14T13:31:20.692Z",
-      "outlets": 2,
-      "outletNames": [
-        "NDTV on MSN",
-        "WION"
-      ],
-      "score": 1.72
     },
     {
       "id": "d6216b533728",
@@ -1780,23 +1687,6 @@
       "score": 1.61
     },
     {
-      "id": "ea23f7820e33",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
-      "url": "https://www.nbcnews.com/tech/tech-news/meta-outages-instagram-whatsapp-facebook-down-rcna614459",
-      "source": "NBC News",
-      "publishedAt": "2026-12-14T00:51:00.000Z",
-      "latestAt": "2026-12-14T13:28:49.000Z",
-      "firstSeenAt": "2026-12-14T13:31:20.692Z",
-      "outlets": 2,
-      "outletNames": [
-        "NBC News",
-        "Reuters on MSN"
-      ],
-      "score": 1.58
-    },
-    {
       "id": "59dee1a6a2f9",
       "cat": "hacks",
       "kind": "news",
@@ -1848,6 +1738,70 @@
       "score": 1.47
     },
     {
+      "id": "b6dc29cc4c14",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft had a rough 2026, here are all the major Outlook and Azure outages it suffered",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWnNGa01nR1NIMERmTVlNS1k4UGlWcFQtdGQwZmtzQ1c5ZEExRG83MVZxaFY3ZmU0anRnWlhmcUlETVJuUjhRYmR2QWU2aTN5SjdMcHBqa3VrX01OSmgzMGVubFhiR1VlcGxac3NKbGZfa2Z6U19odDlHRlhfWXdtWXBHV1BQNUFJN3IzRXNEVGlBYnJTNGNtTWJzNjFvOXhtem0ya0JuVDlkald3MjZpejhVcThlVWdzRVV6LWtiTnF6Uk84SS1hcHpXZmoxRkJzdkl6cVo5VFd3bG0yU1d0SndQcXJpdlNaVnNwZUVhWdIB7wFBVV95cUxQWnNGa01nR1NIMERmTVlNS1k4UGlWcFQtdGQwZmtzQ1c5ZEExRG83MVZxaFY3ZmU0anRnWlhmcUlETVJuUjhRYmR2QWU2aTN5SjdMcHBqa3VrX01OSmgzMGVubFhiR1VlcGxac3NKbGZfa2Z6U19odDlHRlhfWXdtWXBHV1BQNUFJN3IzRXNEVGlBYnJTNGNtTWJzNjFvOXhtem0ya0JuVDlkald3MjZpejhVcThlVWdzRVV6LWtiTnF6Uk84SS1hcHpXZmoxRkJzdkl6cVo5VFd3bG0yU1d0SndQcXJpdlNaVnNwZUVhWQ?oc=5",
+      "source": "India Today",
+      "publishedAt": "2026-12-14T04:07:39.000Z",
+      "latestAt": "2026-12-14T04:07:39.000Z",
+      "firstSeenAt": "2026-12-14T04:14:45.897Z",
+      "outlets": 1,
+      "outletNames": [
+        "India Today"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "85e5e8654568",
+      "cat": "flights",
+      "kind": "news",
+      "title": "269 Flights Grounded! IndiGo Faces Global Tech Meltdown | Firstpost Live",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaWZUaUxrTmJUNm0wVGgxZWdNX2hzdHVRNFR0bnhNaEltUmpJaVl3M1h4SmllX3RBdkJkaFR0eFlPTzVUM2NuUk5tSzh1el9kVFBWU1FmRWxwZ3B6cTNCVU1EWVJvS1I2OWtUV1ZLandiMi1sVzNOZEhfOVZsRldjWkl2WlZLT0syT3diOWNKWUY1VFBOVmNnYjJFWGZPOHR4NXJiS2F0V1RsNnNJNEFyWnZjTWFIVDZXR1JFTFJUa21waUlIYTZOUUh4dDdxcEtKMExZSEs3R0l3ZmJv?oc=5",
+      "source": "Firstpost",
+      "publishedAt": "2026-12-14T04:05:45.000Z",
+      "latestAt": "2026-12-14T04:05:45.000Z",
+      "firstSeenAt": "2026-12-14T04:14:45.897Z",
+      "outlets": 1,
+      "outletNames": [
+        "Firstpost"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "bb71143930f1",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Pune-bound IndiGo flights hit by major airline system outage, at least 4 services to Delhi, Indore and Jo",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWVA4UlRLUzBwRld6Q3Y4VGxOYjFDMVItOExnTVotaEdvc1ljai1ndFZDeEduOHBlZk9YcnRoak5DdFVNR3VWWDAyNUp0NjVlMFdBcVNFWHROVUdlQUR4eW50NHh6LUtFdV9DSEFha2QySVhoN3JIM2Vic2dkWlFnR3NEMHJBZnUweW5rYzBhQ1RTaldrdFFiZDlfeG82SzlOY3dQWlZpU0haeW1XNHBMbTkyZTFiZEF0NktEVGUtcURSaHJxSXZsaktwTlY0QU50YU9UY3A5Vk9hdExKWkd2WmpiM0x2cWFjM3cyYUxBVndhYk9WUnVlR1hQVkg1UmxxWi1zNTc5UkVjRUtZQ0dRSWg0QnJGdUpYeU9uWjFCZmdYNzNGNnRvYkYxdUZwMXVpV0tSQlQ1SHpYMFVPWEF1aGFfNk1jT2ZicFJRSHVWemdhY0o3OG1EZFZTd9IB4AJBVV95cUxOZkNsd0tOQ2I5ODRkU3Zaanh6M2tvZEFhVEN3VWZPNEgteUtXbF84RmZYN1dPbVRZUFRPU0prZjAweEtlaV92bUtqMndHZGs1eGdRNWFNNDd5VEJROS1BMHVVdjN3UE9mT2lpNXlzbTlsOXNzelBvR2p5Tk9VNW1TMUlHZEYyc0xJS0pwUHdTMXpoTVRLYmJra2tibEZWdk9BNEpBc2oxOTh4eVFJV3hWUDAyQ3VDNENMV3RuZ3BEeTZqejJOdUhrQ2JQNUZCbWk4R3J5T3c2N3YxdjI2cnhyQldGSDR5YllwTll0R050OS01TmZ3c2x6ZVNxQXBDVU1LdFQwaW1kMkhtVUpuMTFKOW1panRnakpTanZIZllqaE9wYzcycFlLeDhhMF9qYW12dURoZnA5b0Z2dG1EVVlJWnZ1eFBfemRNcy1ZR2pKMnludHRKZ0tZYnVRUzNHeEFC?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-14T04:05:00.000Z",
+      "latestAt": "2026-12-14T04:05:00.000Z",
+      "firstSeenAt": "2026-12-14T04:14:45.897Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Times of India"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "bc4fbc1c9545",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Woolworths’ major update for customers as cyberattack battle continues",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVgwUkdnLXNxa21JZEdxeEpEcGl2c2M2RnkxQ01tUWpPWVdGLXhIWDg0N0ktSURVTVNhUHJVRVRrOHU3OWtMSm40N1MycjRKRVY2Tkc1U1IxZ0RmWEEtVmlaMzljaU9fXzd3YktzVHh1OTFZUVMySE51dXZpZkhacDhDa3pEQi1zRWs0OUZNYmx5bDZkVHFYUGVGQ0hxZmZlOFZxMUFTOA?oc=5",
+      "source": "Nine.com.au",
+      "publishedAt": "2026-12-13T18:53:17.000Z",
+      "latestAt": "2026-12-13T18:53:17.000Z",
+      "firstSeenAt": "2026-12-13T18:58:24.778Z",
+      "outlets": 1,
+      "outletNames": [
+        "Nine.com.au"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "ec9ccda4613e",
       "cat": "weather",
       "kind": "news",
@@ -1862,6 +1816,54 @@
         "Afloat"
       ],
       "score": 1.4
+    },
+    {
+      "id": "e94604129e4b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Data breach at Australia Post exposes millions of records and prompts government investigation",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SWGZzUnppQ2lic1NaWVpJeU0yY0hGN2pjemFNbWhZZF9RX05rZm9OQWNQUnp4VlEya3I2RDVHdXNHUXFETjBlTXp2dHhfVEgtSUp2LXFSNThpd3lqNHRyYk9BY2pJU3A5TVppS09fZWpLbHVLRGJzWlBsRQ?oc=5",
+      "source": "Digital Watch Observatory",
+      "publishedAt": "2026-12-13T14:49:35.000Z",
+      "latestAt": "2026-12-13T14:49:35.000Z",
+      "firstSeenAt": "2026-12-13T14:58:00.377Z",
+      "outlets": 1,
+      "outletNames": [
+        "Digital Watch Observatory"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "7c7b92b04c95",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Data breach at NHN PAYCO exposes millions of user records",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0VRclJWYVpiRXVleUp4SFdYN2RMbER0anRETDNXT09ZRERxTWR0X1A3UW1tWXNkb2t4QjQ4WHhBVUFHUzhhWXBJQXBLeHkwTVFULVZlLVg0ZkpmUmIwUWRTb3Y0SDVrM3gtcU9RcU9Pa3FDVGMyWnVfV3d5WEItR3l5OUZqWFUwczJtTVFHMmE?oc=5",
+      "source": "SC Media",
+      "publishedAt": "2026-12-14T04:15:19.000Z",
+      "latestAt": "2026-12-14T04:15:19.000Z",
+      "firstSeenAt": "2026-12-14T04:29:54.087Z",
+      "outlets": 1,
+      "outletNames": [
+        "SC Media"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "791233f1f16a",
+      "cat": "internet",
+      "kind": "news",
+      "title": "IndiGo operations hit by global Microsoft outage on July 19",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGVZTkJIMENZamdWVXY4WXhfWXRyb1RkaC1TQzJabjhtdjBicmNCRXpiOHpXVVFReE1pczIzQkZVcmFsZ3NsYzlQcTh5NElQVDFvQmkxWUJKSGowNHJpdTJJeHc4ek1VblVFaDRuWVdXRjU0NFoxZ1h4amoyUjJyek5JZzdDSFJMcEd3VkxFekxsQQ?oc=5",
+      "source": "https://www.thetraveler.org/",
+      "publishedAt": "2026-12-13T21:10:55.000Z",
+      "latestAt": "2026-12-13T21:10:55.000Z",
+      "firstSeenAt": "2026-12-13T21:43:52.174Z",
+      "outlets": 1,
+      "outletNames": [
+        "https://www.thetraveler.org/"
+      ],
+      "score": 1.39
     },
     {
       "id": "5fe9ffa7ff29",
@@ -2012,22 +2014,6 @@
       "score": 1
     },
     {
-      "id": "564bb1d0dc52",
-      "cat": "space",
-      "kind": "news",
-      "title": "Asteroid shape can swing nuclear deflection fivefold, Sandia study finds",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM3VIbWVpd3BHb2JzWUtnWE1KNGRnQlhQZG5TaXVvUnRsT25ESllsM0ZnSFREUnRHWU5QeHJrelBKUE5kVVAzNV9nSHB3VDF2dlRlRFpEWXRLTUxOVldsdXFGWWRBUTdUWG03azBQcUo1ejF6S0Q4dE85SmYtUWpXcUlzUmtyd3hiTmt0QjRBWHVMUzAwYUIw?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-13T14:27:38.000Z",
-      "latestAt": "2026-12-13T14:27:38.000Z",
-      "firstSeenAt": "2026-12-13T14:42:48.447Z",
-      "outlets": 1,
-      "outletNames": [
-        "MLQ.ai"
-      ],
-      "score": 1
-    },
-    {
       "id": "611534d8e7f7",
       "cat": "ai",
       "kind": "news",
@@ -2076,18 +2062,34 @@
       "score": 0.97
     },
     {
-      "id": "adf615cc5fa4",
+      "id": "b4747d1ee8ba",
       "cat": "animals",
       "kind": "news",
-      "title": "Tamil Nadu CM Vijay reviews successful recapture of escaped zoo tiger",
-      "url": "https://www.msn.com/en-in/news/other/tamil-nadu-cm-vijay-reviews-successful-recapture-of-escaped-zoo-tiger/ar-AA2jvdmK",
-      "source": "Asianet Newsable on MSN",
-      "publishedAt": "2026-12-14T01:00:08.000Z",
-      "latestAt": "2026-12-14T01:00:08.000Z",
-      "firstSeenAt": "2026-12-14T09:30:39.306Z",
+      "title": "TN CM Vijay praises forest team after safe capture of escaped Vandalur tiger",
+      "url": "https://www.msn.com/en-in/news/other/tn-cm-vijay-praises-forest-team-after-safe-capture-of-escaped-vandalur-tiger/ar-AA2jx55q",
+      "source": "The New Indian Express on MSN",
+      "publishedAt": "2026-12-14T06:11:52.000Z",
+      "latestAt": "2026-12-14T06:11:52.000Z",
+      "firstSeenAt": "2026-12-14T14:31:37.313Z",
       "outlets": 1,
       "outletNames": [
-        "Asianet Newsable on MSN"
+        "The New Indian Express on MSN"
+      ],
+      "score": 0.86
+    },
+    {
+      "id": "4ff74d74b60b",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Escaped tiger rescued after frustrating 8-day search",
+      "url": "https://www.uppermichiganssource.com/2026/12/14/escaped-tiger-rescued-after-frustrating-8-day-search/",
+      "source": "Upper Michigan's Source",
+      "publishedAt": "2026-12-14T06:10:00.000Z",
+      "latestAt": "2026-12-14T06:10:00.000Z",
+      "firstSeenAt": "2026-12-14T14:31:37.313Z",
+      "outlets": 1,
+      "outletNames": [
+        "Upper Michigan's Source"
       ],
       "score": 0.86
     },
@@ -2121,24 +2123,6 @@
       "outletNames": [
         "Corriere TV on MSN"
       ],
-      "score": 0.74
-    },
-    {
-      "id": "e2c23bb0bc14",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Elephants help capture escaped tiger in India",
-      "url": "https://www.washingtonpost.com/world/2026/12/13/elephants-help-capture-escaped-tiger-india/",
-      "source": "The Washington Post",
-      "publishedAt": "2026-12-13T14:57:00.000Z",
-      "latestAt": "2026-12-14T11:20:00.000Z",
-      "firstSeenAt": "2026-12-14T06:45:17.498Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Washington Post"
-      ],
-      "trending": 200,
-      "trendTerm": "tiger escaped",
       "score": 0.74
     },
     {
