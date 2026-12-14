@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-14T14:01:31.614Z",
+  "buildTime": "2026-12-14T14:16:25.769Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 09:01 ET",
+  "etStamp": "2026-12-14 09:16 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -44,8 +44,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 308,
-  "lastSuccessAt": "2026-12-14T14:01:31.614Z",
+  "headlinesRead": 56,
+  "lastSuccessAt": "2026-12-14T14:16:25.769Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 30,
@@ -127,8 +127,8 @@
         {
           "id": "discord",
           "name": "Discord",
-          "indicator": "minor",
-          "description": "Partially Degraded Service"
+          "indicator": "none",
+          "description": "All Systems Operational"
         },
         {
           "id": "reddit",
@@ -171,12 +171,13 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 2,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures"
+        "Earthquake in northwest China kills at least 61, damages thousands of houses",
+        "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large"
       ]
     },
     "holdUntil": null,
@@ -184,81 +185,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-14T14:01:31.614Z"
     },
     "bing": {
       "ok": true,
-      "count": 278,
-      "error": null,
-      "lastOkAt": "2026-12-14T14:01:31.614Z"
+      "count": 23,
+      "error": "4 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
+      "lastOkAt": "2026-12-14T14:16:25.769Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-14T02:14:37.131Z"
     },
     "hn": {
       "ok": true,
       "count": 3,
-      "error": "1 of 4 queries failed: timeout",
-      "lastOkAt": "2026-12-14T14:01:31.614Z"
+      "error": null,
+      "lastOkAt": "2026-12-14T14:16:25.769Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T14:01:31.614Z"
+      "lastOkAt": "2026-12-14T14:16:25.769Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T14:01:31.614Z"
+      "lastOkAt": "2026-12-14T14:16:25.769Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T14:01:31.614Z"
+      "lastOkAt": "2026-12-14T14:16:25.769Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T14:01:31.614Z"
+      "lastOkAt": "2026-12-14T14:16:25.769Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T14:01:31.614Z"
+      "lastOkAt": "2026-12-14T14:16:25.769Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T13:16:16.710Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-14T14:16:25.769Z"
     },
     "trends": {
       "ok": true,
-      "count": 27,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-14T14:01:31.614Z"
+      "lastOkAt": "2026-12-14T14:16:25.769Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T14:01:31.614Z"
+      "lastOkAt": "2026-12-14T14:16:25.769Z"
     }
   },
   "stories": [
@@ -1576,6 +1576,23 @@
       "score": 1.84
     },
     {
+      "id": "0662fef7dd61",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Ground stop issued at Tampa International Airport due to thunderstorms",
+      "url": "https://www.tampabay28.com/news/local-news/ground-stop-issued-at-tampa-international-airport-due-to-thunderstorms",
+      "source": "tampabay28",
+      "publishedAt": "2026-12-14T06:07:00.000Z",
+      "latestAt": "2026-12-14T06:12:00.000Z",
+      "firstSeenAt": "2026-12-14T14:16:25.769Z",
+      "outlets": 2,
+      "outletNames": [
+        "tampabay28",
+        "WFLA"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "d807226e7636",
       "cat": "internet",
       "kind": "news",
@@ -1831,22 +1848,6 @@
       "score": 1.47
     },
     {
-      "id": "7a32fc6c258f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "One Router. Seventeen Air Traffic Centers. A Nationwide Ground Stop.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE1YaTdvOUhnckdHWnlFbzh0Nm1Cdm1aZEZEaDNEcVYtd3VnU1FkTC1idEdmNDV0dU0xZHJmVGdyREYyYnRIS1VNSlRGdUlTR2QySHl6emxPMW13YkxLcnFUS21oM0hWUXN2YWFDTHNZZUczVDhNdzRQMHBFVXJsanVtbWlXbHpfcVI3NmhFX1ZVdw?oc=5",
-      "source": "AeroVironment",
-      "publishedAt": "2026-12-14T13:25:08.000Z",
-      "latestAt": "2026-12-14T13:25:08.000Z",
-      "firstSeenAt": "2026-12-14T13:31:20.692Z",
-      "outlets": 1,
-      "outletNames": [
-        "AeroVironment"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "ec9ccda4613e",
       "cat": "weather",
       "kind": "news",
@@ -1861,6 +1862,24 @@
         "Afloat"
       ],
       "score": 1.4
+    },
+    {
+      "id": "5fe9ffa7ff29",
+      "cat": "markets",
+      "kind": "news",
+      "title": "If the Stock Market Crashes in 2027, History Says These Investors Will Be the Biggest Winners",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-crashes-2027-history-134102405.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-14T13:30:00.000Z",
+      "latestAt": "2026-12-14T13:30:00.000Z",
+      "firstSeenAt": "2026-12-14T14:16:25.769Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo Finance"
+      ],
+      "trending": 200,
+      "trendTerm": "stock",
+      "score": 1.38
     },
     {
       "id": "b2a4ff24b513",
@@ -1989,22 +2008,6 @@
       "outlets": 1,
       "outletNames": [
         "BeritaJejaring.co.id"
-      ],
-      "score": 1
-    },
-    {
-      "id": "96f4a2d0f7da",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Multi-Strategy Hedge Funds' Impact on Market Selloff in 2026",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90d2JPbDFQZXZ6UzhsOUVWSnhkVkUzd21SdFdiM3pQUnFGMGRLeTJQbV9xYmd5cl9iRnVfTzRRUmN0cVhSWVdCY1BZdU90M0o4dWI0cENENGZZbGpua0RYWTFmVVZCMEhCaDBJMi1sLXZqOEk?oc=5",
-      "source": "The Cryptonomist",
-      "publishedAt": "2026-12-13T17:16:58.000Z",
-      "latestAt": "2026-12-13T17:16:58.000Z",
-      "firstSeenAt": "2026-12-13T17:28:21.206Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Cryptonomist"
       ],
       "score": 1
     },
