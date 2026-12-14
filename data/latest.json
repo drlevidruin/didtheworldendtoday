@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-14T20:02:26.267Z",
+  "buildTime": "2026-12-14T20:17:24.653Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 15:02 ET",
+  "etStamp": "2026-12-14 15:17 ET",
   "score": 78,
   "fired": [
     "flights",
@@ -46,13 +46,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1545,
-  "lastSuccessAt": "2026-12-14T20:02:26.267Z",
+  "headlinesRead": 1551,
+  "lastSuccessAt": "2026-12-14T20:17:24.653Z",
   "rollingFallback": false,
   "cats": {
     "internet": 17,
-    "flights": 12,
-    "hacks": 33,
+    "flights": 14,
+    "hacks": 31,
     "weather": 5,
     "earth": 4,
     "sun": 4,
@@ -87,7 +87,13 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "DCA",
+          "hub": true,
+          "reason": "low ceilings"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 2,
@@ -167,11 +173,13 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Earthquake in northwest China kills at least 62, damages thousands of houses"
+      ]
     },
     "holdUntil": null,
     "reason": null
@@ -183,15 +191,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1224,
+      "count": 1226,
       "error": null,
-      "lastOkAt": "2026-12-14T20:02:26.267Z"
+      "lastOkAt": "2026-12-14T20:17:24.653Z"
     },
     "bing": {
       "ok": true,
-      "count": 285,
+      "count": 289,
       "error": null,
-      "lastOkAt": "2026-12-14T20:02:26.267Z"
+      "lastOkAt": "2026-12-14T20:17:24.653Z"
     },
     "gdelt": {
       "ok": false,
@@ -203,37 +211,37 @@
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-14T20:02:26.267Z"
+      "lastOkAt": "2026-12-14T20:17:24.653Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T20:02:26.267Z"
+      "lastOkAt": "2026-12-14T20:17:24.653Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T20:02:26.267Z"
+      "lastOkAt": "2026-12-14T20:17:24.653Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T20:02:26.267Z"
+      "lastOkAt": "2026-12-14T20:17:24.653Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T20:02:26.267Z"
+      "lastOkAt": "2026-12-14T20:17:24.653Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T20:02:26.267Z"
+      "lastOkAt": "2026-12-14T20:17:24.653Z"
     },
     "x": {
       "ok": true,
@@ -246,13 +254,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T20:02:26.267Z"
+      "lastOkAt": "2026-12-14T20:17:24.653Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T20:02:26.267Z"
+      "lastOkAt": "2026-12-14T20:17:24.653Z"
     }
   },
   "stories": [
@@ -371,6 +379,29 @@
       "score": 4.64
     },
     {
+      "id": "sig:faa-stop:DCA:2026-12-14",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at DCA (low ceilings)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-14T20:17:24.653Z",
+      "latestAt": "2026-12-14T20:17:24.653Z",
+      "firstSeenAt": "2026-12-14T20:17:24.653Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "DCA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "low ceilings"
+      }
+    },
+    {
       "id": "sig:faa-stop:MIA:2026-12-14",
       "cat": "flights",
       "kind": "signal",
@@ -411,29 +442,6 @@
       "signal": {
         "type": "faa-ground-stop",
         "airport": "TPA",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "sig:faa-stop:MCO:2026-12-14",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at MCO (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-14T13:31:20.692Z",
-      "latestAt": "2026-12-14T13:31:20.692Z",
-      "firstSeenAt": "2026-12-14T13:31:20.692Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "MCO",
         "hub": true,
         "nationwide": false,
         "reason": "thunderstorms"
@@ -588,16 +596,40 @@
       "publishedAt": "2026-12-14T02:07:00.000Z",
       "latestAt": "2026-12-14T05:06:00.000Z",
       "firstSeenAt": "2026-12-14T18:32:05.779Z",
-      "outlets": 4,
+      "outlets": 5,
       "outletNames": [
         "OregonLive.com",
         "PennLive",
         "al.com",
-        "mlive"
+        "mlive",
+        "NJ.com"
       ],
-      "score": 3.05,
+      "score": 3.38,
       "quiet": true,
       "quietReason": "headline mentions tornadoes"
+    },
+    {
+      "id": "sig:faa-stop:MCO:2026-12-14",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at MCO (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-14T13:31:20.692Z",
+      "latestAt": "2026-12-14T13:31:20.692Z",
+      "firstSeenAt": "2026-12-14T13:31:20.692Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "MCO",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
     },
     {
       "id": "sig:faa-stop:DFW:2026-12-13",
@@ -646,57 +678,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:MIA:2026-12-13",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at MIA (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-13T23:14:14.021Z",
-      "latestAt": "2026-12-13T23:14:14.021Z",
-      "firstSeenAt": "2026-12-13T23:14:14.021Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "MIA",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "a6f31c59712a",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft Azure outage disrupts flights, payments in India, showing cloud’s perils",
-      "url": "https://www.livemint.com/technology/azure-outage-disrupts-flights-payments-in-india-showing-cloud-perils-11797249461321.html",
-      "source": "Mint",
-      "publishedAt": "2026-12-14T01:21:49.000Z",
-      "latestAt": "2026-12-14T15:54:45.000Z",
-      "firstSeenAt": "2026-12-14T04:44:51.720Z",
-      "outlets": 13,
-      "outletNames": [
-        "Sakshi Post",
-        "The South First",
-        "NDTV",
-        "The Indian Express",
-        "Chosunbiz",
-        "Udaipur Kiran",
-        "India Today",
-        "Mint",
-        "Yahoo Finance",
-        "Business Standard",
-        "Quartz",
-        "Nacionale",
-        "Livemint"
-      ],
-      "score": 4.44
-    },
-    {
       "id": "501006d73905",
       "cat": "hacks",
       "kind": "news",
@@ -738,23 +719,24 @@
       "score": 3.42
     },
     {
-      "id": "6cadf41b4bf9",
+      "id": "06853a9aa92b",
       "cat": "hacks",
       "kind": "news",
-      "title": "Mississippi Unemployment System Offline After MDES Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHBRdUlxS21hd2dMSnBCamZGS2c0amthbzRtNU5uNkN6MVloUnhPeWpOSTI3VE1lemtDdDU0VkNmTkhpaFlYaW9Td1c0VmIwZUVMVWVwbU9zcndsSzhHRzh1QzBXLXpWRXpUaHVTckE5dWJSWnFwREtkVUNyNnZOTWtIdXc1d1ljbXdZOTZnUkh1c093SS1rQ2JBS3RSTGtlbk9CazF0MTU1RkF2XzZGUQ?oc=5",
-      "source": "DeSoto County News",
-      "publishedAt": "2026-12-14T00:47:13.000Z",
-      "latestAt": "2026-12-14T13:43:50.000Z",
-      "firstSeenAt": "2026-12-14T00:59:18.088Z",
-      "outlets": 4,
+      "title": "Hackers have your data - this is what happens next",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBialVnQzZ5TjZzblFQQlZ1S3RzYXVfaHVaLTJsMkg4eThzSWZmNWJSVDl0bFN1YVlzajhwRFB5WVh3bTdNeTdFSUd0THB6NjhVWlotTVNzdlNid2M4RGhDOTRIbmtDQzQ1T1lkZWpXbVhfUlJ2?oc=5",
+      "source": "Yahoo News Australia",
+      "publishedAt": "2026-12-14T16:30:00.000Z",
+      "latestAt": "2026-12-14T16:38:33.000Z",
+      "firstSeenAt": "2026-12-14T17:17:08.241Z",
+      "outlets": 5,
       "outletNames": [
-        "DeSoto County News",
-        "Tippah News",
-        "WAPT",
-        "SuperTalk Mississippi Media"
+        "Yahoo News Australia",
+        "The Examiner",
+        "www.thesenior.com.au",
+        "https://aapnews.aap.com.au/",
+        "The Canberra Times"
       ],
-      "score": 2.99
+      "score": 3.28
     },
     {
       "id": "355bcf7bfa00",
@@ -848,6 +830,23 @@
         "The Economic Times"
       ],
       "score": 2.39
+    },
+    {
+      "id": "b10c8e1c8ff2",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Major tech outages disrupt flights, messaging and social media around the world",
+      "url": "https://www.yahoo.com/news/world/articles/major-tech-outages-disrupt-flights-163432529.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-14T08:34:00.000Z",
+      "latestAt": "2026-12-14T08:34:32.000Z",
+      "firstSeenAt": "2026-12-14T18:17:04.312Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "mlive on MSN"
+      ],
+      "score": 2.35
     },
     {
       "id": "e63eebdfe97d",
@@ -952,6 +951,29 @@
       "score": 1.8
     },
     {
+      "id": "sig:faa-stop:MIA:2026-12-13",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at MIA (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-13T23:14:14.021Z",
+      "latestAt": "2026-12-13T23:14:14.021Z",
+      "firstSeenAt": "2026-12-13T23:14:14.021Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "MIA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
       "id": "sig:faa-stop:IAH:2026-12-13",
       "cat": "flights",
       "kind": "signal",
@@ -998,23 +1020,23 @@
       }
     },
     {
-      "id": "06853a9aa92b",
+      "id": "6cadf41b4bf9",
       "cat": "hacks",
       "kind": "news",
-      "title": "Hackers have your data - this is what happens next",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBialVnQzZ5TjZzblFQQlZ1S3RzYXVfaHVaLTJsMkg4eThzSWZmNWJSVDl0bFN1YVlzajhwRFB5WVh3bTdNeTdFSUd0THB6NjhVWlotTVNzdlNid2M4RGhDOTRIbmtDQzQ1T1lkZWpXbVhfUlJ2?oc=5",
-      "source": "Yahoo News Australia",
-      "publishedAt": "2026-12-14T16:30:00.000Z",
-      "latestAt": "2026-12-14T16:34:39.000Z",
-      "firstSeenAt": "2026-12-14T17:17:08.241Z",
+      "title": "Mississippi Unemployment System Offline After MDES Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHBRdUlxS21hd2dMSnBCamZGS2c0amthbzRtNU5uNkN6MVloUnhPeWpOSTI3VE1lemtDdDU0VkNmTkhpaFlYaW9Td1c0VmIwZUVMVWVwbU9zcndsSzhHRzh1QzBXLXpWRXpUaHVTckE5dWJSWnFwREtkVUNyNnZOTWtIdXc1d1ljbXdZOTZnUkh1c093SS1rQ2JBS3RSTGtlbk9CazF0MTU1RkF2XzZGUQ?oc=5",
+      "source": "DeSoto County News",
+      "publishedAt": "2026-12-14T00:47:13.000Z",
+      "latestAt": "2026-12-14T13:43:50.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
       "outlets": 4,
       "outletNames": [
-        "Yahoo News Australia",
-        "The Examiner",
-        "www.thesenior.com.au",
-        "https://aapnews.aap.com.au/"
+        "DeSoto County News",
+        "Tippah News",
+        "WAPT",
+        "SuperTalk Mississippi Media"
       ],
-      "score": 2.96
+      "score": 2.99
     },
     {
       "id": "f06e1900762e",
@@ -1034,23 +1056,25 @@
       "score": 2.79
     },
     {
-      "id": "189c81ae6c00",
-      "cat": "hacks",
+      "id": "e606e896854e",
+      "cat": "flights",
       "kind": "news",
-      "title": "Hackers exploit Microsoft vulnerability, use AI to breach 80 government agencies, alarming data shows",
-      "url": "https://www.yahoo.com/news/us/articles/hackers-exploit-microsoft-vulnerability-ai-175323980.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-14T09:53:00.000Z",
-      "latestAt": "2026-12-14T18:06:31.000Z",
-      "firstSeenAt": "2026-12-14T20:02:26.267Z",
-      "outlets": 4,
+      "title": "Second ground stop at DFW Airport lifted Sunday; delays still expected due to weather",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYmdpS0RJWThVZXo5S25VUlBzSTZmYTFZdnMtMnZfeXBwMDFiTGNGcHpRNWdNRkpmcmxuenZhdXgxWENzeExlTGZ6d1NDeFRlM1htTElEM0M4QlBkclZhbG5ObXFRdUxvdmZVX1lwdXlERC0tMVhhV2pkZ3laeDF4SXlGSjF3NE9vLUlfQmZRRUFiNmQ0dUdVejVhY2htLThObGppVkp6RDJmR29zN0kxRmhqVnBWbUpPbVFfc0d1aVpXWkhZNE55Z1JZUlZtTXYtN2hoMDJjNFB5UXd5WU1XNUVTeGQ?oc=5",
+      "source": "WFAA",
+      "publishedAt": "2026-12-14T03:06:12.000Z",
+      "latestAt": "2026-12-14T15:57:49.000Z",
+      "firstSeenAt": "2026-12-14T20:17:24.653Z",
+      "outlets": 6,
       "outletNames": [
-        "Yahoo",
-        "Decrypt",
-        "New York Post",
-        "bloomingbit"
+        "WFAA",
+        "Tampa Bay 28",
+        "WFLA",
+        "NewsBreak: Local News & Alerts",
+        "cedarnews.net",
+        "Demokratis.co.id"
       ],
-      "score": 2.49
+      "score": 2.56
     },
     {
       "id": "667a4430a32f",
@@ -1159,23 +1183,6 @@
         "Mirror Now on MSN"
       ],
       "score": 2.38
-    },
-    {
-      "id": "b10c8e1c8ff2",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Major tech outages disrupt flights, messaging and social media around the world",
-      "url": "https://www.yahoo.com/news/world/articles/major-tech-outages-disrupt-flights-163432529.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-14T08:34:00.000Z",
-      "latestAt": "2026-12-14T08:34:32.000Z",
-      "firstSeenAt": "2026-12-14T18:17:04.312Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "mlive on MSN"
-      ],
-      "score": 2.35
     },
     {
       "id": "1e6496de7853",
@@ -1369,6 +1376,23 @@
       "score": 1.97
     },
     {
+      "id": "cedb93a67f73",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Major Microsoft Azure outage takes down services worldwide [Update]",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObDM4TTRHTURINGRPZGhsVDF2aTB4X3NCVlgtR1JHZ1drYThhUWVHUm5hRFlmYVRFY1JfZFVUTDM5X2VlX2Vsel82VUVWemVfeWdxZEpndWhMZ3RfNWxZVVlsUWJ2cnliVHJ6bEhfMWFod2ZpUVI4TjFKSkx4OFZ4ZzM3b3JneGp4RW8yRk41WXk?oc=5",
+      "source": "Neowin",
+      "publishedAt": "2026-12-14T02:17:00.000Z",
+      "latestAt": "2026-12-14T04:25:00.000Z",
+      "firstSeenAt": "2026-12-14T20:17:24.653Z",
+      "outlets": 2,
+      "outletNames": [
+        "Neowin",
+        "The Times of India"
+      ],
+      "score": 1.96
+    },
+    {
       "id": "42964c1d0665",
       "cat": "hacks",
       "kind": "news",
@@ -1436,6 +1460,23 @@
         "WLOX"
       ],
       "score": 1.85
+    },
+    {
+      "id": "42317d9c7778",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Is Microsoft Down? Outlook, Teams and Excel Users Report Problems as Microsoft Confirms Outage",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMjY1QkF5aHJSak5FZ2lhUnN2d2hiQkZ0SGo5XzdwUlZnZDg1TE92cWtUVktiMzZXcDgyaEFiRXB3NVRwSUIySGtfNHVyUEQ5cFBnbFp0dndCSXBVTGNIM1doNlhUZWhDdFVDaTBDcnJaSmxzTk1JaGJvN2Rya1NKXzZ4d0Z3emN2UkJFa3R3eHM4ak9kLVJtelFLY2FVdTlHV0VldnQ1Zy1rcWFvU3o2WHBRa003eElBdDZqNURiRTdsbnBlclIzWFJTb1JaLWJYLWZIMUh0RnlhSGNKWVVCU3ZQTEZzX0tlcXBPaTNzLWlZTHc?oc=5",
+      "source": "Yardbarker",
+      "publishedAt": "2026-12-14T15:18:55.000Z",
+      "latestAt": "2026-12-14T16:46:51.000Z",
+      "firstSeenAt": "2026-12-14T20:17:24.653Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yardbarker",
+        "Men's Journal"
+      ],
+      "score": 1.83
     },
     {
       "id": "ba5cdaff2c1a",
@@ -1615,7 +1656,7 @@
       "url": "https://www.yahoo.com/news/articles/power-outage-closes-richland-county-140842674.html",
       "source": "Yahoo",
       "publishedAt": "2026-12-14T06:07:00.000Z",
-      "latestAt": "2026-12-14T14:08:00.000Z",
+      "latestAt": "2026-12-14T14:08:42.000Z",
       "firstSeenAt": "2026-12-14T16:01:50.900Z",
       "outlets": 2,
       "outletNames": [
@@ -1795,39 +1836,6 @@
         "The Star"
       ],
       "score": 1.56
-    },
-    {
-      "id": "ac87406191a0",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
-      "url": "https://www.channelnewsasia.com/business/microsoft-outage-hits-indias-indigo-disrupting-hundreds-flights-6714326",
-      "source": "CNA",
-      "publishedAt": "2026-12-14T05:24:00.000Z",
-      "latestAt": "2026-12-14T12:52:59.000Z",
-      "firstSeenAt": "2026-12-14T19:47:25.253Z",
-      "outlets": 2,
-      "outletNames": [
-        "CNA",
-        "Reuters"
-      ],
-      "score": 1.52
-    },
-    {
-      "id": "8b2df2333222",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Global Law Enforcement Disrupts Massive Akira Ransomware Network",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXlUaWN3MjlPUVctbGJjakVWMThyejg1amo1eDZoTm5pZVlKeU81RjdWOXpxUWZKcS14RlFSN191a24tWEdOQUhKLUZleTRrV3NaZ1Q1YVQxSDgxUjhfMGhYNUk5bm5DUVIwaXVSN2ZidmxtMWhKTFlnbHZlOFB6eWhZSmtNalBGTVBob2hyR2ZkS2FvZldSX2xaemtrNXlqUlhERW9jeE1xdUxIZE9BNlpMRnU4Zw?oc=5",
-      "source": "Security Today",
-      "publishedAt": "2026-12-14T19:57:54.000Z",
-      "latestAt": "2026-12-14T19:57:54.000Z",
-      "firstSeenAt": "2026-12-14T20:02:26.267Z",
-      "outlets": 1,
-      "outletNames": [
-        "Security Today"
-      ],
-      "score": 1.4
     },
     {
       "id": "5fe9ffa7ff29",
