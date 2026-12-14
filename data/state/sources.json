@@ -1,38 +1,38 @@
 {
   "google": {
     "ok": true,
-    "count": 359,
-    "error": "1 of 26 queries failed: HTTP 429 (blocked after 8 of 26 queries)",
-    "lastTryAt": "2026-12-14T13:31:20.692Z",
-    "lastOkAt": "2026-12-14T13:31:20.692Z"
+    "count": 100,
+    "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
+    "lastTryAt": "2026-12-14T13:46:16.381Z",
+    "lastOkAt": "2026-12-14T13:46:16.381Z"
   },
   "bing": {
     "ok": true,
-    "count": 261,
+    "count": 276,
     "error": null,
-    "lastTryAt": "2026-12-14T13:31:20.692Z",
-    "lastOkAt": "2026-12-14T13:31:20.692Z"
+    "lastTryAt": "2026-12-14T13:46:16.381Z",
+    "lastOkAt": "2026-12-14T13:46:16.381Z"
   },
   "gdelt": {
     "ok": false,
     "count": 0,
-    "error": "network error: UND_ERR_CONNECT_TIMEOUT",
-    "lastTryAt": "2026-12-14T13:31:20.692Z",
+    "error": "rate limited (HTTP 429)",
+    "lastTryAt": "2026-12-14T13:46:16.381Z",
     "lastOkAt": "2026-12-14T02:14:37.131Z"
   },
   "hn": {
     "ok": true,
-    "count": 2,
+    "count": 3,
     "error": null,
-    "lastTryAt": "2026-12-14T13:31:20.692Z",
-    "lastOkAt": "2026-12-14T13:31:20.692Z"
+    "lastTryAt": "2026-12-14T13:46:16.381Z",
+    "lastOkAt": "2026-12-14T13:46:16.381Z"
   },
   "usgs": {
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-14T13:31:20.692Z",
-    "lastOkAt": "2026-12-14T13:31:20.692Z",
+    "lastTryAt": "2026-12-14T13:46:16.381Z",
+    "lastOkAt": "2026-12-14T13:46:16.381Z",
     "vital": {
       "quake": {
         "mag": 5.7,
@@ -48,8 +48,8 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-14T13:31:20.692Z",
-    "lastOkAt": "2026-12-14T13:31:20.692Z",
+    "lastTryAt": "2026-12-14T13:46:16.381Z",
+    "lastOkAt": "2026-12-14T13:46:16.381Z",
     "vital": {
       "kp": {
         "value": 2.33,
@@ -59,17 +59,17 @@
     }
   },
   "jpl": {
-    "ok": false,
-    "count": 0,
-    "error": "timeout",
-    "lastTryAt": "2026-12-14T13:31:20.692Z",
-    "lastOkAt": "2026-12-14T13:16:16.710Z",
+    "ok": true,
+    "count": 1,
+    "error": null,
+    "lastTryAt": "2026-12-14T13:46:16.381Z",
+    "lastOkAt": "2026-12-14T13:46:16.381Z",
     "vital": {
       "asteroid": {
         "des": "2026 XT4",
         "ld": 0.589,
         "at": "2026-12-14T01:00:00.000Z",
-        "sizeM": 9.8,
+        "sizeM": 10,
         "size": "a bus",
         "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XT4",
         "upcoming": false
@@ -78,13 +78,18 @@
   },
   "faa": {
     "ok": true,
-    "count": 1,
+    "count": 2,
     "error": null,
-    "lastTryAt": "2026-12-14T13:31:20.692Z",
-    "lastOkAt": "2026-12-14T13:31:20.692Z",
+    "lastTryAt": "2026-12-14T13:46:16.381Z",
+    "lastOkAt": "2026-12-14T13:46:16.381Z",
     "vital": {
       "faa": {
         "groundStops": [
+          {
+            "airport": "TPA",
+            "hub": true,
+            "reason": "thunderstorms"
+          },
           {
             "airport": "MCO",
             "hub": true,
@@ -102,8 +107,8 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-14T13:31:20.692Z",
-    "lastOkAt": "2026-12-14T13:31:20.692Z",
+    "lastTryAt": "2026-12-14T13:46:16.381Z",
+    "lastOkAt": "2026-12-14T13:46:16.381Z",
     "vital": {
       "status": {
         "worst": "minor",
@@ -135,8 +140,8 @@
           {
             "id": "discord",
             "name": "Discord",
-            "indicator": "none",
-            "description": "All Systems Operational"
+            "indicator": "minor",
+            "description": "Partially Degraded Service"
           },
           {
             "id": "reddit",
@@ -165,21 +170,21 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-14T13:31:20.692Z",
+    "lastTryAt": "2026-12-14T13:46:16.381Z",
     "lastOkAt": "2026-12-14T13:16:16.710Z"
   },
   "trends": {
     "ok": true,
     "count": 30,
     "error": null,
-    "lastTryAt": "2026-12-14T13:31:20.692Z",
-    "lastOkAt": "2026-12-14T13:31:20.692Z"
+    "lastTryAt": "2026-12-14T13:46:16.381Z",
+    "lastOkAt": "2026-12-14T13:46:16.381Z"
   },
   "topstories": {
     "ok": true,
     "count": 30,
     "error": null,
-    "lastTryAt": "2026-12-14T13:31:20.692Z",
-    "lastOkAt": "2026-12-14T13:31:20.692Z"
+    "lastTryAt": "2026-12-14T13:46:16.381Z",
+    "lastOkAt": "2026-12-14T13:46:16.381Z"
   }
 }

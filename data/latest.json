@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-14T13:31:20.692Z",
+  "buildTime": "2026-12-14T13:46:16.381Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 08:31 ET",
+  "etStamp": "2026-12-14 08:46 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -44,13 +44,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 652,
-  "lastSuccessAt": "2026-12-14T13:31:20.692Z",
+  "headlinesRead": 409,
+  "lastSuccessAt": "2026-12-14T13:46:16.381Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 30,
-    "internet": 21,
-    "flights": 17,
+    "internet": 20,
+    "flights": 18,
     "sun": 3,
     "weather": 4,
     "earth": 5,
@@ -79,15 +79,18 @@
       "des": "2026 XT4",
       "ld": 0.589,
       "at": "2026-12-14T01:00:00.000Z",
-      "sizeM": 9.8,
+      "sizeM": 10,
       "size": "a bus",
       "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XT4",
-      "upcoming": false,
-      "stale": true,
-      "staleSince": "2026-12-14T13:16:16.710Z"
+      "upcoming": false
     },
     "faa": {
       "groundStops": [
+        {
+          "airport": "TPA",
+          "hub": true,
+          "reason": "thunderstorms"
+        },
         {
           "airport": "MCO",
           "hub": true,
@@ -129,8 +132,8 @@
         {
           "id": "discord",
           "name": "Discord",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "minor",
+          "description": "Partially Degraded Service"
         },
         {
           "id": "reddit",
@@ -191,57 +194,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 359,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 8 of 26 queries)",
-      "lastOkAt": "2026-12-14T13:31:20.692Z"
+      "count": 100,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
+      "lastOkAt": "2026-12-14T13:46:16.381Z"
     },
     "bing": {
       "ok": true,
-      "count": 261,
+      "count": 276,
       "error": null,
-      "lastOkAt": "2026-12-14T13:31:20.692Z"
+      "lastOkAt": "2026-12-14T13:46:16.381Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-14T02:14:37.131Z"
     },
     "hn": {
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-14T13:31:20.692Z"
+      "lastOkAt": "2026-12-14T13:46:16.381Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T13:31:20.692Z"
+      "lastOkAt": "2026-12-14T13:46:16.381Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T13:31:20.692Z"
+      "lastOkAt": "2026-12-14T13:46:16.381Z"
     },
     "jpl": {
-      "ok": false,
-      "count": 0,
-      "error": "timeout",
-      "lastOkAt": "2026-12-14T13:16:16.710Z"
-    },
-    "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T13:31:20.692Z"
+      "lastOkAt": "2026-12-14T13:46:16.381Z"
+    },
+    "faa": {
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "lastOkAt": "2026-12-14T13:46:16.381Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T13:31:20.692Z"
+      "lastOkAt": "2026-12-14T13:46:16.381Z"
     },
     "x": {
       "ok": true,
@@ -254,13 +257,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T13:31:20.692Z"
+      "lastOkAt": "2026-12-14T13:46:16.381Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T13:31:20.692Z"
+      "lastOkAt": "2026-12-14T13:46:16.381Z"
     }
   },
   "stories": [
@@ -358,6 +361,39 @@
       "score": 5.17
     },
     {
+      "id": "47212f9917b5",
+      "cat": "internet",
+      "kind": "news",
+      "title": "IndiGo cancels 297 flights across India, revises schedule as Microsoft Azure outage disrupts services",
+      "url": "https://www.hindustantimes.com/india-news/indigo-cancels-flights-revises-schedule-as-microsoft-azure-outage-disrupts-services-airline-aviation-ministry-101797210271051.html",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-14T00:49:00.000Z",
+      "latestAt": "2026-12-14T13:33:43.000Z",
+      "firstSeenAt": "2026-12-14T04:44:51.720Z",
+      "outlets": 18,
+      "outletNames": [
+        "Oneindia",
+        "https://www.thetraveler.org/",
+        "Sakshi Post",
+        "The South First",
+        "Hindustan Times",
+        "NDTV",
+        "The Indian Express",
+        "Firstpost",
+        "Chosunbiz",
+        "Udaipur Kiran",
+        "Türkiye Today",
+        "News18",
+        "Yahoo Finance",
+        "Business Standard",
+        "Yahoo",
+        "India Today",
+        "Quartz",
+        "Nacionale"
+      ],
+      "score": 4.83
+    },
+    {
       "id": "e6ec33bc4090",
       "cat": "internet",
       "kind": "news",
@@ -376,6 +412,29 @@
         "Yahoo Finance"
       ],
       "score": 4.64
+    },
+    {
+      "id": "sig:faa-stop:TPA:2026-12-14",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TPA (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-14T13:46:16.381Z",
+      "latestAt": "2026-12-14T13:46:16.381Z",
+      "firstSeenAt": "2026-12-14T13:46:16.381Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TPA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
     },
     {
       "id": "sig:faa-stop:MCO:2026-12-14",
@@ -422,58 +481,6 @@
         "nationwide": false,
         "reason": "STAFFING"
       }
-    },
-    {
-      "id": "sig:faa-stop:FLL:2026-12-13",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at FLL (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-13T23:14:14.021Z",
-      "latestAt": "2026-12-13T23:14:14.021Z",
-      "firstSeenAt": "2026-12-13T23:14:14.021Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "FLL",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "47212f9917b5",
-      "cat": "internet",
-      "kind": "news",
-      "title": "IndiGo cancels 297 flights across India, revises schedule as Microsoft Azure outage disrupts services",
-      "url": "https://www.hindustantimes.com/india-news/indigo-cancels-flights-revises-schedule-as-microsoft-azure-outage-disrupts-services-airline-aviation-ministry-101797210271051.html",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-14T00:49:00.000Z",
-      "latestAt": "2026-12-14T09:13:41.000Z",
-      "firstSeenAt": "2026-12-14T04:44:51.720Z",
-      "outlets": 14,
-      "outletNames": [
-        "Oneindia",
-        "https://www.thetraveler.org/",
-        "Sakshi Post",
-        "The South First",
-        "Hindustan Times",
-        "NDTV",
-        "The Indian Express",
-        "Firstpost",
-        "Chosunbiz",
-        "Udaipur Kiran",
-        "Türkiye Today",
-        "News18",
-        "Yahoo Finance",
-        "Business Standard"
-      ],
-      "score": 4.49
     },
     {
       "id": "12fd0c1cac28",
@@ -600,6 +607,29 @@
       "score": 2.23
     },
     {
+      "id": "sig:faa-stop:FLL:2026-12-13",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at FLL (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-13T23:14:14.021Z",
+      "latestAt": "2026-12-13T23:14:14.021Z",
+      "firstSeenAt": "2026-12-13T23:14:14.021Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "FLL",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
       "id": "sig:faa-stop:MIA:2026-12-13",
       "cat": "flights",
       "kind": "signal",
@@ -644,31 +674,6 @@
         "nationwide": false,
         "reason": "thunderstorms"
       }
-    },
-    {
-      "id": "11c544c0a592",
-      "cat": "flights",
-      "kind": "news",
-      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-13T16:00:00.000Z",
-      "latestAt": "2026-12-14T10:56:47.000Z",
-      "firstSeenAt": "2026-12-14T07:00:14.651Z",
-      "outlets": 9,
-      "outletNames": [
-        "CNBC",
-        "@Reuters on X",
-        "BBC",
-        "Yahoo",
-        "MSN",
-        "International Business Times UK",
-        "The Independent on MSN",
-        "Yahoo News Singapore",
-        "Yahoo News Australia"
-      ],
-      "xUrl": "https://x.com/Reuters/status/2132357762134708259",
-      "score": 4.38
     },
     {
       "id": "de93a57c9dd1",
@@ -719,6 +724,45 @@
       "score": 3.61
     },
     {
+      "id": "c2c00ed724bd",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft Restores Azure Cloud Services Following Global Outage",
+      "url": "https://www.yahoo.com/news/world/articles/microsoft-restores-azure-cloud-services-105551431.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-14T02:55:00.000Z",
+      "latestAt": "2026-12-14T11:46:30.000Z",
+      "firstSeenAt": "2026-12-14T12:16:04.101Z",
+      "outlets": 4,
+      "outletNames": [
+        "Yahoo",
+        "Investing.com",
+        "India Today",
+        "Kotak Neo"
+      ],
+      "score": 3.55
+    },
+    {
+      "id": "dc0bc02ba4db",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Instagram, WhatsApp, Facebook down in major global Meta outage",
+      "url": "https://ca.news.yahoo.com/instagram-whatsapp-facebook-down-major-062058683.html",
+      "source": "Yahoo News Canada",
+      "publishedAt": "2026-12-13T22:20:00.000Z",
+      "latestAt": "2026-12-14T06:48:44.000Z",
+      "firstSeenAt": "2026-12-14T12:46:13.959Z",
+      "outlets": 5,
+      "outletNames": [
+        "Yahoo News Canada",
+        "Euronews on MSN",
+        "Newspoint on MSN",
+        "Newsband",
+        "MLQ.ai"
+      ],
+      "score": 3.53
+    },
+    {
       "id": "f3af4c969989",
       "cat": "hacks",
       "kind": "news",
@@ -742,43 +786,6 @@
         "OC3D"
       ],
       "score": 3.52
-    },
-    {
-      "id": "dc0bc02ba4db",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Instagram, WhatsApp, Facebook down in major global Meta outage",
-      "url": "https://ca.news.yahoo.com/instagram-whatsapp-facebook-down-major-062058683.html",
-      "source": "Yahoo News Canada",
-      "publishedAt": "2026-12-13T22:20:00.000Z",
-      "latestAt": "2026-12-14T06:48:44.000Z",
-      "firstSeenAt": "2026-12-14T12:46:13.959Z",
-      "outlets": 4,
-      "outletNames": [
-        "Yahoo News Canada",
-        "Euronews on MSN",
-        "Newspoint on MSN",
-        "Newsband"
-      ],
-      "score": 3.19
-    },
-    {
-      "id": "c2c00ed724bd",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft Restores Azure Cloud Services Following Global Outage",
-      "url": "https://www.yahoo.com/news/world/articles/microsoft-restores-azure-cloud-services-105551431.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-14T02:55:00.000Z",
-      "latestAt": "2026-12-14T10:55:51.000Z",
-      "firstSeenAt": "2026-12-14T12:16:04.101Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "Investing.com",
-        "India Today"
-      ],
-      "score": 3.05
     },
     {
       "id": "9e4c9e0eedbf",
@@ -950,6 +957,31 @@
       "score": 1.4
     },
     {
+      "id": "11c544c0a592",
+      "cat": "flights",
+      "kind": "news",
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "latestAt": "2026-12-14T10:56:47.000Z",
+      "firstSeenAt": "2026-12-14T07:00:14.651Z",
+      "outlets": 9,
+      "outletNames": [
+        "CNBC",
+        "@Reuters on X",
+        "BBC",
+        "Yahoo",
+        "MSN",
+        "International Business Times UK",
+        "The Independent on MSN",
+        "Yahoo News Singapore",
+        "Yahoo News Australia"
+      ],
+      "xUrl": "https://x.com/Reuters/status/2132357762134708259",
+      "score": 4.38
+    },
+    {
       "id": "sig:faa-stop:AUS:2026-12-13",
       "cat": "flights",
       "kind": "signal",
@@ -1056,6 +1088,30 @@
       "score": 2.86
     },
     {
+      "id": "19c8a7fdfb7d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "url": "https://www.msn.com/en-us/technology/software/exclusive-us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/ar-AA2jvBFK",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-13T15:57:00.000Z",
+      "latestAt": "2026-12-14T12:36:25.000Z",
+      "firstSeenAt": "2026-12-14T11:30:58.953Z",
+      "outlets": 9,
+      "outletNames": [
+        "Reuters on MSN",
+        "Moneycontrol",
+        "Miami Herald",
+        "The Jerusalem Post",
+        "The Straits Times",
+        "Charlotte Observer",
+        "Newsmax",
+        "ET Telecom",
+        "U.S. News Money"
+      ],
+      "score": 2.81
+    },
+    {
       "id": "a04c9192e3ec",
       "cat": "flights",
       "kind": "news",
@@ -1088,29 +1144,6 @@
         "https://www.thetraveler.org/"
       ],
       "score": 2.79
-    },
-    {
-      "id": "19c8a7fdfb7d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
-      "url": "https://www.msn.com/en-us/technology/software/exclusive-us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/ar-AA2jvBFK",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-13T15:57:00.000Z",
-      "latestAt": "2026-12-14T12:36:25.000Z",
-      "firstSeenAt": "2026-12-14T11:30:58.953Z",
-      "outlets": 8,
-      "outletNames": [
-        "Reuters on MSN",
-        "Moneycontrol",
-        "Miami Herald",
-        "The Jerusalem Post",
-        "The Straits Times",
-        "Charlotte Observer",
-        "Newsmax",
-        "ET Telecom"
-      ],
-      "score": 2.7
     },
     {
       "id": "b6da907a61df",
@@ -1289,6 +1322,43 @@
       "score": 2.21
     },
     {
+      "id": "94c76335a6f3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AJ Bell hit by cyber attack",
+      "url": "https://finance.yahoo.com/technology/articles/aj-bell-hit-cyber-attack-120135515.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-14T04:01:00.000Z",
+      "latestAt": "2026-12-14T05:05:23.000Z",
+      "firstSeenAt": "2026-12-14T13:31:20.692Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo Finance",
+        "The Telegraph",
+        "BBC on MSN"
+      ],
+      "score": 2.18
+    },
+    {
+      "id": "2910980e3f4b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kotak Mahindra Bank Outage: UPI, Net Banking Impacted",
+      "url": "https://money.rediff.com/news/market/kotak-mahindra-bank-outage-upi-net-banking-impacted/60006820261214",
+      "source": "Rediff Money",
+      "publishedAt": "2026-12-13T19:05:00.000Z",
+      "latestAt": "2026-12-14T04:52:00.000Z",
+      "firstSeenAt": "2026-12-14T13:46:16.381Z",
+      "outlets": 4,
+      "outletNames": [
+        "Rediff Money",
+        "Moneycontrol",
+        "Mathrubhumi English",
+        "The Hindu BusinessLine"
+      ],
+      "score": 2.07
+    },
+    {
       "id": "2c8e3d011cc9",
       "cat": "flights",
       "kind": "news",
@@ -1374,23 +1444,6 @@
       "score": 1.99
     },
     {
-      "id": "44f5b22db1c3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Eve Online's data breach could link players' secret alts to their real identities",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkhSbW9ZUmFCcjVzOVloOTBzcEp2VERiYVpIYWQ2UXNnU0RlS1paN0JnWU9yYWxoT3dEYVUwZHpzQnVMRWh1NzdzSEJlUzlqakxDLUV1enRvT0c0MFd6NjlkRms2VHl3dW5YajNGZUp1OEVnNWhEazB6Mk01aDZ6MVZDbzd6UFVx?oc=5",
-      "source": "Eurogamer.net",
-      "publishedAt": "2026-12-13T13:32:00.000Z",
-      "latestAt": "2026-12-13T14:43:35.000Z",
-      "firstSeenAt": "2026-12-13T13:42:53.455Z",
-      "outlets": 2,
-      "outletNames": [
-        "Eurogamer.net",
-        "Digg"
-      ],
-      "score": 1.99
-    },
-    {
       "id": "07a42db74127",
       "cat": "hacks",
       "kind": "news",
@@ -1406,6 +1459,23 @@
         "Reuters"
       ],
       "score": 1.97
+    },
+    {
+      "id": "730fd0c032e4",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMTAtMjRPMFVBeGF0c1RlNTBWQ20zSnBNbnY3V2Z5NzhJWm4xdzFwVWVITEVOWkVPR0x1d1V3UkxHcGNydXktMVpOUzd2U0JaV0VMTEZmc2hqc2lJeFhaRnBXQXZfbFgtb3RNNVlLRlVHNzBIa3JJV1RLU2ZQRkdaWThQYnFDclhtaWN1SF81OFRpaTBSeVlnTWJRdTBNeXoyaUFF?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-14T12:19:33.000Z",
+      "latestAt": "2026-12-14T12:24:44.000Z",
+      "firstSeenAt": "2026-12-14T13:46:16.381Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo Finance",
+        "The Globe and Mail"
+      ],
+      "score": 1.95
     },
     {
       "id": "42964c1d0665",
@@ -1596,23 +1666,6 @@
       "score": 1.7
     },
     {
-      "id": "94c76335a6f3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AJ Bell hit by cyber attack",
-      "url": "https://finance.yahoo.com/technology/articles/aj-bell-hit-cyber-attack-120135515.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-14T04:01:00.000Z",
-      "latestAt": "2026-12-14T04:19:00.000Z",
-      "firstSeenAt": "2026-12-14T13:31:20.692Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "The Telegraph"
-      ],
-      "score": 1.68
-    },
-    {
       "id": "a4659506273e",
       "cat": "internet",
       "kind": "news",
@@ -1671,7 +1724,7 @@
       "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a",
       "source": "The Wall Street Journal",
       "publishedAt": "2026-12-13T16:00:00.000Z",
-      "latestAt": "2026-12-14T09:25:00.000Z",
+      "latestAt": "2026-12-14T12:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:44:44.029Z",
       "outlets": 2,
       "outletNames": [
@@ -1722,7 +1775,7 @@
       "url": "https://www.nbcnews.com/tech/tech-news/meta-outages-instagram-whatsapp-facebook-down-rcna614459",
       "source": "NBC News",
       "publishedAt": "2026-12-14T00:51:00.000Z",
-      "latestAt": "2026-12-14T00:51:59.000Z",
+      "latestAt": "2026-12-14T13:28:49.000Z",
       "firstSeenAt": "2026-12-14T13:31:20.692Z",
       "outlets": 2,
       "outletNames": [
@@ -1795,38 +1848,6 @@
       "outlets": 1,
       "outletNames": [
         "AeroVironment"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "3f5f9c9e8fb2",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Meta platforms including WhatsApp and Instagram faced a major outage disrupting communication and business worldwide - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTGtDbVRVY2V0cjdja3lDaktneUNmbGFnNHRBdVpvYi1wOEl2U3Z6MFl6eWpoN254Sm1OUVF6T0E3QnloNW16UW4yVDBzaXNlRnNRQmNtNFJNQUVyMVhTakZmNUhCdHJmRlM1UzFTT1lVS21UclJ5bER0LUlFVlpSYWxFQ3FUN3Z0elFVZkNOX2pwQWV5dlpkY2pmQUhKYnZRZjU2Unhha3NkT1pQUzlmVTQxTHpGZ2hQaXh2RDNGU2ZWSXhOdUdpOW52WGkxd3RpMmRiVXV5WjNRUHAtSWZENERJb21GdVhZTVhN0gHrAUFVX3lxTE5Ma0NtVFVjZXRyN2NreUNqS2d5Q2ZsYWc0dEF1Wm9iLXA4SXZTdnowWXp5amg3bnhKbU5RUXpPQTdCeWg1bXpRbjJUMHNpc2VGc1FCY200Uk1BRXIxWFNqRmY1SEJ0cmZGUzVTMVNPWVVLbVRyUnlsRHQtSUVWWlJhbEVDcVQ3dnR6UVVmQ05fanBBZXl2WmRjamZBSEpidlFmNTZSeGFrc2RPWlBTOWZVNDFMekZnaFBpeHZEM0ZTZlZJeE51R2k5bnZYaTF3dGkyZGJVdXlaM1FQcC1JZkQ0RElvbUZ1WFlNWE0?oc=5",
-      "source": "India Today",
-      "publishedAt": "2026-12-14T11:25:17.000Z",
-      "latestAt": "2026-12-14T11:25:17.000Z",
-      "firstSeenAt": "2026-12-14T11:30:58.953Z",
-      "outlets": 1,
-      "outletNames": [
-        "India Today"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "1251a4212549",
-      "cat": "internet",
-      "kind": "x",
-      "title": "India's largest airline, IndiGo canceled 287 flights and delayed 699 more on December 14, blaming the disruption on a global Microsoft service outage that affected its reservation system",
-      "url": "https://x.com/Reuters/status/2132434174468563108",
-      "source": "@Reuters on X",
-      "publishedAt": "2026-12-14T11:15:00.000Z",
-      "latestAt": "2026-12-14T11:15:00.000Z",
-      "firstSeenAt": "2026-12-14T11:15:58.178Z",
-      "outlets": 1,
-      "outletNames": [
-        "@Reuters on X"
       ],
       "score": 1.4
     },
