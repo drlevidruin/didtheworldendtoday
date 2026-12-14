@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-14T00:44:13.387Z",
+  "buildTime": "2026-12-14T00:59:18.088Z",
   "etDate": "2026-12-13",
-  "etStamp": "2026-12-13 19:44 ET",
+  "etStamp": "2026-12-13 19:59 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -44,18 +44,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 970,
-  "lastSuccessAt": "2026-12-14T00:44:13.387Z",
+  "headlinesRead": 955,
+  "lastSuccessAt": "2026-12-14T00:59:18.088Z",
   "rollingFallback": false,
   "cats": {
     "internet": 8,
-    "hacks": 53,
-    "flights": 9,
-    "markets": 5,
+    "hacks": 50,
+    "flights": 11,
+    "markets": 4,
     "earth": 4,
     "weather": 7,
     "animals": 4,
-    "grid": 5,
+    "grid": 7,
     "space": 2,
     "germs": 3
   },
@@ -83,7 +83,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "DFW",
+          "hub": true,
+          "reason": "STAFFING"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -174,80 +180,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 700,
+      "count": 704,
       "error": null,
-      "lastOkAt": "2026-12-14T00:44:13.387Z"
+      "lastOkAt": "2026-12-14T00:59:18.088Z"
     },
     "bing": {
       "ok": true,
-      "count": 239,
-      "error": null,
-      "lastOkAt": "2026-12-14T00:44:13.387Z"
+      "count": 220,
+      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-14T00:59:18.088Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-13T23:29:02.993Z"
     },
     "hn": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T00:44:13.387Z"
+      "lastOkAt": "2026-12-14T00:59:18.088Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T00:44:13.387Z"
+      "lastOkAt": "2026-12-14T00:59:18.088Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T00:44:13.387Z"
+      "lastOkAt": "2026-12-14T00:59:18.088Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T00:44:13.387Z"
+      "lastOkAt": "2026-12-14T00:59:18.088Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T00:44:13.387Z"
+      "lastOkAt": "2026-12-14T00:59:18.088Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T00:44:13.387Z"
+      "lastOkAt": "2026-12-14T00:59:18.088Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T00:44:13.387Z"
+      "lastOkAt": "2026-12-14T00:44:13.387Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T00:44:13.387Z"
+      "lastOkAt": "2026-12-14T00:59:18.088Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T00:44:13.387Z"
+      "lastOkAt": "2026-12-14T00:59:18.088Z"
     }
   },
   "stories": [
@@ -285,7 +292,7 @@
       "publishedAt": "2026-12-13T13:24:00.000Z",
       "latestAt": "2026-12-13T23:11:00.000Z",
       "firstSeenAt": "2026-12-13T20:43:47.753Z",
-      "outlets": 21,
+      "outlets": 25,
       "outletNames": [
         "DeSoto County News",
         "WXXV News 25",
@@ -307,9 +314,13 @@
         "FOX5 Vegas",
         "fox8live.com",
         "fox10tv.com",
-        "Alaska's News Source"
+        "Alaska's News Source",
+        "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+        "WSMV",
+        "KCRG",
+        "WECT"
       ],
-      "score": 4.73
+      "score": 4.95
     },
     {
       "id": "sig:faa-stop:DFW:2026-12-13",
@@ -635,21 +646,21 @@
       "score": 2.6
     },
     {
-      "id": "6f3ce51e3619",
+      "id": "cb4db4945937",
       "cat": "hacks",
       "kind": "news",
-      "title": "Samsung Electronics Hit by Major Data Breach as Hackers Leak 10GB of Internal Documents",
-      "url": "https://www.ibtimes.sg/samsung-electronics-hit-by-major-data-breach-hackers-leak-10gb-internal-documents-97445",
-      "source": "International Business Times Singapore",
-      "publishedAt": "2026-12-13T07:56:00.000Z",
-      "latestAt": "2026-12-13T07:56:04.000Z",
-      "firstSeenAt": "2026-12-13T18:13:21.634Z",
+      "title": "EVE Online Suffers Major Data Breach, Compromising User Info",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzAzdzdVV09lbElFTFBURk5XQ1pvNUJfck5LcjNfRDlwMWM5RzByclp4QmVOelBNQ1N4cFVmenZ6NUpYXzVZMjFRTXZKbU9HNTNPNFVieTdRUnNoMjNQUkFwUkR5YWdoLTlWeE1ybWYzbTZSVG9WbDdtdW5hZmtLR1o0SGllSmtTbkVVbFRHblZhaW1YcEhoTlNLQVlxLXB6TmVPUDdxdHI2MWFyZDhaWHRPNXNjZjNEVVVOcQ?oc=5",
+      "source": "Kotaku",
+      "publishedAt": "2026-12-13T17:10:34.000Z",
+      "latestAt": "2026-12-13T21:04:57.000Z",
+      "firstSeenAt": "2026-12-13T22:28:52.293Z",
       "outlets": 2,
       "outletNames": [
-        "International Business Times, Singapore Edition",
-        "International Business Times Singapore"
+        "Kotaku",
+        "Digital Boom"
       ],
-      "score": 2.32
+      "score": 2.55
     },
     {
       "id": "da99696e0046",
@@ -801,52 +812,69 @@
       "score": 1.13
     },
     {
-      "id": "31696e33feb2",
+      "id": "7eded46b2084",
       "cat": "grid",
       "kind": "news",
-      "title": "North Islanders rally together as power outage stretches into third night",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdTVmbkM1TWcwbEpmbWQ3a1F4djdHdDJaZUI0MGxROU1JSTRkeDVtczhJZ18tWmVoY2NCZ1VGd2ttb2Rtd2Z0M0dFb25VR0VlS2RVMlEtTGZZUnQ5MFJfaWY5bGdxVVFkSlp4anVtb3lMdmZPdF9oNVZJOWhBTGFISmZNYWpaaGNaamdleGpqM1dKYm1vM0RwSkl6eEg1eEtTOGYtSQ?oc=5",
-      "source": "CHEK News",
-      "publishedAt": "2026-12-14T00:34:01.000Z",
-      "latestAt": "2026-12-14T00:34:01.000Z",
-      "firstSeenAt": "2026-12-14T00:44:13.387Z",
+      "title": "Source of mass Orange power outage confirmed, no further interruptions expected",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjdMaFJKdEJjRVlHRGpTQktaT3o2RzlyR2tOckpaZF9OOWRKNkRUbTNPaWlZMzRuUE02S2kybkw5bUhINmNZNUV6S1pZRHBMUHF3NHBjNjZuMjdsSTM4dkRfT1RtdmJhckNpN2JOZFNjeHhhOEdQbjItYkEtSExjOU1obFRCTkc2emtKSk5mdUVkbk1pRnlpMkE0RW03R3dVQzhlcXBTRQ?oc=5",
+      "source": "Central Western Daily",
+      "publishedAt": "2026-12-14T00:55:53.000Z",
+      "latestAt": "2026-12-14T00:55:53.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
       "outlets": 1,
       "outletNames": [
-        "CHEK News"
+        "Central Western Daily"
       ],
       "score": 1
     },
     {
-      "id": "7e8b54312fe4",
-      "cat": "animals",
-      "kind": "news",
-      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ec2Y2QTJKd3ZWY3hqYjRqMnZkTEsySFFvSTJibTJtNmxkZjd4eENuUXNITzBhUTlhYmp0anN3MTNmUVZ5anZRdmlKeFoyOVJMd09aRWY2ZGJnbXhpNVdocUpRdHVFd3V2dXNKTlhOV0I?oc=5",
-      "source": "NPR",
-      "publishedAt": "2026-12-13T22:28:54.000Z",
-      "latestAt": "2026-12-13T22:28:54.000Z",
-      "firstSeenAt": "2026-12-13T22:44:01.747Z",
-      "outlets": 1,
-      "outletNames": [
-        "NPR"
-      ],
-      "score": 1
-    },
-    {
-      "id": "6b167e5e5d9a",
+      "id": "58ae9c235b12",
       "cat": "internet",
       "kind": "news",
-      "title": "Microsoft Azure Storage Outage: Host Agent Bug Hits Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRlVRT0F5NmdIM0U2ZGY3QXNBZm9lN3ZyeTRZRm0xckNZYmFRcHZ5YzFUekNRWDJfM1d5cHRrcngtcHVuajJFdkJIX3lSbkc0UXNHR1lLY1BOejdWYzZoZGNIQXoweVJ1Y09wbVB3d3hobmM0Rk04Y3c1MTNSYlhvY3MxSXQzMmJhVnZFZG1lSGRLdWVsaXQ3bXJNVk1nT3BuQmkya1RNa1JMcXVKUnoyNDhQdw?oc=5",
-      "source": "PaidFreeDroid",
-      "publishedAt": "2026-12-13T21:44:17.000Z",
-      "latestAt": "2026-12-13T21:44:17.000Z",
-      "firstSeenAt": "2026-12-13T21:58:54.379Z",
+      "title": "Microsoft outage: IndiGo cancels several flights, adjusts schedule; govt monitoring situation",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQTjdiN3FmNGxrUTJBT1Etdk45OE1zWkE3dXpTVnVUbjhwSEhkSW96QTk4TllBMmNqTmo4d2VVQ3B2bkNYV1JtTEc1c1FIdEhyZTJ0bVpMd0k5dldHRlNGUmpNU1dxclJyRkV0d2lHMUJxTmtzcXFfREY5UnpvNnc0RVluY1ZnUGF0T2xETzA5aEd1RXRpd1RMTEdCRGpValI5SnpwQnQ1dXdabU50RjlpOW4wTlNyaC1CN0UxS1lKQUtqd3NrMWhRTGNkczl0aWRSeTdwelZORlJ4N1czQ2FmSUl2NkdySHpVdmFjS1JmMlg5SWM2emVUcktJZldpOWVDSVEwRUpiVkdXS3c3WlJPYkZwNkdOMzd1eXd6dTNFcFJDMm9xQ2prbFpKd21NZU9USDdDRTQ4RdIBsAJBVV95cUxPOGlqRExoWDhtcVhyYTMwUjJnc0pYZHA5dlBzdU1EX0pIbVFGSW9tZldoN0dwLWhQaXpmTTVJNVNEaDFOUDdRTG1ldXlMakpwcXV3djB6N21vVm93V0NXS0E3d2tzZnBrcFlrM0JXaGdVQ05mVklyMWw1VzBmYU40UTM4WEdENnlNczQzMjdOWVRicGtEejRpZUlITkpvVG5wUmRCUGsyZWYtYmVCUXF4ZlczWTdRSWsyMG85YzdkRUZVVVNlSHVmajkzRWdHOGZpdmFiUEwzNjk5cGZiTTAteHlEMElBMFhmd293eW5FdnRheEhNMFNjVW9vTDl0cURCaUVva3drOGFGZG5HQ3Bvcm94NnVOVUlYcVF1NDJqbzV1S2JUN0ZJZjV3WU83SE9L?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-14T00:48:46.000Z",
+      "latestAt": "2026-12-14T00:48:46.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
       "outlets": 1,
       "outletNames": [
-        "PaidFreeDroid"
+        "The Economic Times"
       ],
       "score": 1
+    },
+    {
+      "id": "004c8baa84d4",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage hits downtown Santa Barbara, parts of Paseo Nuevo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQXVoa3dCYkNKSzd4anZIVlF6R0hTQVozQXlYWGE1M04wSEg3cTlFbm1KU19wQkNXVFBoUG5JbFFnQlJZc082a2xGaDhlM2NGMDJYbDh5S29pQXpib3R6SXVWOEhweVBsUDNOdFVVLVB1SWs3UlIweGxLOHpud2lGb1RuTmVxSkF3ZHlLTldZTlFvNmJJM1ZIQnN1R1BVZURn?oc=5",
+      "source": "Santa Barbara News-Press",
+      "publishedAt": "2026-12-14T00:48:02.000Z",
+      "latestAt": "2026-12-14T00:48:02.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
+      "outlets": 1,
+      "outletNames": [
+        "Santa Barbara News-Press"
+      ],
+      "score": 1
+    },
+    {
+      "id": "6f3ce51e3619",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Samsung Electronics Hit by Major Data Breach as Hackers Leak 10GB of Internal Documents",
+      "url": "https://www.ibtimes.sg/samsung-electronics-hit-by-major-data-breach-hackers-leak-10gb-internal-documents-97445",
+      "source": "International Business Times Singapore",
+      "publishedAt": "2026-12-13T07:56:00.000Z",
+      "latestAt": "2026-12-13T07:56:04.000Z",
+      "firstSeenAt": "2026-12-13T18:13:21.634Z",
+      "outlets": 2,
+      "outletNames": [
+        "International Business Times, Singapore Edition",
+        "International Business Times Singapore"
+      ],
+      "score": 2.32
     },
     {
       "id": "66aec2404d8a",
@@ -865,6 +893,25 @@
         "Yahoo Finance"
       ],
       "score": 2.25
+    },
+    {
+      "id": "f705250ecee3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack cost Woolworths $180 million in lost sales",
+      "url": "https://www.bendigoadvertiser.com.au/story/9408449/cyberattack-cost-woolworths-180-million-in-lost-sales/",
+      "source": "Bendigo Advertiser",
+      "publishedAt": "2026-12-13T07:26:00.000Z",
+      "latestAt": "2026-12-13T23:37:07.000Z",
+      "firstSeenAt": "2026-12-13T23:44:09.596Z",
+      "outlets": 4,
+      "outletNames": [
+        "The Canberra Times",
+        "Bendigo Advertiser",
+        "St George & Sutherland Shire Leader",
+        "https://aapnews.aap.com.au/"
+      ],
+      "score": 2.18
     },
     {
       "id": "f7feab65dbc9",
@@ -901,6 +948,23 @@
         "BreakingNews.ie"
       ],
       "score": 2.15
+    },
+    {
+      "id": "ea2d4b816335",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kotak Bank outage enters second day, disrupts UPI payments",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2UElVU3pGd0xNckYtZkItbDZXTVF6Q1lHak5QTFROczE3a2JuNUVxQUIzS29mdU9DNEd1TlVlWlZ1R2gxZDJ5cVFFX2taVDg2MHA5eTI5VURWZDZ0ZXlZdXlBZXFVdE1PT2Rtbm5PVHB3andiRjdlZ3Vn?oc=5",
+      "source": "www.newsage.in",
+      "publishedAt": "2026-12-14T00:10:37.000Z",
+      "latestAt": "2026-12-14T00:10:37.000Z",
+      "firstSeenAt": "2026-12-14T00:14:11.035Z",
+      "outlets": 2,
+      "outletNames": [
+        "www.newsage.in",
+        "https://www.newsage.in/"
+      ],
+      "score": 2
     },
     {
       "id": "8361689d5c63",
@@ -971,20 +1035,19 @@
       "score": 1.99
     },
     {
-      "id": "f705250ecee3",
+      "id": "4eae54159fef",
       "cat": "hacks",
       "kind": "news",
-      "title": "Cyberattack cost Woolworths $180 million in lost sales",
-      "url": "https://www.bendigoadvertiser.com.au/story/9408449/cyberattack-cost-woolworths-180-million-in-lost-sales/",
-      "source": "Bendigo Advertiser",
-      "publishedAt": "2026-12-13T07:26:00.000Z",
-      "latestAt": "2026-12-13T23:37:07.000Z",
-      "firstSeenAt": "2026-12-13T23:44:09.596Z",
-      "outlets": 3,
+      "title": "MDOT aware of cyberattack, working to assess impact",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVkFDTlZuZGhVMG9QMjhDWjRJaml1RkJyaWptWkVOQ2hSTnB0aHdkSDF4WXhkU3NCcWl1c0pSSDJaeFdRTnVUTTB5ajlSV3lkYjZURzFYeGlWS2RYN1RJMnpvbXN3VjBWUkdJbmZ3S24xZE1zNHVsT00xX1ZpNlhVRDF2UU0tSGpHOXduag?oc=5",
+      "source": "Action News 5",
+      "publishedAt": "2026-12-13T21:18:00.000Z",
+      "latestAt": "2026-12-13T22:59:48.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
+      "outlets": 2,
       "outletNames": [
-        "The Canberra Times",
-        "Bendigo Advertiser",
-        "St George & Sutherland Shire Leader"
+        "Action News 5",
+        "WLOX"
       ],
       "score": 1.88
     },
@@ -1192,38 +1255,6 @@
       "score": 1.39
     },
     {
-      "id": "15b953f94df2",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australia's cyberattack wave widens to major bank, federal justice agency and state government",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTUljMDFRR0VkdkNnNlBhWksyZHQwemUta0hVaDdCS2VtaDVRM1g3N25sTDFTX05FNWtmVFBmU20zVlUyOS1RU1pLRm8tckVCME5nZDQyMnQ3U3hVbmtNYXlaeXlVZUxneEx3OHY3WEl0Rm45bXFwa2VuTlBCXzdKdTlQdzRabkNZRWp5TTI1U3dyQVllX1N5c2J1UGsySVNlOFhn?oc=5",
-      "source": "CEO Economy",
-      "publishedAt": "2026-12-13T00:52:51.000Z",
-      "latestAt": "2026-12-13T00:52:51.000Z",
-      "firstSeenAt": "2026-12-13T01:10:50.687Z",
-      "outlets": 1,
-      "outletNames": [
-        "CEO Economy"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "cb4db4945937",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "EVE Online Suffers Major Data Breach, Compromising User Info",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzAzdzdVV09lbElFTFBURk5XQ1pvNUJfck5LcjNfRDlwMWM5RzByclp4QmVOelBNQ1N4cFVmenZ6NUpYXzVZMjFRTXZKbU9HNTNPNFVieTdRUnNoMjNQUkFwUkR5YWdoLTlWeE1ybWYzbTZSVG9WbDdtdW5hZmtLR1o0SGllSmtTbkVVbFRHblZhaW1YcEhoTlNLQVlxLXB6TmVPUDdxdHI2MWFyZDhaWHRPNXNjZjNEVVVOcQ?oc=5",
-      "source": "Kotaku",
-      "publishedAt": "2026-12-13T21:04:57.000Z",
-      "latestAt": "2026-12-13T21:04:57.000Z",
-      "firstSeenAt": "2026-12-13T22:28:52.293Z",
-      "outlets": 1,
-      "outletNames": [
-        "Kotaku"
-      ],
-      "score": 1.37
-    },
-    {
       "id": "724146b7f5a6",
       "cat": "weather",
       "kind": "news",
@@ -1352,34 +1383,130 @@
       "score": 1.2
     },
     {
-      "id": "8e226ed63c5a",
-      "cat": "hacks",
+      "id": "1e5d4f0c5afd",
+      "cat": "flights",
       "kind": "news",
-      "title": "Australia’s Woolworths suffers US$117mil sales hit after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMWFmLTd1MHJCWERqbVRkU2pJS2tXM1B0bHBIWHFldDJhMW5XWlVQYS1FR1MxbDNTalJzMlFVUzhOejFNU3h2ZldWVzFtSzczT2JZcDNXc1N1TndBdmg3aGJkbDNPWDhEWDY2MGNaclFLbHYyLWtNRXNpVmQtZHNGSWV2NEtQNy1Ra3ZsMkg0aWlha2hqQUR4SmlfdGZockxnajhxQ3lDSlJvVWdiUUxROFEtUmROcUZaS1k5WW1hSzVwR3hzbmhxSjJiWQ?oc=5",
-      "source": "Free Malaysia Today",
-      "publishedAt": "2026-12-14T00:28:44.000Z",
-      "latestAt": "2026-12-14T00:28:44.000Z",
-      "firstSeenAt": "2026-12-14T00:44:13.387Z",
+      "title": "IndiGo services hit by global Microsoft outage, airline working to restore systems",
+      "url": "https://www.indiatoday.in/business/story/indigo-microsoft-outage-technical-issues-online-services-3060592-2026-12-14",
+      "source": "India Today",
+      "publishedAt": "2026-12-13T16:06:00.000Z",
+      "latestAt": "2026-12-13T16:06:00.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
       "outlets": 1,
       "outletNames": [
-        "Free Malaysia Today"
+        "India Today"
+      ],
+      "score": 1.19
+    },
+    {
+      "id": "90ba3c2a526a",
+      "cat": "flights",
+      "kind": "news",
+      "title": "IndiGo Flights Hit By Microsoft Global Outage, Airline Reports Technical Issues In Systems",
+      "url": "https://www.news18.com/india/indigo-flights-hit-by-microsoft-global-outage-airline-reports-technical-issues-in-systems-ws-l-10465463.html",
+      "source": "News18",
+      "publishedAt": "2026-12-13T08:10:00.000Z",
+      "latestAt": "2026-12-14T00:39:52.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
+      "outlets": 1,
+      "outletNames": [
+        "News18"
+      ],
+      "score": 1.01
+    },
+    {
+      "id": "6cadf41b4bf9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Mississippi Unemployment System Offline After MDES Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHBRdUlxS21hd2dMSnBCamZGS2c0amthbzRtNU5uNkN6MVloUnhPeWpOSTI3VE1lemtDdDU0VkNmTkhpaFlYaW9Td1c0VmIwZUVMVWVwbU9zcndsSzhHRzh1QzBXLXpWRXpUaHVTckE5dWJSWnFwREtkVUNyNnZOTWtIdXc1d1ljbXdZOTZnUkh1c093SS1rQ2JBS3RSTGtlbk9CazF0MTU1RkF2XzZGUQ?oc=5",
+      "source": "DeSoto County News",
+      "publishedAt": "2026-12-14T00:47:25.000Z",
+      "latestAt": "2026-12-14T00:47:25.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
+      "outlets": 1,
+      "outletNames": [
+        "DeSoto County News"
       ],
       "score": 1
     },
     {
-      "id": "ea2d4b816335",
-      "cat": "hacks",
+      "id": "f209c2e68894",
+      "cat": "internet",
       "kind": "news",
-      "title": "Kotak Bank outage enters second day, disrupts UPI payments",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2UElVU3pGd0xNckYtZkItbDZXTVF6Q1lHak5QTFROczE3a2JuNUVxQUIzS29mdU9DNEd1TlVlWlZ1R2gxZDJ5cVFFX2taVDg2MHA5eTI5VURWZDZ0ZXlZdXlBZXFVdE1PT2Rtbm5PVHB3andiRjdlZ3Vn?oc=5",
-      "source": "www.newsage.in",
-      "publishedAt": "2026-12-14T00:10:37.000Z",
-      "latestAt": "2026-12-14T00:10:37.000Z",
-      "firstSeenAt": "2026-12-14T00:14:11.035Z",
+      "title": "IndiGo warns of delays as Azure storage outage disrupts systems",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQnlOWmQ1SUNOMU11SGVDc3ZqTy1KZXRiZHdvMXhmRGZ1c3RNOXltLXdzR2dEa1FidFRlR2FVUDgzU09lakVOOXVfTllBVGpnNTV1b0NNZnlVbkRSb3Ztandqb29sTnQ1VGFFUG43UnhlV2xDc0VEVFBQZm55QnN2LWFEeW01N1Z0RktrOVJaWEpmTGpGd3U4?oc=5",
+      "source": "https://www.thetraveler.org/",
+      "publishedAt": "2026-12-14T00:45:55.000Z",
+      "latestAt": "2026-12-14T00:45:55.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
       "outlets": 1,
       "outletNames": [
-        "www.newsage.in"
+        "https://www.thetraveler.org/"
+      ],
+      "score": 1
+    },
+    {
+      "id": "8adde2eb60b4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australia’s Woolworths says took $152 million sales hit since cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVnVxUjJYNG54T0dyTElRUUVvMTM2WkZOTkNKYVNNemlVYnhkeFhnNWVZVlRSY0hXRlJFcFFWN0dkZmVrbDIwck45bEN1MGczUUFRbWUwaXZDVTBKa3pkMzFUMi1mLVQ5N0RaVFRtcW1vUXZtdXhwWTU1SWs3Y25nODUyaTJHSEJVY3kyUGxKX0xpbDNxLW0ydWZpMTlFSnR2MUNtd2wxNDJWekN6blVNQWdjekFtQ1c2?oc=5",
+      "source": "The Straits Times",
+      "publishedAt": "2026-12-14T00:45:00.000Z",
+      "latestAt": "2026-12-14T00:45:00.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Straits Times"
+      ],
+      "score": 1
+    },
+    {
+      "id": "cbe57268b2c9",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Enugu museum ends three-year blackout with solar power installation",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQajgtS20wTFFfZHZ4Q0oyWHRPaDRDTTlQbmhZVURzQldiekliSzJZd2oxYVpkbUlGZFRPLW05LUs3Z2l6SFk0cmo2MC1pNE5xVzNwemhhNmYwcG9JMnJiaGMxZDVWNUtTNVRBbC1vUmJYQjJpeVZ6MjhaQW9RelBqbE95RTduQWwtc3J3VG5Tem1FQQ?oc=5",
+      "source": "Punch Newspapers",
+      "publishedAt": "2026-12-14T00:44:47.000Z",
+      "latestAt": "2026-12-14T00:44:47.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
+      "outlets": 1,
+      "outletNames": [
+        "Punch Newspapers"
+      ],
+      "score": 1
+    },
+    {
+      "id": "e0f81f02525c",
+      "cat": "internet",
+      "kind": "news",
+      "title": "India’s IndiGo Cancels Flights Amid Microsoft Services Outage",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjI3U0xkSndRY2tCVDUwaHFHWnJZTlJsRXlqMExuNXVsSVRKSmgzamk3bV9XdGJENnZrNkNBR1dKcWNiTGhDQ0x3akYtVkVBRVpiZEwzYm1YLWdnMEJLTEdYa3lsaG1qS3NqLVFaZ0JQMlhhalU5X1NsUmh4UTZOY29HZHZsSlpGOEVQQ1RwZXJKSDNIQTZYLWY1UlFIc2c2a015M2VIQ2E2bG1OMlVKTU1R?oc=5",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-14T00:44:00.000Z",
+      "latestAt": "2026-12-14T00:44:00.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
+      "outlets": 1,
+      "outletNames": [
+        "Bloomberg.com"
+      ],
+      "score": 1
+    },
+    {
+      "id": "31696e33feb2",
+      "cat": "grid",
+      "kind": "news",
+      "title": "North Islanders rally together as power outage stretches into third night",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdTVmbkM1TWcwbEpmbWQ3a1F4djdHdDJaZUI0MGxROU1JSTRkeDVtczhJZ18tWmVoY2NCZ1VGd2ttb2Rtd2Z0M0dFb25VR0VlS2RVMlEtTGZZUnQ5MFJfaWY5bGdxVVFkSlp4anVtb3lMdmZPdF9oNVZJOWhBTGFISmZNYWpaaGNaamdleGpqM1dKYm1vM0RwSkl6eEg1eEtTOGYtSQ?oc=5",
+      "source": "CHEK News",
+      "publishedAt": "2026-12-14T00:34:01.000Z",
+      "latestAt": "2026-12-14T00:34:01.000Z",
+      "firstSeenAt": "2026-12-14T00:44:13.387Z",
+      "outlets": 1,
+      "outletNames": [
+        "CHEK News"
       ],
       "score": 1
     },
@@ -1500,6 +1627,22 @@
       "score": 1
     },
     {
+      "id": "7e8b54312fe4",
+      "cat": "animals",
+      "kind": "news",
+      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ec2Y2QTJKd3ZWY3hqYjRqMnZkTEsySFFvSTJibTJtNmxkZjd4eENuUXNITzBhUTlhYmp0anN3MTNmUVZ5anZRdmlKeFoyOVJMd09aRWY2ZGJnbXhpNVdocUpRdHVFd3V2dXNKTlhOV0I?oc=5",
+      "source": "NPR",
+      "publishedAt": "2026-12-13T22:28:54.000Z",
+      "latestAt": "2026-12-13T22:28:54.000Z",
+      "firstSeenAt": "2026-12-13T22:44:01.747Z",
+      "outlets": 1,
+      "outletNames": [
+        "NPR"
+      ],
+      "score": 1
+    },
+    {
       "id": "7523b9bd1c2d",
       "cat": "hacks",
       "kind": "news",
@@ -1528,6 +1671,22 @@
       "outlets": 1,
       "outletNames": [
         "Sophos"
+      ],
+      "score": 1
+    },
+    {
+      "id": "6b167e5e5d9a",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft Azure Storage Outage: Host Agent Bug Hits Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRlVRT0F5NmdIM0U2ZGY3QXNBZm9lN3ZyeTRZRm0xckNZYmFRcHZ5YzFUekNRWDJfM1d5cHRrcngtcHVuajJFdkJIX3lSbkc0UXNHR1lLY1BOejdWYzZoZGNIQXoweVJ1Y09wbVB3d3hobmM0Rk04Y3c1MTNSYlhvY3MxSXQzMmJhVnZFZG1lSGRLdWVsaXQ3bXJNVk1nT3BuQmkya1RNa1JMcXVKUnoyNDhQdw?oc=5",
+      "source": "PaidFreeDroid",
+      "publishedAt": "2026-12-13T21:44:17.000Z",
+      "latestAt": "2026-12-13T21:44:17.000Z",
+      "firstSeenAt": "2026-12-13T21:58:54.379Z",
+      "outlets": 1,
+      "outletNames": [
+        "PaidFreeDroid"
       ],
       "score": 1
     },
@@ -1660,54 +1819,6 @@
       "score": 1
     },
     {
-      "id": "472dc0e51da0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Trinity College Dublin takes systems offline after a cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3pwaVFFTEltRFJDSHRoN0JkUkxNaDd0b1dhSVlwMVRtOXRaZk1WUDRYMG9NbUpfZ3pIcDNDUDJ6UkFSVmRVc1JUeWF6ZjNQanlySUtLNWtEMDB1ZVh2aGREUkxjeG9pVVJDcDBDSXczYm1sQXV6aGlWOTd3ZnhuZHJCVVlFYUtYZ09wdjBB?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-13T18:22:30.000Z",
-      "latestAt": "2026-12-13T18:22:38.000Z",
-      "firstSeenAt": "2026-12-13T18:28:28.273Z",
-      "outlets": 1,
-      "outletNames": [
-        "MLQ.ai"
-      ],
-      "score": 1
-    },
-    {
-      "id": "7c41ddfef1fd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "National Savings server hit by 'AI-powered' cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeGx3Q2NsZHJIM2hVTXQyXzE3dTRtVzlOalZQMzJTeWZkOWE2VF9ZZ2xILXFmUFFSRUR4dk5JZ0sxZnZFbGRRc3Y5S0VEX2RwZmJjMGlBc2pobUhsVzlZcG0zV000elJ4MnhCZkdhaGVnaGd5Q1NNRnV0MkJpTVN5dFc2NjRuVzJfTUpiQ3Z1LTBUODM4RzFCYWszTHkydw?oc=5",
-      "source": "The Financial Express",
-      "publishedAt": "2026-12-13T18:08:06.000Z",
-      "latestAt": "2026-12-13T18:08:06.000Z",
-      "firstSeenAt": "2026-12-13T18:13:21.634Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Financial Express"
-      ],
-      "score": 1
-    },
-    {
-      "id": "9a2666bd1bbe",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "National Savings Certificates server undergoes testing after repairs following cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yd2dTSENiM0cxRG1OY1d6ckwxOEJfN0p1UjBVYzM1eUlhSW0zX2RGTl9oZ0EtX3ZEQlhoTk8zVlNreE9ScDExdkY2U252bnhld0E?oc=5",
-      "source": "bdnews24.com",
-      "publishedAt": "2026-12-13T17:46:00.000Z",
-      "latestAt": "2026-12-13T17:46:00.000Z",
-      "firstSeenAt": "2026-12-13T17:58:14.900Z",
-      "outlets": 1,
-      "outletNames": [
-        "bdnews24.com"
-      ],
-      "score": 1
-    },
-    {
       "id": "96f4a2d0f7da",
       "cat": "markets",
       "kind": "news",
@@ -1720,70 +1831,6 @@
       "outlets": 1,
       "outletNames": [
         "The Cryptonomist"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2a5f65ce4efb",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with since 11:21 AM EST.",
-      "url": "https://x.com/downdetector/status/2132151530581012886",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-12-13T16:31:53.000Z",
-      "latestAt": "2026-12-13T16:31:53.000Z",
-      "firstSeenAt": "2026-12-13T16:43:05.905Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
-      ],
-      "score": 1
-    },
-    {
-      "id": "6df16c4e00b9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Steal Skier Data From Ticketing Company Used By 150 Ski Resorts",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWJpb3ZCZGYzVEg2VDU4Y25oX2pfVkVIbWRaOU9FYzFLZ1NSN3o2cExBOXhJRUJhaWFZUUx5RzJQNmhvdUx1R0JUSjFXV2RzQzR5dXNiVnJKWWN3Qnd6enRleFVUU3JmOFBDamctTHN4eHp2TFVBM3kwcVVRZnFkdVJMRkxSd1praW4yemYwM3NsODA?oc=5",
-      "source": "Unofficial Networks",
-      "publishedAt": "2026-12-13T16:29:05.000Z",
-      "latestAt": "2026-12-13T16:29:05.000Z",
-      "firstSeenAt": "2026-12-13T16:43:05.905Z",
-      "outlets": 1,
-      "outletNames": [
-        "Unofficial Networks"
-      ],
-      "score": 1
-    },
-    {
-      "id": "951c6194358f",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft 365 hit by sign-in glitch, company probes issue",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2JXSGUyaGdRT2dXV1BEbUcwSV9OdDdPdkdpU1hUZGRCNU5SS3JISFZqOXg1UW5MLVQzTl9UWVVPOGQ1YUY5YU9FbmxYOXE3YlJPYmxoTk03dlJOZzZld1lXV0t6cEhCVWNIWU1iQ0F1Z2tEaTFUdDRtTEFoZnhJZmRmaXYyQW5QX2I4SE4wR0tkUlpZRWVPRmRiYWVtc3BaNkE?oc=5",
-      "source": "Inshorts",
-      "publishedAt": "2026-12-13T15:55:58.000Z",
-      "latestAt": "2026-12-13T15:55:58.000Z",
-      "firstSeenAt": "2026-12-13T16:13:01.326Z",
-      "outlets": 1,
-      "outletNames": [
-        "Inshorts"
-      ],
-      "score": 1
-    },
-    {
-      "id": "afef446cbf3b",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with Hotschedules since 2:52 AM EST.",
-      "url": "https://x.com/downdetector/status/2132137460154962249",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-12-13T15:35:58.000Z",
-      "latestAt": "2026-12-13T15:35:58.000Z",
-      "firstSeenAt": "2026-12-13T15:42:55.107Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
       ],
       "score": 1
     },
@@ -1804,22 +1851,6 @@
       "score": 1
     },
     {
-      "id": "45c1c8cceb48",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Zhytomyr completely without power: when electricity supply is expected to be restored",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1N4QmxEdGx2My1VdHkzTlNyQ29uYTFzTzNoWUFWQnk5MzNGa3JzOFd6OUdNaVBMQ3lXNVVzM05EbWlnbUdFdENOY1VXamp1dVlHb2gtYm1tT1d0OGxUaERHM0QtNXoybGs2Sk9uS1o1LTVpLW14SGVGWVk0ZXU5WVJUaEoxbUZlalNpZnhYdzNia2RDS3VRZVV3WHJxUG5DaDJDd1Q3UXVLNG91MkpuStIBtgFBVV95cUxPRENMOHpwLVA2V0dYMXF3bGRqVE95SVgwOTNxLUxwM2ZMT2dQbkt2OVNRRXVLbVMyME1sN3c1RnZaeFNSeklIZjVWWVNXYUVhbUw5MmRUb2xGdjR5VnZ4VExfN3d5Z3lSUFJQU0VkWVprMExhOElxSjRGbEM3WGdVaUhGTkpraG9mVTdiSl9TZThBbUFyNVc5aWVfRHQ5NkxLRC1RVnhzR2FqOVI3YjltN2R0SGx4QQ?oc=5",
-      "source": "Ukranews",
-      "publishedAt": "2026-12-13T14:01:48.000Z",
-      "latestAt": "2026-12-13T17:57:05.000Z",
-      "firstSeenAt": "2026-12-13T14:12:53.909Z",
-      "outlets": 1,
-      "outletNames": [
-        "Ukranews"
-      ],
-      "score": 1
-    },
-    {
       "id": "5eeed29364b2",
       "cat": "germs",
       "kind": "news",
@@ -1832,22 +1863,6 @@
       "outlets": 1,
       "outletNames": [
         "Interesting Engineering"
-      ],
-      "score": 1
-    },
-    {
-      "id": "aff298c1c8f0",
-      "cat": "markets",
-      "kind": "news",
-      "title": "4 penny stocks plunge up to 73% in six months",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMHgxdUZHS2wzbFMydzRhRkZDT19HX0JJVklHZkNtVjd4VHB1eWFBQS00VHd6dHpUYl9CdGxLUDNPR0JySzRmNWtKckkzbEhURjNaSThWZHNSSEQ1TUdVVDY0bXNUaEV3eGJ6cU5ELUFnNV85cXFoTTA0Z1BBeDFnVWUwV1ozeUhWV2V3ZVUxQ0NpMkZCTHVCbUJrTmN4dTl1QWFPaG5wVkQyTTJ3RUgtQm1aUlJXMHM?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-13T04:44:35.000Z",
-      "latestAt": "2026-12-13T04:44:35.000Z",
-      "firstSeenAt": "2026-12-13T04:56:25.438Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Economic Times"
       ],
       "score": 1
     },
