@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-14T18:47:14.504Z",
+  "buildTime": "2026-12-14T19:02:11.760Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 13:47 ET",
+  "etStamp": "2026-12-14 14:02 ET",
   "score": 78,
   "fired": [
     "flights",
@@ -46,13 +46,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1192,
-  "lastSuccessAt": "2026-12-14T18:47:14.504Z",
+  "headlinesRead": 447,
+  "lastSuccessAt": "2026-12-14T19:02:11.760Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 33,
-    "internet": 17,
-    "flights": 14,
+    "internet": 16,
+    "flights": 15,
     "weather": 4,
     "earth": 4,
     "sun": 4,
@@ -185,57 +185,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 871,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 20 of 26 queries)",
-      "lastOkAt": "2026-12-14T18:47:14.504Z"
+      "count": 125,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 5 of 26 queries)",
+      "lastOkAt": "2026-12-14T19:02:11.760Z"
     },
     "bing": {
       "ok": true,
-      "count": 284,
+      "count": 285,
       "error": null,
-      "lastOkAt": "2026-12-14T18:47:14.504Z"
+      "lastOkAt": "2026-12-14T19:02:11.760Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-14T02:14:37.131Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-14T18:47:14.504Z"
+      "lastOkAt": "2026-12-14T19:02:11.760Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T18:47:14.504Z"
+      "lastOkAt": "2026-12-14T19:02:11.760Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T18:47:14.504Z"
+      "lastOkAt": "2026-12-14T19:02:11.760Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T18:47:14.504Z"
+      "lastOkAt": "2026-12-14T19:02:11.760Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T18:47:14.504Z"
+      "lastOkAt": "2026-12-14T19:02:11.760Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T18:47:14.504Z"
+      "lastOkAt": "2026-12-14T19:02:11.760Z"
     },
     "x": {
       "ok": true,
@@ -248,13 +248,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T18:47:14.504Z"
+      "lastOkAt": "2026-12-14T19:02:11.760Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T18:47:14.504Z"
+      "lastOkAt": "2026-12-14T19:02:11.760Z"
     }
   },
   "stories": [
@@ -409,6 +409,28 @@
       "score": 4.64
     },
     {
+      "id": "ea3b84c782c8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kotak Bank hit by major outage, UPI, ATMs and all banking services down",
+      "url": "https://www.indiatoday.in/technology/news/story/kotak-bank-hit-by-major-outage-upi-atms-and-all-banking-services-down-3060631-2026-12-14",
+      "source": "India Today",
+      "publishedAt": "2026-12-13T19:06:23.000Z",
+      "latestAt": "2026-12-14T04:57:09.000Z",
+      "firstSeenAt": "2026-12-14T03:14:36.782Z",
+      "outlets": 7,
+      "outletNames": [
+        "India Today",
+        "Moneycontrol.com",
+        "Mint",
+        "The Times of India",
+        "NewsBytes",
+        "Livemint",
+        "FlipItMoney"
+      ],
+      "score": 4.61
+    },
+    {
       "id": "sig:faa-stop:MIA:2026-12-14",
       "cat": "flights",
       "kind": "signal",
@@ -502,29 +524,6 @@
         "Bendigo Advertiser"
       ],
       "score": 4.45
-    },
-    {
-      "id": "de93a57c9dd1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers hit Australian targets in increasing attacks",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1ZCaUxGQWxudUxSRXB6a0hZLWhfVms2R1Z3VkZNMG1tR2NXLWJINlF1eTdWWVBHLTBDeFVTZXlrMjAwQXJ3LUN6TEZSX3FScjg3Sm03ZGRzbkVYdjhtb1FQTTdTRlNHWm8tY3RPTzNObFgyYWhiNkU4dTQxbWZDb1ZTem4tSVhYenBJWl9jZElhV3I3bi1fbkxqSGJ2eEFGWklYVkFiUGpZVW9oVElvdQ?oc=5",
-      "source": "Eastern Riverina Chronicle",
-      "publishedAt": "2026-12-14T04:18:54.000Z",
-      "latestAt": "2026-12-14T04:32:48.000Z",
-      "firstSeenAt": "2026-12-14T04:29:54.087Z",
-      "outlets": 8,
-      "outletNames": [
-        "Eastern Riverina Chronicle",
-        "The Senior",
-        "Narromine News",
-        "The Maitland Mercury",
-        "The Courier | Ballarat, VIC",
-        "Port Macquarie News",
-        "Newcastle Herald",
-        "Daily Liberal"
-      ],
-      "score": 3.99
     },
     {
       "id": "b8e04d47fd7a",
@@ -700,6 +699,29 @@
       }
     },
     {
+      "id": "de93a57c9dd1",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers hit Australian targets in increasing attacks",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1ZCaUxGQWxudUxSRXB6a0hZLWhfVms2R1Z3VkZNMG1tR2NXLWJINlF1eTdWWVBHLTBDeFVTZXlrMjAwQXJ3LUN6TEZSX3FScjg3Sm03ZGRzbkVYdjhtb1FQTTdTRlNHWm8tY3RPTzNObFgyYWhiNkU4dTQxbWZDb1ZTem4tSVhYenBJWl9jZElhV3I3bi1fbkxqSGJ2eEFGWklYVkFiUGpZVW9oVElvdQ?oc=5",
+      "source": "Eastern Riverina Chronicle",
+      "publishedAt": "2026-12-14T04:18:54.000Z",
+      "latestAt": "2026-12-14T04:32:48.000Z",
+      "firstSeenAt": "2026-12-14T04:29:54.087Z",
+      "outlets": 8,
+      "outletNames": [
+        "Eastern Riverina Chronicle",
+        "The Senior",
+        "Narromine News",
+        "The Maitland Mercury",
+        "The Courier | Ballarat, VIC",
+        "Port Macquarie News",
+        "Newcastle Herald",
+        "Daily Liberal"
+      ],
+      "score": 3.99
+    },
+    {
       "id": "088de123f1fb",
       "cat": "hacks",
       "kind": "news",
@@ -744,25 +766,6 @@
         "WTVB"
       ],
       "score": 3.42
-    },
-    {
-      "id": "6cadf41b4bf9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Mississippi Unemployment System Offline After MDES Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHBRdUlxS21hd2dMSnBCamZGS2c0amthbzRtNU5uNkN6MVloUnhPeWpOSTI3VE1lemtDdDU0VkNmTkhpaFlYaW9Td1c0VmIwZUVMVWVwbU9zcndsSzhHRzh1QzBXLXpWRXpUaHVTckE5dWJSWnFwREtkVUNyNnZOTWtIdXc1d1ljbXdZOTZnUkh1c093SS1rQ2JBS3RSTGtlbk9CazF0MTU1RkF2XzZGUQ?oc=5",
-      "source": "DeSoto County News",
-      "publishedAt": "2026-12-14T00:47:13.000Z",
-      "latestAt": "2026-12-14T13:43:50.000Z",
-      "firstSeenAt": "2026-12-14T00:59:18.088Z",
-      "outlets": 4,
-      "outletNames": [
-        "DeSoto County News",
-        "Tippah News",
-        "WAPT",
-        "SuperTalk Mississippi Media"
-      ],
-      "score": 2.99
     },
     {
       "id": "355bcf7bfa00",
@@ -1027,6 +1030,25 @@
         "nationwide": false,
         "reason": "airport volume"
       }
+    },
+    {
+      "id": "6cadf41b4bf9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Mississippi Unemployment System Offline After MDES Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHBRdUlxS21hd2dMSnBCamZGS2c0amthbzRtNU5uNkN6MVloUnhPeWpOSTI3VE1lemtDdDU0VkNmTkhpaFlYaW9Td1c0VmIwZUVMVWVwbU9zcndsSzhHRzh1QzBXLXpWRXpUaHVTckE5dWJSWnFwREtkVUNyNnZOTWtIdXc1d1ljbXdZOTZnUkh1c093SS1rQ2JBS3RSTGtlbk9CazF0MTU1RkF2XzZGUQ?oc=5",
+      "source": "DeSoto County News",
+      "publishedAt": "2026-12-14T00:47:13.000Z",
+      "latestAt": "2026-12-14T13:43:50.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
+      "outlets": 4,
+      "outletNames": [
+        "DeSoto County News",
+        "Tippah News",
+        "WAPT",
+        "SuperTalk Mississippi Media"
+      ],
+      "score": 2.99
     },
     {
       "id": "a04c9192e3ec",
@@ -1793,6 +1815,24 @@
       "score": 1.62
     },
     {
+      "id": "ba4b3215156c",
+      "cat": "flights",
+      "kind": "news",
+      "title": "India’s largest airline cancels 300 flights amid Microsoft Azure outage",
+      "url": "https://sg.news.yahoo.com/india-largest-airline-cancels-270-114813033.html",
+      "source": "Yahoo News Singapore",
+      "publishedAt": "2026-12-13T19:52:00.000Z",
+      "latestAt": "2026-12-14T00:57:00.000Z",
+      "firstSeenAt": "2026-12-14T19:02:11.760Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo News Singapore",
+        "BBC",
+        "CNBC"
+      ],
+      "score": 1.59
+    },
+    {
       "id": "324c1a1764f9",
       "cat": "internet",
       "kind": "news",
@@ -1825,40 +1865,6 @@
         "The Star"
       ],
       "score": 1.56
-    },
-    {
-      "id": "ac87406191a0",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
-      "url": "https://www.channelnewsasia.com/business/microsoft-outage-hits-indias-indigo-disrupting-hundreds-flights-6714326",
-      "source": "CNA",
-      "publishedAt": "2026-12-14T04:52:20.000Z",
-      "latestAt": "2026-12-14T12:52:59.000Z",
-      "firstSeenAt": "2026-12-14T18:17:04.312Z",
-      "outlets": 2,
-      "outletNames": [
-        "CNA",
-        "Reuters"
-      ],
-      "score": 1.55
-    },
-    {
-      "id": "59dee1a6a2f9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Kotak Bank Outage: When Can Users Expect UPI, ATM Services To Resume?",
-      "url": "https://www.ndtv.com/business-news/kotak-mahindra-bank-upi-outage-when-can-users-expect-services-to-resume-12460141",
-      "source": "NDTV",
-      "publishedAt": "2026-12-13T20:37:00.000Z",
-      "latestAt": "2026-12-14T04:27:49.000Z",
-      "firstSeenAt": "2026-12-14T11:00:49.706Z",
-      "outlets": 2,
-      "outletNames": [
-        "NDTV",
-        "Newspoint on MSN"
-      ],
-      "score": 1.52
     },
     {
       "id": "5fe9ffa7ff29",
