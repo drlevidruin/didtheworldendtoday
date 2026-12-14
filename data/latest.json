@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-14T15:31:39.892Z",
+  "buildTime": "2026-12-14T15:46:42.625Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 10:31 ET",
+  "etStamp": "2026-12-14 10:46 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -45,13 +45,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 314,
-  "lastSuccessAt": "2026-12-14T15:31:39.892Z",
+  "headlinesRead": 1028,
+  "lastSuccessAt": "2026-12-14T15:46:42.625Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 18,
+    "internet": 17,
     "hacks": 31,
-    "flights": 20,
+    "flights": 21,
     "sun": 3,
     "earth": 5,
     "weather": 4,
@@ -86,7 +86,18 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "MIA",
+          "hub": true,
+          "reason": "thunderstorms"
+        },
+        {
+          "airport": "MCO",
+          "hub": true,
+          "reason": "thunderstorms"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 2,
@@ -183,58 +194,58 @@
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
-      "lastOkAt": "2026-12-14T15:16:35.191Z"
+      "ok": true,
+      "count": 717,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 12 of 26 queries)",
+      "lastOkAt": "2026-12-14T15:46:42.625Z"
     },
     "bing": {
       "ok": true,
-      "count": 279,
+      "count": 276,
       "error": null,
-      "lastOkAt": "2026-12-14T15:31:39.892Z"
+      "lastOkAt": "2026-12-14T15:46:42.625Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "timeout",
       "lastOkAt": "2026-12-14T02:14:37.131Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-14T15:31:39.892Z"
+      "lastOkAt": "2026-12-14T15:46:42.625Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T15:31:39.892Z"
+      "lastOkAt": "2026-12-14T15:46:42.625Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T15:31:39.892Z"
+      "lastOkAt": "2026-12-14T15:46:42.625Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T15:31:39.892Z"
+      "lastOkAt": "2026-12-14T15:46:42.625Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-14T15:31:39.892Z"
+      "lastOkAt": "2026-12-14T15:46:42.625Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T15:31:39.892Z"
+      "lastOkAt": "2026-12-14T15:46:42.625Z"
     },
     "x": {
       "ok": true,
@@ -247,25 +258,25 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T15:31:39.892Z"
+      "lastOkAt": "2026-12-14T15:46:42.625Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T15:31:39.892Z"
+      "lastOkAt": "2026-12-14T15:46:42.625Z"
     }
   },
   "stories": [
     {
-      "id": "96a01916408d",
+      "id": "07ee3fde7b11",
       "cat": "internet",
       "kind": "news",
       "title": "Meta says global outage was not 'cyberattack' as services recover",
       "url": "https://www.anews.com.tr/world/2026/12/14/meta-says-global-outage-was-not-cyberattack-as-services-recover",
       "source": "anews",
       "publishedAt": "2026-12-13T18:05:00.000Z",
-      "latestAt": "2026-12-14T15:10:51.000Z",
+      "latestAt": "2026-12-14T15:38:06.000Z",
       "firstSeenAt": "2026-12-14T04:59:54.616Z",
       "outlets": 32,
       "outletNames": [
@@ -312,7 +323,7 @@
       "url": "https://money.rediff.com/news/market/kotak-mahindra-bank-outage-upi-net-banking-impacted/60006820261214",
       "source": "Rediff Money",
       "publishedAt": "2026-12-13T19:05:00.000Z",
-      "latestAt": "2026-12-14T15:07:26.000Z",
+      "latestAt": "2026-12-14T15:31:28.000Z",
       "firstSeenAt": "2026-12-14T03:14:36.782Z",
       "outlets": 32,
       "outletNames": [
@@ -407,26 +418,27 @@
       "score": 4.64
     },
     {
-      "id": "ea3b84c782c8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Kotak Bank hit by major outage, UPI, ATMs and all banking services down",
-      "url": "https://www.indiatoday.in/technology/news/story/kotak-bank-hit-by-major-outage-upi-atms-and-all-banking-services-down-3060631-2026-12-14",
-      "source": "India Today",
-      "publishedAt": "2026-12-13T19:06:23.000Z",
-      "latestAt": "2026-12-14T04:57:09.000Z",
-      "firstSeenAt": "2026-12-14T03:14:36.782Z",
-      "outlets": 7,
+      "id": "sig:faa-stop:MIA:2026-12-14",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at MIA (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-14T15:46:42.625Z",
+      "latestAt": "2026-12-14T15:46:42.625Z",
+      "firstSeenAt": "2026-12-14T15:46:42.625Z",
+      "outlets": 1,
       "outletNames": [
-        "India Today",
-        "Moneycontrol.com",
-        "Mint",
-        "The Times of India",
-        "NewsBytes",
-        "Livemint",
-        "FlipItMoney"
+        "FAA"
       ],
-      "score": 4.61
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "MIA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
     },
     {
       "id": "sig:faa-stop:TPA:2026-12-14",
@@ -475,29 +487,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:DFW:2026-12-13",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at DFW (STAFFING)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-13T23:29:02.993Z",
-      "latestAt": "2026-12-13T23:29:02.993Z",
-      "firstSeenAt": "2026-12-13T23:29:02.993Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "DFW",
-        "hub": true,
-        "nationwide": false,
-        "reason": "STAFFING"
-      }
-    },
-    {
       "id": "12fd0c1cac28",
       "cat": "hacks",
       "kind": "news",
@@ -522,6 +511,29 @@
         "Bendigo Advertiser"
       ],
       "score": 4.45
+    },
+    {
+      "id": "de93a57c9dd1",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers hit Australian targets in increasing attacks",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1ZCaUxGQWxudUxSRXB6a0hZLWhfVms2R1Z3VkZNMG1tR2NXLWJINlF1eTdWWVBHLTBDeFVTZXlrMjAwQXJ3LUN6TEZSX3FScjg3Sm03ZGRzbkVYdjhtb1FQTTdTRlNHWm8tY3RPTzNObFgyYWhiNkU4dTQxbWZDb1ZTem4tSVhYenBJWl9jZElhV3I3bi1fbkxqSGJ2eEFGWklYVkFiUGpZVW9oVElvdQ?oc=5",
+      "source": "Eastern Riverina Chronicle",
+      "publishedAt": "2026-12-14T04:18:54.000Z",
+      "latestAt": "2026-12-14T04:32:48.000Z",
+      "firstSeenAt": "2026-12-14T04:29:54.087Z",
+      "outlets": 8,
+      "outletNames": [
+        "Eastern Riverina Chronicle",
+        "The Senior",
+        "Narromine News",
+        "The Maitland Mercury",
+        "The Courier | Ballarat, VIC",
+        "Port Macquarie News",
+        "Newcastle Herald",
+        "Daily Liberal"
+      ],
+      "score": 3.99
     },
     {
       "id": "7fd12a16cd0f",
@@ -625,6 +637,29 @@
       "score": 4.5
     },
     {
+      "id": "sig:faa-stop:DFW:2026-12-13",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at DFW (STAFFING)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-13T23:29:02.993Z",
+      "latestAt": "2026-12-13T23:29:02.993Z",
+      "firstSeenAt": "2026-12-13T23:29:02.993Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "DFW",
+        "hub": true,
+        "nationwide": false,
+        "reason": "STAFFING"
+      }
+    },
+    {
       "id": "sig:faa-stop:FLL:2026-12-13",
       "cat": "flights",
       "kind": "signal",
@@ -669,52 +704,6 @@
         "nationwide": false,
         "reason": "thunderstorms"
       }
-    },
-    {
-      "id": "sig:faa-stop:IAH:2026-12-13",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at IAH (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-13T21:43:52.174Z",
-      "latestAt": "2026-12-13T21:43:52.174Z",
-      "firstSeenAt": "2026-12-13T21:43:52.174Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "IAH",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "de93a57c9dd1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers hit Australian targets in increasing attacks",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1ZCaUxGQWxudUxSRXB6a0hZLWhfVms2R1Z3VkZNMG1tR2NXLWJINlF1eTdWWVBHLTBDeFVTZXlrMjAwQXJ3LUN6TEZSX3FScjg3Sm03ZGRzbkVYdjhtb1FQTTdTRlNHWm8tY3RPTzNObFgyYWhiNkU4dTQxbWZDb1ZTem4tSVhYenBJWl9jZElhV3I3bi1fbkxqSGJ2eEFGWklYVkFiUGpZVW9oVElvdQ?oc=5",
-      "source": "Eastern Riverina Chronicle",
-      "publishedAt": "2026-12-14T04:18:54.000Z",
-      "latestAt": "2026-12-14T04:32:48.000Z",
-      "firstSeenAt": "2026-12-14T04:29:54.087Z",
-      "outlets": 8,
-      "outletNames": [
-        "Eastern Riverina Chronicle",
-        "The Senior",
-        "Narromine News",
-        "The Maitland Mercury",
-        "The Courier | Ballarat, VIC",
-        "Port Macquarie News",
-        "Newcastle Herald",
-        "Daily Liberal"
-      ],
-      "score": 3.99
     },
     {
       "id": "f3af4c969989",
@@ -769,27 +758,22 @@
       "score": 3.61
     },
     {
-      "id": "07ee3fde7b11",
-      "cat": "internet",
+      "id": "cb4db4945937",
+      "cat": "hacks",
       "kind": "news",
-      "title": "WhatsApp, Instagram and Facebook down: Users report widespread disruption across Meta platforms",
-      "url": "https://www.businesstoday.in/technology/news/story/whatsapp-and-instagram-down-users-report-widespread-disruption-across-meta-platforms-573007-2026-12-14",
-      "source": "Business Today",
-      "publishedAt": "2026-12-13T20:44:00.000Z",
-      "latestAt": "2026-12-14T04:53:33.000Z",
-      "firstSeenAt": "2026-12-14T04:59:54.616Z",
-      "outlets": 8,
+      "title": "EVE Online Suffers Major Data Breach, Compromising User Info",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzAzdzdVV09lbElFTFBURk5XQ1pvNUJfck5LcjNfRDlwMWM5RzByclp4QmVOelBNQ1N4cFVmenZ6NUpYXzVZMjFRTXZKbU9HNTNPNFVieTdRUnNoMjNQUkFwUkR5YWdoLTlWeE1ybWYzbTZSVG9WbDdtdW5hZmtLR1o0SGllSmtTbkVVbFRHblZhaW1YcEhoTlNLQVlxLXB6TmVPUDdxdHI2MWFyZDhaWHRPNXNjZjNEVVVOcQ?oc=5",
+      "source": "Kotaku",
+      "publishedAt": "2026-12-13T17:10:34.000Z",
+      "latestAt": "2026-12-14T03:38:43.000Z",
+      "firstSeenAt": "2026-12-13T22:28:52.293Z",
+      "outlets": 3,
       "outletNames": [
-        "Business Today",
-        "NDTV on MSN",
-        "Limapagi",
-        "Daily Observer",
-        "The Indian Express",
-        "PaidFreeDroid",
-        "Deccan Chronicle",
-        "Firstpost"
+        "Kotaku",
+        "Digital Boom",
+        "SC Media"
       ],
-      "score": 3.45
+      "score": 3.3
     },
     {
       "id": "b6da907a61df",
@@ -807,6 +791,23 @@
         "Newswav"
       ],
       "score": 2.41
+    },
+    {
+      "id": "ae45c1892826",
+      "cat": "internet",
+      "kind": "news",
+      "title": "IndiGo restores systems after global Microsoft outage disrupts flight operations",
+      "url": "https://www.msn.com/en-in/news/other/indigo-restores-systems-after-global-microsoft-outage-disrupts-flight-operations/ar-AA2jv8n0",
+      "source": "The Print on MSN",
+      "publishedAt": "2026-12-14T00:42:12.000Z",
+      "latestAt": "2026-12-14T07:12:00.000Z",
+      "firstSeenAt": "2026-12-14T09:30:39.306Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Print on MSN",
+        "The Economic Times"
+      ],
+      "score": 2.39
     },
     {
       "id": "4ff74d74b60b",
@@ -963,6 +964,29 @@
       "score": 1.63
     },
     {
+      "id": "sig:faa-stop:IAH:2026-12-13",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at IAH (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-13T21:43:52.174Z",
+      "latestAt": "2026-12-13T21:43:52.174Z",
+      "firstSeenAt": "2026-12-13T21:43:52.174Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "IAH",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
       "id": "11c544c0a592",
       "cat": "flights",
       "kind": "news",
@@ -1034,24 +1058,6 @@
       }
     },
     {
-      "id": "cb4db4945937",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "EVE Online Suffers Major Data Breach, Compromising User Info",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzAzdzdVV09lbElFTFBURk5XQ1pvNUJfck5LcjNfRDlwMWM5RzByclp4QmVOelBNQ1N4cFVmenZ6NUpYXzVZMjFRTXZKbU9HNTNPNFVieTdRUnNoMjNQUkFwUkR5YWdoLTlWeE1ybWYzbTZSVG9WbDdtdW5hZmtLR1o0SGllSmtTbkVVbFRHblZhaW1YcEhoTlNLQVlxLXB6TmVPUDdxdHI2MWFyZDhaWHRPNXNjZjNEVVVOcQ?oc=5",
-      "source": "Kotaku",
-      "publishedAt": "2026-12-13T17:10:34.000Z",
-      "latestAt": "2026-12-14T03:38:43.000Z",
-      "firstSeenAt": "2026-12-13T22:28:52.293Z",
-      "outlets": 3,
-      "outletNames": [
-        "Kotaku",
-        "Digital Boom",
-        "SC Media"
-      ],
-      "score": 3.3
-    },
-    {
       "id": "6ecfc6dea2c9",
       "cat": "hacks",
       "kind": "news",
@@ -1072,6 +1078,25 @@
         "The Northern Daily Leader"
       ],
       "score": 3.13
+    },
+    {
+      "id": "6cadf41b4bf9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Mississippi Unemployment System Offline After MDES Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHBRdUlxS21hd2dMSnBCamZGS2c0amthbzRtNU5uNkN6MVloUnhPeWpOSTI3VE1lemtDdDU0VkNmTkhpaFlYaW9Td1c0VmIwZUVMVWVwbU9zcndsSzhHRzh1QzBXLXpWRXpUaHVTckE5dWJSWnFwREtkVUNyNnZOTWtIdXc1d1ljbXdZOTZnUkh1c093SS1rQ2JBS3RSTGtlbk9CazF0MTU1RkF2XzZGUQ?oc=5",
+      "source": "DeSoto County News",
+      "publishedAt": "2026-12-14T00:47:13.000Z",
+      "latestAt": "2026-12-14T13:43:50.000Z",
+      "firstSeenAt": "2026-12-14T00:59:18.088Z",
+      "outlets": 4,
+      "outletNames": [
+        "DeSoto County News",
+        "Tippah News",
+        "WAPT",
+        "SuperTalk Mississippi Media"
+      ],
+      "score": 2.99
     },
     {
       "id": "19c8a7fdfb7d",
@@ -1153,24 +1178,6 @@
       "score": 2.79
     },
     {
-      "id": "6cadf41b4bf9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Mississippi Unemployment System Offline After MDES Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHBRdUlxS21hd2dMSnBCamZGS2c0amthbzRtNU5uNkN6MVloUnhPeWpOSTI3VE1lemtDdDU0VkNmTkhpaFlYaW9Td1c0VmIwZUVMVWVwbU9zcndsSzhHRzh1QzBXLXpWRXpUaHVTckE5dWJSWnFwREtkVUNyNnZOTWtIdXc1d1ljbXdZOTZnUkh1c093SS1rQ2JBS3RSTGtlbk9CazF0MTU1RkF2XzZGUQ?oc=5",
-      "source": "DeSoto County News",
-      "publishedAt": "2026-12-14T00:47:13.000Z",
-      "latestAt": "2026-12-14T13:42:09.000Z",
-      "firstSeenAt": "2026-12-14T00:59:18.088Z",
-      "outlets": 3,
-      "outletNames": [
-        "DeSoto County News",
-        "Tippah News",
-        "WAPT"
-      ],
-      "score": 2.58
-    },
-    {
       "id": "07a42db74127",
       "cat": "hacks",
       "kind": "news",
@@ -1189,21 +1196,22 @@
       "score": 2.55
     },
     {
-      "id": "ae45c1892826",
-      "cat": "internet",
+      "id": "ee960f4e8bae",
+      "cat": "hacks",
       "kind": "news",
-      "title": "IndiGo restores systems after global Microsoft outage disrupts flight operations",
-      "url": "https://www.msn.com/en-in/news/other/indigo-restores-systems-after-global-microsoft-outage-disrupts-flight-operations/ar-AA2jv8n0",
-      "source": "The Print on MSN",
-      "publishedAt": "2026-12-14T00:42:12.000Z",
-      "latestAt": "2026-12-14T07:12:00.000Z",
-      "firstSeenAt": "2026-12-14T09:30:39.306Z",
-      "outlets": 2,
+      "title": "New Apple iOS Zero-Day Vulnerability Lets Hackers Escape Sandbox and Access Sensitive App Data",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FZGJZN0xyM1JfT09yd1lzQ0djaloxblJoME5ncFliNGJacVp2bWhmUXJraU9vQlJPVWZjbmlyRHBMclhNU1IxUDAzcWwzMk1FczAyamk1NWJuYkZPSDllTHR2WmRxZXg1eG040gFwQVVfeXFMUHpNU3haV0h5UWxQdDg1SDBlQWR5WklNLW41YW5rdWdTNUpYdVpDY2JIZ2hyT3BzVXdnWGhWdVd1MzR4WDliXy1id1V2RTYySG1nVWc2d29MS0NUU2ZJT2tjcmJpdlJvQTk3dXhpV1hKbA?oc=5",
+      "source": "GBHackers News",
+      "publishedAt": "2026-12-14T09:31:25.000Z",
+      "latestAt": "2026-12-14T12:31:30.000Z",
+      "firstSeenAt": "2026-12-14T13:31:20.692Z",
+      "outlets": 3,
       "outletNames": [
-        "The Print on MSN",
-        "The Economic Times"
+        "GBHackers News",
+        "CyberInsider",
+        "Cyber Press"
       ],
-      "score": 2.39
+      "score": 2.41
     },
     {
       "id": "b25ff50c8f9f",
@@ -1348,6 +1356,24 @@
       "score": 2.21
     },
     {
+      "id": "5688a72ab63b",
+      "cat": "internet",
+      "kind": "news",
+      "title": "IndiGo cancels five flights from Pune after Microsoft service outage",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVhra3ItM0Jqcnl4RnpKd2NxRHpaNXRWbHBpRUZNaXpSTW1QZk0zUDVtTTZDV2xjMldMclFPXzY5LU5zVWZQS0doeUV1dFV4X2ZfT1ZCQm1uZkhvdE5rMXh2NDlYS3I1aUFGaWZldTJDcTZacjlkN1F3MUl3UWg2SFhxZHpXMVJvVGpCYWRyeTVGYWNFN3JCbmNYTUJkcjVsSXcyTF9R0gGrAUFVX3lxTE00UE5VNmg4Z296aU1KOEdxZGo0TmpFZDYwUmNOdWR3czdpallQU1VsR1ZfY1RrM3hmWXZjcXpGY3JuUm9GMktaS25TRk1Ca1JzV3RlX0p3a0pPYjlueVlEN0NubEloY096bHNzZEV1ZTdGbXp1OHJhejJRUEprc0tvcmNFYmNQQ1RqSHFqdWJqeEc3dUpSREVNMl9Pc3ZIdjh0dzZ5LUthMGdCZw?oc=5",
+      "source": "ThePrint",
+      "publishedAt": "2026-12-14T03:45:04.000Z",
+      "latestAt": "2026-12-14T05:19:46.000Z",
+      "firstSeenAt": "2026-12-14T12:46:13.959Z",
+      "outlets": 3,
+      "outletNames": [
+        "ThePrint",
+        "The Hindu",
+        "Moneycontrol.com"
+      ],
+      "score": 2.2
+    },
+    {
       "id": "94c76335a6f3",
       "cat": "hacks",
       "kind": "news",
@@ -1393,7 +1419,7 @@
       "url": "https://www.seattletimes.com/business/microsoft/microsoft-outage-affects-cloud-services-a-month-after-major-disruption/",
       "source": "The Seattle Times",
       "publishedAt": "2026-12-13T23:11:00.000Z",
-      "latestAt": "2026-12-14T03:40:00.000Z",
+      "latestAt": "2026-12-14T11:40:20.000Z",
       "firstSeenAt": "2026-12-14T15:31:39.892Z",
       "outlets": 2,
       "outletNames": [
@@ -1522,6 +1548,23 @@
       "score": 1.94
     },
     {
+      "id": "87069733e53e",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZndwcEI4NGJpbWI0Q0d6UzllblZHc0ItWFJKaXA0RG8tMVFxdURQTzBrX1NJMjE4NC1tSl9TZTk4WFkwQ2lOSC11ZHY0Z0VIMUowNVBaYml2SVp0aktFWklJN1MtblZ1QUFDZndJTi0yQndjV0YwMzFIVGJSM2ZtTTd1WnBXUUI0VjI2bG9qdGZkM1UwQWcybGhwM3pGaWNwaVB2ZDJsMVZ3ZklNbFhweHZ3cFdVWHZkWFJVNHJvMUlySlpaOFNjaG4wOA?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-14T12:59:09.000Z",
+      "latestAt": "2026-12-14T14:13:47.000Z",
+      "firstSeenAt": "2026-12-14T15:46:42.625Z",
+      "outlets": 2,
+      "outletNames": [
+        "TradingView",
+        "Business Insurance"
+      ],
+      "score": 1.91
+    },
+    {
       "id": "79cff7544d24",
       "cat": "internet",
       "kind": "news",
@@ -1537,23 +1580,6 @@
         "The Times of India"
       ],
       "score": 1.91
-    },
-    {
-      "id": "ee960f4e8bae",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "New Apple iOS Zero-Day Vulnerability Lets Hackers Escape Sandbox and Access Sensitive App Data",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FZGJZN0xyM1JfT09yd1lzQ0djaloxblJoME5ncFliNGJacVp2bWhmUXJraU9vQlJPVWZjbmlyRHBMclhNU1IxUDAzcWwzMk1FczAyamk1NWJuYkZPSDllTHR2WmRxZXg1eG040gFwQVVfeXFMUHpNU3haV0h5UWxQdDg1SDBlQWR5WklNLW41YW5rdWdTNUpYdVpDY2JIZ2hyT3BzVXdnWGhWdVd1MzR4WDliXy1id1V2RTYySG1nVWc2d29MS0NUU2ZJT2tjcmJpdlJvQTk3dXhpV1hKbA?oc=5",
-      "source": "GBHackers News",
-      "publishedAt": "2026-12-14T09:31:25.000Z",
-      "latestAt": "2026-12-14T12:31:30.000Z",
-      "firstSeenAt": "2026-12-14T13:31:20.692Z",
-      "outlets": 2,
-      "outletNames": [
-        "GBHackers News",
-        "CyberInsider"
-      ],
-      "score": 1.87
     },
     {
       "id": "4eae54159fef",
@@ -1624,23 +1650,6 @@
       "score": 1.71
     },
     {
-      "id": "5688a72ab63b",
-      "cat": "internet",
-      "kind": "news",
-      "title": "IndiGo cancels five flights from Pune after Microsoft service outage",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVhra3ItM0Jqcnl4RnpKd2NxRHpaNXRWbHBpRUZNaXpSTW1QZk0zUDVtTTZDV2xjMldMclFPXzY5LU5zVWZQS0doeUV1dFV4X2ZfT1ZCQm1uZkhvdE5rMXh2NDlYS3I1aUFGaWZldTJDcTZacjlkN1F3MUl3UWg2SFhxZHpXMVJvVGpCYWRyeTVGYWNFN3JCbmNYTUJkcjVsSXcyTF9R0gGrAUFVX3lxTE00UE5VNmg4Z296aU1KOEdxZGo0TmpFZDYwUmNOdWR3czdpallQU1VsR1ZfY1RrM3hmWXZjcXpGY3JuUm9GMktaS25TRk1Ca1JzV3RlX0p3a0pPYjlueVlEN0NubEloY096bHNzZEV1ZTdGbXp1OHJhejJRUEprc0tvcmNFYmNQQ1RqSHFqdWJqeEc3dUpSREVNMl9Pc3ZIdjh0dzZ5LUthMGdCZw?oc=5",
-      "source": "ThePrint",
-      "publishedAt": "2026-12-14T03:45:04.000Z",
-      "latestAt": "2026-12-14T05:19:46.000Z",
-      "firstSeenAt": "2026-12-14T12:46:13.959Z",
-      "outlets": 2,
-      "outletNames": [
-        "ThePrint",
-        "The Hindu"
-      ],
-      "score": 1.7
-    },
-    {
       "id": "a3cb768e68cb",
       "cat": "hacks",
       "kind": "news",
@@ -1690,6 +1699,23 @@
         "Demokratis.co.id"
       ],
       "score": 1.66
+    },
+    {
+      "id": "fd0dfaa7bf91",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Morning Minute: Washington Turns AI on the Hackers",
+      "url": "https://www.yahoo.com/news/politics/articles/morning-minute-washington-turns-ai-130328598.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-14T05:03:00.000Z",
+      "latestAt": "2026-12-14T13:03:28.000Z",
+      "firstSeenAt": "2026-12-14T15:46:42.625Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "Decrypt"
+      ],
+      "score": 1.64
     },
     {
       "id": "5a01e4b5cc43",
@@ -1794,6 +1820,22 @@
       "score": 1.47
     },
     {
+      "id": "fb77689152f7",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Global Law Enforcement Operation Targets Akira Ransomware Gang",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFd2cWJJQ1RlTllkRURFeHpJZkJQYWVvdW8tTDNFd2FBMUJxUFFjZXI1WHFXWmpuU0NXbkdzaXpUcURPaUxCMWhCRHVTalpVY3JqUFBLTVI4WmhJUl9JVm9BakljeldUaXZDTlhzRU9mOS1hc1Y3QU1zYlljTERPaw?oc=5",
+      "source": "Infosecurity Magazine",
+      "publishedAt": "2026-12-14T15:43:00.000Z",
+      "latestAt": "2026-12-14T15:43:00.000Z",
+      "firstSeenAt": "2026-12-14T15:46:42.625Z",
+      "outlets": 1,
+      "outletNames": [
+        "Infosecurity Magazine"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "4cacebee6f81",
       "cat": "weather",
       "kind": "news",
@@ -1875,22 +1917,6 @@
       "score": 1.4
     },
     {
-      "id": "bc4fbc1c9545",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Woolworths’ major update for customers as cyberattack battle continues",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVgwUkdnLXNxa21JZEdxeEpEcGl2c2M2RnkxQ01tUWpPWVdGLXhIWDg0N0ktSURVTVNhUHJVRVRrOHU3OWtMSm40N1MycjRKRVY2Tkc1U1IxZ0RmWEEtVmlaMzljaU9fXzd3YktzVHh1OTFZUVMySE51dXZpZkhacDhDa3pEQi1zRWs0OUZNYmx5bDZkVHFYUGVGQ0hxZmZlOFZxMUFTOA?oc=5",
-      "source": "Nine.com.au",
-      "publishedAt": "2026-12-13T18:53:17.000Z",
-      "latestAt": "2026-12-13T18:53:17.000Z",
-      "firstSeenAt": "2026-12-13T18:58:24.778Z",
-      "outlets": 1,
-      "outletNames": [
-        "Nine.com.au"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "ec9ccda4613e",
       "cat": "weather",
       "kind": "news",
@@ -1905,22 +1931,6 @@
         "Afloat"
       ],
       "score": 1.4
-    },
-    {
-      "id": "7c7b92b04c95",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Data breach at NHN PAYCO exposes millions of user records",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0VRclJWYVpiRXVleUp4SFdYN2RMbER0anRETDNXT09ZRERxTWR0X1A3UW1tWXNkb2t4QjQ4WHhBVUFHUzhhWXBJQXBLeHkwTVFULVZlLVg0ZkpmUmIwUWRTb3Y0SDVrM3gtcU9RcU9Pa3FDVGMyWnVfV3d5WEItR3l5OUZqWFUwczJtTVFHMmE?oc=5",
-      "source": "SC Media",
-      "publishedAt": "2026-12-14T04:15:19.000Z",
-      "latestAt": "2026-12-14T04:15:19.000Z",
-      "firstSeenAt": "2026-12-14T04:29:54.087Z",
-      "outlets": 1,
-      "outletNames": [
-        "SC Media"
-      ],
-      "score": 1.39
     },
     {
       "id": "5fe9ffa7ff29",
