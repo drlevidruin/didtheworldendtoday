@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-14T23:17:55.620Z",
+  "buildTime": "2026-12-14T23:33:00.602Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 18:17 ET",
+  "etStamp": "2026-12-14 18:33 ET",
   "score": 78,
   "fired": [
     "flights",
@@ -46,16 +46,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1554,
-  "lastSuccessAt": "2026-12-14T23:17:55.620Z",
+  "headlinesRead": 1589,
+  "lastSuccessAt": "2026-12-14T23:33:00.602Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 14,
-    "flights": 13,
-    "hacks": 34,
+    "internet": 13,
+    "flights": 12,
+    "hacks": 37,
     "weather": 4,
     "earth": 4,
-    "sun": 4,
+    "sun": 3,
     "grid": 7,
     "germs": 4,
     "animals": 4,
@@ -89,11 +89,6 @@
     "faa": {
       "groundStops": [
         {
-          "airport": "LGA",
-          "hub": true,
-          "reason": "thunderstorms"
-        },
-        {
           "airport": "EWR",
           "hub": true,
           "reason": "thunderstorms"
@@ -105,7 +100,7 @@
         }
       ],
       "nationwide": false,
-      "groundDelays": 2,
+      "groundDelays": 3,
       "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -127,8 +122,8 @@
         {
           "id": "openai",
           "name": "OpenAI",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "minor",
+          "description": "Partial System Degradation"
         },
         {
           "id": "claude",
@@ -201,57 +196,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1255,
+      "count": 1254,
       "error": null,
-      "lastOkAt": "2026-12-14T23:17:55.620Z"
+      "lastOkAt": "2026-12-14T23:33:00.602Z"
     },
     "bing": {
       "ok": true,
-      "count": 261,
-      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-14T23:17:55.620Z"
+      "count": 297,
+      "error": null,
+      "lastOkAt": "2026-12-14T23:33:00.602Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-14T21:02:32.576Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-14T23:17:55.620Z"
+      "lastOkAt": "2026-12-14T23:33:00.602Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T23:17:55.620Z"
+      "lastOkAt": "2026-12-14T23:33:00.602Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T23:17:55.620Z"
+      "lastOkAt": "2026-12-14T23:33:00.602Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T23:17:55.620Z"
+      "lastOkAt": "2026-12-14T23:33:00.602Z"
     },
     "faa": {
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-14T23:17:55.620Z"
+      "lastOkAt": "2026-12-14T23:33:00.602Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T23:17:55.620Z"
+      "lastOkAt": "2026-12-14T23:33:00.602Z"
     },
     "x": {
       "ok": true,
@@ -264,13 +259,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T23:17:55.620Z"
+      "lastOkAt": "2026-12-14T23:33:00.602Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T23:17:55.620Z"
+      "lastOkAt": "2026-12-14T23:33:00.602Z"
     }
   },
   "stories": [
@@ -284,7 +279,7 @@
       "publishedAt": "2026-12-14T01:27:59.000Z",
       "latestAt": "2026-12-14T15:08:49.000Z",
       "firstSeenAt": "2026-12-14T04:44:51.720Z",
-      "outlets": 18,
+      "outlets": 19,
       "outletNames": [
         "Sakshi Post",
         "The South First",
@@ -303,9 +298,10 @@
         "Quartz",
         "Press Trust of India on MSN",
         "Nacionale",
-        "Around Prague"
+        "Around Prague",
+        "Kotak Neo"
       ],
-      "score": 6.84
+      "score": 6.95
     },
     {
       "id": "9e4c9e0eedbf",
@@ -570,26 +566,27 @@
       "score": 3.45
     },
     {
-      "id": "1d954191e6ee",
-      "cat": "weather",
+      "id": "a6139f4ea12c",
+      "cat": "earth",
       "kind": "news",
-      "title": "Massive storm threatens millions across US with snow, tornadoes and dangerous flooding",
-      "url": "https://www.oregonlive.com/nation/2026/12/massive-storm-threatens-millions-across-us-with-snow-tornadoes-and-dangerous-flooding.html",
-      "source": "OregonLive.com",
-      "publishedAt": "2026-12-14T02:07:00.000Z",
-      "latestAt": "2026-12-14T05:06:00.000Z",
-      "firstSeenAt": "2026-12-14T18:32:05.779Z",
-      "outlets": 5,
+      "title": "Hawaii volcano erupts in dramatic display as molten lava spills from summit",
+      "url": "https://www.msn.com/en-us/money/general/hawaii-volcano-erupts-in-dramatic-display-as-molten-lava-spills-from-summit/vi-AA2jy0XM",
+      "source": "Amazon S3 on MSN",
+      "publishedAt": "2026-12-14T12:10:16.000Z",
+      "latestAt": "2026-12-14T20:10:16.000Z",
+      "firstSeenAt": "2026-12-14T20:47:31.719Z",
+      "outlets": 8,
       "outletNames": [
-        "OregonLive.com",
-        "PennLive",
-        "al.com",
-        "mlive",
-        "NJ.com"
+        "NewsBreak: Local News & Alerts",
+        "The Cairns Post",
+        "News.com.au",
+        "Herald Sun",
+        "Amazon S3 on MSN",
+        "Adelaide Now",
+        "Toowoomba Chronicle",
+        "The Weekly Times"
       ],
-      "score": 3.38,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
+      "score": 3.43
     },
     {
       "id": "sig:faa-stop:DCA:2026-12-14",
@@ -661,6 +658,33 @@
       }
     },
     {
+      "id": "9068f7e78566",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Odisha: 4 IndiGo flights at Bhubaneswar airport cancelled due to Microsoft Azure outage",
+      "url": "https://www.msn.com/en-in/news/other/odisha-4-indigo-flights-at-bhubaneswar-airport-cancelled-due-to-microsoft-azure-outage/ar-AA2jwH95",
+      "source": "Press Trust of India on MSN",
+      "publishedAt": "2026-12-14T01:21:49.000Z",
+      "latestAt": "2026-12-14T13:33:43.000Z",
+      "firstSeenAt": "2026-12-14T04:44:51.720Z",
+      "outlets": 12,
+      "outletNames": [
+        "Sakshi Post",
+        "The South First",
+        "NDTV",
+        "The Indian Express",
+        "Chosunbiz",
+        "Udaipur Kiran",
+        "India Today",
+        "Yahoo Finance",
+        "Business Standard",
+        "Quartz",
+        "Press Trust of India on MSN",
+        "Nacionale"
+      ],
+      "score": 4.33
+    },
+    {
       "id": "501006d73905",
       "cat": "hacks",
       "kind": "news",
@@ -724,26 +748,26 @@
       "score": 3.42
     },
     {
-      "id": "a6139f4ea12c",
-      "cat": "earth",
+      "id": "1d954191e6ee",
+      "cat": "weather",
       "kind": "news",
-      "title": "Hawaii volcano erupts in dramatic display as molten lava spills from summit",
-      "url": "https://www.msn.com/en-us/money/general/hawaii-volcano-erupts-in-dramatic-display-as-molten-lava-spills-from-summit/vi-AA2jy0XM",
-      "source": "Amazon S3 on MSN",
-      "publishedAt": "2026-12-14T12:10:16.000Z",
-      "latestAt": "2026-12-14T20:10:16.000Z",
-      "firstSeenAt": "2026-12-14T20:47:31.719Z",
-      "outlets": 7,
+      "title": "Massive storm threatens millions across US with snow, tornadoes and dangerous flooding",
+      "url": "https://www.oregonlive.com/nation/2026/12/massive-storm-threatens-millions-across-us-with-snow-tornadoes-and-dangerous-flooding.html",
+      "source": "OregonLive.com",
+      "publishedAt": "2026-12-14T02:07:00.000Z",
+      "latestAt": "2026-12-14T05:06:00.000Z",
+      "firstSeenAt": "2026-12-14T18:32:05.779Z",
+      "outlets": 5,
       "outletNames": [
-        "NewsBreak: Local News & Alerts",
-        "The Cairns Post",
-        "News.com.au",
-        "Herald Sun",
-        "Amazon S3 on MSN",
-        "Adelaide Now",
-        "Toowoomba Chronicle"
+        "OregonLive.com",
+        "PennLive",
+        "al.com",
+        "mlive",
+        "NJ.com"
       ],
-      "score": 3.26
+      "score": 3.38,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "d9ad33cbe28b",
@@ -878,23 +902,6 @@
       "score": 2.39
     },
     {
-      "id": "b10c8e1c8ff2",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Major tech outages disrupt flights, messaging and social media around the world",
-      "url": "https://www.yahoo.com/news/world/articles/major-tech-outages-disrupt-flights-163432529.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-14T08:34:00.000Z",
-      "latestAt": "2026-12-14T08:34:32.000Z",
-      "firstSeenAt": "2026-12-14T18:17:04.312Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "mlive on MSN"
-      ],
-      "score": 2.35
-    },
-    {
       "id": "99530d9e38a2",
       "cat": "grid",
       "kind": "news",
@@ -970,29 +977,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:DFW:2026-12-13",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at DFW (STAFFING)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-13T23:29:02.993Z",
-      "latestAt": "2026-12-13T23:29:02.993Z",
-      "firstSeenAt": "2026-12-13T23:29:02.993Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "DFW",
-        "hub": true,
-        "nationwide": false,
-        "reason": "STAFFING"
-      }
-    },
-    {
       "id": "199c046432de",
       "cat": "hacks",
       "kind": "news",
@@ -1031,6 +1015,28 @@
         "SuperTalk Mississippi Media"
       ],
       "score": 2.99
+    },
+    {
+      "id": "1afed1b41275",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers exploit Microsoft vulnerability, use AI to breach 80 government agencies, alarming data shows",
+      "url": "https://nypost.com/2026/12/14/business/hackers-exploit-microsoft-vulnerability-use-ai-to-breach-80-government-agencies/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-14T09:53:00.000Z",
+      "latestAt": "2026-12-14T21:32:58.000Z",
+      "firstSeenAt": "2026-12-14T23:17:55.620Z",
+      "outlets": 7,
+      "outletNames": [
+        "Decrypt",
+        "New York Post",
+        "bloomingbit",
+        "rocketcitynow.com",
+        "HotHardware",
+        "CyberSecurityNews",
+        "Cryptopolitan"
+      ],
+      "score": 2.96
     },
     {
       "id": "c9ed8c9f848b",
@@ -1086,25 +1092,6 @@
         "https://www.thetraveler.org/"
       ],
       "score": 2.79
-    },
-    {
-      "id": "1afed1b41275",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTEw4RlZmbzQ1M3VrMURkVW82bm9peDZzVTRaaERZakE2M0F1RE5Fb3JfSWhyUkQyXzhHNUlNWWRQX2ZVbkpIYjdCS2QtUUxuM01veEpURVRnck80dlJGYzA4Zl8zQy1UeFU4NGgtQjI0bEFmV0w1bDhLWmVybm9TdWRXSENmalVuX1E?oc=5",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-14T17:06:54.000Z",
-      "latestAt": "2026-12-14T21:32:58.000Z",
-      "firstSeenAt": "2026-12-14T23:17:55.620Z",
-      "outlets": 4,
-      "outletNames": [
-        "Decrypt",
-        "New York Post",
-        "bloomingbit",
-        "rocketcitynow.com"
-      ],
-      "score": 2.69
     },
     {
       "id": "f1798217aca5",
@@ -1197,6 +1184,62 @@
         "WSJ"
       ],
       "score": 2.41
+    },
+    {
+      "id": "e606e896854e",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Second ground stop at DFW Airport lifted Sunday; delays still expected due to weather",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYmdpS0RJWThVZXo5S25VUlBzSTZmYTFZdnMtMnZfeXBwMDFiTGNGcHpRNWdNRkpmcmxuenZhdXgxWENzeExlTGZ6d1NDeFRlM1htTElEM0M4QlBkclZhbG5ObXFRdUxvdmZVX1lwdXlERC0tMVhhV2pkZ3laeDF4SXlGSjF3NE9vLUlfQmZRRUFiNmQ0dUdVejVhY2htLThObGppVkp6RDJmR29zN0kxRmhqVnBWbUpPbVFfc0d1aVpXWkhZNE55Z1JZUlZtTXYtN2hoMDJjNFB5UXd5WU1XNUVTeGQ?oc=5",
+      "source": "WFAA",
+      "publishedAt": "2026-12-14T03:06:12.000Z",
+      "latestAt": "2026-12-14T15:57:49.000Z",
+      "firstSeenAt": "2026-12-14T23:33:00.602Z",
+      "outlets": 6,
+      "outletNames": [
+        "WFAA",
+        "Tampa Bay 28",
+        "WFLA",
+        "NewsBreak: Local News & Alerts",
+        "cedarnews.net",
+        "Demokratis.co.id"
+      ],
+      "score": 2.36
+    },
+    {
+      "id": "b10c8e1c8ff2",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Major tech outages disrupt flights, messaging and social media around the world",
+      "url": "https://www.yahoo.com/news/world/articles/major-tech-outages-disrupt-flights-163432529.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-14T08:34:00.000Z",
+      "latestAt": "2026-12-14T08:34:32.000Z",
+      "firstSeenAt": "2026-12-14T18:17:04.312Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "mlive on MSN"
+      ],
+      "score": 2.35
+    },
+    {
+      "id": "650cfa635a7f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nasa hit by AI-powered cyberattack",
+      "url": "https://www.yahoo.com/news/us/articles/nasa-hit-ai-powered-cyberattack-215659020.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-14T13:56:00.000Z",
+      "latestAt": "2026-12-14T21:56:00.000Z",
+      "firstSeenAt": "2026-12-14T22:02:52.986Z",
+      "outlets": 3,
+      "outletNames": [
+        "Fox Business",
+        "The Telegraph",
+        "Yahoo"
+      ],
+      "score": 2.24
     },
     {
       "id": "d807226e7636",
@@ -1305,6 +1348,24 @@
         "TheStreet"
       ],
       "score": 2.08
+    },
+    {
+      "id": "7dffaa8c5ca3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
+      "url": "https://www.newsday.com/business/government-agency-cyberattacks-microsoft-ai-exploitation-b67980",
+      "source": "Newsday",
+      "publishedAt": "2026-12-14T10:26:00.000Z",
+      "latestAt": "2026-12-14T23:27:26.000Z",
+      "firstSeenAt": "2026-12-14T23:33:00.602Z",
+      "outlets": 3,
+      "outletNames": [
+        "Newsday",
+        "Associated Press News on MSN",
+        "WTOP News"
+      ],
+      "score": 2.02
     },
     {
       "id": "2c8e3d011cc9",
@@ -1443,6 +1504,23 @@
       "score": 1.94
     },
     {
+      "id": "b9b2f67fd5d3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Deloitte Data Breach Exposes Payroll Records of Thousands",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pNFR2RlZtT0dwbndwWW1yeWJ2aTQ4clBGSHl6bTRsV19Va3ZOdURuM3RVY3EzR3N2VWFNSktFU24xb3puVDE0c2lMTUlaSGViUFBxMDZ0TnRadTB2XzBmM2Jva3BEdw?oc=5",
+      "source": "Claim Depot",
+      "publishedAt": "2026-12-14T21:33:38.000Z",
+      "latestAt": "2026-12-14T23:31:10.000Z",
+      "firstSeenAt": "2026-12-14T23:33:00.602Z",
+      "outlets": 2,
+      "outletNames": [
+        "Claim Depot",
+        "Beinsure"
+      ],
+      "score": 1.93
+    },
+    {
       "id": "5045f63edfa5",
       "cat": "flights",
       "kind": "news",
@@ -1494,23 +1572,6 @@
         "thesamaja.com"
       ],
       "score": 1.88
-    },
-    {
-      "id": "650cfa635a7f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "NASA, federal agencies hit in AI-powered cyberattack campaign: report",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmUyVGRhMVFwTG1TNS1SbFItVVE0YXRnc1Rib0RPNGJvUUVLYi1SeUVTVXBKUlVCX3hlY2ZVOGRnN2tXUWtiOFVmS2Zad2NoZGRnTlpiQXU0SFNUS0lwUkVGcFN4eVpRb0pIOXZjSnEwaUZjZllkVzU4U3BSN01wTFhMY0RyZFZQTTZWNWhzem5hbmtlOGJWQkNMWmNfbU1jWmF6Smp0SzFEUdIBrwFBVV95cUxObzYtZUg2Vlh4eWtwZ3R3U0lnVnptZGQ2anhocTQyUHFzbEtWeGdJazY5Vzc1ODhyMjV6MmJLbVBOcHZCQ210VlJmV3ZVZFJyOG01eGVkWjAzNWxCN2s1UWVDTkZlSFlWVC1FZnFpVkt3aDh0UkFUd0ZXd29VcmVPWmpwMEdzRjl0YmdkR3hNQWV2TWZpR3FUZEF5bDZFSGxROGlSb1dtOGtGQ1JSVkUw?oc=5",
-      "source": "Fox Business",
-      "publishedAt": "2026-12-14T16:59:00.000Z",
-      "latestAt": "2026-12-14T21:56:00.000Z",
-      "firstSeenAt": "2026-12-14T22:02:52.986Z",
-      "outlets": 2,
-      "outletNames": [
-        "Fox Business",
-        "The Telegraph"
-      ],
-      "score": 1.83
     },
     {
       "id": "42317d9c7778",
@@ -1787,21 +1848,21 @@
       "score": 1.67
     },
     {
-      "id": "730fd0c032e4",
-      "cat": "internet",
+      "id": "d6d219d52ed8",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMTAtMjRPMFVBeGF0c1RlNTBWQ20zSnBNbnY3V2Z5NzhJWm4xdzFwVWVITEVOWkVPR0x1d1V3UkxHcGNydXktMVpOUzd2U0JaV0VMTEZmc2hqc2lJeFhaRnBXQXZfbFgtb3RNNVlLRlVHNzBIa3JJV1RLU2ZQRkdaWThQYnFDclhtaWN1SF81OFRpaTBSeVlnTWJRdTBNeXoyaUFF?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-14T12:19:33.000Z",
-      "latestAt": "2026-12-14T12:24:44.000Z",
-      "firstSeenAt": "2026-12-14T23:17:55.620Z",
+      "title": "Hackers targeted over 80 federal, state, local government agencies through Microsoft flaw",
+      "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254",
+      "source": "Politico",
+      "publishedAt": "2026-12-14T13:23:00.000Z",
+      "latestAt": "2026-12-14T23:22:00.000Z",
+      "firstSeenAt": "2026-12-14T23:33:00.602Z",
       "outlets": 2,
       "outletNames": [
-        "Yahoo Finance",
-        "The Globe and Mail"
+        "Politico",
+        "The Hill"
       ],
-      "score": 1.63
+      "score": 1.66
     },
     {
       "id": "5ecf6722d84b",
@@ -1819,40 +1880,6 @@
         "TradingView"
       ],
       "score": 1.63
-    },
-    {
-      "id": "ed2ffbd28283",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Second Microsoft outage in 24 hours: After Azure, 365 services disrupted; 'root cause' under investigation",
-      "url": "https://www.theweek.in/news/sci-tech/2026/12/14/microsoft-365-outage-second-disruption.html",
-      "source": "The Week",
-      "publishedAt": "2026-12-14T09:33:00.000Z",
-      "latestAt": "2026-12-14T16:25:00.000Z",
-      "firstSeenAt": "2026-12-14T23:02:53.871Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Week",
-        "The Times of India"
-      ],
-      "score": 1.55
-    },
-    {
-      "id": "ce23029a040e",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Amadeus IT outage paralyzes flight operations in Japan, leading to more than 100 cancellations",
-      "url": "https://aviation.direct/en/amadeus-it-stoerung-legt-flugbetrieb-in-japan-lahm-und-fuehrt-zu-mehr-als-100-ausfaellen",
-      "source": "Aviation Direct",
-      "publishedAt": "2026-12-14T08:10:00.000Z",
-      "latestAt": "2026-12-14T16:38:15.000Z",
-      "firstSeenAt": "2026-12-14T23:02:53.871Z",
-      "outlets": 2,
-      "outletNames": [
-        "Aviation Direct",
-        "Aviation.Direct"
-      ],
-      "score": 1.5
     },
     {
       "id": "5fe9ffa7ff29",
@@ -2097,22 +2124,6 @@
         "The New Indian Express on MSN"
       ],
       "score": 0.86
-    },
-    {
-      "id": "8246b0079caa",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Magnetic Storms, December 14–20, 2026: Forecast and Impact on Well-Being",
-      "url": "https://ua.news/en/ukraine/magnitni-buri-14-20-grudnia-2026-prognoz-ta-vpliv-na-samopochuttia",
-      "source": "UA.NEWS",
-      "publishedAt": "2026-12-13T23:30:00.000Z",
-      "latestAt": "2026-12-13T23:30:00.000Z",
-      "firstSeenAt": "2026-12-14T09:45:37.188Z",
-      "outlets": 1,
-      "outletNames": [
-        "UA.NEWS"
-      ],
-      "score": 0.83
     },
     {
       "id": "7e01d608c89a",
