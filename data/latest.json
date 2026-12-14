@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-14T15:16:35.191Z",
+  "buildTime": "2026-12-14T15:31:39.892Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 10:16 ET",
+  "etStamp": "2026-12-14 10:31 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -45,22 +45,22 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1394,
-  "lastSuccessAt": "2026-12-14T15:16:35.191Z",
+  "headlinesRead": 314,
+  "lastSuccessAt": "2026-12-14T15:31:39.892Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 19,
-    "hacks": 30,
+    "internet": 18,
+    "hacks": 31,
     "flights": 20,
     "sun": 3,
     "earth": 5,
     "weather": 4,
+    "animals": 2,
     "germs": 4,
     "grid": 4,
-    "animals": 3,
     "markets": 4,
     "ai": 3,
-    "space": 1
+    "space": 2
   },
   "vital": {
     "quake": {
@@ -122,8 +122,8 @@
         {
           "id": "discord",
           "name": "Discord",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "minor",
+          "description": "Partially Degraded Service"
         },
         {
           "id": "reddit",
@@ -166,13 +166,12 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 2,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-        "Eisenkot’s cabinet approves state inquiry into October 7 massacre; Netanyahu had refused to do so"
+        "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search"
       ]
     },
     "holdUntil": null,
@@ -180,20 +179,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 1179,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-14T15:16:35.191Z"
     },
     "bing": {
       "ok": true,
-      "count": 181,
-      "error": "9 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-14T15:16:35.191Z"
+      "count": 279,
+      "error": null,
+      "lastOkAt": "2026-12-14T15:31:39.892Z"
     },
     "gdelt": {
       "ok": false,
@@ -203,62 +202,63 @@
     },
     "hn": {
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-14T15:16:35.191Z"
+      "lastOkAt": "2026-12-14T15:31:39.892Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T15:16:35.191Z"
+      "lastOkAt": "2026-12-14T15:31:39.892Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T15:16:35.191Z"
+      "lastOkAt": "2026-12-14T15:31:39.892Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T15:16:35.191Z"
+      "lastOkAt": "2026-12-14T15:31:39.892Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T15:16:35.191Z"
+      "lastOkAt": "2026-12-14T15:31:39.892Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T15:16:35.191Z"
+      "lastOkAt": "2026-12-14T15:31:39.892Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T15:16:35.191Z"
+      "lastOkAt": "2026-12-14T15:16:35.191Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T15:16:35.191Z"
+      "lastOkAt": "2026-12-14T15:31:39.892Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T15:16:35.191Z"
+      "lastOkAt": "2026-12-14T15:31:39.892Z"
     }
   },
   "stories": [
     {
-      "id": "07ee3fde7b11",
+      "id": "96a01916408d",
       "cat": "internet",
       "kind": "news",
       "title": "Meta says global outage was not 'cyberattack' as services recover",
@@ -305,7 +305,7 @@
       "score": 6.87
     },
     {
-      "id": "ea3b84c782c8",
+      "id": "2910980e3f4b",
       "cat": "hacks",
       "kind": "news",
       "title": "Kotak Mahindra Bank Outage: UPI, Net Banking Impacted",
@@ -407,6 +407,28 @@
       "score": 4.64
     },
     {
+      "id": "ea3b84c782c8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kotak Bank hit by major outage, UPI, ATMs and all banking services down",
+      "url": "https://www.indiatoday.in/technology/news/story/kotak-bank-hit-by-major-outage-upi-atms-and-all-banking-services-down-3060631-2026-12-14",
+      "source": "India Today",
+      "publishedAt": "2026-12-13T19:06:23.000Z",
+      "latestAt": "2026-12-14T04:57:09.000Z",
+      "firstSeenAt": "2026-12-14T03:14:36.782Z",
+      "outlets": 7,
+      "outletNames": [
+        "India Today",
+        "Moneycontrol.com",
+        "Mint",
+        "The Times of India",
+        "NewsBytes",
+        "Livemint",
+        "FlipItMoney"
+      ],
+      "score": 4.61
+    },
+    {
       "id": "sig:faa-stop:TPA:2026-12-14",
       "cat": "flights",
       "kind": "signal",
@@ -502,29 +524,6 @@
       "score": 4.45
     },
     {
-      "id": "de93a57c9dd1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers hit Australian targets in increasing attacks",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1ZCaUxGQWxudUxSRXB6a0hZLWhfVms2R1Z3VkZNMG1tR2NXLWJINlF1eTdWWVBHLTBDeFVTZXlrMjAwQXJ3LUN6TEZSX3FScjg3Sm03ZGRzbkVYdjhtb1FQTTdTRlNHWm8tY3RPTzNObFgyYWhiNkU4dTQxbWZDb1ZTem4tSVhYenBJWl9jZElhV3I3bi1fbkxqSGJ2eEFGWklYVkFiUGpZVW9oVElvdQ?oc=5",
-      "source": "Eastern Riverina Chronicle",
-      "publishedAt": "2026-12-14T04:18:54.000Z",
-      "latestAt": "2026-12-14T04:32:48.000Z",
-      "firstSeenAt": "2026-12-14T04:29:54.087Z",
-      "outlets": 8,
-      "outletNames": [
-        "Eastern Riverina Chronicle",
-        "The Senior",
-        "Narromine News",
-        "The Maitland Mercury",
-        "The Courier | Ballarat, VIC",
-        "Port Macquarie News",
-        "Newcastle Herald",
-        "Daily Liberal"
-      ],
-      "score": 3.99
-    },
-    {
       "id": "7fd12a16cd0f",
       "cat": "sun",
       "kind": "news",
@@ -534,7 +533,7 @@
       "publishedAt": "2026-12-14T02:42:00.000Z",
       "latestAt": "2026-12-14T11:02:12.000Z",
       "firstSeenAt": "2026-12-14T11:00:49.706Z",
-      "outlets": 7,
+      "outlets": 8,
       "outletNames": [
         "The Columbus Dispatch",
         "The Des Moines Register",
@@ -542,9 +541,10 @@
         "Detroit Free Press",
         "The Palm Beach Post",
         "The Tennessean",
-        "The Cincinnati Enquirer"
+        "The Cincinnati Enquirer",
+        "Milwaukee Journal Sentinel"
       ],
-      "score": 3.28
+      "score": 3.45
     },
     {
       "id": "ea908f4fad64",
@@ -694,6 +694,29 @@
       }
     },
     {
+      "id": "de93a57c9dd1",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers hit Australian targets in increasing attacks",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1ZCaUxGQWxudUxSRXB6a0hZLWhfVms2R1Z3VkZNMG1tR2NXLWJINlF1eTdWWVBHLTBDeFVTZXlrMjAwQXJ3LUN6TEZSX3FScjg3Sm03ZGRzbkVYdjhtb1FQTTdTRlNHWm8tY3RPTzNObFgyYWhiNkU4dTQxbWZDb1ZTem4tSVhYenBJWl9jZElhV3I3bi1fbkxqSGJ2eEFGWklYVkFiUGpZVW9oVElvdQ?oc=5",
+      "source": "Eastern Riverina Chronicle",
+      "publishedAt": "2026-12-14T04:18:54.000Z",
+      "latestAt": "2026-12-14T04:32:48.000Z",
+      "firstSeenAt": "2026-12-14T04:29:54.087Z",
+      "outlets": 8,
+      "outletNames": [
+        "Eastern Riverina Chronicle",
+        "The Senior",
+        "Narromine News",
+        "The Maitland Mercury",
+        "The Courier | Ballarat, VIC",
+        "Port Macquarie News",
+        "Newcastle Herald",
+        "Daily Liberal"
+      ],
+      "score": 3.99
+    },
+    {
       "id": "f3af4c969989",
       "cat": "hacks",
       "kind": "news",
@@ -746,22 +769,27 @@
       "score": 3.61
     },
     {
-      "id": "cb4db4945937",
-      "cat": "hacks",
+      "id": "07ee3fde7b11",
+      "cat": "internet",
       "kind": "news",
-      "title": "EVE Online Suffers Major Data Breach, Compromising User Info",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzAzdzdVV09lbElFTFBURk5XQ1pvNUJfck5LcjNfRDlwMWM5RzByclp4QmVOelBNQ1N4cFVmenZ6NUpYXzVZMjFRTXZKbU9HNTNPNFVieTdRUnNoMjNQUkFwUkR5YWdoLTlWeE1ybWYzbTZSVG9WbDdtdW5hZmtLR1o0SGllSmtTbkVVbFRHblZhaW1YcEhoTlNLQVlxLXB6TmVPUDdxdHI2MWFyZDhaWHRPNXNjZjNEVVVOcQ?oc=5",
-      "source": "Kotaku",
-      "publishedAt": "2026-12-13T17:10:34.000Z",
-      "latestAt": "2026-12-14T03:38:43.000Z",
-      "firstSeenAt": "2026-12-13T22:28:52.293Z",
-      "outlets": 3,
+      "title": "WhatsApp, Instagram and Facebook down: Users report widespread disruption across Meta platforms",
+      "url": "https://www.businesstoday.in/technology/news/story/whatsapp-and-instagram-down-users-report-widespread-disruption-across-meta-platforms-573007-2026-12-14",
+      "source": "Business Today",
+      "publishedAt": "2026-12-13T20:44:00.000Z",
+      "latestAt": "2026-12-14T04:53:33.000Z",
+      "firstSeenAt": "2026-12-14T04:59:54.616Z",
+      "outlets": 8,
       "outletNames": [
-        "Kotaku",
-        "Digital Boom",
-        "SC Media"
+        "Business Today",
+        "NDTV on MSN",
+        "Limapagi",
+        "Daily Observer",
+        "The Indian Express",
+        "PaidFreeDroid",
+        "Deccan Chronicle",
+        "Firstpost"
       ],
-      "score": 3.3
+      "score": 3.45
     },
     {
       "id": "b6da907a61df",
@@ -781,21 +809,22 @@
       "score": 2.41
     },
     {
-      "id": "ae45c1892826",
-      "cat": "internet",
+      "id": "4ff74d74b60b",
+      "cat": "animals",
       "kind": "news",
-      "title": "IndiGo restores systems after global Microsoft outage disrupts flight operations",
-      "url": "https://www.msn.com/en-in/news/other/indigo-restores-systems-after-global-microsoft-outage-disrupts-flight-operations/ar-AA2jv8n0",
-      "source": "The Print on MSN",
-      "publishedAt": "2026-12-14T00:42:12.000Z",
-      "latestAt": "2026-12-14T07:12:00.000Z",
-      "firstSeenAt": "2026-12-14T09:30:39.306Z",
-      "outlets": 2,
+      "title": "Escaped tiger rescued after frustrating 8-day search",
+      "url": "https://www.uppermichiganssource.com/2026/12/14/escaped-tiger-rescued-after-frustrating-8-day-search/",
+      "source": "Upper Michigan's Source",
+      "publishedAt": "2026-12-14T06:10:00.000Z",
+      "latestAt": "2026-12-14T06:10:00.000Z",
+      "firstSeenAt": "2026-12-14T14:31:37.313Z",
+      "outlets": 3,
       "outletNames": [
-        "The Print on MSN",
-        "The Economic Times"
+        "Upper Michigan's Source",
+        "25 News Now",
+        "WTVY"
       ],
-      "score": 2.39
+      "score": 2.22
     },
     {
       "id": "e63eebdfe97d",
@@ -898,23 +927,6 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 1.79
-    },
-    {
-      "id": "4ff74d74b60b",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Escaped tiger rescued after frustrating 8-day search",
-      "url": "https://www.uppermichiganssource.com/2026/12/14/escaped-tiger-rescued-after-frustrating-8-day-search/",
-      "source": "Upper Michigan's Source",
-      "publishedAt": "2026-12-14T06:10:00.000Z",
-      "latestAt": "2026-12-14T06:10:00.000Z",
-      "firstSeenAt": "2026-12-14T14:31:37.313Z",
-      "outlets": 2,
-      "outletNames": [
-        "Upper Michigan's Source",
-        "25 News Now"
-      ],
-      "score": 1.72
     },
     {
       "id": "eb02decd6752",
@@ -1020,6 +1032,24 @@
         "nationwide": false,
         "reason": "airport volume"
       }
+    },
+    {
+      "id": "cb4db4945937",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "EVE Online Suffers Major Data Breach, Compromising User Info",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzAzdzdVV09lbElFTFBURk5XQ1pvNUJfck5LcjNfRDlwMWM5RzByclp4QmVOelBNQ1N4cFVmenZ6NUpYXzVZMjFRTXZKbU9HNTNPNFVieTdRUnNoMjNQUkFwUkR5YWdoLTlWeE1ybWYzbTZSVG9WbDdtdW5hZmtLR1o0SGllSmtTbkVVbFRHblZhaW1YcEhoTlNLQVlxLXB6TmVPUDdxdHI2MWFyZDhaWHRPNXNjZjNEVVVOcQ?oc=5",
+      "source": "Kotaku",
+      "publishedAt": "2026-12-13T17:10:34.000Z",
+      "latestAt": "2026-12-14T03:38:43.000Z",
+      "firstSeenAt": "2026-12-13T22:28:52.293Z",
+      "outlets": 3,
+      "outletNames": [
+        "Kotaku",
+        "Digital Boom",
+        "SC Media"
+      ],
+      "score": 3.3
     },
     {
       "id": "6ecfc6dea2c9",
@@ -1159,6 +1189,23 @@
       "score": 2.55
     },
     {
+      "id": "ae45c1892826",
+      "cat": "internet",
+      "kind": "news",
+      "title": "IndiGo restores systems after global Microsoft outage disrupts flight operations",
+      "url": "https://www.msn.com/en-in/news/other/indigo-restores-systems-after-global-microsoft-outage-disrupts-flight-operations/ar-AA2jv8n0",
+      "source": "The Print on MSN",
+      "publishedAt": "2026-12-14T00:42:12.000Z",
+      "latestAt": "2026-12-14T07:12:00.000Z",
+      "firstSeenAt": "2026-12-14T09:30:39.306Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Print on MSN",
+        "The Economic Times"
+      ],
+      "score": 2.39
+    },
+    {
       "id": "b25ff50c8f9f",
       "cat": "internet",
       "kind": "news",
@@ -1191,26 +1238,6 @@
         "Mirror Now on MSN"
       ],
       "score": 2.38
-    },
-    {
-      "id": "c287cc9dd0d3",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Türkiye expands ‘digital bridge’ role through undersea cables",
-      "url": "https://en.yenisafak.com/technology/turkiye-expands-digital-bridge-role-through-undersea-cables-3726709",
-      "source": "en.yenisafak",
-      "publishedAt": "2026-12-13T19:50:00.000Z",
-      "latestAt": "2026-12-14T12:21:57.000Z",
-      "firstSeenAt": "2026-12-14T15:16:35.191Z",
-      "outlets": 5,
-      "outletNames": [
-        "en.yenisafak",
-        "Anadolu Agency",
-        "Hürriyet Daily News",
-        "Anadolu Ajansı",
-        "UA.NEWS"
-      ],
-      "score": 2.25
     },
     {
       "id": "66aec2404d8a",
@@ -1337,6 +1364,43 @@
         "BBC on MSN"
       ],
       "score": 2.18
+    },
+    {
+      "id": "c287cc9dd0d3",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Türkiye expands ‘digital bridge’ role through undersea cables",
+      "url": "https://en.yenisafak.com/technology/turkiye-expands-digital-bridge-role-through-undersea-cables-3726709",
+      "source": "en.yenisafak",
+      "publishedAt": "2026-12-13T18:24:00.000Z",
+      "latestAt": "2026-12-14T12:21:57.000Z",
+      "firstSeenAt": "2026-12-14T15:16:35.191Z",
+      "outlets": 5,
+      "outletNames": [
+        "en.yenisafak",
+        "Anadolu Agency",
+        "Hürriyet Daily News",
+        "Anadolu Ajansı",
+        "UA.NEWS"
+      ],
+      "score": 2.17
+    },
+    {
+      "id": "a9cc9e02aa79",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft outage affects cloud services, a month after major disruption",
+      "url": "https://www.seattletimes.com/business/microsoft/microsoft-outage-affects-cloud-services-a-month-after-major-disruption/",
+      "source": "The Seattle Times",
+      "publishedAt": "2026-12-13T23:11:00.000Z",
+      "latestAt": "2026-12-14T03:40:00.000Z",
+      "firstSeenAt": "2026-12-14T15:31:39.892Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Seattle Times",
+        "The New York Times"
+      ],
+      "score": 2.04
     },
     {
       "id": "2c8e3d011cc9",
@@ -1507,24 +1571,6 @@
         "WLOX"
       ],
       "score": 1.85
-    },
-    {
-      "id": "826440493b51",
-      "cat": "internet",
-      "kind": "news",
-      "title": "IndiGo cancels 287 flights as Microsoft outage strands thousands",
-      "url": "https://www.channelnewsasia.com/business/indigo-cancels-287-flights-microsoft-outage-strands-thousands-6714326",
-      "source": "CNA",
-      "publishedAt": "2026-12-13T15:24:00.000Z",
-      "latestAt": "2026-12-14T08:18:42.000Z",
-      "firstSeenAt": "2026-12-14T08:45:28.377Z",
-      "outlets": 3,
-      "outletNames": [
-        "CNA",
-        "Business Standard",
-        "Reuters"
-      ],
-      "score": 1.84
     },
     {
       "id": "d807226e7636",
@@ -1877,38 +1923,6 @@
       "score": 1.39
     },
     {
-      "id": "791233f1f16a",
-      "cat": "internet",
-      "kind": "news",
-      "title": "IndiGo operations hit by global Microsoft outage on July 19",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGVZTkJIMENZamdWVXY4WXhfWXRyb1RkaC1TQzJabjhtdjBicmNCRXpiOHpXVVFReE1pczIzQkZVcmFsZ3NsYzlQcTh5NElQVDFvQmkxWUJKSGowNHJpdTJJeHc4ek1VblVFaDRuWVdXRjU0NFoxZ1h4amoyUjJyek5JZzdDSFJMcEd3VkxFekxsQQ?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-12-13T21:10:55.000Z",
-      "latestAt": "2026-12-13T21:10:55.000Z",
-      "firstSeenAt": "2026-12-13T21:43:52.174Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "2fc7daed3ef4",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Meta says global outage was an internal system fault, not a cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3lYX3ZqTFVqcWk2eDFqUFFNMm5qWXEzbDJYQW4xU2RnaURVZjU2TXRtd0JFc0hqa25oZE5qaVZxdTBuN3F5cHNyRnZtYnA1WEplQ2lEaWVzaHFHUWFPSEU1SFJiNk5TQzBuRDRrS28xdGRrSFBkQmRQc0FBczRxbGl5ZHlrQmVFQlhpTnBWNDV2TE42cHc?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-14T14:22:52.000Z",
-      "latestAt": "2026-12-14T14:22:52.000Z",
-      "firstSeenAt": "2026-12-14T15:16:35.191Z",
-      "outlets": 1,
-      "outletNames": [
-        "MLQ.ai"
-      ],
-      "score": 1.38
-    },
-    {
       "id": "5fe9ffa7ff29",
       "cat": "markets",
       "kind": "news",
@@ -2023,24 +2037,6 @@
       "score": 1
     },
     {
-      "id": "7e8b54312fe4",
-      "cat": "animals",
-      "kind": "news",
-      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
-      "source": "NPR",
-      "publishedAt": "2026-12-13T22:28:54.000Z",
-      "latestAt": "2026-12-14T11:20:00.000Z",
-      "firstSeenAt": "2026-12-13T22:44:01.747Z",
-      "outlets": 1,
-      "outletNames": [
-        "NPR"
-      ],
-      "trending": 200,
-      "trendTerm": "tiger escaped",
-      "score": 1
-    },
-    {
       "id": "611534d8e7f7",
       "cat": "ai",
       "kind": "news",
@@ -2103,6 +2099,22 @@
         "The New Indian Express on MSN"
       ],
       "score": 0.86
+    },
+    {
+      "id": "9550ceb3878a",
+      "cat": "space",
+      "kind": "news",
+      "title": "In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact",
+      "url": "https://www.newscientist.com/article/2593174-in-the-lost-world-of-zealandia-dinosaurs-thrived-long-after-the-asteroid-impact/",
+      "source": "New Scientist",
+      "publishedAt": "2026-12-14T06:00:00.000Z",
+      "latestAt": "2026-12-14T06:00:00.000Z",
+      "firstSeenAt": "2026-12-14T15:31:39.892Z",
+      "outlets": 1,
+      "outletNames": [
+        "New Scientist"
+      ],
+      "score": 0.84
     },
     {
       "id": "8246b0079caa",
