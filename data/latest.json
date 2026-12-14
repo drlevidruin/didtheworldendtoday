@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-14T06:00:03.972Z",
+  "buildTime": "2026-12-14T06:15:04.647Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 01:00 ET",
+  "etStamp": "2026-12-14 01:15 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -44,12 +44,12 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 320,
-  "lastSuccessAt": "2026-12-14T06:00:03.972Z",
+  "headlinesRead": 297,
+  "lastSuccessAt": "2026-12-14T06:15:04.647Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 19,
-    "hacks": 37,
+    "internet": 20,
+    "hacks": 36,
     "flights": 15,
     "weather": 6,
     "grid": 4,
@@ -71,7 +71,7 @@
     },
     "kp": {
       "value": 2.67,
-      "time": "2026-12-14T00:00:00.000Z",
+      "time": "2026-12-14T03:00:00.000Z",
       "max24": 2.67
     },
     "asteroid": {
@@ -132,8 +132,8 @@
         {
           "id": "zoom",
           "name": "Zoom",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "minor",
+          "description": "Partially Degraded Service"
         },
         {
           "id": "coinbase",
@@ -169,7 +169,7 @@
       "tripped": false,
       "reason": null,
       "matches": [
-        "Earthquake in northwest China kills 39, trapping dozens",
+        "Earthquake in northwest China kills at least 61, damages thousands of houses",
         "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large"
       ]
     },
@@ -178,20 +178,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 32,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
-      "lastOkAt": "2026-12-14T06:00:03.972Z"
+      "count": 8,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
+      "lastOkAt": "2026-12-14T06:15:04.647Z"
     },
     "bing": {
       "ok": true,
-      "count": 256,
+      "count": 260,
       "error": null,
-      "lastOkAt": "2026-12-14T06:00:03.972Z"
+      "lastOkAt": "2026-12-14T06:15:04.647Z"
     },
     "gdelt": {
       "ok": false,
@@ -203,55 +203,56 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T06:00:03.972Z"
+      "lastOkAt": "2026-12-14T06:15:04.647Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T06:00:03.972Z"
+      "lastOkAt": "2026-12-14T06:15:04.647Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T06:00:03.972Z"
+      "lastOkAt": "2026-12-14T06:15:04.647Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T06:00:03.972Z"
+      "lastOkAt": "2026-12-14T06:15:04.647Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T06:00:03.972Z"
+      "lastOkAt": "2026-12-14T06:15:04.647Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T06:00:03.972Z"
+      "lastOkAt": "2026-12-14T06:15:04.647Z"
     },
     "x": {
       "ok": true,
-      "count": 3,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T06:00:03.972Z"
+      "lastOkAt": "2026-12-14T06:00:03.972Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-14T06:00:03.972Z"
+      "lastOkAt": "2026-12-14T06:15:04.647Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T06:00:03.972Z"
+      "lastOkAt": "2026-12-14T06:15:04.647Z"
     }
   },
   "stories": [
@@ -301,6 +302,29 @@
         "Gulf News"
       ],
       "score": 6.35
+    },
+    {
+      "id": "791233f1f16a",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft Azure Global Outage: 38 IndiGo flights cancelled at Chennai airport",
+      "url": "https://www.thehindu.com/news/cities/chennai/microsoft-azure-global-outage-38-indigo-flights-cancelled-at-chennai-airport/article71812721.ece",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-13T19:49:00.000Z",
+      "latestAt": "2026-12-14T03:49:05.000Z",
+      "firstSeenAt": "2026-12-13T21:43:52.174Z",
+      "outlets": 8,
+      "outletNames": [
+        "https://www.thetraveler.org/",
+        "The Hindu",
+        "NDTV",
+        "India.com",
+        "Sakshi Post",
+        "PUNE PULSE",
+        "The Sunday Guardian",
+        "Moneycontrol"
+      ],
+      "score": 5.42
     },
     {
       "id": "e70430e1ec45",
@@ -485,27 +509,6 @@
         "Gujarat Samachar"
       ],
       "score": 4.22
-    },
-    {
-      "id": "777c0a4559bd",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft Azure Global Outage: 38 IndiGo flights cancelled at Chennai airport",
-      "url": "https://www.thehindu.com/news/cities/chennai/microsoft-azure-global-outage-38-indigo-flights-cancelled-at-chennai-airport/article71812721.ece",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-13T19:49:00.000Z",
-      "latestAt": "2026-12-14T03:49:05.000Z",
-      "firstSeenAt": "2026-12-14T05:45:03.112Z",
-      "outlets": 6,
-      "outletNames": [
-        "The Hindu",
-        "NDTV",
-        "India.com",
-        "Sakshi Post",
-        "PUNE PULSE",
-        "The Sunday Guardian"
-      ],
-      "score": 4.19
     },
     {
       "id": "12fd0c1cac28",
@@ -747,6 +750,30 @@
       "score": 3.3
     },
     {
+      "id": "10219c7f3135",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Meta's Instagram, Facebook, WhatsApp down for thousands of users, Downdetector shows",
+      "url": "https://tribune.com.pk/story/2645507/metas-instagram-facebook-whatsapp-down-for-thousands-of-users-downdetector-shows",
+      "source": "The Express Tribune",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "latestAt": "2026-12-14T05:10:00.000Z",
+      "firstSeenAt": "2026-12-14T06:00:03.972Z",
+      "outlets": 7,
+      "outletNames": [
+        "The Express Tribune",
+        "Business Standard",
+        "Android Authority",
+        "The Jerusalem Post on MSN",
+        "Yahoo",
+        "Reuters on MSN",
+        "New York Post"
+      ],
+      "trending": 200,
+      "trendTerm": "instagram crash",
+      "score": 2.92
+    },
+    {
       "id": "9e4c9e0eedbf",
       "cat": "internet",
       "kind": "news",
@@ -762,28 +789,6 @@
         "India Today"
       ],
       "score": 2.67
-    },
-    {
-      "id": "10219c7f3135",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Meta's Instagram, Facebook, WhatsApp down for thousands of users, Downdetector shows",
-      "url": "https://tribune.com.pk/story/2645507/metas-instagram-facebook-whatsapp-down-for-thousands-of-users-downdetector-shows",
-      "source": "The Express Tribune",
-      "publishedAt": "2026-12-13T16:00:00.000Z",
-      "latestAt": "2026-12-14T05:10:00.000Z",
-      "firstSeenAt": "2026-12-14T06:00:03.972Z",
-      "outlets": 5,
-      "outletNames": [
-        "The Express Tribune",
-        "Business Standard",
-        "Android Authority",
-        "The Jerusalem Post on MSN",
-        "Yahoo"
-      ],
-      "trending": 200,
-      "trendTerm": "instagram crash",
-      "score": 2.55
     },
     {
       "id": "4c7d8df04c8c",
@@ -1070,6 +1075,23 @@
       "score": 2.41
     },
     {
+      "id": "604a12402316",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Meta outage hits WhatsApp, Instagram and Facebook: Thousands of users report global disruption",
+      "url": "https://www.businesstoday.in/technology/news/story/meta-outage-hits-whatsapp-instagram-and-facebook-thousands-of-users-report-global-disruption-573026-2026-12-14",
+      "source": "Business Today",
+      "publishedAt": "2026-12-13T21:40:00.000Z",
+      "latestAt": "2026-12-13T21:48:03.000Z",
+      "firstSeenAt": "2026-12-14T06:15:04.647Z",
+      "outlets": 2,
+      "outletNames": [
+        "Business Today",
+        "NDTV on MSN"
+      ],
+      "score": 2.4
+    },
+    {
       "id": "1e5d4f0c5afd",
       "cat": "flights",
       "kind": "news",
@@ -1102,6 +1124,26 @@
         "International Business Times Singapore"
       ],
       "score": 2.32
+    },
+    {
+      "id": "5688a72ab63b",
+      "cat": "internet",
+      "kind": "news",
+      "title": "IndiGo cancels five flights from Pune after Microsoft service outage",
+      "url": "https://www.thehindu.com/news/national/maharashtra/indigo-flights-from-pune-update-microsoft-service-outage/article71812851.ece",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-13T15:58:00.000Z",
+      "latestAt": "2026-12-14T05:50:06.000Z",
+      "firstSeenAt": "2026-12-14T05:45:03.112Z",
+      "outlets": 4,
+      "outletNames": [
+        "The Hindu",
+        "Reuters on MSN",
+        "@Reuters on X",
+        "The Straits Times"
+      ],
+      "xUrl": "https://x.com/Reuters/status/2132352412341911613",
+      "score": 2.31
     },
     {
       "id": "8adde2eb60b4",
@@ -1159,25 +1201,6 @@
       "score": 2.23
     },
     {
-      "id": "5688a72ab63b",
-      "cat": "internet",
-      "kind": "news",
-      "title": "IndiGo cancels five flights from Pune after Microsoft service outage",
-      "url": "https://www.thehindu.com/news/national/maharashtra/indigo-flights-from-pune-update-microsoft-service-outage/article71812851.ece",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-13T21:21:00.000Z",
-      "latestAt": "2026-12-14T05:50:06.000Z",
-      "firstSeenAt": "2026-12-14T05:45:03.112Z",
-      "outlets": 3,
-      "outletNames": [
-        "The Hindu",
-        "Reuters on MSN",
-        "@Reuters on X"
-      ],
-      "xUrl": "https://x.com/Reuters/status/2132352412341911613",
-      "score": 2.22
-    },
-    {
       "id": "9ae864af0596",
       "cat": "hacks",
       "kind": "news",
@@ -1213,26 +1236,6 @@
         "BreakingNews.ie"
       ],
       "score": 2.15
-    },
-    {
-      "id": "ab5a724d7d5f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Chinese-Speaking Hackers Breach US Government Servers Using AI Tools",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZG9uMnpmX0FsUnBSX2ZVMENlUTdWa2VCLThjYU1XWVhpeGw4dXJJbl9xRXZGR0oxc3kzanVoZWFlQUQ1SEsxMlpQeDhjWEYxaldjc1hBNDJNaGZzN1RaZDRwR3NOX1JRLWJKODlYbTJjMjgzYU1UZ1lRTWVwMUNsSXN3eGV3WlNaRjVTeWk3RWN3M01qbEprSEFDandZTnc?oc=5",
-      "source": "MENAFN.com",
-      "publishedAt": "2026-12-13T06:09:53.000Z",
-      "latestAt": "2026-12-14T02:11:16.000Z",
-      "firstSeenAt": "2026-12-14T05:14:56.685Z",
-      "outlets": 5,
-      "outletNames": [
-        "MENAFN.com",
-        "Türkiye Today",
-        "Yeni Safak English",
-        "A News",
-        "shattered.io"
-      ],
-      "score": 2.04
     },
     {
       "id": "2c8e3d011cc9",
@@ -1421,6 +1424,25 @@
         "WTOK on MSN"
       ],
       "score": 1.74
+    },
+    {
+      "id": "1a8903741d5e",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Instagram, Facebook and WhatsApp down as Meta products hit by outage",
+      "url": "https://www.mirror.co.uk/news/uk-news/facebook-instagram-whatsapp-outage-live-37974520",
+      "source": "The Mirror",
+      "publishedAt": "2026-12-13T22:09:00.000Z",
+      "latestAt": "2026-12-14T05:10:00.000Z",
+      "firstSeenAt": "2026-12-14T06:15:04.647Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Mirror",
+        "KTLA"
+      ],
+      "trending": 200,
+      "trendTerm": "instagram crash",
+      "score": 1.73
     },
     {
       "id": "91544c4b466d",
@@ -1811,22 +1833,6 @@
       "outlets": 1,
       "outletNames": [
         "SC Media"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "791233f1f16a",
-      "cat": "internet",
-      "kind": "news",
-      "title": "IndiGo operations hit by global Microsoft outage on July 19",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGVZTkJIMENZamdWVXY4WXhfWXRyb1RkaC1TQzJabjhtdjBicmNCRXpiOHpXVVFReE1pczIzQkZVcmFsZ3NsYzlQcTh5NElQVDFvQmkxWUJKSGowNHJpdTJJeHc4ek1VblVFaDRuWVdXRjU0NFoxZ1h4amoyUjJyek5JZzdDSFJMcEd3VkxFekxsQQ?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-12-13T21:10:55.000Z",
-      "latestAt": "2026-12-13T21:10:55.000Z",
-      "firstSeenAt": "2026-12-13T21:43:52.174Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
       ],
       "score": 1.39
     },
