@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-14T22:47:53.846Z",
+  "buildTime": "2026-12-14T23:02:53.871Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 17:47 ET",
+  "etStamp": "2026-12-14 18:02 ET",
   "score": 78,
   "fired": [
     "flights",
@@ -46,15 +46,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1588,
-  "lastSuccessAt": "2026-12-14T22:47:53.846Z",
+  "headlinesRead": 1583,
+  "lastSuccessAt": "2026-12-14T23:02:53.871Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 17,
-    "flights": 12,
+    "internet": 14,
+    "flights": 14,
     "hacks": 32,
     "weather": 4,
-    "earth": 4,
+    "earth": 5,
     "sun": 4,
     "grid": 7,
     "germs": 4,
@@ -87,10 +87,16 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "LGA",
+          "hub": true,
+          "reason": "thunderstorms"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 2,
-      "closures": 2,
+      "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
@@ -180,130 +186,84 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1250,
+      "count": 1251,
       "error": null,
-      "lastOkAt": "2026-12-14T22:47:53.846Z"
+      "lastOkAt": "2026-12-14T23:02:53.871Z"
     },
     "bing": {
       "ok": true,
-      "count": 297,
+      "count": 294,
       "error": null,
-      "lastOkAt": "2026-12-14T22:47:53.846Z"
+      "lastOkAt": "2026-12-14T23:02:53.871Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-14T21:02:32.576Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-14T22:47:53.846Z"
+      "lastOkAt": "2026-12-14T23:02:53.871Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T22:47:53.846Z"
+      "lastOkAt": "2026-12-14T23:02:53.871Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T22:47:53.846Z"
+      "lastOkAt": "2026-12-14T23:02:53.871Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T22:47:53.846Z"
+      "lastOkAt": "2026-12-14T23:02:53.871Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-14T22:47:53.846Z"
+      "lastOkAt": "2026-12-14T23:02:53.871Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T22:47:53.846Z"
+      "lastOkAt": "2026-12-14T23:02:53.871Z"
     },
     "x": {
       "ok": true,
-      "count": 3,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-14T22:47:53.846Z"
+      "lastOkAt": "2026-12-14T22:47:53.846Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T22:47:53.846Z"
+      "lastOkAt": "2026-12-14T23:02:53.871Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-14T22:47:53.846Z"
+      "lastOkAt": "2026-12-14T23:02:53.871Z"
     }
   },
   "stories": [
-    {
-      "id": "47212f9917b5",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft Restores Azure Cloud Services Following Global Outage",
-      "url": "https://www.yahoo.com/news/world/articles/microsoft-restores-azure-cloud-services-105551431.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-13T23:32:00.000Z",
-      "latestAt": "2026-12-14T16:52:08.000Z",
-      "firstSeenAt": "2026-12-14T04:44:51.720Z",
-      "outlets": 32,
-      "outletNames": [
-        "Oneindia",
-        "https://www.thetraveler.org/",
-        "Sakshi Post",
-        "The South First",
-        "Hindustan Times",
-        "NDTV",
-        "The Indian Express",
-        "Firstpost",
-        "Chosunbiz",
-        "Udaipur Kiran",
-        "Türkiye Today",
-        "News18",
-        "Yahoo Finance",
-        "Business Standard",
-        "Yahoo",
-        "India Today",
-        "Quartz",
-        "Nacionale",
-        "english.revoi",
-        "AIMA Media",
-        "The Economic Times",
-        "Investing.com",
-        "Kotak Neo",
-        "Investing.com UK",
-        "Investing.com India",
-        "Investing.com Canada",
-        "Mint",
-        "Livemint",
-        "Deccan Herald",
-        "Organiser",
-        "GuruFocus",
-        "Jagran Josh"
-      ],
-      "score": 7.67
-    },
     {
       "id": "9e4c9e0eedbf",
       "cat": "internet",
@@ -355,6 +315,29 @@
       "score": 4.64
     },
     {
+      "id": "sig:faa-stop:LGA:2026-12-14",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at LGA (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-14T23:02:53.871Z",
+      "latestAt": "2026-12-14T23:02:53.871Z",
+      "firstSeenAt": "2026-12-14T23:02:53.871Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "LGA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
       "id": "sig:faa-stop:DCA:2026-12-14",
       "cat": "flights",
       "kind": "signal",
@@ -395,29 +378,6 @@
       "signal": {
         "type": "faa-ground-stop",
         "airport": "MIA",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "sig:faa-stop:TPA:2026-12-14",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TPA (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-14T13:46:16.381Z",
-      "latestAt": "2026-12-14T13:46:16.381Z",
-      "firstSeenAt": "2026-12-14T13:46:16.381Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TPA",
         "hub": true,
         "nationwide": false,
         "reason": "thunderstorms"
@@ -589,6 +549,50 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
+      "id": "a6139f4ea12c",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Hawaii volcano erupts in dramatic display as molten lava spills from summit",
+      "url": "https://www.msn.com/en-us/money/general/hawaii-volcano-erupts-in-dramatic-display-as-molten-lava-spills-from-summit/vi-AA2jy0XM",
+      "source": "Amazon S3 on MSN",
+      "publishedAt": "2026-12-14T12:10:16.000Z",
+      "latestAt": "2026-12-14T20:10:16.000Z",
+      "firstSeenAt": "2026-12-14T20:47:31.719Z",
+      "outlets": 6,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts",
+        "The Cairns Post",
+        "News.com.au",
+        "Herald Sun",
+        "Amazon S3 on MSN",
+        "Adelaide Now"
+      ],
+      "score": 3.07
+    },
+    {
+      "id": "sig:faa-stop:TPA:2026-12-14",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TPA (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-14T13:46:16.381Z",
+      "latestAt": "2026-12-14T13:46:16.381Z",
+      "firstSeenAt": "2026-12-14T13:46:16.381Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TPA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
       "id": "sig:faa-stop:MCO:2026-12-14",
       "cat": "flights",
       "kind": "signal",
@@ -633,57 +637,6 @@
         "nationwide": false,
         "reason": "STAFFING"
       }
-    },
-    {
-      "id": "sig:faa-stop:FLL:2026-12-13",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at FLL (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-13T23:14:14.021Z",
-      "latestAt": "2026-12-13T23:14:14.021Z",
-      "firstSeenAt": "2026-12-13T23:14:14.021Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "FLL",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "a6f31c59712a",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Odisha: 4 IndiGo flights at Bhubaneswar airport cancelled due to Microsoft Azure outage",
-      "url": "https://www.msn.com/en-in/news/other/odisha-4-indigo-flights-at-bhubaneswar-airport-cancelled-due-to-microsoft-azure-outage/ar-AA2jwH95",
-      "source": "Press Trust of India on MSN",
-      "publishedAt": "2026-12-14T01:21:49.000Z",
-      "latestAt": "2026-12-14T13:33:43.000Z",
-      "firstSeenAt": "2026-12-14T04:44:51.720Z",
-      "outlets": 13,
-      "outletNames": [
-        "Sakshi Post",
-        "The South First",
-        "NDTV",
-        "Chosunbiz",
-        "Udaipur Kiran",
-        "India Today",
-        "Türkiye Today",
-        "Yahoo Finance",
-        "Business Standard",
-        "Quartz",
-        "Nacionale",
-        "The Indian Express",
-        "Press Trust of India on MSN"
-      ],
-      "score": 4.44
     },
     {
       "id": "501006d73905",
@@ -749,25 +702,24 @@
       "score": 3.42
     },
     {
-      "id": "a6139f4ea12c",
-      "cat": "earth",
+      "id": "d9ad33cbe28b",
+      "cat": "grid",
       "kind": "news",
-      "title": "Hawaii volcano erupts in dramatic display as molten lava spills from summit",
-      "url": "https://www.msn.com/en-us/money/general/hawaii-volcano-erupts-in-dramatic-display-as-molten-lava-spills-from-summit/vi-AA2jy0XM",
-      "source": "Amazon S3 on MSN",
-      "publishedAt": "2026-12-14T12:10:16.000Z",
-      "latestAt": "2026-12-14T20:10:16.000Z",
-      "firstSeenAt": "2026-12-14T20:47:31.719Z",
-      "outlets": 6,
+      "title": "Sailboat hits transmission line, 30K Florida residents without power",
+      "url": "https://www.yahoo.com/news/weather-news/articles/sailboat-hits-transmission-line-30k-220823293.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-14T14:08:00.000Z",
+      "latestAt": "2026-12-14T22:11:36.000Z",
+      "firstSeenAt": "2026-12-14T22:17:47.958Z",
+      "outlets": 5,
       "outletNames": [
-        "NewsBreak: Local News & Alerts",
-        "The Cairns Post",
-        "News.com.au",
-        "Herald Sun",
-        "Amazon S3 on MSN",
-        "Adelaide Now"
+        "WPEC",
+        "Lakeland Ledger",
+        "The Palm Beach Post",
+        "Yahoo",
+        "The Florida Times-Union"
       ],
-      "score": 3.07
+      "score": 2.87
     },
     {
       "id": "355bcf7bfa00",
@@ -807,25 +759,6 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 2.6
-    },
-    {
-      "id": "d9ad33cbe28b",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Sailboat hits transmission line, 30K Florida residents without power",
-      "url": "https://www.yahoo.com/news/weather-news/articles/sailboat-hits-transmission-line-30k-220823293.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-14T14:08:00.000Z",
-      "latestAt": "2026-12-14T22:08:00.000Z",
-      "firstSeenAt": "2026-12-14T22:17:47.958Z",
-      "outlets": 4,
-      "outletNames": [
-        "WPEC",
-        "Lakeland Ledger",
-        "The Palm Beach Post",
-        "Yahoo"
-      ],
-      "score": 2.59
     },
     {
       "id": "e63eebdfe97d",
@@ -900,6 +833,23 @@
       "score": 2.39
     },
     {
+      "id": "b10c8e1c8ff2",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Major tech outages disrupt flights, messaging and social media around the world",
+      "url": "https://www.yahoo.com/news/world/articles/major-tech-outages-disrupt-flights-163432529.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-14T08:34:00.000Z",
+      "latestAt": "2026-12-14T08:34:32.000Z",
+      "firstSeenAt": "2026-12-14T18:17:04.312Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "mlive on MSN"
+      ],
+      "score": 2.35
+    },
+    {
       "id": "99530d9e38a2",
       "cat": "grid",
       "kind": "news",
@@ -914,6 +864,24 @@
         "CBC.ca",
         "TorontoToday.ca",
         "Yahoo News Canada"
+      ],
+      "score": 2.23
+    },
+    {
+      "id": "d807226e7636",
+      "cat": "internet",
+      "kind": "news",
+      "title": "'Internet Will Shut Down in 42 Hours': Did This Viral Post Warn of Microsoft and Meta Outages?",
+      "url": "https://www.ibtimes.co.uk/viral-internet-shutdown-claim-service-outages-1838549",
+      "source": "International Business Times UK",
+      "publishedAt": "2026-12-14T04:08:00.000Z",
+      "latestAt": "2026-12-14T12:08:34.000Z",
+      "firstSeenAt": "2026-12-14T12:16:04.101Z",
+      "outlets": 3,
+      "outletNames": [
+        "Moneycontrol.com",
+        "International Business Times UK",
+        "inkl"
       ],
       "score": 2.23
     },
@@ -950,6 +918,29 @@
         "cedarnews.net"
       ],
       "score": 1.99
+    },
+    {
+      "id": "sig:faa-stop:FLL:2026-12-13",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at FLL (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-13T23:14:14.021Z",
+      "latestAt": "2026-12-13T23:14:14.021Z",
+      "firstSeenAt": "2026-12-13T23:14:14.021Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "FLL",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
     },
     {
       "id": "sig:faa-stop:MIA:2026-12-13",
@@ -1183,41 +1174,6 @@
       "score": 2.41
     },
     {
-      "id": "b10c8e1c8ff2",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Major tech outages disrupt flights, messaging and social media around the world",
-      "url": "https://www.yahoo.com/news/world/articles/major-tech-outages-disrupt-flights-163432529.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-14T08:34:00.000Z",
-      "latestAt": "2026-12-14T08:34:32.000Z",
-      "firstSeenAt": "2026-12-14T18:17:04.312Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "mlive on MSN"
-      ],
-      "score": 2.35
-    },
-    {
-      "id": "d807226e7636",
-      "cat": "internet",
-      "kind": "news",
-      "title": "'Internet Will Shut Down in 42 Hours': Did This Viral Post Warn of Microsoft and Meta Outages?",
-      "url": "https://www.ibtimes.co.uk/viral-internet-shutdown-claim-service-outages-1838549",
-      "source": "International Business Times UK",
-      "publishedAt": "2026-12-14T04:08:00.000Z",
-      "latestAt": "2026-12-14T12:08:34.000Z",
-      "firstSeenAt": "2026-12-14T12:16:04.101Z",
-      "outlets": 3,
-      "outletNames": [
-        "Moneycontrol.com",
-        "International Business Times UK",
-        "inkl"
-      ],
-      "score": 2.23
-    },
-    {
       "id": "1e6496de7853",
       "cat": "hacks",
       "kind": "news",
@@ -1288,23 +1244,6 @@
         "BBC on MSN"
       ],
       "score": 2.18
-    },
-    {
-      "id": "047675f2dba1",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Meta issues statement after major outage hits Facebook, Instagram and WhatsApp",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsdEZ4ZmprU2xETzdZVk5Nby12VUdITF94eUgzMG82d3NiYzAtMEVNQm96cE9kZTh2eXBjQzE1M3h6TUJ5MGpxNnItMGpHYWFLNVNTSU42dTNJbzVMOVY0SmtwYw?oc=5",
-      "source": "Irish Examiner",
-      "publishedAt": "2026-12-14T07:31:00.000Z",
-      "latestAt": "2026-12-14T12:37:17.000Z",
-      "firstSeenAt": "2026-12-14T22:32:51.240Z",
-      "outlets": 2,
-      "outletNames": [
-        "Irish Examiner",
-        "SFG Media"
-      ],
-      "score": 2.1
     },
     {
       "id": "d13fdedb19b4",
@@ -1754,23 +1693,6 @@
       "score": 1.7
     },
     {
-      "id": "ac87406191a0",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft outage hits India’s IndiGo, disrupting hundreds of flights",
-      "url": "https://www.businesstimes.com.sg/companies-markets/transport-logistics/microsoft-outage-hits-indias-indigo-disrupting-hundreds-flights",
-      "source": "The Business Times",
-      "publishedAt": "2026-12-14T12:52:59.000Z",
-      "latestAt": "2026-12-14T13:10:00.000Z",
-      "firstSeenAt": "2026-12-14T22:02:52.986Z",
-      "outlets": 2,
-      "outletNames": [
-        "Reuters",
-        "The Business Times"
-      ],
-      "score": 1.69
-    },
-    {
       "id": "f0d560f6992e",
       "cat": "hacks",
       "kind": "news",
@@ -1822,23 +1744,6 @@
       "score": 1.67
     },
     {
-      "id": "730fd0c032e4",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMTAtMjRPMFVBeGF0c1RlNTBWQ20zSnBNbnY3V2Z5NzhJWm4xdzFwVWVITEVOWkVPR0x1d1V3UkxHcGNydXktMVpOUzd2U0JaV0VMTEZmc2hqc2lJeFhaRnBXQXZfbFgtb3RNNVlLRlVHNzBIa3JJV1RLU2ZQRkdaWThQYnFDclhtaWN1SF81OFRpaTBSeVlnTWJRdTBNeXoyaUFF?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-14T12:19:33.000Z",
-      "latestAt": "2026-12-14T12:24:44.000Z",
-      "firstSeenAt": "2026-12-14T22:47:53.846Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "The Globe and Mail"
-      ],
-      "score": 1.65
-    },
-    {
       "id": "5ecf6722d84b",
       "cat": "markets",
       "kind": "news",
@@ -1854,6 +1759,73 @@
         "TradingView"
       ],
       "score": 1.63
+    },
+    {
+      "id": "ed2ffbd28283",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Second Microsoft outage in 24 hours: After Azure, 365 services disrupted; 'root cause' under investigation",
+      "url": "https://www.theweek.in/news/sci-tech/2026/12/14/microsoft-365-outage-second-disruption.html",
+      "source": "The Week",
+      "publishedAt": "2026-12-14T09:33:00.000Z",
+      "latestAt": "2026-12-14T16:25:00.000Z",
+      "firstSeenAt": "2026-12-14T23:02:53.871Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Week",
+        "The Times of India"
+      ],
+      "score": 1.55
+    },
+    {
+      "id": "ce23029a040e",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Amadeus IT outage paralyzes flight operations in Japan, leading to more than 100 cancellations",
+      "url": "https://aviation.direct/en/amadeus-it-stoerung-legt-flugbetrieb-in-japan-lahm-und-fuehrt-zu-mehr-als-100-ausfaellen",
+      "source": "Aviation Direct",
+      "publishedAt": "2026-12-14T08:10:00.000Z",
+      "latestAt": "2026-12-14T16:38:15.000Z",
+      "firstSeenAt": "2026-12-14T23:02:53.871Z",
+      "outlets": 2,
+      "outletNames": [
+        "Aviation Direct",
+        "Aviation.Direct"
+      ],
+      "score": 1.5
+    },
+    {
+      "id": "3d64607faa00",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Indonesia's Mt Semeru erupts four times, spews ash up 1.3km",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/14/indonesia-mt-semeru-erupts-four-times-spews-ash-up-13km",
+      "source": "The Star",
+      "publishedAt": "2026-12-14T05:13:56.000Z",
+      "latestAt": "2026-12-14T07:51:00.000Z",
+      "firstSeenAt": "2026-12-14T23:02:53.871Z",
+      "outlets": 2,
+      "outletNames": [
+        "NST Online",
+        "The Star"
+      ],
+      "score": 1.41
+    },
+    {
+      "id": "b6dc29cc4c14",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft had a rough 2026, here are all the major Outlook and Azure outages it suffered",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWnNGa01nR1NIMERmTVlNS1k4UGlWcFQtdGQwZmtzQ1c5ZEExRG83MVZxaFY3ZmU0anRnWlhmcUlETVJuUjhRYmR2QWU2aTN5SjdMcHBqa3VrX01OSmgzMGVubFhiR1VlcGxac3NKbGZfa2Z6U19odDlHRlhfWXdtWXBHV1BQNUFJN3IzRXNEVGlBYnJTNGNtTWJzNjFvOXhtem0ya0JuVDlkald3MjZpejhVcThlVWdzRVV6LWtiTnF6Uk84SS1hcHpXZmoxRkJzdkl6cVo5VFd3bG0yU1d0SndQcXJpdlNaVnNwZUVhWdIB7wFBVV95cUxQWnNGa01nR1NIMERmTVlNS1k4UGlWcFQtdGQwZmtzQ1c5ZEExRG83MVZxaFY3ZmU0anRnWlhmcUlETVJuUjhRYmR2QWU2aTN5SjdMcHBqa3VrX01OSmgzMGVubFhiR1VlcGxac3NKbGZfa2Z6U19odDlHRlhfWXdtWXBHV1BQNUFJN3IzRXNEVGlBYnJTNGNtTWJzNjFvOXhtem0ya0JuVDlkald3MjZpejhVcThlVWdzRVV6LWtiTnF6Uk84SS1hcHpXZmoxRkJzdkl6cVo5VFd3bG0yU1d0SndQcXJpdlNaVnNwZUVhWQ?oc=5",
+      "source": "India Today",
+      "publishedAt": "2026-12-14T04:07:39.000Z",
+      "latestAt": "2026-12-14T04:07:39.000Z",
+      "firstSeenAt": "2026-12-14T04:14:45.897Z",
+      "outlets": 1,
+      "outletNames": [
+        "India Today"
+      ],
+      "score": 1.4
     },
     {
       "id": "5fe9ffa7ff29",
