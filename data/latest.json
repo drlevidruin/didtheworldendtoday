@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-15T07:33:06.084Z",
+  "buildTime": "2026-12-15T07:49:14.834Z",
   "etDate": "2026-12-15",
-  "etStamp": "2026-12-15 02:33 ET",
+  "etStamp": "2026-12-15 02:49 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,8 +46,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1563,
-  "lastSuccessAt": "2026-12-15T07:33:06.084Z",
+  "headlinesRead": 637,
+  "lastSuccessAt": "2026-12-15T07:49:14.834Z",
   "rollingFallback": false,
   "cats": {
     "flights": 10,
@@ -164,7 +164,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -183,57 +183,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1236,
-      "error": null,
-      "lastOkAt": "2026-12-15T07:33:06.084Z"
+      "count": 308,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 4 of 26 queries)",
+      "lastOkAt": "2026-12-15T07:49:14.834Z"
     },
     "bing": {
       "ok": true,
-      "count": 290,
+      "count": 292,
       "error": null,
-      "lastOkAt": "2026-12-15T07:33:06.084Z"
+      "lastOkAt": "2026-12-15T07:49:14.834Z"
     },
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
-      "lastOkAt": "2026-12-15T06:19:13.550Z"
+      "error": "rate limited (HTTP 429)",
+      "lastOkAt": "2026-12-15T07:49:14.834Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-15T07:33:06.084Z"
+      "lastOkAt": "2026-12-15T07:49:14.834Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T07:33:06.084Z"
+      "lastOkAt": "2026-12-15T07:49:14.834Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T07:33:06.084Z"
+      "lastOkAt": "2026-12-15T07:49:14.834Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T07:33:06.084Z"
+      "lastOkAt": "2026-12-15T07:49:14.834Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T07:33:06.084Z"
+      "lastOkAt": "2026-12-15T07:49:14.834Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T07:33:06.084Z"
+      "lastOkAt": "2026-12-15T07:49:14.834Z"
     },
     "x": {
       "ok": true,
@@ -246,13 +246,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T07:33:06.084Z"
+      "lastOkAt": "2026-12-15T07:49:14.834Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T07:33:06.084Z"
+      "lastOkAt": "2026-12-15T07:49:14.834Z"
     }
   },
   "stories": [
@@ -403,6 +403,25 @@
       "score": 3.84
     },
     {
+      "id": "a466cdfed785",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Servers linked to Akira ransomware group seized in Singapore during global crackdown",
+      "url": "https://www.asiaone.com/singapore/police-akira-ransomware-group-global-crackdown",
+      "source": "AsiaOne",
+      "publishedAt": "2026-12-14T17:30:00.000Z",
+      "latestAt": "2026-12-15T00:09:00.000Z",
+      "firstSeenAt": "2026-12-15T00:03:04.719Z",
+      "outlets": 4,
+      "outletNames": [
+        "BankInfoSecurity",
+        "Yahoo",
+        "Cybersecurity Dive",
+        "AsiaOne"
+      ],
+      "score": 3.74
+    },
+    {
       "id": "d9ad33cbe28b",
       "cat": "grid",
       "kind": "news",
@@ -425,32 +444,6 @@
         "cw34.com"
       ],
       "score": 3.6
-    },
-    {
-      "id": "1afed1b41275",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI-Powered Hackers Breach NASA and Nearly 80 US Agencies",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15aTBfVk1YS0IzOXRoYWxodkF6U3Boalc1NlpULXFfQ0xyWHpSYWd0dVZkejdqYkx2ZVVjN1hnTHdyQVlPV0hveXdtV0VBck8tOTFPV1o4TEJkZDRyZkRlaE9neXlDandZNDRRNQ?oc=5",
-      "source": "SQ Magazine",
-      "publishedAt": "2026-12-14T14:38:59.000Z",
-      "latestAt": "2026-12-15T05:34:36.000Z",
-      "firstSeenAt": "2026-12-15T02:33:27.853Z",
-      "outlets": 11,
-      "outletNames": [
-        "Decrypt",
-        "New York Post",
-        "bloomingbit",
-        "rocketcitynow.com",
-        "Interesting Engineering",
-        "SQ Magazine",
-        "USA Herald",
-        "HotHardware",
-        "CyberSecurityNews",
-        "Cryptopolitan",
-        "GBHackers News"
-      ],
-      "score": 3.57
     },
     {
       "id": "a6139f4ea12c",
@@ -619,22 +612,30 @@
       }
     },
     {
-      "id": "a466cdfed785",
+      "id": "1afed1b41275",
       "cat": "hacks",
       "kind": "news",
-      "title": "Global Crackdown Disrupts Akira Ransomware Group",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUNCR3BkdE4zdlM5NVBjVXR0Wm13ODRuSVVMb0VvQkpnWnZRcHV4cU1zVDMwc2dyTjNBci1SMXk3ME05dFNyM2pFbjBpZWNHakFBUThyWnlUVjI4aEEyNmhpTHd2aVIxTTVyU1hHRTVwNWZPRmVuZnpiREN5V1gxd0V3Ull1TEJyekVxWXAyZmdiV0k?oc=5",
-      "source": "BankInfoSecurity",
-      "publishedAt": "2026-12-14T23:03:53.000Z",
-      "latestAt": "2026-12-15T00:09:00.000Z",
-      "firstSeenAt": "2026-12-15T00:03:04.719Z",
-      "outlets": 3,
+      "title": "AI-Powered Hackers Breach NASA and Nearly 80 US Agencies",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15aTBfVk1YS0IzOXRoYWxodkF6U3Boalc1NlpULXFfQ0xyWHpSYWd0dVZkejdqYkx2ZVVjN1hnTHdyQVlPV0hveXdtV0VBck8tOTFPV1o4TEJkZDRyZkRlaE9neXlDandZNDRRNQ?oc=5",
+      "source": "SQ Magazine",
+      "publishedAt": "2026-12-14T14:38:59.000Z",
+      "latestAt": "2026-12-15T05:34:36.000Z",
+      "firstSeenAt": "2026-12-15T02:33:27.853Z",
+      "outlets": 11,
       "outletNames": [
-        "BankInfoSecurity",
-        "Yahoo",
-        "Cybersecurity Dive"
+        "Decrypt",
+        "New York Post",
+        "bloomingbit",
+        "rocketcitynow.com",
+        "Interesting Engineering",
+        "SQ Magazine",
+        "USA Herald",
+        "HotHardware",
+        "CyberSecurityNews",
+        "Cryptopolitan",
+        "GBHackers News"
       ],
-      "score": 3.56
+      "score": 3.57
     },
     {
       "id": "06853a9aa92b",
@@ -1187,24 +1188,6 @@
       "score": 2.35
     },
     {
-      "id": "a4dc4e98e257",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Kotak Mahindra Bank services hit by 19-hour outage after suspicious cloud activity",
-      "url": "https://english.mathrubhumi.com/technology/kotak-mahindra-bank-outage-cloud-suspicious-activity-pticrypowet",
-      "source": "Mathrubhumi English",
-      "publishedAt": "2026-12-14T07:41:00.000Z",
-      "latestAt": "2026-12-14T15:21:10.000Z",
-      "firstSeenAt": "2026-12-14T16:16:59.371Z",
-      "outlets": 3,
-      "outletNames": [
-        "Mathrubhumi English",
-        "Rediff MoneyWiz",
-        "Press Trust of India on MSN"
-      ],
-      "score": 2.21
-    },
-    {
       "id": "42964c1d0665",
       "cat": "hacks",
       "kind": "news",
@@ -1724,6 +1707,22 @@
       "score": 1.44
     },
     {
+      "id": "b91b04569a3a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "More unemployment offices go dark amid major cyberattacks",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbHcyTlE4QUY4UGQ2cDVEWnNvRGF5WUsyMEFXOGRPRE1QUm9tWnc1REVxSFZ3TlZMV1JSSlZiblF0NDJ0VThwUW1vRnljakpWUk9uNFY2d05XUjMtUnJhQ1M4dXoyd3hsVE1wdm9ycmVBd0VwOU5TMFNEdVRpS250WlB1NGpQY1EtWGFxZ0pZNEtSY3dsT0NUdkwyVDBnNmlxNDZz?oc=5",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-15T04:18:32.000Z",
+      "latestAt": "2026-12-15T04:18:32.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Washington Post"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "f24d4ed27a22",
       "cat": "internet",
       "kind": "news",
@@ -1757,23 +1756,6 @@
       "trending": 200,
       "trendTerm": "stock",
       "score": 1.38
-    },
-    {
-      "id": "ba54328526fb",
-      "cat": "markets",
-      "kind": "news",
-      "title": "The Anatomy of an Unfinished Stock Market Sell-Off",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY2lVQl9JbFVaUE5Xd09kOUhqTzdtY1RDY0drZkV5Yks0RTBweW1PZklkemZaeEtneV9HQ184cUpUNDhENWJWbkdlcVBzV1psRTBuS19JSEZ2aVBnZ3FDU2dlYkRIdXMwRC10TmtrMzBhbUI1STg5eXRDaWhsdmhySlNLNEd4VnFBTWZYRXpWM3lSOS1hU1gxSg?oc=5",
-      "source": "Investing.com Australia",
-      "publishedAt": "2026-12-14T07:47:57.000Z",
-      "latestAt": "2026-12-14T08:06:27.000Z",
-      "firstSeenAt": "2026-12-15T03:03:32.464Z",
-      "outlets": 2,
-      "outletNames": [
-        "Investing.com Australia",
-        "Investing.com Nigeria"
-      ],
-      "score": 1.36
     },
     {
       "id": "2b7cce44c0a3",
@@ -2000,6 +1982,22 @@
         "Yahoo Tech"
       ],
       "score": 0.95
+    },
+    {
+      "id": "e7ace024e86c",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Defying Market Selloff, Strive Adds Another 100 BTC to Its Corporate Treasury",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSXFONTQ5S3BETkVhNm9JQUV5UWo4SnFxWWxscjV3ZWxTdGhpV0hlcXFWekhYN1FLeDJYQUFiS3ZOMG5oRE8yUzcwY2VtNjM5S0tVdGx2eDZtb2tLdThianRoOFJRb0paTmVNZlpCOHVMN2RqQ1JldFZiOFBIYy1TdlE2cFZ3aWQ4MGtmWDBOOVBHbjNkQ2FZNExTOF8wMzEyOXBDSzM1cw?oc=5",
+      "source": "Crypto Economy",
+      "publishedAt": "2026-12-15T00:57:32.000Z",
+      "latestAt": "2026-12-15T00:57:32.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
+      "outlets": 1,
+      "outletNames": [
+        "Crypto Economy"
+      ],
+      "score": 0.94
     },
     {
       "id": "e41deeab84a3",
