@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-15T16:05:34.494Z",
+  "buildTime": "2026-12-15T16:32:13.469Z",
   "etDate": "2026-12-15",
-  "etStamp": "2026-12-15 11:05 ET",
+  "etStamp": "2026-12-15 11:32 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,14 +46,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1370,
-  "lastSuccessAt": "2026-12-15T16:05:34.494Z",
+  "headlinesRead": 1371,
+  "lastSuccessAt": "2026-12-15T16:32:13.469Z",
   "rollingFallback": false,
   "cats": {
     "flights": 10,
-    "hacks": 44,
+    "hacks": 43,
     "weather": 8,
-    "internet": 8,
+    "internet": 9,
     "germs": 6,
     "grid": 4,
     "earth": 4,
@@ -87,13 +87,7 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "LGA",
-          "hub": true,
-          "reason": "other"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 3,
@@ -184,81 +178,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1069,
+      "count": 1068,
       "error": null,
-      "lastOkAt": "2026-12-15T16:05:34.494Z"
+      "lastOkAt": "2026-12-15T16:32:13.469Z"
     },
     "bing": {
       "ok": true,
-      "count": 269,
+      "count": 270,
       "error": null,
-      "lastOkAt": "2026-12-15T16:05:34.494Z"
+      "lastOkAt": "2026-12-15T16:32:13.469Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-15T15:05:27.985Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-15T16:05:34.494Z"
+      "lastOkAt": "2026-12-15T16:32:13.469Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T16:05:34.494Z"
+      "lastOkAt": "2026-12-15T16:32:13.469Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T16:05:34.494Z"
+      "lastOkAt": "2026-12-15T16:32:13.469Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T16:05:34.494Z"
+      "lastOkAt": "2026-12-15T16:32:13.469Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T16:05:34.494Z"
+      "lastOkAt": "2026-12-15T16:32:13.469Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T16:05:34.494Z"
+      "lastOkAt": "2026-12-15T16:32:13.469Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-15T15:20:31.123Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-15T16:32:13.469Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T16:05:34.494Z"
+      "lastOkAt": "2026-12-15T16:32:13.469Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T16:05:34.494Z"
+      "lastOkAt": "2026-12-15T16:32:13.469Z"
     }
   },
   "stories": [
@@ -403,9 +396,9 @@
       "url": "https://money.usnews.com/investing/news/articles/2026-12-15/metlife-reveals-data-breach-as-cyber-hacks-surge",
       "source": "U.S. News Money",
       "publishedAt": "2026-12-14T22:56:00.000Z",
-      "latestAt": "2026-12-15T12:50:10.000Z",
+      "latestAt": "2026-12-15T16:30:28.000Z",
       "firstSeenAt": "2026-12-15T12:34:59.542Z",
-      "outlets": 12,
+      "outlets": 13,
       "outletNames": [
         "TradingView",
         "Investing.com",
@@ -418,9 +411,11 @@
         "The Mighty 790 KFGO",
         "SRN News",
         "The Lufkin Daily News",
-        "Bellingham Herald"
+        "Bellingham Herald",
+        "@Reuters on X"
       ],
-      "score": 3.54
+      "xUrl": "https://x.com/Reuters/status/2132875953332199639",
+      "score": 3.63
     },
     {
       "id": "df4db4622596",
@@ -597,52 +592,6 @@
       }
     },
     {
-      "id": "06853a9aa92b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers have your data - this is what happens next",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBialVnQzZ5TjZzblFQQlZ1S3RzYXVfaHVaLTJsMkg4eThzSWZmNWJSVDl0bFN1YVlzajhwRFB5WVh3bTdNeTdFSUd0THB6NjhVWlotTVNzdlNid2M4RGhDOTRIbmtDQzQ1T1lkZWpXbVhfUlJ2?oc=5",
-      "source": "Yahoo News Australia",
-      "publishedAt": "2026-12-14T16:30:00.000Z",
-      "latestAt": "2026-12-14T16:38:33.000Z",
-      "firstSeenAt": "2026-12-14T17:17:08.241Z",
-      "outlets": 6,
-      "outletNames": [
-        "Yahoo News Australia",
-        "The Examiner",
-        "www.thesenior.com.au",
-        "https://aapnews.aap.com.au/",
-        "The Canberra Times",
-        "The Rural"
-      ],
-      "score": 3.54
-    },
-    {
-      "id": "a618e1726892",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-      "source": "NPR",
-      "publishedAt": "2026-12-15T01:30:00.000Z",
-      "latestAt": "2026-12-15T11:29:10.000Z",
-      "firstSeenAt": "2026-12-15T14:05:30.018Z",
-      "outlets": 10,
-      "outletNames": [
-        "NPR",
-        "Audacy",
-        "The Seattle Times",
-        "WJTV",
-        "WNMU-FM",
-        "KAXE",
-        "TelegraphHerald.com",
-        "AP News",
-        "Central Florida Public Media",
-        "KUNM"
-      ],
-      "score": 3.41
-    },
-    {
       "id": "c31c50fa0f34",
       "cat": "hacks",
       "kind": "news",
@@ -667,6 +616,50 @@
         "95.7 KELO-FM"
       ],
       "score": 3.4
+    },
+    {
+      "id": "9d3091fcf532",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Barnes & Noble confirms data breach — US bookseller giant says customer info was exposed",
+      "url": "https://www.yahoo.com/news/us/articles/barnes-noble-confirms-data-breach-140500593.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-15T06:05:00.000Z",
+      "latestAt": "2026-12-15T14:05:00.000Z",
+      "firstSeenAt": "2026-12-15T09:19:31.107Z",
+      "outlets": 6,
+      "outletNames": [
+        "BleepingComputer",
+        "Howl.Link",
+        "Neowin",
+        "Cybernews",
+        "TechRadar",
+        "Yahoo"
+      ],
+      "score": 3.39
+    },
+    {
+      "id": "3c8e6d745e2d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Spain's Redsys says cyberattack affected 500,000 bank cards",
+      "url": "https://www.aol.com/articles/spains-redsys-says-cyberattack-affected-105403000.html",
+      "source": "AOL",
+      "publishedAt": "2026-12-14T20:55:00.000Z",
+      "latestAt": "2026-12-15T14:01:40.000Z",
+      "firstSeenAt": "2026-12-15T11:34:51.801Z",
+      "outlets": 8,
+      "outletNames": [
+        "AOL",
+        "Reuters",
+        "SRN News",
+        "Anadolu Ajansı",
+        "Ink.com",
+        "CNA",
+        "Crowdfund Insider",
+        "Insurance Journal"
+      ],
+      "score": 3.02
     },
     {
       "id": "40a973b3103d",
@@ -896,47 +889,50 @@
       }
     },
     {
-      "id": "9d3091fcf532",
+      "id": "a618e1726892",
       "cat": "hacks",
       "kind": "news",
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGNvbkR0Y1BxekFWQTNvanhCVE9obThhLVNDMlhVZThhTVdvcG80WWlyelFmUjBCdlNueVFQTW9wR3A5YzBLWDJlRndBd0hyZml6b0ZZOUlVSC1OUUQ0R0tRa3M2N01oSXdfbHg4Z1RKMUNQTndjaFFTLWxLVTUtcG5kcFdWNi04SVNfUW1XUE5oTlFUOVJnYXIzRGFmQ3ZFcjRYcmFQSWJFOHhZY2fSAbMBQVVfeXFMTzl0Zk1na25qY0d5QTd1OUF0TnVzdjhNMy16SVk2akVDaUFrSnNOTnhYNU1rYzZObE1nakpvblhndjFXSE0yV0NXSWNVYVlSWnVuQVRXZXMzUUNPdVB6Z08xSmNQVjF5Wi1ZZFV6SkZkUC1sSEJHbk5BN0dlSXJFdnVCWTBzaXVjSnAyNzRDWTFfbTNvZW1GOFZ0d2hud2JFSHdfeEtwaFg1aXpGYjBkX0Y5Zzg?oc=5",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-15T07:29:12.000Z",
-      "latestAt": "2026-12-15T14:05:00.000Z",
-      "firstSeenAt": "2026-12-15T09:19:31.107Z",
-      "outlets": 5,
+      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+      "source": "NPR",
+      "publishedAt": "2026-12-14T17:08:00.000Z",
+      "latestAt": "2026-12-15T11:29:10.000Z",
+      "firstSeenAt": "2026-12-15T14:05:30.018Z",
+      "outlets": 12,
       "outletNames": [
-        "BleepingComputer",
-        "Howl.Link",
-        "Neowin",
-        "Cybernews",
-        "TechRadar"
+        "NPR",
+        "Audacy",
+        "The Seattle Times",
+        "WJTV",
+        "WNMU-FM",
+        "KAXE",
+        "TelegraphHerald.com",
+        "AP News",
+        "Central Florida Public Media",
+        "KUNM",
+        "Newsday",
+        "WUSF"
       ],
-      "score": 3.22
+      "score": 2.98
     },
     {
-      "id": "3c8e6d745e2d",
+      "id": "1da77440f819",
       "cat": "hacks",
       "kind": "news",
-      "title": "Spain's Redsys says cyberattack affected 500,000 bank cards",
-      "url": "https://www.aol.com/articles/spains-redsys-says-cyberattack-affected-105403000.html",
-      "source": "AOL",
-      "publishedAt": "2026-12-14T20:55:00.000Z",
-      "latestAt": "2026-12-15T14:01:40.000Z",
-      "firstSeenAt": "2026-12-15T11:34:51.801Z",
-      "outlets": 8,
+      "title": "Barnes & Noble warns customers of data breach",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV09taG9HNFJQVGs2aUtvbENTODdsa0l3cG14TUc2b0RGeUtmZHRtdnZNeU01NVNGcUNpcXNFQzdaM3ZET19uYXFwaXB2MDU3QmVmSHdycVRUSDBMWW8zdVVuS2pZcF84al9KODhua2t1RHlaV3IwYXRmT2VzSy1YOU1BX3NVTlZ3SEE?oc=5",
+      "source": "BNO News",
+      "publishedAt": "2026-12-14T23:13:18.000Z",
+      "latestAt": "2026-12-15T16:29:09.000Z",
+      "firstSeenAt": "2026-12-15T02:33:27.853Z",
+      "outlets": 4,
       "outletNames": [
-        "AOL",
-        "Reuters",
-        "SRN News",
-        "Anadolu Ajansı",
-        "Ink.com",
-        "CNA",
-        "Crowdfund Insider",
-        "Insurance Journal"
+        "BNO News",
+        "NBC 5 Chicago",
+        "SC Media",
+        "News On 6"
       ],
-      "score": 3.02
+      "score": 2.83
     },
     {
       "id": "255cdf860469",
@@ -1049,24 +1045,6 @@
         "SC Media"
       ],
       "score": 2.5
-    },
-    {
-      "id": "1da77440f819",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Barnes & Noble warns customers of data breach",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV09taG9HNFJQVGs2aUtvbENTODdsa0l3cG14TUc2b0RGeUtmZHRtdnZNeU01NVNGcUNpcXNFQzdaM3ZET19uYXFwaXB2MDU3QmVmSHdycVRUSDBMWW8zdVVuS2pZcF84al9KODhua2t1RHlaV3IwYXRmT2VzSy1YOU1BX3NVTlZ3SEE?oc=5",
-      "source": "BNO News",
-      "publishedAt": "2026-12-14T23:13:18.000Z",
-      "latestAt": "2026-12-15T13:36:28.000Z",
-      "firstSeenAt": "2026-12-15T02:33:27.853Z",
-      "outlets": 3,
-      "outletNames": [
-        "BNO News",
-        "NBC 5 Chicago",
-        "SC Media"
-      ],
-      "score": 2.44
     },
     {
       "id": "d20c30dd1736",
@@ -1206,6 +1184,23 @@
         "Yahoo"
       ],
       "score": 1.84
+    },
+    {
+      "id": "e3046235ef34",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AJ Bell reports client data breach following suspected cyber-attack",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcUExWEJOVE13ZUliS29LNDFvTDlTM0dkS19SRngxY2N2dFBzdVY2bGxnT3VTc0RJWnNxYy16Q09iSzk3WlNGYmR6NWlVTEFyMTk0YmxBRzN0d0JQb3JVTkpzY1J5dmJFOHdsdFVObElfbEdLMVoxTWdYVzFUMVQyOQ?oc=5",
+      "source": "Private Banker International",
+      "publishedAt": "2026-12-15T10:55:21.000Z",
+      "latestAt": "2026-12-15T11:29:25.000Z",
+      "firstSeenAt": "2026-12-15T16:32:13.469Z",
+      "outlets": 2,
+      "outletNames": [
+        "Private Banker International",
+        "Yahoo Finance"
+      ],
+      "score": 1.81
     },
     {
       "id": "7d380ab35137",
@@ -1376,23 +1371,6 @@
         "Bergen Record"
       ],
       "score": 1.67
-    },
-    {
-      "id": "d24e77869f2f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Athene Cyberattack Hit ‘Substantial Number’ of Individuals",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-14T16:18:04.000Z",
-      "latestAt": "2026-12-14T17:25:03.000Z",
-      "firstSeenAt": "2026-12-15T03:18:36.384Z",
-      "outlets": 2,
-      "outletNames": [
-        "Bloomberg",
-        "USA Herald"
-      ],
-      "score": 1.63
     },
     {
       "id": "fff8fc1e6dec",
@@ -1646,22 +1624,6 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
-      "id": "19186c08a053",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "All the major organisations and businesses hit by recent cyber attacks",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUNXN2hVa0xER2FzS0JOaVV6emFKUm13QkhsTTh3YXAtb2t3Yk5OSG5ZRDVuamJrVndLX3M0MG5xTXVjYnJaVm5RUTN4cDBwWktpQjc5a3poa0Z5OFBfWHl3bDZMYXFDQXJXbzAwZjhHejV0Nnh2d0N3NS1oVTZ0V1VaT1dlVFNyUWUtRkJHTHlBUmhpSnRKWjVQMEt3NGxGUkswZ2RDekY?oc=5",
-      "source": "The Independent",
-      "publishedAt": "2026-12-15T11:57:00.000Z",
-      "latestAt": "2026-12-15T11:57:00.000Z",
-      "firstSeenAt": "2026-12-15T16:05:34.494Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Independent"
-      ],
-      "score": 1.3
-    },
-    {
       "id": "089ddb791dd5",
       "cat": "hacks",
       "kind": "news",
@@ -1742,6 +1704,38 @@
       "score": 1.21
     },
     {
+      "id": "8b2df2333222",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Global Law Enforcement Disrupts Massive Akira Ransomware Network",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXlUaWN3MjlPUVctbGJjakVWMThyejg1amo1eDZoTm5pZVlKeU81RjdWOXpxUWZKcS14RlFSN191a24tWEdOQUhKLUZleTRrV3NaZ1Q1YVQxSDgxUjhfMGhYNUk5bm5DUVIwaXVSN2ZidmxtMWhKTFlnbHZlOFB6eWhZSmtNalBGTVBob2hyR2ZkS2FvZldSX2xaemtrNXlqUlhERW9jeE1xdUxIZE9BNlpMRnU4Zw?oc=5",
+      "source": "Security Today",
+      "publishedAt": "2026-12-14T20:06:58.000Z",
+      "latestAt": "2026-12-14T20:06:58.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
+      "outlets": 1,
+      "outletNames": [
+        "Security Today"
+      ],
+      "score": 1.21
+    },
+    {
+      "id": "b068c254e7ba",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Brief global Meta outage leaves social media users confused",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFloZWpDbHBWN01LNC12M0ZwcHlwdFJZdWFmUG1rTDdhSS1LeTFacjk2MXkzZWo3QVRQWVlDaldKcXRWV2VBODFvZ05keTRhUUhQekZHTnktUXhrWjFFanJBbkhtc2kyX2NHN2kzanlBcXpQRFEteXhmLVJiQkZ2c0RHbjRzM0dKeXhXZklUTE5SeUd0THpTZUtJZkkzQQ?oc=5",
+      "source": "Bona Magazine",
+      "publishedAt": "2026-12-15T07:51:26.000Z",
+      "latestAt": "2026-12-15T07:51:26.000Z",
+      "firstSeenAt": "2026-12-15T16:32:13.469Z",
+      "outlets": 1,
+      "outletNames": [
+        "Bona Magazine"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "ea8978264a36",
       "cat": "earth",
       "kind": "news",
@@ -1806,6 +1800,22 @@
       "score": 1
     },
     {
+      "id": "69e9454f3af7",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Ethereum Exit Queue Surges as Validators Face 26-Day Wait After Market Selloff",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xNjlmUGJvb05ydy1IRzlaa0hSTXY3U3JvUzk1QzBiWVBUZWJNWHViX1l1ZVB4TWhlOVpGZTRaY1pGYkk0Mm1fNHVTVkhZMHBZQVYyOGlUM3hxSUNGTm5Zc2VtUTdsZlhZUG1vZVdYdng5emJIYTZj?oc=5",
+      "source": "Crypto Economy",
+      "publishedAt": "2026-12-15T16:04:59.000Z",
+      "latestAt": "2026-12-15T16:04:59.000Z",
+      "firstSeenAt": "2026-12-15T16:32:13.469Z",
+      "outlets": 1,
+      "outletNames": [
+        "Crypto Economy"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "05ec8990a1ee",
       "cat": "markets",
       "kind": "news",
@@ -1850,22 +1860,6 @@
       "outlets": 1,
       "outletNames": [
         "Crypto Briefing"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "fa591bd040cb",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVy1hWTMzb0EwX0RNc2lzNjFtMGxqM0hqd29mOW1JU01Ucjdwd0Jyckd3NVdBcDA4T1NlMzVtdmFYM2F2ODBZOGxMWWIyeWJpaUVxWjFuTW96NmYydmQwVTBfc21IbmtWbzFKSlhLdmlCSHdGNnZ3THRsMXJ3VkJIb1BVWTZaV2J5YmZZQUZOSUFsenMyQW1UdF9uQkttZlh1MmE5WVg0bHVNWkFrTlBGb0JOaEprUW5Jb25ib0FLc2NuUVhrRkZlS3F2OA?oc=5",
-      "source": "The Block",
-      "publishedAt": "2026-12-15T12:03:00.000Z",
-      "latestAt": "2026-12-15T12:03:00.000Z",
-      "firstSeenAt": "2026-12-15T12:34:59.542Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Block"
       ],
       "score": 0.99
     },
