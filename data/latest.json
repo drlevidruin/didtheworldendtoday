@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-15T01:48:18.394Z",
+  "buildTime": "2026-12-15T02:03:26.255Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 20:48 ET",
+  "etStamp": "2026-12-14 21:03 ET",
   "score": 78,
   "fired": [
     "flights",
@@ -46,16 +46,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1593,
-  "lastSuccessAt": "2026-12-15T01:48:18.394Z",
+  "headlinesRead": 1595,
+  "lastSuccessAt": "2026-12-15T02:03:26.255Z",
   "rollingFallback": false,
   "cats": {
     "internet": 13,
-    "flights": 15,
-    "hacks": 32,
+    "flights": 14,
+    "hacks": 31,
     "weather": 4,
     "earth": 4,
-    "grid": 7,
+    "grid": 9,
     "sun": 3,
     "germs": 6,
     "animals": 4,
@@ -89,9 +89,9 @@
     "faa": {
       "groundStops": [
         {
-          "airport": "LGA",
+          "airport": "MCO",
           "hub": true,
-          "reason": "wind"
+          "reason": "thunderstorms"
         }
       ],
       "nationwide": false,
@@ -186,80 +186,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1263,
+      "count": 1265,
       "error": null,
-      "lastOkAt": "2026-12-15T01:48:18.394Z"
+      "lastOkAt": "2026-12-15T02:03:26.255Z"
     },
     "bing": {
       "ok": true,
       "count": 292,
       "error": null,
-      "lastOkAt": "2026-12-15T01:48:18.394Z"
+      "lastOkAt": "2026-12-15T02:03:26.255Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-14T21:02:32.576Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-15T01:48:18.394Z"
+      "lastOkAt": "2026-12-15T02:03:26.255Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T01:48:18.394Z"
+      "lastOkAt": "2026-12-15T02:03:26.255Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T01:48:18.394Z"
+      "lastOkAt": "2026-12-15T02:03:26.255Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T01:48:18.394Z"
+      "lastOkAt": "2026-12-15T02:03:26.255Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-15T01:48:18.394Z"
+      "lastOkAt": "2026-12-15T02:03:26.255Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T01:48:18.394Z"
+      "lastOkAt": "2026-12-15T02:03:26.255Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T01:48:18.394Z"
+      "lastOkAt": "2026-12-15T01:48:18.394Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T01:48:18.394Z"
+      "lastOkAt": "2026-12-15T02:03:26.255Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T01:48:18.394Z"
+      "lastOkAt": "2026-12-15T02:03:26.255Z"
     }
   },
   "stories": [
@@ -889,6 +890,23 @@
       "score": 2.23
     },
     {
+      "id": "a8070f6b19e9",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Major Outage Hits Instagram, Facebook and Other Meta Services",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazkzMWgxN1Y4anRucy1jMU1PWml5RzNuM3JJaTE1ODFZVFR6MWM2OXRKLUxtNWNiVXhXUHgyVDNIQ3dhS0preE42VFdKX2ZaV1ZhMXFrMXdwaFZTNVVXSmhwNjVrcUt1Q2VpX2lraHN0aHF2ckFXMWFiZV9Fc3YzRjBCUUc?oc=5",
+      "source": "SFG Media",
+      "publishedAt": "2026-12-14T12:37:17.000Z",
+      "latestAt": "2026-12-14T13:09:36.000Z",
+      "firstSeenAt": "2026-12-15T02:03:26.255Z",
+      "outlets": 2,
+      "outletNames": [
+        "SFG Media",
+        "BreakingNews.ie"
+      ],
+      "score": 2.17
+    },
+    {
       "id": "2184d3107482",
       "cat": "germs",
       "kind": "news",
@@ -902,23 +920,6 @@
       "outletNames": [
         "The Peninsula Qatar",
         "Mena FN"
-      ],
-      "score": 1.99
-    },
-    {
-      "id": "a0c3390e716e",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft outage, again! What went wrong with Azure this time?",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTBEUGhTamNzUVZCY3BPSk1GS1FxSklxbzBrSTNvRWtMTVhKTUJ2Y3R5dEpSQTI3YVdfZThDOWFsaXJfSVdKUEtwaVlsQmdxbG9hOTAyaFk3ZzUxazBvM0tqSUtMcnMzMGQzZXhFQ2xhN3kxVlh1YXhWcGJCMjJsQURZVUxuQXp1Q0tRa3puUXJYNEktc1hCdlp2S2dyMVE?oc=5",
-      "source": "Open Magazine",
-      "publishedAt": "2026-12-14T03:35:18.000Z",
-      "latestAt": "2026-12-14T03:48:50.000Z",
-      "firstSeenAt": "2026-12-14T03:44:43.197Z",
-      "outlets": 2,
-      "outletNames": [
-        "Open Magazine",
-        "NewsBytes"
       ],
       "score": 1.99
     },
@@ -1308,6 +1309,23 @@
       "score": 2
     },
     {
+      "id": "a0c3390e716e",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft outage, again! What went wrong with Azure this time?",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTBEUGhTamNzUVZCY3BPSk1GS1FxSklxbzBrSTNvRWtMTVhKTUJ2Y3R5dEpSQTI3YVdfZThDOWFsaXJfSVdKUEtwaVlsQmdxbG9hOTAyaFk3ZzUxazBvM0tqSUtMcnMzMGQzZXhFQ2xhN3kxVlh1YXhWcGJCMjJsQURZVUxuQXp1Q0tRa3puUXJYNEktc1hCdlp2S2dyMVE?oc=5",
+      "source": "Open Magazine",
+      "publishedAt": "2026-12-14T03:35:18.000Z",
+      "latestAt": "2026-12-14T03:48:50.000Z",
+      "firstSeenAt": "2026-12-14T03:44:43.197Z",
+      "outlets": 2,
+      "outletNames": [
+        "Open Magazine",
+        "NewsBytes"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "cedb93a67f73",
       "cat": "internet",
       "kind": "news",
@@ -1393,23 +1411,6 @@
       "score": 1.93
     },
     {
-      "id": "79cff7544d24",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Just want to get home: IndiGo flyers stranded at airports after Microsoft outage",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVHJxSTNWUnU1U2hPcllnZEQtcFNpR2s5TjkyaElvQXgtM3pBWGo3NmoyX1pscjVJUEZrR016a2tGeXNaQmNjN1JwRDNTRFduT2U2TkpiYTc0WW1LQnZ4bEsySVNrdXh6S2pNbE1JZnlKVjdwNThMT2FVN2YtbGYxVmNoMGlrNXI3eEY5M2JPdmk2WU5ia01CVTA1amVRUUd3bEpDclVGaFJVYVlyMFl2Y185bnZoeDFCUlVWX0V30gHDAUFVX3lxTE5seTlEenFKRV9lNHZ3aFJGd180amlEOW5sU2Z5M0Y3c3BhQzcwcVNEZkpDd3FPTkhfeHdkRjRvOUNnU2thUGt6ZjhDa2pKQmllMG1BSUl3X1NkZlJ6cVMwTzBNcWRQUm1PdE55S3ctaHBKVHVyRTVrcEN1NXBWMWN4cUpqQU5PUmRvc0llX3R0eTNWb3JqdkdJUnJFS21EMV9qMXFZZ2NSY3dRTi1FazlIcWNFd2xCMDE1cm4yOTkxRlNGWQ?oc=5",
-      "source": "India Today",
-      "publishedAt": "2026-12-14T01:50:54.000Z",
-      "latestAt": "2026-12-14T05:03:24.000Z",
-      "firstSeenAt": "2026-12-14T04:29:54.087Z",
-      "outlets": 2,
-      "outletNames": [
-        "India Today",
-        "The Times of India"
-      ],
-      "score": 1.91
-    },
-    {
       "id": "b988e19a04b9",
       "cat": "flights",
       "kind": "news",
@@ -1426,6 +1427,23 @@
         "thesamaja.com"
       ],
       "score": 1.88
+    },
+    {
+      "id": "9f7d160c7b32",
+      "cat": "grid",
+      "kind": "news",
+      "title": "'Stay off the roads,' warns N.L. mayor, amid winter storm power outage",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZC1PUE1ySFF3dm02M2tVMXQtUUxBcW16Mk5PSG5QM25va3Iwdlh2bEpfUnlUcUNBVkRQS3c3M0g4UzdNd2lVLWZjT1hVOFlRajJPQ1dGbnpsbklYYklFZmRlQkZSTUN0cDVaYUFLbU11SW1hcVJvbDZuQVZ6V0pJOUFKdjlEUzRMX2hNZzBLQmNZM2N4SlZ1MWtldnBYdU12VzFMX25sTmxLUGxvb0ZUM3F2RURVQnI2ekRoUGN1eTltR21vR3hYQVEtY3ZULWUzUlVDQkpYLTZNZ3lHOF9ITGg0ampSMk9wVk9DQ0sydEk5ejFzaW9McWI3MjVPUQ?oc=5",
+      "source": "The Weather Network",
+      "publishedAt": "2026-12-14T21:03:00.000Z",
+      "latestAt": "2026-12-14T22:31:48.000Z",
+      "firstSeenAt": "2026-12-15T02:03:26.255Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Weather Network",
+        "CBC"
+      ],
+      "score": 1.83
     },
     {
       "id": "42317d9c7778",
@@ -1530,6 +1548,23 @@
         "Yahoo"
       ],
       "score": 1.72
+    },
+    {
+      "id": "1dc6a3db439f",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Toronto Islands power outage expected to last overnight",
+      "url": "https://www.thestar.com/news/gta/toronto-islands-power-outage-expected-to-last-overnight/article_1da3c39f-2175-45f0-872e-00c02efa44ad.html",
+      "source": "The Star",
+      "publishedAt": "2026-12-14T17:19:00.000Z",
+      "latestAt": "2026-12-15T01:19:00.000Z",
+      "firstSeenAt": "2026-12-15T02:03:26.255Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Star",
+        "Toronto Star"
+      ],
+      "score": 1.71
     },
     {
       "id": "8c730e52a89a",
@@ -1801,22 +1836,6 @@
       "score": 1.4
     },
     {
-      "id": "7c7b92b04c95",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Data breach at NHN PAYCO exposes millions of user records",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0VRclJWYVpiRXVleUp4SFdYN2RMbER0anRETDNXT09ZRERxTWR0X1A3UW1tWXNkb2t4QjQ4WHhBVUFHUzhhWXBJQXBLeHkwTVFULVZlLVg0ZkpmUmIwUWRTb3Y0SDVrM3gtcU9RcU9Pa3FDVGMyWnVfV3d5WEItR3l5OUZqWFUwczJtTVFHMmE?oc=5",
-      "source": "SC Media",
-      "publishedAt": "2026-12-14T04:15:19.000Z",
-      "latestAt": "2026-12-14T04:15:19.000Z",
-      "firstSeenAt": "2026-12-14T04:29:54.087Z",
-      "outlets": 1,
-      "outletNames": [
-        "SC Media"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "5fe9ffa7ff29",
       "cat": "markets",
       "kind": "news",
@@ -1832,22 +1851,6 @@
       ],
       "trending": 200,
       "trendTerm": "stock",
-      "score": 1.38
-    },
-    {
-      "id": "48f4258350a4",
-      "cat": "flights",
-      "kind": "news",
-      "title": "IndiGo cancels over 200 flights after global Microsoft IT outage",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY25YeXNXRUVwY2wyUnhfLVhkM0JaRzh1UnpCS1IwdllUeGo4UVEweEsyZGtQRlJJbHdyQm05NFByZTlZLXJ3Qjh1SnRBOXRKRmVZLUZLb0V4VmVGV2RSOWdJWndwVjdyOUUxd3hJRHVfOWNKc1FxZElGX0xURGhmQkp6X0hEWHFwbEtXU3hwbHlacTdXcUlfcQ?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-12-14T04:00:56.000Z",
-      "latestAt": "2026-12-14T04:00:56.000Z",
-      "firstSeenAt": "2026-12-14T04:44:51.720Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
-      ],
       "score": 1.38
     },
     {
