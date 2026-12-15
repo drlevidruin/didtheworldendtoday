@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-15T00:18:07.868Z",
+  "buildTime": "2026-12-15T00:33:18.187Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 19:18 ET",
+  "etStamp": "2026-12-14 19:33 ET",
   "score": 78,
   "fired": [
     "flights",
@@ -46,13 +46,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1582,
-  "lastSuccessAt": "2026-12-15T00:18:07.868Z",
+  "headlinesRead": 327,
+  "lastSuccessAt": "2026-12-15T00:33:18.187Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 14,
+    "internet": 15,
     "flights": 12,
-    "hacks": 36,
+    "hacks": 35,
     "weather": 4,
     "earth": 4,
     "grid": 7,
@@ -178,12 +178,13 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 2,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search"
+        "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+        "A Teenage Hero of a Terrorist Attack Seeks a New Mission and Purpose"
       ]
     },
     "holdUntil": null,
@@ -195,16 +196,16 @@
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 1252,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-15T00:18:07.868Z"
     },
     "bing": {
       "ok": true,
-      "count": 292,
+      "count": 294,
       "error": null,
-      "lastOkAt": "2026-12-15T00:18:07.868Z"
+      "lastOkAt": "2026-12-15T00:33:18.187Z"
     },
     "gdelt": {
       "ok": false,
@@ -214,39 +215,39 @@
     },
     "hn": {
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-15T00:18:07.868Z"
+      "lastOkAt": "2026-12-15T00:33:18.187Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T00:18:07.868Z"
+      "lastOkAt": "2026-12-15T00:33:18.187Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T00:18:07.868Z"
+      "lastOkAt": "2026-12-15T00:33:18.187Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-15T00:18:07.868Z"
+      "lastOkAt": "2026-12-15T00:33:18.187Z"
     },
     "faa": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-15T00:18:07.868Z"
+      "lastOkAt": "2026-12-15T00:33:18.187Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T00:18:07.868Z"
+      "lastOkAt": "2026-12-15T00:33:18.187Z"
     },
     "x": {
       "ok": true,
@@ -257,15 +258,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 26,
       "error": null,
-      "lastOkAt": "2026-12-15T00:18:07.868Z"
+      "lastOkAt": "2026-12-15T00:33:18.187Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T00:18:07.868Z"
+      "lastOkAt": "2026-12-15T00:33:18.187Z"
     }
   },
   "stories": [
@@ -977,6 +978,32 @@
       }
     },
     {
+      "id": "7dffaa8c5ca3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
+      "url": "https://www.newsday.com/business/government-agency-cyberattacks-microsoft-ai-exploitation-b67980",
+      "source": "Newsday",
+      "publishedAt": "2026-12-14T10:26:00.000Z",
+      "latestAt": "2026-12-14T23:48:51.000Z",
+      "firstSeenAt": "2026-12-14T23:33:00.602Z",
+      "outlets": 11,
+      "outletNames": [
+        "Newsday",
+        "Associated Press News on MSN",
+        "WTOP News",
+        "Yahoo",
+        "Temple Daily Telegram",
+        "The Spec",
+        "The Mercury News",
+        "The Seattle Times",
+        "Boston Herald",
+        "Bozeman Daily Chronicle",
+        "Chicago Tribune"
+      ],
+      "score": 3.48
+    },
+    {
       "id": "07a42db74127",
       "cat": "hacks",
       "kind": "news",
@@ -996,31 +1023,6 @@
         "WTVB"
       ],
       "score": 3.42
-    },
-    {
-      "id": "7dffaa8c5ca3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
-      "url": "https://www.newsday.com/business/government-agency-cyberattacks-microsoft-ai-exploitation-b67980",
-      "source": "Newsday",
-      "publishedAt": "2026-12-14T10:26:00.000Z",
-      "latestAt": "2026-12-14T23:48:51.000Z",
-      "firstSeenAt": "2026-12-14T23:33:00.602Z",
-      "outlets": 10,
-      "outletNames": [
-        "Newsday",
-        "Associated Press News on MSN",
-        "WTOP News",
-        "Yahoo",
-        "Temple Daily Telegram",
-        "The Spec",
-        "The Mercury News",
-        "The Seattle Times",
-        "Boston Herald",
-        "Bozeman Daily Chronicle"
-      ],
-      "score": 3.38
     },
     {
       "id": "1afed1b41275",
@@ -1306,24 +1308,6 @@
         "inkl"
       ],
       "score": 2.23
-    },
-    {
-      "id": "1e6496de7853",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Atlas Copco, Swedish Industrial Group, Hit by Ongoing Cyberattack",
-      "url": "https://www.ainvest.com/news/atlas-copco-swedish-industrial-group-hit-by-ongoing-cyberattack-2612/",
-      "source": "ainvest",
-      "publishedAt": "2026-12-14T00:29:00.000Z",
-      "latestAt": "2026-12-14T08:31:15.000Z",
-      "firstSeenAt": "2026-12-14T09:00:36.406Z",
-      "outlets": 3,
-      "outletNames": [
-        "ainvest",
-        "Bloomberg.com",
-        "The Edge Malaysia"
-      ],
-      "score": 2.22
     },
     {
       "id": "b6ae30de245e",
@@ -1876,6 +1860,22 @@
         "TradingView"
       ],
       "score": 1.63
+    },
+    {
+      "id": "b6dc29cc4c14",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft had a rough 2026, here are all the major Outlook and Azure outages it suffered",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWnNGa01nR1NIMERmTVlNS1k4UGlWcFQtdGQwZmtzQ1c5ZEExRG83MVZxaFY3ZmU0anRnWlhmcUlETVJuUjhRYmR2QWU2aTN5SjdMcHBqa3VrX01OSmgzMGVubFhiR1VlcGxac3NKbGZfa2Z6U19odDlHRlhfWXdtWXBHV1BQNUFJN3IzRXNEVGlBYnJTNGNtTWJzNjFvOXhtem0ya0JuVDlkald3MjZpejhVcThlVWdzRVV6LWtiTnF6Uk84SS1hcHpXZmoxRkJzdkl6cVo5VFd3bG0yU1d0SndQcXJpdlNaVnNwZUVhWdIB7wFBVV95cUxQWnNGa01nR1NIMERmTVlNS1k4UGlWcFQtdGQwZmtzQ1c5ZEExRG83MVZxaFY3ZmU0anRnWlhmcUlETVJuUjhRYmR2QWU2aTN5SjdMcHBqa3VrX01OSmgzMGVubFhiR1VlcGxac3NKbGZfa2Z6U19odDlHRlhfWXdtWXBHV1BQNUFJN3IzRXNEVGlBYnJTNGNtTWJzNjFvOXhtem0ya0JuVDlkald3MjZpejhVcThlVWdzRVV6LWtiTnF6Uk84SS1hcHpXZmoxRkJzdkl6cVo5VFd3bG0yU1d0SndQcXJpdlNaVnNwZUVhWQ?oc=5",
+      "source": "India Today",
+      "publishedAt": "2026-12-14T04:07:39.000Z",
+      "latestAt": "2026-12-14T04:07:39.000Z",
+      "firstSeenAt": "2026-12-14T04:14:45.897Z",
+      "outlets": 1,
+      "outletNames": [
+        "India Today"
+      ],
+      "score": 1.4
     },
     {
       "id": "5fe9ffa7ff29",
