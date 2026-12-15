@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-15T16:32:13.469Z",
+  "buildTime": "2026-12-15T16:58:34.019Z",
   "etDate": "2026-12-15",
-  "etStamp": "2026-12-15 11:32 ET",
+  "etStamp": "2026-12-15 11:58 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,15 +46,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1371,
-  "lastSuccessAt": "2026-12-15T16:32:13.469Z",
+  "headlinesRead": 1377,
+  "lastSuccessAt": "2026-12-15T16:58:34.019Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 10,
-    "hacks": 43,
+    "flights": 11,
+    "hacks": 44,
     "weather": 8,
-    "internet": 9,
-    "germs": 6,
+    "internet": 8,
+    "germs": 5,
     "grid": 4,
     "earth": 4,
     "markets": 4,
@@ -87,7 +87,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "TEB",
+          "hub": false,
+          "reason": "airspace volume"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 3,
@@ -178,80 +184,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1068,
+      "count": 1071,
       "error": null,
-      "lastOkAt": "2026-12-15T16:32:13.469Z"
+      "lastOkAt": "2026-12-15T16:58:34.019Z"
     },
     "bing": {
       "ok": true,
-      "count": 270,
+      "count": 274,
       "error": null,
-      "lastOkAt": "2026-12-15T16:32:13.469Z"
+      "lastOkAt": "2026-12-15T16:58:34.019Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "timeout",
       "lastOkAt": "2026-12-15T15:05:27.985Z"
     },
     "hn": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-15T16:32:13.469Z"
+      "lastOkAt": "2026-12-15T16:58:34.019Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T16:32:13.469Z"
+      "lastOkAt": "2026-12-15T16:58:34.019Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T16:32:13.469Z"
+      "lastOkAt": "2026-12-15T16:58:34.019Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T16:32:13.469Z"
+      "lastOkAt": "2026-12-15T16:58:34.019Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-15T16:32:13.469Z"
+      "lastOkAt": "2026-12-15T16:58:34.019Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T16:32:13.469Z"
+      "lastOkAt": "2026-12-15T16:58:34.019Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T16:32:13.469Z"
+      "lastOkAt": "2026-12-15T16:32:13.469Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T16:32:13.469Z"
+      "lastOkAt": "2026-12-15T16:58:34.019Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T16:32:13.469Z"
+      "lastOkAt": "2026-12-15T16:58:34.019Z"
     }
   },
   "stories": [
@@ -325,6 +332,32 @@
       }
     },
     {
+      "id": "1da77440f819",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Barnes & Noble confirms data breach — US bookseller giant says customer info was exposed",
+      "url": "https://www.yahoo.com/news/us/articles/barnes-noble-confirms-data-breach-140500593.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-14T23:13:18.000Z",
+      "latestAt": "2026-12-15T16:39:52.000Z",
+      "firstSeenAt": "2026-12-15T02:33:27.853Z",
+      "outlets": 11,
+      "outletNames": [
+        "BNO News",
+        "NBC 5 Chicago",
+        "SC Media",
+        "News On 6",
+        "BleepingComputer",
+        "Howl.Link",
+        "Neowin",
+        "Cybernews",
+        "TechRadar",
+        "Yahoo",
+        "KSDK"
+      ],
+      "score": 4.21
+    },
+    {
       "id": "029492a49945",
       "cat": "hacks",
       "kind": "news",
@@ -387,35 +420,6 @@
         "AsiaOne"
       ],
       "score": 3.74
-    },
-    {
-      "id": "a773a6da8279",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "MetLife Reveals Data Breach as Cyber Hacks Surge",
-      "url": "https://money.usnews.com/investing/news/articles/2026-12-15/metlife-reveals-data-breach-as-cyber-hacks-surge",
-      "source": "U.S. News Money",
-      "publishedAt": "2026-12-14T22:56:00.000Z",
-      "latestAt": "2026-12-15T16:30:28.000Z",
-      "firstSeenAt": "2026-12-15T12:34:59.542Z",
-      "outlets": 13,
-      "outletNames": [
-        "TradingView",
-        "Investing.com",
-        "marketscreener.com",
-        "Reuters",
-        "CNA",
-        "Myrtle Beach Sun News",
-        "U.S. News Money",
-        "Charlotte Observer",
-        "The Mighty 790 KFGO",
-        "SRN News",
-        "The Lufkin Daily News",
-        "Bellingham Herald",
-        "@Reuters on X"
-      ],
-      "xUrl": "https://x.com/Reuters/status/2132875953332199639",
-      "score": 3.63
     },
     {
       "id": "df4db4622596",
@@ -489,21 +493,21 @@
       "score": 2.16
     },
     {
-      "id": "2184d3107482",
+      "id": "40a973b3103d",
       "cat": "germs",
       "kind": "news",
-      "title": "Hong Kong suspends poultry meat and products import from bird flu affected regions",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ213cnJKd0tpZlRvMks5MlJDbDRQdnU2RFZrdlp6MU03T1JMZkFtUXNBc2s0STRkTDAzNUZsUlpCYXlwNExFLXN3cHlhTmxjUm53OWNPTFBxQzlIT1o4TnRwdTRrRG5EdmduMGhLZ1ZwYlljTlQ1VGM2MnAzMUxBMVRoNzNkendGWHM5SERlUXhRQ3RpT0hmaW1HcVdyYkhVeDFnZFYwejNmQlhSUVZ5cjBjNU1ERVZqLU9wY1RDZnNhZVVScy13ZmFPSQ?oc=5",
-      "source": "The Peninsula Qatar",
-      "publishedAt": "2026-12-14T16:52:11.000Z",
-      "latestAt": "2026-12-14T17:38:13.000Z",
-      "firstSeenAt": "2026-12-14T17:01:55.971Z",
+      "title": "State Confirms Bird Flu Case",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX3hfWktKTVhJTUpPa2RvdHVPc0xVeWhIMHlfYmRxX09Mb2hSVWJJQnRzZExUa3NDWG9JSkJ0V1VjSHM1aVdxS25aVUp1VTBiWU1qbnZ0RmdKcFRkRUVLWFZxNmlYa1JNalBydGpXT2VDV1k1eFNZeVdfTTBuNFVGMElVYXdIQQ?oc=5",
+      "source": "Lightner Communications LLC",
+      "publishedAt": "2026-12-15T12:00:01.000Z",
+      "latestAt": "2026-12-15T12:59:22.000Z",
+      "firstSeenAt": "2026-12-15T13:20:08.164Z",
       "outlets": 2,
       "outletNames": [
-        "The Peninsula Qatar",
-        "Mena FN"
+        "Lightner Communications LLC",
+        "Nature World News"
       ],
-      "score": 1.99
+      "score": 1.96
     },
     {
       "id": "9f7d160c7b32",
@@ -592,6 +596,36 @@
       }
     },
     {
+      "id": "a773a6da8279",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "MetLife Reveals Data Breach as Cyber Hacks Surge",
+      "url": "https://money.usnews.com/investing/news/articles/2026-12-15/metlife-reveals-data-breach-as-cyber-hacks-surge",
+      "source": "U.S. News Money",
+      "publishedAt": "2026-12-14T22:56:00.000Z",
+      "latestAt": "2026-12-15T16:30:28.000Z",
+      "firstSeenAt": "2026-12-15T12:34:59.542Z",
+      "outlets": 14,
+      "outletNames": [
+        "TradingView",
+        "Investing.com",
+        "marketscreener.com",
+        "Reuters",
+        "CNA",
+        "Myrtle Beach Sun News",
+        "U.S. News Money",
+        "Charlotte Observer",
+        "The Mighty 790 KFGO",
+        "SRN News",
+        "The Lufkin Daily News",
+        "Bellingham Herald",
+        "@Reuters on X",
+        "WHTC"
+      ],
+      "xUrl": "https://x.com/Reuters/status/2132875953332199639",
+      "score": 3.71
+    },
+    {
       "id": "c31c50fa0f34",
       "cat": "hacks",
       "kind": "news",
@@ -618,65 +652,32 @@
       "score": 3.4
     },
     {
-      "id": "9d3091fcf532",
+      "id": "a618e1726892",
       "cat": "hacks",
       "kind": "news",
-      "title": "Barnes & Noble confirms data breach — US bookseller giant says customer info was exposed",
-      "url": "https://www.yahoo.com/news/us/articles/barnes-noble-confirms-data-breach-140500593.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-15T06:05:00.000Z",
-      "latestAt": "2026-12-15T14:05:00.000Z",
-      "firstSeenAt": "2026-12-15T09:19:31.107Z",
-      "outlets": 6,
+      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+      "source": "NPR",
+      "publishedAt": "2026-12-14T17:08:00.000Z",
+      "latestAt": "2026-12-15T11:29:10.000Z",
+      "firstSeenAt": "2026-12-15T14:05:30.018Z",
+      "outlets": 13,
       "outletNames": [
-        "BleepingComputer",
-        "Howl.Link",
-        "Neowin",
-        "Cybernews",
-        "TechRadar",
-        "Yahoo"
+        "NPR",
+        "Audacy",
+        "The Seattle Times",
+        "WJTV",
+        "WNMU-FM",
+        "KAXE",
+        "TelegraphHerald.com",
+        "AP News",
+        "Central Florida Public Media",
+        "KUNM",
+        "Newsday",
+        "WUSF",
+        "WJCT News 89.9"
       ],
-      "score": 3.39
-    },
-    {
-      "id": "3c8e6d745e2d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Spain's Redsys says cyberattack affected 500,000 bank cards",
-      "url": "https://www.aol.com/articles/spains-redsys-says-cyberattack-affected-105403000.html",
-      "source": "AOL",
-      "publishedAt": "2026-12-14T20:55:00.000Z",
-      "latestAt": "2026-12-15T14:01:40.000Z",
-      "firstSeenAt": "2026-12-15T11:34:51.801Z",
-      "outlets": 8,
-      "outletNames": [
-        "AOL",
-        "Reuters",
-        "SRN News",
-        "Anadolu Ajansı",
-        "Ink.com",
-        "CNA",
-        "Crowdfund Insider",
-        "Insurance Journal"
-      ],
-      "score": 3.02
-    },
-    {
-      "id": "40a973b3103d",
-      "cat": "germs",
-      "kind": "news",
-      "title": "State Confirms Bird Flu Case",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX3hfWktKTVhJTUpPa2RvdHVPc0xVeWhIMHlfYmRxX09Mb2hSVWJJQnRzZExUa3NDWG9JSkJ0V1VjSHM1aVdxS25aVUp1VTBiWU1qbnZ0RmdKcFRkRUVLWFZxNmlYa1JNalBydGpXT2VDV1k1eFNZeVdfTTBuNFVGMElVYXdIQQ?oc=5",
-      "source": "Lightner Communications LLC",
-      "publishedAt": "2026-12-15T12:00:01.000Z",
-      "latestAt": "2026-12-15T12:59:22.000Z",
-      "firstSeenAt": "2026-12-15T13:20:08.164Z",
-      "outlets": 2,
-      "outletNames": [
-        "Lightner Communications LLC",
-        "Nature World News"
-      ],
-      "score": 1.96
+      "score": 3.06
     },
     {
       "id": "5440e8c3f986",
@@ -800,23 +801,6 @@
       "score": 1.7
     },
     {
-      "id": "cd803a162e01",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft 365 hit by fresh outage after Azure disruption; Teams, OneDrive affected",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZnlpVmVSZTA5STdRWjd2VGpiUFBuZDlhcHVpbTA2aFF0bDdkSzl5R2hlcHZPXy1nY0h0cUdXVGFwalBUYzRtZy01OFVnS2FISUM3NFc4OWlVNlYxQlJyTGQxaW54eW1FRTlYUlQ2Z2NUTzVSMm5zenU2TEw3UFhTMUx2bTJYdUpabTUzTVA4ZVQtVjQzdTAwYmtWX3pRX2VvbXFrR3BkZjdpQ0p0SzNhZ0pFOS0yZzdXM2kzamltNFdLTG1qZVM0djBtM2hNUk94NlU4b9IB2wFBVV95cUxNb0xvZ25MZGxNeXd4MFJ3R3lTMndYUDZUajUtYTlrWnNqMXVsTUcwNlE5X3o0d0J2TUdwdk8zazNPY2dkMWd4eERjZjJTNjVobFR4X0p6NElhWm9kaTQ0WUlQZ2VickFfSlVQNG9xeUduYU5STUQ5aGVERE51NmltcEc0Y1VtU3hpWlcyeUlPcmJLT0VWem13Q3V6dnEwS1hsWFBONUp4M2VPeHhWT1g3T3VvOWdoOUZNMFV2OE9PT09xem50ZDJPYnFTT3pVR2hfX0RLQVN5aFNyaUk?oc=5",
-      "source": "The Financial Express",
-      "publishedAt": "2026-12-14T16:54:03.000Z",
-      "latestAt": "2026-12-14T16:55:41.000Z",
-      "firstSeenAt": "2026-12-15T05:33:55.679Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Financial Express",
-        "Gulf News"
-      ],
-      "score": 1.58
-    },
-    {
       "id": "703e45f09c5e",
       "cat": "earth",
       "kind": "news",
@@ -866,6 +850,42 @@
       "score": 1.39
     },
     {
+      "id": "6b04078e5530",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Possible record-warmth in Boston before another round of rain today",
+      "url": "https://www.nbcboston.com/news/local/weather-boston-rain-radar-record-warm-temperatures-wind/4064279/",
+      "source": "NBC Boston",
+      "publishedAt": "2026-12-15T10:40:00.000Z",
+      "latestAt": "2026-12-15T10:40:00.000Z",
+      "firstSeenAt": "2026-12-15T11:04:48.755Z",
+      "outlets": 1,
+      "outletNames": [
+        "NBC Boston"
+      ],
+      "trending": 200,
+      "trendTerm": "weather boston",
+      "score": 1.39
+    },
+    {
+      "id": "9354d25f324d",
+      "cat": "weather",
+      "kind": "news",
+      "title": "NEXT Weather Alert: Heavy showers, possible thunderstorms and near-record warmth Tuesday in Philadelphia",
+      "url": "https://www.cbsnews.com/philadelphia/news/philadelphia-weather-forecast-december-15-2026/",
+      "source": "CBS News",
+      "publishedAt": "2026-12-15T10:40:00.000Z",
+      "latestAt": "2026-12-15T10:40:00.000Z",
+      "firstSeenAt": "2026-12-15T11:04:48.755Z",
+      "outlets": 1,
+      "outletNames": [
+        "CBS News"
+      ],
+      "trending": 200,
+      "trendTerm": "philadelphia weather",
+      "score": 1.39
+    },
+    {
       "id": "sig:faa-stop:TEB:2026-12-15",
       "cat": "flights",
       "kind": "signal",
@@ -889,50 +909,27 @@
       }
     },
     {
-      "id": "a618e1726892",
+      "id": "3c8e6d745e2d",
       "cat": "hacks",
       "kind": "news",
-      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-      "source": "NPR",
-      "publishedAt": "2026-12-14T17:08:00.000Z",
-      "latestAt": "2026-12-15T11:29:10.000Z",
-      "firstSeenAt": "2026-12-15T14:05:30.018Z",
-      "outlets": 12,
+      "title": "Spain's Redsys says cyberattack affected 500,000 bank cards",
+      "url": "https://www.aol.com/articles/spains-redsys-says-cyberattack-affected-105403000.html",
+      "source": "AOL",
+      "publishedAt": "2026-12-14T20:55:00.000Z",
+      "latestAt": "2026-12-15T14:01:40.000Z",
+      "firstSeenAt": "2026-12-15T11:34:51.801Z",
+      "outlets": 8,
       "outletNames": [
-        "NPR",
-        "Audacy",
-        "The Seattle Times",
-        "WJTV",
-        "WNMU-FM",
-        "KAXE",
-        "TelegraphHerald.com",
-        "AP News",
-        "Central Florida Public Media",
-        "KUNM",
-        "Newsday",
-        "WUSF"
+        "AOL",
+        "Reuters",
+        "SRN News",
+        "Anadolu Ajansı",
+        "Ink.com",
+        "CNA",
+        "Crowdfund Insider",
+        "Insurance Journal"
       ],
-      "score": 2.98
-    },
-    {
-      "id": "1da77440f819",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Barnes & Noble warns customers of data breach",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV09taG9HNFJQVGs2aUtvbENTODdsa0l3cG14TUc2b0RGeUtmZHRtdnZNeU01NVNGcUNpcXNFQzdaM3ZET19uYXFwaXB2MDU3QmVmSHdycVRUSDBMWW8zdVVuS2pZcF84al9KODhua2t1RHlaV3IwYXRmT2VzSy1YOU1BX3NVTlZ3SEE?oc=5",
-      "source": "BNO News",
-      "publishedAt": "2026-12-14T23:13:18.000Z",
-      "latestAt": "2026-12-15T16:29:09.000Z",
-      "firstSeenAt": "2026-12-15T02:33:27.853Z",
-      "outlets": 4,
-      "outletNames": [
-        "BNO News",
-        "NBC 5 Chicago",
-        "SC Media",
-        "News On 6"
-      ],
-      "score": 2.83
+      "score": 3.02
     },
     {
       "id": "255cdf860469",
@@ -1132,6 +1129,23 @@
         "Finextra Research"
       ],
       "score": 1.95
+    },
+    {
+      "id": "d4c6667f5e04",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack on Australian grocery store leaves empty shelves",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRVgtZEN1a1FSNHRxaGozTFJhcXhZTE04Z0RUbUxoWEhjQzFTR1JTcW1SSkczYVpuZGcwR1FqeXRiV19VeVhZXzJnamluaVBGMmNicER1SnFzYVFiRDJFeTNEQVhoaXY2T0syVnBoWmNBTTNZRGg5VVZjbFJZdWcybHFuQmRVb0dFdDl3TWJob1lhN0VZY05WeWlvU2RfeURTMnc?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-15T14:32:01.000Z",
+      "latestAt": "2026-12-15T14:36:22.000Z",
+      "firstSeenAt": "2026-12-15T16:58:34.019Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "NewsNation"
+      ],
+      "score": 1.92
     },
     {
       "id": "4867d4de50c6",
@@ -1438,42 +1452,6 @@
       "score": 1.4
     },
     {
-      "id": "6b04078e5530",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Possible record-warmth in Boston before another round of rain today",
-      "url": "https://www.nbcboston.com/news/local/weather-boston-rain-radar-record-warm-temperatures-wind/4064279/",
-      "source": "NBC Boston",
-      "publishedAt": "2026-12-15T10:40:00.000Z",
-      "latestAt": "2026-12-15T10:40:00.000Z",
-      "firstSeenAt": "2026-12-15T11:04:48.755Z",
-      "outlets": 1,
-      "outletNames": [
-        "NBC Boston"
-      ],
-      "trending": 200,
-      "trendTerm": "weather boston",
-      "score": 1.39
-    },
-    {
-      "id": "9354d25f324d",
-      "cat": "weather",
-      "kind": "news",
-      "title": "NEXT Weather Alert: Heavy showers, possible thunderstorms and near-record warmth Tuesday in Philadelphia",
-      "url": "https://www.cbsnews.com/philadelphia/news/philadelphia-weather-forecast-december-15-2026/",
-      "source": "CBS News",
-      "publishedAt": "2026-12-15T10:40:00.000Z",
-      "latestAt": "2026-12-15T10:40:00.000Z",
-      "firstSeenAt": "2026-12-15T11:04:48.755Z",
-      "outlets": 1,
-      "outletNames": [
-        "CBS News"
-      ],
-      "trending": 200,
-      "trendTerm": "philadelphia weather",
-      "score": 1.39
-    },
-    {
       "id": "a9cc9e02aa79",
       "cat": "internet",
       "kind": "news",
@@ -1606,6 +1584,22 @@
       "score": 1.35
     },
     {
+      "id": "6c9ee5d04601",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Stranded traveler bought brand new car amid nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43WEo2Q0pCY0ljTVRLS0hSd1pEZm02REtqLTZOVm9NeTBaYUdjdFFLWVlFVGlSRk9YdWpDeW5na2k3ejRtZDloUmRsUEdnbGYwMUlSNTZfY3MzakJJb0HSAVxBVV95cUxQeURvMWRxeFF6UzZXTGdkdmIybl9yRkhyNkdYUUh1SWxBNFlpOEtrWV8tTnJVUXhCUm5WNkFtUzlJZUVsV3VWa0l3ckZPVk9IU2NRUWtWZXlMMU9ZYg?oc=5",
+      "source": "Modern Ghana",
+      "publishedAt": "2026-12-15T13:21:02.000Z",
+      "latestAt": "2026-12-15T13:21:02.000Z",
+      "firstSeenAt": "2026-12-15T16:58:34.019Z",
+      "outlets": 1,
+      "outletNames": [
+        "Modern Ghana"
+      ],
+      "score": 1.32
+    },
+    {
       "id": "2b7cce44c0a3",
       "cat": "weather",
       "kind": "news",
@@ -1654,6 +1648,22 @@
         "KVUE"
       ],
       "score": 1.3
+    },
+    {
+      "id": "19186c08a053",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "All the major organisations and businesses hit by recent cyber attacks",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUNXN2hVa0xER2FzS0JOaVV6emFKUm13QkhsTTh3YXAtb2t3Yk5OSG5ZRDVuamJrVndLX3M0MG5xTXVjYnJaVm5RUTN4cDBwWktpQjc5a3poa0Z5OFBfWHl3bDZMYXFDQXJXbzAwZjhHejV0Nnh2d0N3NS1oVTZ0V1VaT1dlVFNyUWUtRkJHTHlBUmhpSnRKWjVQMEt3NGxGUkswZ2RDekY?oc=5",
+      "source": "The Independent",
+      "publishedAt": "2026-12-15T11:57:00.000Z",
+      "latestAt": "2026-12-15T11:57:00.000Z",
+      "firstSeenAt": "2026-12-15T16:58:34.019Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Independent"
+      ],
+      "score": 1.28
     },
     {
       "id": "6d036fb4b80f",
@@ -1800,6 +1810,22 @@
       "score": 1
     },
     {
+      "id": "f40ec0f53884",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Hawaii: Kīlauea Volcano Erupts AGAIN! 150-Metre Lava Fountains Caught on Camera | Must WATCH!",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcmQ0TWpISG5FSHlUa1RYaTJrNjl3WjFDV2N4cVdQZU92M1FXRm5fLU1HMGtSb1BtV1UyMWtGamdqY2w0LUpGeVBWZHJOT012NWlmV2Q5VXdFOVdnaE43ZjBDQXQ2VXZZY0ZOSjJtZUZPLWhNWWVHT1A4OGJpQmowQ2NkRWFLaW1TQURqOGNJRFRqT3U4YklTWjhmbGVPQ0NRcjlUTTRlVk1mUjVnU3dnY0g5THFUV3V2a2s1dWtnWGp4SFlVMlgza1BEanhNaUlK0gHWAUFVX3lxTE9UX2wtdWFpdlpyVzRSN0FQY2p4SE4xREVEMUJxZnVyc0xNWVRDWjZNNWs3Yk41REtwMElBNzRvdDdmd1ctUkwtT2xscmhlVm1jcWo4czJwYXg2d2N1TTdqd1NYVkVLYkJld0ltS1VEYUk2MFB2eWRvaG0xMFo2NnNwbloyMThsbGh5dWk0LWQzN1k3VmlEZ3NTSG1aT1BwdzZKdFp0ZS1mTjdhVjZicGl0MWFEcTAzbnlNY3ZOdGVtc25qNUFpQ3h5SDcyNVBlenN4SVRnVkE?oc=5",
+      "source": "Asianet Newsable",
+      "publishedAt": "2026-12-15T16:37:21.000Z",
+      "latestAt": "2026-12-15T16:37:21.000Z",
+      "firstSeenAt": "2026-12-15T16:58:34.019Z",
+      "outlets": 1,
+      "outletNames": [
+        "Asianet Newsable"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "69e9454f3af7",
       "cat": "markets",
       "kind": "news",
@@ -1878,22 +1904,6 @@
         "Nature World News"
       ],
       "score": 0.99
-    },
-    {
-      "id": "55500fbdff18",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Mount Semeru Erupts Four Times Before Dawn, Sending Ash 1.3 km High",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUEFSV2hGUzA1UG1fYm82TVpjNFRGb3Q2alVXckRuVUhIdkI5ejRGZGo0eV90OFUzazh0c3FJcHhpMUQxQXplNkNnTXoxMHhtS3RBQ1ZXdGQwMnluWjJDX25qWjc3OVFUbW8ya2hLLWpqTmhJeDVEd01ldjFFemNrcy1tSFZZamJSR016ZGVNVHZNTXZQdTktWjZQamRLQ1BPV25zaWlGZEk0akxEUUtCLUlTUGpKRVY2TVJxNlVjUU1vUlE?oc=5",
-      "source": "Nature World News",
-      "publishedAt": "2026-12-15T12:54:11.000Z",
-      "latestAt": "2026-12-15T12:54:11.000Z",
-      "firstSeenAt": "2026-12-15T14:20:17.983Z",
-      "outlets": 1,
-      "outletNames": [
-        "Nature World News"
-      ],
-      "score": 0.98
     },
     {
       "id": "ffcb81dbca9a",
