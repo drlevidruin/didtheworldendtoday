@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-15T04:03:42.231Z",
+  "buildTime": "2026-12-15T04:18:48.109Z",
   "etDate": "2026-12-14",
-  "etStamp": "2026-12-14 23:03 ET",
+  "etStamp": "2026-12-14 23:18 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -45,13 +45,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1435,
-  "lastSuccessAt": "2026-12-15T04:03:42.231Z",
+  "headlinesRead": 1588,
+  "lastSuccessAt": "2026-12-15T04:18:48.109Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 10,
+    "internet": 8,
     "flights": 14,
-    "hacks": 37,
+    "hacks": 39,
     "weather": 4,
     "grid": 8,
     "earth": 4,
@@ -86,9 +86,15 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "MCO",
+          "hub": true,
+          "reason": "thunderstorms"
+        }
+      ],
       "nationwide": false,
-      "groundDelays": 3,
+      "groundDelays": 2,
       "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -177,80 +183,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1254,
+      "count": 1260,
       "error": null,
-      "lastOkAt": "2026-12-15T04:03:42.231Z"
+      "lastOkAt": "2026-12-15T04:18:48.109Z"
     },
     "bing": {
       "ok": true,
-      "count": 142,
-      "error": "10 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
-      "lastOkAt": "2026-12-15T04:03:42.231Z"
+      "count": 290,
+      "error": null,
+      "lastOkAt": "2026-12-15T04:18:48.109Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-14T21:02:32.576Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-15T04:03:42.231Z"
+      "lastOkAt": "2026-12-15T04:18:48.109Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T04:03:42.231Z"
+      "lastOkAt": "2026-12-15T04:18:48.109Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T04:03:42.231Z"
+      "lastOkAt": "2026-12-15T04:18:48.109Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T04:03:42.231Z"
+      "lastOkAt": "2026-12-15T04:18:48.109Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-15T04:03:42.231Z"
+      "lastOkAt": "2026-12-15T04:18:48.109Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T04:03:42.231Z"
+      "lastOkAt": "2026-12-15T04:18:48.109Z"
     },
     "x": {
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T04:03:42.231Z"
+      "lastOkAt": "2026-12-15T04:03:42.231Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T04:03:42.231Z"
+      "lastOkAt": "2026-12-15T04:18:48.109Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T04:03:42.231Z"
+      "lastOkAt": "2026-12-15T04:18:48.109Z"
     }
   },
   "stories": [
@@ -683,24 +690,6 @@
       "score": 3.49
     },
     {
-      "id": "2474a3f1a3ed",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Major outage at Meta! Instagram, WhatsApp, and Facebook are inaccessible",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQi1xaWRub0RQQVlid19xME5aT0VveEFmeDB4MnNEZVAzLTdZQWFfbjdwWTMtRl9UN2RqLVluMVBYQk1JMU1PVFRJdnZCOFVvd0plWkE4SWU4QXE4Vy1VbUJLYlRwazFCVjczRU1XeFRaNXI0MnJiUmg5RkRJU1hFU2VCcDktWnZC?oc=5",
-      "source": "Haberler.com",
-      "publishedAt": "2026-12-14T11:03:45.000Z",
-      "latestAt": "2026-12-14T13:09:36.000Z",
-      "firstSeenAt": "2026-12-15T04:03:42.231Z",
-      "outlets": 3,
-      "outletNames": [
-        "Haberler.com",
-        "SFG Media",
-        "BreakingNews.ie"
-      ],
-      "score": 2.59
-    },
-    {
       "id": "960939a3589e",
       "cat": "earth",
       "kind": "news",
@@ -809,24 +798,6 @@
       "score": 2.23
     },
     {
-      "id": "d807226e7636",
-      "cat": "internet",
-      "kind": "news",
-      "title": "'Internet Will Shut Down in 42 Hours': Did This Viral Post Warn of Microsoft and Meta Outages?",
-      "url": "https://www.ibtimes.co.uk/viral-internet-shutdown-claim-service-outages-1838549",
-      "source": "International Business Times UK",
-      "publishedAt": "2026-12-14T04:08:00.000Z",
-      "latestAt": "2026-12-14T12:08:34.000Z",
-      "firstSeenAt": "2026-12-14T12:16:04.101Z",
-      "outlets": 3,
-      "outletNames": [
-        "Moneycontrol.com",
-        "International Business Times UK",
-        "inkl"
-      ],
-      "score": 2.23
-    },
-    {
       "id": "2184d3107482",
       "cat": "germs",
       "kind": "news",
@@ -893,6 +864,42 @@
         "Men's Journal"
       ],
       "score": 1.83
+    },
+    {
+      "id": "f4afb1d47c9c",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Iowa weather: Five years since December 2021 tornado outbreak and derecho",
+      "url": "https://www.kcci.com/article/iowa-weather-five-years-since-december-2021-tornado-outbreak-and-derecho/74668813",
+      "source": "KCCI 8 News",
+      "publishedAt": "2026-12-14T14:24:00.000Z",
+      "latestAt": "2026-12-14T22:24:00.000Z",
+      "firstSeenAt": "2026-12-14T22:32:51.240Z",
+      "outlets": 2,
+      "outletNames": [
+        "KCCI",
+        "KCCI 8 News"
+      ],
+      "score": 1.73,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
+    },
+    {
+      "id": "eabec5e9d71e",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft investigates new outage affecting 365 services",
+      "url": "https://www.scworld.com/brief/microsoft-investigates-new-outage-affecting-365-services",
+      "source": "SC Media",
+      "publishedAt": "2026-12-14T17:05:00.000Z",
+      "latestAt": "2026-12-14T17:49:03.000Z",
+      "firstSeenAt": "2026-12-15T01:33:32.582Z",
+      "outlets": 2,
+      "outletNames": [
+        "SC Media",
+        "TechCrunch"
+      ],
+      "score": 1.72
     },
     {
       "id": "sig:faa-stop:MCO:2026-12-14",
@@ -1159,6 +1166,28 @@
       "score": 2.5
     },
     {
+      "id": "61c630c18b70",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Ground stop lifted at Tampa International Airport",
+      "url": "https://www.tampabay28.com/news/local-news/ground-stop-issued-at-tampa-international-airport-due-to-thunderstorms",
+      "source": "tampabay28",
+      "publishedAt": "2026-12-14T06:07:00.000Z",
+      "latestAt": "2026-12-15T03:11:15.000Z",
+      "firstSeenAt": "2026-12-15T03:33:36.788Z",
+      "outlets": 7,
+      "outletNames": [
+        "tampabay28",
+        "WFLA",
+        "NewsBreak: Local News & Alerts",
+        "cedarnews.net",
+        "Demokratis.co.id",
+        "Newsday",
+        "Yahoo"
+      ],
+      "score": 2.45
+    },
+    {
       "id": "255cdf860469",
       "cat": "hacks",
       "kind": "news",
@@ -1231,27 +1260,6 @@
       "score": 2.41
     },
     {
-      "id": "61c630c18b70",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Ground stop lifted at Tampa International Airport",
-      "url": "https://www.tampabay28.com/news/local-news/ground-stop-issued-at-tampa-international-airport-due-to-thunderstorms",
-      "source": "tampabay28",
-      "publishedAt": "2026-12-14T06:07:00.000Z",
-      "latestAt": "2026-12-15T03:11:15.000Z",
-      "firstSeenAt": "2026-12-15T03:33:36.788Z",
-      "outlets": 6,
-      "outletNames": [
-        "tampabay28",
-        "WFLA",
-        "NewsBreak: Local News & Alerts",
-        "cedarnews.net",
-        "Demokratis.co.id",
-        "Newsday"
-      ],
-      "score": 2.3
-    },
-    {
       "id": "650cfa635a7f",
       "cat": "hacks",
       "kind": "news",
@@ -1268,25 +1276,6 @@
         "Yahoo"
       ],
       "score": 2.24
-    },
-    {
-      "id": "5045f63edfa5",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Pune Flight Services Disrupted As Microsoft Azure Outage Hits IndiGo; Over 250 Flights Cancelled Across India",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMU03Rl9QR0oyOFZLODRJeTJBQTYxRTVZNkNmOWFYS0J6N2UxbnRtMHJLeXlWN3VfLWVlblZQVE5VZEJsYnM4QXlUZXd1RTZObmFaWEx0aHQ0ZlhGYzBoZVFFeU44M0dPM0hWT281d0dQYkliMk1tV21rOGtYMlRFV1RIaGF0OWpiWFFMLUV5MWRYOXR0QV9wb1NPeGhzamxwdEFpUEk3R0VwaVJNSi1TRm5jZE9sNHZLbTcxazFGdE1aV01CcDU3YkRqYWM?oc=5",
-      "source": "Pune Mirror",
-      "publishedAt": "2026-12-14T04:14:39.000Z",
-      "latestAt": "2026-12-15T01:22:25.000Z",
-      "firstSeenAt": "2026-12-14T19:47:25.253Z",
-      "outlets": 4,
-      "outletNames": [
-        "Pune Mirror",
-        "https://www.thetraveler.org/",
-        "India Today",
-        "Howl.Link"
-      ],
-      "score": 2.22
     },
     {
       "id": "d6d219d52ed8",
@@ -1359,25 +1348,6 @@
       "score": 1.88
     },
     {
-      "id": "f4afb1d47c9c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Iowa weather: Five years since December 2021 tornado outbreak and derecho",
-      "url": "https://www.kcci.com/article/iowa-weather-five-years-since-december-2021-tornado-outbreak-and-derecho/74668813",
-      "source": "KCCI 8 News",
-      "publishedAt": "2026-12-14T14:24:00.000Z",
-      "latestAt": "2026-12-14T22:24:00.000Z",
-      "firstSeenAt": "2026-12-14T22:32:51.240Z",
-      "outlets": 2,
-      "outletNames": [
-        "KCCI",
-        "KCCI 8 News"
-      ],
-      "score": 1.73,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
       "id": "074f3925ff64",
       "cat": "hacks",
       "kind": "news",
@@ -1391,23 +1361,6 @@
       "outletNames": [
         "Department of Justice (.gov)",
         "Eurasia Review"
-      ],
-      "score": 1.72
-    },
-    {
-      "id": "eabec5e9d71e",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft investigates new outage affecting 365 services",
-      "url": "https://www.scworld.com/brief/microsoft-investigates-new-outage-affecting-365-services",
-      "source": "SC Media",
-      "publishedAt": "2026-12-14T17:05:00.000Z",
-      "latestAt": "2026-12-14T17:49:03.000Z",
-      "firstSeenAt": "2026-12-15T01:33:32.582Z",
-      "outlets": 2,
-      "outletNames": [
-        "SC Media",
-        "TechCrunch"
       ],
       "score": 1.72
     },
@@ -1616,23 +1569,6 @@
       "score": 1.63
     },
     {
-      "id": "5ecf6722d84b",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Deutsche Bank says market selloff falls short of past crises",
-      "url": "https://seekingalpha.com/news/4682050-deutsche-bank-says-market-selloff-falls-short-of-past-crises",
-      "source": "Seeking Alpha",
-      "publishedAt": "2026-12-14T04:05:00.000Z",
-      "latestAt": "2026-12-14T12:05:20.000Z",
-      "firstSeenAt": "2026-12-14T15:16:35.191Z",
-      "outlets": 2,
-      "outletNames": [
-        "Seeking Alpha",
-        "TradingView"
-      ],
-      "score": 1.63
-    },
-    {
       "id": "1c30ae82caaa",
       "cat": "flights",
       "kind": "news",
@@ -1665,23 +1601,6 @@
         "The Times of India"
       ],
       "score": 1.49
-    },
-    {
-      "id": "730fd0c032e4",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMTAtMjRPMFVBeGF0c1RlNTBWQ20zSnBNbnY3V2Z5NzhJWm4xdzFwVWVITEVOWkVPR0x1d1V3UkxHcGNydXktMVpOUzd2U0JaV0VMTEZmc2hqc2lJeFhaRnBXQXZfbFgtb3RNNVlLRlVHNzBIa3JJV1RLU2ZQRkdaWThQYnFDclhtaWN1SF81OFRpaTBSeVlnTWJRdTBNeXoyaUFF?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-14T12:19:33.000Z",
-      "latestAt": "2026-12-14T12:24:44.000Z",
-      "firstSeenAt": "2026-12-15T04:03:42.231Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "The Globe and Mail"
-      ],
-      "score": 1.48
     },
     {
       "id": "eb02decd6752",
@@ -1735,68 +1654,20 @@
       "score": 1.44
     },
     {
-      "id": "b6dc29cc4c14",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft had a rough 2026, here are all the major Outlook and Azure outages it suffered",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWnNGa01nR1NIMERmTVlNS1k4UGlWcFQtdGQwZmtzQ1c5ZEExRG83MVZxaFY3ZmU0anRnWlhmcUlETVJuUjhRYmR2QWU2aTN5SjdMcHBqa3VrX01OSmgzMGVubFhiR1VlcGxac3NKbGZfa2Z6U19odDlHRlhfWXdtWXBHV1BQNUFJN3IzRXNEVGlBYnJTNGNtTWJzNjFvOXhtem0ya0JuVDlkald3MjZpejhVcThlVWdzRVV6LWtiTnF6Uk84SS1hcHpXZmoxRkJzdkl6cVo5VFd3bG0yU1d0SndQcXJpdlNaVnNwZUVhWdIB7wFBVV95cUxQWnNGa01nR1NIMERmTVlNS1k4UGlWcFQtdGQwZmtzQ1c5ZEExRG83MVZxaFY3ZmU0anRnWlhmcUlETVJuUjhRYmR2QWU2aTN5SjdMcHBqa3VrX01OSmgzMGVubFhiR1VlcGxac3NKbGZfa2Z6U19odDlHRlhfWXdtWXBHV1BQNUFJN3IzRXNEVGlBYnJTNGNtTWJzNjFvOXhtem0ya0JuVDlkald3MjZpejhVcThlVWdzRVV6LWtiTnF6Uk84SS1hcHpXZmoxRkJzdkl6cVo5VFd3bG0yU1d0SndQcXJpdlNaVnNwZUVhWQ?oc=5",
-      "source": "India Today",
-      "publishedAt": "2026-12-14T04:07:39.000Z",
-      "latestAt": "2026-12-14T04:07:39.000Z",
-      "firstSeenAt": "2026-12-14T04:14:45.897Z",
-      "outlets": 1,
-      "outletNames": [
-        "India Today"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "85e5e8654568",
-      "cat": "flights",
-      "kind": "news",
-      "title": "269 Flights Grounded! IndiGo Faces Global Tech Meltdown | Firstpost Live",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaWZUaUxrTmJUNm0wVGgxZWdNX2hzdHVRNFR0bnhNaEltUmpJaVl3M1h4SmllX3RBdkJkaFR0eFlPTzVUM2NuUk5tSzh1el9kVFBWU1FmRWxwZ3B6cTNCVU1EWVJvS1I2OWtUV1ZLandiMi1sVzNOZEhfOVZsRldjWkl2WlZLT0syT3diOWNKWUY1VFBOVmNnYjJFWGZPOHR4NXJiS2F0V1RsNnNJNEFyWnZjTWFIVDZXR1JFTFJUa21waUlIYTZOUUh4dDdxcEtKMExZSEs3R0l3ZmJv?oc=5",
-      "source": "Firstpost",
-      "publishedAt": "2026-12-14T04:05:45.000Z",
-      "latestAt": "2026-12-14T04:05:45.000Z",
-      "firstSeenAt": "2026-12-14T04:14:45.897Z",
-      "outlets": 1,
-      "outletNames": [
-        "Firstpost"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "bb71143930f1",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Pune-bound IndiGo flights hit by major airline system outage, at least 4 services to Delhi, Indore and Jo",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWVA4UlRLUzBwRld6Q3Y4VGxOYjFDMVItOExnTVotaEdvc1ljai1ndFZDeEduOHBlZk9YcnRoak5DdFVNR3VWWDAyNUp0NjVlMFdBcVNFWHROVUdlQUR4eW50NHh6LUtFdV9DSEFha2QySVhoN3JIM2Vic2dkWlFnR3NEMHJBZnUweW5rYzBhQ1RTaldrdFFiZDlfeG82SzlOY3dQWlZpU0haeW1XNHBMbTkyZTFiZEF0NktEVGUtcURSaHJxSXZsaktwTlY0QU50YU9UY3A5Vk9hdExKWkd2WmpiM0x2cWFjM3cyYUxBVndhYk9WUnVlR1hQVkg1UmxxWi1zNTc5UkVjRUtZQ0dRSWg0QnJGdUpYeU9uWjFCZmdYNzNGNnRvYkYxdUZwMXVpV0tSQlQ1SHpYMFVPWEF1aGFfNk1jT2ZicFJRSHVWemdhY0o3OG1EZFZTd9IB4AJBVV95cUxOZkNsd0tOQ2I5ODRkU3Zaanh6M2tvZEFhVEN3VWZPNEgteUtXbF84RmZYN1dPbVRZUFRPU0prZjAweEtlaV92bUtqMndHZGs1eGdRNWFNNDd5VEJROS1BMHVVdjN3UE9mT2lpNXlzbTlsOXNzelBvR2p5Tk9VNW1TMUlHZEYyc0xJS0pwUHdTMXpoTVRLYmJra2tibEZWdk9BNEpBc2oxOTh4eVFJV3hWUDAyQ3VDNENMV3RuZ3BEeTZqejJOdUhrQ2JQNUZCbWk4R3J5T3c2N3YxdjI2cnhyQldGSDR5YllwTll0R050OS01TmZ3c2x6ZVNxQXBDVU1LdFQwaW1kMkhtVUpuMTFKOW1panRnakpTanZIZllqaE9wYzcycFlLeDhhMF9qYW12dURoZnA5b0Z2dG1EVVlJWnZ1eFBfemRNcy1ZR2pKMnludHRKZ0tZYnVRUzNHeEFC?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-14T04:05:00.000Z",
-      "latestAt": "2026-12-14T04:05:00.000Z",
-      "firstSeenAt": "2026-12-14T04:14:45.897Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Times of India"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "7c7b92b04c95",
+      "id": "b91b04569a3a",
       "cat": "hacks",
       "kind": "news",
-      "title": "Data breach at NHN PAYCO exposes millions of user records",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0VRclJWYVpiRXVleUp4SFdYN2RMbER0anRETDNXT09ZRERxTWR0X1A3UW1tWXNkb2t4QjQ4WHhBVUFHUzhhWXBJQXBLeHkwTVFULVZlLVg0ZkpmUmIwUWRTb3Y0SDVrM3gtcU9RcU9Pa3FDVGMyWnVfV3d5WEItR3l5OUZqWFUwczJtTVFHMmE?oc=5",
-      "source": "SC Media",
-      "publishedAt": "2026-12-14T04:15:19.000Z",
-      "latestAt": "2026-12-14T04:15:19.000Z",
-      "firstSeenAt": "2026-12-14T04:29:54.087Z",
+      "title": "More unemployment offices go dark amid major cyberattacks",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbHcyTlE4QUY4UGQ2cDVEWnNvRGF5WUsyMEFXOGRPRE1QUm9tWnc1REVxSFZ3TlZMV1JSSlZiblF0NDJ0VThwUW1vRnljakpWUk9uNFY2d05XUjMtUnJhQ1M4dXoyd3hsVE1wdm9ycmVBd0VwOU5TMFNEdVRpS250WlB1NGpQY1EtWGFxZ0pZNEtSY3dsT0NUdkwyVDBnNmlxNDZz?oc=5",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-15T04:18:32.000Z",
+      "latestAt": "2026-12-15T04:18:32.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
       "outlets": 1,
       "outletNames": [
-        "SC Media"
+        "The Washington Post"
       ],
-      "score": 1.39
+      "score": 1.4
     },
     {
       "id": "5fe9ffa7ff29",
@@ -1901,20 +1772,119 @@
       "score": 1.3
     },
     {
-      "id": "ec11c0b7f572",
-      "cat": "markets",
+      "id": "6d036fb4b80f",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Stock Market Today: Major Indexes Turn Lower as Chip Stocks Slide; Nvidia and Intel Tumble",
-      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605",
-      "source": "Investopedia",
-      "publishedAt": "2026-12-14T09:34:00.000Z",
-      "latestAt": "2026-12-14T09:34:00.000Z",
-      "firstSeenAt": "2026-12-14T18:47:14.504Z",
+      "title": "DoorDash suffers massive data breach, with 270 million customers affected",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4SXlLTzZCUEc5aTJLbG56bWpwcjlOa0FtblZJTEJ5TW5BTmtaT1RQdkNzaVU3YTIxZGw2V0lCYmdpTGpRYnpUVEdZNWc5WFQ1ZjhLazFJQXBXQQ?oc=5",
+      "source": "Mashable",
+      "publishedAt": "2026-12-14T22:33:45.000Z",
+      "latestAt": "2026-12-14T22:33:45.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
       "outlets": 1,
       "outletNames": [
-        "Investopedia"
+        "Mashable"
       ],
-      "score": 1.18
+      "score": 1.27
+    },
+    {
+      "id": "c81f264df809",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Orders Ground Stop at DFW Airport Over Staffing Shortage",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Qckh2d0ZSaVUxV0dCa3hsa25ENHlSQm1XZlpTUXZtOHVXVEhUVzNZUFAwbl94ck5SZkk3aEtTZHRraTFVd21PU0lPYXJ6RXMwMkc1RnpqWWQ3QVpLRXRWX01vdllNX1pidzhSVnNWdTZIZUU?oc=5",
+      "source": "Avi-Go",
+      "publishedAt": "2026-12-14T05:56:24.000Z",
+      "latestAt": "2026-12-14T21:22:30.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
+      "outlets": 2,
+      "outletNames": [
+        "Avi-Go",
+        "Aviation Pros"
+      ],
+      "score": 1.25
+    },
+    {
+      "id": "4d30f40380f8",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Microsoft Azure outage forces IndiGo to cancel 287 flights",
+      "url": "https://www.aerotime.aero/articles/indigo-flight-cancellations-microsoft-azure-outage",
+      "source": "AeroTime",
+      "publishedAt": "2026-12-14T05:25:56.000Z",
+      "latestAt": "2026-12-14T11:40:00.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
+      "outlets": 2,
+      "outletNames": [
+        "https://www.thetraveler.org/",
+        "AeroTime"
+      ],
+      "score": 1.24
+    },
+    {
+      "id": "ac87406191a0",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
+      "url": "https://www.channelnewsasia.com/business/microsoft-outage-hits-indias-indigo-disrupting-hundreds-flights-6714326",
+      "source": "CNA",
+      "publishedAt": "2026-12-14T05:24:00.000Z",
+      "latestAt": "2026-12-14T12:52:59.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
+      "outlets": 2,
+      "outletNames": [
+        "CNA",
+        "Reuters"
+      ],
+      "score": 1.24
+    },
+    {
+      "id": "8b2df2333222",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Global Law Enforcement Disrupts Massive Akira Ransomware Network",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXlUaWN3MjlPUVctbGJjakVWMThyejg1amo1eDZoTm5pZVlKeU81RjdWOXpxUWZKcS14RlFSN191a24tWEdOQUhKLUZleTRrV3NaZ1Q1YVQxSDgxUjhfMGhYNUk5bm5DUVIwaXVSN2ZidmxtMWhKTFlnbHZlOFB6eWhZSmtNalBGTVBob2hyR2ZkS2FvZldSX2xaemtrNXlqUlhERW9jeE1xdUxIZE9BNlpMRnU4Zw?oc=5",
+      "source": "Security Today",
+      "publishedAt": "2026-12-14T20:06:58.000Z",
+      "latestAt": "2026-12-14T20:06:58.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
+      "outlets": 1,
+      "outletNames": [
+        "Security Today"
+      ],
+      "score": 1.21
+    },
+    {
+      "id": "05bb3355448c",
+      "cat": "flights",
+      "kind": "news",
+      "title": "MYR encourages passengers to check flight status after nationwide ground stop Friday",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUG95WmNCZ29kM0tva25BTFVnQ1BxbDBOVENub3h0SmZHS2VmZVJNdGJmektoNUJtOXZVanJTcm9qU2F3Y1FEUkhvakJfNFN4LU1pM2ZhNGNFUWpLRVZZeGxrY0VlRWIwV1hyVmI0VXdJZUdfN0hXTkFmdnZqTjFGdTBXLW9zbWdCNmd5UEdxamlNRGdrektRS00tVFBkeU8zRlF3R0hzNFUzdXJhY1RZcmxDM2l2RTI0bU8wcENzU2pqUQ?oc=5",
+      "source": "WPDE",
+      "publishedAt": "2026-12-14T19:33:24.000Z",
+      "latestAt": "2026-12-14T19:33:24.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
+      "outlets": 1,
+      "outletNames": [
+        "WPDE"
+      ],
+      "score": 1.2
+    },
+    {
+      "id": "6833c5426ea8",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Global outage hits Meta's major apps",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NaHBJTDc2UE5JV3U3OHhUUFFJdW1LWGMwSHNzSXNlNU5iaF9LNXFaLWVzZm14dUJpbFp2LU9WVnJFa1VKcXlHUjZRbHNfSl9lN1pSSE9jQ0dvV21nR2U2NnROekpUMFhXY3M4eVBoelplZXpaXzZnY0lWRkthN0k?oc=5",
+      "source": "Techloy",
+      "publishedAt": "2026-12-14T17:09:55.000Z",
+      "latestAt": "2026-12-14T17:09:55.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
+      "outlets": 1,
+      "outletNames": [
+        "Techloy"
+      ],
+      "score": 1.14
     },
     {
       "id": "3023f013f5d6",
@@ -1931,6 +1901,22 @@
         "WFSB"
       ],
       "score": 1.14
+    },
+    {
+      "id": "ec11c0b7f572",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Stock Market Today: Major Indexes Turn Lower as Chip Stocks Slide; Nvidia and Intel Tumble",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605",
+      "source": "Investopedia",
+      "publishedAt": "2026-12-14T06:55:10.000Z",
+      "latestAt": "2026-12-14T09:34:00.000Z",
+      "firstSeenAt": "2026-12-14T18:47:14.504Z",
+      "outlets": 1,
+      "outletNames": [
+        "Investopedia"
+      ],
+      "score": 1.12
     },
     {
       "id": "79c2cc03882e",
@@ -2059,6 +2045,22 @@
         "Yahoo Tech"
       ],
       "score": 0.95
+    },
+    {
+      "id": "e7ace024e86c",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Defying Market Selloff, Strive Adds Another 100 BTC to Its Corporate Treasury",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSXFONTQ5S3BETkVhNm9JQUV5UWo4SnFxWWxscjV3ZWxTdGhpV0hlcXFWekhYN1FLeDJYQUFiS3ZOMG5oRE8yUzcwY2VtNjM5S0tVdGx2eDZtb2tLdThianRoOFJRb0paTmVNZlpCOHVMN2RqQ1JldFZiOFBIYy1TdlE2cFZ3aWQ4MGtmWDBOOVBHbjNkQ2FZNExTOF8wMzEyOXBDSzM1cw?oc=5",
+      "source": "Crypto Economy",
+      "publishedAt": "2026-12-15T00:57:32.000Z",
+      "latestAt": "2026-12-15T00:57:32.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
+      "outlets": 1,
+      "outletNames": [
+        "Crypto Economy"
+      ],
+      "score": 0.94
     },
     {
       "id": "dc9c1c3c997e",
