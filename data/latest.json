@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-15T23:14:42.447Z",
+  "buildTime": "2026-12-15T23:29:47.288Z",
   "etDate": "2026-12-15",
-  "etStamp": "2026-12-15 18:14 ET",
+  "etStamp": "2026-12-15 18:29 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -44,15 +44,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1088,
-  "lastSuccessAt": "2026-12-15T23:14:42.447Z",
+  "headlinesRead": 1422,
+  "lastSuccessAt": "2026-12-15T23:29:47.288Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 46,
-    "flights": 11,
-    "internet": 8,
+    "flights": 9,
+    "internet": 9,
     "weather": 8,
-    "germs": 9,
+    "germs": 10,
     "markets": 4,
     "grid": 4,
     "animals": 3,
@@ -181,18 +181,18 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 783,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 20 of 26 queries)",
-      "lastOkAt": "2026-12-15T23:14:42.447Z"
+      "count": 1114,
+      "error": null,
+      "lastOkAt": "2026-12-15T23:29:47.288Z"
     },
     "bing": {
       "ok": true,
-      "count": 271,
+      "count": 273,
       "error": null,
-      "lastOkAt": "2026-12-15T23:14:42.447Z"
+      "lastOkAt": "2026-12-15T23:29:47.288Z"
     },
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0,
       "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-15T23:14:42.447Z"
@@ -201,37 +201,37 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-15T23:14:42.447Z"
+      "lastOkAt": "2026-12-15T23:29:47.288Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T23:14:42.447Z"
+      "lastOkAt": "2026-12-15T23:29:47.288Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T23:14:42.447Z"
+      "lastOkAt": "2026-12-15T23:29:47.288Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T23:14:42.447Z"
+      "lastOkAt": "2026-12-15T23:29:47.288Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T23:14:42.447Z"
+      "lastOkAt": "2026-12-15T23:29:47.288Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T23:14:42.447Z"
+      "lastOkAt": "2026-12-15T23:29:47.288Z"
     },
     "x": {
       "ok": true,
@@ -242,15 +242,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T23:14:42.447Z"
+      "lastOkAt": "2026-12-15T23:29:47.288Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T23:14:42.447Z"
+      "lastOkAt": "2026-12-15T23:29:47.288Z"
     }
   },
   "stories": [
@@ -322,26 +322,26 @@
       }
     },
     {
-      "id": "sig:faa-stop:EWR:2026-12-14",
+      "id": "sig:faa-stop:SJC:2026-12-15",
       "cat": "flights",
       "kind": "signal",
-      "title": "FAA ground stop at EWR (thunderstorms)",
+      "title": "FAA ground stop at SJC (low ceilings)",
       "url": "https://nasstatus.faa.gov/",
       "source": "FAA",
-      "publishedAt": "2026-12-14T23:17:55.620Z",
-      "latestAt": "2026-12-14T23:17:55.620Z",
-      "firstSeenAt": "2026-12-14T23:17:55.620Z",
+      "publishedAt": "2026-12-15T17:43:44.064Z",
+      "latestAt": "2026-12-15T17:43:44.064Z",
+      "firstSeenAt": "2026-12-15T17:43:44.064Z",
       "outlets": 1,
       "outletNames": [
         "FAA"
       ],
-      "score": 4.5,
+      "score": 3.5,
       "signal": {
         "type": "faa-ground-stop",
-        "airport": "EWR",
-        "hub": true,
+        "airport": "SJC",
+        "hub": false,
         "nationwide": false,
-        "reason": "thunderstorms"
+        "reason": "low ceilings"
       }
     },
     {
@@ -510,52 +510,6 @@
       "score": 2.22
     },
     {
-      "id": "sig:faa-stop:JFK:2026-12-14",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at JFK (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-14T23:17:55.620Z",
-      "latestAt": "2026-12-14T23:17:55.620Z",
-      "firstSeenAt": "2026-12-14T23:17:55.620Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "JFK",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "sig:faa-stop:SJC:2026-12-15",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SJC (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-15T17:43:44.064Z",
-      "latestAt": "2026-12-15T17:43:44.064Z",
-      "firstSeenAt": "2026-12-15T17:43:44.064Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SJC",
-        "hub": false,
-        "nationwide": false,
-        "reason": "low ceilings"
-      }
-    },
-    {
       "id": "sig:faa-stop:SDL:2026-12-15",
       "cat": "flights",
       "kind": "signal",
@@ -576,6 +530,29 @@
         "hub": false,
         "nationwide": false,
         "reason": "disabled aircraft on the runway"
+      }
+    },
+    {
+      "id": "sig:faa-stop:TEB:2026-12-15",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TEB (other)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-15T14:50:26.918Z",
+      "latestAt": "2026-12-15T14:50:26.918Z",
+      "firstSeenAt": "2026-12-15T14:50:26.918Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TEB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "other"
       }
     },
     {
@@ -699,7 +676,7 @@
       "url": "https://www.upi.com/Top_News/US/2026/12/15/stock-market-dow-jones-AI/8891797373579/",
       "source": "UPI",
       "publishedAt": "2026-12-15T10:05:00.000Z",
-      "latestAt": "2026-12-15T22:25:15.000Z",
+      "latestAt": "2026-12-15T23:05:38.000Z",
       "firstSeenAt": "2026-12-15T22:29:25.859Z",
       "outlets": 3,
       "outletNames": [
@@ -813,6 +790,40 @@
       "score": 1.79
     },
     {
+      "id": "fc51353c86b4",
+      "cat": "flights",
+      "kind": "news",
+      "title": "IndiGo system outage: Flights back on track, On-Time Performance reaches 90%",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcWtqWjdQNmxjQlNkVGQyRDc3Zzl1ZjJZUEZyUHVZT2g0azY2T1FsNHNYWlVMdEZZdk56cUs1NVZUcmtIODItYzYxTjlXUmV3ZVJhMHhhMHYzUE91eVNsZ0pDamVpM2VWcEljQlIwX1VoY3pfUGJHaUJLS0RtNWpMeTZCTFk4dlFwSUdmRTA3Y0VnYWROMGlZT05JMk9Fck51QWMzSFRUT3NRcVZtaXRkNGpCY9IBuAFBVV95cUxPYVNsRmJ5bHEyUldPR2kyWkFYRWhIMERJbG5Da0QtSktpdllUTmZCNmJvcTB1NVNBUHBvS1NIcGVybEdiblFKTkRtZ1VYYks3R0VEZmd5SDlwcG8xdkp6UENwbERXRXVieTg0VlpLUE54aFFLbkpXRzlJRGRmY3cxTmNaN3NDZmtUaVAxekpXR09RT0hObnFiWHhsYUpXM1ozZkVuR1ZIZm5ZNFdNcUUtWklUd3h2M0ZO?oc=5",
+      "source": "News9live",
+      "publishedAt": "2026-12-15T11:56:05.000Z",
+      "latestAt": "2026-12-15T12:23:18.000Z",
+      "firstSeenAt": "2026-12-15T19:44:00.624Z",
+      "outlets": 2,
+      "outletNames": [
+        "News9live",
+        "India TV News"
+      ],
+      "score": 1.74
+    },
+    {
+      "id": "2e061fd5d554",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Drifting Sailboat Causes Power Outage for 30,000 Florida Keys Customers",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUmJMVjFUN1RyVmhrVng4dTBvM0s0WnFNaUtuSklqMkZvTnFZUm1GMlgyQ1U5R0x0dE1RNVEwU1BsZ2VFSGNKNHBJQzUyLW5FbVhBZUVXWUt5MW0yLS1IN3VpanBMVi12cm0tVEUxSEtsRFlueDZhWVB2Z1N0TE0yS0lJbjN4aHQ3R252QzVUdlJoUUNvQzlidktGVDh2WmluZnQ3cmRiTFpWRlI1ejA4bGF2QVloY292WEVWMVVlZHpoXzlTMTdOOEtUTlR2UE9XYVlOaHJn?oc=5",
+      "source": "BIG 105.9",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "latestAt": "2026-12-15T16:02:36.000Z",
+      "firstSeenAt": "2026-12-15T23:29:47.288Z",
+      "outlets": 2,
+      "outletNames": [
+        "BIG 105.9",
+        "CubaHeadlines"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "7d8b33ac2475",
       "cat": "internet",
       "kind": "news",
@@ -828,48 +839,6 @@
         "24/7 Wall St."
       ],
       "score": 1.72
-    },
-    {
-      "id": "d6df6287a6d3",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Live Florida updates: Tornado damages homes. Expect flight delays today",
-      "url": "https://www.detroitnews.com/story/weather/2026/12/15/florida-news-updates-today-tuesday-december-15--live/93237551007/",
-      "source": "The Detroit News",
-      "publishedAt": "2026-12-15T06:38:00.000Z",
-      "latestAt": "2026-12-15T07:09:00.000Z",
-      "firstSeenAt": "2026-12-15T15:05:27.985Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Detroit News",
-        "USA TODAY"
-      ],
-      "score": 1.72,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
-      "id": "sig:faa-stop:TEB:2026-12-15",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TEB (other)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-15T14:50:26.918Z",
-      "latestAt": "2026-12-15T14:50:26.918Z",
-      "firstSeenAt": "2026-12-15T14:50:26.918Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TEB",
-        "hub": false,
-        "nationwide": false,
-        "reason": "other"
-      }
     },
     {
       "id": "29225d40f2d0",
@@ -907,26 +876,6 @@
         "American Hospital Association"
       ],
       "score": 2.72
-    },
-    {
-      "id": "32173db83819",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Reportedly Exploit Microsoft Flaw to Target Over 80 US Government Servers in 13 Hours: NASA, DOE",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNV2VjN0FLTWYzT0JQanhzUFRScTdzM2FQLS10R3F2d0JFT1NPbU4xMnJyYzNoOFFFVHF1NEhPU3E5aDlYU3pFMjNNa0JTU0NPQlZhR0V5QjNaS2tjWnNtdlRSUUVtbHpBbXJzQXM2YzgxRUtOUEgwclFNMVl2eWJoNnZpc2NjY2hTdmxHUjlWUjlUQ08waFJOQ3dKS1oxMG9iRXhCYW16c0RGX3l2cVlhMVJyOUk0YVR1OVlsazBDYjFnWFQ4QTd1OG84QWJnN01MdlpHOGlSRTdhdTlFZXBUMjFqMk5ldmN4ck5md2VwQjUzcU9fLW1ZaHcwbldyUQ?oc=5",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-15T10:25:40.000Z",
-      "latestAt": "2026-12-15T12:37:49.000Z",
-      "firstSeenAt": "2026-12-15T22:59:27.084Z",
-      "outlets": 5,
-      "outletNames": [
-        "Benzinga",
-        "TradingView",
-        "WinBuzzer",
-        "Howl.Link",
-        "Dawan Africa"
-      ],
-      "score": 2.63
     },
     {
       "id": "ef206432a708",
@@ -1198,6 +1147,23 @@
       "score": 1.84
     },
     {
+      "id": "30f45394e5a9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "MetLife reveals data breach as cyber hacks jump at life insurers",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-15T18:03:39.000Z",
+      "latestAt": "2026-12-15T22:11:15.000Z",
+      "firstSeenAt": "2026-12-15T23:29:47.288Z",
+      "outlets": 2,
+      "outletNames": [
+        "Reuters",
+        "The Insurer"
+      ],
+      "score": 1.82
+    },
+    {
       "id": "1b87533da3d7",
       "cat": "hacks",
       "kind": "news",
@@ -1247,23 +1213,6 @@
         "Vietnam.vn"
       ],
       "score": 1.75
-    },
-    {
-      "id": "fc51353c86b4",
-      "cat": "flights",
-      "kind": "news",
-      "title": "IndiGo system outage: Flights back on track, On-Time Performance reaches 90%",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcWtqWjdQNmxjQlNkVGQyRDc3Zzl1ZjJZUEZyUHVZT2g0azY2T1FsNHNYWlVMdEZZdk56cUs1NVZUcmtIODItYzYxTjlXUmV3ZVJhMHhhMHYzUE91eVNsZ0pDamVpM2VWcEljQlIwX1VoY3pfUGJHaUJLS0RtNWpMeTZCTFk4dlFwSUdmRTA3Y0VnYWROMGlZT05JMk9Fck51QWMzSFRUT3NRcVZtaXRkNGpCY9IBuAFBVV95cUxPYVNsRmJ5bHEyUldPR2kyWkFYRWhIMERJbG5Da0QtSktpdllUTmZCNmJvcTB1NVNBUHBvS1NIcGVybEdiblFKTkRtZ1VYYks3R0VEZmd5SDlwcG8xdkp6UENwbERXRXVieTg0VlpLUE54aFFLbkpXRzlJRGRmY3cxTmNaN3NDZmtUaVAxekpXR09RT0hObnFiWHhsYUpXM1ozZkVuR1ZIZm5ZNFdNcUUtWklUd3h2M0ZO?oc=5",
-      "source": "News9live",
-      "publishedAt": "2026-12-15T11:56:05.000Z",
-      "latestAt": "2026-12-15T12:23:18.000Z",
-      "firstSeenAt": "2026-12-15T19:44:00.624Z",
-      "outlets": 2,
-      "outletNames": [
-        "News9live",
-        "India TV News"
-      ],
-      "score": 1.74
     },
     {
       "id": "0017df5ab32d",
@@ -1332,6 +1281,25 @@
         "Investing.com"
       ],
       "score": 1.72
+    },
+    {
+      "id": "d6df6287a6d3",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Live Florida updates: Tornado damages homes. Expect flight delays today",
+      "url": "https://www.detroitnews.com/story/weather/2026/12/15/florida-news-updates-today-tuesday-december-15--live/93237551007/",
+      "source": "The Detroit News",
+      "publishedAt": "2026-12-15T06:38:00.000Z",
+      "latestAt": "2026-12-15T07:09:00.000Z",
+      "firstSeenAt": "2026-12-15T15:05:27.985Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Detroit News",
+        "USA TODAY"
+      ],
+      "score": 1.72,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
     },
     {
       "id": "8ac2cedbce55",
@@ -1487,6 +1455,23 @@
       "score": 1.71
     },
     {
+      "id": "ab813e805267",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Numerous bread brands recalled over contamination concerns",
+      "url": "https://www.msn.com/en-us/food-and-drink/desserts/numerous-bread-brands-recalled-over-contamination-concerns/ar-AA2jDdnd",
+      "source": "iHeartRadio News on MSN",
+      "publishedAt": "2026-12-15T14:34:00.000Z",
+      "latestAt": "2026-12-15T22:40:46.000Z",
+      "firstSeenAt": "2026-12-15T23:29:47.288Z",
+      "outlets": 2,
+      "outletNames": [
+        "iHeartRadio News on MSN",
+        "iHeart"
+      ],
+      "score": 1.7
+    },
+    {
       "id": "1787e5156c6b",
       "cat": "germs",
       "kind": "news",
@@ -1538,6 +1523,23 @@
         "Bergen Record"
       ],
       "score": 1.67
+    },
+    {
+      "id": "5efaebdd9adf",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Liberty Mutual data breach may expose photos of your home",
+      "url": "https://www.yahoo.com/news/us/articles/liberty-mutual-data-breach-may-203030241.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-15T12:30:00.000Z",
+      "latestAt": "2026-12-15T20:30:30.000Z",
+      "firstSeenAt": "2026-12-15T23:29:47.288Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "Fox News"
+      ],
+      "score": 1.63
     },
     {
       "id": "0e7f1765c168",
@@ -1803,6 +1805,39 @@
       "score": 1.37
     },
     {
+      "id": "9b6ca6eabb49",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Oklahoma City repair shop works to keep up a week after hail damage",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYUtjYWVqY1lNek1iTXRrX0V5MXBwWFdRd1U3UzUybHQ1QkVCT1BjWWM1WFBSWnphN1VIanM1VFFralZ4aVBLYUxHQmR2UHFndzhuQm1odHlVcVdNd05KZDZHOVNWYnB5SDBnd1NmVXo1UlJSNHBSNFlOUTVMc242akFoMHFyVGc?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-15T04:17:00.000Z",
+      "latestAt": "2026-12-15T04:19:00.000Z",
+      "firstSeenAt": "2026-12-15T23:29:47.288Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "KOCO"
+      ],
+      "score": 1.36
+    },
+    {
+      "id": "449b01754daf",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Global Meta outage disrupts thousands of users",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzkySUtMdzlaTmdfeWl5MDlSZVhSck45ODJEYmcxOHp1aS12WDZNdUV1bkdqUFdFYzJqRmJnc052YmNJeW9YS1FDejNYajlqMjBGZkRhTkVobF9IQTdEcFJfYXdoWUhtM05MSW1xaTA0aWFpQWkwc2FPUEIzWjJyVXFhNTlxV1E?oc=5",
+      "source": "Daily Tribune",
+      "publishedAt": "2026-12-15T19:27:39.000Z",
+      "latestAt": "2026-12-15T19:27:39.000Z",
+      "firstSeenAt": "2026-12-15T23:29:47.288Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Tribune"
+      ],
+      "score": 1.31
+    },
+    {
       "id": "d5a7a7f720a2",
       "cat": "internet",
       "kind": "news",
@@ -1819,68 +1854,20 @@
       "score": 1.31
     },
     {
-      "id": "089ddb791dd5",
+      "id": "b24aa71cf00e",
       "cat": "hacks",
       "kind": "news",
-      "title": "Global Crypto Hack Losses Near $9 Billion This Year, 83% Attributed to North Korea",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuZEd0OTV1ZjlwNnpWampIQ2x3Ym1qZmZoUzVoWjVxUDQ5T1I5ZkxxZ1otQVhjd1kyWXFoNjlITHZRQjRtb3g4aVZ2N1dvM1g1VFlzVQ?oc=5",
-      "source": "bloomingbit",
-      "publishedAt": "2026-12-14T23:23:03.000Z",
-      "latestAt": "2026-12-14T23:23:03.000Z",
-      "firstSeenAt": "2026-12-15T03:48:38.611Z",
+      "title": "A technical issue at JPMorgan Chase triggers online banking delays for major US banks",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVUdtTW8wTUdScHNUTHhQZTlzM1BmRzZQZEtSVHZGdHpkUFJ0Zkw0VVhDeU4xT3I0NjhQQ25Uelg3aGRIODlqR3BxUzVhNXMtcEIteUh4TjNRZkg4aVpEQ2pxdkpOWTgzdWNVMWUzSHc4SHhaZXpwX3dLc1J1R0E4c0ViZ0YwNzFsX0RublBUbkZVODdpQ25aeEgxb240RUl5ejhScFRpcFMxVFFGajJzNFRoZ3JRRG9weTRhS1BLclRYRnEyRzNzTjBUU21lR3Z4ejFXNThzVEZoY0VJcVJIVkFjQ1dBNGxpdWVCcjA0V0V0WTBFX3JQQTdiRGpxdWQ5Z2FxVHhucWRDcUE2aS05Xzd5d09lRWM?oc=5",
+      "source": "Times Argus",
+      "publishedAt": "2026-12-15T17:00:59.000Z",
+      "latestAt": "2026-12-15T17:00:59.000Z",
+      "firstSeenAt": "2026-12-15T23:29:47.288Z",
       "outlets": 1,
       "outletNames": [
-        "bloomingbit"
+        "Times Argus"
       ],
-      "score": 1.3
-    },
-    {
-      "id": "4733f69af579",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Global ransomware ring busted by FBI",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWGt4RWt4cjhXOVNQSGxhZGdLNFJhSmhmWldIMDlmTVBCOEZFcXR2RFFrSTVZbVpCcHdKMFo2YzBTQkZuaHdNRXpjMmVMQ1FjazRDck1Pd0JRRVU0a2ZvdGtaUThSNEVjYno3QVlIYkRpdEhpbVZrT1E2ZGs3MWEyc2VnZUVCRmdoVjZMNTA4WUFvRjd3WnNHWDVhMmVBRmFQb0J2a1Foc1J2UHRMTXlCdkZ3?oc=5",
-      "source": "KVUE",
-      "publishedAt": "2026-12-14T23:21:41.000Z",
-      "latestAt": "2026-12-14T23:21:41.000Z",
-      "firstSeenAt": "2026-12-15T03:48:38.611Z",
-      "outlets": 1,
-      "outletNames": [
-        "KVUE"
-      ],
-      "score": 1.3
-    },
-    {
-      "id": "dd806f1258e8",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Record high temperatures possible for parts of the tri-state area",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWVo1V3IwQkd6c05zcFZIcFk4UXNCRkxua0JZZ1R3TGwxTWU5alFQUndndkVYemtuNXNia2Uxa0gwZ1ZjZXBHZ25FckctQ1lBNFNVWnZEcG1KOWw3QmlrQTdabkpPNnROSnZsLUhfTjhiUExFZVRKUl9tR0JzMXlfTVRCQnBNTVN1dnUxeEFlR3JPdzFlb21QeC10X0Y3S2JNT3pvM3RB?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-15T13:39:25.000Z",
-      "latestAt": "2026-12-15T13:39:25.000Z",
-      "firstSeenAt": "2026-12-15T23:14:42.447Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo"
-      ],
-      "score": 1.18
-    },
-    {
-      "id": "4a89ce93752e",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Inside the ‘Black Sky’ plans for a nationwide blackout",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
-      "source": "Herald.Wales",
-      "publishedAt": "2026-12-15T09:46:00.000Z",
-      "latestAt": "2026-12-15T09:46:00.000Z",
-      "firstSeenAt": "2026-12-15T22:14:28.828Z",
-      "outlets": 1,
-      "outletNames": [
-        "Herald.Wales"
-      ],
-      "score": 1.11
+      "score": 1.25
     },
     {
       "id": "66892040c4bd",
