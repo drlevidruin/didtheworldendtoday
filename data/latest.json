@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-15T13:35:18.012Z",
+  "buildTime": "2026-12-15T13:50:14.913Z",
   "etDate": "2026-12-15",
-  "etStamp": "2026-12-15 08:35 ET",
+  "etStamp": "2026-12-15 08:50 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -45,20 +45,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1423,
-  "lastSuccessAt": "2026-12-15T13:35:18.012Z",
+  "headlinesRead": 430,
+  "lastSuccessAt": "2026-12-15T13:50:14.913Z",
   "rollingFallback": false,
   "cats": {
     "weather": 6,
-    "flights": 10,
-    "hacks": 42,
-    "grid": 7,
+    "flights": 9,
+    "hacks": 43,
+    "grid": 6,
     "internet": 9,
-    "earth": 4,
     "germs": 9,
     "animals": 3,
+    "earth": 4,
     "markets": 4,
-    "ai": 1,
+    "ai": 2,
     "space": 2,
     "sun": 3
   },
@@ -78,9 +78,9 @@
     },
     "asteroid": {
       "des": "2026 XY",
-      "ld": 7.738,
+      "ld": 7.723,
       "at": "2026-12-16T05:17:00.000Z",
-      "sizeM": 36.1,
+      "sizeM": 36.8,
       "size": "a house",
       "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XY",
       "upcoming": true
@@ -88,7 +88,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 0,
+      "groundDelays": 1,
       "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -182,57 +182,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1108,
-      "error": null,
-      "lastOkAt": "2026-12-15T13:35:18.012Z"
+      "count": 121,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 4 of 26 queries)",
+      "lastOkAt": "2026-12-15T13:50:14.913Z"
     },
     "bing": {
       "ok": true,
-      "count": 279,
+      "count": 273,
       "error": null,
-      "lastOkAt": "2026-12-15T13:35:18.012Z"
+      "lastOkAt": "2026-12-15T13:50:14.913Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-15T11:49:52.951Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-15T13:35:18.012Z"
+      "lastOkAt": "2026-12-15T13:50:14.913Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T13:35:18.012Z"
+      "lastOkAt": "2026-12-15T13:50:14.913Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T13:35:18.012Z"
+      "lastOkAt": "2026-12-15T13:50:14.913Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T13:35:18.012Z"
+      "lastOkAt": "2026-12-15T13:50:14.913Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T13:35:18.012Z"
+      "lastOkAt": "2026-12-15T13:50:14.913Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T13:35:18.012Z"
+      "lastOkAt": "2026-12-15T13:50:14.913Z"
     },
     "x": {
       "ok": true,
@@ -245,13 +245,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T13:35:18.012Z"
+      "lastOkAt": "2026-12-15T13:50:14.913Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T13:35:18.012Z"
+      "lastOkAt": "2026-12-15T13:50:14.913Z"
     }
   },
   "stories": [
@@ -469,25 +469,6 @@
       "score": 2.58
     },
     {
-      "id": "960939a3589e",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Hawaii’s Kilauea volcano erupts, sending volcanic plumes 10,000 feet high",
-      "url": "https://www.fox.com/watch/clip/fmc-kke4ftuwmzt7rc10/hawaii-s-kilauea-volcano-erupts-sending-volcanic-plumes-10-000-feet-high",
-      "source": "fox",
-      "publishedAt": "2026-12-14T13:42:00.000Z",
-      "latestAt": "2026-12-14T21:43:52.000Z",
-      "firstSeenAt": "2026-12-14T22:02:52.986Z",
-      "outlets": 4,
-      "outletNames": [
-        "fox",
-        "FOX Weather",
-        "FOX One",
-        "Yahoo"
-      ],
-      "score": 2.58
-    },
-    {
       "id": "c45d3200bf35",
       "cat": "germs",
       "kind": "news",
@@ -522,6 +503,25 @@
         "The Sun"
       ],
       "score": 2.42
+    },
+    {
+      "id": "91ab04d05aa8",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Five years later: Historic tornado outbreak, first December derecho, record temps and snow",
+      "url": "https://www.msn.com/en-us/news/other/five-years-later-historic-tornado-outbreak-first-december-derecho-record-temps-and-snow/ar-AA2jAkCC",
+      "source": "WOWT on MSN",
+      "publishedAt": "2026-12-15T02:13:16.000Z",
+      "latestAt": "2026-12-15T11:00:00.000Z",
+      "firstSeenAt": "2026-12-15T10:34:40.000Z",
+      "outlets": 2,
+      "outletNames": [
+        "WOWT on MSN",
+        "KMAland.com"
+      ],
+      "score": 2.41,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
     },
     {
       "id": "sig:faa-stop:DCA:2026-12-14",
@@ -570,27 +570,29 @@
       }
     },
     {
-      "id": "sig:faa-stop:TPA:2026-12-14",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TPA (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-14T13:46:16.381Z",
-      "latestAt": "2026-12-14T13:46:16.381Z",
-      "firstSeenAt": "2026-12-14T13:46:16.381Z",
-      "outlets": 1,
+      "id": "1afed1b41275",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AI-Powered Hackers Breach NASA and Nearly 80 US Agencies",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15aTBfVk1YS0IzOXRoYWxodkF6U3Boalc1NlpULXFfQ0xyWHpSYWd0dVZkejdqYkx2ZVVjN1hnTHdyQVlPV0hveXdtV0VBck8tOTFPV1o4TEJkZDRyZkRlaE9neXlDandZNDRRNQ?oc=5",
+      "source": "SQ Magazine",
+      "publishedAt": "2026-12-14T14:38:59.000Z",
+      "latestAt": "2026-12-15T00:09:00.000Z",
+      "firstSeenAt": "2026-12-15T02:33:27.853Z",
+      "outlets": 10,
       "outletNames": [
-        "FAA"
+        "Decrypt",
+        "New York Post",
+        "bloomingbit",
+        "rocketcitynow.com",
+        "Interesting Engineering",
+        "SQ Magazine",
+        "USA Herald",
+        "HotHardware",
+        "CyberSecurityNews",
+        "Cryptopolitan"
       ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TPA",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
+      "score": 3.46
     },
     {
       "id": "a773a6da8279",
@@ -635,47 +637,6 @@
       "score": 2.91
     },
     {
-      "id": "88f3af9deb1b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australian supermarket giant Woolworths says supplies disrupted after cyberattack",
-      "url": "https://www.straitstimes.com/asia/australianz/australian-supermarket-giant-woolworths-says-supplies-disrupted-after-cyberattack?ref=latest-headlines",
-      "source": "The Straits Times",
-      "publishedAt": "2026-12-14T15:22:00.000Z",
-      "latestAt": "2026-12-15T05:36:00.000Z",
-      "firstSeenAt": "2026-12-15T05:48:58.343Z",
-      "outlets": 7,
-      "outletNames": [
-        "The Straits Times",
-        "CNA",
-        "Agence France-Presse on MSN",
-        "Barron's",
-        "The New Indian Express on MSN",
-        "France 24",
-        "Japan Today"
-      ],
-      "score": 2.89
-    },
-    {
-      "id": "91ab04d05aa8",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Five years later: Historic tornado outbreak, first December derecho, record temps and snow",
-      "url": "https://www.msn.com/en-us/news/other/five-years-later-historic-tornado-outbreak-first-december-derecho-record-temps-and-snow/ar-AA2jAkCC",
-      "source": "WOWT on MSN",
-      "publishedAt": "2026-12-15T02:13:16.000Z",
-      "latestAt": "2026-12-15T11:00:00.000Z",
-      "firstSeenAt": "2026-12-15T10:34:40.000Z",
-      "outlets": 2,
-      "outletNames": [
-        "WOWT on MSN",
-        "KMAland.com"
-      ],
-      "score": 2.41,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
       "id": "42317d9c7778",
       "cat": "internet",
       "kind": "news",
@@ -713,24 +674,6 @@
       "score": 2.25,
       "quiet": true,
       "quietReason": "headline mentions evacuated"
-    },
-    {
-      "id": "99530d9e38a2",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Over 1,000 customers without power on Toronto Islands, Bathurst Quay and Fork York area, utility says",
-      "url": "https://www.cbc.ca/news/canada/toronto/power-outage-toronto-islands-9.7461408",
-      "source": "CBC.ca",
-      "publishedAt": "2026-12-14T13:45:00.000Z",
-      "latestAt": "2026-12-15T02:17:27.000Z",
-      "firstSeenAt": "2026-12-14T22:02:52.986Z",
-      "outlets": 3,
-      "outletNames": [
-        "CBC.ca",
-        "TorontoToday.ca",
-        "Yahoo News Canada"
-      ],
-      "score": 2.23
     },
     {
       "id": "b5240a7bd368",
@@ -820,6 +763,24 @@
       "score": 1.94
     },
     {
+      "id": "fc51353c86b4",
+      "cat": "flights",
+      "kind": "news",
+      "title": "IndiGo system outage: Flights back on track, On-Time Performance reaches 90%",
+      "url": "https://www.news9live.com/india/indigo-system-outage-flights-back-on-track-on-time-performance-reaches-90-3033313",
+      "source": "News9Live",
+      "publishedAt": "2026-12-14T19:28:00.000Z",
+      "latestAt": "2026-12-15T12:23:18.000Z",
+      "firstSeenAt": "2026-12-15T12:34:59.542Z",
+      "outlets": 3,
+      "outletNames": [
+        "News9Live",
+        "India TV",
+        "India TV News"
+      ],
+      "score": 1.85
+    },
+    {
       "id": "9f7d160c7b32",
       "cat": "grid",
       "kind": "news",
@@ -869,6 +830,64 @@
         "Yahoo"
       ],
       "score": 1.72
+    },
+    {
+      "id": "1dc6a3db439f",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Toronto Islands power outage expected to last overnight",
+      "url": "https://www.thestar.com/news/gta/toronto-islands-power-outage-expected-to-last-overnight/article_1da3c39f-2175-45f0-872e-00c02efa44ad.html",
+      "source": "The Star",
+      "publishedAt": "2026-12-14T17:19:00.000Z",
+      "latestAt": "2026-12-15T01:19:00.000Z",
+      "firstSeenAt": "2026-12-15T02:03:26.255Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Star",
+        "Toronto Star"
+      ],
+      "score": 1.71
+    },
+    {
+      "id": "8c730e52a89a",
+      "cat": "grid",
+      "kind": "news",
+      "title": "N.J. live power outage tracker: Gusty winds knock out power to thousands of homes",
+      "url": "https://www.yahoo.com/news/weather-news/articles/n-j-live-power-outage-225249203.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-14T16:00:00.000Z",
+      "latestAt": "2026-12-15T06:20:00.000Z",
+      "firstSeenAt": "2026-12-15T00:48:13.319Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "NJ.com"
+      ],
+      "trending": 200,
+      "trendTerm": "power outage",
+      "score": 1.71
+    },
+    {
+      "id": "88f3af9deb1b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australian supermarket giant Woolworths says supplies disrupted after cyberattack",
+      "url": "https://www.straitstimes.com/asia/australianz/australian-supermarket-giant-woolworths-says-supplies-disrupted-after-cyberattack?ref=latest-headlines",
+      "source": "The Straits Times",
+      "publishedAt": "2026-12-14T15:22:00.000Z",
+      "latestAt": "2026-12-15T05:36:00.000Z",
+      "firstSeenAt": "2026-12-15T05:48:58.343Z",
+      "outlets": 7,
+      "outletNames": [
+        "The Straits Times",
+        "CNA",
+        "Agence France-Presse on MSN",
+        "Barron's",
+        "The New Indian Express on MSN",
+        "France 24",
+        "Japan Today"
+      ],
+      "score": 2.89
     },
     {
       "id": "3c8e6d745e2d",
@@ -1146,24 +1165,6 @@
       "score": 1.89
     },
     {
-      "id": "fc51353c86b4",
-      "cat": "flights",
-      "kind": "news",
-      "title": "IndiGo system outage: Flights back on track, On-Time Performance reaches 90%",
-      "url": "https://www.news9live.com/india/indigo-system-outage-flights-back-on-track-on-time-performance-reaches-90-3033313",
-      "source": "News9Live",
-      "publishedAt": "2026-12-14T19:28:00.000Z",
-      "latestAt": "2026-12-15T12:23:18.000Z",
-      "firstSeenAt": "2026-12-15T12:34:59.542Z",
-      "outlets": 3,
-      "outletNames": [
-        "News9Live",
-        "India TV",
-        "India TV News"
-      ],
-      "score": 1.85
-    },
-    {
       "id": "53ef7a856888",
       "cat": "hacks",
       "kind": "news",
@@ -1333,42 +1334,6 @@
         "KSHB 41 Kansas City",
         "Howl.Link"
       ],
-      "score": 1.71
-    },
-    {
-      "id": "1dc6a3db439f",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Toronto Islands power outage expected to last overnight",
-      "url": "https://www.thestar.com/news/gta/toronto-islands-power-outage-expected-to-last-overnight/article_1da3c39f-2175-45f0-872e-00c02efa44ad.html",
-      "source": "The Star",
-      "publishedAt": "2026-12-14T17:19:00.000Z",
-      "latestAt": "2026-12-15T01:19:00.000Z",
-      "firstSeenAt": "2026-12-15T02:03:26.255Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Star",
-        "Toronto Star"
-      ],
-      "score": 1.71
-    },
-    {
-      "id": "8c730e52a89a",
-      "cat": "grid",
-      "kind": "news",
-      "title": "N.J. live power outage tracker: Gusty winds knock out power to thousands of homes",
-      "url": "https://www.yahoo.com/news/weather-news/articles/n-j-live-power-outage-225249203.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-14T16:00:00.000Z",
-      "latestAt": "2026-12-15T06:20:00.000Z",
-      "firstSeenAt": "2026-12-15T00:48:13.319Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "NJ.com"
-      ],
-      "trending": 200,
-      "trendTerm": "power outage",
       "score": 1.71
     },
     {
@@ -1956,6 +1921,22 @@
       "score": 0.99
     },
     {
+      "id": "55500fbdff18",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Mount Semeru Erupts Four Times Before Dawn, Sending Ash 1.3 km High",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUEFSV2hGUzA1UG1fYm82TVpjNFRGb3Q2alVXckRuVUhIdkI5ejRGZGo0eV90OFUzazh0c3FJcHhpMUQxQXplNkNnTXoxMHhtS3RBQ1ZXdGQwMnluWjJDX25qWjc3OVFUbW8ya2hLLWpqTmhJeDVEd01ldjFFemNrcy1tSFZZamJSR016ZGVNVHZNTXZQdTktWjZQamRLQ1BPV25zaWlGZEk0akxEUUtCLUlTUGpKRVY2TVJxNlVjUU1vUlE?oc=5",
+      "source": "Nature World News",
+      "publishedAt": "2026-12-15T12:54:11.000Z",
+      "latestAt": "2026-12-15T12:54:11.000Z",
+      "firstSeenAt": "2026-12-15T13:50:14.913Z",
+      "outlets": 1,
+      "outletNames": [
+        "Nature World News"
+      ],
+      "score": 0.98
+    },
+    {
       "id": "ffcb81dbca9a",
       "cat": "space",
       "kind": "news",
@@ -2018,6 +1999,22 @@
         "New Atlas"
       ],
       "score": 0.96
+    },
+    {
+      "id": "88e3f4187761",
+      "cat": "ai",
+      "kind": "news",
+      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-15T05:30:00.000Z",
+      "latestAt": "2026-12-15T05:30:00.000Z",
+      "firstSeenAt": "2026-12-15T13:50:14.913Z",
+      "outlets": 1,
+      "outletNames": [
+        "CNBC"
+      ],
+      "score": 0.86
     },
     {
       "id": "1d7640cd11b7",
