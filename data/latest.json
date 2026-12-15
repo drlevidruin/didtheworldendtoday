@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-15T14:35:35.284Z",
+  "buildTime": "2026-12-15T14:50:26.918Z",
   "etDate": "2026-12-15",
-  "etStamp": "2026-12-15 09:35 ET",
+  "etStamp": "2026-12-15 09:50 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -45,14 +45,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 305,
-  "lastSuccessAt": "2026-12-15T14:35:35.284Z",
+  "headlinesRead": 1396,
+  "lastSuccessAt": "2026-12-15T14:50:26.918Z",
   "rollingFallback": false,
   "cats": {
     "weather": 7,
-    "flights": 9,
-    "hacks": 44,
-    "internet": 9,
+    "flights": 11,
+    "hacks": 41,
+    "internet": 10,
     "germs": 7,
     "animals": 4,
     "grid": 5,
@@ -86,7 +86,23 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "EWR",
+          "hub": true,
+          "reason": "other"
+        },
+        {
+          "airport": "TEB",
+          "hub": false,
+          "reason": "other"
+        },
+        {
+          "airport": "LGA",
+          "hub": true,
+          "reason": "other"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 3,
@@ -163,7 +179,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -181,16 +197,16 @@
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "4 of 26 queries failed: HTTP 503 (gave up after 4 failures in a row)",
-      "lastOkAt": "2026-12-15T14:20:17.983Z"
+      "ok": true,
+      "count": 1092,
+      "error": null,
+      "lastOkAt": "2026-12-15T14:50:26.918Z"
     },
     "bing": {
       "ok": true,
       "count": 270,
       "error": null,
-      "lastOkAt": "2026-12-15T14:35:35.284Z"
+      "lastOkAt": "2026-12-15T14:50:26.918Z"
     },
     "gdelt": {
       "ok": false,
@@ -200,39 +216,39 @@
     },
     "hn": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-15T14:35:35.284Z"
+      "lastOkAt": "2026-12-15T14:50:26.918Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T14:35:35.284Z"
+      "lastOkAt": "2026-12-15T14:50:26.918Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T14:35:35.284Z"
+      "lastOkAt": "2026-12-15T14:50:26.918Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T14:35:35.284Z"
+      "lastOkAt": "2026-12-15T14:50:26.918Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-15T14:35:35.284Z"
+      "lastOkAt": "2026-12-15T14:50:26.918Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T14:35:35.284Z"
+      "lastOkAt": "2026-12-15T14:50:26.918Z"
     },
     "x": {
       "ok": true,
@@ -245,13 +261,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T14:35:35.284Z"
+      "lastOkAt": "2026-12-15T14:50:26.918Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T14:35:35.284Z"
+      "lastOkAt": "2026-12-15T14:50:26.918Z"
     }
   },
   "stories": [
@@ -277,6 +293,52 @@
       "score": 5.01
     },
     {
+      "id": "sig:faa-stop:EWR:2026-12-15",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at EWR (other)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-15T14:50:26.918Z",
+      "latestAt": "2026-12-15T14:50:26.918Z",
+      "firstSeenAt": "2026-12-15T14:50:26.918Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "EWR",
+        "hub": true,
+        "nationwide": false,
+        "reason": "other"
+      }
+    },
+    {
+      "id": "sig:faa-stop:LGA:2026-12-15",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at LGA (other)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-15T14:50:26.918Z",
+      "latestAt": "2026-12-15T14:50:26.918Z",
+      "firstSeenAt": "2026-12-15T14:50:26.918Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "LGA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "other"
+      }
+    },
+    {
       "id": "sig:faa-stop:EWR:2026-12-14",
       "cat": "flights",
       "kind": "signal",
@@ -298,83 +360,6 @@
         "nationwide": false,
         "reason": "thunderstorms"
       }
-    },
-    {
-      "id": "sig:faa-stop:JFK:2026-12-14",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at JFK (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-14T23:17:55.620Z",
-      "latestAt": "2026-12-14T23:17:55.620Z",
-      "firstSeenAt": "2026-12-14T23:17:55.620Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "JFK",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "sig:faa-stop:LGA:2026-12-14",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at LGA (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-14T23:02:53.871Z",
-      "latestAt": "2026-12-14T23:02:53.871Z",
-      "firstSeenAt": "2026-12-14T23:02:53.871Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "LGA",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "1afed1b41275",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI-Powered Hackers Breach NASA and Nearly 80 US Agencies",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15aTBfVk1YS0IzOXRoYWxodkF6U3Boalc1NlpULXFfQ0xyWHpSYWd0dVZkejdqYkx2ZVVjN1hnTHdyQVlPV0hveXdtV0VBck8tOTFPV1o4TEJkZDRyZkRlaE9neXlDandZNDRRNQ?oc=5",
-      "source": "SQ Magazine",
-      "publishedAt": "2026-12-14T14:38:59.000Z",
-      "latestAt": "2026-12-15T12:37:49.000Z",
-      "firstSeenAt": "2026-12-15T02:33:27.853Z",
-      "outlets": 16,
-      "outletNames": [
-        "Decrypt",
-        "New York Post",
-        "bloomingbit",
-        "rocketcitynow.com",
-        "Interesting Engineering",
-        "SQ Magazine",
-        "USA Herald",
-        "HotHardware",
-        "CyberSecurityNews",
-        "Cryptopolitan",
-        "GBHackers News",
-        "Cyber Press",
-        "Benzinga",
-        "TradingView",
-        "WinBuzzer",
-        "Dawan Africa"
-      ],
-      "score": 4.01
     },
     {
       "id": "029492a49945",
@@ -415,6 +400,28 @@
       "score": 3.74
     },
     {
+      "id": "c31c50fa0f34",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Sainsbury’s customer data exposed in cyberattack amid wave of hacks against UK firms",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWQwbERlQmpGVHZUYXpJeThsRURodklrX2RtMm12bW1IbDUyWTdmcHd6Zk01MUdqZVlFaUVtOE5JenRpRC1yZ3hldzBaUUhhQklrVXdsd3pSQnk5V0JnU21aR0UwdkpCSHl5S28yUG5Kd3h4bWZnRXN5b29zdGtoWU5Ca0JzeWx4WEtV?oc=5",
+      "source": "The Independent",
+      "publishedAt": "2026-12-15T11:33:16.000Z",
+      "latestAt": "2026-12-15T14:44:46.000Z",
+      "firstSeenAt": "2026-12-15T13:20:08.164Z",
+      "outlets": 7,
+      "outletNames": [
+        "The Independent",
+        "Yahoo",
+        "Reuters",
+        "Yahoo Finance UK",
+        "Yahoo News Singapore",
+        "Anadolu Ajansı",
+        "Retail Systems"
+      ],
+      "score": 3.69
+    },
+    {
       "id": "ea3930989e3c",
       "cat": "weather",
       "kind": "news",
@@ -422,7 +429,7 @@
       "url": "https://www.yahoo.com/news/weather-news/articles/florida-hit-tornado-flooding-rain-104040863.html",
       "source": "Yahoo",
       "publishedAt": "2026-12-14T22:15:00.000Z",
-      "latestAt": "2026-12-15T11:20:00.000Z",
+      "latestAt": "2026-12-15T14:31:00.000Z",
       "firstSeenAt": "2026-12-15T11:04:48.755Z",
       "outlets": 4,
       "outletNames": [
@@ -528,6 +535,52 @@
       "score": 2.37
     },
     {
+      "id": "sig:faa-stop:JFK:2026-12-14",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at JFK (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-14T23:17:55.620Z",
+      "latestAt": "2026-12-14T23:17:55.620Z",
+      "firstSeenAt": "2026-12-14T23:17:55.620Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "JFK",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
+      "id": "sig:faa-stop:LGA:2026-12-14",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at LGA (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-14T23:02:53.871Z",
+      "latestAt": "2026-12-14T23:02:53.871Z",
+      "firstSeenAt": "2026-12-14T23:02:53.871Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "LGA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
       "id": "sig:faa-stop:DCA:2026-12-14",
       "cat": "flights",
       "kind": "signal",
@@ -548,29 +601,6 @@
         "hub": true,
         "nationwide": false,
         "reason": "low ceilings"
-      }
-    },
-    {
-      "id": "sig:faa-stop:MIA:2026-12-14",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at MIA (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-14T15:46:42.625Z",
-      "latestAt": "2026-12-14T15:46:42.625Z",
-      "firstSeenAt": "2026-12-14T15:46:42.625Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "MIA",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
       }
     },
     {
@@ -595,27 +625,6 @@
       "score": 3.54
     },
     {
-      "id": "c31c50fa0f34",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Sainsbury’s customer data exposed in cyberattack amid wave of hacks against UK firms",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWQwbERlQmpGVHZUYXpJeThsRURodklrX2RtMm12bW1IbDUyWTdmcHd6Zk01MUdqZVlFaUVtOE5JenRpRC1yZ3hldzBaUUhhQklrVXdsd3pSQnk5V0JnU21aR0UwdkpCSHl5S28yUG5Kd3h4bWZnRXN5b29zdGtoWU5Ca0JzeWx4WEtV?oc=5",
-      "source": "The Independent",
-      "publishedAt": "2026-12-15T11:33:16.000Z",
-      "latestAt": "2026-12-15T13:39:47.000Z",
-      "firstSeenAt": "2026-12-15T13:20:08.164Z",
-      "outlets": 6,
-      "outletNames": [
-        "The Independent",
-        "Yahoo",
-        "Reuters",
-        "Yahoo Finance UK",
-        "Yahoo News Singapore",
-        "Anadolu Ajansı"
-      ],
-      "score": 3.48
-    },
-    {
       "id": "a773a6da8279",
       "cat": "hacks",
       "kind": "news",
@@ -625,7 +634,7 @@
       "publishedAt": "2026-12-14T22:56:00.000Z",
       "latestAt": "2026-12-15T12:50:10.000Z",
       "firstSeenAt": "2026-12-15T12:34:59.542Z",
-      "outlets": 10,
+      "outlets": 11,
       "outletNames": [
         "TradingView",
         "Investing.com",
@@ -636,9 +645,30 @@
         "U.S. News Money",
         "Charlotte Observer",
         "The Mighty 790 KFGO",
-        "SRN News"
+        "SRN News",
+        "The Lufkin Daily News"
       ],
-      "score": 3.34
+      "score": 3.44
+    },
+    {
+      "id": "9d3091fcf532",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGNvbkR0Y1BxekFWQTNvanhCVE9obThhLVNDMlhVZThhTVdvcG80WWlyelFmUjBCdlNueVFQTW9wR3A5YzBLWDJlRndBd0hyZml6b0ZZOUlVSC1OUUQ0R0tRa3M2N01oSXdfbHg4Z1RKMUNQTndjaFFTLWxLVTUtcG5kcFdWNi04SVNfUW1XUE5oTlFUOVJnYXIzRGFmQ3ZFcjRYcmFQSWJFOHhZY2fSAbMBQVVfeXFMTzl0Zk1na25qY0d5QTd1OUF0TnVzdjhNMy16SVk2akVDaUFrSnNOTnhYNU1rYzZObE1nakpvblhndjFXSE0yV0NXSWNVYVlSWnVuQVRXZXMzUUNPdVB6Z08xSmNQVjF5Wi1ZZFV6SkZkUC1sSEJHbk5BN0dlSXJFdnVCWTBzaXVjSnAyNzRDWTFfbTNvZW1GOFZ0d2hud2JFSHdfeEtwaFg1aXpGYjBkX0Y5Zzg?oc=5",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-15T07:29:12.000Z",
+      "latestAt": "2026-12-15T14:05:00.000Z",
+      "firstSeenAt": "2026-12-15T09:19:31.107Z",
+      "outlets": 5,
+      "outletNames": [
+        "BleepingComputer",
+        "Howl.Link",
+        "Neowin",
+        "Cybernews",
+        "TechRadar"
+      ],
+      "score": 3.22
     },
     {
       "id": "effd5e0d910d",
@@ -749,24 +779,6 @@
       "score": 1.94
     },
     {
-      "id": "fc51353c86b4",
-      "cat": "flights",
-      "kind": "news",
-      "title": "IndiGo system outage: Flights back on track, On-Time Performance reaches 90%",
-      "url": "https://www.news9live.com/india/indigo-system-outage-flights-back-on-track-on-time-performance-reaches-90-3033313",
-      "source": "News9Live",
-      "publishedAt": "2026-12-14T19:28:00.000Z",
-      "latestAt": "2026-12-15T12:23:18.000Z",
-      "firstSeenAt": "2026-12-15T12:34:59.542Z",
-      "outlets": 3,
-      "outletNames": [
-        "News9Live",
-        "India TV",
-        "India TV News"
-      ],
-      "score": 1.85
-    },
-    {
       "id": "9f7d160c7b32",
       "cat": "grid",
       "kind": "news",
@@ -871,24 +883,73 @@
       "score": 1.58
     },
     {
-      "id": "9d3091fcf532",
+      "id": "sig:faa-stop:MIA:2026-12-14",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at MIA (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-14T15:46:42.625Z",
+      "latestAt": "2026-12-14T15:46:42.625Z",
+      "firstSeenAt": "2026-12-14T15:46:42.625Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "MIA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
+      "id": "sig:faa-stop:TEB:2026-12-15",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TEB (other)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-15T14:50:26.918Z",
+      "latestAt": "2026-12-15T14:50:26.918Z",
+      "firstSeenAt": "2026-12-15T14:50:26.918Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TEB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "other"
+      }
+    },
+    {
+      "id": "a618e1726892",
       "cat": "hacks",
       "kind": "news",
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGNvbkR0Y1BxekFWQTNvanhCVE9obThhLVNDMlhVZThhTVdvcG80WWlyelFmUjBCdlNueVFQTW9wR3A5YzBLWDJlRndBd0hyZml6b0ZZOUlVSC1OUUQ0R0tRa3M2N01oSXdfbHg4Z1RKMUNQTndjaFFTLWxLVTUtcG5kcFdWNi04SVNfUW1XUE5oTlFUOVJnYXIzRGFmQ3ZFcjRYcmFQSWJFOHhZY2fSAbMBQVVfeXFMTzl0Zk1na25qY0d5QTd1OUF0TnVzdjhNMy16SVk2akVDaUFrSnNOTnhYNU1rYzZObE1nakpvblhndjFXSE0yV0NXSWNVYVlSWnVuQVRXZXMzUUNPdVB6Z08xSmNQVjF5Wi1ZZFV6SkZkUC1sSEJHbk5BN0dlSXJFdnVCWTBzaXVjSnAyNzRDWTFfbTNvZW1GOFZ0d2hud2JFSHdfeEtwaFg1aXpGYjBkX0Y5Zzg?oc=5",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-15T07:29:12.000Z",
-      "latestAt": "2026-12-15T14:05:00.000Z",
-      "firstSeenAt": "2026-12-15T09:19:31.107Z",
-      "outlets": 5,
+      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+      "source": "NPR",
+      "publishedAt": "2026-12-15T01:30:00.000Z",
+      "latestAt": "2026-12-15T11:29:10.000Z",
+      "firstSeenAt": "2026-12-15T14:05:30.018Z",
+      "outlets": 8,
       "outletNames": [
-        "BleepingComputer",
-        "Howl.Link",
-        "Neowin",
-        "Cybernews",
-        "TechRadar"
+        "NPR",
+        "Audacy",
+        "The Seattle Times",
+        "WJTV",
+        "WNMU-FM",
+        "KAXE",
+        "TelegraphHerald.com",
+        "AP News"
       ],
-      "score": 3.22
+      "score": 3.16
     },
     {
       "id": "3c8e6d745e2d",
@@ -912,28 +973,6 @@
         "Insurance Journal"
       ],
       "score": 3.02
-    },
-    {
-      "id": "a618e1726892",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-      "source": "NPR",
-      "publishedAt": "2026-12-15T01:30:00.000Z",
-      "latestAt": "2026-12-15T11:29:10.000Z",
-      "firstSeenAt": "2026-12-15T14:05:30.018Z",
-      "outlets": 7,
-      "outletNames": [
-        "NPR",
-        "Audacy",
-        "The Seattle Times",
-        "WJTV",
-        "WNMU-FM",
-        "KAXE",
-        "TelegraphHerald.com"
-      ],
-      "score": 3.01
     },
     {
       "id": "88f3af9deb1b",
@@ -994,23 +1033,6 @@
         "San Antonio Express-News"
       ],
       "score": 2.82
-    },
-    {
-      "id": "d20c30dd1736",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZjR1bDNwYUhjcGtxanlNZWhNRzVpUTJYSzF2ZkNpNzFHaVpEeEpiY3NJYzlWV25vSlhWRm4xa2dKRnkydGZGU0JfZVYxQm5iZmVsZlhEVVpSQ2QyRU56QTZTemRDZXV3Y0c2OG9LYWdWd1k2eGdGc0lCLVRmam54TFV5VkpXbmhjaE9EOVNFUXk4TENJdjBZZUwySWpEMzczYzlwbA?oc=5",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-15T14:01:02.000Z",
-      "latestAt": "2026-12-15T14:14:34.000Z",
-      "firstSeenAt": "2026-12-15T14:05:30.018Z",
-      "outlets": 2,
-      "outletNames": [
-        "Decrypt",
-        "Crypto Briefing"
-      ],
-      "score": 2.8
     },
     {
       "id": "d8997417e624",
@@ -1123,6 +1145,23 @@
       "score": 2.44
     },
     {
+      "id": "d20c30dd1736",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+      "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-15T06:01:00.000Z",
+      "latestAt": "2026-12-15T14:14:34.000Z",
+      "firstSeenAt": "2026-12-15T14:05:30.018Z",
+      "outlets": 2,
+      "outletNames": [
+        "Decrypt",
+        "Crypto Briefing"
+      ],
+      "score": 2.42
+    },
+    {
       "id": "388b763ead50",
       "cat": "hacks",
       "kind": "news",
@@ -1174,6 +1213,24 @@
         "TechRadar"
       ],
       "score": 1.92
+    },
+    {
+      "id": "fc51353c86b4",
+      "cat": "flights",
+      "kind": "news",
+      "title": "IndiGo system outage: Flights back on track, On-Time Performance reaches 90%",
+      "url": "https://www.news9live.com/india/indigo-system-outage-flights-back-on-track-on-time-performance-reaches-90-3033313",
+      "source": "News9Live",
+      "publishedAt": "2026-12-14T19:28:00.000Z",
+      "latestAt": "2026-12-15T12:23:18.000Z",
+      "firstSeenAt": "2026-12-15T12:34:59.542Z",
+      "outlets": 3,
+      "outletNames": [
+        "News9Live",
+        "India TV",
+        "India TV News"
+      ],
+      "score": 1.85
     },
     {
       "id": "53ef7a856888",
@@ -1398,23 +1455,6 @@
       "score": 1.58
     },
     {
-      "id": "1c30ae82caaa",
-      "cat": "flights",
-      "kind": "news",
-      "title": "MCO ground stop lifted, flight delays and can­cel­la­tions remain as severe weather continues",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hcXZTZjVvby1zWThZSEtSbmhOV0tZcDFtSWYwT3N2ZTZtYk9aUnNoME5ZYWMzZlZsUGNYLVpaMDk1TjBfVHMxdndYSGZla3JmRy1YWHdiejFUSGRsOVFhOExxNWZnNnB0UUZlSVh5MXEwakg2ajg5NkhHUEJWUQ?oc=5",
-      "source": "Spectrum News 13",
-      "publishedAt": "2026-12-14T14:36:00.000Z",
-      "latestAt": "2026-12-14T15:34:49.000Z",
-      "firstSeenAt": "2026-12-15T03:48:38.611Z",
-      "outlets": 2,
-      "outletNames": [
-        "Spectrum News 13",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.56
-    },
-    {
       "id": "dea24d076874",
       "cat": "internet",
       "kind": "news",
@@ -1583,6 +1623,22 @@
       "score": 1.39
     },
     {
+      "id": "a9cc9e02aa79",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RFVmU4MUNVQTgxaHBPb2gwajZqZldxaDRfenp1bUFsZnJ5Rjk2dnNGdzNWSFVGdDNYX0NvSnUyZkJQNHNGcEZUdHdXWm1nZ1RtTWRsNmFLRC1TTEpSLWtPY0YwOUdxY2s5ckNTWGdtV1JRZTFoTkJMOGsteDhIYktlemJLaUh4T1ZjaWw0TVFSZkEybEkwTw?oc=5",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-15T13:59:00.000Z",
+      "latestAt": "2026-12-15T13:59:00.000Z",
+      "firstSeenAt": "2026-12-15T14:50:26.918Z",
+      "outlets": 1,
+      "outletNames": [
+        "The New York Times"
+      ],
+      "score": 1.38
+    },
+    {
       "id": "861d7d12f8cc",
       "cat": "flights",
       "kind": "news",
@@ -1597,6 +1653,22 @@
         "IndianEagle"
       ],
       "score": 1.38
+    },
+    {
+      "id": "2483e2035868",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Akira ransomware group disrupted in global operation",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOUtpQUFVUDFETm9MR0VPSU5yLXVGYi1SMEtnb28wdk1ybjlUVWdnUEVLUHZPUXFHamhTcENCc3Q2azl1VnV4Ri1sdVBrcERPRWdITTdZMXh1NG5YZE9KOFNGcm12NWZSSDk0aGpOQU95MEdRQzMxZnVEaHc1WUsybm9tejJqTHpEOWJUa0hURzEzUnpyVnhLcEtVeHlPWUYyYjItTg?oc=5",
+      "source": "IT Pro",
+      "publishedAt": "2026-12-15T13:10:21.000Z",
+      "latestAt": "2026-12-15T13:10:21.000Z",
+      "firstSeenAt": "2026-12-15T14:50:26.918Z",
+      "outlets": 1,
+      "outletNames": [
+        "IT Pro"
+      ],
+      "score": 1.36
     },
     {
       "id": "d2c1222dc805",
@@ -1732,54 +1804,6 @@
         "India.com"
       ],
       "score": 1.28
-    },
-    {
-      "id": "6d036fb4b80f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DoorDash suffers massive data breach, with 270 million customers affected",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4SXlLTzZCUEc5aTJLbG56bWpwcjlOa0FtblZJTEJ5TW5BTmtaT1RQdkNzaVU3YTIxZGw2V0lCYmdpTGpRYnpUVEdZNWc5WFQ1ZjhLazFJQXBXQQ?oc=5",
-      "source": "Mashable",
-      "publishedAt": "2026-12-14T22:33:45.000Z",
-      "latestAt": "2026-12-14T22:33:45.000Z",
-      "firstSeenAt": "2026-12-15T04:18:48.109Z",
-      "outlets": 1,
-      "outletNames": [
-        "Mashable"
-      ],
-      "score": 1.27
-    },
-    {
-      "id": "c84984b2ac1c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "All the major organisations hit by recent cyber attacks",
-      "url": "https://www.msn.com/en-ca/news/other/all-the-major-organisations-hit-by-recent-cyber-attacks/ar-AA2hDzli",
-      "source": "The Independent on MSN",
-      "publishedAt": "2026-12-15T06:14:44.000Z",
-      "latestAt": "2026-12-15T06:14:44.000Z",
-      "firstSeenAt": "2026-12-15T14:35:35.284Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Independent on MSN"
-      ],
-      "score": 1.21
-    },
-    {
-      "id": "8b2df2333222",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Global Law Enforcement Disrupts Massive Akira Ransomware Network",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXlUaWN3MjlPUVctbGJjakVWMThyejg1amo1eDZoTm5pZVlKeU81RjdWOXpxUWZKcS14RlFSN191a24tWEdOQUhKLUZleTRrV3NaZ1Q1YVQxSDgxUjhfMGhYNUk5bm5DUVIwaXVSN2ZidmxtMWhKTFlnbHZlOFB6eWhZSmtNalBGTVBob2hyR2ZkS2FvZldSX2xaemtrNXlqUlhERW9jeE1xdUxIZE9BNlpMRnU4Zw?oc=5",
-      "source": "Security Today",
-      "publishedAt": "2026-12-14T20:06:58.000Z",
-      "latestAt": "2026-12-14T20:06:58.000Z",
-      "firstSeenAt": "2026-12-15T04:18:48.109Z",
-      "outlets": 1,
-      "outletNames": [
-        "Security Today"
-      ],
-      "score": 1.21
     },
     {
       "id": "ea8978264a36",
