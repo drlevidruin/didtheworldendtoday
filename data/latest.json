@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-15T20:14:04.920Z",
+  "buildTime": "2026-12-15T20:29:07.117Z",
   "etDate": "2026-12-15",
-  "etStamp": "2026-12-15 15:14 ET",
+  "etStamp": "2026-12-15 15:29 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -44,12 +44,12 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1398,
-  "lastSuccessAt": "2026-12-15T20:14:04.920Z",
+  "headlinesRead": 1383,
+  "lastSuccessAt": "2026-12-15T20:29:07.117Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 48,
-    "flights": 13,
+    "hacks": 49,
+    "flights": 12,
     "weather": 6,
     "internet": 6,
     "germs": 7,
@@ -181,15 +181,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1089,
+      "count": 1099,
       "error": null,
-      "lastOkAt": "2026-12-15T20:14:04.920Z"
+      "lastOkAt": "2026-12-15T20:29:07.117Z"
     },
     "bing": {
       "ok": true,
-      "count": 278,
-      "error": null,
-      "lastOkAt": "2026-12-15T20:14:04.920Z"
+      "count": 253,
+      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-15T20:29:07.117Z"
     },
     "gdelt": {
       "ok": false,
@@ -201,37 +201,37 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-15T20:14:04.920Z"
+      "lastOkAt": "2026-12-15T20:29:07.117Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T20:14:04.920Z"
+      "lastOkAt": "2026-12-15T20:29:07.117Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T20:14:04.920Z"
+      "lastOkAt": "2026-12-15T20:29:07.117Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T20:14:04.920Z"
+      "lastOkAt": "2026-12-15T20:29:07.117Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T20:14:04.920Z"
+      "lastOkAt": "2026-12-15T20:29:07.117Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T20:14:04.920Z"
+      "lastOkAt": "2026-12-15T20:29:07.117Z"
     },
     "x": {
       "ok": true,
@@ -244,13 +244,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T20:14:04.920Z"
+      "lastOkAt": "2026-12-15T20:29:07.117Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T20:14:04.920Z"
+      "lastOkAt": "2026-12-15T20:29:07.117Z"
     }
   },
   "stories": [
@@ -578,29 +578,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:DCA:2026-12-14",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at DCA (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-14T20:17:24.653Z",
-      "latestAt": "2026-12-14T20:17:24.653Z",
-      "firstSeenAt": "2026-12-14T20:17:24.653Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "DCA",
-        "hub": true,
-        "nationwide": false,
-        "reason": "low ceilings"
-      }
-    },
-    {
       "id": "c31c50fa0f34",
       "cat": "hacks",
       "kind": "news",
@@ -646,6 +623,29 @@
         "Cybersecurity Dive"
       ],
       "score": 3.56
+    },
+    {
+      "id": "sig:faa-stop:SJC:2026-12-15",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SJC (low ceilings)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-15T17:43:44.064Z",
+      "latestAt": "2026-12-15T17:43:44.064Z",
+      "firstSeenAt": "2026-12-15T17:43:44.064Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SJC",
+        "hub": false,
+        "nationwide": false,
+        "reason": "low ceilings"
+      }
     },
     {
       "id": "3c8e6d745e2d",
@@ -881,29 +881,6 @@
       "score": 1.4
     },
     {
-      "id": "sig:faa-stop:SJC:2026-12-15",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SJC (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-15T17:43:44.064Z",
-      "latestAt": "2026-12-15T17:43:44.064Z",
-      "firstSeenAt": "2026-12-15T17:43:44.064Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SJC",
-        "hub": false,
-        "nationwide": false,
-        "reason": "low ceilings"
-      }
-    },
-    {
       "id": "sig:faa-stop:SDL:2026-12-15",
       "cat": "flights",
       "kind": "signal",
@@ -991,25 +968,6 @@
       "score": 2.63
     },
     {
-      "id": "388b763ead50",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Multinational operation disrupts Akira ransomware group",
-      "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/multinational-operation-disrupts-akira-ransomware-group/",
-      "source": "Honolulu Star-Advertiser",
-      "publishedAt": "2026-12-14T21:05:00.000Z",
-      "latestAt": "2026-12-15T19:14:20.000Z",
-      "firstSeenAt": "2026-12-15T04:48:50.636Z",
-      "outlets": 4,
-      "outletNames": [
-        "Howl.Link",
-        "Reuters",
-        "Honolulu Star-Advertiser",
-        "The HIPAA Journal"
-      ],
-      "score": 2.61
-    },
-    {
       "id": "d8997417e624",
       "cat": "hacks",
       "kind": "news",
@@ -1056,7 +1014,7 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR01KTFExLVEzRklwMVVFbFl2S1hPOHFFSzFpZUwxSGVGdG5YUUF4bk1JdVhqT3lGVjBSOHY3T1ZHZ0x5endZMjdSQWpBYkk5ZnExdFJIazlUa2FUTi1xeTBDc1htajZvem5ZQmV3WnJac2EzUnI2aDNoNEt6Qmd6WnBDcU4yR1ZWN0lGaExiUXM2TXR3?oc=5",
       "source": "TechCrunch",
       "publishedAt": "2026-12-15T14:28:43.000Z",
-      "latestAt": "2026-12-15T19:42:54.000Z",
+      "latestAt": "2026-12-15T20:07:28.000Z",
       "firstSeenAt": "2026-12-15T15:50:38.102Z",
       "outlets": 3,
       "outletNames": [
@@ -1849,6 +1807,38 @@
       "score": 1.3
     },
     {
+      "id": "4733f69af579",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Global ransomware ring busted by FBI",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWGt4RWt4cjhXOVNQSGxhZGdLNFJhSmhmWldIMDlmTVBCOEZFcXR2RFFrSTVZbVpCcHdKMFo2YzBTQkZuaHdNRXpjMmVMQ1FjazRDck1Pd0JRRVU0a2ZvdGtaUThSNEVjYno3QVlIYkRpdEhpbVZrT1E2ZGs3MWEyc2VnZUVCRmdoVjZMNTA4WUFvRjd3WnNHWDVhMmVBRmFQb0J2a1Foc1J2UHRMTXlCdkZ3?oc=5",
+      "source": "KVUE",
+      "publishedAt": "2026-12-14T23:21:41.000Z",
+      "latestAt": "2026-12-14T23:21:41.000Z",
+      "firstSeenAt": "2026-12-15T03:48:38.611Z",
+      "outlets": 1,
+      "outletNames": [
+        "KVUE"
+      ],
+      "score": 1.3
+    },
+    {
+      "id": "6d036fb4b80f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DoorDash suffers massive data breach, with 270 million customers affected",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4SXlLTzZCUEc5aTJLbG56bWpwcjlOa0FtblZJTEJ5TW5BTmtaT1RQdkNzaVU3YTIxZGw2V0lCYmdpTGpRYnpUVEdZNWc5WFQ1ZjhLazFJQXBXQQ?oc=5",
+      "source": "Mashable",
+      "publishedAt": "2026-12-14T22:33:45.000Z",
+      "latestAt": "2026-12-14T22:33:45.000Z",
+      "firstSeenAt": "2026-12-15T04:18:48.109Z",
+      "outlets": 1,
+      "outletNames": [
+        "Mashable"
+      ],
+      "score": 1.27
+    },
+    {
       "id": "ea8978264a36",
       "cat": "earth",
       "kind": "news",
@@ -1863,6 +1853,38 @@
         "Tread The Globe on MSN"
       ],
       "score": 1.19
+    },
+    {
+      "id": "e7ef19dd68ea",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage has fishy explanation",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50WktjVXhOUVNKUUUyUWZRb3pOMm1wdUkxeDhJeUVMZ3VSd1h6Y0RvNkJqQ19NckYxVk5CT0M4eEc2eERmWEF2eENmdTZhVG1HdmRlMWpoZXU2cEdYNVBvcmd2M19FazRHV05RU2RYT0luZHFXci1tMQ?oc=5",
+      "source": "Business Insurance",
+      "publishedAt": "2026-12-15T20:27:07.000Z",
+      "latestAt": "2026-12-15T20:27:07.000Z",
+      "firstSeenAt": "2026-12-15T20:29:07.117Z",
+      "outlets": 1,
+      "outletNames": [
+        "Business Insurance"
+      ],
+      "score": 1
+    },
+    {
+      "id": "2802f94e7047",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Apple Options Tracked Realized Volatility During Market Selloff",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42UTJhM0dBX0Fad2JVSXIyNmVvdGdvY0dIcXRyaGZoY05SbFE0c3dXQnVXaGt3a09HZ1M2NWtqRnNJTFowRmlvWnd1TEw1SE9ubW9XdTlkUTVVQQ?oc=5",
+      "source": "www.tokenpost.com",
+      "publishedAt": "2026-12-15T20:16:26.000Z",
+      "latestAt": "2026-12-15T20:16:26.000Z",
+      "firstSeenAt": "2026-12-15T20:29:07.117Z",
+      "outlets": 1,
+      "outletNames": [
+        "www.tokenpost.com"
+      ],
+      "score": 1
     },
     {
       "id": "97b97d2dcafb",
@@ -1881,22 +1903,6 @@
       "score": 1
     },
     {
-      "id": "05afdfa7c480",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin falls below $44,000 as crypto market selloff intensifies | The Moon Show",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE95Y0JYenltX0VFRkF6OVZyOUdPVXpqNlBoZmtFdHFsWVk3d3ZGREIwQnhmczhoSy1FMDUw?oc=5",
-      "source": "Howl.Link",
-      "publishedAt": "2026-12-15T07:31:34.000Z",
-      "latestAt": "2026-12-15T07:31:34.000Z",
-      "firstSeenAt": "2026-12-15T07:33:06.084Z",
-      "outlets": 1,
-      "outletNames": [
-        "Howl.Link"
-      ],
-      "score": 1
-    },
-    {
       "id": "79c2cc03882e",
       "cat": "ai",
       "kind": "news",
@@ -1911,22 +1917,6 @@
         "Digital Boom"
       ],
       "score": 1
-    },
-    {
-      "id": "1f499ee62f08",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Eskom announces a 9-hour power outage in parts of Gauteng on Friday",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3VGTksxQWlZenhqWGNvQ255d1NIZEx4dFVNcUloMld1QVZDckZweGJINk9pcDhLMzBRdUNFc2dLZzIwMXFYNkx6Wk0wclYycE5WUFZ0bkdHN0pxWFZCOXRQX0h4VncycDlGMGhtNmJfTXA5emc4dUhCaFg1dEV0TmpoSUltbnJKMEVEc1FNSThLUm1ySDdPWWZWVDRJS2ExLTNBbC1oN1NCZWc?oc=5",
-      "source": "The South African",
-      "publishedAt": "2026-12-15T19:08:46.000Z",
-      "latestAt": "2026-12-15T19:08:46.000Z",
-      "firstSeenAt": "2026-12-15T19:44:00.624Z",
-      "outlets": 1,
-      "outletNames": [
-        "The South African"
-      ],
-      "score": 0.99
     },
     {
       "id": "f40ec0f53884",
@@ -1952,7 +1942,7 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ2REMG5oenNsWEQyT3JURll5b1BsUFJNcjFrTWJiMlRXVEtNSENOdmxFWHl1c0VfcWcwaEVLc2ljLXUtLWZPcjluaDRsVDVqQmZlMTI2YjdpX2tlRmtaVi1NSzROeE5IMXpCR3hHbllFX3FySjhIR2lOeUlDYlU0OXVGZWQ?oc=5",
       "source": "Volcano Discovery",
       "publishedAt": "2026-12-15T13:35:45.000Z",
-      "latestAt": "2026-12-15T13:35:45.000Z",
+      "latestAt": "2026-12-15T20:17:21.000Z",
       "firstSeenAt": "2026-12-15T14:05:30.018Z",
       "outlets": 1,
       "outletNames": [
