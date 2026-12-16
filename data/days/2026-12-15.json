@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "score": 60,
+  "score": 54,
   "fired": [
     "flights",
     "hacks",
@@ -9,8 +9,7 @@
     "markets",
     "grid",
     "germs",
-    "weather",
-    "animals"
+    "weather"
   ],
   "bumps": [
     {
@@ -19,7 +18,7 @@
       "points": 6
     }
   ],
-  "change": -12,
+  "change": -18,
   "stories": [
     {
       "id": "029492a49945",
@@ -43,6 +42,52 @@
       "score": 4.53
     },
     {
+      "id": "sig:faa-stop:DCA:2026-12-15",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at DCA (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-15T23:59:38.400Z",
+      "latestAt": "2026-12-15T23:59:38.400Z",
+      "firstSeenAt": "2026-12-15T23:59:38.400Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "DCA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
+      "id": "sig:faa-stop:IAD:2026-12-15",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at IAD (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-15T23:59:38.400Z",
+      "latestAt": "2026-12-15T23:59:38.400Z",
+      "firstSeenAt": "2026-12-15T23:59:38.400Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "IAD",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
+    },
+    {
       "id": "sig:faa-stop:EWR:2026-12-15",
       "cat": "flights",
       "kind": "signal",
@@ -63,52 +108,6 @@
         "hub": true,
         "nationwide": false,
         "reason": "other"
-      }
-    },
-    {
-      "id": "sig:faa-stop:LGA:2026-12-15",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at LGA (other)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-15T14:50:26.918Z",
-      "latestAt": "2026-12-15T14:50:26.918Z",
-      "firstSeenAt": "2026-12-15T14:50:26.918Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "LGA",
-        "hub": true,
-        "nationwide": false,
-        "reason": "other"
-      }
-    },
-    {
-      "id": "sig:faa-stop:SJC:2026-12-15",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SJC (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-15T17:43:44.064Z",
-      "latestAt": "2026-12-15T17:43:44.064Z",
-      "firstSeenAt": "2026-12-15T17:43:44.064Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SJC",
-        "hub": false,
-        "nationwide": false,
-        "reason": "low ceilings"
       }
     },
     {
@@ -277,6 +276,52 @@
       "score": 2.22
     },
     {
+      "id": "sig:faa-stop:LGA:2026-12-15",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at LGA (other)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-15T14:50:26.918Z",
+      "latestAt": "2026-12-15T14:50:26.918Z",
+      "firstSeenAt": "2026-12-15T14:50:26.918Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "LGA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "other"
+      }
+    },
+    {
+      "id": "sig:faa-stop:SJC:2026-12-15",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SJC (low ceilings)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-15T17:43:44.064Z",
+      "latestAt": "2026-12-15T17:43:44.064Z",
+      "firstSeenAt": "2026-12-15T17:43:44.064Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SJC",
+        "hub": false,
+        "nationwide": false,
+        "reason": "low ceilings"
+      }
+    },
+    {
       "id": "sig:faa-stop:SDL:2026-12-15",
       "cat": "flights",
       "kind": "signal",
@@ -297,29 +342,6 @@
         "hub": false,
         "nationwide": false,
         "reason": "disabled aircraft on the runway"
-      }
-    },
-    {
-      "id": "sig:faa-stop:TEB:2026-12-15",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at TEB (other)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-15T14:50:26.918Z",
-      "latestAt": "2026-12-15T14:50:26.918Z",
-      "firstSeenAt": "2026-12-15T14:50:26.918Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "TEB",
-        "hub": false,
-        "nationwide": false,
-        "reason": "other"
       }
     },
     {
@@ -454,24 +476,6 @@
       "score": 2.05
     },
     {
-      "id": "eb157fdf6327",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Wolf escapes enclosure at zoo in Japan",
-      "url": "https://www.upi.com/Odd_News/2026/12/15/japan-tama-zoological-park-wolf-escape/6581797343126/",
-      "source": "UPI",
-      "publishedAt": "2026-12-14T23:57:00.000Z",
-      "latestAt": "2026-12-15T08:19:00.000Z",
-      "firstSeenAt": "2026-12-15T14:20:17.983Z",
-      "outlets": 3,
-      "outletNames": [
-        "UPI",
-        "VnExpress International",
-        "The Straits Times"
-      ],
-      "score": 1.97
-    },
-    {
       "id": "40a973b3103d",
       "cat": "germs",
       "kind": "news",
@@ -487,23 +491,6 @@
         "Nature World News"
       ],
       "score": 1.96
-    },
-    {
-      "id": "5440e8c3f986",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Oklahoma tests Grand Lake water for bird flu amid waterbird die-off",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEVjUxRlNEVG5NWF9heW9FQjV6c2l6ZjNWTUhKMzIwTTMtQ2dnUXRVaDAtd3FmZ08waUdDSlkyZ2RXNWJuaTNycjhLc0Vkdl9YdlhZV1VlNmJCTEwxN2xwMGVWMmxaZDNBNWJyYWl5U1AxbC0tSVlzVFNuRTQ?oc=5",
-      "source": "Yahoo News UK",
-      "publishedAt": "2026-12-14T23:54:00.000Z",
-      "latestAt": "2026-12-14T23:54:00.000Z",
-      "firstSeenAt": "2026-12-15T01:48:18.394Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo News UK",
-        "The Cool Down"
-      ],
-      "score": 1.94
     },
     {
       "id": "258f43806581",
@@ -557,23 +544,6 @@
       "score": 1.79
     },
     {
-      "id": "fc51353c86b4",
-      "cat": "flights",
-      "kind": "news",
-      "title": "IndiGo system outage: Flights back on track, On-Time Performance reaches 90%",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcWtqWjdQNmxjQlNkVGQyRDc3Zzl1ZjJZUEZyUHVZT2g0azY2T1FsNHNYWlVMdEZZdk56cUs1NVZUcmtIODItYzYxTjlXUmV3ZVJhMHhhMHYzUE91eVNsZ0pDamVpM2VWcEljQlIwX1VoY3pfUGJHaUJLS0RtNWpMeTZCTFk4dlFwSUdmRTA3Y0VnYWROMGlZT05JMk9Fck51QWMzSFRUT3NRcVZtaXRkNGpCY9IBuAFBVV95cUxPYVNsRmJ5bHEyUldPR2kyWkFYRWhIMERJbG5Da0QtSktpdllUTmZCNmJvcTB1NVNBUHBvS1NIcGVybEdiblFKTkRtZ1VYYks3R0VEZmd5SDlwcG8xdkp6UENwbERXRXVieTg0VlpLUE54aFFLbkpXRzlJRGRmY3cxTmNaN3NDZmtUaVAxekpXR09RT0hObnFiWHhsYUpXM1ozZkVuR1ZIZm5ZNFdNcUUtWklUd3h2M0ZO?oc=5",
-      "source": "News9live",
-      "publishedAt": "2026-12-15T11:56:05.000Z",
-      "latestAt": "2026-12-15T12:23:18.000Z",
-      "firstSeenAt": "2026-12-15T19:44:00.624Z",
-      "outlets": 2,
-      "outletNames": [
-        "News9live",
-        "India TV News"
-      ],
-      "score": 1.74
-    },
-    {
       "id": "2e061fd5d554",
       "cat": "grid",
       "kind": "news",
@@ -606,6 +576,65 @@
         "24/7 Wall St."
       ],
       "score": 1.72
+    },
+    {
+      "id": "d6df6287a6d3",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Live Florida updates: Tornado damages homes. Expect flight delays today",
+      "url": "https://www.detroitnews.com/story/weather/2026/12/15/florida-news-updates-today-tuesday-december-15--live/93237551007/",
+      "source": "The Detroit News",
+      "publishedAt": "2026-12-15T06:38:00.000Z",
+      "latestAt": "2026-12-15T07:09:00.000Z",
+      "firstSeenAt": "2026-12-15T15:05:27.985Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Detroit News",
+        "USA TODAY"
+      ],
+      "score": 1.72,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
+    },
+    {
+      "id": "8ac2cedbce55",
+      "cat": "grid",
+      "kind": "news",
+      "title": "About 800 customers without power near central Laredo",
+      "url": "https://www.msn.com/en-us/news/other/about-800-customers-without-power-near-central-laredo/ar-AA2jB8sP",
+      "source": "KGNS-TV on MSN",
+      "publishedAt": "2026-12-15T05:41:37.000Z",
+      "latestAt": "2026-12-15T13:41:00.000Z",
+      "firstSeenAt": "2026-12-15T14:05:30.018Z",
+      "outlets": 2,
+      "outletNames": [
+        "KGNS-TV on MSN",
+        "KGNS"
+      ],
+      "score": 1.72
+    },
+    {
+      "id": "sig:faa-stop:TEB:2026-12-15",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at TEB (other)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-15T14:50:26.918Z",
+      "latestAt": "2026-12-15T14:50:26.918Z",
+      "firstSeenAt": "2026-12-15T14:50:26.918Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "TEB",
+        "hub": false,
+        "nationwide": false,
+        "reason": "other"
+      }
     },
     {
       "id": "29225d40f2d0",
@@ -701,6 +730,26 @@
         "Yahoo News Singapore"
       ],
       "score": 2.58
+    },
+    {
+      "id": "32173db83819",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Reportedly Exploit Microsoft Flaw to Target Over 80 US Government Servers in 13 Hours: NASA, DOE",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNV2VjN0FLTWYzT0JQanhzUFRScTdzM2FQLS10R3F2d0JFT1NPbU4xMnJyYzNoOFFFVHF1NEhPU3E5aDlYU3pFMjNNa0JTU0NPQlZhR0V5QjNaS2tjWnNtdlRSUUVtbHpBbXJzQXM2YzgxRUtOUEgwclFNMVl2eWJoNnZpc2NjY2hTdmxHUjlWUjlUQ08waFJOQ3dKS1oxMG9iRXhCYW16c0RGX3l2cVlhMVJyOUk0YVR1OVlsazBDYjFnWFQ4QTd1OG84QWJnN01MdlpHOGlSRTdhdTlFZXBUMjFqMk5ldmN4ck5md2VwQjUzcU9fLW1ZaHcwbldyUQ?oc=5",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-15T10:25:40.000Z",
+      "latestAt": "2026-12-15T12:37:49.000Z",
+      "firstSeenAt": "2026-12-15T23:59:38.400Z",
+      "outlets": 5,
+      "outletNames": [
+        "Benzinga",
+        "TradingView",
+        "WinBuzzer",
+        "Howl.Link",
+        "Dawan Africa"
+      ],
+      "score": 2.57
     },
     {
       "id": "e1762a9da821",
@@ -982,6 +1031,23 @@
       "score": 1.75
     },
     {
+      "id": "fc51353c86b4",
+      "cat": "flights",
+      "kind": "news",
+      "title": "IndiGo system outage: Flights back on track, On-Time Performance reaches 90%",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcWtqWjdQNmxjQlNkVGQyRDc3Zzl1ZjJZUEZyUHVZT2g0azY2T1FsNHNYWlVMdEZZdk56cUs1NVZUcmtIODItYzYxTjlXUmV3ZVJhMHhhMHYzUE91eVNsZ0pDamVpM2VWcEljQlIwX1VoY3pfUGJHaUJLS0RtNWpMeTZCTFk4dlFwSUdmRTA3Y0VnYWROMGlZT05JMk9Fck51QWMzSFRUT3NRcVZtaXRkNGpCY9IBuAFBVV95cUxPYVNsRmJ5bHEyUldPR2kyWkFYRWhIMERJbG5Da0QtSktpdllUTmZCNmJvcTB1NVNBUHBvS1NIcGVybEdiblFKTkRtZ1VYYks3R0VEZmd5SDlwcG8xdkp6UENwbERXRXVieTg0VlpLUE54aFFLbkpXRzlJRGRmY3cxTmNaN3NDZmtUaVAxekpXR09RT0hObnFiWHhsYUpXM1ozZkVuR1ZIZm5ZNFdNcUUtWklUd3h2M0ZO?oc=5",
+      "source": "News9live",
+      "publishedAt": "2026-12-15T11:56:05.000Z",
+      "latestAt": "2026-12-15T12:23:18.000Z",
+      "firstSeenAt": "2026-12-15T19:44:00.624Z",
+      "outlets": 2,
+      "outletNames": [
+        "News9live",
+        "India TV News"
+      ],
+      "score": 1.74
+    },
+    {
       "id": "0017df5ab32d",
       "cat": "hacks",
       "kind": "news",
@@ -1046,42 +1112,6 @@
       "outletNames": [
         "Yahoo Finance",
         "Investing.com"
-      ],
-      "score": 1.72
-    },
-    {
-      "id": "d6df6287a6d3",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Live Florida updates: Tornado damages homes. Expect flight delays today",
-      "url": "https://www.detroitnews.com/story/weather/2026/12/15/florida-news-updates-today-tuesday-december-15--live/93237551007/",
-      "source": "The Detroit News",
-      "publishedAt": "2026-12-15T06:38:00.000Z",
-      "latestAt": "2026-12-15T07:09:00.000Z",
-      "firstSeenAt": "2026-12-15T15:05:27.985Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Detroit News",
-        "USA TODAY"
-      ],
-      "score": 1.72,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
-      "id": "8ac2cedbce55",
-      "cat": "grid",
-      "kind": "news",
-      "title": "About 800 customers without power near central Laredo",
-      "url": "https://www.msn.com/en-us/news/other/about-800-customers-without-power-near-central-laredo/ar-AA2jB8sP",
-      "source": "KGNS-TV on MSN",
-      "publishedAt": "2026-12-15T05:41:37.000Z",
-      "latestAt": "2026-12-15T13:41:00.000Z",
-      "firstSeenAt": "2026-12-15T14:05:30.018Z",
-      "outlets": 2,
-      "outletNames": [
-        "KGNS-TV on MSN",
-        "KGNS"
       ],
       "score": 1.72
     },
@@ -1201,23 +1231,6 @@
       "outletNames": [
         "Newspoint on MSN",
         "The Siasat Daily"
-      ],
-      "score": 1.71
-    },
-    {
-      "id": "c03f35f867af",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "'Been scrambling ever since': Kansas unemployment website still offline a week after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUmg4bWNKbTBJbkVPLURhV0daclF3dmk5dUFaT3NFTVd6aGhoWTRtd2NpT0J5eFFEOF82U0MzMmdhVHA2MjlyRUJTZjMtODZUaG1fUGt4YUE4Nk5xZWRLTzk3Z3dmbFBwMk5SZU8xNThPRWh4YzctYkFJZ3M3WGUzU0t0NE5jZkFOSzBZdk9icV9FYk51aE00blNHekNMdm5IRHBFY052bTlTellzUG9zb0VlcHMtVkVDUG9QcnBnVUJDeWFaby1DYXFhOTJZenRYWEt0ZmtSeGdSRjVmNVVWcVQzXzAwRHc?oc=5",
-      "source": "KSHB 41 Kansas City",
-      "publishedAt": "2026-12-14T23:49:12.000Z",
-      "latestAt": "2026-12-15T05:49:12.000Z",
-      "firstSeenAt": "2026-12-15T08:34:25.441Z",
-      "outlets": 2,
-      "outletNames": [
-        "KSHB 41 Kansas City",
-        "Howl.Link"
       ],
       "score": 1.71
     },
@@ -1439,6 +1452,22 @@
       "score": 1.4
     },
     {
+      "id": "5d71aab7c97a",
+      "cat": "weather",
+      "kind": "news",
+      "title": "New Hampshire cities saw record-high temperatures Tuesday",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUGhGc1VIRDFXbkx1cC04WjhtekxyVWV1OHpTdE0wSXpEUzNZLWs0dC16Y0ZPdUtuMGRkeUE1OUpXdlJiek1tUWF6cG4yLW1tLUxsQVBsdTRIdWYwWEF6bVdZU0hKWkRKQ1NxclVXZUF3WTdVdzVfNmRkRXJmTThNX1Q2Z3Z2TW5NcDQyaw?oc=5",
+      "source": "WMUR",
+      "publishedAt": "2026-12-15T23:43:00.000Z",
+      "latestAt": "2026-12-15T23:43:00.000Z",
+      "firstSeenAt": "2026-12-15T23:59:38.400Z",
+      "outlets": 1,
+      "outletNames": [
+        "WMUR"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "07e624623374",
       "cat": "internet",
       "kind": "news",
@@ -1621,34 +1650,18 @@
       "score": 1.25
     },
     {
-      "id": "bd981bbc9298",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Technical Discussion: From record warmth to a chance for snow within 24 hours",
-      "url": "https://www.wfsb.com/2026/12/15/technical-discussion-record-warmth-chance-snow-within-24-hours/",
-      "source": "WFSB",
-      "publishedAt": "2026-12-15T15:29:00.000Z",
-      "latestAt": "2026-12-15T15:29:00.000Z",
-      "firstSeenAt": "2026-12-15T23:44:35.481Z",
-      "outlets": 1,
-      "outletNames": [
-        "WFSB"
-      ],
-      "score": 1.21
-    },
-    {
-      "id": "66892040c4bd",
+      "id": "6eb6ffee3770",
       "cat": "markets",
       "kind": "news",
-      "title": "Dow Falls 786 Points as Nvidia Extends Market Selloff",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yR0xqeVgxMnB5YUpUZlpLaE5zb3I4YWt6TEVsb3lHVGgza19VcFR3ZE1ENGpvenNjZmotNFJtcHpnRUQwM3FpckVvREFabWk5NHhYdWZnV1VhRFM3Y3FtV1ZMRDdxT0t1aGc?oc=5",
-      "source": "www.suaralandak.co.id",
-      "publishedAt": "2026-12-15T22:31:00.000Z",
-      "latestAt": "2026-12-15T22:31:00.000Z",
-      "firstSeenAt": "2026-12-15T22:44:27.007Z",
+      "title": "Watch Wall Street Cuts 2027 Forecasts as Market Selloff Deepens",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGdySnZYbmJSVDdSVklsMFlJUXB3b29FU3FmTXFucXRDYkdlVHZPSWpaeEktUXdHWktSclhNUHBodnlMT2hqVW1CSC1oQWxqczh3dHQ5a3hJdWpGd1JjTm9lTzA3empydERWQU5aZy1qSi1oYTZBc1FiVkF6WTNpYg?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-15T23:50:31.000Z",
+      "latestAt": "2026-12-15T23:50:31.000Z",
+      "firstSeenAt": "2026-12-15T23:59:38.400Z",
       "outlets": 1,
       "outletNames": [
-        "www.suaralandak.co.id"
+        "Bloomberg"
       ],
       "score": 1
     },
@@ -1781,5 +1794,5 @@
       "score": 0.83
     }
   ],
-  "updatedAt": "2026-12-15T23:44:35.481Z"
+  "updatedAt": "2026-12-15T23:59:38.400Z"
 }
