@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-16T00:44:44.865Z",
+  "buildTime": "2026-12-16T00:59:47.360Z",
   "etDate": "2026-12-15",
-  "etStamp": "2026-12-15 19:44 ET",
+  "etStamp": "2026-12-15 19:59 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -44,14 +44,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 309,
-  "lastSuccessAt": "2026-12-16T00:44:44.865Z",
+  "headlinesRead": 1047,
+  "lastSuccessAt": "2026-12-16T00:59:47.360Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 45,
+    "hacks": 46,
     "flights": 12,
     "internet": 7,
-    "weather": 9,
+    "weather": 8,
     "germs": 9,
     "markets": 4,
     "grid": 4,
@@ -88,6 +88,11 @@
       "groundStops": [
         {
           "airport": "JFK",
+          "hub": true,
+          "reason": "thunderstorms"
+        },
+        {
+          "airport": "IAD",
           "hub": true,
           "reason": "thunderstorms"
         },
@@ -183,7 +188,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -197,20 +202,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "4 of 26 queries failed: HTTP 503 (gave up after 4 failures in a row)",
-      "lastOkAt": "2026-12-16T00:29:45.327Z"
+      "ok": true,
+      "count": 728,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 15 of 26 queries)",
+      "lastOkAt": "2026-12-16T00:59:47.360Z"
     },
     "bing": {
       "ok": true,
-      "count": 274,
+      "count": 284,
       "error": null,
-      "lastOkAt": "2026-12-16T00:44:44.865Z"
+      "lastOkAt": "2026-12-16T00:59:47.360Z"
     },
     "gdelt": {
       "ok": false,
@@ -222,56 +227,55 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-16T00:44:44.865Z"
+      "lastOkAt": "2026-12-16T00:59:47.360Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T00:44:44.865Z"
+      "lastOkAt": "2026-12-16T00:59:47.360Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T00:44:44.865Z"
+      "lastOkAt": "2026-12-16T00:59:47.360Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T00:44:44.865Z"
+      "lastOkAt": "2026-12-16T00:59:47.360Z"
     },
     "faa": {
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-16T00:44:44.865Z"
+      "lastOkAt": "2026-12-16T00:59:47.360Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T00:44:44.865Z"
+      "lastOkAt": "2026-12-16T00:59:47.360Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T23:59:38.400Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-16T00:59:47.360Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T00:44:44.865Z"
+      "lastOkAt": "2026-12-16T00:59:47.360Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T00:44:44.865Z"
+      "lastOkAt": "2026-12-16T00:59:47.360Z"
     }
   },
   "stories": [
@@ -628,7 +632,7 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR01KTFExLVEzRklwMVVFbFl2S1hPOHFFSzFpZUwxSGVGdG5YUUF4bk1JdVhqT3lGVjBSOHY3T1ZHZ0x5endZMjdSQWpBYkk5ZnExdFJIazlUa2FUTi1xeTBDc1htajZvem5ZQmV3WnJac2EzUnI2aDNoNEt6Qmd6WnBDcU4yR1ZWN0lGaExiUXM2TXR3?oc=5",
       "source": "TechCrunch",
       "publishedAt": "2026-12-15T14:28:43.000Z",
-      "latestAt": "2026-12-16T00:10:37.000Z",
+      "latestAt": "2026-12-16T00:14:28.000Z",
       "firstSeenAt": "2026-12-15T22:29:25.859Z",
       "outlets": 6,
       "outletNames": [
@@ -697,6 +701,24 @@
         "The Standard"
       ],
       "score": 2.2
+    },
+    {
+      "id": "b8f21f20457c",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Meta Apps Recover After Global Outage Disrupts Instagram, WhatsApp, Facebook and Threads",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LTVhkMFQzQlY0Q2NKUHdhcEVtQlViUzFoOGREM0hYYjVWTkd5Ym1VU3lfdTZOY1dXRHlKTXEzZExYcDRSam0wZkRNdXBydmRlQ0E5QnozdFpLUlB0R3RnUllaZGZTSmFZS0ZueHk5VFV6d25TN1BmUVNka2ppQQ?oc=5",
+      "source": "gadget.qoo10.co.id",
+      "publishedAt": "2026-12-15T01:00:31.000Z",
+      "latestAt": "2026-12-15T12:48:34.000Z",
+      "firstSeenAt": "2026-12-16T00:59:47.360Z",
+      "outlets": 3,
+      "outletNames": [
+        "gadget.qoo10.co.id",
+        "LiveChennai",
+        "jawlah.co"
+      ],
+      "score": 2.17
     },
     {
       "id": "b5240a7bd368",
@@ -856,23 +878,6 @@
       "score": 1.72
     },
     {
-      "id": "8fe35079a18f",
-      "cat": "germs",
-      "kind": "news",
-      "title": "MQ-9 Reaper Back In Production After Heavy Losses, New Variant In Development",
-      "url": "https://www.twz.com/news-features/mq-9-reaper-is-back-into-production-after-heavy-losses-new-variant-in-development",
-      "source": "The War Zone",
-      "publishedAt": "2026-12-15T10:10:00.000Z",
-      "latestAt": "2026-12-15T18:09:27.000Z",
-      "firstSeenAt": "2026-12-15T18:43:52.936Z",
-      "outlets": 2,
-      "outletNames": [
-        "The War Zone",
-        "TWZ"
-      ],
-      "score": 1.71
-    },
-    {
       "id": "sig:faa-stop:SDL:2026-12-15",
       "cat": "flights",
       "kind": "signal",
@@ -919,6 +924,27 @@
       }
     },
     {
+      "id": "29225d40f2d0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers accessed employee records in MDOT cyberattack, official says",
+      "url": "https://www.yahoo.com/news/us/articles/hackers-accessed-employee-records-mdot-181754883.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-15T10:17:00.000Z",
+      "latestAt": "2026-12-15T18:17:54.000Z",
+      "firstSeenAt": "2026-12-15T18:58:52.986Z",
+      "outlets": 6,
+      "outletNames": [
+        "Yahoo",
+        "The Clarion-Ledger",
+        "Hattiesburg American",
+        "The Detroit News",
+        "The Indianapolis Star",
+        "The Columbus Dispatch"
+      ],
+      "score": 3.07
+    },
+    {
       "id": "73fb5992eedf",
       "cat": "hacks",
       "kind": "news",
@@ -935,26 +961,6 @@
         "Yahoo Finance"
       ],
       "score": 2.96
-    },
-    {
-      "id": "29225d40f2d0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers accessed employee records in MDOT cyberattack, official says",
-      "url": "https://www.yahoo.com/news/us/articles/hackers-accessed-employee-records-mdot-181754883.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-15T10:17:00.000Z",
-      "latestAt": "2026-12-15T18:17:54.000Z",
-      "firstSeenAt": "2026-12-15T18:58:52.986Z",
-      "outlets": 5,
-      "outletNames": [
-        "Yahoo",
-        "The Clarion-Ledger",
-        "Hattiesburg American",
-        "The Detroit News",
-        "The Indianapolis Star"
-      ],
-      "score": 2.84
     },
     {
       "id": "2483e2035868",
@@ -1083,6 +1089,23 @@
         "Yahoo Tech"
       ],
       "score": 2.4
+    },
+    {
+      "id": "3761dd249d6b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://finance.yahoo.com/technology/ai/articles/allstate-finally-admits-massive-tech-234841886.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-15T15:48:00.000Z",
+      "latestAt": "2026-12-15T15:48:00.000Z",
+      "firstSeenAt": "2026-12-16T00:59:47.360Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo Finance",
+        "TechCrunch"
+      ],
+      "score": 2.37
     },
     {
       "id": "30f45394e5a9",
@@ -1276,6 +1299,23 @@
       "score": 1.81
     },
     {
+      "id": "c42817f0abeb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kirkland & Ellis says personal information stolen in data breach",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSnJuS2M5NjhQdGVQTm1wREMySk1qWloxX1cxS0l4SmJ5a0h5dl94Y1YtX0s2Tm11UVNnM1h4Nk1MUVFlWXl6SDF0VE0yX2R2ams2NGFxc3F3amI4djB1M1Y3OXNqMGhqZzE5Q04tS3p2MmNNOE1XV1pBdER0SEh5UG53?oc=5",
+      "source": "Crain's Chicago Business",
+      "publishedAt": "2026-12-15T18:34:47.000Z",
+      "latestAt": "2026-12-16T00:05:20.000Z",
+      "firstSeenAt": "2026-12-16T00:59:47.360Z",
+      "outlets": 2,
+      "outletNames": [
+        "Crain's Chicago Business",
+        "USA Herald"
+      ],
+      "score": 1.79
+    },
+    {
       "id": "7d380ab35137",
       "cat": "hacks",
       "kind": "news",
@@ -1442,6 +1482,23 @@
       "outletNames": [
         "Forbes",
         "Yahoo"
+      ],
+      "score": 1.71
+    },
+    {
+      "id": "8fe35079a18f",
+      "cat": "germs",
+      "kind": "news",
+      "title": "MQ-9 Reaper Back In Production After Heavy Losses, New Variant In Development",
+      "url": "https://www.twz.com/news-features/mq-9-reaper-is-back-into-production-after-heavy-losses-new-variant-in-development",
+      "source": "The War Zone",
+      "publishedAt": "2026-12-15T10:10:00.000Z",
+      "latestAt": "2026-12-15T18:09:27.000Z",
+      "firstSeenAt": "2026-12-15T18:43:52.936Z",
+      "outlets": 2,
+      "outletNames": [
+        "The War Zone",
+        "TWZ"
       ],
       "score": 1.71
     },
@@ -1844,55 +1901,6 @@
         "WSYR"
       ],
       "score": 1.37
-    },
-    {
-      "id": "9b6ca6eabb49",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Oklahoma City repair shop works to keep up a week after hail damage",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYUtjYWVqY1lNek1iTXRrX0V5MXBwWFdRd1U3UzUybHQ1QkVCT1BjWWM1WFBSWnphN1VIanM1VFFralZ4aVBLYUxHQmR2UHFndzhuQm1odHlVcVdNd05KZDZHOVNWYnB5SDBnd1NmVXo1UlJSNHBSNFlOUTVMc242akFoMHFyVGc?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-15T04:17:00.000Z",
-      "latestAt": "2026-12-15T04:19:00.000Z",
-      "firstSeenAt": "2026-12-15T23:29:47.288Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "KOCO"
-      ],
-      "score": 1.36
-    },
-    {
-      "id": "449b01754daf",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Global Meta outage disrupts thousands of users",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzkySUtMdzlaTmdfeWl5MDlSZVhSck45ODJEYmcxOHp1aS12WDZNdUV1bkdqUFdFYzJqRmJnc052YmNJeW9YS1FDejNYajlqMjBGZkRhTkVobF9IQTdEcFJfYXdoWUhtM05MSW1xaTA0aWFpQWkwc2FPUEIzWjJyVXFhNTlxV1E?oc=5",
-      "source": "Daily Tribune",
-      "publishedAt": "2026-12-15T19:27:39.000Z",
-      "latestAt": "2026-12-15T19:27:39.000Z",
-      "firstSeenAt": "2026-12-15T23:29:47.288Z",
-      "outlets": 1,
-      "outletNames": [
-        "Daily Tribune"
-      ],
-      "score": 1.31
-    },
-    {
-      "id": "b24aa71cf00e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "A technical issue at JPMorgan Chase triggers online banking delays for major US banks",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVUdtTW8wTUdScHNUTHhQZTlzM1BmRzZQZEtSVHZGdHpkUFJ0Zkw0VVhDeU4xT3I0NjhQQ25Uelg3aGRIODlqR3BxUzVhNXMtcEIteUh4TjNRZkg4aVpEQ2pxdkpOWTgzdWNVMWUzSHc4SHhaZXpwX3dLc1J1R0E4c0ViZ0YwNzFsX0RublBUbkZVODdpQ25aeEgxb240RUl5ejhScFRpcFMxVFFGajJzNFRoZ3JRRG9weTRhS1BLclRYRnEyRzNzTjBUU21lR3Z4ejFXNThzVEZoY0VJcVJIVkFjQ1dBNGxpdWVCcjA0V0V0WTBFX3JQQTdiRGpxdWQ5Z2FxVHhucWRDcUE2aS05Xzd5d09lRWM?oc=5",
-      "source": "Times Argus",
-      "publishedAt": "2026-12-15T17:00:59.000Z",
-      "latestAt": "2026-12-15T17:00:59.000Z",
-      "firstSeenAt": "2026-12-15T23:29:47.288Z",
-      "outlets": 1,
-      "outletNames": [
-        "Times Argus"
-      ],
-      "score": 1.25
     },
     {
       "id": "6eb6ffee3770",
