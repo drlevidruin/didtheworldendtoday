@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-16T10:16:15.225Z",
+  "buildTime": "2026-12-16T10:31:17.398Z",
   "etDate": "2026-12-16",
-  "etStamp": "2026-12-16 05:16 ET",
+  "etStamp": "2026-12-16 05:31 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,18 +40,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1354,
-  "lastSuccessAt": "2026-12-16T10:16:15.225Z",
+  "headlinesRead": 329,
+  "lastSuccessAt": "2026-12-16T10:31:17.398Z",
   "rollingFallback": false,
   "cats": {
     "flights": 14,
-    "hacks": 47,
+    "hacks": 45,
     "germs": 5,
-    "weather": 10,
+    "weather": 11,
     "markets": 4,
     "earth": 4,
-    "internet": 7,
-    "grid": 6,
+    "internet": 9,
+    "grid": 5,
     "ai": 2,
     "sun": 1
   },
@@ -170,20 +170,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 1028,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-16T10:16:15.225Z"
     },
     "bing": {
       "ok": true,
-      "count": 286,
+      "count": 289,
       "error": null,
-      "lastOkAt": "2026-12-16T10:16:15.225Z"
+      "lastOkAt": "2026-12-16T10:31:17.398Z"
     },
     "gdelt": {
       "ok": false,
@@ -195,55 +195,56 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "lastOkAt": "2026-12-16T10:16:15.225Z"
+      "lastOkAt": "2026-12-16T10:31:17.398Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T10:16:15.225Z"
+      "lastOkAt": "2026-12-16T10:31:17.398Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T10:16:15.225Z"
+      "lastOkAt": "2026-12-16T10:31:17.398Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T10:16:15.225Z"
+      "lastOkAt": "2026-12-16T10:31:17.398Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T10:16:15.225Z"
+      "lastOkAt": "2026-12-16T10:31:17.398Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T10:16:15.225Z"
+      "lastOkAt": "2026-12-16T10:31:17.398Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T10:16:15.225Z"
+      "lastOkAt": "2026-12-16T10:16:15.225Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T10:16:15.225Z"
+      "lastOkAt": "2026-12-16T10:31:17.398Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T10:16:15.225Z"
+      "lastOkAt": "2026-12-16T10:31:17.398Z"
     }
   },
   "stories": [
@@ -338,29 +339,6 @@
       "score": 3.46
     },
     {
-      "id": "29225d40f2d0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers accessed employee records in MDOT cyberattack, official says",
-      "url": "https://www.yahoo.com/news/us/articles/hackers-accessed-employee-records-mdot-181754883.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-15T10:17:00.000Z",
-      "latestAt": "2026-12-15T18:17:54.000Z",
-      "firstSeenAt": "2026-12-15T18:58:52.986Z",
-      "outlets": 8,
-      "outletNames": [
-        "Yahoo",
-        "The Clarion-Ledger",
-        "Hattiesburg American",
-        "The Detroit News",
-        "The Indianapolis Star",
-        "The Columbus Dispatch",
-        "The Tennessean",
-        "Milwaukee Journal Sentinel"
-      ],
-      "score": 3.42
-    },
-    {
       "id": "685a24446d21",
       "cat": "hacks",
       "kind": "news",
@@ -380,6 +358,27 @@
         "USA Herald"
       ],
       "score": 3.12
+    },
+    {
+      "id": "ef206432a708",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR01KTFExLVEzRklwMVVFbFl2S1hPOHFFSzFpZUwxSGVGdG5YUUF4bk1JdVhqT3lGVjBSOHY3T1ZHZ0x5endZMjdSQWpBYkk5ZnExdFJIazlUa2FUTi1xeTBDc1htajZvem5ZQmV3WnJac2EzUnI2aDNoNEt6Qmd6WnBDcU4yR1ZWN0lGaExiUXM2TXR3?oc=5",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-15T14:28:43.000Z",
+      "latestAt": "2026-12-16T00:14:28.000Z",
+      "firstSeenAt": "2026-12-15T22:29:25.859Z",
+      "outlets": 6,
+      "outletNames": [
+        "TechCrunch",
+        "Finextra Research",
+        "Beinsure",
+        "ABC7 New York",
+        "The Record from Recorded Future News",
+        "Santa Clarita Valley Signal"
+      ],
+      "score": 3.11
     },
     {
       "id": "ab813e805267",
@@ -457,6 +456,25 @@
       "score": 2.22
     },
     {
+      "id": "ea3930989e3c",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Florida hit with tornado, flooding rain, record heat as storms continue",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWjJVTDhodWxOM2xiTlFXOFBGaGdaSDBRQnYzLTlIc2tkanNZUGFLai1FM0p2dldicDJlQzFCRnVFTkRwLThvcE5uaXE4eC1LMnROMzhRNXhZMGhTN210VFNLMUVWX3l5UVZzTDg3dFJZN2EwTFlWR2hhMmtocXlHTW9zNW5nYTZmQjlBVmxiLU1GZC1VS1VlWDRjNFdyUQ?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-15T10:40:40.000Z",
+      "latestAt": "2026-12-15T15:27:00.000Z",
+      "firstSeenAt": "2026-12-15T23:14:42.447Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "The Palm Beach Post"
+      ],
+      "score": 2.21,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
+    },
+    {
       "id": "5c8c7edfcbc6",
       "cat": "germs",
       "kind": "news",
@@ -488,23 +506,6 @@
       "outletNames": [
         "Social News XYZ",
         "Mena FN"
-      ],
-      "score": 1.99
-    },
-    {
-      "id": "690a946b61f2",
-      "cat": "earth",
-      "kind": "news",
-      "title": "EARTHQUAKE: 4.7 Magnitude Quake Hits Off Balut Island, Davao Occidental (December 15, 2026)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlplbDNkYW5LZjE1ZTNfenBXNTJzQkgzTUVYVW5ZektITVRaZDdfdm5tZ18tSEFSd1Q0V1FuYXpCcEVNWjVidEdOZWRDNmwxYUJYWjhTbkE4bVNOWXRfM054T3ltN2l6SkxHcm9aSUNrTFBtWUFLcEdNOVdESzRzc2pELXBEQkhNSk5GbGFUSFN3Vl9qenZha3BPTDVCZ244bW1QcTQ1aHRkdkw2R2NrZ0xFZmQ2WUw5TVE?oc=5",
-      "source": "philnews.ph",
-      "publishedAt": "2026-12-16T03:06:35.000Z",
-      "latestAt": "2026-12-16T03:06:35.000Z",
-      "firstSeenAt": "2026-12-16T03:30:10.177Z",
-      "outlets": 2,
-      "outletNames": [
-        "philnews.ph",
-        "PhilNews"
       ],
       "score": 1.99
     },
@@ -578,27 +579,6 @@
       }
     },
     {
-      "id": "ef206432a708",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "MetLife confirms data breach after November cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR01KTFExLVEzRklwMVVFbFl2S1hPOHFFSzFpZUwxSGVGdG5YUUF4bk1JdVhqT3lGVjBSOHY3T1ZHZ0x5endZMjdSQWpBYkk5ZnExdFJIazlUa2FUTi1xeTBDc1htajZvem5ZQmV3WnJac2EzUnI2aDNoNEt6Qmd6WnBDcU4yR1ZWN0lGaExiUXM2TXR3?oc=5",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-15T14:28:43.000Z",
-      "latestAt": "2026-12-16T00:14:28.000Z",
-      "firstSeenAt": "2026-12-15T22:29:25.859Z",
-      "outlets": 6,
-      "outletNames": [
-        "TechCrunch",
-        "Finextra Research",
-        "Beinsure",
-        "ABC7 New York",
-        "The Record from Recorded Future News",
-        "Santa Clarita Valley Signal"
-      ],
-      "score": 3.11
-    },
-    {
       "id": "672cef504e13",
       "cat": "hacks",
       "kind": "news",
@@ -635,6 +615,41 @@
         "American Hospital Association"
       ],
       "score": 2.72
+    },
+    {
+      "id": "e1762a9da821",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "DOTComm Chief Information Officer Derek Kruse on Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3RUTTJFVUlkUFdzSS05bDN5MzV6bUhEMHFnZ1o4cm5JMVlvQXk1RnYtV1NxU19YYnhRaV9wbUZ4UV95bkZBOXZ4cHpBNUk2MHVwc2s1SWtNYkpCTGFPdXlibWd5ZGY4dGxueEpVVzlWZDRCWC1kSFp0STV6dlE5MEUzVk40QzN0eG1MM210UmpGUG5TR3pLdjE3dE5ZaC1o?oc=5",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "publishedAt": "2026-12-15T20:54:00.000Z",
+      "latestAt": "2026-12-15T20:54:00.000Z",
+      "firstSeenAt": "2026-12-15T21:44:31.679Z",
+      "outlets": 3,
+      "outletNames": [
+        "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+        "KSNB",
+        "WOWT"
+      ],
+      "score": 2.55
+    },
+    {
+      "id": "690a946b61f2",
+      "cat": "earth",
+      "kind": "news",
+      "title": "EARTHQUAKE: 4.7 Magnitude Quake Hits Off Balut Island, Davao Occidental (December 15, 2026)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlplbDNkYW5LZjE1ZTNfenBXNTJzQkgzTUVYVW5ZektITVRaZDdfdm5tZ18tSEFSd1Q0V1FuYXpCcEVNWjVidEdOZWRDNmwxYUJYWjhTbkE4bVNOWXRfM054T3ltN2l6SkxHcm9aSUNrTFBtWUFLcEdNOVdESzRzc2pELXBEQkhNSk5GbGFUSFN3Vl9qenZha3BPTDVCZ244bW1QcTQ1aHRkdkw2R2NrZ0xFZmQ2WUw5TVE?oc=5",
+      "source": "philnews.ph",
+      "publishedAt": "2026-12-16T03:06:35.000Z",
+      "latestAt": "2026-12-16T03:06:35.000Z",
+      "firstSeenAt": "2026-12-16T03:30:10.177Z",
+      "outlets": 2,
+      "outletNames": [
+        "philnews.ph",
+        "PhilNews"
+      ],
+      "score": 1.99
     },
     {
       "id": "c8ffbfc7b86f",
@@ -820,24 +835,6 @@
       "score": 1.39
     },
     {
-      "id": "6b04078e5530",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Possible record-warmth in Boston before another round of rain today",
-      "url": "https://www.nbcboston.com/news/local/weather-boston-rain-radar-record-warm-temperatures-wind/4064279/",
-      "source": "NBC Boston",
-      "publishedAt": "2026-12-15T10:40:00.000Z",
-      "latestAt": "2026-12-15T10:40:00.000Z",
-      "firstSeenAt": "2026-12-15T11:04:48.755Z",
-      "outlets": 1,
-      "outletNames": [
-        "NBC Boston"
-      ],
-      "trending": 200,
-      "trendTerm": "weather boston",
-      "score": 1.39
-    },
-    {
       "id": "sig:faa-stop:SDL:2026-12-15",
       "cat": "flights",
       "kind": "signal",
@@ -882,44 +879,6 @@
         "nationwide": false,
         "reason": "other"
       }
-    },
-    {
-      "id": "e1762a9da821",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DOTComm Chief Information Officer Derek Kruse on Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3RUTTJFVUlkUFdzSS05bDN5MzV6bUhEMHFnZ1o4cm5JMVlvQXk1RnYtV1NxU19YYnhRaV9wbUZ4UV95bkZBOXZ4cHpBNUk2MHVwc2s1SWtNYkpCTGFPdXlibWd5ZGY4dGxueEpVVzlWZDRCWC1kSFp0STV6dlE5MEUzVk40QzN0eG1MM210UmpGUG5TR3pLdjE3dE5ZaC1o?oc=5",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "publishedAt": "2026-12-15T20:54:00.000Z",
-      "latestAt": "2026-12-15T20:54:00.000Z",
-      "firstSeenAt": "2026-12-15T21:44:31.679Z",
-      "outlets": 3,
-      "outletNames": [
-        "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-        "KSNB",
-        "WOWT"
-      ],
-      "score": 2.55
-    },
-    {
-      "id": "32173db83819",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Reportedly Exploit Microsoft Flaw to Target Over 80 US Government Servers in 13 Hours: NASA, DOE",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNV2VjN0FLTWYzT0JQanhzUFRScTdzM2FQLS10R3F2d0JFT1NPbU4xMnJyYzNoOFFFVHF1NEhPU3E5aDlYU3pFMjNNa0JTU0NPQlZhR0V5QjNaS2tjWnNtdlRSUUVtbHpBbXJzQXM2YzgxRUtOUEgwclFNMVl2eWJoNnZpc2NjY2hTdmxHUjlWUjlUQ08waFJOQ3dKS1oxMG9iRXhCYW16c0RGX3l2cVlhMVJyOUk0YVR1OVlsazBDYjFnWFQ4QTd1OG84QWJnN01MdlpHOGlSRTdhdTlFZXBUMjFqMk5ldmN4ck5md2VwQjUzcU9fLW1ZaHcwbldyUQ?oc=5",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-15T10:25:40.000Z",
-      "latestAt": "2026-12-15T12:37:49.000Z",
-      "firstSeenAt": "2026-12-16T00:29:45.327Z",
-      "outlets": 5,
-      "outletNames": [
-        "Benzinga",
-        "TradingView",
-        "WinBuzzer",
-        "Howl.Link",
-        "Dawan Africa"
-      ],
-      "score": 2.54
     },
     {
       "id": "ae5873cfb2b6",
@@ -1433,6 +1392,24 @@
       "score": 1.39
     },
     {
+      "id": "6b04078e5530",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Possible record-warmth in Boston before another round of rain today",
+      "url": "https://www.nbcboston.com/news/local/weather-boston-rain-radar-record-warm-temperatures-wind/4064279/",
+      "source": "NBC Boston",
+      "publishedAt": "2026-12-15T10:40:00.000Z",
+      "latestAt": "2026-12-15T10:40:00.000Z",
+      "firstSeenAt": "2026-12-15T11:04:48.755Z",
+      "outlets": 1,
+      "outletNames": [
+        "NBC Boston"
+      ],
+      "trending": 200,
+      "trendTerm": "weather boston",
+      "score": 1.39
+    },
+    {
       "id": "9354d25f324d",
       "cat": "weather",
       "kind": "news",
@@ -1499,6 +1476,22 @@
       "score": 1.38
     },
     {
+      "id": "7704c609bc15",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Massive outage knocks out power for Zebulon, town says",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHlRMGJ4aVFHUUtwOGlSdWNubHVxRW1zNEdmT2poT1VVYmxiZVRZY0dwTEpHQVBzWW9aRmZiUHpncUhaWXBjZGpncnpPVHRYUWg2RUNqNHNNOUdjeDl0Q3hDOU5LMlk2ZC05dENzLVdsYVEzbnY2NnN0ME5oaHJJeA?oc=5",
+      "source": "WRAL",
+      "publishedAt": "2026-12-16T03:21:26.000Z",
+      "latestAt": "2026-12-16T03:21:26.000Z",
+      "firstSeenAt": "2026-12-16T04:45:23.525Z",
+      "outlets": 1,
+      "outletNames": [
+        "WRAL"
+      ],
+      "score": 1.37
+    },
+    {
       "id": "78fe393636eb",
       "cat": "weather",
       "kind": "news",
@@ -1545,6 +1538,22 @@
         "WJAR"
       ],
       "score": 1.33
+    },
+    {
+      "id": "3b82f4689f74",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Massive outage of Facebook, Instagram and WhatsApp in the early hours of December 14",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPck1SVVZnUm1oTkxWZFJ3bVZRd1ZIdzBIUlhxaVBmSEJLYWg0ZzBPRUxMcTd0eW5SeExLOEdGcDd4Zm9MdnFwRlRUUVFpZDkzRllnYmREVE9SMF9jS0g0ZHJYdDZKcGtKU05QU2Y1VTM1R0p5NnRvcnVGcm9LeTM3aVExLThXNGR2VDk5RnkwYTRmbmFCY3hYS3B2NXctUjN2azRTR2RLUkg3WlVKOG1BOU5n?oc=5",
+      "source": "Foro3D",
+      "publishedAt": "2026-12-15T23:46:18.000Z",
+      "latestAt": "2026-12-15T23:46:18.000Z",
+      "firstSeenAt": "2026-12-16T04:30:25.332Z",
+      "outlets": 1,
+      "outletNames": [
+        "Foro3D"
+      ],
+      "score": 1.29
     },
     {
       "id": "746235d9f21c",
@@ -1612,6 +1621,22 @@
       "score": 1.21
     },
     {
+      "id": "a1a426c0bd6c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Allstate Reports Suspected AI-Driven Cyberattacks Were Behind Major Service Disruptions",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/allstate-reports-suspected-ai-driven-cyberattacks-were-behind-major-service-disruptions/",
+      "source": "Forbes",
+      "publishedAt": "2026-12-16T01:52:00.000Z",
+      "latestAt": "2026-12-16T01:52:00.000Z",
+      "firstSeenAt": "2026-12-16T10:31:17.398Z",
+      "outlets": 1,
+      "outletNames": [
+        "Forbes"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "1df7d65b6408",
       "cat": "earth",
       "kind": "news",
@@ -1662,6 +1687,22 @@
       "score": 1.19
     },
     {
+      "id": "db549648daa1",
+      "cat": "internet",
+      "kind": "news",
+      "title": "WhatsApp, Facebook, Instagram restore services after global outage",
+      "url": "https://www.msn.com/en-xl/technology/software/whatsapp-facebook-instagram-restore-services-after-global-outage/ar-AA2jFrY7",
+      "source": "Nigerian CommunicationWeek on MSN",
+      "publishedAt": "2026-12-16T01:11:03.000Z",
+      "latestAt": "2026-12-16T01:11:03.000Z",
+      "firstSeenAt": "2026-12-16T10:31:17.398Z",
+      "outlets": 1,
+      "outletNames": [
+        "Nigerian CommunicationWeek on MSN"
+      ],
+      "score": 1.18
+    },
+    {
       "id": "b24aa71cf00e",
       "cat": "hacks",
       "kind": "news",
@@ -1678,7 +1719,7 @@
       "score": 1.17
     },
     {
-      "id": "7704c609bc15",
+      "id": "79a5ab2a4e6e",
       "cat": "internet",
       "kind": "news",
       "title": "Power restored after raccoon causes major outage in Zebulon",
@@ -1884,54 +1925,6 @@
       "outlets": 1,
       "outletNames": [
         "Techzine Global"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "4c9678e564e0",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft outage and Indigo disruption: The responsibility for business resilience begins in the boardroom",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNR3dxWVAzYWxIVmVfcTIwaFpGd1FwZmZwMGo4NzFKc0wxbEN3Wm53R2t3TWJUOWJfcEw3OXNkNmlHRDQ1ZzNKV1N0cG9aQXZzcDg2WFFFejc5eldVQ1gtYThRS2p6c2VvRUFvMzdXdEpHNkxMUlB4MUlkVVppWUNoclhzcTB1OUVjLVA2NGI2cHR6SWhfU3J0WWExZkoyLVhwYV9mN29GMnpKbWJaY1JCOVJJdzRjQnBzWDIxMjNfbEk5RjNJVEdFSjRrWThkZ29yWjhPNmZ1Q3F6Nno4elJzQWFGeGphdWRqSGJYenlHdzdRdVBXNTg1cW9hZ3B6V0XSAYYCQVVfeXFMTVNmem5XTVd6S1RNdmIzQml2WUdKRWFUWHJjMHV1RzlnZkpEUE5RYUtZZUE4N2lHVEVmc19rUXl3TDZUT2NseVlDOUFTYkRlSFZZM2g5TXNxVXp3Z0lRUVhxLWY3QnJDRDBlMExCNEF4T0dwRHpUbHNNTElLMEhYbHlEVWl5LW92SWdEM0E4WEQ0Y0V5d3dyeFpFWFBmUWZrTHl1MlFDWUlBZzR2Uk82UC1UYlc0eXN2TmNuQ2pCZ3R4QUJ0VFRKazN4VkdoeFdHcEJYNVhjT2FNa2dNN1Z4akwxcXBKVHdkc0g1RVZYQVpYeHljY2ZyOEtTclFieWdNOUQ5Sl84Zw?oc=5",
-      "source": "BusinessLine",
-      "publishedAt": "2026-12-16T09:33:44.000Z",
-      "latestAt": "2026-12-16T09:33:44.000Z",
-      "firstSeenAt": "2026-12-16T10:16:15.225Z",
-      "outlets": 1,
-      "outletNames": [
-        "BusinessLine"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "e7eca217bc79",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Woolworths cyberattack halts Christmas online orders",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aNXFZX1NZLTBhVkowVVdFTDZaYXhNMjU0aFd3bjFhV3c2RjQyZXV6WU40Y1ZyMm1nVFFta0dsZm5hQmVEbG80b3RSSlFqSnZFcFo3V296ZF9RM3kyQ0l6aVM5bWhueUd0d3dhU0lRc19Tb1pJb1N0QVJ3?oc=5",
-      "source": "Cybernews",
-      "publishedAt": "2026-12-16T09:33:39.000Z",
-      "latestAt": "2026-12-16T09:33:39.000Z",
-      "firstSeenAt": "2026-12-16T10:16:15.225Z",
-      "outlets": 1,
-      "outletNames": [
-        "Cybernews"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "29c632c31226",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Colorado homeowner installs whole-house generator — and barely notices a later power outage",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVGFodzFsaXphMEQ3ZG16R0tiOWd1c1NZUXRPeUNhTDRmaXFnbGV4ODlBTGxlNS1Jb0hnN01Kb185djlxNG9Dc2dEYzNkelFyX2dTdVVUT1c0QU1EbjZFU3pnaEltVGtxcW5MTncxaEc1c01JTWNzSXMwejA3R29INUU2TzFwdnhnajB5XzVucnB4b0VsdEh4TXg0S0R6MHcwT0tTUkk1LXBSQVRoUXFWWG5rTnBIRzd5d0dv?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-16T09:27:00.000Z",
-      "latestAt": "2026-12-16T09:27:00.000Z",
-      "firstSeenAt": "2026-12-16T10:16:15.225Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo"
       ],
       "score": 0.99
     },
