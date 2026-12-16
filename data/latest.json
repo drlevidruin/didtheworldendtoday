@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-16T21:18:12.148Z",
+  "buildTime": "2026-12-16T21:33:11.393Z",
   "etDate": "2026-12-16",
-  "etStamp": "2026-12-16 16:18 ET",
+  "etStamp": "2026-12-16 16:33 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -43,15 +43,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1336,
-  "lastSuccessAt": "2026-12-16T21:18:12.148Z",
+  "headlinesRead": 1342,
+  "lastSuccessAt": "2026-12-16T21:33:11.393Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 9,
+    "flights": 10,
     "hacks": 42,
     "germs": 8,
     "grid": 12,
-    "weather": 5,
+    "weather": 4,
     "animals": 3,
     "markets": 4,
     "earth": 4,
@@ -63,11 +63,11 @@
   "vital": {
     "quake": {
       "mag": 5.7,
-      "place": "Bonin Islands, Japan region",
-      "time": "2026-12-16T01:00:48.563Z",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
-      "pager": "green",
-      "tsunami": false
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "time": "2026-12-16T21:13:03.171Z",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
+      "pager": null,
+      "tsunami": true
     },
     "kp": {
       "value": 1.67,
@@ -86,13 +86,13 @@
     "faa": {
       "groundStops": [
         {
-          "airport": "BOS",
+          "airport": "EWR",
           "hub": true,
           "reason": "wind"
         },
         {
-          "airport": "DAL",
-          "hub": false,
+          "airport": "BOS",
+          "hub": true,
           "reason": "wind"
         }
       ],
@@ -175,11 +175,13 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "5 dead after eating hippo meat contaminated with anthrax in Kenya"
+      ]
     },
     "holdUntil": null,
     "reason": null
@@ -191,57 +193,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1019,
+      "count": 1021,
       "error": null,
-      "lastOkAt": "2026-12-16T21:18:12.148Z"
+      "lastOkAt": "2026-12-16T21:33:11.393Z"
     },
     "bing": {
       "ok": true,
-      "count": 277,
+      "count": 281,
       "error": null,
-      "lastOkAt": "2026-12-16T21:18:12.148Z"
+      "lastOkAt": "2026-12-16T21:33:11.393Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-16T10:46:19.682Z"
     },
     "hn": {
       "ok": true,
       "count": 10,
       "error": null,
-      "lastOkAt": "2026-12-16T21:18:12.148Z"
+      "lastOkAt": "2026-12-16T21:33:11.393Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T21:18:12.148Z"
+      "lastOkAt": "2026-12-16T21:33:11.393Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T21:18:12.148Z"
+      "lastOkAt": "2026-12-16T21:33:11.393Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T21:18:12.148Z"
+      "lastOkAt": "2026-12-16T21:33:11.393Z"
     },
     "faa": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-16T21:18:12.148Z"
+      "lastOkAt": "2026-12-16T21:33:11.393Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T21:18:12.148Z"
+      "lastOkAt": "2026-12-16T21:33:11.393Z"
     },
     "x": {
       "ok": true,
@@ -254,16 +256,39 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T21:18:12.148Z"
+      "lastOkAt": "2026-12-16T21:33:11.393Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T21:18:12.148Z"
+      "lastOkAt": "2026-12-16T21:33:11.393Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:EWR:2026-12-16",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at EWR (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-16T21:33:11.393Z",
+      "latestAt": "2026-12-16T21:33:11.393Z",
+      "firstSeenAt": "2026-12-16T21:33:11.393Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "EWR",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
     {
       "id": "sig:faa-stop:BOS:2026-12-16",
       "cat": "flights",
@@ -308,29 +333,6 @@
         "hub": true,
         "nationwide": false,
         "reason": "wind"
-      }
-    },
-    {
-      "id": "sig:faa-stop:JFK:2026-12-15",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at JFK (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-16T00:29:45.327Z",
-      "latestAt": "2026-12-16T00:29:45.327Z",
-      "firstSeenAt": "2026-12-16T00:29:45.327Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "JFK",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
       }
     },
     {
@@ -471,6 +473,26 @@
       "score": 2.57
     },
     {
+      "id": "c4db846b9aaa",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Escaped tiger captured after 8-day search with help from elephants",
+      "url": "https://www.mlive.com/news/2026/12/escaped-tiger-captured-after-8-day-search-with-help-from-elephants.html",
+      "source": "mlive",
+      "publishedAt": "2026-12-16T03:26:00.000Z",
+      "latestAt": "2026-12-16T06:25:00.000Z",
+      "firstSeenAt": "2026-12-16T19:33:04.612Z",
+      "outlets": 5,
+      "outletNames": [
+        "mlive",
+        "NJ.com",
+        "al.com",
+        "OregonLive.com",
+        "MassLive"
+      ],
+      "score": 2.43
+    },
+    {
       "id": "2aa03c7e736c",
       "cat": "germs",
       "kind": "news",
@@ -506,23 +528,27 @@
       "score": 2.23
     },
     {
-      "id": "c4db846b9aaa",
-      "cat": "animals",
-      "kind": "news",
-      "title": "Escaped tiger captured after 8-day search with help from elephants",
-      "url": "https://www.mlive.com/news/2026/12/escaped-tiger-captured-after-8-day-search-with-help-from-elephants.html",
-      "source": "mlive",
-      "publishedAt": "2026-12-16T03:26:00.000Z",
-      "latestAt": "2026-12-16T06:25:00.000Z",
-      "firstSeenAt": "2026-12-16T19:33:04.612Z",
-      "outlets": 4,
+      "id": "sig:faa-stop:JFK:2026-12-15",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at JFK (thunderstorms)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-16T00:29:45.327Z",
+      "latestAt": "2026-12-16T00:29:45.327Z",
+      "firstSeenAt": "2026-12-16T00:29:45.327Z",
+      "outlets": 1,
       "outletNames": [
-        "mlive",
-        "NJ.com",
-        "al.com",
-        "OregonLive.com"
+        "FAA"
       ],
-      "score": 2.19
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "JFK",
+        "hub": true,
+        "nationwide": false,
+        "reason": "thunderstorms"
+      }
     },
     {
       "id": "sig:faa-stop:DCA:2026-12-15",
@@ -568,29 +594,6 @@
         "hub": true,
         "nationwide": false,
         "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "sig:faa-stop:DAL:2026-12-16",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at DAL (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-16T21:18:12.148Z",
-      "latestAt": "2026-12-16T21:18:12.148Z",
-      "firstSeenAt": "2026-12-16T21:18:12.148Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "DAL",
-        "hub": false,
-        "nationwide": false,
-        "reason": "wind"
       }
     },
     {
@@ -651,6 +654,24 @@
         "@Reuters on X"
       ],
       "score": 2.86
+    },
+    {
+      "id": "d9d98c0f71a0",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Disneyland power outage leaves riders in the dark",
+      "url": "https://www.ocregister.com/2026/12/16/disneyland-power-outage-leaves-riders-in-the-dark/",
+      "source": "Orange County Register",
+      "publishedAt": "2026-12-16T11:23:00.000Z",
+      "latestAt": "2026-12-16T19:29:47.000Z",
+      "firstSeenAt": "2026-12-16T19:47:55.698Z",
+      "outlets": 3,
+      "outletNames": [
+        "Orange County Register",
+        "Wide Open Country",
+        "Los Angeles Daily News"
+      ],
+      "score": 2.22
     },
     {
       "id": "2b5702a69c85",
@@ -774,19 +795,19 @@
       "score": 1.73
     },
     {
-      "id": "d9d98c0f71a0",
-      "cat": "grid",
+      "id": "3454170d6915",
+      "cat": "sun",
       "kind": "news",
-      "title": "Disneyland power outage leaves riders in the dark",
-      "url": "https://www.ocregister.com/2026/12/16/disneyland-power-outage-leaves-riders-in-the-dark/",
-      "source": "Orange County Register",
-      "publishedAt": "2026-12-16T11:23:00.000Z",
-      "latestAt": "2026-12-16T19:29:47.000Z",
-      "firstSeenAt": "2026-12-16T19:47:55.698Z",
+      "title": "Butterfly-Shape' Coronal Mass Ejection Captured",
+      "url": "https://www.msn.com/en-us/news/other/butterfly-shape-coronal-mass-ejection-captured/vi-AA2jIkLQ",
+      "source": "Space on MSN",
+      "publishedAt": "2026-12-16T12:05:00.000Z",
+      "latestAt": "2026-12-16T13:02:13.000Z",
+      "firstSeenAt": "2026-12-16T20:32:59.694Z",
       "outlets": 2,
       "outletNames": [
-        "Orange County Register",
-        "Wide Open Country"
+        "Space on MSN",
+        "Dailymotion on MSN"
       ],
       "score": 1.72
     },
@@ -842,21 +863,27 @@
       "score": 1.71
     },
     {
-      "id": "2be7eed6b020",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/cathie-wood-dumps-42m-nvidia-124510163.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-16T04:45:00.000Z",
-      "latestAt": "2026-12-16T12:45:10.000Z",
-      "firstSeenAt": "2026-12-16T13:31:48.686Z",
-      "outlets": 2,
+      "id": "sig:faa-stop:DAL:2026-12-16",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at DAL (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-16T21:18:12.148Z",
+      "latestAt": "2026-12-16T21:18:12.148Z",
+      "firstSeenAt": "2026-12-16T21:18:12.148Z",
+      "outlets": 1,
       "outletNames": [
-        "Yahoo Finance",
-        "CCN.com"
+        "FAA"
       ],
-      "score": 1.71
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "DAL",
+        "hub": false,
+        "nationwide": false,
+        "reason": "wind"
+      }
     },
     {
       "id": "sig:faa-stop:TEB:2026-12-16",
@@ -1296,7 +1323,7 @@
       "url": "https://www.wsj.com/business/retail/brunello-cucinelli-hit-by-possible-cyberattack-fc2d97de",
       "source": "The Wall Street Journal",
       "publishedAt": "2026-12-16T05:44:00.000Z",
-      "latestAt": "2026-12-16T13:44:00.000Z",
+      "latestAt": "2026-12-16T13:44:12.000Z",
       "firstSeenAt": "2026-12-16T13:47:18.504Z",
       "outlets": 2,
       "outletNames": [
@@ -1353,6 +1380,23 @@
       "outletNames": [
         "BBC on MSN",
         "Howl.Link"
+      ],
+      "score": 1.71
+    },
+    {
+      "id": "2be7eed6b020",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/cathie-wood-dumps-42m-nvidia-124510163.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-16T04:45:00.000Z",
+      "latestAt": "2026-12-16T12:45:10.000Z",
+      "firstSeenAt": "2026-12-16T13:31:48.686Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo Finance",
+        "CCN.com"
       ],
       "score": 1.71
     },
@@ -1805,22 +1849,6 @@
       "score": 1.39
     },
     {
-      "id": "78fe393636eb",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Record warmth today in Syracuse!",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16RGlrVGd2YkxadktCajMyX2VnX1ZjLW9LcU5IWExmN0lUMnBaY1N3Q0luampVMVIwVEM4M2RKcVpYNUJMUnQ4dTFGdlVJRGtzNnNpdnUxbmQwYTdoWlJvMVFmS2Q1U0pwWXZJQVVJTUJsZ2xOTEHSAXtBVV95cUxPX0dnLWxIckczMVU4bEVXbGVuTDdGT2lTM2hVSHBBb296V3dXMzczcGlxU05FNVJ0a3JXYVhsVWkzZGhDbDJWRFFBOHlqd1J4TXJEbVhFWTBhRWRiR3pBanZRT2V6YVhvMWhaTGhkaldEVUgtTFJQRm5TdFE?oc=5",
-      "source": "WSYR",
-      "publishedAt": "2026-12-15T21:25:59.000Z",
-      "latestAt": "2026-12-15T21:25:59.000Z",
-      "firstSeenAt": "2026-12-15T22:44:27.007Z",
-      "outlets": 1,
-      "outletNames": [
-        "WSYR"
-      ],
-      "score": 1.37
-    },
-    {
       "id": "49d414e652ab",
       "cat": "internet",
       "kind": "news",
@@ -1967,22 +1995,6 @@
         "ESA"
       ],
       "score": 0.97
-    },
-    {
-      "id": "3454170d6915",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Butterfly-Shape' Coronal Mass Ejection Captured",
-      "url": "https://www.msn.com/en-us/news/other/butterfly-shape-coronal-mass-ejection-captured/vi-AA2jIkLQ",
-      "source": "Space on MSN",
-      "publishedAt": "2026-12-16T12:05:00.000Z",
-      "latestAt": "2026-12-16T12:05:00.000Z",
-      "firstSeenAt": "2026-12-16T20:32:59.694Z",
-      "outlets": 1,
-      "outletNames": [
-        "Space on MSN"
-      ],
-      "score": 0.86
     },
     {
       "id": "3a7759b2ba25",
