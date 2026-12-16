@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-16T12:01:32.859Z",
+  "buildTime": "2026-12-16T12:16:34.854Z",
   "etDate": "2026-12-16",
-  "etStamp": "2026-12-16 07:01 ET",
+  "etStamp": "2026-12-16 07:16 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,19 +40,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 358,
-  "lastSuccessAt": "2026-12-16T12:01:32.859Z",
+  "headlinesRead": 1344,
+  "lastSuccessAt": "2026-12-16T12:16:34.854Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 12,
-    "hacks": 49,
-    "germs": 7,
+    "flights": 14,
+    "hacks": 50,
+    "germs": 6,
     "weather": 8,
     "markets": 4,
     "earth": 4,
-    "internet": 8,
-    "grid": 5,
+    "internet": 6,
+    "grid": 4,
     "ai": 2,
+    "space": 1,
     "sun": 1
   },
   "vital": {
@@ -79,7 +80,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "TEB",
+          "hub": false,
+          "reason": "wind"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -156,34 +163,36 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya"
+      ]
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 53,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
-      "lastOkAt": "2026-12-16T12:01:32.859Z"
+      "count": 1013,
+      "error": null,
+      "lastOkAt": "2026-12-16T12:16:34.854Z"
     },
     "bing": {
       "ok": true,
-      "count": 266,
-      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-16T12:01:32.859Z"
+      "count": 291,
+      "error": null,
+      "lastOkAt": "2026-12-16T12:16:34.854Z"
     },
     "gdelt": {
       "ok": false,
@@ -195,56 +204,55 @@
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-16T12:01:32.859Z"
+      "lastOkAt": "2026-12-16T12:16:34.854Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T12:01:32.859Z"
+      "lastOkAt": "2026-12-16T12:16:34.854Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T12:01:32.859Z"
+      "lastOkAt": "2026-12-16T12:16:34.854Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T12:01:32.859Z"
+      "lastOkAt": "2026-12-16T12:16:34.854Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-16T12:01:32.859Z"
+      "lastOkAt": "2026-12-16T12:16:34.854Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T12:01:32.859Z"
+      "lastOkAt": "2026-12-16T12:16:34.854Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-16T11:16:31.886Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-16T12:16:34.854Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T12:01:32.859Z"
+      "lastOkAt": "2026-12-16T12:16:34.854Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T12:01:32.859Z"
+      "lastOkAt": "2026-12-16T12:16:34.854Z"
     }
   },
   "stories": [
@@ -553,15 +561,15 @@
       }
     },
     {
-      "id": "sig:faa-stop:SJC:2026-12-15",
+      "id": "sig:faa-stop:TEB:2026-12-16",
       "cat": "flights",
       "kind": "signal",
-      "title": "FAA ground stop at SJC (low ceilings)",
+      "title": "FAA ground stop at TEB (wind)",
       "url": "https://nasstatus.faa.gov/",
       "source": "FAA",
-      "publishedAt": "2026-12-15T17:43:44.064Z",
-      "latestAt": "2026-12-15T17:43:44.064Z",
-      "firstSeenAt": "2026-12-15T17:43:44.064Z",
+      "publishedAt": "2026-12-16T12:16:34.854Z",
+      "latestAt": "2026-12-16T12:16:34.854Z",
+      "firstSeenAt": "2026-12-16T12:16:34.854Z",
       "outlets": 1,
       "outletNames": [
         "FAA"
@@ -569,11 +577,31 @@
       "score": 3.5,
       "signal": {
         "type": "faa-ground-stop",
-        "airport": "SJC",
+        "airport": "TEB",
         "hub": false,
         "nationwide": false,
-        "reason": "low ceilings"
+        "reason": "wind"
       }
+    },
+    {
+      "id": "f48d11eb9cd3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "'It's easy and it hurts': Why hackers are targeting Europe’s essential services",
+      "url": "https://www.yahoo.com/news/world/articles/easy-hurts-why-hackers-targeting-112143656.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-16T03:21:00.000Z",
+      "latestAt": "2026-12-16T11:21:43.000Z",
+      "firstSeenAt": "2026-12-16T11:46:42.927Z",
+      "outlets": 5,
+      "outletNames": [
+        "Yahoo",
+        "Yahoo News Singapore",
+        "AOL.co.uk",
+        "Euronews",
+        "Yahoo News Canada"
+      ],
+      "score": 2.86
     },
     {
       "id": "2483e2035868",
@@ -591,25 +619,6 @@
         "American Hospital Association"
       ],
       "score": 2.72
-    },
-    {
-      "id": "f48d11eb9cd3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "'It's easy and it hurts': Why hackers are targeting Europe’s essential services",
-      "url": "https://www.yahoo.com/news/world/articles/easy-hurts-why-hackers-targeting-112143656.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-16T03:21:00.000Z",
-      "latestAt": "2026-12-16T11:21:43.000Z",
-      "firstSeenAt": "2026-12-16T11:46:42.927Z",
-      "outlets": 4,
-      "outletNames": [
-        "Yahoo",
-        "Yahoo News Singapore",
-        "AOL.co.uk",
-        "Euronews"
-      ],
-      "score": 2.58
     },
     {
       "id": "e1762a9da821",
@@ -645,23 +654,6 @@
         "cedarnews.net"
       ],
       "score": 1.89
-    },
-    {
-      "id": "32fa66a330ac",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Possible Aluminum Contamination Prompts Recall Of 11 Bread Products In NYC: See List",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMW83dFM0azVKV3Bxa05KbjN4YS1yR2NkMDZMUWQ1ZVpzQThlNFYwQlJ6MzNENFo3T3lwS1ZZUnQ3NXJleE5wMHhBUVBvdWRXUVl6akljTWlzS1pHX3Z2U1cxSnFXZ2lMYlBsYktkRjcyU3JxbDRLbXc0UzBGejY5SWJMc2MyR2dzdVZPVlYwMjNFYWh6YlF6Tl9ZdkRfTGE4Zk9zUG52NzBtSHctUE5nZ2xNS29sWXYyeEYwaE92UjlHeXVoSUVlMURCVjQxVzlmbzRR0gHTAUFVX3lxTE4xbzd0UzRrNUpXcHFrTkpuM3hhLXJHY2QwNkxRZDVlWnNBOGU0VjBCUnozM0Q0WjdPeXBLVllSdDc1cmV4TnAweEFRUG91ZFdRWXpqSWNNaXNLWkdfdnZTVzFKcVdnaUxiUGxiS2RGNzJTcnFsNEttdzRTMEZ6NjlJYkxzYzJHZ3N1Vk9WVjAyM0VhaHpiUXpOX1l2RF9MYThmT3NQbnY3MG1Idy1QTmdnbE1Lb2xZdjJ4RjBoT3ZSOUd5dWhJRWUxREJWNDFXOWZvNFE?oc=5",
-      "source": "Patch",
-      "publishedAt": "2026-12-15T15:25:06.000Z",
-      "latestAt": "2026-12-15T21:26:50.000Z",
-      "firstSeenAt": "2026-12-15T21:29:18.698Z",
-      "outlets": 2,
-      "outletNames": [
-        "Patch",
-        "finchannel"
-      ],
-      "score": 1.8
     },
     {
       "id": "2e061fd5d554",
@@ -763,22 +755,6 @@
       "score": 1.39
     },
     {
-      "id": "07e624623374",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Meta: Global outage disrupts Meta’s family of applications",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLUmgzRl9uYVlwS3pUMkFmMjE2b3gxdUdGRVZ4VWdPR3hhTDhsaHFYOUpSVXRrU0tNQmtHWHFXTGZNcjBseTQtYnNlV2E2M0xHNkI4WjItbnMtMlZRT3pMSk5BWDFORXBsdnZsTHZFTHZUcmEydWoxUC10WFE?oc=5",
-      "source": "Digital Watch Observatory",
-      "publishedAt": "2026-12-15T12:14:28.000Z",
-      "latestAt": "2026-12-15T12:14:28.000Z",
-      "firstSeenAt": "2026-12-15T12:34:59.542Z",
-      "outlets": 1,
-      "outletNames": [
-        "Digital Watch Observatory"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "a9cc9e02aa79",
       "cat": "internet",
       "kind": "news",
@@ -795,22 +771,6 @@
       "score": 1.38
     },
     {
-      "id": "7704c609bc15",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Massive outage knocks out power for Zebulon, town says",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHlRMGJ4aVFHUUtwOGlSdWNubHVxRW1zNEdmT2poT1VVYmxiZVRZY0dwTEpHQVBzWW9aRmZiUHpncUhaWXBjZGpncnpPVHRYUWg2RUNqNHNNOUdjeDl0Q3hDOU5LMlk2ZC05dENzLVdsYVEzbnY2NnN0ME5oaHJJeA?oc=5",
-      "source": "WRAL",
-      "publishedAt": "2026-12-16T03:21:26.000Z",
-      "latestAt": "2026-12-16T03:21:26.000Z",
-      "firstSeenAt": "2026-12-16T04:45:23.525Z",
-      "outlets": 1,
-      "outletNames": [
-        "WRAL"
-      ],
-      "score": 1.37
-    },
-    {
       "id": "78fe393636eb",
       "cat": "weather",
       "kind": "news",
@@ -825,6 +785,77 @@
         "WSYR"
       ],
       "score": 1.37
+    },
+    {
+      "id": "449b01754daf",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Global Meta outage disrupts thousands of users",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzkySUtMdzlaTmdfeWl5MDlSZVhSck45ODJEYmcxOHp1aS12WDZNdUV1bkdqUFdFYzJqRmJnc052YmNJeW9YS1FDejNYajlqMjBGZkRhTkVobF9IQTdEcFJfYXdoWUhtM05MSW1xaTA0aWFpQWkwc2FPUEIzWjJyVXFhNTlxV1E?oc=5",
+      "source": "Daily Tribune",
+      "publishedAt": "2026-12-15T19:27:39.000Z",
+      "latestAt": "2026-12-15T19:27:39.000Z",
+      "firstSeenAt": "2026-12-16T02:45:05.040Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Tribune"
+      ],
+      "score": 1.23
+    },
+    {
+      "id": "f210112994b6",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Nvidia loses $3 trillion in market value as stock falls 51% from October record high",
+      "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-loses-3-trillion-in-market-value-as-stock-falls-51-from-october-record-high-101797418554316.html",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-16T03:15:00.000Z",
+      "latestAt": "2026-12-16T11:14:48.000Z",
+      "firstSeenAt": "2026-12-16T11:31:31.215Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hindustan Times"
+      ],
+      "score": 1.21
+    },
+    {
+      "id": "2aa03c7e736c",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Major Bread Recall Affecting Big-Name Brands Hits 12 States Over Metal Contamination Fears",
+      "url": "https://www.yahoo.com/news/us/articles/major-bread-recall-affecting-big-110000110.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-16T03:00:00.000Z",
+      "latestAt": "2026-12-16T03:00:00.000Z",
+      "firstSeenAt": "2026-12-16T11:31:31.215Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
+      ],
+      "score": 1.2
+    },
+    {
+      "id": "sig:faa-stop:SJC:2026-12-15",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SJC (low ceilings)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-15T17:43:44.064Z",
+      "latestAt": "2026-12-15T17:43:44.064Z",
+      "firstSeenAt": "2026-12-15T17:43:44.064Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SJC",
+        "hub": false,
+        "nationwide": false,
+        "reason": "low ceilings"
+      }
     },
     {
       "id": "sig:faa-stop:SDL:2026-12-15",
@@ -927,6 +958,23 @@
       "score": 2.46
     },
     {
+      "id": "f5fbac7e20bb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "San Diego Superior Court dealing with fallout from massive cyberattack",
+      "url": "https://www.msn.com/en-us/news/other/san-diego-superior-court-dealing-with-fallout-from-massive-cyberattack/ar-AA2jFy8D",
+      "source": "Newsradio 600 KOGO on MSN",
+      "publishedAt": "2026-12-16T03:28:00.000Z",
+      "latestAt": "2026-12-16T11:28:00.000Z",
+      "firstSeenAt": "2026-12-16T11:46:42.927Z",
+      "outlets": 2,
+      "outletNames": [
+        "Newsradio 600 KOGO on MSN",
+        "101.5 KGB"
+      ],
+      "score": 2.41
+    },
+    {
       "id": "3761dd249d6b",
       "cat": "hacks",
       "kind": "news",
@@ -960,6 +1008,23 @@
         "PCMag"
       ],
       "score": 2.23
+    },
+    {
+      "id": "4269b836ebbf",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Resources available for people impacted by cyberattack on Connecticut Department of Labor’s unemployment portal",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV09NZG9tbjE4bFhMXzUwa0dnUkIzN1pVQXFzMHVjb2M5THBEd0ttZXhibnllcnpXY3dwSWZXZy01a3VaNjEwWW14Q3V6aDNaR29nMmk5bHNxSldjZ2Z0S2FMaGlPVFQ5MDFfcDU4c2EzSnd1a0R4OExiUTVDSENhNkdoT3I3NjhGbVViVlhKbmdQWFJtS20xR3ZTck9WSEVER0Jra1dYdDhkUEpLUWMzZjZObjQ1MWZDSlRna1pxX0hXNDd0bkd1T0VqUTZPMHFvaUliYV82U0FhM3JlY0QtLTBHY9IB6AFBVV95cUxNMzg2Q2M4QVFqeXNIOVRMWTItTFp5OEJwWjlETWwyeUVjQ0x1YWotLXpnNXpIZzBGV085X3V2dkFUOFRCZXJqWHR5WmVGMlppbGdVUXVhZnA2NXFoWm5BcGtvOUJ0a0pnWmRZdjMyQXJTWjBlVG55VG9wVlJ5bmhCMHZOQmlSNldPYnJwTkxCYU9Pem1qcGYxckZiUFN0VzZzZ0RGN1pGOTFkenplTmhxcGpFeFQ3eE5yNzlycmtpZ2Zqak85bGRVLUpGRk9EOWg2WHN4cldZcUNpVVl3TURjTHgxemhJTGFD?oc=5",
+      "source": "WTNH.com",
+      "publishedAt": "2026-12-16T10:46:40.000Z",
+      "latestAt": "2026-12-16T10:51:04.000Z",
+      "firstSeenAt": "2026-12-16T11:46:42.927Z",
+      "outlets": 2,
+      "outletNames": [
+        "WTNH.com",
+        "Yahoo"
+      ],
+      "score": 1.97
     },
     {
       "id": "8ecd19595a97",
@@ -1174,7 +1239,7 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8ydmhxZU4xSE5sdW42cDVSak5rdzR1SzBmd0FJWEhHRnRBTGZqME1mQThxcTRBTFN2RW53RkRubnJ3QUcwMVRoNUtBaE1CZW81NzJ5ZlRlbndMQkc0LVBaQ1RTeS1pT09kRGl4SWRaN0R5aEdRQURSQVRB?oc=5",
       "source": "USA Herald",
       "publishedAt": "2026-12-16T06:08:48.000Z",
-      "latestAt": "2026-12-16T06:08:48.000Z",
+      "latestAt": "2026-12-16T06:11:24.000Z",
       "firstSeenAt": "2026-12-16T06:15:33.829Z",
       "outlets": 1,
       "outletNames": [
@@ -1281,6 +1346,22 @@
       "score": 1.35
     },
     {
+      "id": "e68897f5b139",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Boise Airport impacted by FAA nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORUZmcl80XzYxd1FLUjZOd3puMFdiSnpWYWFlVDNjV0lULW5UOTNKN3drNDhEMjBDNHowSUI1XzZ2X28weG5PVnJpWlk2QU1TUFJSU3BDXzlHVWN5WWo1QnRLREliMjhLNmhaTWhrb2drRTN0MEhzRThYNTBFV0tydE1TVzlSQWdRbDl2NGRCVU5SN3dMZlRyTTZWcUI?oc=5",
+      "source": "KVAL",
+      "publishedAt": "2026-12-16T09:24:38.000Z",
+      "latestAt": "2026-12-16T09:24:38.000Z",
+      "firstSeenAt": "2026-12-16T12:16:34.854Z",
+      "outlets": 1,
+      "outletNames": [
+        "KVAL"
+      ],
+      "score": 1.33
+    },
+    {
       "id": "a12298081e7c",
       "cat": "flights",
       "kind": "news",
@@ -1311,54 +1392,6 @@
         "L'Unione Sarda"
       ],
       "score": 1.29
-    },
-    {
-      "id": "449b01754daf",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Global Meta outage disrupts thousands of users",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzkySUtMdzlaTmdfeWl5MDlSZVhSck45ODJEYmcxOHp1aS12WDZNdUV1bkdqUFdFYzJqRmJnc052YmNJeW9YS1FDejNYajlqMjBGZkRhTkVobF9IQTdEcFJfYXdoWUhtM05MSW1xaTA0aWFpQWkwc2FPUEIzWjJyVXFhNTlxV1E?oc=5",
-      "source": "Daily Tribune",
-      "publishedAt": "2026-12-15T19:27:39.000Z",
-      "latestAt": "2026-12-15T19:27:39.000Z",
-      "firstSeenAt": "2026-12-16T02:45:05.040Z",
-      "outlets": 1,
-      "outletNames": [
-        "Daily Tribune"
-      ],
-      "score": 1.23
-    },
-    {
-      "id": "f5fbac7e20bb",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "San Diego Superior Court dealing with fallout from massive cyberattack",
-      "url": "https://www.msn.com/en-us/news/other/san-diego-superior-court-dealing-with-fallout-from-massive-cyberattack/ar-AA2jFy8D",
-      "source": "Newsradio 600 KOGO on MSN",
-      "publishedAt": "2026-12-16T03:28:00.000Z",
-      "latestAt": "2026-12-16T03:28:00.000Z",
-      "firstSeenAt": "2026-12-16T11:46:42.927Z",
-      "outlets": 1,
-      "outletNames": [
-        "Newsradio 600 KOGO on MSN"
-      ],
-      "score": 1.21
-    },
-    {
-      "id": "f210112994b6",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Nvidia loses $3 trillion in market value as stock falls 51% from October record high",
-      "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-loses-3-trillion-in-market-value-as-stock-falls-51-from-october-record-high-101797418554316.html",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-16T03:15:00.000Z",
-      "latestAt": "2026-12-16T03:15:00.000Z",
-      "firstSeenAt": "2026-12-16T11:31:31.215Z",
-      "outlets": 1,
-      "outletNames": [
-        "Hindustan Times"
-      ],
-      "score": 1.21
     },
     {
       "id": "2583ac79b216",
@@ -1405,22 +1438,6 @@
       "outlets": 1,
       "outletNames": [
         "Dagens.com on MSN"
-      ],
-      "score": 1.2
-    },
-    {
-      "id": "2aa03c7e736c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Major Bread Recall Affecting Big-Name Brands Hits 12 States Over Metal Contamination Fears",
-      "url": "https://www.yahoo.com/news/us/articles/major-bread-recall-affecting-big-110000110.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-16T03:00:00.000Z",
-      "latestAt": "2026-12-16T03:00:00.000Z",
-      "firstSeenAt": "2026-12-16T11:31:31.215Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo"
       ],
       "score": 1.2
     },
@@ -1507,7 +1524,7 @@
       "score": 1.17
     },
     {
-      "id": "79a5ab2a4e6e",
+      "id": "7704c609bc15",
       "cat": "internet",
       "kind": "news",
       "title": "Power restored after raccoon causes major outage in Zebulon",
@@ -1578,7 +1595,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNamg2YU4xWTBBSHItZUFSalFKZnVjSHJsanNGY1JpRk1kaXdwUkhCOEdraWlZeE44SjJRVjRJN2N5T3NDNmphNDZ4TVVRR0RJbUd3ZDBqNm9PTjNlakwzY05hRkVQcjVaT2VBc3dvMjNPV3ZxNzh1TU1SS2NqRE15SktnZ2dkQVVsX1g1aloyT0xBV1cxaThzR0FoODVYOG16Um5Zdlc2RURLSVNvX3c?oc=5",
       "source": "WTOP News",
       "publishedAt": "2026-12-16T10:10:17.000Z",
-      "latestAt": "2026-12-16T10:10:17.000Z",
+      "latestAt": "2026-12-16T11:55:17.000Z",
       "firstSeenAt": "2026-12-16T10:16:15.225Z",
       "outlets": 1,
       "outletNames": [
@@ -1685,6 +1702,38 @@
       "score": 1
     },
     {
+      "id": "38fcb27d8ab2",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "The Range, Wilko and Homebase customers affected by cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa2Z4MWhidW5yX013UG1oZ1JyRGFZdzZKR3ZjcnVtNkp2RG5wT3ViOXJUVXZ5V0c5dzItTmZGbmVXZzJtM3Z6ZVRXUW1sNno0VE93ejMtQ3ZCR1NSTVM2cFZwZWp0b2lyMkQ4VU9iMDV6aDVSQm5BSUxDVkRhOEIwek9Uc2hzS2ZqdFVNR0hVUlFhUUdBQndfSW13NHJ5MUZwRnJvRS1kdFRJUQ?oc=5",
+      "source": "Intelligent CISO",
+      "publishedAt": "2026-12-16T11:54:43.000Z",
+      "latestAt": "2026-12-16T11:54:43.000Z",
+      "firstSeenAt": "2026-12-16T12:16:34.854Z",
+      "outlets": 1,
+      "outletNames": [
+        "Intelligent CISO"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "b4a2027086e3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "News - Cyberattack on Spain’s Redsys potentially affects 500,000 payment cards",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHhLTmhvSHA0LS11ZDlCZ2pZMDIyZV9KTzQxOW53Q2NsTlhDMDVMNFJjNDlKTDdTdUpobzlyM2hvMjVkR1c5cFZsQmJWLTMwTndFeXVHTlRkeWJuMWg1NHc1a290bVQzTk85bjNMbVFPUXpNRVFsdlpITHhWRy1FQmw3NjhhVUdLMC1xeDRvb1REdDNhcGRRRFdRcDl1SFFTeXdVR2lSSQ?oc=5",
+      "source": "teiss",
+      "publishedAt": "2026-12-16T11:46:57.000Z",
+      "latestAt": "2026-12-16T11:46:57.000Z",
+      "firstSeenAt": "2026-12-16T12:16:34.854Z",
+      "outlets": 1,
+      "outletNames": [
+        "teiss"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "65a3fd25583c",
       "cat": "germs",
       "kind": "news",
@@ -1700,6 +1749,54 @@
       ],
       "trending": 100,
       "trendTerm": "allrecipes",
+      "score": 0.99
+    },
+    {
+      "id": "ceb8567dcfd7",
+      "cat": "internet",
+      "kind": "x",
+      "title": "User reports indicate problems with Thinkorswim since 4:29 AM EST.",
+      "url": "https://x.com/downdetector/status/2133164782689685881",
+      "source": "@downdetector on X",
+      "publishedAt": "2026-12-16T11:38:11.000Z",
+      "latestAt": "2026-12-16T11:38:11.000Z",
+      "firstSeenAt": "2026-12-16T12:16:34.854Z",
+      "outlets": 1,
+      "outletNames": [
+        "@downdetector on X"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "7cfb040207c1",
+      "cat": "space",
+      "kind": "news",
+      "title": "Potentially hazardous asteroid 1997 NC1: an apparently ordinary image, yet with a truly special detail, to celebrate Asteroid Day 2026.",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQVp4Q2FnYnN2VjU2NHlWYkh4Q1lOYzBYeG5xYm55eFJnalBZQU0wdmczYWhVVTh2SWkwNHM4Y1N5c1BJVXQ4YWNnaVlGYXZDN1VNODdPNHZTZThCYzF5QkFjd2Z0OUQ4QzZ3TWZkTHNRRmNYaXNqXzU5ZjlYdVJ0aEM5Ym5lQ0ZwNm1rekhHMVhfd2JxWFJpcGlEVlBvXy1HVElUTHlvVnpTYUh2VkkzVlNlbnJWeE9IUlR1SVREVWZ6Y3F0dGpEUmRjc2pVa1RJWThfa2hGQk1sYjk2LTZiUS1vNHlOaWJXQlA1UWpvV2c0T3ZVcFRSbVlCUzBkMmg5VGtvZDhn?oc=5",
+      "source": "The Virtual Telescope Project",
+      "publishedAt": "2026-12-16T11:32:40.000Z",
+      "latestAt": "2026-12-16T11:32:40.000Z",
+      "firstSeenAt": "2026-12-16T12:16:34.854Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Virtual Telescope Project"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "63b25c7bb5f8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXh4ejFaWTJ2UkxyeERWTWRPRXNRd3NsLVVMTjZ3ZndnTEgxWjloT0Q4dkV0RUl0dzlPam53djRGcEhYcS0xQTBDRmNUaGQwUFpiMFgyM2g2M3VDTlhaRzFadGl3UUZKYktzN0g5TjFpTS1wSDVBUEcyTDVZQURjcmFVOFBvRHFJRTNGMDFOaUVVNkFaS0hCbGhjOHZNM2p4cDFVd1Jn0gGrAUFVX3lxTFBjUzZDNlBzbWViUnZBeDFmTWhRa01yLTR2NFgwdWt1b3dudmpWOHRpV25yaGhDTVZOTmhyaDczU1JDVjkzUFh6REM3T3lBSHFaZ1QxcjFkWWNwbS15cFJaQXdMNFFsdHh4M3J3SlQydTRFRkFNak1XUDZ3THJqaEtJV1EtUTFYMWl1TFc2Ri12LWRJcThyNVFiWjVEaXhpOVh2UmVSa2Q5MFgtMA?oc=5",
+      "source": "SecurityWeek",
+      "publishedAt": "2026-12-16T11:31:30.000Z",
+      "latestAt": "2026-12-16T11:31:30.000Z",
+      "firstSeenAt": "2026-12-16T12:16:34.854Z",
+      "outlets": 1,
+      "outletNames": [
+        "SecurityWeek"
+      ],
       "score": 0.99
     },
     {
@@ -1831,38 +1928,6 @@
       "score": 0.99
     },
     {
-      "id": "cab527583953",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage leaves 92 customers without electricity in Carndonagh",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRm1LYlQySEhqUTNNdmJ5ak81Tk9ZSDZpQ3YtcTBXOFpxVzVZd3FKVHM3NFUwRGRjUXJVNE9UTmRaTnNxRXlCejVoTmQzSTVzRFdoS3V4WWpsR0RMNW1HOUJDMWVJR2ZLaHR0S0F5aE5SY3pGSzF0U245UjRxTzVxUmZIb21zbi0tQ242UmJkYm4yeTZSQjUtaDhHMzRfd3RHeWdGR3N5Yw?oc=5",
-      "source": "Highland Radio",
-      "publishedAt": "2026-12-16T09:56:15.000Z",
-      "latestAt": "2026-12-16T09:56:15.000Z",
-      "firstSeenAt": "2026-12-16T10:16:15.225Z",
-      "outlets": 1,
-      "outletNames": [
-        "Highland Radio"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "4d97802451d5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Trend Micro hit by data breach following NemesIIS attack",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWS1XeE9vWTE4YzdOUktDZnNsX0Y4dldoZ2toSWc4YXhQWEtnTzJxbVY1SlBEc3BLZGl6cm55ZkhsTFVaSGxqODV2SlJIMmVxc1hOTmFkc0U3dkVjZXJPb3FUQ3FPM3VCYkVjZ25FbUR6TFcxQkRnaTFxWll3aTVpRmU0VnJoZzlCZG9aWEpRVkx4OXJ6MWN1aEVkcTJrcVU4dEQyUQ?oc=5",
-      "source": "Techzine Global",
-      "publishedAt": "2026-12-16T09:54:50.000Z",
-      "latestAt": "2026-12-16T09:54:50.000Z",
-      "firstSeenAt": "2026-12-16T10:16:15.225Z",
-      "outlets": 1,
-      "outletNames": [
-        "Techzine Global"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "f40ec0f53884",
       "cat": "earth",
       "kind": "news",
@@ -1893,54 +1958,6 @@
         "Volcano Discovery"
       ],
       "score": 0.99
-    },
-    {
-      "id": "4269b836ebbf",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Resources available for people impacted by cyberattack on Connecticut Department of Labor’s unemployment portal",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV09NZG9tbjE4bFhMXzUwa0dnUkIzN1pVQXFzMHVjb2M5THBEd0ttZXhibnllcnpXY3dwSWZXZy01a3VaNjEwWW14Q3V6aDNaR29nMmk5bHNxSldjZ2Z0S2FMaGlPVFQ5MDFfcDU4c2EzSnd1a0R4OExiUTVDSENhNkdoT3I3NjhGbVViVlhKbmdQWFJtS20xR3ZTck9WSEVER0Jra1dYdDhkUEpLUWMzZjZObjQ1MWZDSlRna1pxX0hXNDd0bkd1T0VqUTZPMHFvaUliYV82U0FhM3JlY0QtLTBHY9IB6AFBVV95cUxNMzg2Q2M4QVFqeXNIOVRMWTItTFp5OEJwWjlETWwyeUVjQ0x1YWotLXpnNXpIZzBGV085X3V2dkFUOFRCZXJqWHR5WmVGMlppbGdVUXVhZnA2NXFoWm5BcGtvOUJ0a0pnWmRZdjMyQXJTWjBlVG55VG9wVlJ5bmhCMHZOQmlSNldPYnJwTkxCYU9Pem1qcGYxckZiUFN0VzZzZ0RGN1pGOTFkenplTmhxcGpFeFQ3eE5yNzlycmtpZ2Zqak85bGRVLUpGRk9EOWg2WHN4cldZcUNpVVl3TURjTHgxemhJTGFD?oc=5",
-      "source": "WTNH.com",
-      "publishedAt": "2026-12-16T10:51:04.000Z",
-      "latestAt": "2026-12-16T10:51:04.000Z",
-      "firstSeenAt": "2026-12-16T11:46:42.927Z",
-      "outlets": 1,
-      "outletNames": [
-        "WTNH.com"
-      ],
-      "score": 0.98
-    },
-    {
-      "id": "1fdbbcb8db1f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Critical GitLab Vulnerability Lets Hackers Execute Malicious Code via Crafted Image Files",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vZGxKWmk5SzZxR282MTdacTgtY1UyaHB1VWZhWTdueS1BbFRzbzktaW9qM3IxRVlSRGZEVGNWS3k1bGVtZGxQWldTdF9kYlNaTFJmaUVjQTd0NmlTcm1MNW43Q3bSAWpBVV95cUxPekliLTNTeUFKY1VhMnF1cGRXdHd0UDlxVVBUUzJGOE9lYVdMdlk0bmx0aUkyQlpGc3M2SVJUOThWN21XMnYxV0w2WFEyYm1MV18zdnhjWEZwaVFUTUM5dndVYnhPYUhHXzlB?oc=5",
-      "source": "GBHackers News",
-      "publishedAt": "2026-12-16T10:44:01.000Z",
-      "latestAt": "2026-12-16T10:44:01.000Z",
-      "firstSeenAt": "2026-12-16T11:46:42.927Z",
-      "outlets": 1,
-      "outletNames": [
-        "GBHackers News"
-      ],
-      "score": 0.98
-    },
-    {
-      "id": "bf0ebb32bce6",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft outages, cloud failures expose digital infrastructure risks in 2026",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTURwZWJTWjk5Rk5IQUdnSjRLeUROQ1g2d2hEYWgtSlNkM0RjaVpJTDJnZzN0aG9jQXdQeGFUQVNXc1pzQXNQVEJFbkpwandybV9HM05jUC1XYnRzVVVHc05oYVo5LXNldWNrWUh1NTRQbzZiWlV0Q2Y5NThrbG56bmpQandMVnBmMVdsUzA3bGFWZE04WWRicEJQWXFCUURDeFVPWER5cmdDcWdvVk1qUFNSWUdTb1R6LV94bkFBT1Azb0pZUHI1N21mcEZYZmc?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-16T06:43:13.000Z",
-      "latestAt": "2026-12-16T06:43:13.000Z",
-      "firstSeenAt": "2026-12-16T12:01:32.859Z",
-      "outlets": 1,
-      "outletNames": [
-        "Livemint"
-      ],
-      "score": 0.91
     },
     {
       "id": "63ecad21758b",
