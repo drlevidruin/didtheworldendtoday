@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-16T17:32:32.560Z",
+  "buildTime": "2026-12-16T17:47:58.924Z",
   "etDate": "2026-12-16",
-  "etStamp": "2026-12-16 12:32 ET",
+  "etStamp": "2026-12-16 12:47 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -41,18 +41,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1330,
-  "lastSuccessAt": "2026-12-16T17:32:32.560Z",
+  "headlinesRead": 332,
+  "lastSuccessAt": "2026-12-16T17:47:58.924Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 12,
-    "hacks": 46,
+    "flights": 11,
+    "hacks": 45,
     "weather": 9,
     "grid": 8,
-    "germs": 6,
+    "germs": 7,
     "markets": 4,
     "earth": 4,
-    "internet": 4,
+    "internet": 5,
     "ai": 4,
     "space": 2,
     "sun": 1
@@ -158,94 +158,97 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Man who plotted terror attacks jailed for 20 years"
+      ]
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 1013,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "4 of 26 queries failed: HTTP 503 (gave up after 4 failures in a row)",
       "lastOkAt": "2026-12-16T17:32:32.560Z"
     },
     "bing": {
       "ok": true,
-      "count": 279,
+      "count": 296,
       "error": null,
-      "lastOkAt": "2026-12-16T17:32:32.560Z"
+      "lastOkAt": "2026-12-16T17:47:58.924Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-16T10:46:19.682Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-16T17:32:32.560Z"
+      "lastOkAt": "2026-12-16T17:47:58.924Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T17:32:32.560Z"
+      "lastOkAt": "2026-12-16T17:47:58.924Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T17:32:32.560Z"
+      "lastOkAt": "2026-12-16T17:47:58.924Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T17:32:32.560Z"
+      "lastOkAt": "2026-12-16T17:47:58.924Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T17:32:32.560Z"
+      "lastOkAt": "2026-12-16T17:47:58.924Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T17:32:32.560Z"
+      "lastOkAt": "2026-12-16T17:47:58.924Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T17:32:32.560Z"
+      "lastOkAt": "2026-12-16T17:32:32.560Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-16T17:32:32.560Z"
+      "lastOkAt": "2026-12-16T17:47:58.924Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T17:32:32.560Z"
+      "lastOkAt": "2026-12-16T17:47:58.924Z"
     }
   },
   "stories": [
@@ -545,29 +548,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:SJC:2026-12-15",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SJC (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-15T17:43:44.064Z",
-      "latestAt": "2026-12-15T17:43:44.064Z",
-      "firstSeenAt": "2026-12-15T17:43:44.064Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SJC",
-        "hub": false,
-        "nationwide": false,
-        "reason": "low ceilings"
-      }
-    },
-    {
       "id": "f48d11eb9cd3",
       "cat": "hacks",
       "kind": "news",
@@ -586,6 +566,23 @@
         "Yahoo News Canada"
       ],
       "score": 2.86
+    },
+    {
+      "id": "918c99de455a",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Nationwide ground stop prompts traveler to buy a Bronco, another to rent a U-Haul",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOTFZnMkc3TVIwUUI2NllGOGVaeFB4MWlsZHJLWV84dUI5UkR5U3licTZmWElvc3RvWVFiV2dONjVwTlZYSExMLXBtVGJjMGFrdUktdEhacl85cUFTTVo5OU0td2VCeWRpSXIwTktkempBbzM4MkNhTHZySHdIbnFRY01WVjZSSm9uNi1Zdjhob0Z6TmxHZEhkeUY2NkhySDNTblh2akZkUEVIcl8zeFYzVkNUNVhEZXhzMG9rVmFRQV9hQzd3bUpfbGphQ2lBbzRKdXc3RC1JRGl5eGJiTV9VTld1akZXWGV4cEhVd05VMjNwSlZhZHgxaWtoQ0Q5RWdNVGVvTXNIRUdXbGZJdjlkYndON2tKVnNGenduZHdsUDF3T3NpYWQxQ0VPS3prWElVRkJzRTRTaGppdWVtY2U1RHI2Y2w4UQ?oc=5",
+      "source": "KEYE",
+      "publishedAt": "2026-12-16T02:09:53.000Z",
+      "latestAt": "2026-12-16T03:34:55.000Z",
+      "firstSeenAt": "2026-12-16T04:30:25.332Z",
+      "outlets": 2,
+      "outletNames": [
+        "KEYE",
+        "WPDE"
+      ],
+      "score": 2.69
     },
     {
       "id": "5894873d15f9",
@@ -829,23 +826,6 @@
         "ThePointNG"
       ],
       "score": 1.67
-    },
-    {
-      "id": "918c99de455a",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Nationwide ground stop prompts traveler to buy a Bronco, another to rent a U-Haul",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOTFZnMkc3TVIwUUI2NllGOGVaeFB4MWlsZHJLWV84dUI5UkR5U3licTZmWElvc3RvWVFiV2dONjVwTlZYSExMLXBtVGJjMGFrdUktdEhacl85cUFTTVo5OU0td2VCeWRpSXIwTktkempBbzM4MkNhTHZySHdIbnFRY01WVjZSSm9uNi1Zdjhob0Z6TmxHZEhkeUY2NkhySDNTblh2akZkUEVIcl8zeFYzVkNUNVhEZXhzMG9rVmFRQV9hQzd3bUpfbGphQ2lBbzRKdXc3RC1JRGl5eGJiTV9VTld1akZXWGV4cEhVd05VMjNwSlZhZHgxaWtoQ0Q5RWdNVGVvTXNIRUdXbGZJdjlkYndON2tKVnNGenduZHdsUDF3T3NpYWQxQ0VPS3prWElVRkJzRTRTaGppdWVtY2U1RHI2Y2w4UQ?oc=5",
-      "source": "KEYE",
-      "publishedAt": "2026-12-16T02:09:53.000Z",
-      "latestAt": "2026-12-16T03:34:55.000Z",
-      "firstSeenAt": "2026-12-16T04:30:25.332Z",
-      "outlets": 2,
-      "outletNames": [
-        "KEYE",
-        "WPDE"
-      ],
-      "score": 2.69
     },
     {
       "id": "742e828029d5",
@@ -1248,6 +1228,23 @@
       "score": 1.66
     },
     {
+      "id": "cfb630104268",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bread products recalled because of possible metal contamination",
+      "url": "https://www.consumeraffairs.com/news/bread-products-recalled-because-of-possible-metal-contamination-121626.html",
+      "source": "ConsumerAffairs",
+      "publishedAt": "2026-12-16T06:05:00.000Z",
+      "latestAt": "2026-12-16T07:59:00.000Z",
+      "firstSeenAt": "2026-12-16T17:47:58.924Z",
+      "outlets": 2,
+      "outletNames": [
+        "ConsumerAffairs",
+        "Yahoo"
+      ],
+      "score": 1.61
+    },
+    {
       "id": "57b9bf1f2d9c",
       "cat": "germs",
       "kind": "news",
@@ -1492,6 +1489,22 @@
       "score": 1.38
     },
     {
+      "id": "7704c609bc15",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Massive outage knocks out power for Zebulon, town says",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHlRMGJ4aVFHUUtwOGlSdWNubHVxRW1zNEdmT2poT1VVYmxiZVRZY0dwTEpHQVBzWW9aRmZiUHpncUhaWXBjZGpncnpPVHRYUWg2RUNqNHNNOUdjeDl0Q3hDOU5LMlk2ZC05dENzLVdsYVEzbnY2NnN0ME5oaHJJeA?oc=5",
+      "source": "WRAL",
+      "publishedAt": "2026-12-16T03:21:26.000Z",
+      "latestAt": "2026-12-16T03:21:26.000Z",
+      "firstSeenAt": "2026-12-16T04:45:23.525Z",
+      "outlets": 1,
+      "outletNames": [
+        "WRAL"
+      ],
+      "score": 1.37
+    },
+    {
       "id": "78fe393636eb",
       "cat": "weather",
       "kind": "news",
@@ -1538,6 +1551,22 @@
         "WJAR"
       ],
       "score": 1.33
+    },
+    {
+      "id": "3b82f4689f74",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Massive outage of Facebook, Instagram and WhatsApp in the early hours of December 14",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPck1SVVZnUm1oTkxWZFJ3bVZRd1ZIdzBIUlhxaVBmSEJLYWg0ZzBPRUxMcTd0eW5SeExLOEdGcDd4Zm9MdnFwRlRUUVFpZDkzRllnYmREVE9SMF9jS0g0ZHJYdDZKcGtKU05QU2Y1VTM1R0p5NnRvcnVGcm9LeTM3aVExLThXNGR2VDk5RnkwYTRmbmFCY3hYS3B2NXctUjN2azRTR2RLUkg3WlVKOG1BOU5n?oc=5",
+      "source": "Foro3D",
+      "publishedAt": "2026-12-15T23:46:18.000Z",
+      "latestAt": "2026-12-15T23:46:18.000Z",
+      "firstSeenAt": "2026-12-16T04:30:25.332Z",
+      "outlets": 1,
+      "outletNames": [
+        "Foro3D"
+      ],
+      "score": 1.29
     },
     {
       "id": "746235d9f21c",
@@ -1750,6 +1779,22 @@
       "score": 1.06
     },
     {
+      "id": "db549648daa1",
+      "cat": "internet",
+      "kind": "news",
+      "title": "WhatsApp, Facebook, Instagram restore services after global outage",
+      "url": "https://www.msn.com/en-xl/technology/software/whatsapp-facebook-instagram-restore-services-after-global-outage/ar-AA2jFrY7",
+      "source": "Nigerian CommunicationWeek on MSN",
+      "publishedAt": "2026-12-16T01:11:03.000Z",
+      "latestAt": "2026-12-16T01:11:03.000Z",
+      "firstSeenAt": "2026-12-16T17:47:58.924Z",
+      "outlets": 1,
+      "outletNames": [
+        "Nigerian CommunicationWeek on MSN"
+      ],
+      "score": 1.01
+    },
+    {
       "id": "5fed5b2e9d0c",
       "cat": "hacks",
       "kind": "news",
@@ -1830,38 +1875,6 @@
       "score": 1
     },
     {
-      "id": "f3d15fe6cec4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "New Look suspends online services amid suspected cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONEs0SURGelFjT2JNR2dmb2RKaUNZTlZoNGNKMlFIRmhGSWtKRmZWd0QxcEdkZDVPbDdqYVRVSlJRdnE4aFowU3hXWEhSelpfSzJHR3BxVjAycXJBcncwc3hPQW92NGlQVjdqWGZRaVVLSThuU3JqVDlEeXZCZThfYXNVTFVhOFhSSGdqODhIbzdBUFI1?oc=5",
-      "source": "SC Media",
-      "publishedAt": "2026-12-16T17:15:21.000Z",
-      "latestAt": "2026-12-16T17:15:21.000Z",
-      "firstSeenAt": "2026-12-16T17:32:32.560Z",
-      "outlets": 1,
-      "outletNames": [
-        "SC Media"
-      ],
-      "score": 1
-    },
-    {
-      "id": "7cefe13d2b42",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Meta outage hits thousands of U.S. users as Instagram and WhatsApp face disruptions",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2RnR0tmbUI5VWt1Mno3eHU4alJielFkNHhNTzUzMDNNTDMtbUV1QXBHMklINWVydlhBN2ZXVmpLRVpyS2FfM3Y5cjJzNUt5MERPUVRMT01USVhBejBuUVdoYl84dDBORlhyaWRSNXVfSmIwT2Y2WEdOZkh0UkpNbEo5eTcwakt3T25DYWxkUkxtdw?oc=5",
-      "source": "Yahoo Tech",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "latestAt": "2026-12-16T17:00:00.000Z",
-      "firstSeenAt": "2026-12-16T17:17:28.935Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo Tech"
-      ],
-      "score": 1
-    },
-    {
       "id": "1c4571b09118",
       "cat": "earth",
       "kind": "news",
@@ -1874,22 +1887,6 @@
       "outlets": 1,
       "outletNames": [
         "Gulf Today"
-      ],
-      "score": 1
-    },
-    {
-      "id": "cd89aa2ed701",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with Brightspeed since 9:59 AM EST.",
-      "url": "https://x.com/downdetector/status/2133219063388098949",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-12-16T15:13:52.000Z",
-      "latestAt": "2026-12-16T15:13:52.000Z",
-      "firstSeenAt": "2026-12-16T15:17:22.920Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
       ],
       "score": 1
     },
