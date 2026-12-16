@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-16T14:01:56.488Z",
+  "buildTime": "2026-12-16T14:16:54.793Z",
   "etDate": "2026-12-16",
-  "etStamp": "2026-12-16 09:01 ET",
+  "etStamp": "2026-12-16 09:16 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -41,19 +41,19 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 319,
-  "lastSuccessAt": "2026-12-16T14:01:56.488Z",
+  "headlinesRead": 598,
+  "lastSuccessAt": "2026-12-16T14:16:54.793Z",
   "rollingFallback": false,
   "cats": {
     "flights": 17,
-    "hacks": 45,
+    "hacks": 42,
     "germs": 5,
-    "weather": 9,
+    "weather": 8,
     "markets": 5,
     "earth": 4,
-    "internet": 5,
-    "grid": 4,
-    "ai": 3,
+    "internet": 7,
+    "grid": 5,
+    "ai": 4,
     "space": 2,
     "sun": 1
   },
@@ -73,9 +73,9 @@
     },
     "asteroid": {
       "des": "2026 XN7",
-      "ld": 1.123,
-      "at": "2026-12-16T21:44:00.000Z",
-      "sizeM": 7.6,
+      "ld": 1.121,
+      "at": "2026-12-16T21:45:00.000Z",
+      "sizeM": 7.5,
       "size": "a bus",
       "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XN7",
       "upcoming": true
@@ -158,95 +158,97 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 2,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+        "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack"
+      ]
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
-      "lastOkAt": "2026-12-16T13:47:18.504Z"
+      "ok": true,
+      "count": 262,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 8 of 26 queries)",
+      "lastOkAt": "2026-12-16T14:16:54.793Z"
     },
     "bing": {
       "ok": true,
-      "count": 280,
+      "count": 295,
       "error": null,
-      "lastOkAt": "2026-12-16T14:01:56.488Z"
+      "lastOkAt": "2026-12-16T14:16:54.793Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "timeout",
       "lastOkAt": "2026-12-16T10:46:19.682Z"
     },
     "hn": {
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null,
-      "lastOkAt": "2026-12-16T14:01:56.488Z"
+      "lastOkAt": "2026-12-16T14:16:54.793Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T14:01:56.488Z"
+      "lastOkAt": "2026-12-16T14:16:54.793Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T14:01:56.488Z"
+      "lastOkAt": "2026-12-16T14:16:54.793Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T14:01:56.488Z"
+      "lastOkAt": "2026-12-16T14:16:54.793Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T14:01:56.488Z"
+      "lastOkAt": "2026-12-16T14:16:54.793Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T14:01:56.488Z"
+      "lastOkAt": "2026-12-16T14:16:54.793Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-16T13:16:44.686Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-16T14:16:54.793Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T14:01:56.488Z"
+      "lastOkAt": "2026-12-16T14:16:54.793Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T14:01:56.488Z"
+      "lastOkAt": "2026-12-16T14:16:54.793Z"
     }
   },
   "stories": [
@@ -737,22 +739,6 @@
       "score": 1.69
     },
     {
-      "id": "d93fb075c4d1",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Near Record High Temperatures Possible For Our 1st Official Day Of Winter",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONFVZcXlGRmUwWkJ1eTNDblBBb3VOb2c4T21lY0hJQzdGV1NjUTJJYWk4UGx6ODFZQ2VGc2Q0MENIcFFfMzlkNjQ5aU00NmtQZ0Q0ZlotalhzRTFOblA4WnJhTm91MFJfekY2X1hzZmZ0Yl9Yam9DS1l1amlEakdGVnhudE5TSGdyY3BpQUJ0YkFKREY2T3dYdU5pTWN5eXZlYW5GMy1oUm1lQnpCRUxTZw?oc=5",
-      "source": "KOKH",
-      "publishedAt": "2026-12-15T14:14:18.000Z",
-      "latestAt": "2026-12-15T21:51:45.000Z",
-      "firstSeenAt": "2026-12-15T14:20:17.983Z",
-      "outlets": 1,
-      "outletNames": [
-        "KOKH"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "8792b1debd13",
       "cat": "grid",
       "kind": "news",
@@ -801,18 +787,18 @@
       "score": 1.38
     },
     {
-      "id": "7704c609bc15",
-      "cat": "internet",
+      "id": "78fe393636eb",
+      "cat": "weather",
       "kind": "news",
-      "title": "Massive outage knocks out power for Zebulon, town says",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHlRMGJ4aVFHUUtwOGlSdWNubHVxRW1zNEdmT2poT1VVYmxiZVRZY0dwTEpHQVBzWW9aRmZiUHpncUhaWXBjZGpncnpPVHRYUWg2RUNqNHNNOUdjeDl0Q3hDOU5LMlk2ZC05dENzLVdsYVEzbnY2NnN0ME5oaHJJeA?oc=5",
-      "source": "WRAL",
-      "publishedAt": "2026-12-16T03:21:26.000Z",
-      "latestAt": "2026-12-16T03:21:26.000Z",
-      "firstSeenAt": "2026-12-16T04:45:23.525Z",
+      "title": "Record warmth today in Syracuse!",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16RGlrVGd2YkxadktCajMyX2VnX1ZjLW9LcU5IWExmN0lUMnBaY1N3Q0luampVMVIwVEM4M2RKcVpYNUJMUnQ4dTFGdlVJRGtzNnNpdnUxbmQwYTdoWlJvMVFmS2Q1U0pwWXZJQVVJTUJsZ2xOTEHSAXtBVV95cUxPX0dnLWxIckczMVU4bEVXbGVuTDdGT2lTM2hVSHBBb296V3dXMzczcGlxU05FNVJ0a3JXYVhsVWkzZGhDbDJWRFFBOHlqd1J4TXJEbVhFWTBhRWRiR3pBanZRT2V6YVhvMWhaTGhkaldEVUgtTFJQRm5TdFE?oc=5",
+      "source": "WSYR",
+      "publishedAt": "2026-12-15T21:25:59.000Z",
+      "latestAt": "2026-12-15T21:25:59.000Z",
+      "firstSeenAt": "2026-12-15T22:44:27.007Z",
       "outlets": 1,
       "outletNames": [
-        "WRAL"
+        "WSYR"
       ],
       "score": 1.37
     },
@@ -831,6 +817,22 @@
         "Foro3D"
       ],
       "score": 1.29
+    },
+    {
+      "id": "449b01754daf",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Global Meta outage disrupts thousands of users",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzkySUtMdzlaTmdfeWl5MDlSZVhSck45ODJEYmcxOHp1aS12WDZNdUV1bkdqUFdFYzJqRmJnc052YmNJeW9YS1FDejNYajlqMjBGZkRhTkVobF9IQTdEcFJfYXdoWUhtM05MSW1xaTA0aWFpQWkwc2FPUEIzWjJyVXFhNTlxV1E?oc=5",
+      "source": "Daily Tribune",
+      "publishedAt": "2026-12-15T19:27:39.000Z",
+      "latestAt": "2026-12-15T19:27:39.000Z",
+      "firstSeenAt": "2026-12-16T02:45:05.040Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Tribune"
+      ],
+      "score": 1.23
     },
     {
       "id": "sig:faa-stop:TEB:2026-12-16",
@@ -1367,22 +1369,6 @@
       "score": 1.38
     },
     {
-      "id": "78fe393636eb",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Record warmth today in Syracuse!",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16RGlrVGd2YkxadktCajMyX2VnX1ZjLW9LcU5IWExmN0lUMnBaY1N3Q0luampVMVIwVEM4M2RKcVpYNUJMUnQ4dTFGdlVJRGtzNnNpdnUxbmQwYTdoWlJvMVFmS2Q1U0pwWXZJQVVJTUJsZ2xOTEHSAXtBVV95cUxPX0dnLWxIckczMVU4bEVXbGVuTDdGT2lTM2hVSHBBb296V3dXMzczcGlxU05FNVJ0a3JXYVhsVWkzZGhDbDJWRFFBOHlqd1J4TXJEbVhFWTBhRWRiR3pBanZRT2V6YVhvMWhaTGhkaldEVUgtTFJQRm5TdFE?oc=5",
-      "source": "WSYR",
-      "publishedAt": "2026-12-15T21:25:59.000Z",
-      "latestAt": "2026-12-15T21:25:59.000Z",
-      "firstSeenAt": "2026-12-15T22:44:27.007Z",
-      "outlets": 1,
-      "outletNames": [
-        "WSYR"
-      ],
-      "score": 1.37
-    },
-    {
       "id": "d93eeaffef28",
       "cat": "hacks",
       "kind": "news",
@@ -1642,7 +1628,7 @@
       "score": 1.17
     },
     {
-      "id": "79a5ab2a4e6e",
+      "id": "7704c609bc15",
       "cat": "internet",
       "kind": "news",
       "title": "Power restored after raccoon causes major outage in Zebulon",
@@ -1656,6 +1642,22 @@
         "WRAL"
       ],
       "score": 1.1
+    },
+    {
+      "id": "db549648daa1",
+      "cat": "internet",
+      "kind": "news",
+      "title": "WhatsApp, Facebook, Instagram restore services after global outage",
+      "url": "https://www.msn.com/en-xl/technology/software/whatsapp-facebook-instagram-restore-services-after-global-outage/ar-AA2jFrY7",
+      "source": "Nigerian CommunicationWeek on MSN",
+      "publishedAt": "2026-12-16T01:11:03.000Z",
+      "latestAt": "2026-12-16T01:11:03.000Z",
+      "firstSeenAt": "2026-12-16T14:16:54.793Z",
+      "outlets": 1,
+      "outletNames": [
+        "Nigerian CommunicationWeek on MSN"
+      ],
+      "score": 1.09
     },
     {
       "id": "d9e84077d985",
@@ -1836,50 +1838,34 @@
       "score": 1
     },
     {
-      "id": "6d5f224cfd7d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Tide down today: app login and card payment outage hits UK businesses",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jeFVCODlIR1VERWkxeHlZM2loSDFXSENFYTBITEdWODZTM3VjVVBUM0ItTUNocDktRGliMFE0aHhwRkQzQmQzeV8xVlRkWlZheVRHOE1ELWNaUXhna0YwWnpnNW50V3c4Nks5eU96eV9IMXdOVDZBRGln?oc=5",
-      "source": "Newcastle Magazine",
-      "publishedAt": "2026-12-16T13:19:54.000Z",
-      "latestAt": "2026-12-16T13:19:54.000Z",
-      "firstSeenAt": "2026-12-16T13:47:18.504Z",
+      "id": "d180d316fda6",
+      "cat": "internet",
+      "kind": "x",
+      "title": "User reports indicate problems with Coupa since 8:18 AM EST.",
+      "url": "https://x.com/downdetector/status/2133199474449138113",
+      "source": "@downdetector on X",
+      "publishedAt": "2026-12-16T13:56:02.000Z",
+      "latestAt": "2026-12-16T13:56:02.000Z",
+      "firstSeenAt": "2026-12-16T14:16:54.793Z",
       "outlets": 1,
       "outletNames": [
-        "Newcastle Magazine"
+        "@downdetector on X"
       ],
       "score": 0.99
     },
     {
-      "id": "37c155e960f6",
-      "cat": "hacks",
+      "id": "0efc9812282c",
+      "cat": "grid",
       "kind": "news",
-      "title": "Sainsbury's Data Breach: 4 Data Types Exposed, 3 Safe",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2hYSmptd1NoNGVRZ19xaXB4TWxvODMyWkNKWHpacHdCT2NpMUJtVVNreDQySjdXYUo5QXBTajM3QXh6Mzk3dlZ1djlpQXFhejh6dXphN0MxOHBvVlE4aWZpSUVTY3paYndWajJ1YllpR2Z4SlBGLWZjVzVhZ2poZXBUbHRPRm0tWFVkNjlYVWh3ZHhhbXRpUzM2SQ?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-12-16T13:16:55.000Z",
-      "latestAt": "2026-12-16T13:16:55.000Z",
-      "firstSeenAt": "2026-12-16T13:47:18.504Z",
+      "title": "Blackout Nation: Grid Engineers Warn UK Power System on Verge of Becoming Unmanageable",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUo2eW9qcm5qV29YN2ZSYTN5UjRlc1VFanplVExhdkdnX3RpcWpBN2llUEdnaTNnUEZTVFBNeF90clFFTWl4eHVISG4yQVpnM01pVTlydURSVU5Xam90ZWFJMm5qbTlWeWtFZ3ZoTV9aMDRSa0VlY2E3WmJhNHd2QUUxQS1YVTAyZU45TzRTQTBuVjRaa0EycUwybDZMa1JpbjFYdENsRkE3TVo1am1HdV93Vm8?oc=5",
+      "source": "Breitbart",
+      "publishedAt": "2026-12-16T13:53:13.000Z",
+      "latestAt": "2026-12-16T13:53:13.000Z",
+      "firstSeenAt": "2026-12-16T14:16:54.793Z",
       "outlets": 1,
       "outletNames": [
-        "shattered.io"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "28b1bf7e72ad",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Researcher reveals zero-day vulnerability that Apple failed to address",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0V1RU5MWXhQM3dscXpKc0l3OW5hWVFiQkhjQlo0N0J6VDMxU0RESVNNZExkNHNLZFRxTkVaQ3lQMUVmWGd0WXJtaVcxdDVHV1E3Q1UxTW5SdHJZdHM2MExfVFgtaThVNGRTeXlpSDdMdldaT0E4bjZlMmZxZUhQaDZfa0pZY0VjZkgxLUM1MDBya2dTQlhBZWhZY0hmV29wSGtKV1dvU2tEYmlnV0lnbEdXTi1LdU0?oc=5",
-      "source": "Techzine Global",
-      "publishedAt": "2026-12-16T13:12:17.000Z",
-      "latestAt": "2026-12-16T13:12:17.000Z",
-      "firstSeenAt": "2026-12-16T13:47:18.504Z",
-      "outlets": 1,
-      "outletNames": [
-        "Techzine Global"
+        "Breitbart"
       ],
       "score": 0.99
     },
@@ -1980,6 +1966,22 @@
       "score": 0.86
     },
     {
+      "id": "fb22bc9dd4c6",
+      "cat": "ai",
+      "kind": "news",
+      "title": "Microsoft Sinks 11% in a Week on Copilot Doubts and Another Azure Outage. Time to Buy?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-sinks-11-week-copilot-132052972.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-16T04:00:00.000Z",
+      "latestAt": "2026-12-16T04:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:16:54.793Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo Finance"
+      ],
+      "score": 0.83
+    },
+    {
       "id": "2a5fad66da2e",
       "cat": "ai",
       "kind": "news",
@@ -1987,7 +1989,7 @@
       "url": "https://www.fool.com/investing/2026/12/16/openai-slowing-down-bad-news-oracle-stock-in-2027/",
       "source": "The Motley Fool",
       "publishedAt": "2026-12-16T03:05:00.000Z",
-      "latestAt": "2026-12-16T03:05:00.000Z",
+      "latestAt": "2026-12-16T04:05:02.000Z",
       "firstSeenAt": "2026-12-16T13:47:18.504Z",
       "outlets": 1,
       "outletNames": [
