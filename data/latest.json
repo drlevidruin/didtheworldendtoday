@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-16T11:01:27.628Z",
+  "buildTime": "2026-12-16T11:16:31.886Z",
   "etDate": "2026-12-16",
-  "etStamp": "2026-12-16 06:01 ET",
+  "etStamp": "2026-12-16 06:16 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,18 +40,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 425,
-  "lastSuccessAt": "2026-12-16T11:01:27.628Z",
+  "headlinesRead": 1066,
+  "lastSuccessAt": "2026-12-16T11:16:31.886Z",
   "rollingFallback": false,
   "cats": {
     "flights": 15,
-    "hacks": 47,
-    "germs": 5,
+    "hacks": 45,
+    "germs": 7,
     "weather": 8,
     "markets": 4,
-    "earth": 4,
-    "internet": 9,
-    "grid": 5,
+    "earth": 5,
+    "internet": 7,
+    "grid": 6,
     "ai": 2,
     "sun": 1
   },
@@ -76,7 +76,9 @@
       "sizeM": 7.6,
       "size": "a bus",
       "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XN7",
-      "upcoming": true
+      "upcoming": true,
+      "stale": true,
+      "staleSince": "2026-12-16T11:01:27.628Z"
     },
     "faa": {
       "groundStops": [],
@@ -170,81 +172,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 100,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 5 of 26 queries)",
-      "lastOkAt": "2026-12-16T11:01:27.628Z"
+      "count": 743,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 20 of 26 queries)",
+      "lastOkAt": "2026-12-16T11:16:31.886Z"
     },
     "bing": {
       "ok": true,
-      "count": 286,
+      "count": 285,
       "error": null,
-      "lastOkAt": "2026-12-16T11:01:27.628Z"
+      "lastOkAt": "2026-12-16T11:16:31.886Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-16T10:46:19.682Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-16T11:01:27.628Z"
+      "lastOkAt": "2026-12-16T11:16:31.886Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T11:01:27.628Z"
+      "lastOkAt": "2026-12-16T11:16:31.886Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T11:01:27.628Z"
+      "lastOkAt": "2026-12-16T11:16:31.886Z"
     },
     "jpl": {
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null,
+      "error": "timeout",
       "lastOkAt": "2026-12-16T11:01:27.628Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T11:01:27.628Z"
+      "lastOkAt": "2026-12-16T11:16:31.886Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T11:01:27.628Z"
+      "lastOkAt": "2026-12-16T11:16:31.886Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T10:16:15.225Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-16T11:16:31.886Z"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-16T11:01:27.628Z"
+      "lastOkAt": "2026-12-16T11:16:31.886Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T11:01:27.628Z"
+      "lastOkAt": "2026-12-16T11:16:31.886Z"
     }
   },
   "stories": [
@@ -814,18 +815,18 @@
       "score": 1.38
     },
     {
-      "id": "7704c609bc15",
-      "cat": "internet",
+      "id": "78fe393636eb",
+      "cat": "weather",
       "kind": "news",
-      "title": "Massive outage knocks out power for Zebulon, town says",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHlRMGJ4aVFHUUtwOGlSdWNubHVxRW1zNEdmT2poT1VVYmxiZVRZY0dwTEpHQVBzWW9aRmZiUHpncUhaWXBjZGpncnpPVHRYUWg2RUNqNHNNOUdjeDl0Q3hDOU5LMlk2ZC05dENzLVdsYVEzbnY2NnN0ME5oaHJJeA?oc=5",
-      "source": "WRAL",
-      "publishedAt": "2026-12-16T03:21:26.000Z",
-      "latestAt": "2026-12-16T03:21:26.000Z",
-      "firstSeenAt": "2026-12-16T04:45:23.525Z",
+      "title": "Record warmth today in Syracuse!",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16RGlrVGd2YkxadktCajMyX2VnX1ZjLW9LcU5IWExmN0lUMnBaY1N3Q0luampVMVIwVEM4M2RKcVpYNUJMUnQ4dTFGdlVJRGtzNnNpdnUxbmQwYTdoWlJvMVFmS2Q1U0pwWXZJQVVJTUJsZ2xOTEHSAXtBVV95cUxPX0dnLWxIckczMVU4bEVXbGVuTDdGT2lTM2hVSHBBb296V3dXMzczcGlxU05FNVJ0a3JXYVhsVWkzZGhDbDJWRFFBOHlqd1J4TXJEbVhFWTBhRWRiR3pBanZRT2V6YVhvMWhaTGhkaldEVUgtTFJQRm5TdFE?oc=5",
+      "source": "WSYR",
+      "publishedAt": "2026-12-15T21:25:59.000Z",
+      "latestAt": "2026-12-15T21:25:59.000Z",
+      "firstSeenAt": "2026-12-15T22:44:27.007Z",
       "outlets": 1,
       "outletNames": [
-        "WRAL"
+        "WSYR"
       ],
       "score": 1.37
     },
@@ -981,23 +982,6 @@
       "score": 1.92
     },
     {
-      "id": "4867d4de50c6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "New Look Christmas orders hit after cyberattack shuts down website and app",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmw1T3pCRE9BdDlaUXJnNHRRZ3duRnl2bFkwN3RDZTBPVWlYLWZfbWRiZ2J6UDJfZ01qMDFQTTA5MDBvRVNWQUs4R2ZXV296VldBaDFGVHhYY3pjSFBNNDdfR1VQOU5lb0lZVHA5el9jSFpxYzFKV3VaWmFvQW9pNGlTamd3YnpRUzRkZEcxRkRaQUIzT2FVbGRB?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-15T11:10:15.000Z",
-      "latestAt": "2026-12-15T11:10:15.000Z",
-      "firstSeenAt": "2026-12-15T13:35:18.012Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "TechRadar"
-      ],
-      "score": 1.92
-    },
-    {
       "id": "1a5949f39d66",
       "cat": "hacks",
       "kind": "news",
@@ -1101,23 +1085,6 @@
       "score": 1.74
     },
     {
-      "id": "3b0db295e79e",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA initiates ground stop at San Jose Mineta International Airport due to low ceilings",
-      "url": "https://www.msn.com/en-us/news/other/faa-initiates-ground-stop-at-san-jose-mineta-international-airport-due-to-low-ceilings/ar-AA2jClHU",
-      "source": "CBS News on MSN",
-      "publishedAt": "2026-12-15T11:07:00.000Z",
-      "latestAt": "2026-12-15T19:11:37.000Z",
-      "firstSeenAt": "2026-12-15T19:14:01.978Z",
-      "outlets": 2,
-      "outletNames": [
-        "CBS News",
-        "cedarnews.net"
-      ],
-      "score": 1.73
-    },
-    {
       "id": "e2c1063d0271",
       "cat": "hacks",
       "kind": "news",
@@ -1199,23 +1166,6 @@
       "outletNames": [
         "TechCrunch",
         "Howl.Link"
-      ],
-      "score": 1.71
-    },
-    {
-      "id": "cecc814dc96f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI Cyberattacks Are Bringing Government Services To A Standstill",
-      "url": "https://www.forbes.com/sites/ronschmelzer/2026/12/15/ai-cyberattacks-are-bringing-government-services-to-a-standstill/",
-      "source": "Forbes",
-      "publishedAt": "2026-12-15T11:08:00.000Z",
-      "latestAt": "2026-12-15T11:08:00.000Z",
-      "firstSeenAt": "2026-12-15T19:44:00.624Z",
-      "outlets": 2,
-      "outletNames": [
-        "Forbes",
-        "Yahoo"
       ],
       "score": 1.71
     },
@@ -1319,22 +1269,6 @@
       "score": 1.4
     },
     {
-      "id": "023de2fe2d50",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Crypto Hack Losses Hit Record $9.6 Billion in 2026, Up 149% From Year Earlier",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PaTBmQmZoLXp6SzRYQzA4Z0RDSEpib24ySU1IUDlkMVdycElGRkhvUDRKbWJ1R08yekxNdnE2cGhPNS1XSFZiZEtQQ0kycDBoZVJ2NA?oc=5",
-      "source": "bloomingbit",
-      "publishedAt": "2026-12-15T11:12:34.000Z",
-      "latestAt": "2026-12-15T11:12:34.000Z",
-      "firstSeenAt": "2026-12-15T11:19:49.380Z",
-      "outlets": 1,
-      "outletNames": [
-        "bloomingbit"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "4ba268351855",
       "cat": "hacks",
       "kind": "news",
@@ -1382,22 +1316,6 @@
         "IndianEagle"
       ],
       "score": 1.38
-    },
-    {
-      "id": "78fe393636eb",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Record warmth today in Syracuse!",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16RGlrVGd2YkxadktCajMyX2VnX1ZjLW9LcU5IWExmN0lUMnBaY1N3Q0luampVMVIwVEM4M2RKcVpYNUJMUnQ4dTFGdlVJRGtzNnNpdnUxbmQwYTdoWlJvMVFmS2Q1U0pwWXZJQVVJTUJsZ2xOTEHSAXtBVV95cUxPX0dnLWxIckczMVU4bEVXbGVuTDdGT2lTM2hVSHBBb296V3dXMzczcGlxU05FNVJ0a3JXYVhsVWkzZGhDbDJWRFFBOHlqd1J4TXJEbVhFWTBhRWRiR3pBanZRT2V6YVhvMWhaTGhkaldEVUgtTFJQRm5TdFE?oc=5",
-      "source": "WSYR",
-      "publishedAt": "2026-12-15T21:25:59.000Z",
-      "latestAt": "2026-12-15T21:25:59.000Z",
-      "firstSeenAt": "2026-12-15T22:44:27.007Z",
-      "outlets": 1,
-      "outletNames": [
-        "WSYR"
-      ],
-      "score": 1.37
     },
     {
       "id": "d93eeaffef28",
@@ -1449,22 +1367,6 @@
       "score": 1.33
     },
     {
-      "id": "3b82f4689f74",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Massive outage of Facebook, Instagram and WhatsApp in the early hours of December 14",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPck1SVVZnUm1oTkxWZFJ3bVZRd1ZIdzBIUlhxaVBmSEJLYWg0ZzBPRUxMcTd0eW5SeExLOEdGcDd4Zm9MdnFwRlRUUVFpZDkzRllnYmREVE9SMF9jS0g0ZHJYdDZKcGtKU05QU2Y1VTM1R0p5NnRvcnVGcm9LeTM3aVExLThXNGR2VDk5RnkwYTRmbmFCY3hYS3B2NXctUjN2azRTR2RLUkg3WlVKOG1BOU5n?oc=5",
-      "source": "Foro3D",
-      "publishedAt": "2026-12-15T23:46:18.000Z",
-      "latestAt": "2026-12-15T23:46:18.000Z",
-      "firstSeenAt": "2026-12-16T04:30:25.332Z",
-      "outlets": 1,
-      "outletNames": [
-        "Foro3D"
-      ],
-      "score": 1.29
-    },
-    {
       "id": "746235d9f21c",
       "cat": "weather",
       "kind": "news",
@@ -1479,23 +1381,6 @@
         "L'Unione Sarda"
       ],
       "score": 1.29
-    },
-    {
-      "id": "1dd492f756a9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
-      "url": "https://www.miamiherald.com/news/business/article318577030.html",
-      "source": "Miami Herald",
-      "publishedAt": "2026-12-15T11:16:00.000Z",
-      "latestAt": "2026-12-16T09:47:21.000Z",
-      "firstSeenAt": "2026-12-16T10:16:15.225Z",
-      "outlets": 2,
-      "outletNames": [
-        "Miami Herald",
-        "Reuters"
-      ],
-      "score": 1.23
     },
     {
       "id": "2583ac79b216",
@@ -1612,7 +1497,7 @@
       "score": 1.17
     },
     {
-      "id": "79a5ab2a4e6e",
+      "id": "7704c609bc15",
       "cat": "internet",
       "kind": "news",
       "title": "Power restored after raccoon causes major outage in Zebulon",
@@ -1806,6 +1691,38 @@
       "score": 1
     },
     {
+      "id": "98ebb22e04b4",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bird flu detected at seven sites in Kathmandu Valley since mid-July",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORFR6QkFaM1B5WVE3MzZvVjZuSWdkQWZXZHpfOWFpLU5aQ1R0MzZHang5cFE3clltamVPLXZ1NmMzNjRldnVPbFVuby1TY1F1OGZCdmJkcG9KVElaLWMtVlJkelNxU05jaFlhZUgxRXVXN0lfMWJlN0xsd0daTmdSZkdoYktGZmg2d2VLc2NpSnZTME1wWV9INWs2Skd3MEh1c2lTU2dlS2F6VWd4ZGVmYg?oc=5",
+      "source": "The Kathmandu Post",
+      "publishedAt": "2026-12-16T10:57:45.000Z",
+      "latestAt": "2026-12-16T10:57:45.000Z",
+      "firstSeenAt": "2026-12-16T11:16:31.886Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Kathmandu Post"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "070b421c4bba",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "NatWest Outage Today: Is NatWest Down in the UK? Customers Report Online Banking Problems, Login Failures and Mobile App Disruptions as Banking Access Concerns Grow | Check Latest Status",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPbjgtOFFNaE5fZTJVZ2t2YkVNeURDZGNvUC1uYXhLaGd6R2pFQXp2NU5KTVY4aVl5Y1dzd1YteC1zaEgwVXZ0b1JvX0paR0ZJSHhRR1h4RUNSMkh0RlFwSlZ6R2VMdnM4Vy0tQlcwbHd5UnA3bWVLa2JqUFh6cmxlX01aT2FGeDVHWnBzdlAyeVNPUy1uaTAxN0JYenZsQjRvaXZHVXg3SndJR0N4WGxFTTQ5U1NiMVN6ZDlWRnF3RGZDYXp1d2dIWnU0dlZ5ZVBBZUJYN1R6M1Q4R2tHZHJvMS1zRmFHMkFTdTFMbVhTZi1EeE5maXhrZTctcW04aElFTEZ5NWJ6ZjVTdS1xa0RDdDlob3JNc3BHWEZValk2cWJXVVJmY09MRU9fYmFYY0RBbThCWWdxcVJOSzV1dmw2SWE4Sm5pRHo2SVHSAc8CQVVfeXFMUDZOVExCandKSGdPcHBGdUJpSkwxQnFGa05TMnBkV2k3b3RmOWRBUU9oUHlFNnh4Mk9RRnVtRnVmVmpfRXNtTTF0bmh0ZVY3UVY4Z2luSzlYbmY3SlBSSHpKSmpxTnVQTmxXOVAzOGswSkFhUi03cEd4ZTlhb3BQMDkwYzBLczVkcDVPYkU4U3hjRjUyZm5oci1VQzZacFdSeW1uVUpUcHVfTVhld25PaklBY3o5LVpSQ01IaXR2N1FKUkNSdjYxMDJ0ZGNjNmRPa1RsbXNRejVDRkJxUEZ0dXdlVElfQjUwdkl0ck43ZWRUdU9MdGZXQzJ0Q3ltTlpDeEJYUDhyckJoelU1YW5tOGRkQkhyMlVJQ0o4T0JEMm8yTzRGQW9KREoyQ0NFdlp0RDh3U181enFUbm1HMWEwRDBqY1I4QUMyY1ZYajJyODg?oc=5",
+      "source": "The Sunday Guardian",
+      "publishedAt": "2026-12-16T10:37:09.000Z",
+      "latestAt": "2026-12-16T10:37:09.000Z",
+      "firstSeenAt": "2026-12-16T11:16:31.886Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Sunday Guardian"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "49308a6ad3fe",
       "cat": "hacks",
       "kind": "news",
@@ -1934,6 +1851,102 @@
       "score": 0.98
     },
     {
+      "id": "29c632c31226",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Colorado homeowner installs whole-house generator — and barely notices a later power outage",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVGFodzFsaXphMEQ3ZG16R0tiOWd1c1NZUXRPeUNhTDRmaXFnbGV4ODlBTGxlNS1Jb0hnN01Kb185djlxNG9Dc2dEYzNkelFyX2dTdVVUT1c0QU1EbjZFU3pnaEltVGtxcW5MTncxaEc1c01JTWNzSXMwejA3R29INUU2TzFwdnhnajB5XzVucnB4b0VsdEh4TXg0S0R6MHcwT0tTUkk1LXBSQVRoUXFWWG5rTnBIRzd5d0dv?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-16T09:27:00.000Z",
+      "latestAt": "2026-12-16T09:27:00.000Z",
+      "firstSeenAt": "2026-12-16T11:16:31.886Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
+      ],
+      "score": 0.97
+    },
+    {
+      "id": "b7abe3b34230",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Lifts LaGuardia Ground Stop After High Winds",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtWnJZRFJGLWdJZVU0dXE5dEhyYVBaSXFjUmVGTmVlMlFJVXBOZmZwR1MzSndIYTV3cHZrUkdTXzJxZ19ycE1rbkE0ekgyVEhSS3hQTFhsdzltQkhxdVJUdVlKaWNzc1B3STJFLWNPeC1CQQ?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "publishedAt": "2026-12-16T09:25:40.000Z",
+      "latestAt": "2026-12-16T09:25:40.000Z",
+      "firstSeenAt": "2026-12-16T11:16:31.886Z",
+      "outlets": 1,
+      "outletNames": [
+        "BeritaJejaring.co.id"
+      ],
+      "score": 0.97
+    },
+    {
+      "id": "3901d8eaad2a",
+      "cat": "earth",
+      "kind": "news",
+      "title": "6.0-Magnitude Earthquake Strikes Off Japan’s Ogasawara Islands",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOExHV0U1clY4dWg1dlhXTmpVVzhsREd5VDhmZ2pQclpPQTk5VDB0aWlBVndnajU1T1g3MTVhTC1zRFY3NXAwc290Q0ZLZy1vMkdSdm1DUFNsdURFMTl4WjZmWjkwamZFazBrX0xQQWVPLTBTdlRZdWxtajJIVXVqWGtyTUNYbGhNd21tT0NIQjY0MGF2aWh2U0J6eHhPanNP?oc=5",
+      "source": "Fana News -",
+      "publishedAt": "2026-12-16T08:47:05.000Z",
+      "latestAt": "2026-12-16T08:47:05.000Z",
+      "firstSeenAt": "2026-12-16T11:16:31.886Z",
+      "outlets": 1,
+      "outletNames": [
+        "Fana News -"
+      ],
+      "score": 0.96
+    },
+    {
+      "id": "4e1f3ec96383",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Dymension activates eIBC circuit breaker after $379K Hub exploit",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNazVPSEQwb3JKcGowZWZoUTJxSVZqUWhwMW9TVFlKeW96UUFzaEMtVlZoeHZOTTQ3WjlnTUdUR2FSeDFXV1FkQ3E4RmRydmpNbzdjYS14NEtXMmhEUHIwcXVfMlF4RjlFZF9KdENacFJfV0xGVlh1MzFOY0RlRVY0U3drU2RzQ1VYMzZhUXdRX0pKNHR1VE9PczlkRDA4eGFtVnk0?oc=5",
+      "source": "CryptoRank",
+      "publishedAt": "2026-12-16T08:22:15.000Z",
+      "latestAt": "2026-12-16T08:22:15.000Z",
+      "firstSeenAt": "2026-12-16T11:16:31.886Z",
+      "outlets": 1,
+      "outletNames": [
+        "CryptoRank"
+      ],
+      "score": 0.95
+    },
+    {
+      "id": "a16fd332aa4f",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bird flu suspected in goose die-off as SCDNR investigates North Charleston, Mount Pleasant",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeDZXQlJseE9JeS14aHZ4NDZBSmpKaEVMRU91Z3dqM29OQ1F3SmZvNzBMcUlXUDN2Tl9yWjlfSzN6YnlZM2c2ZmczRHBYMWdETlZDRW13cTVuWldZenAxbDRVZnNxZVNrMEptc0lzT1dlWmVOTmtXTHhmQmtBRGZGOUk5bVJiVjNhcVhUVXJVZC1ESWFhWk9TcDNldFBncmlxQTRrNVNVR3ZlZlZFUlhRZkpDejZMWHpvcDJMb0h1ZjRvRUx6ME1YRzIzWHd5ajNhT2ppWXVJakVmekdGbko3dlVyalFtUzhXbmNoSHFYaw?oc=5",
+      "source": "WCIV",
+      "publishedAt": "2026-12-16T07:27:54.000Z",
+      "latestAt": "2026-12-16T07:27:54.000Z",
+      "firstSeenAt": "2026-12-16T11:16:31.886Z",
+      "outlets": 1,
+      "outletNames": [
+        "WCIV"
+      ],
+      "score": 0.94
+    },
+    {
+      "id": "ed7fee721b55",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kaspersky finds Keenadu malware preinstalled on 220,000 Android devices",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakVnNkhDZWNfdWV3bGhrQzRZQ3hYTGxkeGJ6MFpGNmhEZkZxc1RtWWdFQlVoaEozMGc1YTgwc24xUTJ3YVNHblBJbzhGeE5JQmJTLWJHSHVUS1plQTVMMmxJaHcxV0h4V2w4aEwxaTNoYThvS3NpeWxuaTBFQWNUeWJCbjE4R21kdExSbVd4SjVaWTR4NWtfazlBRDVJUzVPVWktYUwxLXdQUQ?oc=5",
+      "source": "Daily Voice Of Asia",
+      "publishedAt": "2026-12-16T07:01:26.000Z",
+      "latestAt": "2026-12-16T07:01:26.000Z",
+      "firstSeenAt": "2026-12-16T11:16:31.886Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Voice Of Asia"
+      ],
+      "score": 0.93
+    },
+    {
       "id": "63ecad21758b",
       "cat": "sun",
       "kind": "news",
@@ -1948,22 +1961,6 @@
         "Howl.Link"
       ],
       "score": 0.91
-    },
-    {
-      "id": "5ce731d7cf03",
-      "cat": "markets",
-      "kind": "news",
-      "title": "US 10-year Treasury yield holds at 4.84% as investors seek safety amid stock market sell-off",
-      "url": "https://www.hindustantimes.com/world-news/us-news/us-10-year-treasury-yield-holds-at-4-84-as-investors-seek-safety-amid-stock-market-selloff-101797416249566.html",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-16T02:26:00.000Z",
-      "latestAt": "2026-12-16T02:26:00.000Z",
-      "firstSeenAt": "2026-12-16T11:01:27.628Z",
-      "outlets": 1,
-      "outletNames": [
-        "Hindustan Times"
-      ],
-      "score": 0.86
     },
     {
       "id": "d5ee7f2a6ef0",
