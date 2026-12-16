@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-16T13:47:18.504Z",
+  "buildTime": "2026-12-16T14:01:56.488Z",
   "etDate": "2026-12-16",
-  "etStamp": "2026-12-16 08:47 ET",
+  "etStamp": "2026-12-16 09:01 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -41,17 +41,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1336,
-  "lastSuccessAt": "2026-12-16T13:47:18.504Z",
+  "headlinesRead": 319,
+  "lastSuccessAt": "2026-12-16T14:01:56.488Z",
   "rollingFallback": false,
   "cats": {
     "flights": 17,
-    "hacks": 47,
-    "germs": 4,
+    "hacks": 45,
+    "germs": 5,
     "weather": 9,
     "markets": 5,
     "earth": 4,
-    "internet": 4,
+    "internet": 5,
     "grid": 4,
     "ai": 3,
     "space": 2,
@@ -81,13 +81,7 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "LGA",
-          "hub": true,
-          "reason": "wind"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -164,7 +158,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -182,58 +176,58 @@
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 1004,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-16T13:47:18.504Z"
     },
     "bing": {
       "ok": true,
-      "count": 293,
+      "count": 280,
       "error": null,
-      "lastOkAt": "2026-12-16T13:47:18.504Z"
+      "lastOkAt": "2026-12-16T14:01:56.488Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-16T10:46:19.682Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-16T13:47:18.504Z"
+      "lastOkAt": "2026-12-16T14:01:56.488Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T13:47:18.504Z"
+      "lastOkAt": "2026-12-16T14:01:56.488Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T13:47:18.504Z"
+      "lastOkAt": "2026-12-16T14:01:56.488Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T13:47:18.504Z"
+      "lastOkAt": "2026-12-16T14:01:56.488Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T13:47:18.504Z"
+      "lastOkAt": "2026-12-16T14:01:56.488Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T13:47:18.504Z"
+      "lastOkAt": "2026-12-16T14:01:56.488Z"
     },
     "x": {
       "ok": true,
@@ -246,13 +240,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T13:47:18.504Z"
+      "lastOkAt": "2026-12-16T14:01:56.488Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T13:47:18.504Z"
+      "lastOkAt": "2026-12-16T14:01:56.488Z"
     }
   },
   "stories": [
@@ -675,6 +669,23 @@
       "score": 1.89
     },
     {
+      "id": "32fa66a330ac",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Possible Aluminum Contamination Prompts Recall Of 11 Bread Products In NYC: See List",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMW83dFM0azVKV3Bxa05KbjN4YS1yR2NkMDZMUWQ1ZVpzQThlNFYwQlJ6MzNENFo3T3lwS1ZZUnQ3NXJleE5wMHhBUVBvdWRXUVl6akljTWlzS1pHX3Z2U1cxSnFXZ2lMYlBsYktkRjcyU3JxbDRLbXc0UzBGejY5SWJMc2MyR2dzdVZPVlYwMjNFYWh6YlF6Tl9ZdkRfTGE4Zk9zUG52NzBtSHctUE5nZ2xNS29sWXYyeEYwaE92UjlHeXVoSUVlMURCVjQxVzlmbzRR0gHTAUFVX3lxTE4xbzd0UzRrNUpXcHFrTkpuM3hhLXJHY2QwNkxRZDVlWnNBOGU0VjBCUnozM0Q0WjdPeXBLVllSdDc1cmV4TnAweEFRUG91ZFdRWXpqSWNNaXNLWkdfdnZTVzFKcVdnaUxiUGxiS2RGNzJTcnFsNEttdzRTMEZ6NjlJYkxzYzJHZ3N1Vk9WVjAyM0VhaHpiUXpOX1l2RF9MYThmT3NQbnY3MG1Idy1QTmdnbE1Lb2xZdjJ4RjBoT3ZSOUd5dWhJRWUxREJWNDFXOWZvNFE?oc=5",
+      "source": "Patch",
+      "publishedAt": "2026-12-15T15:25:06.000Z",
+      "latestAt": "2026-12-15T21:25:06.000Z",
+      "firstSeenAt": "2026-12-15T21:29:18.698Z",
+      "outlets": 2,
+      "outletNames": [
+        "Patch",
+        "finchannel"
+      ],
+      "score": 1.8
+    },
+    {
       "id": "2e061fd5d554",
       "cat": "grid",
       "kind": "news",
@@ -790,52 +801,36 @@
       "score": 1.38
     },
     {
-      "id": "a9cc9e02aa79",
+      "id": "7704c609bc15",
       "cat": "internet",
       "kind": "news",
-      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RFVmU4MUNVQTgxaHBPb2gwajZqZldxaDRfenp1bUFsZnJ5Rjk2dnNGdzNWSFVGdDNYX0NvSnUyZkJQNHNGcEZUdHdXWm1nZ1RtTWRsNmFLRC1TTEpSLWtPY0YwOUdxY2s5ckNTWGdtV1JRZTFoTkJMOGsteDhIYktlemJLaUh4T1ZjaWw0TVFSZkEybEkwTw?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-15T13:59:00.000Z",
-      "latestAt": "2026-12-15T13:59:00.000Z",
-      "firstSeenAt": "2026-12-15T14:50:26.918Z",
+      "title": "Massive outage knocks out power for Zebulon, town says",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHlRMGJ4aVFHUUtwOGlSdWNubHVxRW1zNEdmT2poT1VVYmxiZVRZY0dwTEpHQVBzWW9aRmZiUHpncUhaWXBjZGpncnpPVHRYUWg2RUNqNHNNOUdjeDl0Q3hDOU5LMlk2ZC05dENzLVdsYVEzbnY2NnN0ME5oaHJJeA?oc=5",
+      "source": "WRAL",
+      "publishedAt": "2026-12-16T03:21:26.000Z",
+      "latestAt": "2026-12-16T03:21:26.000Z",
+      "firstSeenAt": "2026-12-16T04:45:23.525Z",
       "outlets": 1,
       "outletNames": [
-        "The New York Times"
+        "WRAL"
       ],
-      "score": 1.38
+      "score": 1.37
     },
     {
-      "id": "f210112994b6",
-      "cat": "markets",
+      "id": "3b82f4689f74",
+      "cat": "internet",
       "kind": "news",
-      "title": "Nvidia loses $3 trillion in market value as stock falls 51% from October record high",
-      "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-loses-3-trillion-in-market-value-as-stock-falls-51-from-october-record-high-101797418554316.html",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-16T03:15:00.000Z",
-      "latestAt": "2026-12-16T11:14:48.000Z",
-      "firstSeenAt": "2026-12-16T11:31:31.215Z",
+      "title": "Massive outage of Facebook, Instagram and WhatsApp in the early hours of December 14",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPck1SVVZnUm1oTkxWZFJ3bVZRd1ZIdzBIUlhxaVBmSEJLYWg0ZzBPRUxMcTd0eW5SeExLOEdGcDd4Zm9MdnFwRlRUUVFpZDkzRllnYmREVE9SMF9jS0g0ZHJYdDZKcGtKU05QU2Y1VTM1R0p5NnRvcnVGcm9LeTM3aVExLThXNGR2VDk5RnkwYTRmbmFCY3hYS3B2NXctUjN2azRTR2RLUkg3WlVKOG1BOU5n?oc=5",
+      "source": "Foro3D",
+      "publishedAt": "2026-12-15T23:46:18.000Z",
+      "latestAt": "2026-12-15T23:46:18.000Z",
+      "firstSeenAt": "2026-12-16T04:30:25.332Z",
       "outlets": 1,
       "outletNames": [
-        "Hindustan Times"
+        "Foro3D"
       ],
-      "score": 1.21
-    },
-    {
-      "id": "2aa03c7e736c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Major Bread Recall Affecting Big-Name Brands Hits 12 States Over Metal Contamination Fears",
-      "url": "https://www.yahoo.com/news/us/articles/major-bread-recall-affecting-big-110000110.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-16T03:00:00.000Z",
-      "latestAt": "2026-12-16T03:00:00.000Z",
-      "firstSeenAt": "2026-12-16T11:31:31.215Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo"
-      ],
-      "score": 1.2
+      "score": 1.29
     },
     {
       "id": "sig:faa-stop:TEB:2026-12-16",
@@ -1241,23 +1236,6 @@
       "score": 1.72
     },
     {
-      "id": "2f5b77ba8556",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.",
-      "url": "https://www.ibtimes.com/microsoft-emergency-iis-update-ai-assisted-hacks-3810931",
-      "source": "International Business Times",
-      "publishedAt": "2026-12-15T13:53:00.000Z",
-      "latestAt": "2026-12-15T21:53:50.000Z",
-      "firstSeenAt": "2026-12-15T22:29:25.859Z",
-      "outlets": 2,
-      "outletNames": [
-        "International Business Times",
-        "Yahoo Finance"
-      ],
-      "score": 1.71
-    },
-    {
       "id": "9bdb35da1351",
       "cat": "hacks",
       "kind": "news",
@@ -1502,6 +1480,22 @@
       "score": 1.27
     },
     {
+      "id": "f210112994b6",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Nvidia loses $3 trillion in market value as stock falls 51% from October record high",
+      "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-loses-3-trillion-in-market-value-as-stock-falls-51-from-october-record-high-101797418554316.html",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-16T03:15:00.000Z",
+      "latestAt": "2026-12-16T11:14:48.000Z",
+      "firstSeenAt": "2026-12-16T11:31:31.215Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hindustan Times"
+      ],
+      "score": 1.21
+    },
+    {
       "id": "2583ac79b216",
       "cat": "hacks",
       "kind": "news",
@@ -1546,6 +1540,22 @@
       "outlets": 1,
       "outletNames": [
         "Dagens.com on MSN"
+      ],
+      "score": 1.2
+    },
+    {
+      "id": "2aa03c7e736c",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Major Bread Recall Affecting Big-Name Brands Hits 12 States Over Metal Contamination Fears",
+      "url": "https://www.yahoo.com/news/us/articles/major-bread-recall-affecting-big-110000110.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-16T03:00:00.000Z",
+      "latestAt": "2026-12-16T03:00:00.000Z",
+      "firstSeenAt": "2026-12-16T11:31:31.215Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
       ],
       "score": 1.2
     },
@@ -1632,7 +1642,7 @@
       "score": 1.17
     },
     {
-      "id": "7704c609bc15",
+      "id": "79a5ab2a4e6e",
       "cat": "internet",
       "kind": "news",
       "title": "Power restored after raccoon causes major outage in Zebulon",
@@ -1870,22 +1880,6 @@
       "outlets": 1,
       "outletNames": [
         "Techzine Global"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "39ae58b0bcc6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Outgoing Park24 Chief Apologizes for Times Car Data Breach",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtM2RraEFLWUFoU3ozX3VvdGg0YVRnaEJwbDNubFppdWJCa1JFaXB3MFZQeV9WbDQxRFZJYVRZcGVmOUZIU2tCay1qdmZfbDR4UHlpeA?oc=5",
-      "source": "Nippon.com",
-      "publishedAt": "2026-12-16T13:10:51.000Z",
-      "latestAt": "2026-12-16T13:10:51.000Z",
-      "firstSeenAt": "2026-12-16T13:47:18.504Z",
-      "outlets": 1,
-      "outletNames": [
-        "Nippon.com"
       ],
       "score": 0.99
     },
