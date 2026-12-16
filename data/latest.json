@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-16T10:46:19.682Z",
+  "buildTime": "2026-12-16T11:01:27.628Z",
   "etDate": "2026-12-16",
-  "etStamp": "2026-12-16 05:46 ET",
+  "etStamp": "2026-12-16 06:01 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,17 +40,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1348,
-  "lastSuccessAt": "2026-12-16T10:46:19.682Z",
+  "headlinesRead": 425,
+  "lastSuccessAt": "2026-12-16T11:01:27.628Z",
   "rollingFallback": false,
   "cats": {
     "flights": 15,
-    "hacks": 49,
+    "hacks": 47,
     "germs": 5,
     "weather": 8,
     "markets": 4,
     "earth": 4,
-    "internet": 7,
+    "internet": 9,
     "grid": 5,
     "ai": 2,
     "sun": 1
@@ -82,7 +82,7 @@
       "groundStops": [],
       "nationwide": false,
       "groundDelays": 0,
-      "closures": 3,
+      "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
@@ -175,18 +175,18 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1023,
-      "error": null,
-      "lastOkAt": "2026-12-16T10:46:19.682Z"
+      "count": 100,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 5 of 26 queries)",
+      "lastOkAt": "2026-12-16T11:01:27.628Z"
     },
     "bing": {
       "ok": true,
       "count": 286,
       "error": null,
-      "lastOkAt": "2026-12-16T10:46:19.682Z"
+      "lastOkAt": "2026-12-16T11:01:27.628Z"
     },
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0,
       "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-16T10:46:19.682Z"
@@ -195,37 +195,37 @@
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-16T10:46:19.682Z"
+      "lastOkAt": "2026-12-16T11:01:27.628Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T10:46:19.682Z"
+      "lastOkAt": "2026-12-16T11:01:27.628Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T10:46:19.682Z"
+      "lastOkAt": "2026-12-16T11:01:27.628Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T10:46:19.682Z"
+      "lastOkAt": "2026-12-16T11:01:27.628Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T10:46:19.682Z"
+      "lastOkAt": "2026-12-16T11:01:27.628Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T10:46:19.682Z"
+      "lastOkAt": "2026-12-16T11:01:27.628Z"
     },
     "x": {
       "ok": true,
@@ -238,13 +238,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T10:46:19.682Z"
+      "lastOkAt": "2026-12-16T11:01:27.628Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T10:46:19.682Z"
+      "lastOkAt": "2026-12-16T11:01:27.628Z"
     }
   },
   "stories": [
@@ -438,24 +438,6 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
-      "id": "04d36f502885",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin buyers stack over $250M in orders near $40K, Glassnode warns a retest of crypto crash low is a real risk",
-      "url": "https://www.msn.com/en-us/money/top-stocks/bitcoin-buyers-stack-over-250m-in-orders-near-40k-glassnode-warns-a-retest-of-crypto-crash-low-is-a-real-risk/ar-AA2jC8Ds",
-      "source": "Stocktwits on MSN",
-      "publishedAt": "2026-12-15T10:55:00.000Z",
-      "latestAt": "2026-12-15T18:55:23.000Z",
-      "firstSeenAt": "2026-12-15T19:28:56.254Z",
-      "outlets": 3,
-      "outletNames": [
-        "Stocktwits on MSN",
-        "TradingView",
-        "Yahoo Finance"
-      ],
-      "score": 2.22
-    },
-    {
       "id": "5c8c7edfcbc6",
       "cat": "germs",
       "kind": "news",
@@ -506,6 +488,23 @@
         "PhilNews"
       ],
       "score": 1.99
+    },
+    {
+      "id": "c8ffbfc7b86f",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft 365 outage cost UK firms GBP £42,000 each",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSThDb21RRWVRWHBncFA4cEJfTFN2am5iU2lELVdFZUZJalN1YmQtRTdyQ3dQcmF3R0lUY2kxb0Q4VW1LWDQ1cl9UeGtNQlJDRFlZNWowSXluNExIOVZmUnYzSXBBTTA2b1JqR3poUEtQeVBzT2I0QWtPR2g5aWhQamJ2TUI?oc=5",
+      "source": "IT Brief UK",
+      "publishedAt": "2026-12-16T09:30:00.000Z",
+      "latestAt": "2026-12-16T09:30:00.000Z",
+      "firstSeenAt": "2026-12-16T10:16:15.225Z",
+      "outlets": 2,
+      "outletNames": [
+        "IT Brief UK",
+        "ChannelLife UK"
+      ],
+      "score": 1.97
     },
     {
       "id": "sig:faa-stop:EWR:2026-12-15",
@@ -631,23 +630,6 @@
         "WOWT"
       ],
       "score": 2.55
-    },
-    {
-      "id": "c8ffbfc7b86f",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft 365 outage cost UK firms GBP £42,000 each",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSThDb21RRWVRWHBncFA4cEJfTFN2am5iU2lELVdFZUZJalN1YmQtRTdyQ3dQcmF3R0lUY2kxb0Q4VW1LWDQ1cl9UeGtNQlJDRFlZNWowSXluNExIOVZmUnYzSXBBTTA2b1JqR3poUEtQeVBzT2I0QWtPR2g5aWhQamJ2TUI?oc=5",
-      "source": "IT Brief UK",
-      "publishedAt": "2026-12-16T09:30:00.000Z",
-      "latestAt": "2026-12-16T09:30:00.000Z",
-      "firstSeenAt": "2026-12-16T10:16:15.225Z",
-      "outlets": 2,
-      "outletNames": [
-        "IT Brief UK",
-        "ChannelLife UK"
-      ],
-      "score": 1.97
     },
     {
       "id": "40a973b3103d",
@@ -832,6 +814,22 @@
       "score": 1.38
     },
     {
+      "id": "7704c609bc15",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Massive outage knocks out power for Zebulon, town says",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHlRMGJ4aVFHUUtwOGlSdWNubHVxRW1zNEdmT2poT1VVYmxiZVRZY0dwTEpHQVBzWW9aRmZiUHpncUhaWXBjZGpncnpPVHRYUWg2RUNqNHNNOUdjeDl0Q3hDOU5LMlk2ZC05dENzLVdsYVEzbnY2NnN0ME5oaHJJeA?oc=5",
+      "source": "WRAL",
+      "publishedAt": "2026-12-16T03:21:26.000Z",
+      "latestAt": "2026-12-16T03:21:26.000Z",
+      "firstSeenAt": "2026-12-16T04:45:23.525Z",
+      "outlets": 1,
+      "outletNames": [
+        "WRAL"
+      ],
+      "score": 1.37
+    },
+    {
       "id": "sig:faa-stop:SDL:2026-12-15",
       "cat": "flights",
       "kind": "signal",
@@ -912,25 +910,6 @@
         "WOWT"
       ],
       "score": 2.51
-    },
-    {
-      "id": "3c8e6d745e2d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Spain's Redsys says November cyberattack may have affected 500,000 bank cards",
-      "url": "https://x.com/Reuters/status/2132952619584770353",
-      "source": "@Reuters on X",
-      "publishedAt": "2026-12-15T10:55:00.000Z",
-      "latestAt": "2026-12-15T21:35:07.000Z",
-      "firstSeenAt": "2026-12-15T21:14:14.265Z",
-      "outlets": 4,
-      "outletNames": [
-        "Euronext Markets: Real-time Stock Market Data | live",
-        "Reuters",
-        "@Reuters on X",
-        "CNA"
-      ],
-      "score": 2.48
     },
     {
       "id": "3761dd249d6b",
@@ -1088,23 +1067,6 @@
       "score": 1.81
     },
     {
-      "id": "e3046235ef34",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AJ Bell reports client data breach following suspected cyber-attack",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcUExWEJOVE13ZUliS29LNDFvTDlTM0dkS19SRngxY2N2dFBzdVY2bGxnT3VTc0RJWnNxYy16Q09iSzk3WlNGYmR6NWlVTEFyMTk0YmxBRzN0d0JQb3JVTkpzY1J5dmJFOHdsdFVObElfbEdLMVoxTWdYVzFUMVQyOQ?oc=5",
-      "source": "Private Banker International",
-      "publishedAt": "2026-12-15T10:55:21.000Z",
-      "latestAt": "2026-12-15T11:29:25.000Z",
-      "firstSeenAt": "2026-12-15T16:32:13.469Z",
-      "outlets": 2,
-      "outletNames": [
-        "Private Banker International",
-        "Yahoo Finance"
-      ],
-      "score": 1.81
-    },
-    {
       "id": "c42817f0abeb",
       "cat": "hacks",
       "kind": "news",
@@ -1188,6 +1150,23 @@
         "Insurance Business"
       ],
       "score": 1.72
+    },
+    {
+      "id": "f05dae2c31c6",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "url": "https://www.msn.com/en-xl/news/other/the-range-wilko-and-homebase-warn-customer-data-accessed-in-latest-cyber-breach/ar-AA2jFrSJ",
+      "source": "BBC on MSN",
+      "publishedAt": "2026-12-16T02:05:00.000Z",
+      "latestAt": "2026-12-16T10:34:14.000Z",
+      "firstSeenAt": "2026-12-16T10:46:19.682Z",
+      "outlets": 2,
+      "outletNames": [
+        "MLQ.ai",
+        "BBC on MSN"
+      ],
+      "score": 1.71
     },
     {
       "id": "2f5b77ba8556",
@@ -1470,6 +1449,22 @@
       "score": 1.33
     },
     {
+      "id": "3b82f4689f74",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Massive outage of Facebook, Instagram and WhatsApp in the early hours of December 14",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPck1SVVZnUm1oTkxWZFJ3bVZRd1ZIdzBIUlhxaVBmSEJLYWg0ZzBPRUxMcTd0eW5SeExLOEdGcDd4Zm9MdnFwRlRUUVFpZDkzRllnYmREVE9SMF9jS0g0ZHJYdDZKcGtKU05QU2Y1VTM1R0p5NnRvcnVGcm9LeTM3aVExLThXNGR2VDk5RnkwYTRmbmFCY3hYS3B2NXctUjN2azRTR2RLUkg3WlVKOG1BOU5n?oc=5",
+      "source": "Foro3D",
+      "publishedAt": "2026-12-15T23:46:18.000Z",
+      "latestAt": "2026-12-15T23:46:18.000Z",
+      "firstSeenAt": "2026-12-16T04:30:25.332Z",
+      "outlets": 1,
+      "outletNames": [
+        "Foro3D"
+      ],
+      "score": 1.29
+    },
+    {
       "id": "746235d9f21c",
       "cat": "weather",
       "kind": "news",
@@ -1617,7 +1612,7 @@
       "score": 1.17
     },
     {
-      "id": "7704c609bc15",
+      "id": "79a5ab2a4e6e",
       "cat": "internet",
       "kind": "news",
       "title": "Power restored after raccoon causes major outage in Zebulon",
@@ -1695,22 +1690,6 @@
         "The Detroit News"
       ],
       "score": 1.03
-    },
-    {
-      "id": "f05dae2c31c6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "The Range, Wilko and Homebase say hackers accessed customer data",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPemI4ekJnVHNhbzBPZ1M5ZERBcEJMUEpDZkdqZWRLbk5fV0hSb0ZRb0hxTGRfMm95a2dEeU9XUUNhMjlWM3p6VmI1MUM5OU91SHhfTjVhSGM2TVlISWhWMnZRVmp5bEk1dU9FRnI5cFNTVnlNV3hONkdpNVRJVlRpcVdKbHV4ekRMclh6MQ?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-16T10:34:14.000Z",
-      "latestAt": "2026-12-16T10:34:14.000Z",
-      "firstSeenAt": "2026-12-16T10:46:19.682Z",
-      "outlets": 1,
-      "outletNames": [
-        "MLQ.ai"
-      ],
-      "score": 1
     },
     {
       "id": "0b733280ee4f",
@@ -1969,6 +1948,22 @@
         "Howl.Link"
       ],
       "score": 0.91
+    },
+    {
+      "id": "5ce731d7cf03",
+      "cat": "markets",
+      "kind": "news",
+      "title": "US 10-year Treasury yield holds at 4.84% as investors seek safety amid stock market sell-off",
+      "url": "https://www.hindustantimes.com/world-news/us-news/us-10-year-treasury-yield-holds-at-4-84-as-investors-seek-safety-amid-stock-market-selloff-101797416249566.html",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-16T02:26:00.000Z",
+      "latestAt": "2026-12-16T02:26:00.000Z",
+      "firstSeenAt": "2026-12-16T11:01:27.628Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hindustan Times"
+      ],
+      "score": 0.86
     },
     {
       "id": "d5ee7f2a6ef0",
