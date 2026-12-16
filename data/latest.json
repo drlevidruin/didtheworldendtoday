@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-16T12:31:39.197Z",
+  "buildTime": "2026-12-16T12:46:39.578Z",
   "etDate": "2026-12-16",
-  "etStamp": "2026-12-16 07:31 ET",
+  "etStamp": "2026-12-16 07:46 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,21 +40,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 376,
-  "lastSuccessAt": "2026-12-16T12:31:39.197Z",
+  "headlinesRead": 310,
+  "lastSuccessAt": "2026-12-16T12:46:39.578Z",
   "rollingFallback": false,
   "cats": {
     "flights": 14,
-    "hacks": 46,
+    "hacks": 45,
     "germs": 6,
     "weather": 9,
     "markets": 4,
     "earth": 4,
-    "internet": 8,
-    "grid": 4,
+    "internet": 9,
+    "grid": 5,
     "ai": 2,
-    "space": 2,
-    "sun": 1
+    "space": 2
   },
   "vital": {
     "quake": {
@@ -77,7 +76,9 @@
       "sizeM": 7.6,
       "size": "a bus",
       "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XN7",
-      "upcoming": true
+      "upcoming": true,
+      "stale": true,
+      "staleSince": "2026-12-16T12:31:39.197Z"
     },
     "faa": {
       "groundStops": [
@@ -184,57 +185,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 46,
+      "count": 3,
       "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
-      "lastOkAt": "2026-12-16T12:31:39.197Z"
+      "lastOkAt": "2026-12-16T12:46:39.578Z"
     },
     "bing": {
       "ok": true,
-      "count": 291,
-      "error": null,
-      "lastOkAt": "2026-12-16T12:31:39.197Z"
+      "count": 268,
+      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-16T12:46:39.578Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-16T10:46:19.682Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-16T12:31:39.197Z"
+      "lastOkAt": "2026-12-16T12:46:39.578Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T12:31:39.197Z"
+      "lastOkAt": "2026-12-16T12:46:39.578Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T12:31:39.197Z"
+      "lastOkAt": "2026-12-16T12:46:39.578Z"
     },
     "jpl": {
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null,
+      "error": "timeout",
       "lastOkAt": "2026-12-16T12:31:39.197Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-16T12:31:39.197Z"
+      "lastOkAt": "2026-12-16T12:46:39.578Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-16T12:31:39.197Z"
+      "lastOkAt": "2026-12-16T12:46:39.578Z"
     },
     "x": {
       "ok": true,
@@ -247,13 +248,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T12:31:39.197Z"
+      "lastOkAt": "2026-12-16T12:46:39.578Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-16T12:31:39.197Z"
+      "lastOkAt": "2026-12-16T12:46:39.578Z"
     }
   },
   "stories": [
@@ -1115,6 +1116,23 @@
       "score": 1.79
     },
     {
+      "id": "0180830b6d31",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Sainsbury’s warns customers of cyberattack on ‘Food to Order’ site",
+      "url": "https://finance.yahoo.com/news/sainsbury-warns-customers-cyberattack-food-122806486.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-16T04:00:00.000Z",
+      "latestAt": "2026-12-16T11:28:20.000Z",
+      "firstSeenAt": "2026-12-16T11:46:42.927Z",
+      "outlets": 2,
+      "outletNames": [
+        "Retail Insight Network",
+        "Yahoo Finance"
+      ],
+      "score": 1.74
+    },
+    {
       "id": "e2c1063d0271",
       "cat": "hacks",
       "kind": "news",
@@ -1557,6 +1575,22 @@
       "score": 1.17
     },
     {
+      "id": "db549648daa1",
+      "cat": "internet",
+      "kind": "news",
+      "title": "WhatsApp, Facebook, Instagram restore services after global outage",
+      "url": "https://www.msn.com/en-xl/technology/software/whatsapp-facebook-instagram-restore-services-after-global-outage/ar-AA2jFrY7",
+      "source": "Nigerian CommunicationWeek on MSN",
+      "publishedAt": "2026-12-16T01:11:03.000Z",
+      "latestAt": "2026-12-16T01:11:03.000Z",
+      "firstSeenAt": "2026-12-16T12:46:39.578Z",
+      "outlets": 1,
+      "outletNames": [
+        "Nigerian CommunicationWeek on MSN"
+      ],
+      "score": 1.13
+    },
+    {
       "id": "79a5ab2a4e6e",
       "cat": "internet",
       "kind": "news",
@@ -1755,6 +1789,24 @@
       "quietReason": "headline mentions tornado"
     },
     {
+      "id": "aace1d597266",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Heavy rain, locally strong wind may bring power outages Monday night",
+      "url": "https://www.mynbc5.com/article/heavy-rain-locally-strong-wind-may-bring-power-outages-monday-night-12-14-26/74674965",
+      "source": "WPTZ",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "latestAt": "2026-12-16T12:00:00.000Z",
+      "firstSeenAt": "2026-12-16T12:46:39.578Z",
+      "outlets": 1,
+      "outletNames": [
+        "WPTZ"
+      ],
+      "trending": 500,
+      "trendTerm": "nyc weather",
+      "score": 0.99
+    },
+    {
       "id": "38fcb27d8ab2",
       "cat": "hacks",
       "kind": "news",
@@ -1869,22 +1921,6 @@
       "score": 0.99
     },
     {
-      "id": "0180830b6d31",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Sainsbury’s warns customers of cyberattack on ‘Food to Order’ site",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcy1jSl9yVTNPLTc3NEJjTDB4ZFNjaXEwNHRMVFB3V1hxOGdhWXlCNWJrTFRsWVRmVHF2VnF5ekJaMzFqVmtJeVJoUVV3OS05cUg3S3M5X19pTlpTNkhDS1lROWRHSEZUaWxNNlFLWTVVNE8xVHB5bS1DaU9vcVZKa1lVUTNMRlk1ZTVF?oc=5",
-      "source": "Retail Insight Network",
-      "publishedAt": "2026-12-16T11:28:20.000Z",
-      "latestAt": "2026-12-16T11:28:20.000Z",
-      "firstSeenAt": "2026-12-16T11:46:42.927Z",
-      "outlets": 1,
-      "outletNames": [
-        "Retail Insight Network"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "d3c3978b333d",
       "cat": "hacks",
       "kind": "news",
@@ -1897,22 +1933,6 @@
       "outlets": 1,
       "outletNames": [
         "The Independent"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "f77dffea8deb",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "The home devices you don’t realise hackers are targeting – and what you can do",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVmZQZUJxcFp2dm1nQ3hFTDA3Z0UzUGNlcy11QmtQRGE2MGg0Mm10R2hQZ1Jkd05JWjRGZlpUQzNFSnpWTFZBSUhtNmcyU1psQUdZV2NUcDctdVJxME9xZnpoTnlKQWtsZkN6eFN1ekNyTjFNdDM3Y0psaUwyUGxGamJLS05JVi1yZVNCeDkteE1Bdw?oc=5",
-      "source": "The i Paper",
-      "publishedAt": "2026-12-16T11:12:20.000Z",
-      "latestAt": "2026-12-16T11:12:20.000Z",
-      "firstSeenAt": "2026-12-16T11:46:42.927Z",
-      "outlets": 1,
-      "outletNames": [
-        "The i Paper"
       ],
       "score": 0.99
     },
@@ -1947,22 +1967,6 @@
         "Volcano Discovery"
       ],
       "score": 0.99
-    },
-    {
-      "id": "63ecad21758b",
-      "cat": "sun",
-      "kind": "news",
-      "title": "The 2027 Super Solar Flare Risk - Why Scientists are Worried - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1waHNfbjFuR0R0bFN2LWRWbXBkdGJpemx4ckhheEJlZVRpMTFsSUpKOXAyTWEtaE94bjVv?oc=5",
-      "source": "Howl.Link",
-      "publishedAt": "2026-12-15T12:34:06.000Z",
-      "latestAt": "2026-12-15T12:34:06.000Z",
-      "firstSeenAt": "2026-12-15T17:43:44.064Z",
-      "outlets": 1,
-      "outletNames": [
-        "Howl.Link"
-      ],
-      "score": 0.91
     },
     {
       "id": "fafe78ee0d1d",
