@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-15T23:59:38.400Z",
+  "buildTime": "2026-12-16T00:14:44.740Z",
   "etDate": "2026-12-15",
-  "etStamp": "2026-12-15 18:59 ET",
-  "score": 54,
+  "etStamp": "2026-12-15 19:14 ET",
+  "score": 60,
   "fired": [
     "flights",
     "hacks",
@@ -12,7 +12,8 @@
     "markets",
     "grid",
     "germs",
-    "weather"
+    "weather",
+    "animals"
   ],
   "bumps": [
     {
@@ -21,7 +22,7 @@
       "points": 6
     }
   ],
-  "change": -18,
+  "change": -12,
   "yesterday": {
     "date": "2026-12-14",
     "score": 72,
@@ -43,11 +44,11 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1417,
-  "lastSuccessAt": "2026-12-15T23:59:38.400Z",
+  "headlinesRead": 1187,
+  "lastSuccessAt": "2026-12-16T00:14:44.740Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 46,
+    "hacks": 45,
     "flights": 11,
     "internet": 8,
     "weather": 9,
@@ -58,7 +59,7 @@
     "sun": 1,
     "space": 1,
     "ai": 1,
-    "animals": 2
+    "animals": 3
   },
   "vital": {
     "quake": {
@@ -70,8 +71,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 2,
-      "time": "2026-12-15T18:00:00.000Z",
+      "value": 3,
+      "time": "2026-12-15T21:00:00.000Z",
       "max24": 3.67
     },
     "asteroid": {
@@ -92,6 +93,11 @@
         },
         {
           "airport": "IAD",
+          "hub": true,
+          "reason": "thunderstorms"
+        },
+        {
+          "airport": "LGA",
           "hub": true,
           "reason": "thunderstorms"
         }
@@ -186,20 +192,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1107,
-      "error": null,
-      "lastOkAt": "2026-12-15T23:59:38.400Z"
+      "count": 877,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 17 of 26 queries)",
+      "lastOkAt": "2026-12-16T00:14:44.740Z"
     },
     "bing": {
       "ok": true,
-      "count": 274,
+      "count": 275,
       "error": null,
-      "lastOkAt": "2026-12-15T23:59:38.400Z"
+      "lastOkAt": "2026-12-16T00:14:44.740Z"
     },
     "gdelt": {
       "ok": false,
@@ -211,55 +217,56 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-15T23:59:38.400Z"
+      "lastOkAt": "2026-12-16T00:14:44.740Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T23:59:38.400Z"
+      "lastOkAt": "2026-12-16T00:14:44.740Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T23:59:38.400Z"
+      "lastOkAt": "2026-12-16T00:14:44.740Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T23:59:38.400Z"
+      "lastOkAt": "2026-12-16T00:14:44.740Z"
     },
     "faa": {
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-15T23:59:38.400Z"
+      "lastOkAt": "2026-12-16T00:14:44.740Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T23:59:38.400Z"
+      "lastOkAt": "2026-12-16T00:14:44.740Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-15T23:59:38.400Z"
+      "lastOkAt": "2026-12-15T23:59:38.400Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T23:59:38.400Z"
+      "lastOkAt": "2026-12-16T00:14:44.740Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-15T23:59:38.400Z"
+      "lastOkAt": "2026-12-16T00:14:44.740Z"
     }
   },
   "stories": [
@@ -609,6 +616,27 @@
       "score": 3.12
     },
     {
+      "id": "ef206432a708",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR01KTFExLVEzRklwMVVFbFl2S1hPOHFFSzFpZUwxSGVGdG5YUUF4bk1JdVhqT3lGVjBSOHY3T1ZHZ0x5endZMjdSQWpBYkk5ZnExdFJIazlUa2FUTi1xeTBDc1htajZvem5ZQmV3WnJac2EzUnI2aDNoNEt6Qmd6WnBDcU4yR1ZWN0lGaExiUXM2TXR3?oc=5",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-15T14:28:43.000Z",
+      "latestAt": "2026-12-16T00:10:37.000Z",
+      "firstSeenAt": "2026-12-15T22:29:25.859Z",
+      "outlets": 6,
+      "outletNames": [
+        "TechCrunch",
+        "Finextra Research",
+        "Beinsure",
+        "ABC7 New York",
+        "The Record from Recorded Future News",
+        "Santa Clarita Valley Signal"
+      ],
+      "score": 3.11
+    },
+    {
       "id": "73fb5992eedf",
       "cat": "hacks",
       "kind": "news",
@@ -625,26 +653,6 @@
         "Yahoo Finance"
       ],
       "score": 2.96
-    },
-    {
-      "id": "672cef504e13",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Omaha IT system outage tied to cyberattack, officials say",
-      "url": "https://www.msn.com/en-us/news/other/omaha-it-system-outage-tied-to-cyberattack-officials-say/ar-AA2jCbHZ",
-      "source": "KETV on MSN",
-      "publishedAt": "2026-12-15T11:22:05.000Z",
-      "latestAt": "2026-12-15T22:23:00.000Z",
-      "firstSeenAt": "2026-12-15T19:59:02.461Z",
-      "outlets": 5,
-      "outletNames": [
-        "KETV on MSN",
-        "WOWT",
-        "Yahoo",
-        "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-        "KNOP on MSN"
-      ],
-      "score": 2.84
     },
     {
       "id": "ea3930989e3c",
@@ -880,6 +888,26 @@
       }
     },
     {
+      "id": "672cef504e13",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Omaha IT system outage tied to cyberattack, officials say",
+      "url": "https://www.msn.com/en-us/news/other/omaha-it-system-outage-tied-to-cyberattack-officials-say/ar-AA2jCbHZ",
+      "source": "KETV on MSN",
+      "publishedAt": "2026-12-15T11:22:05.000Z",
+      "latestAt": "2026-12-15T22:23:00.000Z",
+      "firstSeenAt": "2026-12-15T19:59:02.461Z",
+      "outlets": 5,
+      "outletNames": [
+        "KETV on MSN",
+        "WOWT",
+        "Yahoo",
+        "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+        "KNOP on MSN"
+      ],
+      "score": 2.84
+    },
+    {
       "id": "29225d40f2d0",
       "cat": "hacks",
       "kind": "news",
@@ -917,45 +945,6 @@
       "score": 2.72
     },
     {
-      "id": "ef206432a708",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "MetLife confirms data breach after November cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR01KTFExLVEzRklwMVVFbFl2S1hPOHFFSzFpZUwxSGVGdG5YUUF4bk1JdVhqT3lGVjBSOHY3T1ZHZ0x5endZMjdSQWpBYkk5ZnExdFJIazlUa2FUTi1xeTBDc1htajZvem5ZQmV3WnJac2EzUnI2aDNoNEt6Qmd6WnBDcU4yR1ZWN0lGaExiUXM2TXR3?oc=5",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-15T14:28:43.000Z",
-      "latestAt": "2026-12-15T21:58:26.000Z",
-      "firstSeenAt": "2026-12-15T22:29:25.859Z",
-      "outlets": 4,
-      "outletNames": [
-        "TechCrunch",
-        "Finextra Research",
-        "Beinsure",
-        "ABC7 New York"
-      ],
-      "score": 2.6
-    },
-    {
-      "id": "d8997417e624",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Italian data centre prepares for hackers as Europe builds digital euro",
-      "url": "https://www.aol.com/articles/italian-data-centre-prepares-hackers-080706000.html",
-      "source": "AOL",
-      "publishedAt": "2026-12-15T00:10:00.000Z",
-      "latestAt": "2026-12-15T12:32:54.000Z",
-      "firstSeenAt": "2026-12-15T13:20:08.164Z",
-      "outlets": 5,
-      "outletNames": [
-        "TradingView",
-        "CNA",
-        "Reuters",
-        "Business Reporter",
-        "AOL"
-      ],
-      "score": 2.59
-    },
-    {
       "id": "b5c7f8024b66",
       "cat": "hacks",
       "kind": "news",
@@ -973,26 +962,6 @@
         "Yahoo News Singapore"
       ],
       "score": 2.58
-    },
-    {
-      "id": "32173db83819",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Reportedly Exploit Microsoft Flaw to Target Over 80 US Government Servers in 13 Hours: NASA, DOE",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNV2VjN0FLTWYzT0JQanhzUFRScTdzM2FQLS10R3F2d0JFT1NPbU4xMnJyYzNoOFFFVHF1NEhPU3E5aDlYU3pFMjNNa0JTU0NPQlZhR0V5QjNaS2tjWnNtdlRSUUVtbHpBbXJzQXM2YzgxRUtOUEgwclFNMVl2eWJoNnZpc2NjY2hTdmxHUjlWUjlUQ08waFJOQ3dKS1oxMG9iRXhCYW16c0RGX3l2cVlhMVJyOUk0YVR1OVlsazBDYjFnWFQ4QTd1OG84QWJnN01MdlpHOGlSRTdhdTlFZXBUMjFqMk5ldmN4ck5md2VwQjUzcU9fLW1ZaHcwbldyUQ?oc=5",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-15T10:25:40.000Z",
-      "latestAt": "2026-12-15T12:37:49.000Z",
-      "firstSeenAt": "2026-12-15T23:59:38.400Z",
-      "outlets": 5,
-      "outletNames": [
-        "Benzinga",
-        "TradingView",
-        "WinBuzzer",
-        "Howl.Link",
-        "Dawan Africa"
-      ],
-      "score": 2.57
     },
     {
       "id": "e1762a9da821",
@@ -1065,6 +1034,24 @@
         "Yahoo Tech"
       ],
       "score": 2.4
+    },
+    {
+      "id": "30f45394e5a9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "MetLife reveals data breach as cyber hacks jump at life insurers",
+      "url": "https://www.channelnewsasia.com/business/metlife-reveals-data-breach-cyber-hacks-jump-life-insurers-6717701",
+      "source": "CNA",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "latestAt": "2026-12-15T22:11:15.000Z",
+      "firstSeenAt": "2026-12-15T23:29:47.288Z",
+      "outlets": 3,
+      "outletNames": [
+        "Reuters",
+        "The Insurer",
+        "CNA"
+      ],
+      "score": 2.26
     },
     {
       "id": "b0c48381b4ca",
@@ -1204,23 +1191,6 @@
         "Yahoo"
       ],
       "score": 1.84
-    },
-    {
-      "id": "30f45394e5a9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "MetLife reveals data breach as cyber hacks jump at life insurers",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-15T18:03:39.000Z",
-      "latestAt": "2026-12-15T22:11:15.000Z",
-      "firstSeenAt": "2026-12-15T23:29:47.288Z",
-      "outlets": 2,
-      "outletNames": [
-        "Reuters",
-        "The Insurer"
-      ],
-      "score": 1.82
     },
     {
       "id": "1b87533da3d7",
@@ -1893,6 +1863,22 @@
       "score": 1.25
     },
     {
+      "id": "3761dd249d6b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-15T15:48:00.000Z",
+      "latestAt": "2026-12-15T15:48:00.000Z",
+      "firstSeenAt": "2026-12-16T00:14:44.740Z",
+      "outlets": 1,
+      "outletNames": [
+        "TechCrunch"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "6eb6ffee3770",
       "cat": "markets",
       "kind": "news",
@@ -2035,6 +2021,22 @@
         "LiveChennai"
       ],
       "score": 0.83
+    },
+    {
+      "id": "eb157fdf6327",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Wolf escapes enclosure at zoo in Japan",
+      "url": "https://www.upi.com/Odd_News/2026/12/15/japan-tama-zoological-park-wolf-escape/6581797343126/",
+      "source": "UPI",
+      "publishedAt": "2026-12-15T01:02:00.000Z",
+      "latestAt": "2026-12-15T01:02:00.000Z",
+      "firstSeenAt": "2026-12-16T00:14:44.740Z",
+      "outlets": 1,
+      "outletNames": [
+        "UPI"
+      ],
+      "score": 0.61
     }
   ]
 }
