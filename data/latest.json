@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-17T21:21:59.447Z",
+  "buildTime": "2026-12-17T21:37:05.889Z",
   "etDate": "2026-12-17",
-  "etStamp": "2026-12-17 16:21 ET",
+  "etStamp": "2026-12-17 16:37 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -44,15 +44,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1265,
-  "lastSuccessAt": "2026-12-17T21:21:59.447Z",
+  "headlinesRead": 688,
+  "lastSuccessAt": "2026-12-17T21:37:05.889Z",
   "rollingFallback": false,
   "cats": {
-    "grid": 11,
-    "flights": 13,
+    "grid": 12,
+    "flights": 12,
     "internet": 17,
-    "hacks": 36,
-    "weather": 4,
+    "hacks": 35,
+    "weather": 5,
     "markets": 4,
     "earth": 4,
     "germs": 4,
@@ -88,7 +88,7 @@
       "groundStops": [],
       "nationwide": false,
       "groundDelays": 1,
-      "closures": 2,
+      "closures": 4,
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
@@ -176,20 +176,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 940,
-      "error": null,
-      "lastOkAt": "2026-12-17T21:21:59.447Z"
+      "count": 372,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 6 of 26 queries)",
+      "lastOkAt": "2026-12-17T21:37:05.889Z"
     },
     "bing": {
       "ok": true,
-      "count": 287,
+      "count": 279,
       "error": null,
-      "lastOkAt": "2026-12-17T21:21:59.447Z"
+      "lastOkAt": "2026-12-17T21:37:05.889Z"
     },
     "gdelt": {
       "ok": false,
@@ -201,55 +201,56 @@
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-17T21:21:59.447Z"
+      "lastOkAt": "2026-12-17T21:37:05.889Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T21:21:59.447Z"
+      "lastOkAt": "2026-12-17T21:37:05.889Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T21:21:59.447Z"
+      "lastOkAt": "2026-12-17T21:37:05.889Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T21:21:59.447Z"
+      "lastOkAt": "2026-12-17T21:37:05.889Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T21:21:59.447Z"
+      "lastOkAt": "2026-12-17T21:37:05.889Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T21:21:59.447Z"
+      "lastOkAt": "2026-12-17T21:37:05.889Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T21:21:59.447Z"
+      "lastOkAt": "2026-12-17T21:21:59.447Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T21:21:59.447Z"
+      "lastOkAt": "2026-12-17T21:37:05.889Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T21:21:59.447Z"
+      "lastOkAt": "2026-12-17T21:37:05.889Z"
     }
   },
   "stories": [
@@ -594,29 +595,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:EWR:2026-12-16",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at EWR (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-16T21:33:11.393Z",
-      "latestAt": "2026-12-16T21:33:11.393Z",
-      "firstSeenAt": "2026-12-16T21:33:11.393Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "EWR",
-        "hub": true,
-        "nationwide": false,
-        "reason": "wind"
-      }
-    },
-    {
       "id": "e2f9b96099bf",
       "cat": "hacks",
       "kind": "news",
@@ -916,6 +894,25 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
+      "id": "16288b5b5be5",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Ground stop at FLL: Inbound flights can't take off due to storms, flooded airport",
+      "url": "https://www.nbcmiami.com/news/local/ground-stop-at-fll-inbound-flights-cant-take-off-due-to-storms-flooded-airport/3901890/",
+      "source": "NBC 6 South Florida",
+      "publishedAt": "2026-12-17T11:01:00.000Z",
+      "latestAt": "2026-12-17T19:08:44.000Z",
+      "firstSeenAt": "2026-12-17T19:21:40.981Z",
+      "outlets": 2,
+      "outletNames": [
+        "NBC 6 South Florida",
+        "cedarnews.net"
+      ],
+      "score": 1.72,
+      "quiet": true,
+      "quietReason": "headline mentions flooded"
+    },
+    {
       "id": "2756bf36eefd",
       "cat": "hacks",
       "kind": "news",
@@ -969,26 +966,6 @@
         "NDTV Profit"
       ],
       "score": 2.39
-    },
-    {
-      "id": "f35b6fa640ea",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
-      "url": "https://www.yahoo.com/news/us/articles/hackers-breach-doj-emergency-alert-164400025.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-16T21:31:04.000Z",
-      "latestAt": "2026-12-17T17:04:32.000Z",
-      "firstSeenAt": "2026-12-17T16:51:17.057Z",
-      "outlets": 5,
-      "outletNames": [
-        "CEO Economy",
-        "Technology Org",
-        "Yahoo",
-        "Dailymotion on MSN",
-        "Cybersecurity Dive"
-      ],
-      "score": 2.25
     },
     {
       "id": "48ead4502c6f",
@@ -1234,23 +1211,6 @@
       "score": 1.86
     },
     {
-      "id": "5e7cc6c7e273",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "PRIVACY ALERT: Deloitte LLP Under Investigation for Data Breach of Employee Records",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLTk0YVhCeWVoTzRObHJyczliNWdBcG5ueThFRUVBb00wOWhWZ0kxdGU0eUJYbnlXVndETHlPN25jbGx1REtlSmtOWFIzd0JNdU9BNTVLd1owQlN0TUdvWU9yY28yY0V1Z2dHMXpxekN5bXFNbzNSLWZRYVBqMjFyUjRkakFjVzNOS1N4eTgtclRIMi1XNkFINw?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-16T21:30:00.000Z",
-      "latestAt": "2026-12-16T21:30:00.000Z",
-      "firstSeenAt": "2026-12-17T04:04:09.567Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "Law Firm Newswire"
-      ],
-      "score": 1.78
-    },
-    {
       "id": "39fed08784de",
       "cat": "internet",
       "kind": "news",
@@ -1300,25 +1260,6 @@
         "Yahoo! Finance Canada"
       ],
       "score": 1.72
-    },
-    {
-      "id": "16288b5b5be5",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Ground stop at FLL: Inbound flights can't take off due to storms, flooded airport",
-      "url": "https://www.nbcmiami.com/news/local/ground-stop-at-fll-inbound-flights-cant-take-off-due-to-storms-flooded-airport/3901890/",
-      "source": "NBC 6 South Florida",
-      "publishedAt": "2026-12-17T11:01:00.000Z",
-      "latestAt": "2026-12-17T19:08:44.000Z",
-      "firstSeenAt": "2026-12-17T19:21:40.981Z",
-      "outlets": 2,
-      "outletNames": [
-        "NBC 6 South Florida",
-        "cedarnews.net"
-      ],
-      "score": 1.72,
-      "quiet": true,
-      "quietReason": "headline mentions flooded"
     },
     {
       "id": "05eb7f2fb791",
@@ -1474,6 +1415,23 @@
       "score": 1.66
     },
     {
+      "id": "31479f9d34a7",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australians warned against panic buying as Coles urges early Christmas shopping amid cyber attacks",
+      "url": "https://www.adelaidenow.com.au/news/national/australians-warned-against-panic-buying-as-coles-urges-early-christmas-shopping-amid-cyber-attacks/news-story/c2f12bae6447f8f9ccebd3b33e3fec20",
+      "source": "The Advertiser",
+      "publishedAt": "2026-12-17T11:08:00.000Z",
+      "latestAt": "2026-12-17T11:08:00.000Z",
+      "firstSeenAt": "2026-12-17T21:37:05.889Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Advertiser",
+        "The Courier Mail"
+      ],
+      "score": 1.65
+    },
+    {
       "id": "5d29447a56e2",
       "cat": "hacks",
       "kind": "news",
@@ -1561,6 +1519,22 @@
         "Pakistan Connect"
       ],
       "score": 1.44
+    },
+    {
+      "id": "da47f66e3e14",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Christmas Storms: Possible record cold temps, king tides and rain over holiday week",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SWE52MEpMb2xYR0MxMFpzQW13ck8ybHdTRkUzMmFlZVVYVFRVQnRySkp4c0hlUHd6WlkxX3FkdFJNbnkxNUREN2xvQ09VXzJlcGc?oc=5",
+      "source": "ABC7 Bay Area",
+      "publishedAt": "2026-12-17T21:29:11.000Z",
+      "latestAt": "2026-12-17T21:31:50.000Z",
+      "firstSeenAt": "2026-12-17T21:37:05.889Z",
+      "outlets": 1,
+      "outletNames": [
+        "ABC7 Bay Area"
+      ],
+      "score": 1.4
     },
     {
       "id": "06b7db12179f",
@@ -1883,6 +1857,22 @@
       "score": 1.19
     },
     {
+      "id": "4282fc7b813c",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Nigeria's National Grid Collapses, Triggering Nationwide Blackout",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aTUR6eG9JVW1FT2ZacXBYNC1US18yS0l0ZkpQNXlEY2dIaXRDVmdRTWdHVk5jZjhqbzNuOGNnTUNXd0RxWEVKTFYyTUpZWTRzSTdXU3RVdWlNeDQ?oc=5",
+      "source": "allAfrica.com",
+      "publishedAt": "2026-12-17T05:31:45.000Z",
+      "latestAt": "2026-12-17T05:31:45.000Z",
+      "firstSeenAt": "2026-12-17T21:37:05.889Z",
+      "outlets": 1,
+      "outletNames": [
+        "allAfrica.com"
+      ],
+      "score": 1.02
+    },
+    {
       "id": "87496f8a815d",
       "cat": "space",
       "kind": "news",
@@ -1931,6 +1921,22 @@
       "score": 1
     },
     {
+      "id": "121cfb376da9",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Avian flu strikes turkey operations in South Dakota",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM3RVMjZDbVFxTXBCTFFtbUZmSEE1UzJOVmgyUk1sQjN3R0o5RHZ3ZGpuZ09SelFXX2NOcGZFTFJhUVBkMi1XNktPSVdoSFhqbWJJMXdLM1d6eVBkUVVxdVU5Z25oS3l4ZVlMdHZrLTBPNVRBaV8tN05YNXF5YXhtVmpQZUl4N2ZRSHJYc0xNYXlIWG9pLVV3ZmtfWmxZN0JWV2c?oc=5",
+      "source": "CIDRAP",
+      "publishedAt": "2026-12-17T20:53:00.000Z",
+      "latestAt": "2026-12-17T20:53:00.000Z",
+      "firstSeenAt": "2026-12-17T21:37:05.889Z",
+      "outlets": 1,
+      "outletNames": [
+        "CIDRAP"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "b3883ecb0f31",
       "cat": "markets",
       "kind": "news",
@@ -1945,22 +1951,6 @@
         "AL Circle"
       ],
       "score": 0.99
-    },
-    {
-      "id": "c5f42354ae5d",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Popular Dixee sandwiches recalled over possible metal contamination -Consumers urged to check production dates and avoid consuming affected products",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNX2M1RHhuZi1UejRXV2xxNEZmSzMwZ3hPSHdvQldXQUxnRTRMRjJvSTAyWlRNWHFRTlJYS2l4ZnZzOHJYUVdDbzhtLUFJZkN4NmZFbG16OFEtbVJYVzJILURDYlBVcFhyWHc3QzVXN2hQaWdxbS02bDhGM0pVRUR5MV9jSGlCOWdWTmttajlYSENvdkJOTG4tR2szd0tiYTkxTl9PRlNlcDdFVnRXVk5YM0o4dVZwTzVZdktRNHRoV2VFMkJBOXNEYTNkWm91MVZTTGFabnhxOTJ1WkFudEZvVUNWSS1ONVJsaWpQLUVYTnBNY0xyaVZfdFlrNEczSDBZaXlYQ2tJQ2hCMXZXNnBEbFFYckQwdw?oc=5",
-      "source": "Guyana Chronicle",
-      "publishedAt": "2026-12-17T20:00:26.000Z",
-      "latestAt": "2026-12-17T20:00:26.000Z",
-      "firstSeenAt": "2026-12-17T21:21:59.447Z",
-      "outlets": 1,
-      "outletNames": [
-        "Guyana Chronicle"
-      ],
-      "score": 0.98
     },
     {
       "id": "fd0989b6f256",
