@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-17T18:51:36.006Z",
+  "buildTime": "2026-12-17T19:06:58.979Z",
   "etDate": "2026-12-17",
-  "etStamp": "2026-12-17 13:51 ET",
+  "etStamp": "2026-12-17 14:06 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -44,8 +44,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 631,
-  "lastSuccessAt": "2026-12-17T18:51:36.006Z",
+  "headlinesRead": 1276,
+  "lastSuccessAt": "2026-12-17T19:06:58.979Z",
   "rollingFallback": false,
   "cats": {
     "grid": 10,
@@ -53,9 +53,9 @@
     "internet": 19,
     "hacks": 31,
     "weather": 6,
-    "germs": 4,
     "markets": 4,
     "earth": 4,
+    "germs": 4,
     "sun": 3,
     "ai": 2,
     "animals": 1
@@ -86,12 +86,12 @@
     "faa": {
       "groundStops": [
         {
-          "airport": "FLL",
+          "airport": "MIA",
           "hub": true,
           "reason": "thunderstorms"
         },
         {
-          "airport": "MIA",
+          "airport": "FLL",
           "hub": true,
           "reason": "thunderstorms"
         }
@@ -172,7 +172,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 0,
@@ -191,57 +191,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 319,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 9 of 26 queries)",
-      "lastOkAt": "2026-12-17T18:51:36.006Z"
+      "count": 947,
+      "error": null,
+      "lastOkAt": "2026-12-17T19:06:58.979Z"
     },
     "bing": {
       "ok": true,
-      "count": 274,
+      "count": 292,
       "error": null,
-      "lastOkAt": "2026-12-17T18:51:36.006Z"
+      "lastOkAt": "2026-12-17T19:06:58.979Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-17T08:49:58.595Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-17T18:51:36.006Z"
+      "lastOkAt": "2026-12-17T19:06:58.979Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T18:51:36.006Z"
+      "lastOkAt": "2026-12-17T19:06:58.979Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T18:51:36.006Z"
+      "lastOkAt": "2026-12-17T19:06:58.979Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T18:51:36.006Z"
+      "lastOkAt": "2026-12-17T19:06:58.979Z"
     },
     "faa": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-17T18:51:36.006Z"
+      "lastOkAt": "2026-12-17T19:06:58.979Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T18:51:36.006Z"
+      "lastOkAt": "2026-12-17T19:06:58.979Z"
     },
     "x": {
       "ok": true,
@@ -252,15 +252,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-17T18:51:36.006Z"
+      "lastOkAt": "2026-12-17T19:06:58.979Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T18:51:36.006Z"
+      "lastOkAt": "2026-12-17T19:06:58.979Z"
     }
   },
   "stories": [
@@ -368,9 +368,9 @@
       "url": "https://www.seattletimes.com/nation-world/nigeria-faces-widespread-electricity-outage-after-national-power-grid-failure/",
       "source": "The Seattle Times",
       "publishedAt": "2026-12-16T23:45:00.000Z",
-      "latestAt": "2026-12-17T18:08:56.000Z",
+      "latestAt": "2026-12-17T19:02:30.000Z",
       "firstSeenAt": "2026-12-17T16:06:18.576Z",
-      "outlets": 19,
+      "outlets": 22,
       "outletNames": [
         "The Seattle Times",
         "Associated Press News",
@@ -390,9 +390,12 @@
         "The Mercury News",
         "Mainline Media News",
         "The Press Democrat",
-        "Boston Herald"
+        "Boston Herald",
+        "News-Herald",
+        "Antigua News",
+        "The Morning Call"
       ],
-      "score": 3.82
+      "score": 3.97
     },
     {
       "id": "075522f23c56",
@@ -547,21 +550,23 @@
       "score": 2.8
     },
     {
-      "id": "de7fc600e8ec",
-      "cat": "germs",
+      "id": "48ff7549f607",
+      "cat": "internet",
       "kind": "news",
-      "title": "Canada loses millions of birds to H5N1 as virus spreads to foxes, bears, and seals",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV2swcWhFQkhCM2lBNmNfX2lsa0hpLWdyVy1KTW80N1I2eVlEU3JXR3FtMHk5MjVhU3R1a1psamZTTkZlVGZhRTd5Yi1FSzRZZGZlWUpkQi02a0JueGNkQXYyaFM1TTNsZzVKS2NQU3RESUlTcmJkTUtmLTQ5VXJWQU9B?oc=5",
-      "source": "The Cool Down",
-      "publishedAt": "2026-12-16T18:57:00.000Z",
-      "latestAt": "2026-12-16T18:57:00.000Z",
-      "firstSeenAt": "2026-12-16T19:02:45.721Z",
+      "title": "Knox County libraries see ‘major internet outage’",
+      "url": "https://cedarnews.net/newstasks/1293845/internet-outage-knox-libraries-see-major/",
+      "source": "cedarnews.net",
+      "publishedAt": "2026-12-17T07:30:00.000Z",
+      "latestAt": "2026-12-17T07:30:00.000Z",
+      "firstSeenAt": "2026-12-17T07:49:52.463Z",
       "outlets": 2,
       "outletNames": [
-        "The Cool Down",
-        "Yahoo"
+        "cedarnews.net",
+        "WVLT"
       ],
-      "score": 2.8
+      "trending": 500,
+      "trendTerm": "spectrum outage",
+      "score": 2.78
     },
     {
       "id": "sig:faa-stop:IAD:2026-12-16",
@@ -672,25 +677,6 @@
         "fox10tv.com"
       ],
       "score": 2.89
-    },
-    {
-      "id": "48ff7549f607",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Knox County libraries see ‘major internet outage’",
-      "url": "https://cedarnews.net/newstasks/1293845/internet-outage-knox-libraries-see-major/",
-      "source": "cedarnews.net",
-      "publishedAt": "2026-12-17T07:30:00.000Z",
-      "latestAt": "2026-12-17T07:30:00.000Z",
-      "firstSeenAt": "2026-12-17T07:49:52.463Z",
-      "outlets": 2,
-      "outletNames": [
-        "cedarnews.net",
-        "WVLT"
-      ],
-      "trending": 500,
-      "trendTerm": "spectrum outage",
-      "score": 2.78
     },
     {
       "id": "503d09a9970a",
@@ -909,6 +895,23 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
+      "id": "da3e4dc0b1ff",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.6 magnitude earthquake shakes Eddy County",
+      "url": "https://www.msn.com/en-us/news/other/36-magnitude-earthquake-shakes-eddy-county/ar-AA2jNlfu",
+      "source": "KOAT Channel 7 on MSN",
+      "publishedAt": "2026-12-17T09:16:00.000Z",
+      "latestAt": "2026-12-17T17:16:00.000Z",
+      "firstSeenAt": "2026-12-17T17:36:32.944Z",
+      "outlets": 2,
+      "outletNames": [
+        "KOAT",
+        "KOAT Channel 7 on MSN"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "sig:faa-stop:DAL:2026-12-16",
       "cat": "flights",
       "kind": "signal",
@@ -930,6 +933,26 @@
         "nationwide": false,
         "reason": "wind"
       }
+    },
+    {
+      "id": "d845ea7e7418",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Bank of Baroda Net Banking Outage: Users Report Issues for Over 24 Hours",
+      "url": "https://www.thehansindia.com/tech/bank-of-baroda-net-banking-outage-users-report-issues-for-over-24-hours-1152519",
+      "source": "The Hans India",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "latestAt": "2026-12-17T10:08:04.000Z",
+      "firstSeenAt": "2026-12-17T16:51:17.057Z",
+      "outlets": 5,
+      "outletNames": [
+        "The Hans India",
+        "NewsBytes",
+        "Outlook Money",
+        "The Daily Jagran",
+        "NDTV Profit"
+      ],
+      "score": 2.39
     },
     {
       "id": "f35b6fa640ea",
@@ -988,25 +1011,6 @@
       "score": 2.21
     },
     {
-      "id": "d845ea7e7418",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Bank of Baroda Net Banking Outage: Users Report Issues for Over 24 Hours",
-      "url": "https://www.thehansindia.com/tech/bank-of-baroda-net-banking-outage-users-report-issues-for-over-24-hours-1152519",
-      "source": "The Hans India",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "latestAt": "2026-12-17T10:08:04.000Z",
-      "firstSeenAt": "2026-12-17T16:51:17.057Z",
-      "outlets": 4,
-      "outletNames": [
-        "The Hans India",
-        "NewsBytes",
-        "Outlook Money",
-        "The Daily Jagran"
-      ],
-      "score": 2.16
-    },
-    {
       "id": "a6be9dc68b64",
       "cat": "hacks",
       "kind": "news",
@@ -1023,6 +1027,26 @@
         "CyberSecurityNews"
       ],
       "score": 2.14
+    },
+    {
+      "id": "ff58f40f92f2",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA: Ground stop issued at FLL due to thunderstorms; flash flood warning issued for parts of Broward",
+      "url": "https://wsvn.com/news/local/miami-dade/ground-stop-issued-at-mia-fll-due-to-thunderstorms/",
+      "source": "WSVN 7News",
+      "publishedAt": "2026-12-17T05:15:00.000Z",
+      "latestAt": "2026-12-17T17:53:46.000Z",
+      "firstSeenAt": "2026-12-17T17:21:23.074Z",
+      "outlets": 3,
+      "outletNames": [
+        "WSVN 7News",
+        "WSVN",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 2.06,
+      "quiet": true,
+      "quietReason": "headline mentions flash flood"
     },
     {
       "id": "9708cf5479d7",
@@ -1230,23 +1254,6 @@
       "score": 1.76
     },
     {
-      "id": "da3e4dc0b1ff",
-      "cat": "earth",
-      "kind": "news",
-      "title": "3.6 magnitude earthquake shakes Eddy County",
-      "url": "https://www.msn.com/en-us/news/other/36-magnitude-earthquake-shakes-eddy-county/ar-AA2jNlfu",
-      "source": "KOAT Channel 7 on MSN",
-      "publishedAt": "2026-12-17T09:16:00.000Z",
-      "latestAt": "2026-12-17T17:16:00.000Z",
-      "firstSeenAt": "2026-12-17T17:36:32.944Z",
-      "outlets": 2,
-      "outletNames": [
-        "KOAT",
-        "KOAT Channel 7 on MSN"
-      ],
-      "score": 1.72
-    },
-    {
       "id": "05eb7f2fb791",
       "cat": "grid",
       "kind": "news",
@@ -1398,25 +1405,6 @@
         "TIKR.com"
       ],
       "score": 1.62
-    },
-    {
-      "id": "ff58f40f92f2",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA: Ground stop issued at FLL due to thunderstorms; flash flood warning issued for parts of Broward",
-      "url": "https://wsvn.com/news/local/miami-dade/ground-stop-issued-at-mia-fll-due-to-thunderstorms/",
-      "source": "WSVN 7News",
-      "publishedAt": "2026-12-17T05:15:00.000Z",
-      "latestAt": "2026-12-17T17:05:30.000Z",
-      "firstSeenAt": "2026-12-17T17:21:23.074Z",
-      "outlets": 2,
-      "outletNames": [
-        "WSVN 7News",
-        "WSVN"
-      ],
-      "score": 1.6,
-      "quiet": true,
-      "quietReason": "headline mentions flash flood"
     },
     {
       "id": "698c47050948",
@@ -2014,6 +2002,22 @@
         "The Engineer"
       ],
       "score": 0.92
+    },
+    {
+      "id": "4d8630308ae8",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Popular packaged bread recalled over aluminum contamination fears",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWRTVHFsdXhUazhKeVhjWlNBTWx4bVRRLV80MU5FdGo4SS1EQ0FhUWJRdTF4bGRwd0hqWjNuQkdocFZHUkNjOXhLSWhZWFowRG5oUGJrQjNsbXlJQUFFbXpuenJ2OFZoSlh4Q2l1Yk5fdHNVcl96b0x0clMyaXF3M2N2ckFLYlhMMmhabzVWM2ZFUlFubGFMaHQtV19fei1EcHN0M3h6cncwaHpkdmdsXw?oc=5",
+      "source": "The Independent",
+      "publishedAt": "2026-12-17T13:24:00.000Z",
+      "latestAt": "2026-12-17T13:24:00.000Z",
+      "firstSeenAt": "2026-12-17T19:06:58.979Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Independent"
+      ],
+      "score": 0.9
     },
     {
       "id": "27f095db4e3a",
