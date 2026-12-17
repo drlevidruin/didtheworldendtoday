@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-17T04:49:20.245Z",
-  "etDate": "2026-12-16",
-  "etStamp": "2026-12-16 23:49 ET",
+  "buildTime": "2026-12-17T05:04:30.669Z",
+  "etDate": "2026-12-17",
+  "etStamp": "2026-12-17 00:04 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -24,27 +24,30 @@
       "points": 6
     }
   ],
-  "change": 18,
+  "change": 0,
   "yesterday": {
-    "date": "2026-12-15",
-    "score": 54,
+    "date": "2026-12-16",
+    "score": 72,
     "fired": [
       "flights",
       "hacks",
       "internet",
+      "sun",
       "earth",
       "markets",
+      "ai",
       "grid",
       "germs",
-      "weather"
+      "weather",
+      "animals"
     ]
   },
   "record": {
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1295,
-  "lastSuccessAt": "2026-12-17T04:49:20.245Z",
+  "headlinesRead": 1297,
+  "lastSuccessAt": "2026-12-17T05:04:30.669Z",
   "rollingFallback": false,
   "cats": {
     "germs": 6,
@@ -86,7 +89,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 2,
+      "groundDelays": 1,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -177,81 +180,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 981,
+      "count": 983,
       "error": null,
-      "lastOkAt": "2026-12-17T04:49:20.245Z"
+      "lastOkAt": "2026-12-17T05:04:30.669Z"
     },
     "bing": {
       "ok": true,
-      "count": 274,
+      "count": 275,
       "error": null,
-      "lastOkAt": "2026-12-17T04:49:20.245Z"
+      "lastOkAt": "2026-12-17T05:04:30.669Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-17T01:48:51.294Z"
     },
     "hn": {
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-17T04:49:20.245Z"
+      "lastOkAt": "2026-12-17T05:04:30.669Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T04:49:20.245Z"
+      "lastOkAt": "2026-12-17T05:04:30.669Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T04:49:20.245Z"
+      "lastOkAt": "2026-12-17T05:04:30.669Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T04:49:20.245Z"
+      "lastOkAt": "2026-12-17T05:04:30.669Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T04:49:20.245Z"
+      "lastOkAt": "2026-12-17T05:04:30.669Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T04:49:20.245Z"
+      "lastOkAt": "2026-12-17T05:04:30.669Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T04:04:09.567Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-17T05:04:30.669Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T04:49:20.245Z"
+      "lastOkAt": "2026-12-17T05:04:30.669Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T04:49:20.245Z"
+      "lastOkAt": "2026-12-17T05:04:30.669Z"
     }
   },
   "stories": [
@@ -265,7 +267,7 @@
       "publishedAt": "2026-12-16T11:44:00.000Z",
       "latestAt": "2026-12-16T22:36:00.000Z",
       "firstSeenAt": "2026-12-16T22:18:19.677Z",
-      "outlets": 23,
+      "outlets": 24,
       "outletNames": [
         "KHOU",
         "NBC 5 Chicago",
@@ -289,9 +291,10 @@
         "WSAW",
         "WIBW",
         "FOX5 Vegas",
-        "WGEM"
+        "WGEM",
+        "CBS7"
       ],
-      "score": 4.55
+      "score": 4.6
     },
     {
       "id": "sig:faa-stop:JFK:2026-12-16",
@@ -1001,6 +1004,47 @@
       "score": 2.63
     },
     {
+      "id": "6b9080e4c886",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "US Justice Department breached as part of AI-powered hacking wave",
+      "url": "https://whtc.com/2026/12/16/us-justice-department-targeted-in-ai-powered-cyberattacks-forbes-reports/",
+      "source": "WHTC",
+      "publishedAt": "2026-12-16T05:48:00.000Z",
+      "latestAt": "2026-12-16T21:58:51.000Z",
+      "firstSeenAt": "2026-12-16T22:19:42.150Z",
+      "outlets": 6,
+      "outletNames": [
+        "WHTC",
+        "CNBC",
+        "U.S. News & World Report",
+        "The News & Observer",
+        "AOL",
+        "NTD News"
+      ],
+      "score": 2.6
+    },
+    {
+      "id": "eaeea3a4782a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+      "url": "https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026",
+      "source": "CNA",
+      "publishedAt": "2026-12-16T14:08:00.000Z",
+      "latestAt": "2026-12-17T04:37:04.000Z",
+      "firstSeenAt": "2026-12-17T03:34:13.552Z",
+      "outlets": 5,
+      "outletNames": [
+        "CNA",
+        "Reuters",
+        "WKZO",
+        "Business Standard",
+        "Unite.AI"
+      ],
+      "score": 2.58
+    },
+    {
       "id": "b79e0b14830e",
       "cat": "hacks",
       "kind": "news",
@@ -1040,25 +1084,6 @@
       "score": 2.57
     },
     {
-      "id": "742e828029d5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Woolworths cyberattack halts online orders until new year",
-      "url": "https://finance.yahoo.com/technology/articles/woolworths-cyberattack-halts-online-orders-125241097.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-16T04:51:00.000Z",
-      "latestAt": "2026-12-16T17:14:26.000Z",
-      "firstSeenAt": "2026-12-16T13:47:18.504Z",
-      "outlets": 4,
-      "outletNames": [
-        "Yahoo Finance",
-        "Cybernews",
-        "www.just-food.com",
-        "Retail Insight Network"
-      ],
-      "score": 2.55
-    },
-    {
       "id": "39029a20f3a9",
       "cat": "hacks",
       "kind": "news",
@@ -1074,45 +1099,6 @@
         "Yahoo"
       ],
       "score": 2.42
-    },
-    {
-      "id": "6b9080e4c886",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "US Justice Department breached as part of AI-powered hacking wave",
-      "url": "https://whtc.com/2026/12/16/us-justice-department-targeted-in-ai-powered-cyberattacks-forbes-reports/",
-      "source": "WHTC",
-      "publishedAt": "2026-12-16T05:48:00.000Z",
-      "latestAt": "2026-12-16T21:58:51.000Z",
-      "firstSeenAt": "2026-12-16T22:19:42.150Z",
-      "outlets": 5,
-      "outletNames": [
-        "WHTC",
-        "CNBC",
-        "U.S. News & World Report",
-        "The News & Observer",
-        "AOL"
-      ],
-      "score": 2.41
-    },
-    {
-      "id": "eaeea3a4782a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
-      "url": "https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026",
-      "source": "CNA",
-      "publishedAt": "2026-12-16T14:08:00.000Z",
-      "latestAt": "2026-12-17T04:18:08.000Z",
-      "firstSeenAt": "2026-12-17T03:34:13.552Z",
-      "outlets": 4,
-      "outletNames": [
-        "CNA",
-        "Reuters",
-        "WKZO",
-        "Business Standard"
-      ],
-      "score": 2.33
     },
     {
       "id": "38fcb27d8ab2",
@@ -1149,6 +1135,24 @@
         "Yahoo"
       ],
       "score": 2.22
+    },
+    {
+      "id": "022813c42c19",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Charles Schwab’s Thinkorswim Platform Faces Outage – Company Says Other Trading Platforms Available, Retail Flags Hacking Concerns",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/charles-schwab-thinkorswim-platform-faces-041425120.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-16T15:30:00.000Z",
+      "latestAt": "2026-12-17T04:14:25.000Z",
+      "firstSeenAt": "2026-12-17T05:04:30.669Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo Finance",
+        "Stocktwits on MSN",
+        "TradingView"
+      ],
+      "score": 2
     },
     {
       "id": "1869dcd8df71",
@@ -1392,6 +1396,23 @@
       "score": 1.78
     },
     {
+      "id": "c84984b2ac1c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "All the major organisations hit by recent cyber attacks",
+      "url": "https://www.msn.com/en-us/news/other/all-the-major-organisations-hit-by-recent-cyber-attacks/ar-AA2hDLXi",
+      "source": "The Independent on MSN",
+      "publishedAt": "2026-12-16T07:01:26.000Z",
+      "latestAt": "2026-12-16T15:01:26.000Z",
+      "firstSeenAt": "2026-12-17T05:04:30.669Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Independent on MSN",
+        "Newswav"
+      ],
+      "score": 1.77
+    },
+    {
       "id": "4e78f4bc4fb4",
       "cat": "hacks",
       "kind": "news",
@@ -1603,7 +1624,7 @@
       "url": "https://www.2-spyware.com/omaha-douglas-county-cyberattack-closes-offices",
       "source": "2-Spyware",
       "publishedAt": "2026-12-16T09:43:00.000Z",
-      "latestAt": "2026-12-16T15:52:00.000Z",
+      "latestAt": "2026-12-16T16:06:00.000Z",
       "firstSeenAt": "2026-12-16T19:33:04.612Z",
       "outlets": 2,
       "outletNames": [
@@ -1728,23 +1749,6 @@
       "outletNames": [
         "CBS News 8",
         "cbs8.com"
-      ],
-      "score": 1.56
-    },
-    {
-      "id": "7b8490550574",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Could Exploit Critical Fortinet FortiWeb Flaw to Create Admin Accounts Without Login",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ieEE2eGtYalVYQ09WalNaV09vYzRWdXM3UU44SmlNYWhrREw3bHRWNS1lYTdZUEItR1ZXZ2VKNFk1S2dmT0hpelNhWHRVNE5hVFoyUVVLUF9pdmk0NV80RXlZZm9UUdIBZkFVX3lxTE1ieEE2eGtYalVYQ09WalNaV09vYzRWdXM3UU44SmlNYWhrREw3bHRWNS1lYTdZUEItR1ZXZ2VKNFk1S2dmT0hpelNhWHRVNE5hVFoyUVVLUF9pdmk0NV80RXlZZm9UUQ?oc=5",
-      "source": "Cyber Press",
-      "publishedAt": "2026-12-16T07:37:31.000Z",
-      "latestAt": "2026-12-16T20:42:34.000Z",
-      "firstSeenAt": "2026-12-16T20:48:06.954Z",
-      "outlets": 2,
-      "outletNames": [
-        "Cyber Press",
-        "BleepingComputer"
       ],
       "score": 1.56
     },
