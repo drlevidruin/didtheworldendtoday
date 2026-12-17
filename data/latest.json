@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-17T20:21:51.059Z",
+  "buildTime": "2026-12-17T20:37:00.766Z",
   "etDate": "2026-12-17",
-  "etStamp": "2026-12-17 15:21 ET",
+  "etStamp": "2026-12-17 15:37 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -44,14 +44,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 865,
-  "lastSuccessAt": "2026-12-17T20:21:51.059Z",
+  "headlinesRead": 442,
+  "lastSuccessAt": "2026-12-17T20:37:00.766Z",
   "rollingFallback": false,
   "cats": {
     "grid": 10,
     "flights": 16,
-    "internet": 17,
-    "hacks": 34,
+    "internet": 16,
+    "hacks": 35,
     "weather": 5,
     "markets": 4,
     "earth": 4,
@@ -84,20 +84,9 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "MIA",
-          "hub": true,
-          "reason": "thunderstorms"
-        },
-        {
-          "airport": "FLL",
-          "hub": true,
-          "reason": "thunderstorms"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
-      "groundDelays": 1,
+      "groundDelays": 2,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -186,20 +175,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 543,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 16 of 26 queries)",
-      "lastOkAt": "2026-12-17T20:21:51.059Z"
+      "count": 120,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 5 of 26 queries)",
+      "lastOkAt": "2026-12-17T20:37:00.766Z"
     },
     "bing": {
       "ok": true,
-      "count": 284,
+      "count": 285,
       "error": null,
-      "lastOkAt": "2026-12-17T20:21:51.059Z"
+      "lastOkAt": "2026-12-17T20:37:00.766Z"
     },
     "gdelt": {
       "ok": false,
@@ -211,55 +200,56 @@
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-17T20:21:51.059Z"
+      "lastOkAt": "2026-12-17T20:37:00.766Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T20:21:51.059Z"
+      "lastOkAt": "2026-12-17T20:37:00.766Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T20:21:51.059Z"
+      "lastOkAt": "2026-12-17T20:37:00.766Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T20:21:51.059Z"
+      "lastOkAt": "2026-12-17T20:37:00.766Z"
     },
     "faa": {
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T20:21:51.059Z"
+      "lastOkAt": "2026-12-17T20:37:00.766Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T20:21:51.059Z"
+      "lastOkAt": "2026-12-17T20:37:00.766Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T20:21:51.059Z"
+      "lastOkAt": "2026-12-17T20:21:51.059Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T20:21:51.059Z"
+      "lastOkAt": "2026-12-17T20:37:00.766Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T20:21:51.059Z"
+      "lastOkAt": "2026-12-17T20:37:00.766Z"
     }
   },
   "stories": [
@@ -1511,23 +1501,6 @@
       "quietReason": "headline mentions flooding"
     },
     {
-      "id": "698c47050948",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft 365 hit by fresh outage, second disruption in three days",
-      "url": "https://www.nationalheraldindia.com/science-tech/microsoft-365-outage-december-17-login-errors-azure",
-      "source": "National Herald",
-      "publishedAt": "2026-12-16T20:26:00.000Z",
-      "latestAt": "2026-12-17T12:57:59.000Z",
-      "firstSeenAt": "2026-12-17T11:20:19.181Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Economic Times",
-        "National Herald"
-      ],
-      "score": 1.5
-    },
-    {
       "id": "da3e4dc0b1ff",
       "cat": "earth",
       "kind": "news",
@@ -1897,6 +1870,23 @@
       "outlets": 1,
       "outletNames": [
         "WSTM"
+      ],
+      "score": 1.36
+    },
+    {
+      "id": "31479f9d34a7",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australians warned against panic buying as Coles urges early Christmas shopping amid cyber attacks",
+      "url": "https://www.adelaidenow.com.au/business/money/scams/australians-warned-against-panic-buying-as-coles-urges-early-christmas-shopping-amid-cyber-attacks/news-story/c2f12bae6447f8f9ccebd3b33e3fec20",
+      "source": "The Advertiser",
+      "publishedAt": "2026-12-17T01:30:00.000Z",
+      "latestAt": "2026-12-17T11:08:00.000Z",
+      "firstSeenAt": "2026-12-17T20:37:00.766Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Advertiser",
+        "The Courier Mail"
       ],
       "score": 1.36
     },
