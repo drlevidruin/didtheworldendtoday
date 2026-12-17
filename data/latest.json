@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-17T05:04:30.669Z",
+  "buildTime": "2026-12-17T05:19:23.522Z",
   "etDate": "2026-12-17",
-  "etStamp": "2026-12-17 00:04 ET",
+  "etStamp": "2026-12-17 00:19 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,14 +46,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1297,
-  "lastSuccessAt": "2026-12-17T05:04:30.669Z",
+  "headlinesRead": 1298,
+  "lastSuccessAt": "2026-12-17T05:19:23.522Z",
   "rollingFallback": false,
   "cats": {
     "germs": 6,
+    "internet": 4,
     "flights": 9,
     "hacks": 45,
-    "internet": 4,
     "grid": 12,
     "weather": 4,
     "markets": 4,
@@ -180,80 +180,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 983,
+      "count": 987,
       "error": null,
-      "lastOkAt": "2026-12-17T05:04:30.669Z"
+      "lastOkAt": "2026-12-17T05:19:23.522Z"
     },
     "bing": {
       "ok": true,
-      "count": 275,
+      "count": 272,
       "error": null,
-      "lastOkAt": "2026-12-17T05:04:30.669Z"
+      "lastOkAt": "2026-12-17T05:19:23.522Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-17T01:48:51.294Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-17T05:04:30.669Z"
+      "lastOkAt": "2026-12-17T05:19:23.522Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T05:04:30.669Z"
+      "lastOkAt": "2026-12-17T05:19:23.522Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T05:04:30.669Z"
+      "lastOkAt": "2026-12-17T05:19:23.522Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T05:04:30.669Z"
+      "lastOkAt": "2026-12-17T05:19:23.522Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T05:04:30.669Z"
+      "lastOkAt": "2026-12-17T05:19:23.522Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T05:04:30.669Z"
+      "lastOkAt": "2026-12-17T05:19:23.522Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T05:04:30.669Z"
+      "lastOkAt": "2026-12-17T05:04:30.669Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T05:04:30.669Z"
+      "lastOkAt": "2026-12-17T05:19:23.522Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T05:04:30.669Z"
+      "lastOkAt": "2026-12-17T05:19:23.522Z"
     }
   },
   "stories": [
@@ -295,6 +296,28 @@
         "CBS7"
       ],
       "score": 4.6
+    },
+    {
+      "id": "7c8c04aeef97",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Resy reports major outage of computer systems due to 'suspicious activity'",
+      "url": "https://www.msn.com/en-us/news/other/resy-reports-major-outage-of-computer-systems-due-to-suspicious-activity/ar-AA2jIqGG",
+      "source": "NBC News on MSN",
+      "publishedAt": "2026-12-16T13:44:02.000Z",
+      "latestAt": "2026-12-17T00:54:57.000Z",
+      "firstSeenAt": "2026-12-16T22:33:21.375Z",
+      "outlets": 7,
+      "outletNames": [
+        "NBC News on MSN",
+        "NewsBreak: Local News & Alerts",
+        "qwer.ro",
+        "cedarnews.net",
+        "NBC New York",
+        "NBC Los Angeles",
+        "Yahoo"
+      ],
+      "score": 4.55
     },
     {
       "id": "sig:faa-stop:JFK:2026-12-16",
@@ -385,27 +408,6 @@
         "WEEX"
       ],
       "score": 4.33
-    },
-    {
-      "id": "7c8c04aeef97",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Resy reports major outage of computer systems due to 'suspicious activity'",
-      "url": "https://www.msn.com/en-us/news/other/resy-reports-major-outage-of-computer-systems-due-to-suspicious-activity/ar-AA2jIqGG",
-      "source": "NBC News on MSN",
-      "publishedAt": "2026-12-16T13:44:02.000Z",
-      "latestAt": "2026-12-17T00:54:57.000Z",
-      "firstSeenAt": "2026-12-16T22:33:21.375Z",
-      "outlets": 6,
-      "outletNames": [
-        "NBC News on MSN",
-        "NewsBreak: Local News & Alerts",
-        "qwer.ro",
-        "cedarnews.net",
-        "NBC New York",
-        "NBC Los Angeles"
-      ],
-      "score": 4.28
     },
     {
       "id": "655d0534c168",
@@ -1293,6 +1295,23 @@
       "score": 1.9
     },
     {
+      "id": "3e9e72f49943",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Omega says hackers took customer data from 2017-2021 online orders",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTlBxMC1VN1plUVlVYVhHTWx6clZleTVTckZwYVROZmlmUjdYcHFVNWNUNHpwcXRHRmI2a0dlNFU1cmx5ZDFZSlliMWdCZW1na3dmUUFYZlI5aGtZTTgxWXRFQ2JzNlZmNVpHdHZ3ZE9NN0VUNkgwMGdQdWF2V0lMM1B2eHlycEd4aWJJZ2FNS3o?oc=5",
+      "source": "MLQ.ai",
+      "publishedAt": "2026-12-17T01:43:03.000Z",
+      "latestAt": "2026-12-17T05:17:56.000Z",
+      "firstSeenAt": "2026-12-17T05:19:23.522Z",
+      "outlets": 2,
+      "outletNames": [
+        "MLQ.ai",
+        "Digg"
+      ],
+      "score": 1.88
+    },
+    {
       "id": "f48d11eb9cd3",
       "cat": "hacks",
       "kind": "news",
@@ -1736,23 +1755,6 @@
       "score": 1.56
     },
     {
-      "id": "6ee7f6fa3440",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "The Back Story | A.I. Cyberattacks",
-      "url": "https://www.cbs8.com/video/news/local/the-back-story/the-back-story-ai-cyberattacks/509-3fd3c693-dae2-4c11-bbfc-47e287f9fef8",
-      "source": "CBS News 8",
-      "publishedAt": "2026-12-16T10:05:00.000Z",
-      "latestAt": "2026-12-16T18:05:00.000Z",
-      "firstSeenAt": "2026-12-16T23:18:28.482Z",
-      "outlets": 2,
-      "outletNames": [
-        "CBS News 8",
-        "cbs8.com"
-      ],
-      "score": 1.56
-    },
-    {
       "id": "c5e0db3f9a8c",
       "cat": "weather",
       "kind": "news",
@@ -1856,7 +1858,7 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-sinks-11-week-copilot-132052972.html",
       "source": "Yahoo Finance",
       "publishedAt": "2026-12-16T05:20:00.000Z",
-      "latestAt": "2026-12-16T13:52:05.000Z",
+      "latestAt": "2026-12-16T14:25:56.000Z",
       "firstSeenAt": "2026-12-17T04:19:14.366Z",
       "outlets": 2,
       "outletNames": [
