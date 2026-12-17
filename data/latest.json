@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-17T08:19:57.809Z",
+  "buildTime": "2026-12-17T08:35:01.522Z",
   "etDate": "2026-12-17",
-  "etStamp": "2026-12-17 03:19 ET",
+  "etStamp": "2026-12-17 03:35 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -45,8 +45,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1307,
-  "lastSuccessAt": "2026-12-17T08:19:57.809Z",
+  "headlinesRead": 710,
+  "lastSuccessAt": "2026-12-17T08:35:01.522Z",
   "rollingFallback": false,
   "cats": {
     "internet": 9,
@@ -182,57 +182,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 997,
-      "error": null,
-      "lastOkAt": "2026-12-17T08:19:57.809Z"
+      "count": 398,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 8 of 26 queries)",
+      "lastOkAt": "2026-12-17T08:35:01.522Z"
     },
     "bing": {
       "ok": true,
-      "count": 271,
+      "count": 273,
       "error": null,
-      "lastOkAt": "2026-12-17T08:19:57.809Z"
+      "lastOkAt": "2026-12-17T08:35:01.522Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-17T01:48:51.294Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-17T08:19:57.809Z"
+      "lastOkAt": "2026-12-17T08:35:01.522Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T08:19:57.809Z"
+      "lastOkAt": "2026-12-17T08:35:01.522Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T08:19:57.809Z"
+      "lastOkAt": "2026-12-17T08:35:01.522Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T08:19:57.809Z"
+      "lastOkAt": "2026-12-17T08:35:01.522Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T08:19:57.809Z"
+      "lastOkAt": "2026-12-17T08:35:01.522Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T08:19:57.809Z"
+      "lastOkAt": "2026-12-17T08:35:01.522Z"
     },
     "x": {
       "ok": true,
@@ -245,13 +245,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T08:19:57.809Z"
+      "lastOkAt": "2026-12-17T08:35:01.522Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T08:19:57.809Z"
+      "lastOkAt": "2026-12-17T08:35:01.522Z"
     }
   },
   "stories": [
@@ -879,21 +879,23 @@
       "score": 1.89
     },
     {
-      "id": "7a604fcccca4",
-      "cat": "germs",
+      "id": "4c019d6f59cc",
+      "cat": "earth",
       "kind": "news",
-      "title": "Great Value peaches recalled over possible lead contamination",
-      "url": "https://www.msn.com/en-us/news/other/great-value-peaches-recalled-over-possible-lead-contamination/vi-AA2jILfn",
-      "source": "CBS19.tv on MSN",
-      "publishedAt": "2026-12-16T15:25:34.000Z",
-      "latestAt": "2026-12-16T23:30:49.000Z",
-      "firstSeenAt": "2026-12-16T23:33:33.269Z",
+      "title": "Geonet apologises for 6.5 quake alert error",
+      "url": "https://www.rnz.co.nz/news/emergencies/3250945/geonet-apologises-for-6-point-5-quake-alert-error",
+      "source": "RNZ",
+      "publishedAt": "2026-12-16T22:05:00.000Z",
+      "latestAt": "2026-12-17T04:31:19.000Z",
+      "firstSeenAt": "2026-12-17T04:34:19.777Z",
       "outlets": 2,
       "outletNames": [
-        "ARYnews.tv",
-        "cbs19.tv"
+        "NZ Herald",
+        "RNZ"
       ],
-      "score": 1.73
+      "score": 1.78,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "sig:faa-stop:TEB:2026-12-16",
@@ -1316,23 +1318,6 @@
       "score": 1.87
     },
     {
-      "id": "331ea14ab5fc",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-16T08:29:14.000Z",
-      "latestAt": "2026-12-16T13:39:26.000Z",
-      "firstSeenAt": "2026-12-16T13:47:18.504Z",
-      "outlets": 2,
-      "outletNames": [
-        "BleepingComputer",
-        "SC Media"
-      ],
-      "score": 1.82
-    },
-    {
       "id": "5e7cc6c7e273",
       "cat": "hacks",
       "kind": "news",
@@ -1348,6 +1333,23 @@
         "Law Firm Newswire"
       ],
       "score": 1.78
+    },
+    {
+      "id": "7a604fcccca4",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Great Value peaches recalled over possible lead contamination",
+      "url": "https://www.msn.com/en-us/news/other/great-value-peaches-recalled-over-possible-lead-contamination/vi-AA2jILfn",
+      "source": "CBS19.tv on MSN",
+      "publishedAt": "2026-12-16T15:25:34.000Z",
+      "latestAt": "2026-12-16T23:30:49.000Z",
+      "firstSeenAt": "2026-12-16T23:33:33.269Z",
+      "outlets": 2,
+      "outletNames": [
+        "ARYnews.tv",
+        "cbs19.tv"
+      ],
+      "score": 1.73
     },
     {
       "id": "decbe3b6d795",
@@ -1654,6 +1656,23 @@
         "TechRadar"
       ],
       "score": 1.64
+    },
+    {
+      "id": "73f3cc04f127",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "YouTrip services restored after S’pore users hit by disruptions to card payments, ATM withdrawals",
+      "url": "https://www.msn.com/en-sg/news/other/youtrip-services-restored-after-s-pore-users-hit-by-disruptions-to-card-payments-atm-withdrawals/ar-AA2jJLXw",
+      "source": "The Straits Times on MSN",
+      "publishedAt": "2026-12-16T20:46:45.000Z",
+      "latestAt": "2026-12-17T00:04:00.000Z",
+      "firstSeenAt": "2026-12-17T08:35:01.522Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Straits Times on MSN",
+        "AsiaOne"
+      ],
+      "score": 1.61
     },
     {
       "id": "d4694293aca7",
@@ -1964,24 +1983,6 @@
         "The Virtual Telescope Project"
       ],
       "score": 0.99
-    },
-    {
-      "id": "401d5b198c90",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Malatya Fault: Experts Warn of Magnitude 7 Quake Risk",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNazNnX3lXMTJJVHl0SHNqTTM1Wm54ZEdBMDRjQTdpYXEtWjh1bHI1UHNTcnB4X1piS0kzWC1ZXzJ2LVhsa0pLa2d6Q1duWXQyMnVEWVBZNy10ZzhSWE5LeGU2WjVsWEpBU1pteF9xMUFOYUFxaXQwQkRaS0RwNHpRS0t0b0xDd3hCV0lHemdqOWFSb2FkTVp3MFBmVl9aMVRyY0pMQThXSVpaUQ?oc=5",
-      "source": "Daily Beirut",
-      "publishedAt": "2026-12-17T07:12:56.000Z",
-      "latestAt": "2026-12-17T07:12:56.000Z",
-      "firstSeenAt": "2026-12-17T08:19:57.809Z",
-      "outlets": 1,
-      "outletNames": [
-        "Daily Beirut"
-      ],
-      "score": 0.98,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "7a1c99ba84da",
