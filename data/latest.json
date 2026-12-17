@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-17T00:03:38.219Z",
+  "buildTime": "2026-12-17T00:18:37.527Z",
   "etDate": "2026-12-16",
-  "etStamp": "2026-12-16 19:03 ET",
+  "etStamp": "2026-12-16 19:18 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -43,21 +43,21 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1312,
-  "lastSuccessAt": "2026-12-17T00:03:38.219Z",
+  "headlinesRead": 1335,
+  "lastSuccessAt": "2026-12-17T00:18:37.527Z",
   "rollingFallback": false,
   "cats": {
     "flights": 10,
     "hacks": 40,
     "germs": 10,
-    "internet": 5,
+    "internet": 4,
     "grid": 10,
     "weather": 4,
     "animals": 4,
     "markets": 4,
     "earth": 4,
     "sun": 4,
-    "ai": 3,
+    "ai": 4,
     "space": 2
   },
   "vital": {
@@ -71,7 +71,7 @@
     },
     "kp": {
       "value": 1.67,
-      "time": "2026-12-16T18:00:00.000Z",
+      "time": "2026-12-16T21:00:00.000Z",
       "max24": 2.33
     },
     "asteroid": {
@@ -84,7 +84,13 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "JFK",
+          "hub": true,
+          "reason": "wind"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 4,
       "closures": 2,
@@ -182,57 +188,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1017,
+      "count": 1021,
       "error": null,
-      "lastOkAt": "2026-12-17T00:03:38.219Z"
+      "lastOkAt": "2026-12-17T00:18:37.527Z"
     },
     "bing": {
       "ok": true,
-      "count": 260,
+      "count": 273,
       "error": null,
-      "lastOkAt": "2026-12-17T00:03:38.219Z"
+      "lastOkAt": "2026-12-17T00:18:37.527Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-16T10:46:19.682Z"
     },
     "hn": {
       "ok": true,
-      "count": 5,
+      "count": 11,
       "error": null,
-      "lastOkAt": "2026-12-17T00:03:38.219Z"
+      "lastOkAt": "2026-12-17T00:18:37.527Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T00:03:38.219Z"
+      "lastOkAt": "2026-12-17T00:18:37.527Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T00:03:38.219Z"
+      "lastOkAt": "2026-12-17T00:18:37.527Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T00:03:38.219Z"
+      "lastOkAt": "2026-12-17T00:18:37.527Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-17T00:03:38.219Z"
+      "lastOkAt": "2026-12-17T00:18:37.527Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T00:03:38.219Z"
+      "lastOkAt": "2026-12-17T00:18:37.527Z"
     },
     "x": {
       "ok": true,
@@ -245,16 +251,39 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T00:03:38.219Z"
+      "lastOkAt": "2026-12-17T00:18:37.527Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T00:03:38.219Z"
+      "lastOkAt": "2026-12-17T00:18:37.527Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:JFK:2026-12-16",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at JFK (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-17T00:18:37.527Z",
+      "latestAt": "2026-12-17T00:18:37.527Z",
+      "firstSeenAt": "2026-12-17T00:18:37.527Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "JFK",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
     {
       "id": "sig:faa-stop:IAD:2026-12-16",
       "cat": "flights",
@@ -302,29 +331,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:BOS:2026-12-16",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at BOS (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-16T21:18:12.148Z",
-      "latestAt": "2026-12-16T21:18:12.148Z",
-      "firstSeenAt": "2026-12-16T21:18:12.148Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "BOS",
-        "hub": true,
-        "nationwide": false,
-        "reason": "wind"
-      }
-    },
-    {
       "id": "f971d8b28315",
       "cat": "hacks",
       "kind": "news",
@@ -355,7 +361,7 @@
       "publishedAt": "2026-12-16T12:19:00.000Z",
       "latestAt": "2026-12-16T22:36:00.000Z",
       "firstSeenAt": "2026-12-16T22:18:19.677Z",
-      "outlets": 12,
+      "outlets": 13,
       "outletNames": [
         "KHOU",
         "NBC 5 Chicago",
@@ -368,9 +374,10 @@
         "ABC7 WWSB",
         "KLTV.com",
         "WILX",
-        "KSNB"
+        "KSNB",
+        "WYMT"
       ],
-      "score": 3.82
+      "score": 3.92
     },
     {
       "id": "655d0534c168",
@@ -529,6 +536,29 @@
       "score": 2.57
     },
     {
+      "id": "sig:faa-stop:BOS:2026-12-16",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at BOS (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-16T21:18:12.148Z",
+      "latestAt": "2026-12-16T21:18:12.148Z",
+      "firstSeenAt": "2026-12-16T21:18:12.148Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "BOS",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
+    {
       "id": "sig:faa-stop:LGA:2026-12-16",
       "cat": "flights",
       "kind": "signal",
@@ -572,29 +602,6 @@
         "hub": true,
         "nationwide": false,
         "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "sig:faa-stop:DAL:2026-12-16",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at DAL (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-16T21:18:12.148Z",
-      "latestAt": "2026-12-16T21:18:12.148Z",
-      "firstSeenAt": "2026-12-16T21:18:12.148Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "DAL",
-        "hub": false,
-        "nationwide": false,
-        "reason": "wind"
       }
     },
     {
@@ -731,6 +738,24 @@
       "score": 2.2
     },
     {
+      "id": "1a5fe374c55e",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bread sold in 12 states recalled over possible aluminum contamination",
+      "url": "https://www.dcnewsnow.com/news/health/bread-sold-in-12-states-recalled-over-possible-aluminum-contamination/",
+      "source": "DC News Now",
+      "publishedAt": "2026-12-16T14:28:00.000Z",
+      "latestAt": "2026-12-16T22:15:43.000Z",
+      "firstSeenAt": "2026-12-16T23:33:33.269Z",
+      "outlets": 3,
+      "outletNames": [
+        "DC News Now",
+        "FOX4KC.com",
+        "KWKT - FOX 44 on MSN"
+      ],
+      "score": 2.19
+    },
+    {
       "id": "2b5702a69c85",
       "cat": "germs",
       "kind": "news",
@@ -851,21 +876,27 @@
       "score": 1.77
     },
     {
-      "id": "7a604fcccca4",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Great Value peaches recalled over possible lead contamination",
-      "url": "https://www.msn.com/en-us/news/other/great-value-peaches-recalled-over-possible-lead-contamination/vi-AA2jILfn",
-      "source": "CBS19.tv on MSN",
-      "publishedAt": "2026-12-16T15:25:34.000Z",
-      "latestAt": "2026-12-16T23:30:49.000Z",
-      "firstSeenAt": "2026-12-16T23:33:33.269Z",
-      "outlets": 2,
+      "id": "sig:faa-stop:DAL:2026-12-16",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at DAL (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-16T21:18:12.148Z",
+      "latestAt": "2026-12-16T21:18:12.148Z",
+      "firstSeenAt": "2026-12-16T21:18:12.148Z",
+      "outlets": 1,
       "outletNames": [
-        "ARYnews.tv",
-        "cbs19.tv"
+        "FAA"
       ],
-      "score": 1.73
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "DAL",
+        "hub": false,
+        "nationwide": false,
+        "reason": "wind"
+      }
     },
     {
       "id": "sig:faa-stop:TEB:2026-12-16",
@@ -906,6 +937,26 @@
         "France 24",
         "Modern Ghana",
         "@Reuters on X"
+      ],
+      "score": 2.86
+    },
+    {
+      "id": "5894873d15f9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Italy's Brunello Cucinelli probes reports of cyberattack, says operations unaffected",
+      "url": "https://www.msn.com/en-us/news/other/italys-brunello-cucinelli-probes-reports-of-cyberattack-says-operations-unaffected/ar-AA2jGRxb",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-16T05:26:40.000Z",
+      "latestAt": "2026-12-16T13:49:34.000Z",
+      "firstSeenAt": "2026-12-16T13:47:18.504Z",
+      "outlets": 5,
+      "outletNames": [
+        "Reuters on MSN",
+        "FashionNetwork France",
+        "www.marketscreener.com",
+        "WTVB",
+        "CNA"
       ],
       "score": 2.86
     },
@@ -965,25 +1016,6 @@
         "WPDE"
       ],
       "score": 2.69
-    },
-    {
-      "id": "5894873d15f9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Italy's Brunello Cucinelli probes reports of cyberattack, says operations unaffected",
-      "url": "https://www.msn.com/en-us/news/other/italys-brunello-cucinelli-probes-reports-of-cyberattack-says-operations-unaffected/ar-AA2jGRxb",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-16T05:26:40.000Z",
-      "latestAt": "2026-12-16T13:49:34.000Z",
-      "firstSeenAt": "2026-12-16T13:47:18.504Z",
-      "outlets": 4,
-      "outletNames": [
-        "Reuters on MSN",
-        "FashionNetwork France",
-        "www.marketscreener.com",
-        "WTVB"
-      ],
-      "score": 2.58
     },
     {
       "id": "742e828029d5",
@@ -1318,6 +1350,23 @@
       "score": 1.74
     },
     {
+      "id": "7a604fcccca4",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Great Value peaches recalled over possible lead contamination",
+      "url": "https://www.msn.com/en-us/news/other/great-value-peaches-recalled-over-possible-lead-contamination/vi-AA2jILfn",
+      "source": "CBS19.tv on MSN",
+      "publishedAt": "2026-12-16T15:25:34.000Z",
+      "latestAt": "2026-12-16T23:30:49.000Z",
+      "firstSeenAt": "2026-12-16T23:33:33.269Z",
+      "outlets": 2,
+      "outletNames": [
+        "ARYnews.tv",
+        "cbs19.tv"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "8524b564fcd6",
       "cat": "grid",
       "kind": "news",
@@ -1486,23 +1535,6 @@
         "CCN.com"
       ],
       "score": 1.71
-    },
-    {
-      "id": "1a5fe374c55e",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bread sold in 12 states recalled over possible aluminum contamination",
-      "url": "https://www.dcnewsnow.com/news/health/bread-sold-in-12-states-recalled-over-possible-aluminum-contamination/",
-      "source": "DC News Now",
-      "publishedAt": "2026-12-16T14:28:00.000Z",
-      "latestAt": "2026-12-16T22:15:43.000Z",
-      "firstSeenAt": "2026-12-16T23:33:33.269Z",
-      "outlets": 2,
-      "outletNames": [
-        "DC News Now",
-        "FOX4KC.com"
-      ],
-      "score": 1.7
     },
     {
       "id": "d09cee496719",
@@ -1807,38 +1839,6 @@
       "score": 1.4
     },
     {
-      "id": "48ff7549f607",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Knox County libraries see ‘major internet outage’",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTUJUeUJGbnplRVAxdElvcDREdUp4UGJLa2ZZZTUtTHhhNDdjUllySTRpUkNJRjBlOWdfdGVLX3hkVjdRQXZ5Wi13bDVMdWVFMTY0UW1TeFhrMmUwVzlESU9ROURVTGNTZnFMWEtVeXBvVUhRel9RX3Z5N0xpVXoyUmVCUmhGQQ?oc=5",
-      "source": "WVLT",
-      "publishedAt": "2026-12-16T21:52:00.000Z",
-      "latestAt": "2026-12-16T21:52:00.000Z",
-      "firstSeenAt": "2026-12-16T23:48:33.722Z",
-      "outlets": 1,
-      "outletNames": [
-        "WVLT"
-      ],
-      "score": 1.35
-    },
-    {
-      "id": "a12298081e7c",
-      "cat": "flights",
-      "kind": "news",
-      "title": "'The worst is behind us': Air travel fully resumes after nationwide ground stop, FAA says",
-      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNX25rc0Z5S2NCYy13RFFGWllTOTRWd1NBZXd6TTBBSTJpOU44Y3VhY2IyRklJN1ptbzhFRjNIQ091TklqSzhTamhwLVU0dlpwNE15QUhKRjRrYmgxT0dyRDhzcFl1OFRESll0ajdmR090M19uZzJYd3EyZlBjaXJfTVVMcUU3cmFmNm03bzBraDlOMDVQMXJRMUFOTmdPelYyZ3ZBRkM4NGhvbVNvYlgzeUNjUmZhYXZ6UnZibHFmM3dCT1lISkc4cklsMVBkSFZoT0xfTzlvd1U3Q0xBOXcxRTVFaHU4QzdDWHUtYzdjTjBSZTI3OVJ1YXJzQXJKRE5OMEFkWGU4NUszcWk1aXJFdGloOTZjemYzNFFwNkpLZkt4WURJZXREaVUydVFhNW9Qd3NDbldMUVJneEZDVE9oM1lrdDNLSDFvUDBlMW5QeWdDUlItLUFVeGhfYW9INTQzT1RCaWdWNXdlUDdya19EenhZWENkZUw2djJzdXdGZmRQRkc1TkxSTWItYnJ1X0ltQTZLUDdVaVRORi04T0pzZ1RzQzdCWW5GTE5n?oc=5",
-      "source": "WJAR",
-      "publishedAt": "2026-12-16T01:29:04.000Z",
-      "latestAt": "2026-12-16T01:29:04.000Z",
-      "firstSeenAt": "2026-12-16T04:30:25.332Z",
-      "outlets": 1,
-      "outletNames": [
-        "WJAR"
-      ],
-      "score": 1.33
-    },
-    {
       "id": "f210112994b6",
       "cat": "markets",
       "kind": "news",
@@ -2049,6 +2049,22 @@
         "Good Good Good"
       ],
       "score": 0.73
+    },
+    {
+      "id": "c4af30742b67",
+      "cat": "ai",
+      "kind": "news",
+      "title": "Canada issues AI cyberattack advisory, urges citizens to plan for outages",
+      "url": "https://www.business-standard.com/technology/tech-news/canada-issues-ai-cyberattack-advisory-urges-citizens-to-plan-for-outages-126121600851_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-16T03:10:00.000Z",
+      "latestAt": "2026-12-16T03:10:00.000Z",
+      "firstSeenAt": "2026-12-17T00:18:37.527Z",
+      "outlets": 1,
+      "outletNames": [
+        "Business Standard"
+      ],
+      "score": 0.65
     }
   ]
 }
