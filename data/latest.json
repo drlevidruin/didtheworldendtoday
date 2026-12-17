@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-17T00:18:37.527Z",
+  "buildTime": "2026-12-17T00:33:39.926Z",
   "etDate": "2026-12-16",
-  "etStamp": "2026-12-16 19:18 ET",
+  "etStamp": "2026-12-16 19:33 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -43,8 +43,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1335,
-  "lastSuccessAt": "2026-12-17T00:18:37.527Z",
+  "headlinesRead": 719,
+  "lastSuccessAt": "2026-12-17T00:33:39.926Z",
   "rollingFallback": false,
   "cats": {
     "flights": 10,
@@ -188,57 +188,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1021,
-      "error": null,
-      "lastOkAt": "2026-12-17T00:18:37.527Z"
+      "count": 403,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 10 of 26 queries)",
+      "lastOkAt": "2026-12-17T00:33:39.926Z"
     },
     "bing": {
       "ok": true,
-      "count": 273,
+      "count": 268,
       "error": null,
-      "lastOkAt": "2026-12-17T00:18:37.527Z"
+      "lastOkAt": "2026-12-17T00:33:39.926Z"
     },
     "gdelt": {
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 7,
       "error": "rate limited (HTTP 429)",
-      "lastOkAt": "2026-12-16T10:46:19.682Z"
+      "lastOkAt": "2026-12-17T00:33:39.926Z"
     },
     "hn": {
       "ok": true,
       "count": 11,
       "error": null,
-      "lastOkAt": "2026-12-17T00:18:37.527Z"
+      "lastOkAt": "2026-12-17T00:33:39.926Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T00:18:37.527Z"
+      "lastOkAt": "2026-12-17T00:33:39.926Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T00:18:37.527Z"
+      "lastOkAt": "2026-12-17T00:33:39.926Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T00:18:37.527Z"
+      "lastOkAt": "2026-12-17T00:33:39.926Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-17T00:18:37.527Z"
+      "lastOkAt": "2026-12-17T00:33:39.926Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-17T00:18:37.527Z"
+      "lastOkAt": "2026-12-17T00:33:39.926Z"
     },
     "x": {
       "ok": true,
@@ -251,13 +251,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T00:18:37.527Z"
+      "lastOkAt": "2026-12-17T00:33:39.926Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-17T00:18:37.527Z"
+      "lastOkAt": "2026-12-17T00:33:39.926Z"
     }
   },
   "stories": [
@@ -582,26 +582,26 @@
       }
     },
     {
-      "id": "sig:faa-stop:JFK:2026-12-15",
+      "id": "sig:faa-stop:DAL:2026-12-16",
       "cat": "flights",
       "kind": "signal",
-      "title": "FAA ground stop at JFK (thunderstorms)",
+      "title": "FAA ground stop at DAL (wind)",
       "url": "https://nasstatus.faa.gov/",
       "source": "FAA",
-      "publishedAt": "2026-12-16T00:29:45.327Z",
-      "latestAt": "2026-12-16T00:29:45.327Z",
-      "firstSeenAt": "2026-12-16T00:29:45.327Z",
+      "publishedAt": "2026-12-16T21:18:12.148Z",
+      "latestAt": "2026-12-16T21:18:12.148Z",
+      "firstSeenAt": "2026-12-16T21:18:12.148Z",
       "outlets": 1,
       "outletNames": [
         "FAA"
       ],
-      "score": 4.5,
+      "score": 3.5,
       "signal": {
         "type": "faa-ground-stop",
-        "airport": "JFK",
-        "hub": true,
+        "airport": "DAL",
+        "hub": false,
         "nationwide": false,
-        "reason": "thunderstorms"
+        "reason": "wind"
       }
     },
     {
@@ -874,29 +874,6 @@
         "WGME"
       ],
       "score": 1.77
-    },
-    {
-      "id": "sig:faa-stop:DAL:2026-12-16",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at DAL (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-16T21:18:12.148Z",
-      "latestAt": "2026-12-16T21:18:12.148Z",
-      "firstSeenAt": "2026-12-16T21:18:12.148Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "DAL",
-        "hub": false,
-        "nationwide": false,
-        "reason": "wind"
-      }
     },
     {
       "id": "sig:faa-stop:TEB:2026-12-16",
@@ -1837,6 +1814,22 @@
         "MLQ.ai"
       ],
       "score": 1.4
+    },
+    {
+      "id": "a12298081e7c",
+      "cat": "flights",
+      "kind": "news",
+      "title": "'The worst is behind us': Air travel fully resumes after nationwide ground stop, FAA says",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNX25rc0Z5S2NCYy13RFFGWllTOTRWd1NBZXd6TTBBSTJpOU44Y3VhY2IyRklJN1ptbzhFRjNIQ091TklqSzhTamhwLVU0dlpwNE15QUhKRjRrYmgxT0dyRDhzcFl1OFRESll0ajdmR090M19uZzJYd3EyZlBjaXJfTVVMcUU3cmFmNm03bzBraDlOMDVQMXJRMUFOTmdPelYyZ3ZBRkM4NGhvbVNvYlgzeUNjUmZhYXZ6UnZibHFmM3dCT1lISkc4cklsMVBkSFZoT0xfTzlvd1U3Q0xBOXcxRTVFaHU4QzdDWHUtYzdjTjBSZTI3OVJ1YXJzQXJKRE5OMEFkWGU4NUszcWk1aXJFdGloOTZjemYzNFFwNkpLZkt4WURJZXREaVUydVFhNW9Qd3NDbldMUVJneEZDVE9oM1lrdDNLSDFvUDBlMW5QeWdDUlItLUFVeGhfYW9INTQzT1RCaWdWNXdlUDdya19EenhZWENkZUw2djJzdXdGZmRQRkc1TkxSTWItYnJ1X0ltQTZLUDdVaVRORi04T0pzZ1RzQzdCWW5GTE5n?oc=5",
+      "source": "WJAR",
+      "publishedAt": "2026-12-16T01:29:04.000Z",
+      "latestAt": "2026-12-16T01:29:04.000Z",
+      "firstSeenAt": "2026-12-16T04:30:25.332Z",
+      "outlets": 1,
+      "outletNames": [
+        "WJAR"
+      ],
+      "score": 1.33
     },
     {
       "id": "f210112994b6",
