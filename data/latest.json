@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-18T22:10:59.215Z",
+  "buildTime": "2026-12-18T22:26:00.669Z",
   "etDate": "2026-12-18",
-  "etStamp": "2026-12-18 17:10 ET",
+  "etStamp": "2026-12-18 17:26 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -42,14 +42,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1230,
-  "lastSuccessAt": "2026-12-18T22:10:59.215Z",
+  "headlinesRead": 322,
+  "lastSuccessAt": "2026-12-18T22:26:00.669Z",
   "rollingFallback": false,
   "cats": {
-    "earth": 9,
+    "earth": 10,
     "hacks": 50,
     "weather": 4,
-    "internet": 6,
+    "internet": 5,
     "flights": 7,
     "grid": 8,
     "germs": 4,
@@ -85,7 +85,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 3,
+      "groundDelays": 2,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -131,8 +131,8 @@
         {
           "id": "zoom",
           "name": "Zoom",
-          "indicator": "minor",
-          "description": "Partially Degraded Service"
+          "indicator": "none",
+          "description": "All Systems Operational"
         },
         {
           "id": "coinbase",
@@ -174,81 +174,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 908,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-18T22:10:59.215Z"
     },
     "bing": {
       "ok": true,
-      "count": 286,
+      "count": 285,
       "error": null,
-      "lastOkAt": "2026-12-18T22:10:59.215Z"
+      "lastOkAt": "2026-12-18T22:26:00.669Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-18T21:25:50.382Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-18T22:10:59.215Z"
+      "lastOkAt": "2026-12-18T22:26:00.669Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-18T22:10:59.215Z"
+      "lastOkAt": "2026-12-18T22:26:00.669Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T22:10:59.215Z"
+      "lastOkAt": "2026-12-18T22:26:00.669Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T22:10:59.215Z"
+      "lastOkAt": "2026-12-18T22:26:00.669Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T22:10:59.215Z"
+      "lastOkAt": "2026-12-18T22:26:00.669Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T22:10:59.215Z"
+      "lastOkAt": "2026-12-18T22:26:00.669Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-18T21:25:50.382Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-18T22:26:00.669Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-18T22:10:59.215Z"
+      "lastOkAt": "2026-12-18T22:26:00.669Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-18T22:10:59.215Z"
+      "lastOkAt": "2026-12-18T22:26:00.669Z"
     }
   },
   "stories": [
@@ -381,7 +380,7 @@
       "publishedAt": "2026-12-18T13:08:00.000Z",
       "latestAt": "2026-12-18T21:09:39.000Z",
       "firstSeenAt": "2026-12-18T21:25:50.382Z",
-      "outlets": 7,
+      "outlets": 8,
       "outletNames": [
         "Associated Press News",
         "Bozeman Daily Chronicle",
@@ -389,9 +388,10 @@
         "WRAL",
         "The Mercury News",
         "U.S. News & World Report",
-        "Kokomo Tribune"
+        "Kokomo Tribune",
+        "Orlando Sentinel"
       ],
-      "score": 3.28
+      "score": 3.45
     },
     {
       "id": "207141ece969",
@@ -636,6 +636,23 @@
       "score": 2.4
     },
     {
+      "id": "44168b5c66a6",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Unexplained power outage leaves thousands of California customers without electricity for hours",
+      "url": "https://www.yahoo.com/news/weather-news/articles/unexplained-power-outage-leaves-thousands-220600495.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-18T14:06:00.000Z",
+      "latestAt": "2026-12-18T22:06:00.000Z",
+      "firstSeenAt": "2026-12-18T22:10:59.215Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Cool Down",
+        "Yahoo"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "190d9fcc1f64",
       "cat": "germs",
       "kind": "news",
@@ -821,23 +838,6 @@
         "MSME Africa"
       ],
       "score": 1.46
-    },
-    {
-      "id": "4ad8f0a22c14",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Lantana issues townwide boil water notice after power outage at treatment plant",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY1pUS1VVU3pqR3JvcFE0TGZtS0JNeWNuX2pTNE5zWk5vUFBhWG1IZEVWZmFBOXAzVmFfTHYyM1BYVlEtV1daU3BNMGhDVmN2YnFZN1NnR0NzMWhFcFBYZFc0TWlJM2F6eDNXNTZPM3l3UkZ3UUhMNG11bWxxS3QyNWhEVS1ueFkxOE9GSlpNd2lvUUY3UVVLdXNWS0xDSGFNZ3RseXVRSFlDNnltMndMd0d1bmVsRUZCT0ZaY1lRUWI5ZHladEpLcm1aWll4NmtQa0FXTzlhb1RubG5qS1VtM2VIMGU?oc=5",
-      "source": "WPTV",
-      "publishedAt": "2026-12-18T02:43:51.000Z",
-      "latestAt": "2026-12-18T20:04:48.000Z",
-      "firstSeenAt": "2026-12-18T20:25:37.290Z",
-      "outlets": 2,
-      "outletNames": [
-        "WPTV",
-        "Hoodline"
-      ],
-      "score": 1.41
     },
     {
       "id": "4cb6cae34135",
@@ -1143,6 +1143,28 @@
       "score": 1.91
     },
     {
+      "id": "6e999a279845",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Tsunami Threat Lifted After Magnitude 7.1 Earthquake Strikes Near Hokkaido, Japan",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-18/magnitude-7-1-earthquake-strikes-russias-shikotan-region-usgs-says",
+      "source": "U.S. News & World Report",
+      "publishedAt": "2026-12-18T00:32:00.000Z",
+      "latestAt": "2026-12-18T21:50:05.000Z",
+      "firstSeenAt": "2026-12-18T22:26:00.669Z",
+      "outlets": 4,
+      "outletNames": [
+        "U.S. News & World Report",
+        "FOX Weather",
+        "Yahoo",
+        "@Reuters on X"
+      ],
+      "xUrl": "https://x.com/Reuters/status/2134043549196804589",
+      "score": 1.9,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "d65b83920f17",
       "cat": "hacks",
       "kind": "news",
@@ -1313,6 +1335,23 @@
         "WTOP News"
       ],
       "score": 1.48
+    },
+    {
+      "id": "4ad8f0a22c14",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Lantana issues townwide boil water notice after power outage at treatment plant",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY1pUS1VVU3pqR3JvcFE0TGZtS0JNeWNuX2pTNE5zWk5vUFBhWG1IZEVWZmFBOXAzVmFfTHYyM1BYVlEtV1daU3BNMGhDVmN2YnFZN1NnR0NzMWhFcFBYZFc0TWlJM2F6eDNXNTZPM3l3UkZ3UUhMNG11bWxxS3QyNWhEVS1ueFkxOE9GSlpNd2lvUUY3UVVLdXNWS0xDSGFNZ3RseXVRSFlDNnltMndMd0d1bmVsRUZCT0ZaY1lRUWI5ZHladEpLcm1aWll4NmtQa0FXTzlhb1RubG5qS1VtM2VIMGU?oc=5",
+      "source": "WPTV",
+      "publishedAt": "2026-12-18T02:43:51.000Z",
+      "latestAt": "2026-12-18T20:04:48.000Z",
+      "firstSeenAt": "2026-12-18T20:25:37.290Z",
+      "outlets": 2,
+      "outletNames": [
+        "WPTV",
+        "Hoodline"
+      ],
+      "score": 1.41
     },
     {
       "id": "74e5caa8bb9f",
@@ -1767,22 +1806,6 @@
       "score": 1.01
     },
     {
-      "id": "44168b5c66a6",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Unexplained power outage leaves thousands of California customers without electricity for hours",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDMyY1ozaWhBdGhTNzBIOUs2UjBtOHdWOWtYNExsWUJoMXlWaFpVNzUtOHFmQmE0VmoxUmRNLWtvQngzaG1PNHF4QUlmUkhoWnp1cFVCeTctUmhwdnlBcGRtVnYtM2VQR2FEYUJOek9jLWFvN3p6UnZpbWRsb0JGSDNUUUk?oc=5",
-      "source": "The Cool Down",
-      "publishedAt": "2026-12-18T22:06:00.000Z",
-      "latestAt": "2026-12-18T22:06:00.000Z",
-      "firstSeenAt": "2026-12-18T22:10:59.215Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Cool Down"
-      ],
-      "score": 1
-    },
-    {
       "id": "bb3d0d6a17f5",
       "cat": "hacks",
       "kind": "news",
@@ -1811,22 +1834,6 @@
       "outlets": 1,
       "outletNames": [
         "TechRadar"
-      ],
-      "score": 1
-    },
-    {
-      "id": "cdaf2f8f0b0a",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Facebook, Instagram and WhatsApp outages reported as 'high disruptions' hit Meta",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUUZUTEpjS3FfNzRMSjF1WlpKa0JXRkgzT3dWRi0wSzhLdHJFSVVkNXg4YWd4LU40RFdsLV9mS0ZLcWpSeU14ek1mTlRManVvbnVYejJUZ3J2emh0bDVucHJoU1ZnakFETlZSel9aV0pfcDhIc243MkZUWEtZN2hRUW5BbWZGYWxfZVNXanpTRU1ncmszV2pLS0NvNEpkcWhRT3FJYmEtMEhzdG9wdktvZTZnMA?oc=5",
-      "source": "Sky News",
-      "publishedAt": "2026-12-18T22:00:03.000Z",
-      "latestAt": "2026-12-18T22:00:03.000Z",
-      "firstSeenAt": "2026-12-18T22:10:59.215Z",
-      "outlets": 1,
-      "outletNames": [
-        "Sky News"
       ],
       "score": 1
     },
