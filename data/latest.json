@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-18T17:55:39.130Z",
+  "buildTime": "2026-12-18T18:10:22.443Z",
   "etDate": "2026-12-18",
-  "etStamp": "2026-12-18 12:55 ET",
+  "etStamp": "2026-12-18 13:10 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -42,16 +42,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1272,
-  "lastSuccessAt": "2026-12-18T17:55:39.130Z",
+  "headlinesRead": 1274,
+  "lastSuccessAt": "2026-12-18T18:10:22.443Z",
   "rollingFallback": false,
   "cats": {
     "earth": 10,
-    "hacks": 50,
-    "internet": 7,
-    "germs": 5,
+    "hacks": 51,
+    "internet": 6,
     "flights": 5,
-    "grid": 8,
+    "grid": 9,
+    "germs": 4,
     "sun": 3,
     "markets": 4,
     "weather": 4,
@@ -69,8 +69,8 @@
       "tsunami": true
     },
     "kp": {
-      "value": 0.33,
-      "time": "2026-12-18T12:00:00.000Z",
+      "value": 1,
+      "time": "2026-12-18T15:00:00.000Z",
       "max24": 2.33
     },
     "asteroid": {
@@ -174,81 +174,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
       "count": 947,
       "error": null,
-      "lastOkAt": "2026-12-18T17:55:39.130Z"
+      "lastOkAt": "2026-12-18T18:10:22.443Z"
     },
     "bing": {
       "ok": true,
-      "count": 289,
+      "count": 288,
       "error": null,
-      "lastOkAt": "2026-12-18T17:55:39.130Z"
+      "lastOkAt": "2026-12-18T18:10:22.443Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-18T16:09:59.722Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-18T17:55:39.130Z"
+      "lastOkAt": "2026-12-18T18:10:22.443Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-18T17:55:39.130Z"
+      "lastOkAt": "2026-12-18T18:10:22.443Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T17:55:39.130Z"
+      "lastOkAt": "2026-12-18T18:10:22.443Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T17:55:39.130Z"
+      "lastOkAt": "2026-12-18T18:10:22.443Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T17:55:39.130Z"
+      "lastOkAt": "2026-12-18T18:10:22.443Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T17:55:39.130Z"
+      "lastOkAt": "2026-12-18T18:10:22.443Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-18T17:10:07.745Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-18T18:10:22.443Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-18T17:55:39.130Z"
+      "lastOkAt": "2026-12-18T18:10:22.443Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-18T17:55:39.130Z"
+      "lastOkAt": "2026-12-18T18:10:22.443Z"
     }
   },
   "stories": [
@@ -312,15 +311,17 @@
       "publishedAt": "2026-12-18T09:43:00.000Z",
       "latestAt": "2026-12-18T17:43:42.000Z",
       "firstSeenAt": "2026-12-18T17:55:39.130Z",
-      "outlets": 5,
+      "outlets": 7,
       "outletNames": [
         "Associated Press News",
         "The Killeen Daily Herald",
         "The Batesville Daily Guard",
         "Corsicana Daily Sun",
-        "Rocky Mount Telegram"
+        "Rocky Mount Telegram",
+        "Idaho State Journal",
+        "Goshen News"
       ],
-      "score": 4.01,
+      "score": 4.6,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
     },
@@ -394,25 +395,6 @@
         "The Irish Sun"
       ],
       "score": 2.79
-    },
-    {
-      "id": "ef06c468d85c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird flu detected on subantarctic New Zealand island",
-      "url": "https://www.rnz.co.nz/news/environment/3267765/bird-flu-detected-on-subantarctic-new-zealand-island",
-      "source": "RNZ",
-      "publishedAt": "2026-12-17T18:02:00.000Z",
-      "latestAt": "2026-12-18T12:06:36.000Z",
-      "firstSeenAt": "2026-12-18T02:38:03.374Z",
-      "outlets": 4,
-      "outletNames": [
-        "NZ Herald",
-        "Newstalk ZB",
-        "RNZ",
-        "Mena FN"
-      ],
-      "score": 2.57
     },
     {
       "id": "8becd6bd9d2e",
@@ -501,6 +483,23 @@
       "score": 1.7
     },
     {
+      "id": "a27950ce483f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Big Boom AJ Talks Travel Issues Surrounding AEW Full Gear 2026 After FAA Ground Stop",
+      "url": "https://sports.yahoo.com/wrestling/articles/big-boom-aj-talks-travel-133000581.html",
+      "source": "Yahoo Sports",
+      "publishedAt": "2026-12-18T05:30:00.000Z",
+      "latestAt": "2026-12-18T13:30:00.000Z",
+      "firstSeenAt": "2026-12-18T14:54:48.039Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo Sports",
+        "Wrestling Inc."
+      ],
+      "score": 1.69
+    },
+    {
       "id": "78fef23fd8f4",
       "cat": "hacks",
       "kind": "news",
@@ -518,25 +517,6 @@
         "SC Media"
       ],
       "score": 2.96
-    },
-    {
-      "id": "2756bf36eefd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "GET COVERED ILLINOIS CONFIRMS DATA BREACH AFFECTING MORE THAN 63,000 CUSTOMERS",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbEVHZmNZbS1icFlGYUF1ZXlWdkNJYU5MVERuV294YkptQ0tiLVJBci1GUGNGdml5VVlZcFk3NG5XRUtYbVFpSERUNXVObENQS1VndENWQmJWUVNmemthdzF1V3EtVlJMQmRoRU1xRGh6MVFFUS1uSXU2V2VCdVhYV3c1ZFVYMlN6MEd3WEZkRG5wQS1Wd3dRblVKY3NNMDZKWDBXSHZUU2R2cGc1NU1yX1pQNGU2Zw?oc=5",
-      "source": "WFIW",
-      "publishedAt": "2026-12-17T18:02:04.000Z",
-      "latestAt": "2026-12-17T23:43:26.000Z",
-      "firstSeenAt": "2026-12-17T19:51:49.238Z",
-      "outlets": 4,
-      "outletNames": [
-        "WFIW",
-        "Jacksonville Journal-Courier",
-        "Alton Telegraph",
-        "Midland Daily News"
-      ],
-      "score": 2.91
     },
     {
       "id": "b6659cc5ef8c",
@@ -557,6 +537,26 @@
         "Hartford Business Journal"
       ],
       "score": 2.84
+    },
+    {
+      "id": "95d20cd266f7",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "FBI says North Korean hackers used fake firm to steal crypto",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/18/North-Korea-hackers-crypto-theft-fake-firm-FBI/9101797583209/",
+      "source": "UPI",
+      "publishedAt": "2026-12-17T19:49:00.000Z",
+      "latestAt": "2026-12-18T16:25:41.000Z",
+      "firstSeenAt": "2026-12-18T07:53:37.304Z",
+      "outlets": 5,
+      "outletNames": [
+        "bloomingbit",
+        "UPI",
+        "NK News",
+        "Yahoo",
+        "Bitcoin News"
+      ],
+      "score": 2.65
     },
     {
       "id": "84c57d115992",
@@ -619,23 +619,6 @@
       "quietReason": "quake M6.5 or more"
     },
     {
-      "id": "a27950ce483f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Big Boom AJ Talks Travel Issues Surrounding AEW Full Gear 2026 After FAA Ground Stop",
-      "url": "https://sports.yahoo.com/wrestling/articles/big-boom-aj-talks-travel-133000581.html",
-      "source": "Yahoo Sports",
-      "publishedAt": "2026-12-18T05:30:00.000Z",
-      "latestAt": "2026-12-18T13:30:00.000Z",
-      "firstSeenAt": "2026-12-18T14:54:48.039Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Sports",
-        "Wrestling Inc."
-      ],
-      "score": 1.69
-    },
-    {
       "id": "ecf19a134c69",
       "cat": "grid",
       "kind": "news",
@@ -689,24 +672,6 @@
       "score": 1.66
     },
     {
-      "id": "6a2858801359",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Trinidad recalls Dixee cheese, guava sandwiches over possible metal contamination",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRm1GUllrbS1LSFJkUm5Fb1V0OFVUQTJzV1g0ZG4xSUJjdFBhWTVOV3pzQmFBa19XMFp4a1BQTVc1MWRTMTZPd2RjcGpTdC13S0NERjJFNjVLTm1hXzlLY0t6cHpyNnV4STF1MWtIaEl4SW14cVlZN2RVM1FVM3NDdVFZNzNJUUhpX0VGeUtKQk1BUW12WmlUUjJKbWxacUp1cmtneHBua0JSWVNyeDR2VExmTEV0dw?oc=5",
-      "source": "Jamaica Gleaner",
-      "publishedAt": "2026-12-17T18:03:02.000Z",
-      "latestAt": "2026-12-18T15:16:12.000Z",
-      "firstSeenAt": "2026-12-18T15:24:56.560Z",
-      "outlets": 3,
-      "outletNames": [
-        "Jamaica Gleaner",
-        "Antigua News Room",
-        "News Room Guyana"
-      ],
-      "score": 1.66
-    },
-    {
       "id": "87326a5a5b54",
       "cat": "germs",
       "kind": "news",
@@ -739,23 +704,6 @@
         "International Business Times Australia"
       ],
       "score": 1.6
-    },
-    {
-      "id": "974a3472d45c",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Facebook, WhatsApp, Instagram hit by outage",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0FhR0kzcFNFZ2xpSUFFY2VXa1VJMjk2Y1Rnakx2TWRTd2lfT3E1OXVxYXdmSVlGZi1mYXJpU2JPTmpOSi1FZkhMSnBpcnFxdGFBNDBpbGxFank2TWdyckRmblE2U042cWc0R0ZOX1NqM0U4Ukc3alF6dTZZTkRFMldTb2lZWlhYYXhHaExJU2NCR0lmc1c4VGFfSE8?oc=5",
-      "source": "The Daily Star",
-      "publishedAt": "2026-12-17T18:10:16.000Z",
-      "latestAt": "2026-12-18T17:29:52.000Z",
-      "firstSeenAt": "2026-12-18T10:08:55.811Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Daily Star",
-        "Sky News"
-      ],
-      "score": 1.47
     },
     {
       "id": "c5fd9c88233b",
@@ -823,24 +771,54 @@
       "score": 1.39
     },
     {
-      "id": "95d20cd266f7",
-      "cat": "hacks",
+      "id": "89479ef34e4f",
+      "cat": "flights",
       "kind": "news",
-      "title": "FBI says North Korean hackers used fake firm to steal crypto",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/18/North-Korea-hackers-crypto-theft-fake-firm-FBI/9101797583209/",
-      "source": "UPI",
-      "publishedAt": "2026-12-17T19:49:00.000Z",
-      "latestAt": "2026-12-18T16:25:41.000Z",
-      "firstSeenAt": "2026-12-18T07:53:37.304Z",
-      "outlets": 5,
+      "title": "‘Airport Is Flooded’: FAA Issues Nationwide Ground Stop To Fort Lauderdale With Triple-Digit Cancellations Amid Miami’s 3rd Halt This Week",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLW92eW44djNCVzI4MkxsMDF0cFc0LUVDVFBxUEhIQTNWVXE5MGFsbUJzc2N1VHpkUWNlNWNuQ2NZUS12OUJvSE5lWnRpQmhUUGZQZzJJV3gwdllQbWJwTDFyNHlYdTlENUdWckhaNjJSX0xFUGNLYndjZGFlLVM5ZVpzWjZ0QkhTLU45SHNKYVgxWWJzVGo4bHhFQ2xhZzNxaHhXVGdrQ1Blb3pDQXJJX2RWbS1nVDR4dHJjRW80RHhuUFJ0cE5aenpCNWhSQ2NHbVZMelJ4MW9kWUdQZGRPdE1BNEg4aWRLdUQ3MEFsTGRsbWgzQ2NDeXJTb3lNM3JiLUhWNXRqRXJyVTg?oc=5",
+      "source": "TheTravel",
+      "publishedAt": "2026-12-17T23:04:38.000Z",
+      "latestAt": "2026-12-17T23:04:38.000Z",
+      "firstSeenAt": "2026-12-17T23:22:16.004Z",
+      "outlets": 1,
       "outletNames": [
-        "bloomingbit",
-        "UPI",
-        "NK News",
-        "Yahoo",
-        "Bitcoin News"
+        "TheTravel"
       ],
-      "score": 2.65
+      "score": 1.39,
+      "quiet": true,
+      "quietReason": "headline mentions flooded"
+    },
+    {
+      "id": "12c2eee42681",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Global Microsoft 365 Outage Paralyzes Governments, Airlines, and Workplaces Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFFkcXB4UXdRN29ZdGRadjczVjM2b2hqVVB5LVYtc2pYRTRfUjZqUjlqQmhMd3JsZ05uZHNiMVkxaGFJMk9ldmJLRVZLZEh4cjVvdUZ2blRGRjgtc0pPUTFram1UdVNCNGdiTHpjT2h2V19KVDZxeGVxQ0Z3a2M3ejVTTlZNakRHcmZYT2wweVJzUk15eFlhQWFLNk9QeC1Bbmp6eFJiT3Q0aFRIVnFpOTkySlpHb09Bckt1eU1tbmg0eE1iYnhJam4yOA?oc=5",
+      "source": "Sydney Times",
+      "publishedAt": "2026-12-18T16:16:46.000Z",
+      "latestAt": "2026-12-18T16:16:46.000Z",
+      "firstSeenAt": "2026-12-18T17:25:11.802Z",
+      "outlets": 1,
+      "outletNames": [
+        "Sydney Times"
+      ],
+      "score": 1.37
+    },
+    {
+      "id": "3a2666ae27b9",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA orders ground stop of all departing flights nationwide including PHL",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ05zQkpLRWQtSDRkVmxvTnZsaDA1Y0dvdUVVaXZJMWItcVpuU2ZoeURLVkx4MGxIUnB2LWNpTWZ6UGhzRmxxcTJGYW5oTzV4ZlVEMzJRZVFfYUNfRGtDdUNtdEoyZTMxdmRzZmlxMXVOSUVSQjZ0WVB5SGpRR1VVd0x5Y3JUdmpRQ1JxX09VZFJlRW9WRTFybGlFREI2Q3plRmlhWDhMM29YQkU?oc=5",
+      "source": "AOL.com",
+      "publishedAt": "2026-12-18T13:30:22.000Z",
+      "latestAt": "2026-12-18T13:30:22.000Z",
+      "firstSeenAt": "2026-12-18T15:09:47.396Z",
+      "outlets": 1,
+      "outletNames": [
+        "AOL.com"
+      ],
+      "score": 1.36
     },
     {
       "id": "8054be370cfb",
@@ -880,6 +858,24 @@
         "10tv.com"
       ],
       "score": 2.59
+    },
+    {
+      "id": "cbca4665eeac",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Coinbase Drops ID Vendor AU10TIX After Data Breach",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaGJpN0p1UFhScDZOSmR1ck5SRlR3YThOME5yTGQyeFRMMnF6emJoODFfbGVYRG91MnpYbXFYeTVLUm83MkstV21vTGtuckR2dG5LbGFLYXRCQkM4Qll4Y3kySXFrb3VkVUh6NVNqX2FGRlpvZUF6X0FvenpSWXRWTmJTZ1ViQ0Z1bEFPSVJldw?oc=5",
+      "source": "The Defiant",
+      "publishedAt": "2026-12-18T16:50:01.000Z",
+      "latestAt": "2026-12-18T17:52:03.000Z",
+      "firstSeenAt": "2026-12-18T16:55:33.825Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Defiant",
+        "Crypto News",
+        "Decrypt"
+      ],
+      "score": 2.58
     },
     {
       "id": "a9a30b8ac44a",
@@ -984,23 +980,6 @@
         "PCMag Australia"
       ],
       "score": 2.23
-    },
-    {
-      "id": "cbca4665eeac",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Coinbase Drops ID Vendor AU10TIX After Data Breach",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaGJpN0p1UFhScDZOSmR1ck5SRlR3YThOME5yTGQyeFRMMnF6emJoODFfbGVYRG91MnpYbXFYeTVLUm83MkstV21vTGtuckR2dG5LbGFLYXRCQkM4Qll4Y3kySXFrb3VkVUh6NVNqX2FGRlpvZUF6X0FvenpSWXRWTmJTZ1ViQ0Z1bEFPSVJldw?oc=5",
-      "source": "The Defiant",
-      "publishedAt": "2026-12-18T16:50:01.000Z",
-      "latestAt": "2026-12-18T16:58:57.000Z",
-      "firstSeenAt": "2026-12-18T16:55:33.825Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Defiant",
-        "Crypto News"
-      ],
-      "score": 2
     },
     {
       "id": "4cb6cae34135",
@@ -1233,7 +1212,7 @@
       "title": "US states call in National Guard as hackers target millions",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFoMWl3YkU4Qi15RmtTbF9oUE5BS0ZIUXNXN2t5MlNmcGNzcTZ1NFVSa2UxWERkNC1WZ1M1ZXJCUmtxcm9kMk04WUM4Mjhra1pPcGxUNjJIbGxxYmJqVW1xVzJ6dlNOSE13c0JQamZmTW0wSElYeXB0WU9iSjljX1c3eGhyNW12cWlrVA?oc=5",
       "source": "Townpress Newspaper",
-      "publishedAt": "2026-12-18T12:06:46.000Z",
+      "publishedAt": "2026-12-18T12:06:27.000Z",
       "latestAt": "2026-12-18T12:06:46.000Z",
       "firstSeenAt": "2026-12-18T12:09:11.399Z",
       "outlets": 1,
@@ -1291,24 +1270,6 @@
       "score": 1.39
     },
     {
-      "id": "89479ef34e4f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "‘Airport Is Flooded’: FAA Issues Nationwide Ground Stop To Fort Lauderdale With Triple-Digit Cancellations Amid Miami’s 3rd Halt This Week",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLW92eW44djNCVzI4MkxsMDF0cFc0LUVDVFBxUEhIQTNWVXE5MGFsbUJzc2N1VHpkUWNlNWNuQ2NZUS12OUJvSE5lWnRpQmhUUGZQZzJJV3gwdllQbWJwTDFyNHlYdTlENUdWckhaNjJSX0xFUGNLYndjZGFlLVM5ZVpzWjZ0QkhTLU45SHNKYVgxWWJzVGo4bHhFQ2xhZzNxaHhXVGdrQ1Blb3pDQXJJX2RWbS1nVDR4dHJjRW80RHhuUFJ0cE5aenpCNWhSQ2NHbVZMelJ4MW9kWUdQZGRPdE1BNEg4aWRLdUQ3MEFsTGRsbWgzQ2NDeXJTb3lNM3JiLUhWNXRqRXJyVTg?oc=5",
-      "source": "TheTravel",
-      "publishedAt": "2026-12-17T23:04:38.000Z",
-      "latestAt": "2026-12-17T23:04:38.000Z",
-      "firstSeenAt": "2026-12-17T23:22:16.004Z",
-      "outlets": 1,
-      "outletNames": [
-        "TheTravel"
-      ],
-      "score": 1.39,
-      "quiet": true,
-      "quietReason": "headline mentions flooded"
-    },
-    {
       "id": "d33098c29352",
       "cat": "hacks",
       "kind": "news",
@@ -1339,38 +1300,6 @@
         "The 420.in"
       ],
       "score": 1.39
-    },
-    {
-      "id": "12c2eee42681",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Global Microsoft 365 Outage Paralyzes Governments, Airlines, and Workplaces Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFFkcXB4UXdRN29ZdGRadjczVjM2b2hqVVB5LVYtc2pYRTRfUjZqUjlqQmhMd3JsZ05uZHNiMVkxaGFJMk9ldmJLRVZLZEh4cjVvdUZ2blRGRjgtc0pPUTFram1UdVNCNGdiTHpjT2h2V19KVDZxeGVxQ0Z3a2M3ejVTTlZNakRHcmZYT2wweVJzUk15eFlhQWFLNk9QeC1Bbmp6eFJiT3Q0aFRIVnFpOTkySlpHb09Bckt1eU1tbmg0eE1iYnhJam4yOA?oc=5",
-      "source": "Sydney Times",
-      "publishedAt": "2026-12-18T16:16:46.000Z",
-      "latestAt": "2026-12-18T16:16:46.000Z",
-      "firstSeenAt": "2026-12-18T17:25:11.802Z",
-      "outlets": 1,
-      "outletNames": [
-        "Sydney Times"
-      ],
-      "score": 1.37
-    },
-    {
-      "id": "3a2666ae27b9",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA orders ground stop of all departing flights nationwide including PHL",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ05zQkpLRWQtSDRkVmxvTnZsaDA1Y0dvdUVVaXZJMWItcVpuU2ZoeURLVkx4MGxIUnB2LWNpTWZ6UGhzRmxxcTJGYW5oTzV4ZlVEMzJRZVFfYUNfRGtDdUNtdEoyZTMxdmRzZmlxMXVOSUVSQjZ0WVB5SGpRR1VVd0x5Y3JUdmpRQ1JxX09VZFJlRW9WRTFybGlFREI2Q3plRmlhWDhMM29YQkU?oc=5",
-      "source": "AOL.com",
-      "publishedAt": "2026-12-18T13:30:22.000Z",
-      "latestAt": "2026-12-18T13:30:22.000Z",
-      "firstSeenAt": "2026-12-18T15:09:47.396Z",
-      "outlets": 1,
-      "outletNames": [
-        "AOL.com"
-      ],
-      "score": 1.36
     },
     {
       "id": "aa76a2579e3c",
@@ -1632,6 +1561,54 @@
       "score": 1.05
     },
     {
+      "id": "c61092175d05",
+      "cat": "grid",
+      "kind": "x",
+      "title": "Reports of a power blackout in Crimea",
+      "url": "https://x.com/spectatorindex/status/2133987331451605269",
+      "source": "@spectatorindex on X",
+      "publishedAt": "2026-12-18T18:06:42.000Z",
+      "latestAt": "2026-12-18T18:06:42.000Z",
+      "firstSeenAt": "2026-12-18T18:10:22.443Z",
+      "outlets": 1,
+      "outletNames": [
+        "@spectatorindex on X"
+      ],
+      "score": 1
+    },
+    {
+      "id": "bf6c51b8c27b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "$2.08M Quatrro data breach class action settlement",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNamlacWxNUjVmeEdYNmZwYzA0OENnQmU2VEs0bHF6eHA3VU5pQ2ZTeDBZaXhTenhFZEtsa19hZUVPbDIzN01laVR4RWxjYUx5SHl1bmVLa3ZGdEhwNHVLV0tONGxWMUFtRGhkT1FCWTJoMEZXakFNLXJJWkFUdXlBR3I2SHZMTFpBY0cyQUo3QVhIekY1T1dSUWpoY28zTlNiOEpsMWZ5NVAtOEpjYmJsaEJvbDItZXk2a3Y1WXdqU24?oc=5",
+      "source": "Top Class Actions",
+      "publishedAt": "2026-12-18T18:03:53.000Z",
+      "latestAt": "2026-12-18T18:03:53.000Z",
+      "firstSeenAt": "2026-12-18T18:10:22.443Z",
+      "outlets": 1,
+      "outletNames": [
+        "Top Class Actions"
+      ],
+      "score": 1
+    },
+    {
+      "id": "b832a10c1143",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Renfe suffers a new cyberattack that exposes its customers' contact data in the middle of a wave of computer attacks",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTm1YVDdXS0UwNnEtOG04b3NyRGxOTEYxNDU2eExlUU9OQnBub1hxSXlObXA4WWctWGhiRkRERVhuT1lkSHk0RlBTSzlrM05tNElsNjlPd2c1cnk0WEJyc1MtbUxtMk1JVk5id2dkYlRMLVV4TkI5SlFKQ3NHMTRSVkZNa0lkYjMzZ2tFZ2IzU2U0N2x2bUFKa1ZKSzRwdHI5bV8tTEtkc0NPekluX3FtR3AyczdxMURoZmNaQ0VpQTAtTTRJZ3hHNzdhUFhWRkIxS1ROWmlkUVVQaGtwck9FYXlkclU1WVV6Tm1SMlRwTGlyekxZaGc?oc=5",
+      "source": "El Constitucional",
+      "publishedAt": "2026-12-18T17:57:21.000Z",
+      "latestAt": "2026-12-18T17:57:21.000Z",
+      "firstSeenAt": "2026-12-18T18:10:22.443Z",
+      "outlets": 1,
+      "outletNames": [
+        "El Constitucional"
+      ],
+      "score": 1
+    },
+    {
       "id": "931ed475ec90",
       "cat": "hacks",
       "kind": "news",
@@ -1870,6 +1847,22 @@
         "Kalkine Media"
       ],
       "score": 0.99
+    },
+    {
+      "id": "1fe5b2291b9a",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Poultry farmers alerted to spread of bird flu risks",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UQ2NSQl9xVE5wakdZS0Nib2FadTZrZkZSUTNRbTc5YUhmMGhsdzJYeEo2eVJiVDlNcmFsVTBBeUl4VWhENjJiV1lTNkVhcFdUSmp4OWxuZEhaRmxUSHpVaERoTmJBaGFkaEhGRGtBcTRPdVpHNm00SXVn?oc=5",
+      "source": "Taipei Times",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "latestAt": "2026-12-18T16:00:00.000Z",
+      "firstSeenAt": "2026-12-18T18:10:22.443Z",
+      "outlets": 1,
+      "outletNames": [
+        "Taipei Times"
+      ],
+      "score": 0.96
     },
     {
       "id": "601934f778ef",
