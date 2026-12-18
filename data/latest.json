@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-18T10:08:55.811Z",
+  "buildTime": "2026-12-18T10:24:00.610Z",
   "etDate": "2026-12-18",
-  "etStamp": "2026-12-18 05:08 ET",
+  "etStamp": "2026-12-18 05:24 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -41,17 +41,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1234,
-  "lastSuccessAt": "2026-12-18T10:08:55.811Z",
+  "headlinesRead": 1235,
+  "lastSuccessAt": "2026-12-18T10:24:00.610Z",
   "rollingFallback": false,
   "cats": {
     "flights": 10,
     "weather": 4,
-    "hacks": 50,
+    "hacks": 49,
     "grid": 9,
+    "internet": 12,
     "germs": 4,
     "earth": 4,
-    "internet": 11,
     "markets": 4,
     "space": 1,
     "sun": 1,
@@ -172,80 +172,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
       "count": 916,
       "error": null,
-      "lastOkAt": "2026-12-18T10:08:55.811Z"
+      "lastOkAt": "2026-12-18T10:24:00.610Z"
     },
     "bing": {
       "ok": true,
-      "count": 282,
+      "count": 284,
       "error": null,
-      "lastOkAt": "2026-12-18T10:08:55.811Z"
+      "lastOkAt": "2026-12-18T10:24:00.610Z"
     },
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
-      "lastOkAt": "2026-12-18T07:08:34.807Z"
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "lastOkAt": "2026-12-18T10:24:00.610Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-18T10:08:55.811Z"
+      "lastOkAt": "2026-12-18T10:24:00.610Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T10:08:55.811Z"
+      "lastOkAt": "2026-12-18T10:24:00.610Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T10:08:55.811Z"
+      "lastOkAt": "2026-12-18T10:24:00.610Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T10:08:55.811Z"
+      "lastOkAt": "2026-12-18T10:24:00.610Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T10:08:55.811Z"
+      "lastOkAt": "2026-12-18T10:24:00.610Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T10:08:55.811Z"
+      "lastOkAt": "2026-12-18T10:24:00.610Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T10:08:55.811Z"
+      "lastOkAt": "2026-12-18T10:08:55.811Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-18T10:08:55.811Z"
+      "lastOkAt": "2026-12-18T10:24:00.610Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-18T10:08:55.811Z"
+      "lastOkAt": "2026-12-18T10:24:00.610Z"
     }
   },
   "stories": [
@@ -374,6 +375,23 @@
       "score": 2.85
     },
     {
+      "id": "62f4efd8bb74",
+      "cat": "internet",
+      "kind": "news",
+      "title": "ITVX goes DOWN in major outage as thousands of fans unable to tune into GMB",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MbVBzZXpOc205VlRtejBzTzZlZ0p6N2VRSTA1ZHlVVFp5Y2ZGWlhzQjg0a2VNcGdvLUZKVGc0LW1zVDNpVmFyeXBITnUzMDZfaTVBUExLemU5TDRjS0dqT01lSmdiV1NoT1lqMDRXU3ZMNDQ?oc=5",
+      "source": "The Sun",
+      "publishedAt": "2026-12-18T08:36:00.000Z",
+      "latestAt": "2026-12-18T08:40:22.000Z",
+      "firstSeenAt": "2026-12-18T08:52:52.537Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Sun",
+        "The Irish Sun"
+      ],
+      "score": 2.79
+    },
+    {
       "id": "0216bad0b8df",
       "cat": "hacks",
       "kind": "news",
@@ -466,40 +484,24 @@
       "score": 2
     },
     {
-      "id": "881dfc39e0ed",
-      "cat": "weather",
+      "id": "01f69585f98f",
+      "cat": "earth",
       "kind": "news",
-      "title": "Alabama Faces Christmas Week Threat of Tornadoes, Damaging Winds and Large Hail",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXlxTlNJVXhkTlp1dkp4QnQyelpYd2tRTkZLSmVqR0xnWFI4a1hHeWVIc001S2l2dk5zQUI2N3dqbFdCdUV6X1k2UkQyY095YzdoRU1PUURuXzNFWlJ5ZFNBOGJGTC0xdVFIekF3anN2dmJWVWJPOEY5Zm9BenJDX0llQTRhbHpMdkZObg?oc=5",
-      "source": "Tuscaloosa Thread",
-      "publishedAt": "2026-12-17T12:40:18.000Z",
-      "latestAt": "2026-12-17T12:47:06.000Z",
-      "firstSeenAt": "2026-12-17T16:36:26.933Z",
-      "outlets": 2,
+      "title": "Magnitude 8.3 quake off eastern Indonesia shakes top holiday destination Bali and other islands; BMKG says no threat to Malaysia",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/magnitude-83-quake-off-eastern-indonesia-shakes-top-holiday-destination-bali-and-other-islands-bmkg-says-no-threat-to-malaysia",
+      "source": "The Star",
+      "publishedAt": "2026-12-17T19:33:00.000Z",
+      "latestAt": "2026-12-18T10:10:00.000Z",
+      "firstSeenAt": "2026-12-18T10:08:55.811Z",
+      "outlets": 3,
       "outletNames": [
-        "Tuscaloosa Thread",
-        "NewsBreak: Local News & Alerts"
+        "The Star",
+        "NST Online",
+        "The Straits Times"
       ],
-      "score": 1.87,
+      "score": 1.96,
       "quiet": true,
-      "quietReason": "headline mentions tornadoes"
-    },
-    {
-      "id": "1803dfb51174",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft 365 Outage: Outlook and Teams users face sign-in problems",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGxjMWE0TC1qMnNXOUhmdVBRaWlGalIxenh2VF81WUh0RlRKY0lpM2M5eFJXbVVPNkc5Wmh5MFp6bjB1NzNZV0V0aUhYSm1PQk1jQktYNF9VT1JYMXRsN2ZMVzBnYWJVNzdLa2xQSGtuMWNWV2N0WmJQYUZTQUllQ0FsUmx4UUNUejhKNDhrLWhwRlgxTUl6ZnhhY0x2MXdrcENwYXpXN3FEWTcySkFBNlJB0gGyAUFVX3lxTE9QbGMxYTRMLWoyc1c5SGZ1UFFpaUZqUjF6eHZUXzVZSHRGVEpjSWkzYzl4UldtVU82RzlaaHkwWnpuMHU3M1lXRXRpSFhKbU9CTWNCS1g0X1VPUlgxdGw3ZkxXMGdhYlU3N0trbFBIa24xY1ZXY3RaYlBhRlNBSWVDQWxSbHhRQ1R6OEo0OGstaHBGWDFNSXpmeGFjTHYxd2twQ3Bhelc3cURZNzJKQUE2UkE?oc=5",
-      "source": "The Hans India",
-      "publishedAt": "2026-12-17T12:19:54.000Z",
-      "latestAt": "2026-12-17T12:59:46.000Z",
-      "firstSeenAt": "2026-12-17T16:36:26.933Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Hans India",
-        "Storyboard18"
-      ],
-      "score": 1.86
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "1238ac222304",
@@ -555,6 +557,42 @@
         "Yahoo"
       ],
       "score": 2.4
+    },
+    {
+      "id": "881dfc39e0ed",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Alabama Faces Christmas Week Threat of Tornadoes, Damaging Winds and Large Hail",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXlxTlNJVXhkTlp1dkp4QnQyelpYd2tRTkZLSmVqR0xnWFI4a1hHeWVIc001S2l2dk5zQUI2N3dqbFdCdUV6X1k2UkQyY095YzdoRU1PUURuXzNFWlJ5ZFNBOGJGTC0xdVFIekF3anN2dmJWVWJPOEY5Zm9BenJDX0llQTRhbHpMdkZObg?oc=5",
+      "source": "Tuscaloosa Thread",
+      "publishedAt": "2026-12-17T12:40:18.000Z",
+      "latestAt": "2026-12-17T12:47:06.000Z",
+      "firstSeenAt": "2026-12-17T16:36:26.933Z",
+      "outlets": 2,
+      "outletNames": [
+        "Tuscaloosa Thread",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 1.87,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
+    },
+    {
+      "id": "1803dfb51174",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft 365 Outage: Outlook and Teams users face sign-in problems",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGxjMWE0TC1qMnNXOUhmdVBRaWlGalIxenh2VF81WUh0RlRKY0lpM2M5eFJXbVVPNkc5Wmh5MFp6bjB1NzNZV0V0aUhYSm1PQk1jQktYNF9VT1JYMXRsN2ZMVzBnYWJVNzdLa2xQSGtuMWNWV2N0WmJQYUZTQUllQ0FsUmx4UUNUejhKNDhrLWhwRlgxTUl6ZnhhY0x2MXdrcENwYXpXN3FEWTcySkFBNlJB0gGyAUFVX3lxTE9QbGMxYTRMLWoyc1c5SGZ1UFFpaUZqUjF6eHZUXzVZSHRGVEpjSWkzYzl4UldtVU82RzlaaHkwWnpuMHU3M1lXRXRpSFhKbU9CTWNCS1g0X1VPUlgxdGw3ZkxXMGdhYlU3N0trbFBIa24xY1ZXY3RaYlBhRlNBSWVDQWxSbHhRQ1R6OEo0OGstaHBGWDFNSXpmeGFjTHYxd2twQ3Bhelc3cURZNzJKQUE2UkE?oc=5",
+      "source": "The Hans India",
+      "publishedAt": "2026-12-17T12:19:54.000Z",
+      "latestAt": "2026-12-17T12:59:46.000Z",
+      "firstSeenAt": "2026-12-17T16:36:26.933Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Hans India",
+        "Storyboard18"
+      ],
+      "score": 1.86
     },
     {
       "id": "6de7688af412",
@@ -661,25 +699,6 @@
       "score": 1.53
     },
     {
-      "id": "01f69585f98f",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Magnitude 8.3 quake off eastern Indonesia shakes top holiday destination Bali and other islands; BMKG says no threat to Malaysia",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/magnitude-83-quake-off-eastern-indonesia-shakes-top-holiday-destination-bali-and-other-islands-bmkg-says-no-threat-to-malaysia",
-      "source": "The Star",
-      "publishedAt": "2026-12-17T19:33:00.000Z",
-      "latestAt": "2026-12-18T09:52:17.000Z",
-      "firstSeenAt": "2026-12-18T10:08:55.811Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Star",
-        "NST Online"
-      ],
-      "score": 1.51,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
-    },
-    {
       "id": "732794a4c75b",
       "cat": "internet",
       "kind": "news",
@@ -742,22 +761,6 @@
       "outlets": 1,
       "outletNames": [
         "en.econostrum.info"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "214d6c1dec48",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Storm System Triggers Major Flight Disruptions at ATL, JFK, LGA and ORD",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT0NnbVF5d0VEb3hnMXNuY29qNktnQ0Y2dk1KVHpfSC1VWmpYYnZUcHBxb0VFRmNhOXI0SmNuT1E2QUFNZTJWUXRGVWJLRlZZbTd2ZUdjZnhyNVBrZDlHMWg4N21uOExpOHJELWpJMWFwTkFERjM1cEJZSy1sdnN5dlpGRTNkVDE5V0paVTlub05nTmJxWFdsMG5KTUhZRW8?oc=5",
-      "source": "https://www.thetraveler.org/",
-      "publishedAt": "2026-12-17T11:53:30.000Z",
-      "latestAt": "2026-12-17T11:53:30.000Z",
-      "firstSeenAt": "2026-12-17T12:05:33.760Z",
-      "outlets": 1,
-      "outletNames": [
-        "https://www.thetraveler.org/"
       ],
       "score": 1.4
     },
@@ -886,23 +889,6 @@
       "score": 2.22
     },
     {
-      "id": "236b0b410246",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "US State Department probing \"security incident\" amid wave of major AI hacks",
-      "url": "https://www.yahoo.com/news/us/articles/us-state-department-probing-security-182138438.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-17T10:21:00.000Z",
-      "latestAt": "2026-12-17T13:09:00.000Z",
-      "firstSeenAt": "2026-12-17T23:07:18.074Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "Newsweek"
-      ],
-      "score": 2.2
-    },
-    {
       "id": "a5ee801b7cd8",
       "cat": "hacks",
       "kind": "news",
@@ -919,24 +905,6 @@
         "CNA"
       ],
       "score": 2.19
-    },
-    {
-      "id": "317c3cf4c32b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Sedgwick County credit card outage over for now",
-      "url": "https://www.yahoo.com/news/videos/sedgwick-county-credit-card-outage-181429633.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-17T10:14:00.000Z",
-      "latestAt": "2026-12-17T18:14:29.000Z",
-      "firstSeenAt": "2026-12-17T23:32:21.818Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "AOL.com",
-        "KSN.com"
-      ],
-      "score": 2.01
     },
     {
       "id": "9708cf5479d7",
@@ -1297,6 +1265,22 @@
       "score": 1.4
     },
     {
+      "id": "214d6c1dec48",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Storm System Triggers Major Flight Disruptions at ATL, JFK, LGA and ORD",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT0NnbVF5d0VEb3hnMXNuY29qNktnQ0Y2dk1KVHpfSC1VWmpYYnZUcHBxb0VFRmNhOXI0SmNuT1E2QUFNZTJWUXRGVWJLRlZZbTd2ZUdjZnhyNVBrZDlHMWg4N21uOExpOHJELWpJMWFwTkFERjM1cEJZSy1sdnN5dlpGRTNkVDE5V0paVTlub05nTmJxWFdsMG5KTUhZRW8?oc=5",
+      "source": "https://www.thetraveler.org/",
+      "publishedAt": "2026-12-17T11:53:30.000Z",
+      "latestAt": "2026-12-17T11:53:30.000Z",
+      "firstSeenAt": "2026-12-17T12:05:33.760Z",
+      "outlets": 1,
+      "outletNames": [
+        "https://www.thetraveler.org/"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "d042bbf906fa",
       "cat": "internet",
       "kind": "news",
@@ -1311,22 +1295,6 @@
         "https://www.thetraveler.org/"
       ],
       "score": 1.4
-    },
-    {
-      "id": "62f4efd8bb74",
-      "cat": "internet",
-      "kind": "news",
-      "title": "ITVX goes DOWN in major outage as thousands of fans unable to tune into GMB",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MbVBzZXpOc205VlRtejBzTzZlZ0p6N2VRSTA1ZHlVVFp5Y2ZGWlhzQjg0a2VNcGdvLUZKVGc0LW1zVDNpVmFyeXBITnUzMDZfaTVBUExLemU5TDRjS0dqT01lSmdiV1NoT1lqMDRXU3ZMNDQ?oc=5",
-      "source": "The Sun",
-      "publishedAt": "2026-12-18T08:36:00.000Z",
-      "latestAt": "2026-12-18T08:36:00.000Z",
-      "firstSeenAt": "2026-12-18T08:52:52.537Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Sun"
-      ],
-      "score": 1.39
     },
     {
       "id": "e995b704235f",
@@ -1554,6 +1522,54 @@
       "score": 1.04
     },
     {
+      "id": "89ee18bf5c96",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "SOCRadar Links FortiBleed Campaign to INC and Lynx Ransomware Operations",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZaDlrVEVDQzBHalRIZnVfU084YWRTb3dXQlRGVDAya3pITzkyemhETzZrQnJiXzJJX1FkWV9uMmQyZ3cydTNPelF2dms5dTlNN19MdjM4M0tkTHhmVjFmaFBianQ4eU5vMzk1bFdFUm9yY28?oc=5",
+      "source": "SOCRadar",
+      "publishedAt": "2026-12-18T10:18:09.000Z",
+      "latestAt": "2026-12-18T10:18:09.000Z",
+      "firstSeenAt": "2026-12-18T10:24:00.610Z",
+      "outlets": 1,
+      "outletNames": [
+        "SOCRadar"
+      ],
+      "score": 1
+    },
+    {
+      "id": "5e90d0fe9449",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Is Cloudflare Down Right Now? Status and Slow Websites",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83cWpqUE04Ny1WT3NHdWpYOXdBZnN4dEc0cHdzN1hUaTR5QXhDbEFlelFsMXZmQWFZOEljSTVaeEhrd3B2SzZKajA0SjNnYUt1Y0VEQVZvV0VNdFAzTU9CbQ?oc=5",
+      "source": "Digital Boom",
+      "publishedAt": "2026-12-18T10:17:18.000Z",
+      "latestAt": "2026-12-18T10:17:18.000Z",
+      "firstSeenAt": "2026-12-18T10:24:00.610Z",
+      "outlets": 1,
+      "outletNames": [
+        "Digital Boom"
+      ],
+      "score": 1
+    },
+    {
+      "id": "1e691b4a7b33",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "US Justice Department confirms cyberattack on an emergency alert system",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ1NYSEV0YVdaREMzZ1lVSnFReUVtQWQtYzZ4dnhXMjJpYkJkYWpkRWlrMEk0cXpxR3VNR0tYUl9PblJVRnpWZmwyeHRoSFNabW9xU3B3RFBzOXkzRWZPYl8tcjlXVm5RRWxOQnpreUd6eUl4M2lHa2Zsb0ppc1gzSGx2TUpqRHh4V3NrU05DUjVaYk5QOTBkaDNwOEs0TlU2OXhLS3Rsc2pNZ3BzS2c?oc=5",
+      "source": "Pasquale Pillitteri",
+      "publishedAt": "2026-12-18T10:11:27.000Z",
+      "latestAt": "2026-12-18T10:11:27.000Z",
+      "firstSeenAt": "2026-12-18T10:24:00.610Z",
+      "outlets": 1,
+      "outletNames": [
+        "Pasquale Pillitteri"
+      ],
+      "score": 1
+    },
+    {
       "id": "c9c6b2c85917",
       "cat": "hacks",
       "kind": "news",
@@ -1662,22 +1678,6 @@
       "outlets": 1,
       "outletNames": [
         "Bitdefender"
-      ],
-      "score": 1
-    },
-    {
-      "id": "6befe9db2761",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Magnitude 6.3 earthquake strikes eastern Indonesia, tremors felt in Bali and Lombok",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQTRkaW1jVVhmMHJOS3BxLXRFSHhLUUFObXpmR1RlMDVVSlhPMVNMRXVTdjdGdGd4R3ZnQi1tcVBfQ0QxMGJzdHdLRm9kaHVGWGZHci1USEg0bDJlSFFJRUVLejZfSjZDeG9PT2MtYjRXZ3REMFFiMTMxc1A4UjE5bS1hc3FIbVkyWnRhQlE0cEF4N2FneW1UV2ZxZnhlWGlCZVY2ZGNOUGRuUW9JenZLNWlaTkpTU2FrVEoySEJNRnptTXBnSnJpdnB2azR4VlJjUVHSAdcBQVVfeXFMUFpseHo5YkZIN2swcmdqQVJURDNXMHpyRmpmMWl3OUdsVnppbHlna2M4RXFmdmx4cmQtVjFsZ1JobUhRUFFOVlJUZEtDY3JaSGpvQmhMMk92SUZOdjVEa2RSMFJySkJLZWxoa2hQQzM5Z1d2Ni1tRzR5aG82Z25UemhPa01DYkVCTjBnejNqbEJfdUJxMDJpT01odDRad2t0Skpxd3Z4OHF3dTRZdzUwVmZLa3E3QVJ2dEs0U0JqMHBfdVRqbnpCanZDaFdnVXhPM1Boc3RlNlE?oc=5",
-      "source": "Malay Mail",
-      "publishedAt": "2026-12-18T09:34:58.000Z",
-      "latestAt": "2026-12-18T09:34:58.000Z",
-      "firstSeenAt": "2026-12-18T09:38:55.532Z",
-      "outlets": 1,
-      "outletNames": [
-        "Malay Mail"
       ],
       "score": 1
     },
@@ -1794,22 +1794,6 @@
       "score": 1
     },
     {
-      "id": "b6dcfd76b650",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "The Chinese AI weapon supercharging cyber attacks",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeTIzMkRvS2xZLWtJYXYwMVBOOEpRQ3ZqVjN2bGoyX0xXNU9wZzVDR0hqTTIzYmc1WGJDbnBZT2ZkcGVaUThMOGltdEZma3Vac2VfSkhZd1J3Wkl1bHI3RlFWbFZwc2JJcXEzeHhYM2k1ZUpGV1B6bVBSM0ROMks4dUVYbVNvb2lPRlRDV3MxUHdvUlJRLUtiWlRPcnBOem44X2JDdTVfS1ZRSUo1bVVrUjRLTElFOEdhRnIyXy1uODlnRUZvSnRmcERtWHBiTXN2Z3ItQ0RlbEJ4R2huMnpWc21QNVNrY0RlU0lrWFVGdmVNaDI3RG56VVRqbTNPYll5WWotY2huUm42TkpEYkhzTTl5Qk9Bdw?oc=5",
-      "source": "The Australian",
-      "publishedAt": "2026-12-18T07:41:15.000Z",
-      "latestAt": "2026-12-18T07:46:32.000Z",
-      "firstSeenAt": "2026-12-18T07:53:37.304Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Australian"
-      ],
-      "score": 1
-    },
-    {
       "id": "7723e0b4586c",
       "cat": "weather",
       "kind": "news",
@@ -1888,6 +1872,24 @@
         "The Straits Times"
       ],
       "score": 0.97
+    },
+    {
+      "id": "29e10aa3ba21",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Geonet apologises for 6.5 quake alert issued in error",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVktMZFhfTTY5RW1OdU5wTzlSdm9rQU4xSFJ1N3hhdkw5blU3RUI5bVlYZWtRbUl3d0xrRzFjQldUUC1hLTBsZlU4UHktMGJXXzlaQVdvUVFaOXdEd2JZSURkWEpTMEhwWTd0LS1peXhFSW44ZVhheHEyRUVlNDMtN0dBMzhxLXd0ZjVlLVJPWjNzdw?oc=5",
+      "source": "1News",
+      "publishedAt": "2026-12-18T03:10:11.000Z",
+      "latestAt": "2026-12-18T09:16:19.000Z",
+      "firstSeenAt": "2026-12-18T04:53:09.077Z",
+      "outlets": 1,
+      "outletNames": [
+        "1News"
+      ],
+      "score": 0.97,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "fd0989b6f256",
