@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-18T12:09:11.399Z",
+  "buildTime": "2026-12-18T12:24:23.531Z",
   "etDate": "2026-12-18",
-  "etStamp": "2026-12-18 07:09 ET",
+  "etStamp": "2026-12-18 07:24 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -41,20 +41,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1225,
-  "lastSuccessAt": "2026-12-18T12:09:11.399Z",
+  "headlinesRead": 1222,
+  "lastSuccessAt": "2026-12-18T12:24:23.531Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 10,
+    "flights": 9,
     "weather": 4,
-    "hacks": 54,
+    "germs": 5,
+    "hacks": 55,
     "grid": 8,
-    "germs": 4,
-    "internet": 8,
+    "internet": 6,
     "earth": 4,
     "space": 1,
     "markets": 4,
-    "sun": 1,
+    "sun": 2,
     "animals": 2
   },
   "vital": {
@@ -172,80 +172,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 913,
+      "count": 902,
       "error": null,
-      "lastOkAt": "2026-12-18T12:09:11.399Z"
+      "lastOkAt": "2026-12-18T12:24:23.531Z"
     },
     "bing": {
       "ok": true,
-      "count": 279,
+      "count": 287,
       "error": null,
-      "lastOkAt": "2026-12-18T12:09:11.399Z"
+      "lastOkAt": "2026-12-18T12:24:23.531Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-18T11:09:10.779Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-18T12:09:11.399Z"
+      "lastOkAt": "2026-12-18T12:24:23.531Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T12:09:11.399Z"
+      "lastOkAt": "2026-12-18T12:24:23.531Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T12:09:11.399Z"
+      "lastOkAt": "2026-12-18T12:24:23.531Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T12:09:11.399Z"
+      "lastOkAt": "2026-12-18T12:24:23.531Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T12:09:11.399Z"
+      "lastOkAt": "2026-12-18T12:24:23.531Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T12:09:11.399Z"
+      "lastOkAt": "2026-12-18T12:24:23.531Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-18T12:09:11.399Z"
+      "lastOkAt": "2026-12-18T12:09:11.399Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 27,
       "error": null,
-      "lastOkAt": "2026-12-18T12:09:11.399Z"
+      "lastOkAt": "2026-12-18T12:24:23.531Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-18T12:09:11.399Z"
+      "lastOkAt": "2026-12-18T12:24:23.531Z"
     }
   },
   "stories": [
@@ -316,6 +317,27 @@
       "score": 3.13
     },
     {
+      "id": "ef06c468d85c",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bird flu detected on subantarctic New Zealand island",
+      "url": "https://www.rnz.co.nz/news/environment/3267765/bird-flu-detected-on-subantarctic-new-zealand-island",
+      "source": "RNZ",
+      "publishedAt": "2026-12-17T18:02:00.000Z",
+      "latestAt": "2026-12-18T12:06:36.000Z",
+      "firstSeenAt": "2026-12-18T02:38:03.374Z",
+      "outlets": 6,
+      "outletNames": [
+        "NZ Herald",
+        "Newstalk ZB",
+        "RNZ",
+        "Malay Mail",
+        "www.nampa.org",
+        "Mena FN"
+      ],
+      "score": 3.07
+    },
+    {
       "id": "2756bf36eefd",
       "cat": "hacks",
       "kind": "news",
@@ -352,26 +374,6 @@
         "fox10tv.com"
       ],
       "score": 2.89
-    },
-    {
-      "id": "ef06c468d85c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird flu detected on subantarctic New Zealand island",
-      "url": "https://www.rnz.co.nz/news/environment/3267765/bird-flu-detected-on-subantarctic-new-zealand-island",
-      "source": "RNZ",
-      "publishedAt": "2026-12-17T18:02:00.000Z",
-      "latestAt": "2026-12-18T10:03:02.000Z",
-      "firstSeenAt": "2026-12-18T02:38:03.374Z",
-      "outlets": 5,
-      "outletNames": [
-        "NZ Herald",
-        "Newstalk ZB",
-        "RNZ",
-        "Malay Mail",
-        "www.nampa.org"
-      ],
-      "score": 2.85
     },
     {
       "id": "a5ee801b7cd8",
@@ -582,23 +584,6 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
-      "id": "1803dfb51174",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft 365 Outage: Outlook and Teams users face sign-in problems",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGxjMWE0TC1qMnNXOUhmdVBRaWlGalIxenh2VF81WUh0RlRKY0lpM2M5eFJXbVVPNkc5Wmh5MFp6bjB1NzNZV0V0aUhYSm1PQk1jQktYNF9VT1JYMXRsN2ZMVzBnYWJVNzdLa2xQSGtuMWNWV2N0WmJQYUZTQUllQ0FsUmx4UUNUejhKNDhrLWhwRlgxTUl6ZnhhY0x2MXdrcENwYXpXN3FEWTcySkFBNlJB0gGyAUFVX3lxTE9QbGMxYTRMLWoyc1c5SGZ1UFFpaUZqUjF6eHZUXzVZSHRGVEpjSWkzYzl4UldtVU82RzlaaHkwWnpuMHU3M1lXRXRpSFhKbU9CTWNCS1g0X1VPUlgxdGw3ZkxXMGdhYlU3N0trbFBIa24xY1ZXY3RaYlBhRlNBSWVDQWxSbHhRQ1R6OEo0OGstaHBGWDFNSXpmeGFjTHYxd2twQ3Bhelc3cURZNzJKQUE2UkE?oc=5",
-      "source": "The Hans India",
-      "publishedAt": "2026-12-17T12:19:54.000Z",
-      "latestAt": "2026-12-17T12:59:46.000Z",
-      "firstSeenAt": "2026-12-17T16:36:26.933Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Hans India",
-        "Storyboard18"
-      ],
-      "score": 1.86
-    },
-    {
       "id": "6de7688af412",
       "cat": "earth",
       "kind": "news",
@@ -650,6 +635,23 @@
         "DC News Now"
       ],
       "score": 1.66
+    },
+    {
+      "id": "87326a5a5b54",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Zimbabwe Recalls Three Peanut Butter Brands Over Harmful Aflatoxin Contamination",
+      "url": "https://iharare.com/zimbabwe-recalls-three-peanut-butter-brands-over-harmful-aflatoxin-contamination/",
+      "source": "iHarare News",
+      "publishedAt": "2026-12-18T01:57:00.000Z",
+      "latestAt": "2026-12-18T09:56:23.000Z",
+      "firstSeenAt": "2026-12-18T12:24:23.531Z",
+      "outlets": 2,
+      "outletNames": [
+        "iHarare News",
+        "ZBC NEWS"
+      ],
+      "score": 1.65
     },
     {
       "id": "de9b6eda11fa",
@@ -735,24 +737,6 @@
       "score": 1.4
     },
     {
-      "id": "89479ef34e4f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "‘Airport Is Flooded’: FAA Issues Nationwide Ground Stop To Fort Lauderdale With Triple-Digit Cancellations Amid Miami’s 3rd Halt This Week",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLW92eW44djNCVzI4MkxsMDF0cFc0LUVDVFBxUEhIQTNWVXE5MGFsbUJzc2N1VHpkUWNlNWNuQ2NZUS12OUJvSE5lWnRpQmhUUGZQZzJJV3gwdllQbWJwTDFyNHlYdTlENUdWckhaNjJSX0xFUGNLYndjZGFlLVM5ZVpzWjZ0QkhTLU45SHNKYVgxWWJzVGo4bHhFQ2xhZzNxaHhXVGdrQ1Blb3pDQXJJX2RWbS1nVDR4dHJjRW80RHhuUFJ0cE5aenpCNWhSQ2NHbVZMelJ4MW9kWUdQZGRPdE1BNEg4aWRLdUQ3MEFsTGRsbWgzQ2NDeXJTb3lNM3JiLUhWNXRqRXJyVTg?oc=5",
-      "source": "TheTravel",
-      "publishedAt": "2026-12-17T23:04:38.000Z",
-      "latestAt": "2026-12-17T23:04:38.000Z",
-      "firstSeenAt": "2026-12-17T23:22:16.004Z",
-      "outlets": 1,
-      "outletNames": [
-        "TheTravel"
-      ],
-      "score": 1.39,
-      "quiet": true,
-      "quietReason": "headline mentions flooded"
-    },
-    {
       "id": "7a32fc6c258f",
       "cat": "flights",
       "kind": "news",
@@ -801,20 +785,38 @@
       "score": 1.39
     },
     {
-      "id": "856d1912b055",
-      "cat": "internet",
+      "id": "aa76a2579e3c",
+      "cat": "weather",
       "kind": "news",
-      "title": "Microsoft 365 outage: Global login errors hit users; service restoration underway",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX2ZOV25XcHJESWQwc3NxVWFvSmoydlB6emhZZnh2cDhPS21nLVA3ZGVfc2pOTnZtTnlDZmd4NXhQOEt2SjRvanpNSTNJYzFFTkQxRlI4Y0pYb3RVdVJ5YlJXdW1xdklBTy1TLUtEY25QWWhSeHRCRS1rNjRVR0s0SmJZLUdUWm0xWlFZTnI0bFoySjktcTNRRldxVjctdjRoLW1CdW1XZllJdlNFUUxMMk0tUlJCZXNRcW83UnRGQ1VzYWRqclE?oc=5",
-      "source": "Deccan Herald",
-      "publishedAt": "2026-12-17T12:18:03.000Z",
-      "latestAt": "2026-12-17T12:18:03.000Z",
-      "firstSeenAt": "2026-12-17T12:35:36.129Z",
+      "title": "US life expectancy hit another record high in 2025 - Boston News, Weather, Sports",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpWHRnOGpwWGpwQTFxNGtuNGxsR0MzSk53MmxQTE9oQzF6UkJ1TXBfd1JFNjJVRi1oSVRGNDd1THBFZENTbkg1T2FjOF9LWHJEVGl2NkowUXhISl84YkFsWDR3Qnp3YU5aVkhvWUQzOU5LOG1mNWtVOVd3dTN3Zw?oc=5",
+      "source": "WHDH",
+      "publishedAt": "2026-12-17T23:11:50.000Z",
+      "latestAt": "2026-12-17T23:11:50.000Z",
+      "firstSeenAt": "2026-12-18T01:52:40.071Z",
       "outlets": 1,
       "outletNames": [
-        "Deccan Herald"
+        "WHDH"
       ],
-      "score": 1.39
+      "score": 1.34
+    },
+    {
+      "id": "89479ef34e4f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Airport is flooded: FAA issues nationwide ground stop to Fort Lauderdale with triple-digit cancellations amid Miami’s 3rd halt this week",
+      "url": "https://www.msn.com/en-us/weather/general/airport-is-flooded-faa-issues-nationwide-ground-stop-to-fort-lauderdale-with-triple-digit-cancellations-amid-miami-s-3rd-halt-this-week/ar-AA2jRw6U",
+      "source": "TheTravel on MSN",
+      "publishedAt": "2026-12-17T15:04:38.000Z",
+      "latestAt": "2026-12-17T23:04:38.000Z",
+      "firstSeenAt": "2026-12-17T23:22:16.004Z",
+      "outlets": 1,
+      "outletNames": [
+        "TheTravel"
+      ],
+      "score": 1.21,
+      "quiet": true,
+      "quietReason": "headline mentions flooded"
     },
     {
       "id": "6191747404e7",
@@ -832,6 +834,23 @@
         "Yahoo Finance"
       ],
       "score": 2.42
+    },
+    {
+      "id": "bc956c55efe6",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Britain set for record worst year for cyber attacks amid hacking onslaught",
+      "url": "https://www.standard.co.uk/news/uk/new-look-britain-people-ann-summers-cyber-security-b1309538.html",
+      "source": "London Evening Standard",
+      "publishedAt": "2026-12-18T03:52:00.000Z",
+      "latestAt": "2026-12-18T03:52:00.000Z",
+      "firstSeenAt": "2026-12-18T12:09:11.399Z",
+      "outlets": 2,
+      "outletNames": [
+        "London Evening Standard",
+        "AOL.co.uk"
+      ],
+      "score": 2.41
     },
     {
       "id": "95d20cd266f7",
@@ -1085,7 +1104,7 @@
       "url": "https://7news.com.au/news/cyber-security/banking-chaos-nab-addresses-outage-affecting-online-customers-c-23315618",
       "source": "7NEWS Australia",
       "publishedAt": "2026-12-17T15:12:00.000Z",
-      "latestAt": "2026-12-17T23:56:00.000Z",
+      "latestAt": "2026-12-18T00:55:00.000Z",
       "firstSeenAt": "2026-12-18T00:22:25.905Z",
       "outlets": 2,
       "outletNames": [
@@ -1262,34 +1281,18 @@
       "score": 1.39
     },
     {
-      "id": "aa76a2579e3c",
-      "cat": "weather",
-      "kind": "news",
-      "title": "US life expectancy hit another record high in 2025 - Boston News, Weather, Sports",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpWHRnOGpwWGpwQTFxNGtuNGxsR0MzSk53MmxQTE9oQzF6UkJ1TXBfd1JFNjJVRi1oSVRGNDd1THBFZENTbkg1T2FjOF9LWHJEVGl2NkowUXhISl84YkFsWDR3Qnp3YU5aVkhvWUQzOU5LOG1mNWtVOVd3dTN3Zw?oc=5",
-      "source": "WHDH",
-      "publishedAt": "2026-12-17T23:11:50.000Z",
-      "latestAt": "2026-12-17T23:11:50.000Z",
-      "firstSeenAt": "2026-12-18T01:52:40.071Z",
-      "outlets": 1,
-      "outletNames": [
-        "WHDH"
-      ],
-      "score": 1.34
-    },
-    {
-      "id": "bc956c55efe6",
+      "id": "0b0d7812e829",
       "cat": "hacks",
       "kind": "news",
-      "title": "Britain set for record worst year for cyber attacks amid hacking onslaught",
-      "url": "https://www.standard.co.uk/news/uk/new-look-britain-people-ann-summers-cyber-security-b1309538.html",
-      "source": "London Evening Standard",
-      "publishedAt": "2026-12-18T03:52:00.000Z",
-      "latestAt": "2026-12-18T03:52:00.000Z",
-      "firstSeenAt": "2026-12-18T12:09:11.399Z",
+      "title": "Major energy company data breach exposes personal information",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnVnYUd1MVFORE5iVnJSbnFPOUlHLUI0U3RhSG5kMnQwY0pTZUozbzAzOTVzeXhpcXNXQm95S2k4N2Z2aFVIbE41b0JhUnh5eVllb1c5bzMxRlVFRFhUVVZYckx4c01ObUVDVDJiZ00tVkdvZHhzb3R0Y2owQUV5dW1jaXpSQnNocnNHWmVn?oc=5",
+      "source": "Kurt the CyberGuy",
+      "publishedAt": "2026-12-18T04:10:39.000Z",
+      "latestAt": "2026-12-18T04:10:39.000Z",
+      "firstSeenAt": "2026-12-18T12:24:23.531Z",
       "outlets": 1,
       "outletNames": [
-        "London Evening Standard"
+        "Kurt the CyberGuy"
       ],
       "score": 1.21
     },
@@ -1340,22 +1343,6 @@
         "LiveChennai"
       ],
       "score": 1.18
-    },
-    {
-      "id": "557aac7de97e",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA chief GRILLED after nationwide ground stop",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sc2hDM3I4d2ZBVkNia2tqdkFwdDd6SXRWZXhObWprOEt6clpKcGdOa0tLYTNORWxQWEx6LVp5QUgtdEotWTh5Z1BHTlF5aEozaGpqY19IaVFWaTFyMGp30gFcQVVfeXFMUHRvcTBMYWhOcm16blRlZkVzTURzbDJaMWd4Q2owSEg5aVRrQjliUkQxdF9BcTRjc0lIT05KSnRJXzBpNDA3aWVSdl8xTTZBY2J6emlSNnJ2WHdJNVc?oc=5",
-      "source": "Modern Ghana",
-      "publishedAt": "2026-12-18T01:43:11.000Z",
-      "latestAt": "2026-12-18T01:43:11.000Z",
-      "firstSeenAt": "2026-12-18T11:39:12.466Z",
-      "outlets": 1,
-      "outletNames": [
-        "Modern Ghana"
-      ],
-      "score": 1.17
     },
     {
       "id": "292e05636ac2",
@@ -1886,6 +1873,22 @@
       "score": 0.97
     },
     {
+      "id": "83e8cc384951",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Swarm unveils the impacts of different geomagnetic storms",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOFZ5WUEyWDZWbkExZU93aHFja1J6VlFlaG9sYjlnN1o2TE9GeDY3WVBsV2JOcnRMQm8zMEd5OHk2aEY5bDJ6bnJHUlk5ZTBUeXN3X05PbnlnajZkQ1pNb3N3WnFwTEgyWGp5S1VvaWZLRHBDX3RWSDh6VzBQVUdIMTI5bDNySjlmOUw4RmtvS1ZoT1laZDI1MlA4UW4?oc=5",
+      "source": "Technology Org",
+      "publishedAt": "2026-12-18T06:00:00.000Z",
+      "latestAt": "2026-12-18T06:00:00.000Z",
+      "firstSeenAt": "2026-12-18T12:24:23.531Z",
+      "outlets": 1,
+      "outletNames": [
+        "Technology Org"
+      ],
+      "score": 0.89
+    },
+    {
       "id": "cc314ea9aa6b",
       "cat": "sun",
       "kind": "news",
@@ -1941,7 +1944,7 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82Yng2azk2RmxISGdpR3FMd0w1VWwzQ0RuT0xpd1BUUGd6cVBHcjgtYjhjNWpvUG9sRDVpQm9zNzFqZW9wWVh3RnZ4dWJBaTQ2LVRpMTc4ZEZLRjd4dnhmVlN4dVQ1Nlh4NlNCVTF3TENMUEJEdTlBSQ?oc=5",
       "source": "LiveChennai",
       "publishedAt": "2026-12-18T01:25:47.000Z",
-      "latestAt": "2026-12-18T08:33:36.000Z",
+      "latestAt": "2026-12-18T08:33:42.000Z",
       "firstSeenAt": "2026-12-18T11:54:11.916Z",
       "outlets": 1,
       "outletNames": [
