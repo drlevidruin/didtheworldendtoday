@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-19T05:57:06.413Z",
+  "buildTime": "2026-12-19T06:12:09.908Z",
   "etDate": "2026-12-19",
-  "etStamp": "2026-12-19 00:57 ET",
+  "etStamp": "2026-12-19 01:12 ET",
   "score": 78,
   "fired": [
     "flights",
@@ -49,18 +49,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1262,
-  "lastSuccessAt": "2026-12-19T05:57:06.413Z",
+  "headlinesRead": 1265,
+  "lastSuccessAt": "2026-12-19T06:12:09.908Z",
   "rollingFallback": false,
   "cats": {
     "earth": 17,
     "internet": 9,
     "flights": 7,
-    "hacks": 42,
+    "hacks": 41,
     "weather": 2,
     "grid": 7,
     "sun": 4,
-    "ai": 2,
+    "ai": 3,
     "germs": 4,
     "markets": 4,
     "space": 1,
@@ -76,9 +76,9 @@
       "tsunami": true
     },
     "kp": {
-      "value": 0.67,
-      "time": "2026-12-19T00:00:00.000Z",
-      "max24": 1.67
+      "value": 1,
+      "time": "2026-12-19T03:00:00.000Z",
+      "max24": 1
     },
     "asteroid": {
       "des": "2026 XC10",
@@ -138,8 +138,8 @@
         {
           "id": "zoom",
           "name": "Zoom",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "maintenance",
+          "description": "Service Under Maintenance"
         },
         {
           "id": "coinbase",
@@ -183,80 +183,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 948,
+      "count": 952,
       "error": null,
-      "lastOkAt": "2026-12-19T05:57:06.413Z"
+      "lastOkAt": "2026-12-19T06:12:09.908Z"
     },
     "bing": {
       "ok": true,
       "count": 277,
       "error": null,
-      "lastOkAt": "2026-12-19T05:57:06.413Z"
+      "lastOkAt": "2026-12-19T06:12:09.908Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-18T21:25:50.382Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-19T05:57:06.413Z"
+      "lastOkAt": "2026-12-19T06:12:09.908Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-19T05:57:06.413Z"
+      "lastOkAt": "2026-12-19T06:12:09.908Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T05:57:06.413Z"
+      "lastOkAt": "2026-12-19T06:12:09.908Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T05:57:06.413Z"
+      "lastOkAt": "2026-12-19T06:12:09.908Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T05:57:06.413Z"
+      "lastOkAt": "2026-12-19T06:12:09.908Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T05:57:06.413Z"
+      "lastOkAt": "2026-12-19T06:12:09.908Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T05:57:06.413Z"
+      "lastOkAt": "2026-12-19T05:57:06.413Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-19T05:57:06.413Z"
+      "lastOkAt": "2026-12-19T06:12:09.908Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-19T05:57:06.413Z"
+      "lastOkAt": "2026-12-19T06:12:09.908Z"
     }
   },
   "stories": [
@@ -421,7 +422,7 @@
       "url": "https://ijr.com/discover/faa-grounds-lax-flights-after-partial-radar-outage-96c6497c",
       "source": "Independent Journal Review",
       "publishedAt": "2026-12-18T07:00:00.000Z",
-      "latestAt": "2026-12-19T05:42:15.000Z",
+      "latestAt": "2026-12-19T05:42:34.000Z",
       "firstSeenAt": "2026-12-19T02:49:15.818Z",
       "outlets": 32,
       "outletNames": [
@@ -1945,36 +1946,36 @@
       "quietReason": "quake M6.5 or more"
     },
     {
-      "id": "e68da28bc4c6",
-      "cat": "hacks",
+      "id": "dfd79eabacb5",
+      "cat": "ai",
       "kind": "news",
-      "title": "LiteLLM Security Vulnerabilities Could Allow Hackers to Take Full Control of AI Gateways",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUZadGNWUGpfT1FONlVKY21MNDROOHJLTXNhVnd4dzk3c1NOOW1iRjZQLVhKVjAzRkxia0gtaGM5bThYS3gzbXh5c1Jpa3lKd0FJaDFuZy1HMndjSVZzMXBGMTJRRlgyMUNuR1FIX3B3YlNLQ2JxZGxoajNTTFJRYXdka0lITXR0aEJaVjZxVQ?oc=5",
-      "source": "The 420.in",
-      "publishedAt": "2026-12-19T04:10:59.000Z",
-      "latestAt": "2026-12-19T04:10:59.000Z",
-      "firstSeenAt": "2026-12-19T05:57:06.413Z",
+      "title": "Why Is Siri Not Working? iOS 27 Fixes for iPhone & Mac",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iNFE1VXpMY3I0MUNNT3NFSkc0S3BFMFBmd3FPMkhTX3FLalhrRnhUZVUwYU5JcnE3NlF2NG0yaWFTSHY0QjRySVVtUUFLTzNkRmpiRzRhQQ?oc=5",
+      "source": "Fello AI",
+      "publishedAt": "2026-12-19T02:25:13.000Z",
+      "latestAt": "2026-12-19T02:25:13.000Z",
+      "firstSeenAt": "2026-12-19T06:12:09.908Z",
       "outlets": 1,
       "outletNames": [
-        "The 420.in"
+        "Fello AI"
       ],
-      "score": 0.97
+      "score": 0.94
     },
     {
-      "id": "46057bb666e2",
+      "id": "ac4b0c44b3d3",
       "cat": "markets",
       "kind": "news",
-      "title": "Crypto Crash: Bitcoin Down 60% From Peak, $400 Billion Wiped Out",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbTAyRzhMWkpkbEk3a0hYZGtwOGpYbncwU21tckQwYWxPX05icGdrWDVtcE5MM2JIbmVJSlJZTmpUakZwLXdOOEhSTWFGYXl0VVY2M1Fxc1EyUHhackhEZlJoNWZHeWlBTTBGWnpVZE5nd3FCUDJ4dnVmU05jRHN1SnNyb0tIQS1MRmFNdXEwdmhBS2RTNDBwQ0RTNnRfd3JHeVI2bG5LZ9IBrwFBVV95cUxOaWVCQzlnbGZPVUwwMEFGcHBROFZ4S05DUU45UnlFS2hlbjlCeWtFYlVBUXZMSHdFZEJyeDdkRnloREM3b1dIX2ZaZkRYaHdvTkg3enlqSnZpMEZPc1FwSEExZ0k5Yno4aU9iS1E2d1JOd2xsazEyX3pZaE01ZDE3Ym9tc2FadzNOeC0zQzhKZ2tQY1ZvR0ROV2ItU2loV1gtY05DTVduTU5zSnN2UXdn?oc=5",
-      "source": "NDTV Profit",
-      "publishedAt": "2026-12-19T03:52:19.000Z",
-      "latestAt": "2026-12-19T03:52:19.000Z",
-      "firstSeenAt": "2026-12-19T05:42:04.673Z",
+      "title": "Cannabis Stocks Plunge as Hopes for Broad Tax Relief Fade",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQTZtMXJfUldVeWhac3V6Ri1GRDBpcWttWUhHMzV4eEdUYk1Ea3pZQlVVUXpnR2U4bGxacFNxX09PSHhMelRacnJ6SHBUTVVBWV9aZ0lyY204bndkVkpfWF9mUjZwTGdmM0gwVXNUMmFsT0l1R1NrT2JNTF96cm9OV054bV9sVWhv?oc=5",
+      "source": "Barron's",
+      "publishedAt": "2026-12-19T00:36:00.000Z",
+      "latestAt": "2026-12-19T00:36:00.000Z",
+      "firstSeenAt": "2026-12-19T04:56:55.938Z",
       "outlets": 1,
       "outletNames": [
-        "NDTV Profit"
+        "Barron's"
       ],
-      "score": 0.97
+      "score": 0.93
     },
     {
       "id": "a59b7847f846",
@@ -2064,7 +2065,7 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15b2ZFTzhPNjVtWWNfaTVkNUtDV3Jfci1fOGpQckR1Nm81dm11RDNtcDQ0TDdkQkRCN0NJYXBPa2x4cEZBNkNhU1lqNGFFMmRlQTZuajZ6eC1fdEJZMkM0YVdIR01zeFNNcGNRb2dtbHhLemFQc1VIQ0JiNA?oc=5",
       "source": "LiveChennai",
       "publishedAt": "2026-12-18T08:33:36.000Z",
-      "latestAt": "2026-12-18T23:54:27.000Z",
+      "latestAt": "2026-12-19T01:56:59.000Z",
       "firstSeenAt": "2026-12-19T00:56:32.866Z",
       "outlets": 1,
       "outletNames": [
