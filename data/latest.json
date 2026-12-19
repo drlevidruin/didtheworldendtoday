@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-19T00:41:40.891Z",
+  "buildTime": "2026-12-19T00:56:32.866Z",
   "etDate": "2026-12-18",
-  "etStamp": "2026-12-18 19:41 ET",
-  "score": 66,
+  "etStamp": "2026-12-18 19:56 ET",
+  "score": 72,
   "fired": [
     "flights",
     "hacks",
@@ -11,6 +11,7 @@
     "sun",
     "earth",
     "markets",
+    "ai",
     "grid",
     "germs",
     "weather"
@@ -22,7 +23,7 @@
       "points": 12
     }
   ],
-  "change": 6,
+  "change": 12,
   "yesterday": {
     "date": "2026-12-17",
     "score": 60,
@@ -42,21 +43,22 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 306,
-  "lastSuccessAt": "2026-12-19T00:41:40.891Z",
+  "headlinesRead": 1220,
+  "lastSuccessAt": "2026-12-19T00:56:32.866Z",
   "rollingFallback": false,
   "cats": {
-    "earth": 11,
+    "earth": 9,
     "hacks": 48,
     "internet": 9,
     "weather": 3,
-    "grid": 9,
-    "flights": 6,
-    "ai": 1,
-    "germs": 4,
     "sun": 4,
-    "markets": 4,
-    "space": 1
+    "grid": 8,
+    "flights": 6,
+    "ai": 2,
+    "germs": 4,
+    "markets": 5,
+    "space": 1,
+    "animals": 1
   },
   "vital": {
     "quake": {
@@ -159,14 +161,16 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "16 migrants dead after boat sinks off Italian island: \"Small children lying lifeless on the beach\""
+      ]
     },
     "holdUntil": null,
     "reason": null
@@ -177,16 +181,16 @@
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "2 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
-      "lastOkAt": "2026-12-19T00:11:11.955Z"
+      "ok": true,
+      "count": 903,
+      "error": null,
+      "lastOkAt": "2026-12-19T00:56:32.866Z"
     },
     "bing": {
       "ok": true,
-      "count": 269,
+      "count": 280,
       "error": null,
-      "lastOkAt": "2026-12-19T00:41:40.891Z"
+      "lastOkAt": "2026-12-19T00:56:32.866Z"
     },
     "gdelt": {
       "ok": false,
@@ -198,37 +202,37 @@
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-19T00:41:40.891Z"
+      "lastOkAt": "2026-12-19T00:56:32.866Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-19T00:41:40.891Z"
+      "lastOkAt": "2026-12-19T00:56:32.866Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T00:41:40.891Z"
+      "lastOkAt": "2026-12-19T00:56:32.866Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T00:41:40.891Z"
+      "lastOkAt": "2026-12-19T00:56:32.866Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T00:41:40.891Z"
+      "lastOkAt": "2026-12-19T00:56:32.866Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T00:41:40.891Z"
+      "lastOkAt": "2026-12-19T00:56:32.866Z"
     },
     "x": {
       "ok": true,
@@ -241,13 +245,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-19T00:41:40.891Z"
+      "lastOkAt": "2026-12-19T00:56:32.866Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-19T00:41:40.891Z"
+      "lastOkAt": "2026-12-19T00:56:32.866Z"
     }
   },
   "stories": [
@@ -363,16 +367,17 @@
       "publishedAt": "2026-12-18T07:27:00.000Z",
       "latestAt": "2026-12-18T22:33:20.000Z",
       "firstSeenAt": "2026-12-18T22:41:00.641Z",
-      "outlets": 6,
+      "outlets": 7,
       "outletNames": [
         "WWL-TV",
         "9news.com",
         "WQAD",
         "THV11",
         "KGW",
-        "fox61.com"
+        "fox61.com",
+        "13WMAZ"
       ],
-      "score": 3.74
+      "score": 3.98
     },
     {
       "id": "84c57d115992",
@@ -450,6 +455,24 @@
       "score": 2.79
     },
     {
+      "id": "002c17c42d11",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Solar plasma cloud could bring northern lights to parts of Michigan and Maine before Christmas",
+      "url": "https://www.thecooldown.com/outdoors/northern-lights-maine-michigan-aurora-forecast/",
+      "source": "The Cool Down",
+      "publishedAt": "2026-12-18T14:08:00.000Z",
+      "latestAt": "2026-12-18T14:08:00.000Z",
+      "firstSeenAt": "2026-12-18T22:10:59.215Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Cool Down",
+        "Yahoo",
+        "Yahoo News Singapore"
+      ],
+      "score": 2.24
+    },
+    {
       "id": "44168b5c66a6",
       "cat": "grid",
       "kind": "news",
@@ -506,23 +529,6 @@
       "quietReason": "headline mentions fire"
     },
     {
-      "id": "bf58f1d31fc5",
-      "cat": "ai",
-      "kind": "news",
-      "title": "Is Grok down? Users report outage with X AI bot",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51Zy12Y1hYY0VfeDVUMXU5VGZhbndxNUVvcWxwMU1RRW1WaFNIMVpsMFlveE5Yck5KS2UyajNIakhRV2sxSktDR1VfX2pLSi1Ec09FTDdZNTU2Vnl5SzlUTUFB?oc=5",
-      "source": "Mashable",
-      "publishedAt": "2026-12-18T22:19:32.000Z",
-      "latestAt": "2026-12-18T22:19:32.000Z",
-      "firstSeenAt": "2026-12-18T22:41:00.641Z",
-      "outlets": 2,
-      "outletNames": [
-        "Mashable",
-        "Mashable SEA"
-      ],
-      "score": 1.99
-    },
-    {
       "id": "5ed8f18d405b",
       "cat": "earth",
       "kind": "news",
@@ -555,7 +561,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTlpd1RRTjhka3ZJd2t4bXdLeklsamtZSU16Qmx2OE1ubE9HS0VPZDIzcGl0UGZtbUlRNVRMd2pwYWZKZnV6YnZaUC1Ob1RxVGtsdDFHaDF1QkdqN0tKMWZjV1JuVFBYTzA3QUVoN21oTXdibngtdWpvcGpGVW9YUWhtX2U1T3lRNGluSHhRa1NNUnIzbVV4dDhENmNlaGNlTElSMGVCRnM2VHlwSUVz?oc=5",
       "source": "NK News",
       "publishedAt": "2026-12-18T07:30:39.000Z",
-      "latestAt": "2026-12-18T22:39:56.000Z",
+      "latestAt": "2026-12-19T00:39:45.000Z",
       "firstSeenAt": "2026-12-18T22:10:59.215Z",
       "outlets": 8,
       "outletNames": [
@@ -569,6 +575,25 @@
         "Yahoo Finance"
       ],
       "score": 3.02
+    },
+    {
+      "id": "cbca4665eeac",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Coinbase Drops ID Vendor AU10TIX After Data Breach",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaGJpN0p1UFhScDZOSmR1ck5SRlR3YThOME5yTGQyeFRMMnF6emJoODFfbGVYRG91MnpYbXFYeTVLUm83MkstV21vTGtuckR2dG5LbGFLYXRCQkM4Qll4Y3kySXFrb3VkVUh6NVNqX2FGRlpvZUF6X0FvenpSWXRWTmJTZ1ViQ0Z1bEFPSVJldw?oc=5",
+      "source": "The Defiant",
+      "publishedAt": "2026-12-18T16:50:01.000Z",
+      "latestAt": "2026-12-18T22:00:00.000Z",
+      "firstSeenAt": "2026-12-18T16:55:33.825Z",
+      "outlets": 4,
+      "outletNames": [
+        "The Defiant",
+        "Crypto News",
+        "Decrypt",
+        "CoinMarketCap"
+      ],
+      "score": 3
     },
     {
       "id": "57fe51781cb4",
@@ -592,26 +617,6 @@
       "score": 2.87
     },
     {
-      "id": "3ca1c6228cd9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "OhioHealth data breach exposes personal information of nearly 3 million people",
-      "url": "https://www.msn.com/en-us/news/other/ohiohealth-data-breach-exposes-personal-information-of-nearly-3-million-people/ar-AA2jSzxb",
-      "source": "WSYX ABC 6 on MSN",
-      "publishedAt": "2026-12-18T07:53:19.000Z",
-      "latestAt": "2026-12-18T17:22:00.000Z",
-      "firstSeenAt": "2026-12-18T16:09:59.722Z",
-      "outlets": 5,
-      "outletNames": [
-        "WSYX",
-        "WSYX ABC 6 on MSN",
-        "NBC4 WCMH-TV",
-        "10tv.com",
-        "Yahoo"
-      ],
-      "score": 2.86
-    },
-    {
       "id": "4b944673c718",
       "cat": "earth",
       "kind": "news",
@@ -627,6 +632,23 @@
         "Yahoo"
       ],
       "score": 2.4
+    },
+    {
+      "id": "bf58f1d31fc5",
+      "cat": "ai",
+      "kind": "news",
+      "title": "Is Grok down? Users report outage with X AI bot",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51Zy12Y1hYY0VfeDVUMXU5VGZhbndxNUVvcWxwMU1RRW1WaFNIMVpsMFlveE5Yck5KS2UyajNIakhRV2sxSktDR1VfX2pLSi1Ec09FTDdZNTU2Vnl5SzlUTUFB?oc=5",
+      "source": "Mashable",
+      "publishedAt": "2026-12-18T22:19:32.000Z",
+      "latestAt": "2026-12-18T22:19:32.000Z",
+      "firstSeenAt": "2026-12-18T22:41:00.641Z",
+      "outlets": 2,
+      "outletNames": [
+        "Mashable",
+        "Mashable SEA"
+      ],
+      "score": 1.99
     },
     {
       "id": "2161d6f617ae",
@@ -645,6 +667,23 @@
         "WSVN"
       ],
       "score": 1.97
+    },
+    {
+      "id": "974a3472d45c",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Facebook, WhatsApp, Instagram hit by outage",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0FhR0kzcFNFZ2xpSUFFY2VXa1VJMjk2Y1Rnakx2TWRTd2lfT3E1OXVxYXdmSVlGZi1mYXJpU2JPTmpOSi1FZkhMSnBpcnFxdGFBNDBpbGxFank2TWdyckRmblE2U042cWc0R0ZOX1NqM0U4Ukc3alF6dTZZTkRFMldTb2lZWlhYYXhHaExJU2NCR0lmc1c4VGFfSE8?oc=5",
+      "source": "The Daily Star",
+      "publishedAt": "2026-12-18T22:38:26.000Z",
+      "latestAt": "2026-12-18T23:30:04.000Z",
+      "firstSeenAt": "2026-12-19T00:56:32.866Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Daily Star",
+        "Sky News"
+      ],
+      "score": 1.92
     },
     {
       "id": "4f9e3ffb082c",
@@ -698,23 +737,6 @@
         "Vanguard News"
       ],
       "score": 1.82
-    },
-    {
-      "id": "002c17c42d11",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Solar plasma cloud could bring northern lights to parts of Michigan and Maine before Christmas",
-      "url": "https://www.thecooldown.com/outdoors/northern-lights-maine-michigan-aurora-forecast/",
-      "source": "The Cool Down",
-      "publishedAt": "2026-12-18T14:08:00.000Z",
-      "latestAt": "2026-12-18T14:08:00.000Z",
-      "firstSeenAt": "2026-12-18T22:10:59.215Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Cool Down",
-        "Yahoo"
-      ],
-      "score": 1.73
     },
     {
       "id": "190d9fcc1f64",
@@ -836,21 +858,24 @@
       "score": 1.66
     },
     {
-      "id": "87326a5a5b54",
-      "cat": "germs",
+      "id": "3ca1c6228cd9",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Zimbabwe Recalls Three Peanut Butter Brands Over Harmful Aflatoxin Contamination",
-      "url": "https://iharare.com/zimbabwe-recalls-three-peanut-butter-brands-over-harmful-aflatoxin-contamination/",
-      "source": "iHarare News",
-      "publishedAt": "2026-12-18T01:57:00.000Z",
-      "latestAt": "2026-12-18T17:26:45.000Z",
-      "firstSeenAt": "2026-12-18T12:24:23.531Z",
-      "outlets": 2,
+      "title": "OhioHealth data breach exposes personal information of nearly 3 million people",
+      "url": "https://www.msn.com/en-us/news/other/ohiohealth-data-breach-exposes-personal-information-of-nearly-3-million-people/ar-AA2jSzxb",
+      "source": "WSYX ABC 6 on MSN",
+      "publishedAt": "2026-12-18T07:53:19.000Z",
+      "latestAt": "2026-12-18T17:22:00.000Z",
+      "firstSeenAt": "2026-12-18T16:09:59.722Z",
+      "outlets": 5,
       "outletNames": [
-        "iHarare News",
-        "ZBC NEWS"
+        "WSYX",
+        "WSYX ABC 6 on MSN",
+        "NBC4 WCMH-TV",
+        "10tv.com",
+        "Yahoo"
       ],
-      "score": 1.65
+      "score": 2.86
     },
     {
       "id": "0e8bb25dd0f8",
@@ -870,24 +895,6 @@
         "KOLN on MSN"
       ],
       "score": 2.6
-    },
-    {
-      "id": "cbca4665eeac",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Coinbase Drops ID Vendor AU10TIX After Data Breach",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaGJpN0p1UFhScDZOSmR1ck5SRlR3YThOME5yTGQyeFRMMnF6emJoODFfbGVYRG91MnpYbXFYeTVLUm83MkstV21vTGtuckR2dG5LbGFLYXRCQkM4Qll4Y3kySXFrb3VkVUh6NVNqX2FGRlpvZUF6X0FvenpSWXRWTmJTZ1ViQ0Z1bEFPSVJldw?oc=5",
-      "source": "The Defiant",
-      "publishedAt": "2026-12-18T16:50:01.000Z",
-      "latestAt": "2026-12-18T17:52:03.000Z",
-      "firstSeenAt": "2026-12-18T16:55:33.825Z",
-      "outlets": 3,
-      "outletNames": [
-        "The Defiant",
-        "Crypto News",
-        "Decrypt"
-      ],
-      "score": 2.58
     },
     {
       "id": "4cb6cae34135",
@@ -1274,6 +1281,23 @@
       "score": 1.66
     },
     {
+      "id": "87326a5a5b54",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Zimbabwe Recalls Three Peanut Butter Brands Over Harmful Aflatoxin Contamination",
+      "url": "https://iharare.com/zimbabwe-recalls-three-peanut-butter-brands-over-harmful-aflatoxin-contamination/",
+      "source": "iHarare News",
+      "publishedAt": "2026-12-18T01:57:00.000Z",
+      "latestAt": "2026-12-18T17:26:45.000Z",
+      "firstSeenAt": "2026-12-18T12:24:23.531Z",
+      "outlets": 2,
+      "outletNames": [
+        "iHarare News",
+        "ZBC NEWS"
+      ],
+      "score": 1.65
+    },
+    {
       "id": "4b4336e856cc",
       "cat": "markets",
       "kind": "news",
@@ -1567,22 +1591,6 @@
       "score": 1.25
     },
     {
-      "id": "d5a7a7f720a2",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11RFVRV2xyT0dkY2VOdWE0RXFFQXNoaUpoWkJEbG1SdmV6bHpTY2FvNjNva1J3cUxKN193UUQ2c0d4SHpPb1V1LWtqWDZ0eXA2QkhweFFkd18zdTZ3T0QtN2pHSlM5WUEwNTNCUTRYajdEUQ?oc=5",
-      "source": "LiveChennai",
-      "publishedAt": "2026-12-18T16:17:27.000Z",
-      "latestAt": "2026-12-18T16:17:27.000Z",
-      "firstSeenAt": "2026-12-18T23:45:00.904Z",
-      "outlets": 1,
-      "outletNames": [
-        "LiveChennai"
-      ],
-      "score": 1.23
-    },
-    {
       "id": "5f9a1fa018e2",
       "cat": "earth",
       "kind": "news",
@@ -1841,6 +1849,38 @@
       "score": 1.01
     },
     {
+      "id": "ed9f434f5386",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Connecticut’s cyberattack resilience to be boosted by $67.6 million state investment",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNd2tIX3dlNkdONXNSS3pocU56ZGNLWnoyZWFIMmx3MkV0NjJySmU5RnhneVBSSFU1MERkakZYdi10aThsYzRFcjV5bjNXclVRWFVoU3BnQkZCTFJSUV9BdFMwdjQ2WmFYQWZUMmFHeWdsdzNsWHE5a1B2U1BOank4UFZGWmRHbU1SUThNOUFYTVJnU1ZZb0pGSXhUYUNlYTZyN2Z4ajVYV2JSTEVUQ3Ftc19BcFpscnVRZVh2U3VKaURfdG95bHlIRThOQURDdW5GbndydnZacDdneUJXbUFvSURCWWVGa3hkZ1FpbEpjV0pDdnlQclZWZw?oc=5",
+      "source": "fox61.com",
+      "publishedAt": "2026-12-19T00:43:00.000Z",
+      "latestAt": "2026-12-19T00:43:00.000Z",
+      "firstSeenAt": "2026-12-19T00:56:32.866Z",
+      "outlets": 1,
+      "outletNames": [
+        "fox61.com"
+      ],
+      "score": 1
+    },
+    {
+      "id": "895c48280ebc",
+      "cat": "markets",
+      "kind": "news",
+      "title": "KTLEV.E Trading Suspended Under BIST Circuit-Breaker Application",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzhhUGd5c0FXY1E3OU1aclVGR3pJc3ZRb1JJYXRObzVxZUZZYnJIaUJMX3FlUnN0ekd5MGs0MHFVVmltSkxudVpsaUFlYWVuTjQ3amZRTUJaQkxROUZxUW1wNW01S1RSWDlEOUN3My1LVWpHNWk3ZnNOUnRleFY5R3l5Y3BlOUxtb25qWnFrSXVReWNJdUM0XzRmVm5yLW1ybHU2M0VpeFJtYmY2aFdocHBXN3ljaXFaemtWdnZIdlFwSDN5RGJHMTNiOFZEekFqb0hSbnNueWE2NFRWc0E?oc=5",
+      "source": "The Globe and Mail",
+      "publishedAt": "2026-12-19T00:08:31.000Z",
+      "latestAt": "2026-12-19T00:08:31.000Z",
+      "firstSeenAt": "2026-12-19T00:56:32.866Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Globe and Mail"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "ffbce64c1c2b",
       "cat": "markets",
       "kind": "news",
@@ -1873,40 +1913,20 @@
       "score": 0.99
     },
     {
-      "id": "77258b595fb2",
-      "cat": "earth",
+      "id": "a59b7847f846",
+      "cat": "sun",
       "kind": "news",
-      "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-      "url": "https://www.bostonherald.com/2026/12/18/hokkaido-japan-earthquake/",
-      "source": "Boston Herald",
-      "publishedAt": "2026-12-18T06:25:00.000Z",
-      "latestAt": "2026-12-18T06:25:00.000Z",
-      "firstSeenAt": "2026-12-19T00:41:40.891Z",
+      "title": "Surface imprint of a solar flare",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlUm1sNEhoOVBUSWZiTVBrQUx3bUlXYklaSGhOTUZ5OFBmX0dtRkptNE1ldkk3bXRqYlh3amZLODBaNHZnOU1EZmZUdEQxMUVVSTNseFdUUE9UNml1elRMRWFEUXlXYWtXODA4a3Rn?oc=5",
+      "source": "ESA",
+      "publishedAt": "2026-12-18T20:11:13.000Z",
+      "latestAt": "2026-12-18T20:11:13.000Z",
+      "firstSeenAt": "2026-12-19T00:56:32.866Z",
       "outlets": 1,
       "outletNames": [
-        "Boston Herald"
+        "ESA"
       ],
-      "score": 0.97,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
-    },
-    {
-      "id": "29e10aa3ba21",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Geonet apologises for 6.5 quake alert issued in error",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVktMZFhfTTY5RW1OdU5wTzlSdm9rQU4xSFJ1N3hhdkw5blU3RUI5bVlYZWtRbUl3d0xrRzFjQldUUC1hLTBsZlU4UHktMGJXXzlaQVdvUVFaOXdEd2JZSURkWEpTMEhwWTd0LS1peXhFSW44ZVhheHEyRUVlNDMtN0dBMzhxLXd0ZjVlLVJPWjNzdw?oc=5",
-      "source": "1News",
-      "publishedAt": "2026-12-18T03:10:11.000Z",
-      "latestAt": "2026-12-18T03:10:11.000Z",
-      "firstSeenAt": "2026-12-18T04:53:09.077Z",
-      "outlets": 1,
-      "outletNames": [
-        "1News"
-      ],
-      "score": 0.97,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
+      "score": 0.92
     },
     {
       "id": "17e528bbbecb",
@@ -1941,50 +1961,34 @@
       "score": 0.91
     },
     {
-      "id": "5bdfa7fe99f5",
-      "cat": "sun",
+      "id": "63b69d63a897",
+      "cat": "animals",
       "kind": "news",
-      "title": "Earth just SURVIVED another solar flare!",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM3lXQUUwVTBwQ1hjZy1zQjNFZjdpWHo3VTVuV0c5Y25iVnNXY3NZU3VhZ3pjUF82Y29HS0thT09GdU1RdEVPRVpSUTZSMHhXbjBNcElZb054N3JwQUgwdnhXV3ZlelpwTmJlYUQ3TmVkdTU3ZHlyelEyc2xWV2pPVmh5NXY2c2FFTjhubXl5Q3JPM3NhX25BaUdtSGk?oc=5",
-      "source": "HT Tech",
-      "publishedAt": "2026-12-18T17:23:46.000Z",
-      "latestAt": "2026-12-18T17:23:46.000Z",
-      "firstSeenAt": "2026-12-18T23:26:09.225Z",
+      "title": "Moulivakkam Rescue Drone Returns: Skywatch Helps Track Tiger Escaped from Vandalur Zoo",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15b2ZFTzhPNjVtWWNfaTVkNUtDV3Jfci1fOGpQckR1Nm81dm11RDNtcDQ0TDdkQkRCN0NJYXBPa2x4cEZBNkNhU1lqNGFFMmRlQTZuajZ6eC1fdEJZMkM0YVdIR01zeFNNcGNRb2dtbHhLemFQc1VIQ0JiNA?oc=5",
+      "source": "LiveChennai",
+      "publishedAt": "2026-12-18T19:11:13.000Z",
+      "latestAt": "2026-12-18T19:11:13.000Z",
+      "firstSeenAt": "2026-12-19T00:56:32.866Z",
       "outlets": 1,
       "outletNames": [
-        "HT Tech"
+        "LiveChennai"
       ],
       "score": 0.9
     },
     {
-      "id": "d61e422949a1",
-      "cat": "hacks",
+      "id": "975367d0764a",
+      "cat": "ai",
       "kind": "news",
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "source": "therecord.media",
-      "publishedAt": "2026-12-18T18:20:59.000Z",
-      "latestAt": "2026-12-18T18:20:59.000Z",
-      "firstSeenAt": "2026-12-19T00:41:40.891Z",
+      "title": "How one AI tool is fuelling the 'chaos phase of cyber-security'",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNFhmRmpLZFVEZEZ4YWJCQk5TVFJiUmU1dDRNSnNFMDJQWTNvZzUtWTQ1cWtRS0NNZGw5cWktVEZfQWJWVjlCMHROSGVvalE2MDM4M21GZWhaZWM?oc=5",
+      "source": "BBC",
+      "publishedAt": "2026-12-18T16:25:48.000Z",
+      "latestAt": "2026-12-18T16:25:48.000Z",
+      "firstSeenAt": "2026-12-19T00:56:32.866Z",
       "outlets": 1,
       "outletNames": [
-        "therecord.media"
-      ],
-      "score": 0.89
-    },
-    {
-      "id": "3b74bbdd0483",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Parts of Aklavik, NWT., to spend 2nd night without power as state of emergency continues",
-      "url": "https://www.msn.com/en-ca/news/other/parts-of-aklavik-nwt-to-spend-2nd-night-without-power-as-state-of-emergency-continues/vi-AA2jTyvl",
-      "source": "CBC.ca on MSN",
-      "publishedAt": "2026-12-18T16:20:47.000Z",
-      "latestAt": "2026-12-18T16:20:47.000Z",
-      "firstSeenAt": "2026-12-19T00:41:40.891Z",
-      "outlets": 1,
-      "outletNames": [
-        "CBC.ca on MSN"
+        "BBC"
       ],
       "score": 0.86
     },
