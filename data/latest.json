@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-19T11:27:48.924Z",
+  "buildTime": "2026-12-19T11:42:53.068Z",
   "etDate": "2026-12-19",
-  "etStamp": "2026-12-19 06:27 ET",
+  "etStamp": "2026-12-19 06:42 ET",
   "score": 78,
   "fired": [
     "flights",
@@ -49,13 +49,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1265,
-  "lastSuccessAt": "2026-12-19T11:27:48.924Z",
+  "headlinesRead": 533,
+  "lastSuccessAt": "2026-12-19T11:42:53.068Z",
   "rollingFallback": false,
   "cats": {
-    "earth": 12,
-    "flights": 10,
-    "hacks": 39,
+    "earth": 13,
+    "flights": 11,
+    "hacks": 37,
     "weather": 6,
     "grid": 7,
     "sun": 4,
@@ -89,7 +89,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "ORD",
+          "hub": true,
+          "reason": "STAFFING"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 3,
@@ -187,15 +193,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 950,
-      "error": null,
-      "lastOkAt": "2026-12-19T11:27:48.924Z"
+      "count": 223,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 7 of 26 queries)",
+      "lastOkAt": "2026-12-19T11:42:53.068Z"
     },
     "bing": {
       "ok": true,
-      "count": 279,
+      "count": 274,
       "error": null,
-      "lastOkAt": "2026-12-19T11:27:48.924Z"
+      "lastOkAt": "2026-12-19T11:42:53.068Z"
     },
     "gdelt": {
       "ok": false,
@@ -207,37 +213,37 @@
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-19T11:27:48.924Z"
+      "lastOkAt": "2026-12-19T11:42:53.068Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-19T11:27:48.924Z"
+      "lastOkAt": "2026-12-19T11:42:53.068Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T11:27:48.924Z"
+      "lastOkAt": "2026-12-19T11:42:53.068Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T11:27:48.924Z"
+      "lastOkAt": "2026-12-19T11:42:53.068Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-19T11:27:48.924Z"
+      "lastOkAt": "2026-12-19T11:42:53.068Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T11:27:48.924Z"
+      "lastOkAt": "2026-12-19T11:42:53.068Z"
     },
     "x": {
       "ok": true,
@@ -250,13 +256,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-19T11:27:48.924Z"
+      "lastOkAt": "2026-12-19T11:42:53.068Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-19T11:27:48.924Z"
+      "lastOkAt": "2026-12-19T11:42:53.068Z"
     }
   },
   "stories": [
@@ -311,6 +317,29 @@
       "quietReason": "quake M6.5 or more"
     },
     {
+      "id": "sig:faa-stop:ORD:2026-12-19",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at ORD (STAFFING)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-19T11:42:53.068Z",
+      "latestAt": "2026-12-19T11:42:53.068Z",
+      "firstSeenAt": "2026-12-19T11:42:53.068Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "ORD",
+        "hub": true,
+        "nationwide": false,
+        "reason": "STAFFING"
+      }
+    },
+    {
       "id": "sig:faa-stop:LAX:2026-12-18",
       "cat": "flights",
       "kind": "signal",
@@ -332,6 +361,45 @@
         "nationwide": false,
         "reason": "equipment outage"
       }
+    },
+    {
+      "id": "14449d5e4179",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
+      "url": "https://www.yahoo.com/news/us/articles/faa-imposes-ground-stop-los-023422976.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-18T13:02:00.000Z",
+      "latestAt": "2026-12-19T04:29:00.000Z",
+      "firstSeenAt": "2026-12-19T02:49:15.818Z",
+      "outlets": 22,
+      "outletNames": [
+        "Yahoo",
+        "U.S. News & World Report",
+        "Reuters",
+        "Investing.com",
+        "ABC7 KABC",
+        "TradingView",
+        "cedarnews.net",
+        "Breakingthenews.net",
+        "ABC7 Los Angeles",
+        "The Mighty 790 KFGO",
+        "CBS News",
+        "The Economic Times",
+        "NBC Los Angeles",
+        "Hindustan Times",
+        "Demokratis.co.id",
+        "News Mobile",
+        "Daijiworld",
+        "KarloBag.eu",
+        "www.marketscreener.com",
+        "News24",
+        "Los Angeles Times",
+        "The Kansas City Star"
+      ],
+      "trending": 500,
+      "trendTerm": "lax ground stop",
+      "score": 4.2
     },
     {
       "id": "0e14a50869ff",
@@ -436,23 +504,6 @@
       "score": 2.79
     },
     {
-      "id": "44a6ed8cbf1d",
-      "cat": "flights",
-      "kind": "news",
-      "title": "All flights grounded at Los Angeles airport after radar glitch",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVEpiVC1LV0NFZVUtZzRxZXg0VXZjRWY3dkxGVnotUHE0bmtycDdmdFIzeHl1blBtaUxSZzY5VHlzU0ZRMDIxZU1BOXVQenk1aV9Nc28yUTB4TkFtckNzYm1weE1Xc0hTSFlydjN2NFdUX3RSRG5FYWtrU1RvZjNfSjRyaHhUQ1BGQzRxSG81OWZDZl85NGc4UGs3ZU9TUGtvMHZ3dkhJR0NtSDNQbm9NbjUzVHFyUk1oSExvZEMzd2tBTVZuMmx3ZFcyVjB0UdIB0wFBVV95cUxPR0N2a2ItaFJEbFBndm9Xbi1HVjFWMmFLelZDTEhqcTdHWEQ2VTVJNHVmQzZpajRybXNjMC1mcXNjRktIUVVscVZCNng4aXFxbXJyU29tbmRmYVJrQ3prTHZkUWlIQUNxVkZBRVpBRUN1NUxkdEhaTkFJTWRiempYZ3pVT2VpOVVyNUdXdENkMWZydjR4M19WOHZoTHZpZ0c0dnNualg2QUVoZzVLOEQ3Sm5jVnotZ2JTWkVlWnh5Z3A2eWlmaTJVVy1seEk5MFF0Zk4w?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-19T02:46:00.000Z",
-      "latestAt": "2026-12-19T06:01:00.000Z",
-      "firstSeenAt": "2026-12-19T03:57:06.278Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Times of India",
-        "Mehr News Agency"
-      ],
-      "score": 2.74
-    },
-    {
       "id": "44168b5c66a6",
       "cat": "grid",
       "kind": "news",
@@ -508,23 +559,6 @@
       "score": 2.24
     },
     {
-      "id": "2f235717145c",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Record-breaking storm overwhelms California city, leaving some without power for days",
-      "url": "https://www.msn.com/en-us/news/other/record-breaking-storm-overwhelms-california-city-leaving-some-without-power-for-days/ar-AA2jTZ8L",
-      "source": "The Cool Down on MSN",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "latestAt": "2026-12-18T22:25:00.000Z",
-      "firstSeenAt": "2026-12-19T06:57:15.637Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Cool Down on MSN",
-        "Yahoo"
-      ],
-      "score": 2.1
-    },
-    {
       "id": "4cb6cae34135",
       "cat": "hacks",
       "kind": "news",
@@ -542,6 +576,23 @@
         "Dawan Africa"
       ],
       "score": 2.99
+    },
+    {
+      "id": "44a6ed8cbf1d",
+      "cat": "flights",
+      "kind": "news",
+      "title": "All flights grounded at Los Angeles airport after radar glitch",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVEpiVC1LV0NFZVUtZzRxZXg0VXZjRWY3dkxGVnotUHE0bmtycDdmdFIzeHl1blBtaUxSZzY5VHlzU0ZRMDIxZU1BOXVQenk1aV9Nc28yUTB4TkFtckNzYm1weE1Xc0hTSFlydjN2NFdUX3RSRG5FYWtrU1RvZjNfSjRyaHhUQ1BGQzRxSG81OWZDZl85NGc4UGs3ZU9TUGtvMHZ3dkhJR0NtSDNQbm9NbjUzVHFyUk1oSExvZEMzd2tBTVZuMmx3ZFcyVjB0UdIB0wFBVV95cUxPR0N2a2ItaFJEbFBndm9Xbi1HVjFWMmFLelZDTEhqcTdHWEQ2VTVJNHVmQzZpajRybXNjMC1mcXNjRktIUVVscVZCNng4aXFxbXJyU29tbmRmYVJrQ3prTHZkUWlIQUNxVkZBRVpBRUN1NUxkdEhaTkFJTWRiempYZ3pVT2VpOVVyNUdXdENkMWZydjR4M19WOHZoTHZpZ0c0dnNualg2QUVoZzVLOEQ3Sm5jVnotZ2JTWkVlWnh5Z3A2eWlmaTJVVy1seEk5MFF0Zk4w?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-19T02:46:00.000Z",
+      "latestAt": "2026-12-19T06:01:00.000Z",
+      "firstSeenAt": "2026-12-19T03:57:06.278Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Times of India",
+        "Mehr News Agency"
+      ],
+      "score": 2.74
     },
     {
       "id": "0e8bb25dd0f8",
@@ -614,6 +665,23 @@
         "Jagonews24"
       ],
       "score": 2.19
+    },
+    {
+      "id": "2f235717145c",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Record-breaking storm overwhelms California city, leaving some without power for days",
+      "url": "https://www.msn.com/en-us/news/other/record-breaking-storm-overwhelms-california-city-leaving-some-without-power-for-days/ar-AA2jTZ8L",
+      "source": "The Cool Down on MSN",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "latestAt": "2026-12-18T22:25:00.000Z",
+      "firstSeenAt": "2026-12-19T06:57:15.637Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Cool Down on MSN",
+        "Yahoo"
+      ],
+      "score": 2.1
     },
     {
       "id": "bf58f1d31fc5",
@@ -801,38 +869,6 @@
         "Neowin"
       ],
       "score": 1.39
-    },
-    {
-      "id": "e639eb3b76e6",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Winter storm to bring heavy snow, record cold temperatures to Greater Cincinnati",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNUVI3MXlBbmRkenJESlpQeTAyaENqYTJucTRoZndWNXFzbFlsMDJLOURrVEN1X2F1bFBrUHBPb1pOUXJIc0UxTndfc2hZMHFNZktocHR0Vm5Fc0dWVU1YM1ltcDAtOGJhS0NVVE5jWHVRZ1J6dlhwWGFmOS1LZzdIdUFyN3ZzbVVRQmJKUldUOHRpS3VDOE1iNHZZajV6YzlaOV9qbW5JTEtmMWx0R05vUk5lTjhlM0dpUDFzaEc3VTZXbjJzODlYZEozaTRkVm81VEdOX29PRkdOTFdIamhLdHcxWnVyaG10cWNaeGdtWktxdmFCQ2JLTHBocjlfSDB4QlY5ZUNza0JsWUxXTktuUkVvYlV1MjZBdWdJU212dzV1SFRCMmpIeXFXVllzV0cw?oc=5",
-      "source": "WKRC",
-      "publishedAt": "2026-12-19T07:15:59.000Z",
-      "latestAt": "2026-12-19T07:15:59.000Z",
-      "firstSeenAt": "2026-12-19T07:57:22.624Z",
-      "outlets": 1,
-      "outletNames": [
-        "WKRC"
-      ],
-      "score": 1.38
-    },
-    {
-      "id": "12c2eee42681",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Global Microsoft 365 Outage Paralyzes Governments, Airlines, and Workplaces Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFFkcXB4UXdRN29ZdGRadjczVjM2b2hqVVB5LVYtc2pYRTRfUjZqUjlqQmhMd3JsZ05uZHNiMVkxaGFJMk9ldmJLRVZLZEh4cjVvdUZ2blRGRjgtc0pPUTFram1UdVNCNGdiTHpjT2h2V19KVDZxeGVxQ0Z3a2M3ejVTTlZNakRHcmZYT2wweVJzUk15eFlhQWFLNk9QeC1Bbmp6eFJiT3Q0aFRIVnFpOTkySlpHb09Bckt1eU1tbmg0eE1iYnhJam4yOA?oc=5",
-      "source": "Sydney Times",
-      "publishedAt": "2026-12-18T16:16:46.000Z",
-      "latestAt": "2026-12-18T16:16:46.000Z",
-      "firstSeenAt": "2026-12-18T17:25:11.802Z",
-      "outlets": 1,
-      "outletNames": [
-        "Sydney Times"
-      ],
-      "score": 1.37
     },
     {
       "id": "7d61e0893a9b",
@@ -1062,6 +1098,23 @@
       "score": 1.59
     },
     {
+      "id": "76f140aacc2d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kmart Customers Hit by Data Breach As Hackers Access Emails and Purchase Histories",
+      "url": "https://www.ibtimes.sg/kmart-customers-hit-by-data-breach-hackers-access-emails-purchase-histories-97767",
+      "source": "International Business Times Singapore",
+      "publishedAt": "2026-12-18T21:11:00.000Z",
+      "latestAt": "2026-12-19T11:11:01.000Z",
+      "firstSeenAt": "2026-12-19T11:27:48.924Z",
+      "outlets": 2,
+      "outletNames": [
+        "International Business Times, Singapore Edition",
+        "International Business Times Singapore"
+      ],
+      "score": 1.52
+    },
+    {
       "id": "17e495afb237",
       "cat": "hacks",
       "kind": "news",
@@ -1077,6 +1130,23 @@
         "10tv.com"
       ],
       "score": 1.49
+    },
+    {
+      "id": "7a53a5c7d774",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Dec. 19: Earthquake of 3.6 magnitude recorded near Simi Valley in Ventura County",
+      "url": "https://www.dailynews.com/2026/12/19/dec-19-earthquake-of-3-6-magnitude-recorded-near-simi-valley-in-ventura-county/",
+      "source": "Los Angeles Daily News",
+      "publishedAt": "2026-12-18T19:06:00.000Z",
+      "latestAt": "2026-12-19T11:28:27.000Z",
+      "firstSeenAt": "2026-12-19T11:42:53.068Z",
+      "outlets": 2,
+      "outletNames": [
+        "Los Angeles Daily News",
+        "Howl.link"
+      ],
+      "score": 1.45
     },
     {
       "id": "813b302b9d6d",
@@ -1207,6 +1277,38 @@
       "score": 1.39
     },
     {
+      "id": "e639eb3b76e6",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Winter storm to bring heavy snow, record cold temperatures to Greater Cincinnati",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNUVI3MXlBbmRkenJESlpQeTAyaENqYTJucTRoZndWNXFzbFlsMDJLOURrVEN1X2F1bFBrUHBPb1pOUXJIc0UxTndfc2hZMHFNZktocHR0Vm5Fc0dWVU1YM1ltcDAtOGJhS0NVVE5jWHVRZ1J6dlhwWGFmOS1LZzdIdUFyN3ZzbVVRQmJKUldUOHRpS3VDOE1iNHZZajV6YzlaOV9qbW5JTEtmMWx0R05vUk5lTjhlM0dpUDFzaEc3VTZXbjJzODlYZEozaTRkVm81VEdOX29PRkdOTFdIamhLdHcxWnVyaG10cWNaeGdtWktxdmFCQ2JLTHBocjlfSDB4QlY5ZUNza0JsWUxXTktuUkVvYlV1MjZBdWdJU212dzV1SFRCMmpIeXFXVllzV0cw?oc=5",
+      "source": "WKRC",
+      "publishedAt": "2026-12-19T07:15:59.000Z",
+      "latestAt": "2026-12-19T07:15:59.000Z",
+      "firstSeenAt": "2026-12-19T07:57:22.624Z",
+      "outlets": 1,
+      "outletNames": [
+        "WKRC"
+      ],
+      "score": 1.38
+    },
+    {
+      "id": "12c2eee42681",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Global Microsoft 365 Outage Paralyzes Governments, Airlines, and Workplaces Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFFkcXB4UXdRN29ZdGRadjczVjM2b2hqVVB5LVYtc2pYRTRfUjZqUjlqQmhMd3JsZ05uZHNiMVkxaGFJMk9ldmJLRVZLZEh4cjVvdUZ2blRGRjgtc0pPUTFram1UdVNCNGdiTHpjT2h2V19KVDZxeGVxQ0Z3a2M3ejVTTlZNakRHcmZYT2wweVJzUk15eFlhQWFLNk9QeC1Bbmp6eFJiT3Q0aFRIVnFpOTkySlpHb09Bckt1eU1tbmg0eE1iYnhJam4yOA?oc=5",
+      "source": "Sydney Times",
+      "publishedAt": "2026-12-18T16:16:46.000Z",
+      "latestAt": "2026-12-18T16:16:46.000Z",
+      "firstSeenAt": "2026-12-18T17:25:11.802Z",
+      "outlets": 1,
+      "outletNames": [
+        "Sydney Times"
+      ],
+      "score": 1.37
+    },
+    {
       "id": "db6532d11f45",
       "cat": "hacks",
       "kind": "news",
@@ -1318,22 +1420,6 @@
         "MLex"
       ],
       "score": 1.33
-    },
-    {
-      "id": "691e03dc9c44",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Sussex-based global company hacked and employee and customer data accessed",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTi13YnhpTms1dV9vMUlPUjBpazJOMjdqamVaaXh0Mk9JR1NMMXRTQ25PdXk3dncwWnhieHBUazBfSDMyX2xBVXVZb3Zoc2M4Y2NLckhKUTVOR25VejJBR1l0T2hrWVpMVkhCOTBSRWdwckh4NVVMYktrZXRIdThzczRVcUJJRFNuTGo1RVFPMTNpZmpRMzJv?oc=5",
-      "source": "The Argus",
-      "publishedAt": "2026-12-18T11:41:00.000Z",
-      "latestAt": "2026-12-18T11:41:00.000Z",
-      "firstSeenAt": "2026-12-18T16:09:59.722Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Argus"
-      ],
-      "score": 1.3
     },
     {
       "id": "4dbfe8579fc5",
@@ -1566,22 +1652,6 @@
       "score": 1.1
     },
     {
-      "id": "76f140aacc2d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Kmart Customers Hit by Data Breach As Hackers Access Emails and Purchase Histories",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM2VQMWRWRmtWX18xRUE2Y2NPM1g5TllNMUxiOURMdUxRNlJIOW9tdlpFNFl5TUI2cTU0V2NHeVB5RjQzMDdaR0ZERFV4VFU4WmN0QVV5NXVEMlpDM0JyV3Q5QTBVUnB3ZU9UYmZSdTd2VDhkeEtMVkVlZ0VPdzNTdUQ2bXhQQllQRG43VWxjbldleUdRTXhvWHE3bGJXRmFvZWtPWG5qMA?oc=5",
-      "source": "International Business Times, Singapore Edition",
-      "publishedAt": "2026-12-19T11:11:01.000Z",
-      "latestAt": "2026-12-19T11:11:01.000Z",
-      "firstSeenAt": "2026-12-19T11:27:48.924Z",
-      "outlets": 1,
-      "outletNames": [
-        "International Business Times, Singapore Edition"
-      ],
-      "score": 1
-    },
-    {
       "id": "04f24b41691d",
       "cat": "flights",
       "kind": "news",
@@ -1726,38 +1796,6 @@
         "Bushwick Daily"
       ],
       "score": 1
-    },
-    {
-      "id": "eb6ff227e943",
-      "cat": "flights",
-      "kind": "news",
-      "title": "LAX Ground Stop: 1 Radar Outage, Cause Still Unknown",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnFLbHJUY25XRXh0RUk0cnRjZ3lMZTRDOHgxd09VLTlYNHZ6b0xETHVIdXZUYktISWlqX0d2NUx2ZjMxYm9kbVo2M3lFVGdXcFh5NXJDdzUyRU00OXpuamJYZnRMbkV3eXZJVmZTZzdEYUtYVzlEQzFjWEZuTkxHemNmYmZ0ZGRTd0Zj?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-12-19T10:48:13.000Z",
-      "latestAt": "2026-12-19T10:48:13.000Z",
-      "firstSeenAt": "2026-12-19T11:27:48.924Z",
-      "outlets": 1,
-      "outletNames": [
-        "shattered.io"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "22764cffe806",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Personal data of Renfe customers stolen after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSDFYTTRwbks2ZFJjaHJGbU9JMDVGZVNDcC1LWGtmZVFYS1Y4ZzFZMnZud3FsZGwzaFZuajY3clcwNC1JdGFiT2lDMVY2a19DQ29pUlJZOTlZdFdIcWpBVnU5UkFnNkZ5X0pZVDN4eEo4UGNTbTlYSDEtUU9Ha1Y5S3pDSnMwNFFneHdHdXp3S05nRU9salZ4UUg2SjdNamR1US1qY3RrVHR6YW1zVFRJbkhDTWhSMHM?oc=5",
-      "source": "El Constitucional",
-      "publishedAt": "2026-12-19T10:35:00.000Z",
-      "latestAt": "2026-12-19T10:35:00.000Z",
-      "firstSeenAt": "2026-12-19T10:57:48.203Z",
-      "outlets": 1,
-      "outletNames": [
-        "El Constitucional"
-      ],
-      "score": 0.99
     },
     {
       "id": "de55f8c51edf",
