@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-19T17:28:45.947Z",
+  "buildTime": "2026-12-19T17:43:47.172Z",
   "etDate": "2026-12-19",
-  "etStamp": "2026-12-19 12:28 ET",
+  "etStamp": "2026-12-19 12:43 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -44,13 +44,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1176,
-  "lastSuccessAt": "2026-12-19T17:28:45.947Z",
+  "headlinesRead": 1166,
+  "lastSuccessAt": "2026-12-19T17:43:47.172Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 6,
-    "earth": 17,
-    "hacks": 43,
+    "flights": 7,
+    "earth": 18,
+    "hacks": 41,
     "grid": 7,
     "ai": 3,
     "internet": 6,
@@ -84,7 +84,13 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "RIL",
+          "hub": false,
+          "reason": "COMPACTED"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 2,
@@ -180,15 +186,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 877,
+      "count": 873,
       "error": null,
-      "lastOkAt": "2026-12-19T17:28:45.947Z"
+      "lastOkAt": "2026-12-19T17:43:47.172Z"
     },
     "bing": {
       "ok": true,
-      "count": 263,
+      "count": 257,
       "error": null,
-      "lastOkAt": "2026-12-19T17:28:45.947Z"
+      "lastOkAt": "2026-12-19T17:43:47.172Z"
     },
     "gdelt": {
       "ok": false,
@@ -200,37 +206,37 @@
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-19T17:28:45.947Z"
+      "lastOkAt": "2026-12-19T17:43:47.172Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T17:28:45.947Z"
+      "lastOkAt": "2026-12-19T17:43:47.172Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T17:28:45.947Z"
+      "lastOkAt": "2026-12-19T17:43:47.172Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T17:28:45.947Z"
+      "lastOkAt": "2026-12-19T17:43:47.172Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-19T17:28:45.947Z"
+      "lastOkAt": "2026-12-19T17:43:47.172Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T17:28:45.947Z"
+      "lastOkAt": "2026-12-19T17:43:47.172Z"
     },
     "x": {
       "ok": true,
@@ -243,13 +249,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-19T17:28:45.947Z"
+      "lastOkAt": "2026-12-19T17:43:47.172Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-19T17:28:45.947Z"
+      "lastOkAt": "2026-12-19T17:43:47.172Z"
     }
   },
   "stories": [
@@ -300,6 +306,29 @@
       }
     },
     {
+      "id": "sig:faa-stop:RIL:2026-12-19",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at RIL (COMPACTED)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-19T17:43:47.172Z",
+      "latestAt": "2026-12-19T17:43:47.172Z",
+      "firstSeenAt": "2026-12-19T17:43:47.172Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "RIL",
+        "hub": false,
+        "nationwide": false,
+        "reason": "COMPACTED"
+      }
+    },
+    {
       "id": "229c2f1fb0f5",
       "cat": "earth",
       "kind": "news",
@@ -318,6 +347,30 @@
       "score": 2.83,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
+    },
+    {
+      "id": "751e4f7020bd",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Spain's rail operator hit by cyberattack",
+      "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191",
+      "source": "CNA",
+      "publishedAt": "2026-12-18T18:30:00.000Z",
+      "latestAt": "2026-12-19T15:39:25.000Z",
+      "firstSeenAt": "2026-12-19T14:43:18.279Z",
+      "outlets": 9,
+      "outletNames": [
+        "CNA",
+        "The Straits Times",
+        "Gulf News",
+        "Barron's",
+        "RTL Today",
+        "Agence France-Presse",
+        "France 24",
+        "KMVU FOX 26 Medford",
+        "Jamaica Observer"
+      ],
+      "score": 2.76
     },
     {
       "id": "7a53a5c7d774",
@@ -340,46 +393,6 @@
         "San Gabriel Valley Tribune"
       ],
       "score": 2.75
-    },
-    {
-      "id": "44a6ed8cbf1d",
-      "cat": "flights",
-      "kind": "news",
-      "title": "All flights grounded at Los Angeles airport after radar glitch",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVEpiVC1LV0NFZVUtZzRxZXg0VXZjRWY3dkxGVnotUHE0bmtycDdmdFIzeHl1blBtaUxSZzY5VHlzU0ZRMDIxZU1BOXVQenk1aV9Nc28yUTB4TkFtckNzYm1weE1Xc0hTSFlydjN2NFdUX3RSRG5FYWtrU1RvZjNfSjRyaHhUQ1BGQzRxSG81OWZDZl85NGc4UGs3ZU9TUGtvMHZ3dkhJR0NtSDNQbm9NbjUzVHFyUk1oSExvZEMzd2tBTVZuMmx3ZFcyVjB0UdIB0wFBVV95cUxPR0N2a2ItaFJEbFBndm9Xbi1HVjFWMmFLelZDTEhqcTdHWEQ2VTVJNHVmQzZpajRybXNjMC1mcXNjRktIUVVscVZCNng4aXFxbXJyU29tbmRmYVJrQ3prTHZkUWlIQUNxVkZBRVpBRUN1NUxkdEhaTkFJTWRiempYZ3pVT2VpOVVyNUdXdENkMWZydjR4M19WOHZoTHZpZ0c0dnNualg2QUVoZzVLOEQ3Sm5jVnotZ2JTWkVlWnh5Z3A2eWlmaTJVVy1seEk5MFF0Zk4w?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-19T02:46:00.000Z",
-      "latestAt": "2026-12-19T06:01:00.000Z",
-      "firstSeenAt": "2026-12-19T03:57:06.278Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Times of India",
-        "Mehr News Agency"
-      ],
-      "score": 2.74
-    },
-    {
-      "id": "751e4f7020bd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Spain's rail operator hit by cyberattack",
-      "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191",
-      "source": "CNA",
-      "publishedAt": "2026-12-18T18:30:00.000Z",
-      "latestAt": "2026-12-19T15:39:25.000Z",
-      "firstSeenAt": "2026-12-19T14:43:18.279Z",
-      "outlets": 8,
-      "outletNames": [
-        "CNA",
-        "The Straits Times",
-        "Gulf News",
-        "Barron's",
-        "RTL Today",
-        "Agence France-Presse",
-        "France 24",
-        "KMVU FOX 26 Medford"
-      ],
-      "score": 2.65
     },
     {
       "id": "431fa60987d6",
@@ -505,22 +518,39 @@
       "score": 1.64
     },
     {
-      "id": "0a825e823b79",
-      "cat": "hacks",
+      "id": "44a6ed8cbf1d",
+      "cat": "flights",
       "kind": "news",
-      "title": "41,000 Nevadans affected by Nevada Health Link data breach",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1JxX3ZJVGZNUGwtN3pFZzR5MVNEcHpEci1Ma05uREZqSnpLSklzcDBlbnJuTExmS3haeFdodFZ5YUV6ajJubkN4VE1zVGw2a0Y2enZiZnJiQ0hsNlNZbTNzVy04Vml3U3EwbEVCM1Vvejh6akVvZzJMdWJwODQyVDBhemJBa1ZzbGVNTXlqYVE1WFJ4OW5XRko3bGdyaHc?oc=5",
-      "source": "The Nevada Independent",
-      "publishedAt": "2026-12-18T17:29:55.000Z",
-      "latestAt": "2026-12-19T00:12:45.000Z",
-      "firstSeenAt": "2026-12-19T02:11:30.732Z",
+      "title": "All flights grounded at Los Angeles airport after radar glitch",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVEpiVC1LV0NFZVUtZzRxZXg0VXZjRWY3dkxGVnotUHE0bmtycDdmdFIzeHl1blBtaUxSZzY5VHlzU0ZRMDIxZU1BOXVQenk1aV9Nc28yUTB4TkFtckNzYm1weE1Xc0hTSFlydjN2NFdUX3RSRG5FYWtrU1RvZjNfSjRyaHhUQ1BGQzRxSG81OWZDZl85NGc4UGs3ZU9TUGtvMHZ3dkhJR0NtSDNQbm9NbjUzVHFyUk1oSExvZEMzd2tBTVZuMmx3ZFcyVjB0UdIB0wFBVV95cUxPR0N2a2ItaFJEbFBndm9Xbi1HVjFWMmFLelZDTEhqcTdHWEQ2VTVJNHVmQzZpajRybXNjMC1mcXNjRktIUVVscVZCNng4aXFxbXJyU29tbmRmYVJrQ3prTHZkUWlIQUNxVkZBRVpBRUN1NUxkdEhaTkFJTWRiempYZ3pVT2VpOVVyNUdXdENkMWZydjR4M19WOHZoTHZpZ0c0dnNualg2QUVoZzVLOEQ3Sm5jVnotZ2JTWkVlWnh5Z3A2eWlmaTJVVy1seEk5MFF0Zk4w?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-19T02:46:00.000Z",
+      "latestAt": "2026-12-19T06:01:00.000Z",
+      "firstSeenAt": "2026-12-19T03:57:06.278Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Times of India",
+        "Mehr News Agency"
+      ],
+      "score": 2.74
+    },
+    {
+      "id": "842d70a7ecf0",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Radar problems force ground stop at LAX",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdG00TV84RlI5OUFZSXlhTmd4Yk1vMk9Nb1llWWVSSWNmMXlzSF85a3hKR18yTDVyS0Vfb3Y1TUl1T0JYNFV4RzNSeTFnbEw3TWhEUXlEVDlMcE9HZmpMNWt4WTJiX1A5WjEzcGdLcFdaRkg1RDd6STFVcFVBRkJyZmNsdG1lWDRM?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-19T07:42:00.000Z",
+      "latestAt": "2026-12-19T15:26:55.000Z",
+      "firstSeenAt": "2026-12-19T14:28:21.650Z",
       "outlets": 3,
       "outletNames": [
-        "The Nevada Independent",
-        "KRXI2",
-        "KLAS 8 News Now"
+        "Yahoo",
+        "NewsBreak: Local News & Alerts",
+        "KTLA"
       ],
-      "score": 2.21
+      "score": 2.29
     },
     {
       "id": "5d2acbff62f8",
@@ -594,21 +624,21 @@
       "score": 1.77
     },
     {
-      "id": "842d70a7ecf0",
-      "cat": "flights",
+      "id": "f5adac7327c3",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Radar problems force ground stop at LAX",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdG00TV84RlI5OUFZSXlhTmd4Yk1vMk9Nb1llWWVSSWNmMXlzSF85a3hKR18yTDVyS0Vfb3Y1TUl1T0JYNFV4RzNSeTFnbEw3TWhEUXlEVDlMcE9HZmpMNWt4WTJiX1A5WjEzcGdLcFdaRkg1RDd6STFVcFVBRkJyZmNsdG1lWDRM?oc=5",
+      "title": "Oxnard Union confirms data breach two weeks after cyberattack",
+      "url": "https://www.yahoo.com/news/us/articles/oxnard-union-confirms-data-breach-133056121.html",
       "source": "Yahoo",
-      "publishedAt": "2026-12-19T07:42:00.000Z",
-      "latestAt": "2026-12-19T07:42:56.000Z",
-      "firstSeenAt": "2026-12-19T14:28:21.650Z",
+      "publishedAt": "2026-12-19T05:31:00.000Z",
+      "latestAt": "2026-12-19T13:30:56.000Z",
+      "firstSeenAt": "2026-12-19T13:43:11.131Z",
       "outlets": 2,
       "outletNames": [
-        "Yahoo",
-        "NewsBreak: Local News & Alerts"
+        "Ventura County Star",
+        "Yahoo"
       ],
-      "score": 1.77
+      "score": 1.73
     },
     {
       "id": "91027ada2eea",
@@ -789,39 +819,6 @@
         "KRXI2"
       ],
       "score": 1.17
-    },
-    {
-      "id": "3f13c7c70aa7",
-      "cat": "weather",
-      "kind": "news",
-      "title": "US Natgas Advances 3% on Rising LNG Flows, Record Heat",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWWZ4UDNvSDkxSjU4SU0yZlBOU1dVNEJMSVlRaUV0WmUzNDhkYldYUF9vNUJERGkzM1ZNSUc1V19tbGtobDNaS1V0SE9tdEoyN2lUaEZKb0Q5YWZDSUFScmlNQ2lWN3M3NnlnX3RIOWFIOFlob0lBYm5WcWg0a21uNWRrbURJTk1jMGhv?oc=5",
-      "source": "EnergyNow.com",
-      "publishedAt": "2026-12-18T22:04:47.000Z",
-      "latestAt": "2026-12-18T22:04:47.000Z",
-      "firstSeenAt": "2026-12-19T08:27:44.439Z",
-      "outlets": 1,
-      "outletNames": [
-        "EnergyNow.com"
-      ],
-      "score": 1.16
-    },
-    {
-      "id": "f5adac7327c3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Oxnard Union confirms data breach two weeks after cyberattack",
-      "url": "https://www.yahoo.com/news/us/articles/oxnard-union-confirms-data-breach-133056121.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-19T05:31:00.000Z",
-      "latestAt": "2026-12-19T13:30:56.000Z",
-      "firstSeenAt": "2026-12-19T13:43:11.131Z",
-      "outlets": 2,
-      "outletNames": [
-        "Ventura County Star",
-        "Yahoo"
-      ],
-      "score": 1.73
     },
     {
       "id": "3b500c8216a0",
@@ -1072,6 +1069,25 @@
       "score": 1.28
     },
     {
+      "id": "fda6cce78717",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Magnitude 7.2 Earthquake Strikes off Japan’s Hokkaido",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGlHWTFZTnkzUEpLUFNrNWdJNVpvZlI3Z3p0YWQzakFnQjlwUEVuZkJtaDZDYkVxcEdlY0NoTnZvYmxxQXhpVnFKbkRjQ3AxLWRRd25BdzVsTURDVXhEdGZkMEdoZkZ0cnYyWnZEWm5FdktUMnNlSE9oWUJDa1VQYzdDcXRpdVphMG90REZGMUF2TjkxNjRGT28wa2I4b1lCc2FjVHBqc07SAa4BQVVfeXFMT2RjQnZONmNqTFhNbVM1U19mOVdmVkJmVWM2MmJLSGJLcU1HU3BEZjJXbklfSDQ2YVd2T0NyT3dwcHFxZmZqaGExYWhUckVGTE9pVXRldFR6cUVzT2FuUFlhR2ZCQjFUc0ZKVnM1ZWZMQXhiX3NZd25Lejg5cm1lMjJQTHV1NHFGa1pjNTd4aUpJRFZ0TDcwV0hTZ3dSUzBsbjNaNUx4bnUzQmU5T2pR?oc=5",
+      "source": "Al Arabiya English",
+      "publishedAt": "2026-12-18T19:21:27.000Z",
+      "latestAt": "2026-12-19T13:01:00.000Z",
+      "firstSeenAt": "2026-12-19T17:43:47.172Z",
+      "outlets": 2,
+      "outletNames": [
+        "Al Arabiya English",
+        "TVB"
+      ],
+      "score": 1.25,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "f1c1f5222612",
       "cat": "earth",
       "kind": "news",
@@ -1097,7 +1113,7 @@
       "url": "https://www.hindustantimes.com/world-news/81-us-govt-servers-korean-banks-japanese-firms-hit-chinese-ai-tool-artex-tied-to-cyberattacks-worldwide-101797679036158.html",
       "source": "Hindustan Times",
       "publishedAt": "2026-12-19T04:49:00.000Z",
-      "latestAt": "2026-12-19T04:58:00.000Z",
+      "latestAt": "2026-12-19T08:15:00.000Z",
       "firstSeenAt": "2026-12-19T13:28:09.392Z",
       "outlets": 1,
       "outletNames": [
@@ -1122,6 +1138,22 @@
       "score": 1.19,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
+    },
+    {
+      "id": "3f13c7c70aa7",
+      "cat": "weather",
+      "kind": "news",
+      "title": "US Natgas Advances 3% on Rising LNG Flows, Record Heat",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWWZ4UDNvSDkxSjU4SU0yZlBOU1dVNEJMSVlRaUV0WmUzNDhkYldYUF9vNUJERGkzM1ZNSUc1V19tbGtobDNaS1V0SE9tdEoyN2lUaEZKb0Q5YWZDSUFScmlNQ2lWN3M3NnlnX3RIOWFIOFlob0lBYm5WcWg0a21uNWRrbURJTk1jMGhv?oc=5",
+      "source": "EnergyNow.com",
+      "publishedAt": "2026-12-18T22:04:47.000Z",
+      "latestAt": "2026-12-18T22:04:47.000Z",
+      "firstSeenAt": "2026-12-19T08:27:44.439Z",
+      "outlets": 1,
+      "outletNames": [
+        "EnergyNow.com"
+      ],
+      "score": 1.16
     },
     {
       "id": "838f0453c2e3",
@@ -1202,6 +1234,22 @@
         "Blaze Media"
       ],
       "score": 1.1
+    },
+    {
+      "id": "878e064472df",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "After cyberattack, Premier Smith asks Albertans to watch out for follow-up scams",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMFk1SkpHOFlTQVhBeTA3STkwQXpnaXVCVXZjSWdobDZzRVZnV0R1Qm5jY1dhei03Uno3MHNzM0hyeEQ4TE5ycDNSbzBtUmJDLThiY2JicjdMRHRWS1Yya0JQRS0zNUxNUkV3SVZYVmZ3Y2lFbDZPMjJ1ZmF3OUdsY2IxbHJGQkZqS3dkeGJuVU9mRmlibDU1em5QUktWd2lwY3lnajNyaWF1VWkwUzJtRXpucw?oc=5",
+      "source": "Edmonton Journal",
+      "publishedAt": "2026-12-19T17:40:03.000Z",
+      "latestAt": "2026-12-19T17:40:03.000Z",
+      "firstSeenAt": "2026-12-19T17:43:47.172Z",
+      "outlets": 1,
+      "outletNames": [
+        "Edmonton Journal"
+      ],
+      "score": 1
     },
     {
       "id": "ae2e487a954e",
@@ -1341,7 +1389,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejNCeXRGQXpVU3BQVFNVd0JsZDU4Y0JRdjBZX21GTks2bTVpMmh0cGc1eHcwU2lIMF8waFEzUEVYUS1DTnFkczdqeWZhcVNEdEVDaG9ROElNbERvV0VFU0IxTWpxYV9IZWtTc0ttY0ZocE5Xb0dqTGV0ak1xdEZPeVNoakpfNWVE?oc=5",
       "source": "CT.GOV-Connecticut's Official State Website (.gov)",
       "publishedAt": "2026-12-19T14:33:19.000Z",
-      "latestAt": "2026-12-19T14:46:54.000Z",
+      "latestAt": "2026-12-19T17:33:57.000Z",
       "firstSeenAt": "2026-12-19T14:43:18.279Z",
       "outlets": 1,
       "outletNames": [
@@ -1492,6 +1540,22 @@
         "News9Live"
       ],
       "score": 1
+    },
+    {
+      "id": "5192339bdbff",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Jordy Visser sees 6- to 12-week rebound after market selloff as AI agents reshape outlook",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wRDVOWU11OGJFcjhDMkwzaXdLRmphV1VsN2tpSFQ0OXFxLTJNNUM3VFJnVWhkZlJjNktxd1JMUGZmcFF2RWw0ZzQ5M1dBRlpfMnZFYTlNQkk?oc=5",
+      "source": "www.tokenpost.com",
+      "publishedAt": "2026-12-19T17:20:25.000Z",
+      "latestAt": "2026-12-19T17:20:25.000Z",
+      "firstSeenAt": "2026-12-19T17:43:47.172Z",
+      "outlets": 1,
+      "outletNames": [
+        "www.tokenpost.com"
+      ],
+      "score": 0.99
     },
     {
       "id": "e0132ea4f6dc",
@@ -1740,38 +1804,6 @@
       "score": 0.93
     },
     {
-      "id": "7d23f334217e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "What's Happening in Small-Cap Stocks: Wendy’s Outlook, Kodak Fights Hackers, Puma’s Losses",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORi1PdmJfT2pESklVQ0t1eVRrTVM2TzVYRlhtSlB2VTNLV3VHV1M0eWV4dUdac2doelN4QUwzNVZuQlB1WVFHa0t6UnNFX2w4ODNmVDl2cWVmVlVrTjVmdzNNOWp1TzB0RVh5cTAzbHAxeGNRM2FTN0l5SFp2X1gyNWF4RzVhNmEyNzVZMlNjUk1reFJ6ZnRmM2JRczkxclRSVkFYY2VhUGkxcXNZb3gwTmlJWFlNamN2Tlc0?oc=5",
-      "source": "Oninvest",
-      "publishedAt": "2026-12-19T12:01:00.000Z",
-      "latestAt": "2026-12-19T12:01:00.000Z",
-      "firstSeenAt": "2026-12-19T16:13:32.678Z",
-      "outlets": 1,
-      "outletNames": [
-        "Oninvest"
-      ],
-      "score": 0.93
-    },
-    {
-      "id": "339607832728",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Maryland Launches Alternative Unemployment Filing Process Following Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3JPdGlpME0yamFIa19MRk5qVVNjWDNKUDc4dGFta3JGaGtVS2lJd0dUdmQ1b1I5ekRveUQxVmZ1bEc4U3d1dzBSVUlGaE9lRjZMOS1CWklSUVpNcFdZdmZVMEd3ZkRVSGZVVXN2LVZKdFI0UUI1dFlXUEM4enlnZWNBcWpra0Q1NFlmZnZnb25nSHJ2ZVVBMXRpV29LYnFCbDFsYlEzZ2U5elJyYjhtWW1n?oc=5",
-      "source": "The MoCo Show -",
-      "publishedAt": "2026-12-19T12:00:13.000Z",
-      "latestAt": "2026-12-19T12:00:13.000Z",
-      "firstSeenAt": "2026-12-19T16:13:32.678Z",
-      "outlets": 1,
-      "outletNames": [
-        "The MoCo Show -"
-      ],
-      "score": 0.93
-    },
-    {
       "id": "ac4b0c44b3d3",
       "cat": "markets",
       "kind": "news",
@@ -1882,22 +1914,6 @@
         "The Globe and Mail"
       ],
       "score": 0.82
-    },
-    {
-      "id": "46057bb666e2",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Crypto crash: Bitcoin down 60% from peak, $400 billion wiped out",
-      "url": "https://www.msn.com/en-in/money/general/crypto-crash-bitcoin-down-60-from-peak-400-billion-wiped-out/ar-AA2jTOeq",
-      "source": "NDTV Profit on MSN",
-      "publishedAt": "2026-12-18T19:52:19.000Z",
-      "latestAt": "2026-12-19T03:52:19.000Z",
-      "firstSeenAt": "2026-12-19T08:12:23.425Z",
-      "outlets": 1,
-      "outletNames": [
-        "NDTV Profit"
-      ],
-      "score": 0.79
     },
     {
       "id": "1a5fe374c55e",
