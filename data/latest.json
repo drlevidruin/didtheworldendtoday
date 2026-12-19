@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-19T02:11:30.732Z",
+  "buildTime": "2026-12-19T02:26:37.878Z",
   "etDate": "2026-12-18",
-  "etStamp": "2026-12-18 21:11 ET",
-  "score": 72,
+  "etStamp": "2026-12-18 21:26 ET",
+  "score": 78,
   "fired": [
     "flights",
     "hacks",
@@ -21,9 +21,14 @@
       "key": "quake",
       "label": "Quake M7 or more",
       "points": 12
+    },
+    {
+      "key": "faa",
+      "label": "Ground stop at a major hub",
+      "points": 6
     }
   ],
-  "change": 12,
+  "change": 18,
   "yesterday": {
     "date": "2026-12-17",
     "score": 60,
@@ -43,17 +48,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1180,
-  "lastSuccessAt": "2026-12-19T02:11:30.732Z",
+  "headlinesRead": 1218,
+  "lastSuccessAt": "2026-12-19T02:26:37.878Z",
   "rollingFallback": false,
   "cats": {
     "earth": 11,
+    "flights": 7,
+    "internet": 8,
     "hacks": 47,
-    "internet": 9,
     "weather": 4,
     "grid": 7,
     "sun": 4,
-    "flights": 6,
     "ai": 2,
     "germs": 4,
     "markets": 4,
@@ -84,7 +89,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "LAX",
+          "hub": true,
+          "reason": "equipment outage"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 1,
       "closures": 2,
@@ -182,15 +193,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 860,
+      "count": 902,
       "error": null,
-      "lastOkAt": "2026-12-19T02:11:30.732Z"
+      "lastOkAt": "2026-12-19T02:26:37.878Z"
     },
     "bing": {
       "ok": true,
-      "count": 283,
+      "count": 280,
       "error": null,
-      "lastOkAt": "2026-12-19T02:11:30.732Z"
+      "lastOkAt": "2026-12-19T02:26:37.878Z"
     },
     "gdelt": {
       "ok": false,
@@ -202,37 +213,37 @@
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-19T02:11:30.732Z"
+      "lastOkAt": "2026-12-19T02:26:37.878Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-19T02:11:30.732Z"
+      "lastOkAt": "2026-12-19T02:26:37.878Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T02:11:30.732Z"
+      "lastOkAt": "2026-12-19T02:26:37.878Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T02:11:30.732Z"
+      "lastOkAt": "2026-12-19T02:26:37.878Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-19T02:11:30.732Z"
+      "lastOkAt": "2026-12-19T02:26:37.878Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T02:11:30.732Z"
+      "lastOkAt": "2026-12-19T02:26:37.878Z"
     },
     "x": {
       "ok": true,
@@ -243,15 +254,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-19T02:11:30.732Z"
+      "lastOkAt": "2026-12-19T02:26:37.878Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-19T02:11:30.732Z"
+      "lastOkAt": "2026-12-19T02:26:37.878Z"
     }
   },
   "stories": [
@@ -306,6 +317,53 @@
       "quietReason": "quake M6.5 or more"
     },
     {
+      "id": "sig:faa-stop:LAX:2026-12-18",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at LAX (equipment outage)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-19T02:26:37.878Z",
+      "latestAt": "2026-12-19T02:26:37.878Z",
+      "firstSeenAt": "2026-12-19T02:26:37.878Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "LAX",
+        "hub": true,
+        "nationwide": false,
+        "reason": "equipment outage"
+      }
+    },
+    {
+      "id": "bb54f3ab2e84",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Reservation app Resy back online after major outage",
+      "url": "https://www.wwltv.com/article/news/nation-world/reservation-app-resy-service-restored/507-93717882-966b-4d50-83d2-80ed14db1e31",
+      "source": "WWL-TV",
+      "publishedAt": "2026-12-18T07:27:00.000Z",
+      "latestAt": "2026-12-18T22:57:02.000Z",
+      "firstSeenAt": "2026-12-18T22:41:00.641Z",
+      "outlets": 9,
+      "outletNames": [
+        "WWL-TV",
+        "9news.com",
+        "WQAD",
+        "THV11",
+        "KGW",
+        "fox61.com",
+        "13WMAZ",
+        "WKYC",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 4.36
+    },
+    {
       "id": "0e14a50869ff",
       "cat": "hacks",
       "kind": "news",
@@ -323,29 +381,6 @@
         "WOSU Public Media"
       ],
       "score": 4.19
-    },
-    {
-      "id": "bb54f3ab2e84",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Reservation app Resy back online after major outage",
-      "url": "https://www.wwltv.com/article/news/nation-world/reservation-app-resy-service-restored/507-93717882-966b-4d50-83d2-80ed14db1e31",
-      "source": "WWL-TV",
-      "publishedAt": "2026-12-18T07:27:00.000Z",
-      "latestAt": "2026-12-18T22:33:20.000Z",
-      "firstSeenAt": "2026-12-18T22:41:00.641Z",
-      "outlets": 8,
-      "outletNames": [
-        "WWL-TV",
-        "9news.com",
-        "WQAD",
-        "THV11",
-        "KGW",
-        "fox61.com",
-        "13WMAZ",
-        "WKYC"
-      ],
-      "score": 4.18
     },
     {
       "id": "99380d5dd4c4",
@@ -512,26 +547,6 @@
       "score": 2.21
     },
     {
-      "id": "91346d5a9015",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Niles citywide power outage caused by fire at substation: Mayor",
-      "url": "https://www.yahoo.com/news/articles/niles-experiencing-citywide-outage-mayor-152449413.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-18T07:24:00.000Z",
-      "latestAt": "2026-12-18T17:26:14.000Z",
-      "firstSeenAt": "2026-12-18T17:40:16.786Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "WFMJ",
-        "WKBN.com"
-      ],
-      "score": 2.14,
-      "quiet": true,
-      "quietReason": "headline mentions fire"
-    },
-    {
       "id": "5ed8f18d405b",
       "cat": "earth",
       "kind": "news",
@@ -660,6 +675,26 @@
         "Yahoo"
       ],
       "score": 2.4
+    },
+    {
+      "id": "91346d5a9015",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Niles citywide power outage caused by fire at substation: Mayor",
+      "url": "https://www.yahoo.com/news/articles/niles-experiencing-citywide-outage-mayor-152449413.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-18T07:24:00.000Z",
+      "latestAt": "2026-12-18T17:26:14.000Z",
+      "firstSeenAt": "2026-12-18T17:40:16.786Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "WFMJ",
+        "WKBN.com"
+      ],
+      "score": 2.14,
+      "quiet": true,
+      "quietReason": "headline mentions fire"
     },
     {
       "id": "bf58f1d31fc5",
@@ -850,23 +885,6 @@
       "score": 1.68
     },
     {
-      "id": "267ece9a8ee4",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Product Air Publishes Winter Safety Guide on Why Space Heaters Trip Circuit Breakers",
-      "url": "https://www.usatoday.com/press-release/story/62899/product-air-publishes-winter-safety-guide-on-why-space-heaters-trip-circuit-breakers/",
-      "source": "USA TODAY",
-      "publishedAt": "2026-12-18T06:45:00.000Z",
-      "latestAt": "2026-12-18T15:50:02.000Z",
-      "firstSeenAt": "2026-12-18T16:55:33.825Z",
-      "outlets": 2,
-      "outletNames": [
-        "USA TODAY",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.66
-    },
-    {
       "id": "3ca1c6228cd9",
       "cat": "hacks",
       "kind": "news",
@@ -931,7 +949,7 @@
       "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-drops-identity-verification-provider-175203087.html",
       "source": "Yahoo Finance",
       "publishedAt": "2026-12-18T09:53:00.000Z",
-      "latestAt": "2026-12-18T20:33:34.000Z",
+      "latestAt": "2026-12-19T01:10:00.000Z",
       "firstSeenAt": "2026-12-18T18:55:31.366Z",
       "outlets": 4,
       "outletNames": [
@@ -1154,6 +1172,23 @@
       "quietReason": "quake M6.5 or more"
     },
     {
+      "id": "98a537d393cb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kentucky joins $59 million AT&T data breach settlement",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORXVyLUw3UGVYVzRvMWxRM1JxYUlpOFRHX0Y5aFhMajM3dVN0UkI3Si1McWFJdU5xRnduVWFYQ2tsUGNKZ1h3TUo0TDNCZ0ZDdXRWZTVVR3NBbWc4ZW9Bb2pDRmNyR193dmJuaHNtSkdWM0Q0NjFlUElpTWlFcEs3VXBVUW5uckxidWpwbFYweVg1cW5KQlVhSzJZTXBiTnUtOVQ1Tjl3MlJzZm1HSWI4a2liVnoxbUxNclViSXh5bUMxaWtmb0xmT1dNb29oWWkwcXpXcw?oc=5",
+      "source": "Kentucky Today",
+      "publishedAt": "2026-12-18T21:25:00.000Z",
+      "latestAt": "2026-12-19T02:08:00.000Z",
+      "firstSeenAt": "2026-12-19T02:26:37.878Z",
+      "outlets": 2,
+      "outletNames": [
+        "Kentucky Today",
+        "WKYT"
+      ],
+      "score": 1.83
+    },
+    {
       "id": "d65b83920f17",
       "cat": "hacks",
       "kind": "news",
@@ -1320,6 +1355,23 @@
       "outletNames": [
         "Yahoo",
         "unchainedcrypto.com"
+      ],
+      "score": 1.66
+    },
+    {
+      "id": "267ece9a8ee4",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Product Air Publishes Winter Safety Guide on Why Space Heaters Trip Circuit Breakers",
+      "url": "https://www.usatoday.com/press-release/story/62899/product-air-publishes-winter-safety-guide-on-why-space-heaters-trip-circuit-breakers/",
+      "source": "USA TODAY",
+      "publishedAt": "2026-12-18T06:45:00.000Z",
+      "latestAt": "2026-12-18T15:50:02.000Z",
+      "firstSeenAt": "2026-12-18T16:55:33.825Z",
+      "outlets": 2,
+      "outletNames": [
+        "USA TODAY",
+        "NewsBreak: Local News & Alerts"
       ],
       "score": 1.66
     },
@@ -1827,22 +1879,6 @@
       "quietReason": "headline mentions tsunami"
     },
     {
-      "id": "f4db1eef7b84",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft Security Scan Triggered Major Azure Outage",
-      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-18T04:54:00.000Z",
-      "latestAt": "2026-12-18T04:54:00.000Z",
-      "firstSeenAt": "2026-12-18T13:24:44.533Z",
-      "outlets": 1,
-      "outletNames": [
-        "SecurityWeek"
-      ],
-      "score": 1.2
-    },
-    {
       "id": "66b1cab781b0",
       "cat": "weather",
       "kind": "news",
@@ -1857,22 +1893,6 @@
         "The Guardian"
       ],
       "score": 1.2
-    },
-    {
-      "id": "a2130bb97acf",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Britain faces record year of cyber attacks after Andy Burnham warned dangerous AI incident 'weeks away'",
-      "url": "https://www.gbnews.com/tech/britain-cyber-attacks-andy-burnham-ai-incident",
-      "source": "GB News",
-      "publishedAt": "2026-12-18T10:50:00.000Z",
-      "latestAt": "2026-12-18T10:50:00.000Z",
-      "firstSeenAt": "2026-12-18T19:40:32.560Z",
-      "outlets": 1,
-      "outletNames": [
-        "GB News"
-      ],
-      "score": 1.19
     },
     {
       "id": "895c48280ebc",
@@ -2009,7 +2029,7 @@
       "title": "Moulivakkam Rescue Drone Returns: Skywatch Helps Track Tiger Escaped from Vandalur Zoo",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15b2ZFTzhPNjVtWWNfaTVkNUtDV3Jfci1fOGpQckR1Nm81dm11RDNtcDQ0TDdkQkRCN0NJYXBPa2x4cEZBNkNhU1lqNGFFMmRlQTZuajZ6eC1fdEJZMkM0YVdIR01zeFNNcGNRb2dtbHhLemFQc1VIQ0JiNA?oc=5",
       "source": "LiveChennai",
-      "publishedAt": "2026-12-18T08:33:58.000Z",
+      "publishedAt": "2026-12-18T08:33:36.000Z",
       "latestAt": "2026-12-18T23:54:27.000Z",
       "firstSeenAt": "2026-12-19T00:56:32.866Z",
       "outlets": 1,
