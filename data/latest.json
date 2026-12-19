@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-19T04:26:54.865Z",
+  "buildTime": "2026-12-19T04:42:00.379Z",
   "etDate": "2026-12-18",
-  "etStamp": "2026-12-18 23:26 ET",
+  "etStamp": "2026-12-18 23:42 ET",
   "score": 78,
   "fired": [
     "flights",
@@ -48,16 +48,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1249,
-  "lastSuccessAt": "2026-12-19T04:26:54.865Z",
+  "headlinesRead": 1256,
+  "lastSuccessAt": "2026-12-19T04:42:00.379Z",
   "rollingFallback": false,
   "cats": {
-    "earth": 13,
+    "earth": 14,
     "internet": 9,
     "flights": 9,
     "hacks": 44,
     "weather": 3,
-    "grid": 6,
+    "grid": 5,
     "sun": 4,
     "ai": 2,
     "germs": 4,
@@ -137,8 +137,8 @@
         {
           "id": "zoom",
           "name": "Zoom",
-          "indicator": "minor",
-          "description": "Partially Degraded Service"
+          "indicator": "none",
+          "description": "All Systems Operational"
         },
         {
           "id": "coinbase",
@@ -185,57 +185,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 932,
+      "count": 936,
       "error": null,
-      "lastOkAt": "2026-12-19T04:26:54.865Z"
+      "lastOkAt": "2026-12-19T04:42:00.379Z"
     },
     "bing": {
       "ok": true,
-      "count": 280,
+      "count": 283,
       "error": null,
-      "lastOkAt": "2026-12-19T04:26:54.865Z"
+      "lastOkAt": "2026-12-19T04:42:00.379Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-18T21:25:50.382Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-19T04:26:54.865Z"
+      "lastOkAt": "2026-12-19T04:42:00.379Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-19T04:26:54.865Z"
+      "lastOkAt": "2026-12-19T04:42:00.379Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T04:26:54.865Z"
+      "lastOkAt": "2026-12-19T04:42:00.379Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T04:26:54.865Z"
+      "lastOkAt": "2026-12-19T04:42:00.379Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T04:26:54.865Z"
+      "lastOkAt": "2026-12-19T04:42:00.379Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-19T04:26:54.865Z"
+      "lastOkAt": "2026-12-19T04:42:00.379Z"
     },
     "x": {
       "ok": true,
@@ -248,13 +248,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-19T04:26:54.865Z"
+      "lastOkAt": "2026-12-19T04:42:00.379Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-19T04:26:54.865Z"
+      "lastOkAt": "2026-12-19T04:42:00.379Z"
     }
   },
   "stories": [
@@ -358,6 +358,44 @@
       }
     },
     {
+      "id": "14449d5e4179",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
+      "url": "https://www.yahoo.com/news/us/articles/faa-imposes-ground-stop-los-023422976.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-18T13:34:00.000Z",
+      "latestAt": "2026-12-19T04:29:00.000Z",
+      "firstSeenAt": "2026-12-19T02:49:15.818Z",
+      "outlets": 21,
+      "outletNames": [
+        "Yahoo",
+        "U.S. News & World Report",
+        "Reuters",
+        "Investing.com",
+        "ABC7 KABC",
+        "TradingView",
+        "cedarnews.net",
+        "Breakingthenews.net",
+        "ABC7 Los Angeles",
+        "The Mighty 790 KFGO",
+        "CBS News",
+        "The Economic Times",
+        "NBC Los Angeles",
+        "Hindustan Times",
+        "Demokratis.co.id",
+        "News Mobile",
+        "Daijiworld",
+        "KarloBag.eu",
+        "www.marketscreener.com",
+        "News24",
+        "Los Angeles Times"
+      ],
+      "trending": 500,
+      "trendTerm": "lax ground stop",
+      "score": 4.2
+    },
+    {
       "id": "99380d5dd4c4",
       "cat": "hacks",
       "kind": "news",
@@ -412,42 +450,6 @@
       "score": 4.19
     },
     {
-      "id": "14449d5e4179",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
-      "url": "https://www.yahoo.com/news/us/articles/faa-imposes-ground-stop-los-023422976.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-18T13:34:00.000Z",
-      "latestAt": "2026-12-19T04:01:51.000Z",
-      "firstSeenAt": "2026-12-19T02:49:15.818Z",
-      "outlets": 19,
-      "outletNames": [
-        "Yahoo",
-        "U.S. News & World Report",
-        "Reuters",
-        "Investing.com",
-        "ABC7 KABC",
-        "TradingView",
-        "cedarnews.net",
-        "Breakingthenews.net",
-        "ABC7 Los Angeles",
-        "The Mighty 790 KFGO",
-        "CBS News",
-        "The Economic Times",
-        "NBC Los Angeles",
-        "Hindustan Times",
-        "Demokratis.co.id",
-        "News Mobile",
-        "Daijiworld",
-        "KarloBag.eu",
-        "www.marketscreener.com"
-      ],
-      "trending": 500,
-      "trendTerm": "lax ground stop",
-      "score": 4.09
-    },
-    {
       "id": "77258b595fb2",
       "cat": "earth",
       "kind": "news",
@@ -457,7 +459,7 @@
       "publishedAt": "2026-12-18T05:11:00.000Z",
       "latestAt": "2026-12-19T03:52:02.000Z",
       "firstSeenAt": "2026-12-19T03:57:06.278Z",
-      "outlets": 13,
+      "outlets": 14,
       "outletNames": [
         "firstcoastnews.com",
         "Toronto Star",
@@ -471,9 +473,10 @@
         "The Batesville Daily Guard",
         "The Economic Times",
         "CNA",
-        "Herald Bulletin"
+        "Herald Bulletin",
+        "AP News"
       ],
-      "score": 4.08,
+      "score": 4.18,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
     },
@@ -505,7 +508,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV3NMSFNBTHVPdGRzS3R1T2szdGg5b3U5Nll5T0RhU25aRlhxV0FqZ1hSSmN5cjJCaXJMT2lVU2hESWhPb1F1QXo4VndVQmVtQ3VReUNtbmtoclE0Z0FqMTU3dHI3cEtLTTF1djdaQ3JUWDJOSnU0RWdXOXhYbFdFSnMzT3hPYWhoUkFUZHVvM2M2VmZJQ1hWOWpITV9tT2dma0dnY0FCb3M0ZE5LMXUyYzF5djgyd2xPSDVmVExaRjlmODhxMzBSNWVKcnZhQ2Ni?oc=5",
       "source": "KTBS 3",
       "publishedAt": "2026-12-18T16:45:00.000Z",
-      "latestAt": "2026-12-18T16:45:00.000Z",
+      "latestAt": "2026-12-18T16:59:07.000Z",
       "firstSeenAt": "2026-12-18T16:55:33.825Z",
       "outlets": 2,
       "outletNames": [
@@ -679,21 +682,25 @@
       "quietReason": "quake M6.5 or more"
     },
     {
-      "id": "4b944673c718",
+      "id": "cb4e213ad760",
       "cat": "earth",
       "kind": "news",
-      "title": "A Massive Earthquake Is Coming for New Zealand, Scientists Say—and It Could Devastate the South Island",
-      "url": "https://www.popularmechanics.com/science/environment/a74739050/new-zealand-alpine-fault/",
-      "source": "Popular Mechanics",
-      "publishedAt": "2026-12-18T11:53:00.000Z",
-      "latestAt": "2026-12-18T19:54:00.000Z",
-      "firstSeenAt": "2026-12-18T20:25:37.290Z",
-      "outlets": 2,
+      "title": "Japan issues megaquake advisory after 7.4-magnitude quake off Hokkaido",
+      "url": "https://www.msn.com/en-in/news/other/japan-issues-megaquake-advisory-after-7-4-magnitude-quake-off-hokkaido/ar-AA2jUiJU",
+      "source": "The Tribune on MSN",
+      "publishedAt": "2026-12-18T11:49:00.000Z",
+      "latestAt": "2026-12-18T22:34:31.000Z",
+      "firstSeenAt": "2026-12-18T22:56:04.720Z",
+      "outlets": 4,
       "outletNames": [
-        "Popular Mechanics",
-        "Yahoo"
+        "Geo News",
+        "ABC News & Headlines – Australian Broadcasting Corporation",
+        "The Tribune on MSN",
+        "National Herald"
       ],
-      "score": 2.4
+      "score": 2.44,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "8becd6bd9d2e",
@@ -732,23 +739,6 @@
       "score": 2.14,
       "quiet": true,
       "quietReason": "headline mentions fire"
-    },
-    {
-      "id": "5615bd0c2de9",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA Grounds Flights at LAX After Partial Radar Outage",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HZTdpUmRTbjY3UEhzelFra0JVQTZ5RU5seWdLT0l3YjlTYzd4eW1VUzRSbEFnY05lMEVDS1JzSk5rRnFpbkgxNUhNVENTRXhuMVBiYnF6NGpwYXU1YkJfSlpDVTMyTHl4d0Nia1p6Qm53QQ?oc=5",
-      "source": "BeritaJejaring.co.id",
-      "publishedAt": "2026-12-19T03:25:36.000Z",
-      "latestAt": "2026-12-19T03:39:10.000Z",
-      "firstSeenAt": "2026-12-19T03:42:05.443Z",
-      "outlets": 2,
-      "outletNames": [
-        "BeritaJejaring.co.id",
-        "Limapagi"
-      ],
-      "score": 1.99
     },
     {
       "id": "bf58f1d31fc5",
@@ -871,23 +861,6 @@
       "score": 1.72
     },
     {
-      "id": "1f301d0ff43b",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Thousands of home batteries helped California avert rolling blackouts",
-      "url": "https://www.thecooldown.com/green-tech/california-home-batteries-prevent-rolling-blackouts/",
-      "source": "The Cool Down",
-      "publishedAt": "2026-12-18T04:32:00.000Z",
-      "latestAt": "2026-12-18T12:32:00.000Z",
-      "firstSeenAt": "2026-12-18T13:39:34.401Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Cool Down",
-        "Yahoo"
-      ],
-      "score": 1.7
-    },
-    {
       "id": "943d456bbfda",
       "cat": "internet",
       "kind": "news",
@@ -901,6 +874,41 @@
       "outletNames": [
         "Yahoo Finance",
         "The Motley Fool on MSN"
+      ],
+      "score": 1.69
+    },
+    {
+      "id": "5615bd0c2de9",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Grounds LAX Flights After Partial Radar Outage",
+      "url": "https://ijr.com/discover/faa-grounds-lax-flights-after-partial-radar-outage-96c6497c",
+      "source": "Independent Journal Review",
+      "publishedAt": "2026-12-18T07:00:00.000Z",
+      "latestAt": "2026-12-19T03:39:10.000Z",
+      "firstSeenAt": "2026-12-19T03:42:05.443Z",
+      "outlets": 3,
+      "outletNames": [
+        "BeritaJejaring.co.id",
+        "Limapagi",
+        "Independent Journal Review"
+      ],
+      "score": 1.69
+    },
+    {
+      "id": "a27950ce483f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Big Boom AJ Talks Travel Issues Surrounding AEW Full Gear 2026 After FAA Ground Stop",
+      "url": "https://sports.yahoo.com/wrestling/articles/big-boom-aj-talks-travel-133000581.html",
+      "source": "Yahoo Sports",
+      "publishedAt": "2026-12-18T05:30:00.000Z",
+      "latestAt": "2026-12-18T13:30:00.000Z",
+      "firstSeenAt": "2026-12-18T14:54:48.039Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo Sports",
+        "Wrestling Inc."
       ],
       "score": 1.69
     },
@@ -1069,24 +1077,21 @@
       "score": 2.41
     },
     {
-      "id": "cb4e213ad760",
+      "id": "4b944673c718",
       "cat": "earth",
       "kind": "news",
-      "title": "Japan issues megaquake advisory after 7.4-magnitude quake off Hokkaido",
-      "url": "https://www.msn.com/en-in/news/other/japan-issues-megaquake-advisory-after-7-4-magnitude-quake-off-hokkaido/ar-AA2jUiJU",
-      "source": "The Tribune on MSN",
-      "publishedAt": "2026-12-18T18:02:00.000Z",
-      "latestAt": "2026-12-18T22:34:31.000Z",
-      "firstSeenAt": "2026-12-18T22:56:04.720Z",
-      "outlets": 3,
+      "title": "A Massive Earthquake Is Coming for New Zealand, Scientists Say—and It Could Devastate the South Island",
+      "url": "https://www.popularmechanics.com/science/environment/a74739050/new-zealand-alpine-fault/",
+      "source": "Popular Mechanics",
+      "publishedAt": "2026-12-18T11:53:00.000Z",
+      "latestAt": "2026-12-18T19:54:00.000Z",
+      "firstSeenAt": "2026-12-18T20:25:37.290Z",
+      "outlets": 2,
       "outletNames": [
-        "Geo News",
-        "ABC News & Headlines – Australian Broadcasting Corporation",
-        "The Tribune on MSN"
+        "Popular Mechanics",
+        "Yahoo"
       ],
-      "score": 2.37,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
+      "score": 2.4
     },
     {
       "id": "c513d052bcbc",
@@ -1315,23 +1320,6 @@
       "score": 1.7
     },
     {
-      "id": "a27950ce483f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Big Boom AJ Talks Travel Issues Surrounding AEW Full Gear 2026 After FAA Ground Stop",
-      "url": "https://sports.yahoo.com/wrestling/articles/big-boom-aj-talks-travel-133000581.html",
-      "source": "Yahoo Sports",
-      "publishedAt": "2026-12-18T05:30:00.000Z",
-      "latestAt": "2026-12-18T13:30:00.000Z",
-      "firstSeenAt": "2026-12-18T14:54:48.039Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Sports",
-        "Wrestling Inc."
-      ],
-      "score": 1.69
-    },
-    {
       "id": "ecf19a134c69",
       "cat": "grid",
       "kind": "news",
@@ -1483,6 +1471,23 @@
         "AOL.com"
       ],
       "score": 1.57
+    },
+    {
+      "id": "ffbce64c1c2b",
+      "cat": "markets",
+      "kind": "news",
+      "title": "U.S. cannabis stocks plunge 20% after judge rejects non-medical rescheduling",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-cannabis-stocks-plunge-20-221117196.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-18T14:11:00.000Z",
+      "latestAt": "2026-12-18T21:43:05.000Z",
+      "firstSeenAt": "2026-12-19T04:42:00.379Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo Finance",
+        "Investing.com"
+      ],
+      "score": 1.52
     },
     {
       "id": "79c04f7fb72c",
@@ -1907,6 +1912,24 @@
       "score": 1.21
     },
     {
+      "id": "b54bc8af1126",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Japan cautions of possible major quake after 7.2 tremor off Hokkaido",
+      "url": "https://www.msn.com/en-ph/news/other/japan-cautions-of-possible-major-quake-after-72-tremor-off-hokkaido/ar-AA2jUdtq",
+      "source": "Cebu Daily News on MSN",
+      "publishedAt": "2026-12-18T20:16:00.000Z",
+      "latestAt": "2026-12-18T20:16:00.000Z",
+      "firstSeenAt": "2026-12-19T04:42:00.379Z",
+      "outlets": 1,
+      "outletNames": [
+        "Cebu Daily News on MSN"
+      ],
+      "score": 1.2,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "bb0cd0e1264c",
       "cat": "weather",
       "kind": "news",
@@ -1923,6 +1946,22 @@
       "score": 1.2
     },
     {
+      "id": "46057bb666e2",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Crypto Crash: Bitcoin Down 60% From Peak, $400 Billion Wiped Out",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbTAyRzhMWkpkbEk3a0hYZGtwOGpYbncwU21tckQwYWxPX05icGdrWDVtcE5MM2JIbmVJSlJZTmpUakZwLXdOOEhSTWFGYXl0VVY2M1Fxc1EyUHhackhEZlJoNWZHeWlBTTBGWnpVZE5nd3FCUDJ4dnVmU05jRHN1SnNyb0tIQS1MRmFNdXEwdmhBS2RTNDBwQ0RTNnRfd3JHeVI2bG5LZ9IBrwFBVV95cUxOaWVCQzlnbGZPVUwwMEFGcHBROFZ4S05DUU45UnlFS2hlbjlCeWtFYlVBUXZMSHdFZEJyeDdkRnloREM3b1dIX2ZaZkRYaHdvTkg3enlqSnZpMEZPc1FwSEExZ0k5Yno4aU9iS1E2d1JOd2xsazEyX3pZaE01ZDE3Ym9tc2FadzNOeC0zQzhKZ2tQY1ZvR0ROV2ItU2loV1gtY05DTVduTU5zSnN2UXdn?oc=5",
+      "source": "NDTV Profit",
+      "publishedAt": "2026-12-19T03:52:19.000Z",
+      "latestAt": "2026-12-19T03:52:19.000Z",
+      "firstSeenAt": "2026-12-19T04:42:00.379Z",
+      "outlets": 1,
+      "outletNames": [
+        "NDTV Profit"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "de55f8c51edf",
       "cat": "sun",
       "kind": "news",
@@ -1937,38 +1976,6 @@
         "SSBCrack"
       ],
       "score": 0.99
-    },
-    {
-      "id": "895c48280ebc",
-      "cat": "markets",
-      "kind": "news",
-      "title": "KTLEV.E Trading Suspended Under BIST Circuit-Breaker Application",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzhhUGd5c0FXY1E3OU1aclVGR3pJc3ZRb1JJYXRObzVxZUZZYnJIaUJMX3FlUnN0ekd5MGs0MHFVVmltSkxudVpsaUFlYWVuTjQ3amZRTUJaQkxROUZxUW1wNW01S1RSWDlEOUN3My1LVWpHNWk3ZnNOUnRleFY5R3l5Y3BlOUxtb25qWnFrSXVReWNJdUM0XzRmVm5yLW1ybHU2M0VpeFJtYmY2aFdocHBXN3ljaXFaemtWdnZIdlFwSDN5RGJHMTNiOFZEekFqb0hSbnNueWE2NFRWc0E?oc=5",
-      "source": "The Globe and Mail",
-      "publishedAt": "2026-12-19T00:08:31.000Z",
-      "latestAt": "2026-12-19T00:08:31.000Z",
-      "firstSeenAt": "2026-12-19T00:56:32.866Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Globe and Mail"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "ac4b0c44b3d3",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Cannabis Stocks Plunge as Hopes for Broad Tax Relief Fade",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQTZtMXJfUldVeWhac3V6Ri1GRDBpcWttWUhHMzV4eEdUYk1Ea3pZQlVVUXpnR2U4bGxacFNxX09PSHhMelRacnJ6SHBUTVVBWV9aZ0lyY204bndkVkpfWF9mUjZwTGdmM0gwVXNUMmFsT0l1R1NrT2JNTF96cm9OV054bV9sVWhv?oc=5",
-      "source": "Barron's",
-      "publishedAt": "2026-12-19T00:36:00.000Z",
-      "latestAt": "2026-12-19T00:36:00.000Z",
-      "firstSeenAt": "2026-12-19T04:26:54.865Z",
-      "outlets": 1,
-      "outletNames": [
-        "Barron's"
-      ],
-      "score": 0.94
     },
     {
       "id": "a59b7847f846",
