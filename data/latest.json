@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-20T04:30:15.433Z",
+  "buildTime": "2026-12-20T04:45:31.413Z",
   "etDate": "2026-12-19",
-  "etStamp": "2026-12-19 23:30 ET",
+  "etStamp": "2026-12-19 23:45 ET",
   "score": 68,
   "fired": [
     "flights",
@@ -48,16 +48,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1060,
-  "lastSuccessAt": "2026-12-20T04:30:15.433Z",
+  "headlinesRead": 890,
+  "lastSuccessAt": "2026-12-20T04:45:31.413Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 8,
+    "flights": 7,
     "hacks": 46,
     "internet": 4,
     "earth": 9,
     "grid": 13,
-    "germs": 5,
+    "germs": 6,
     "weather": 4,
     "sun": 4,
     "markets": 3,
@@ -179,20 +179,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 785,
-      "error": null,
-      "lastOkAt": "2026-12-20T04:30:15.433Z"
+      "count": 607,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 23 of 26 queries)",
+      "lastOkAt": "2026-12-20T04:45:31.413Z"
     },
     "bing": {
       "ok": true,
-      "count": 236,
+      "count": 244,
       "error": null,
-      "lastOkAt": "2026-12-20T04:30:15.433Z"
+      "lastOkAt": "2026-12-20T04:45:31.413Z"
     },
     "gdelt": {
       "ok": false,
@@ -204,56 +204,55 @@
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-20T04:30:15.433Z"
+      "lastOkAt": "2026-12-20T04:45:31.413Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T04:30:15.433Z"
+      "lastOkAt": "2026-12-20T04:45:31.413Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T04:30:15.433Z"
+      "lastOkAt": "2026-12-20T04:45:31.413Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T04:30:15.433Z"
+      "lastOkAt": "2026-12-20T04:45:31.413Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T04:30:15.433Z"
+      "lastOkAt": "2026-12-20T04:45:31.413Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T04:30:15.433Z"
+      "lastOkAt": "2026-12-20T04:45:31.413Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T03:30:20.655Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-20T04:45:31.413Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T04:30:15.433Z"
+      "lastOkAt": "2026-12-20T04:45:31.413Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T04:30:15.433Z"
+      "lastOkAt": "2026-12-20T04:45:31.413Z"
     }
   },
   "stories": [
@@ -594,24 +593,6 @@
       "score": 2.29
     },
     {
-      "id": "a4204f7c2bc9",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA issues ground stop at LAX amid busy holiday travel",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XUENpci16dmNiRThIYWJESG4wc19WWjFDWGJMeklRelBJRUFnTFFybjZUQjg3MVN2UVktNjl5T3NOanVlMkxvX1lnbWZlY3FadWU4ajA5VFF1dFlO0gFiQVVfeXFMUDVwZXZvWFM0QmdoWmsxYmRzWTd3WlN6MjcyTjNSTlZKX3RmUDlGVFd3SVRnZHNwekdqaEJ6bUxnbHNkcEFKUnRJRE1hOUlkZDRxeFBlNkdyRGc1WHBlTkUtWGc?oc=5",
-      "source": "FOX 11 Los Angeles",
-      "publishedAt": "2026-12-19T04:35:00.000Z",
-      "latestAt": "2026-12-19T04:35:44.000Z",
-      "firstSeenAt": "2026-12-19T20:14:06.555Z",
-      "outlets": 3,
-      "outletNames": [
-        "FOX 11 Los Angeles",
-        "NewsBreak: Local News & Alerts",
-        "Yahoo"
-      ],
-      "score": 1.91
-    },
-    {
       "id": "1fdce0c7b8c5",
       "cat": "flights",
       "kind": "news",
@@ -741,6 +722,23 @@
         "WPEC"
       ],
       "score": 1.37
+    },
+    {
+      "id": "c2a8e859a9ea",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA briefly grounds some flights at Los Angeles airport after radar outage amid holiday travel rush",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNUZ4QkkwbTl0ZlVWLXpnWDU3b0EyNDBDZGMzTUZzSTd3d0h0cEw2QnkyYmNOQnBJQWw1NUJfQndUZE95ci1yOWNLUjRERS0wc1l6Ym1IQVdCLWdDclY1VFZnNllwZ0FIVVRvNy01b2FEY0lEYjlGMDk1ZjUySjVta252SFJpU1JfQjFEU3ZrNXduQWZWQ0k3bm00bllCdGlpTEtNN0UzT05Ec2hET1ZER1JuVVBvVk95blFMVVhYc2NXd3FMLXczREJMajVxaTZhdzBJLXpiYmo4d2xwS0xpLWw1TmsydEI5QUNZ?oc=5",
+      "source": "CNBC TV18",
+      "publishedAt": "2026-12-19T08:27:05.000Z",
+      "latestAt": "2026-12-19T08:31:44.000Z",
+      "firstSeenAt": "2026-12-20T03:45:14.128Z",
+      "outlets": 2,
+      "outletNames": [
+        "CNBC TV18",
+        "BusinessToday Malaysia"
+      ],
+      "score": 1.36
     },
     {
       "id": "122186776c32",
@@ -1121,23 +1119,6 @@
       "outlets": 1,
       "outletNames": [
         "PrimeXBT"
-      ],
-      "score": 1.36
-    },
-    {
-      "id": "c2a8e859a9ea",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA briefly grounds some flights at Los Angeles airport after radar outage amid holiday travel rush",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNUZ4QkkwbTl0ZlVWLXpnWDU3b0EyNDBDZGMzTUZzSTd3d0h0cEw2QnkyYmNOQnBJQWw1NUJfQndUZE95ci1yOWNLUjRERS0wc1l6Ym1IQVdCLWdDclY1VFZnNllwZ0FIVVRvNy01b2FEY0lEYjlGMDk1ZjUySjVta252SFJpU1JfQjFEU3ZrNXduQWZWQ0k3bm00bllCdGlpTEtNN0UzT05Ec2hET1ZER1JuVVBvVk95blFMVVhYc2NXd3FMLXczREJMajVxaTZhdzBJLXpiYmo4d2xwS0xpLWw1TmsydEI5QUNZ?oc=5",
-      "source": "CNBC TV18",
-      "publishedAt": "2026-12-19T08:27:05.000Z",
-      "latestAt": "2026-12-19T08:31:44.000Z",
-      "firstSeenAt": "2026-12-20T03:45:14.128Z",
-      "outlets": 2,
-      "outletNames": [
-        "CNBC TV18",
-        "BusinessToday Malaysia"
       ],
       "score": 1.36
     },
@@ -1854,18 +1835,34 @@
       "score": 0.93
     },
     {
-      "id": "e2ea12053dd3",
-      "cat": "internet",
+      "id": "1a5fe374c55e",
+      "cat": "germs",
       "kind": "news",
-      "title": "Shibariumscan Faces Another Cloudflare Outage as SHIB Forms Hourly Golden Cross",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUHNveWphbDFnOUhpVzk0VVlKa2NPSFBXQ09jLUdXT0tsdFFmWFZsaXFfajFjSFNiLV80UzdqUTBfRE9NdmVkWEZCZjJRWXAxelVSc3BQUDVEWUcyMmdKTmNGUHJsN0FJY1JYcDd0WEoya3k4SGdWbG1MR3dwTjBhcklB?oc=5",
-      "source": "Hokanews",
-      "publishedAt": "2026-12-19T17:47:00.000Z",
-      "latestAt": "2026-12-19T17:47:00.000Z",
-      "firstSeenAt": "2026-12-20T03:00:06.167Z",
+      "title": "Bread sold in 12 states recalled over possible aluminum contamination",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlhHWW41RVdzLU9ieGdZaTBNMDFPQ1dZMFlVTEVsY0xiSWt4TGVsWWFCUXprZlRYZjhLZDJiYnFrWlhzREI1aW9BelFSWG1NajZLaGNiY21Gc3AzZDRFRk1jTmhId1M3ZlBrNkJ6bjRvODduWXBCY3JzRFFWdXdISjhjRXp1cl9oMVo0TWJfZ2RTQnk4eW9KeWx3VWNCSFVxQmhuZFBjbmPSAa4BQVVfeXFMTjZKRjNZOWJ4NDJMQUlfSmFBcGhzTW44TmR0cy1SUjVtaHlPRkstdWo0NjBXalJpbTRIQkNnQmI2WVRTZHNUOFNNQUNvSWR4eVhDdGpnSEM4Q1NoQ1o5UEYwVGNPS29iRXVUcHV2R1JIS2k2VnhhSmYySjctNndtRjRoeVg2VjVYekl1RWNlNVdaT21KQWdjbmluSVVJSWtaNm9KY2dOWlpiRU5wenNR?oc=5",
+      "source": "WKRN News 2",
+      "publishedAt": "2026-12-19T23:02:22.000Z",
+      "latestAt": "2026-12-19T23:02:22.000Z",
+      "firstSeenAt": "2026-12-20T04:45:31.413Z",
       "outlets": 1,
       "outletNames": [
-        "Hokanews"
+        "WKRN News 2"
+      ],
+      "score": 0.9
+    },
+    {
+      "id": "e67c6e835947",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Qobuz Outage Today: Is Qobuz Down in the US? Users Report Music Streaming, App Login, Playback and Audio Issues | Check Latest Downdetector Status",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPakFyTmhNYUM4cUx6dHRUMXljNTk3YmRhZGxja1JucldsM29rX1lEdnhlXzR2S2pFbTFoVkFHSXBnX3JZc2RlclVjQ1VLQ2VGQTdaMDljckFrTThBajhCd2tEWi1EZ2pEbDlqZ3d2Y0JDZ2Z5VmRpRHhPalpTNU1oMU1KUDl5YUU0RzM5Zk1VUW1SYlI1TWIwcUJmRFdGYXBjX0R3RWdlNFFVN29jUGFKUHU2VWxOYlRCOUNYVFo0S1JBSjBnVGNha1M5NGU2TTFhMXZ3S1hobWtSZm5ubzlfVnRGekJvSUM4aUdlamVEY01IaXF0RXdRaDNDaWI2MUUyUjByd0puVVdTTXIwMkFVZllJWFhqZlHSAZwCQVVfeXFMTzJNeFExV1hmbXdTYThXWTB2cG1wT1NtQmhlOUFpWktYcUZweVBycjRJZHdoaTI0eTFNcmRwRHdtWXhUS0JxbGVVMzcxY3h5UndIUGhqUkswVDR0NHcyVi1NV29JQ1k5dENmU05jZHoxcUFiUzBxLTJWZU5NOEh5eUJTZ19zM0NMU3BzdFEwc2FDemNaUFNzRkEyYm9vTzNOZnFkbGROeGdsQVl5bzJ0SWI3dHFhNmFBLW94QXNKRzlILVl2UThWd2EtSG9aaWY0VmxmUmNpUEN0SzBId2t2N2JwUDJLR0txMHFtOHMwcmhzM1NkNk9vdnl6cnpWem1oeU11LVVsTXZnSHkyYVNCZG1IZFN0dEladDBjU2Y?oc=5",
+      "source": "The Sunday Guardian",
+      "publishedAt": "2026-12-19T19:51:58.000Z",
+      "latestAt": "2026-12-19T19:51:58.000Z",
+      "firstSeenAt": "2026-12-20T04:45:31.413Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Sunday Guardian"
       ],
       "score": 0.85
     },
