@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-20T08:46:01.408Z",
+  "buildTime": "2026-12-20T09:01:15.156Z",
   "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 03:46 ET",
+  "etStamp": "2026-12-20 04:01 ET",
   "score": 68,
   "fired": [
     "flights",
@@ -47,14 +47,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 270,
-  "lastSuccessAt": "2026-12-20T08:46:01.408Z",
+  "headlinesRead": 267,
+  "lastSuccessAt": "2026-12-20T09:01:15.156Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 49,
+    "hacks": 50,
     "flights": 6,
     "internet": 4,
-    "earth": 10,
+    "earth": 9,
     "grid": 13,
     "germs": 5,
     "weather": 3,
@@ -75,7 +75,9 @@
     "kp": {
       "value": 1,
       "time": "2026-12-20T03:00:00.000Z",
-      "max24": 2.67
+      "max24": 2.67,
+      "stale": true,
+      "staleSince": "2026-12-20T08:46:01.408Z"
     },
     "asteroid": {
       "des": "2026 YV",
@@ -90,7 +92,7 @@
       "groundStops": [],
       "nationwide": false,
       "groundDelays": 0,
-      "closures": 2,
+      "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
@@ -164,34 +166,36 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
-      "headlines": 29,
-      "matched": 0,
+      "headlines": 30,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific"
+      ]
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "4 of 26 queries failed: HTTP 503 (gave up after 4 failures in a row)",
-      "lastOkAt": "2026-12-20T08:30:49.646Z"
+      "ok": true,
+      "count": 2,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
+      "lastOkAt": "2026-12-20T09:01:15.156Z"
     },
     "bing": {
       "ok": true,
-      "count": 234,
+      "count": 227,
       "error": null,
-      "lastOkAt": "2026-12-20T08:46:01.408Z"
+      "lastOkAt": "2026-12-20T09:01:15.156Z"
     },
     "gdelt": {
       "ok": false,
@@ -203,56 +207,55 @@
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-20T08:46:01.408Z"
+      "lastOkAt": "2026-12-20T09:01:15.156Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T08:46:01.408Z"
+      "lastOkAt": "2026-12-20T09:01:15.156Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
-      "error": null,
-      "lastOkAt": "2026-12-20T08:46:01.408Z"
+      "error": "partial: kp: not JSON: [{\"time_tag\":\"2026-12-13T00:00:00\",\"Kp\":0.67,\"a_running\":3,\"station_count\":8},{\"",
+      "lastOkAt": "2026-12-20T09:01:15.156Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T08:46:01.408Z"
+      "lastOkAt": "2026-12-20T09:01:15.156Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T08:46:01.408Z"
+      "lastOkAt": "2026-12-20T09:01:15.156Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T08:46:01.408Z"
+      "lastOkAt": "2026-12-20T09:01:15.156Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T08:00:46.891Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-20T09:01:15.156Z"
     },
     "trends": {
       "ok": true,
-      "count": 28,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T08:46:01.408Z"
+      "lastOkAt": "2026-12-20T09:01:15.156Z"
     },
     "topstories": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T08:46:01.408Z"
+      "lastOkAt": "2026-12-20T09:01:15.156Z"
     }
   },
   "stories": [
@@ -520,22 +523,21 @@
       "score": 1.73
     },
     {
-      "id": "eb66a58fa69c",
-      "cat": "earth",
+      "id": "805c33203d78",
+      "cat": "germs",
       "kind": "news",
-      "title": "3.9-magnitude earthquake shakes Monterey County",
-      "url": "https://www.yahoo.com/news/weather-news/articles/3-9-magnitude-earthquake-shakes-165212024.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-19T08:52:00.000Z",
-      "latestAt": "2026-12-19T21:44:04.000Z",
-      "firstSeenAt": "2026-12-20T05:00:19.613Z",
-      "outlets": 3,
+      "title": "Schnucks recalls ground beef sold at Fenton store over possible plastic, metal contamination",
+      "url": "https://www.msn.com/en-us/food-and-drink/general/schnucks-recalls-ground-beef-sold-at-fenton-store-over-possible-plastic-metal-contamination/ar-AA2jXohK",
+      "source": "KSDK on MSN",
+      "publishedAt": "2026-12-19T15:47:31.000Z",
+      "latestAt": "2026-12-20T04:08:16.000Z",
+      "firstSeenAt": "2026-12-20T01:15:04.815Z",
+      "outlets": 2,
       "outletNames": [
-        "KRON4",
-        "Yahoo",
-        "NBC Bay Area"
+        "KSDK on MSN",
+        "Yahoo"
       ],
-      "score": 1.72
+      "score": 1.68
     },
     {
       "id": "6e500f2efdfb",
@@ -588,23 +590,6 @@
         "Bloomberg"
       ],
       "score": 2.41
-    },
-    {
-      "id": "805c33203d78",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Schnucks recalls ground beef sold at Fenton store over possible plastic, metal contamination",
-      "url": "https://www.msn.com/en-us/food-and-drink/general/schnucks-recalls-ground-beef-sold-at-fenton-store-over-possible-plastic-metal-contamination/ar-AA2jXohK",
-      "source": "KSDK on MSN",
-      "publishedAt": "2026-12-19T15:47:31.000Z",
-      "latestAt": "2026-12-20T04:08:16.000Z",
-      "firstSeenAt": "2026-12-20T01:15:04.815Z",
-      "outlets": 2,
-      "outletNames": [
-        "KSDK on MSN",
-        "Yahoo"
-      ],
-      "score": 1.68
     },
     {
       "id": "a0b084dfab4a",
@@ -803,6 +788,22 @@
       "score": 1
     },
     {
+      "id": "cbf18829d77f",
+      "cat": "earth",
+      "kind": "news",
+      "title": "The customer wearing headphones did not notice the 5.7-magnitude earthquake in Van! His reaction when warned was caught on camera.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZkMzd0NMMEl3SUVFZ0J1Q2k1NW9jYkVtaUQ3SjhFM2FCSTBCeHpxWVYxQmNKbEZpWVhPeVFSZy1GVGJNUWFvTWt4aGR4RXE5NTdLZ0VjdVRrRWJEZFhLUDNBQUhwVllVeUR0SElMLUdIeXU4VTlfdVdhbmdtQ3ZsOU04RTNaMlJ5MmZJ?oc=5",
+      "source": "Haberler.com",
+      "publishedAt": "2026-12-20T01:43:22.000Z",
+      "latestAt": "2026-12-20T01:43:22.000Z",
+      "firstSeenAt": "2026-12-20T01:44:53.047Z",
+      "outlets": 1,
+      "outletNames": [
+        "Haberler.com"
+      ],
+      "score": 1
+    },
+    {
       "id": "f9725e57304c",
       "cat": "germs",
       "kind": "news",
@@ -885,6 +886,24 @@
         "CityNews Calgary"
       ],
       "score": 1.99
+    },
+    {
+      "id": "4b75fd7b9f59",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada’s Alberta province says cyberattack may affect 350,000 people",
+      "url": "https://www.straitstimes.com/world/canadas-alberta-province-says-cyberattack-may-affect-350000-people",
+      "source": "The Straits Times",
+      "publishedAt": "2026-12-19T18:00:00.000Z",
+      "latestAt": "2026-12-20T00:39:00.000Z",
+      "firstSeenAt": "2026-12-20T08:46:01.408Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Straits Times",
+        "Hindustan Times",
+        "CNA"
+      ],
+      "score": 1.95
     },
     {
       "id": "a0adc61d90fd",
@@ -1056,23 +1075,6 @@
         "International Business Times, Singapore Edition"
       ],
       "score": 1.52
-    },
-    {
-      "id": "4b75fd7b9f59",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada’s Alberta province says cyberattack may affect 350,000 people",
-      "url": "https://www.straitstimes.com/world/canadas-alberta-province-says-cyberattack-may-affect-350000-people",
-      "source": "The Straits Times",
-      "publishedAt": "2026-12-19T18:00:00.000Z",
-      "latestAt": "2026-12-19T23:28:00.000Z",
-      "firstSeenAt": "2026-12-20T08:46:01.408Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Straits Times",
-        "Hindustan Times"
-      ],
-      "score": 1.51
     },
     {
       "id": "4fcfb96da886",
@@ -1446,22 +1448,6 @@
       "outlets": 1,
       "outletNames": [
         "WSJ"
-      ],
-      "score": 1
-    },
-    {
-      "id": "cbf18829d77f",
-      "cat": "earth",
-      "kind": "news",
-      "title": "The customer wearing headphones did not notice the 5.7-magnitude earthquake in Van! His reaction when warned was caught on camera.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZkMzd0NMMEl3SUVFZ0J1Q2k1NW9jYkVtaUQ3SjhFM2FCSTBCeHpxWVYxQmNKbEZpWVhPeVFSZy1GVGJNUWFvTWt4aGR4RXE5NTdLZ0VjdVRrRWJEZFhLUDNBQUhwVllVeUR0SElMLUdIeXU4VTlfdVdhbmdtQ3ZsOU04RTNaMlJ5MmZJ?oc=5",
-      "source": "Haberler.com",
-      "publishedAt": "2026-12-20T01:43:22.000Z",
-      "latestAt": "2026-12-20T01:43:22.000Z",
-      "firstSeenAt": "2026-12-20T01:44:53.047Z",
-      "outlets": 1,
-      "outletNames": [
-        "Haberler.com"
       ],
       "score": 1
     },
@@ -1850,6 +1836,22 @@
         "DD News"
       ],
       "score": 0.98
+    },
+    {
+      "id": "e4e671376435",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Sleep Country says ‘certain personal information’ taken in recent security breach",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWE1QeGsxNHpXYy12LTFncXpiWkF3OEtRRThKY0hEQTJMMEdIS2RGUTVBR0RiQjFQQXBRbFRaR0ZaOEx3RThLMU9CTF9KeXJiNndBamRiLWhEVFhrTU9rM1R6bjNJTHFPTTdtNHBYOWxUblc3VnFnRW9KVS1nQ2NDTGpCUFRoMy1MS1dDbWRtZlNsZ2NFV0ZGai0zdWZmaWxWSXNON09NYVJPa1dycFlHQm5JNFByck1UbmJR?oc=5",
+      "source": "CityNews Toronto",
+      "publishedAt": "2026-12-20T02:31:00.000Z",
+      "latestAt": "2026-12-20T02:31:00.000Z",
+      "firstSeenAt": "2026-12-20T04:30:15.433Z",
+      "outlets": 1,
+      "outletNames": [
+        "CityNews Toronto"
+      ],
+      "score": 0.97
     },
     {
       "id": "a6f4673e7e12",
