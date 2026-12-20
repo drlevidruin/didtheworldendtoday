@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-20T18:17:18.268Z",
+  "buildTime": "2026-12-20T18:32:17.775Z",
   "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 13:17 ET",
+  "etStamp": "2026-12-20 13:32 ET",
   "score": 62,
   "fired": [
     "flights",
@@ -42,15 +42,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1041,
-  "lastSuccessAt": "2026-12-20T18:17:18.268Z",
+  "headlinesRead": 300,
+  "lastSuccessAt": "2026-12-20T18:32:17.775Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 50,
+    "hacks": 49,
     "internet": 4,
-    "earth": 7,
+    "earth": 9,
     "germs": 4,
-    "grid": 14,
+    "grid": 13,
     "flights": 6,
     "weather": 4,
     "sun": 4,
@@ -178,15 +178,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 765,
-      "error": null,
-      "lastOkAt": "2026-12-20T18:17:18.268Z"
+      "count": 26,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 3 of 26 queries)",
+      "lastOkAt": "2026-12-20T18:32:17.775Z"
     },
     "bing": {
       "ok": true,
       "count": 239,
       "error": null,
-      "lastOkAt": "2026-12-20T18:17:18.268Z"
+      "lastOkAt": "2026-12-20T18:32:17.775Z"
     },
     "gdelt": {
       "ok": false,
@@ -196,39 +196,39 @@
     },
     "hn": {
       "ok": true,
-      "count": 7,
+      "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-20T18:17:18.268Z"
+      "lastOkAt": "2026-12-20T18:32:17.775Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T18:17:18.268Z"
+      "lastOkAt": "2026-12-20T18:32:17.775Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T18:17:18.268Z"
+      "lastOkAt": "2026-12-20T18:32:17.775Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T18:17:18.268Z"
+      "lastOkAt": "2026-12-20T18:32:17.775Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T18:17:18.268Z"
+      "lastOkAt": "2026-12-20T18:32:17.775Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T18:17:18.268Z"
+      "lastOkAt": "2026-12-20T18:32:17.775Z"
     },
     "x": {
       "ok": true,
@@ -241,13 +241,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T18:17:18.268Z"
+      "lastOkAt": "2026-12-20T18:32:17.775Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T18:17:18.268Z"
+      "lastOkAt": "2026-12-20T18:32:17.775Z"
     }
   },
   "stories": [
@@ -426,22 +426,6 @@
       "score": 1.72
     },
     {
-      "id": "7d46cdf43403",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outages by state: hours without power per customer in 2025 and 2024, with and without major events",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05eUI0amNWbkVQNWJReGtrY0s2ZWktOHJMWXltWlJlVVpieTBBWkg2M2lUTGFLSk1YY3FRekItclpUZm44aVBObVRya0xfeUI5N3RjcGxMSHlnY3VIRjdGUjRsdGF2aXc2S0E?oc=5",
-      "source": "globaloilshock.com",
-      "publishedAt": "2026-12-19T18:19:25.000Z",
-      "latestAt": "2026-12-20T06:19:26.000Z",
-      "firstSeenAt": "2026-12-19T18:28:56.063Z",
-      "outlets": 1,
-      "outletNames": [
-        "globaloilshock.com"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "6f02c3f8be1e",
       "cat": "flights",
       "kind": "news",
@@ -488,6 +472,23 @@
         "13wham.com"
       ],
       "score": 1.37
+    },
+    {
+      "id": "2d6f78bd52fc",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Ukrenergo has released the power outage schedules for December 21",
+      "url": "https://ua.news/en/ukraine/ukrenergo-dalo-grafiki-vidkliuchennia-svitla-na-21-grudnia",
+      "source": "UA.NEWS",
+      "publishedAt": "2026-12-19T21:04:00.000Z",
+      "latestAt": "2026-12-20T17:14:38.000Z",
+      "firstSeenAt": "2026-12-20T17:17:08.298Z",
+      "outlets": 2,
+      "outletNames": [
+        "UA.NEWS",
+        "ukranews"
+      ],
+      "score": 1.33
     },
     {
       "id": "6e500f2efdfb",
@@ -556,23 +557,6 @@
         "AeroVironment"
       ],
       "score": 1.36
-    },
-    {
-      "id": "2d6f78bd52fc",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Ukrenergo has released the power outage schedules for December 21",
-      "url": "https://ua.news/en/ukraine/ukrenergo-dalo-grafiki-vidkliuchennia-svitla-na-21-grudnia",
-      "source": "UA.NEWS",
-      "publishedAt": "2026-12-19T21:04:00.000Z",
-      "latestAt": "2026-12-20T17:14:38.000Z",
-      "firstSeenAt": "2026-12-20T17:17:08.298Z",
-      "outlets": 2,
-      "outletNames": [
-        "UA.NEWS",
-        "ukranews"
-      ],
-      "score": 1.33
     },
     {
       "id": "cf9644f06078",
@@ -655,6 +639,22 @@
       "outlets": 1,
       "outletNames": [
         "CTV News"
+      ],
+      "score": 1
+    },
+    {
+      "id": "1bbb4e7a8b49",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Karachi Power Outage Alert: 87 Feeders to Shut Down on Dec 21",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTV9uRXV2MWtvanhhclVXYl9tS3FzdjhMRXc1UVRNXy1veGU0YTZiZVE3bmhXeVRoa2k4VWViVzMyY1lMWXVEYl9XQncwMklSMGxzZzA2SlRVNkVTNTBYTjJicG9YWGlFbXFqekZpSnFiQzgwRmc5ZXFyWTRUZjAwR1V4Z0xEY1FDYWNGV1ZRZWh2cExwOG0yUg?oc=5",
+      "source": "Times of Karachi",
+      "publishedAt": "2026-12-20T17:31:31.000Z",
+      "latestAt": "2026-12-20T17:31:40.000Z",
+      "firstSeenAt": "2026-12-20T17:47:06.331Z",
+      "outlets": 1,
+      "outletNames": [
+        "Times of Karachi"
       ],
       "score": 1
     },
@@ -1070,22 +1070,6 @@
       "score": 1
     },
     {
-      "id": "1bbb4e7a8b49",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Karachi Power Outage Alert: 87 Feeders to Shut Down on Dec 21",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTV9uRXV2MWtvanhhclVXYl9tS3FzdjhMRXc1UVRNXy1veGU0YTZiZVE3bmhXeVRoa2k4VWViVzMyY1lMWXVEYl9XQncwMklSMGxzZzA2SlRVNkVTNTBYTjJicG9YWGlFbXFqekZpSnFiQzgwRmc5ZXFyWTRUZjAwR1V4Z0xEY1FDYWNGV1ZRZWh2cExwOG0yUg?oc=5",
-      "source": "Times of Karachi",
-      "publishedAt": "2026-12-20T17:31:31.000Z",
-      "latestAt": "2026-12-20T17:31:40.000Z",
-      "firstSeenAt": "2026-12-20T17:47:06.331Z",
-      "outlets": 1,
-      "outletNames": [
-        "Times of Karachi"
-      ],
-      "score": 1
-    },
-    {
       "id": "e4437da24cb4",
       "cat": "hacks",
       "kind": "news",
@@ -1442,6 +1426,22 @@
       "score": 1
     },
     {
+      "id": "ada7eabcc540",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Powerful earthquake rocks eastern Turkey",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPalBFOEtQUzJFWkFlM1l1Z2p6TjJJQ001MHVOVXpEcDI1S0dEYmxFSWZoUVpHRzltYTVUWGRDQWl2dnhhMy1COG80b2tpWTZUS3hHNFRTNlBRNmJOS3BmRkNRbHA4a0k4U3RjcFJEX2k2WGNqNTV0T2kxS2wta1lKaXJ3?oc=5",
+      "source": "Mehr News Agency",
+      "publishedAt": "2026-12-20T03:43:00.000Z",
+      "latestAt": "2026-12-20T03:43:00.000Z",
+      "firstSeenAt": "2026-12-20T04:00:12.371Z",
+      "outlets": 1,
+      "outletNames": [
+        "Mehr News Agency"
+      ],
+      "score": 1
+    },
+    {
       "id": "a2f483f87003",
       "cat": "hacks",
       "kind": "news",
@@ -1652,6 +1652,22 @@
       "score": 1
     },
     {
+      "id": "32f9ee521cfa",
+      "cat": "earth",
+      "kind": "news",
+      "title": "5.8-magnitude earthquake shakes eastern Turkey",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0NITzlFTzJGSVpHbjF2UzljR2FFaHRUOUt6dVIyQUcyUjVYTWx2RmR3R0hicE1XajZjOEoydDhzSEFxdXhLeURWOGlydktOdnFxZzM4eE1ZN0dBMXhiZUo0a3NCMEZ3U3djVWE4VWdkMDdnQW00V2x1WG9UeU5RTEtVa3FlSFRkQVNjb1ozX00yUlBqQVE?oc=5",
+      "source": "Breakingthenews.net",
+      "publishedAt": "2026-12-19T23:14:00.000Z",
+      "latestAt": "2026-12-19T23:14:00.000Z",
+      "firstSeenAt": "2026-12-19T23:29:46.381Z",
+      "outlets": 1,
+      "outletNames": [
+        "Breakingthenews.net"
+      ],
+      "score": 1
+    },
+    {
       "id": "f9725e57304c",
       "cat": "germs",
       "kind": "news",
@@ -1712,22 +1728,6 @@
       "outlets": 1,
       "outletNames": [
         "Haberler.com"
-      ],
-      "score": 1
-    },
-    {
-      "id": "d086193234b1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "After A Bank Cyberattack, Count The Families Still Waiting – OpEd",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVJ5VlV0OWVkdVQzaHhULS1FdDVXVWZmcTNkNUlnWjl3NVRkdFUyNXFsLVd4YmhpN2pPclhlNWVHai1VM1dmQ1paNnFhOHVfRk45T3RCdEtwV1pkenhhTHpVbGRfQTI1LWZNckotQWY2UF9EdnBnOVJyVjFrWTJxMXY5elUxb2g0ZEkwWHhDMUJFS0ZQMFdoNDJPbjZuY0RhYkpHQg?oc=5",
-      "source": "Eurasia Review",
-      "publishedAt": "2026-12-19T21:49:33.000Z",
-      "latestAt": "2026-12-19T21:49:33.000Z",
-      "firstSeenAt": "2026-12-19T21:59:27.615Z",
-      "outlets": 1,
-      "outletNames": [
-        "Eurasia Review"
       ],
       "score": 1
     },
