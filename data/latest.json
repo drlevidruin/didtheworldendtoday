@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-20T07:15:51.423Z",
+  "buildTime": "2026-12-20T07:30:40.516Z",
   "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 02:15 ET",
+  "etStamp": "2026-12-20 02:30 ET",
   "score": 68,
   "fired": [
     "flights",
@@ -47,17 +47,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 565,
-  "lastSuccessAt": "2026-12-20T07:15:51.423Z",
+  "headlinesRead": 1046,
+  "lastSuccessAt": "2026-12-20T07:30:40.516Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 6,
-    "hacks": 50,
+    "flights": 7,
+    "hacks": 51,
     "internet": 4,
-    "earth": 11,
-    "grid": 11,
+    "earth": 9,
+    "grid": 12,
     "germs": 5,
-    "weather": 4,
+    "weather": 3,
     "markets": 3,
     "sun": 4,
     "space": 1,
@@ -186,57 +186,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 294,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 9 of 26 queries)",
-      "lastOkAt": "2026-12-20T07:15:51.423Z"
+      "count": 775,
+      "error": null,
+      "lastOkAt": "2026-12-20T07:30:40.516Z"
     },
     "bing": {
       "ok": true,
       "count": 234,
       "error": null,
-      "lastOkAt": "2026-12-20T07:15:51.423Z"
+      "lastOkAt": "2026-12-20T07:30:40.516Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-20T01:44:53.047Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-20T07:15:51.423Z"
+      "lastOkAt": "2026-12-20T07:30:40.516Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T07:15:51.423Z"
+      "lastOkAt": "2026-12-20T07:30:40.516Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T07:15:51.423Z"
+      "lastOkAt": "2026-12-20T07:30:40.516Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T07:15:51.423Z"
+      "lastOkAt": "2026-12-20T07:30:40.516Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T07:15:51.423Z"
+      "lastOkAt": "2026-12-20T07:30:40.516Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T07:15:51.423Z"
+      "lastOkAt": "2026-12-20T07:30:40.516Z"
     },
     "x": {
       "ok": true,
@@ -249,13 +249,13 @@
       "ok": true,
       "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-20T07:15:51.423Z"
+      "lastOkAt": "2026-12-20T07:30:40.516Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T07:15:51.423Z"
+      "lastOkAt": "2026-12-20T07:30:40.516Z"
     }
   },
   "stories": [
@@ -290,9 +290,9 @@
       "url": "https://www.odt.co.nz/news/world/australias-home-affairs-department-hit-by-cyber-attack-i5fvhfhl",
       "source": "Otago Daily Times",
       "publishedAt": "2026-12-19T12:29:00.000Z",
-      "latestAt": "2026-12-20T05:56:18.000Z",
+      "latestAt": "2026-12-20T07:05:18.000Z",
       "firstSeenAt": "2026-12-20T01:59:55.804Z",
-      "outlets": 20,
+      "outlets": 23,
       "outletNames": [
         "Otago Daily Times",
         "Reuters on MSN",
@@ -313,9 +313,12 @@
         "Times of Malta",
         "The New Indian Express on MSN",
         "Oman Observer",
-        "ABC News & Headlines – Australian Broadcasting Corporation"
+        "ABC News & Headlines – Australian Broadcasting Corporation",
+        "DW on MSN",
+        "TRT World",
+        "News of Bahrain"
       ],
-      "score": 4.12
+      "score": 4.28
     },
     {
       "id": "sig:status:openai:2026-12-19",
@@ -405,23 +408,25 @@
       "score": 3.1
     },
     {
-      "id": "431fa60987d6",
+      "id": "6cb57d4b3bf4",
       "cat": "earth",
       "kind": "news",
-      "title": "4.7-magnitude earthquake jolts southern Myanmar",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWpMN0FRcVBDMlpVTWFreVBEdzFrVlNtT0pmM3E3aHNVNGNxR2FxX2ZkZEtuVFVyV3loYUxWcVRVWmMydWtDNy1SUGZuRDV5dUtlSEtERGR6M3VnZVBOY0g5MFN5YjNWVzZhN181MS1VUF84RWdLVW9hVTFZWEFnQnVHSGVpakg3V0xuUmNuTDA?oc=5",
-      "source": "United News of Bangladesh",
-      "publishedAt": "2026-12-19T07:17:32.000Z",
-      "latestAt": "2026-12-19T08:27:20.000Z",
-      "firstSeenAt": "2026-12-19T15:43:30.970Z",
-      "outlets": 4,
+      "title": "3.6 magnitude earthquake strikes near Simi Valley in Southern California, tremors felt across parts of Los Angeles | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQlRIX2YzSHJTdzhyUDdScE1xaklJU3RSUF9RQndScWFhM2RDUDB1aWpaQXNoWlk3VVZiOFNuZUpIN2dTUXZnT1NnVmpmX1BaMWo4RmtJRHQ2dDRFQk5YX0pPWDhPdlhieTFUSlhQektQLTRtbDJCM211VkN2V2lhd3ViU3d4LTZ3dEtmMlFoaVY4YkRWU2RVYlV1RTRYOXI5bzFxcGRpUEhsc2w2S0pZNGNkWUkzTlFRbWtLY1VScDkwMEt4MDJjSjROcXVJc0hWa1FRNFVQR0hXcmg5MnUtQzdlU3NyYkxNOFQ3XzB2bXpnTjEyaEF1SHZPQzdaVEhmcURwQll4cEhueldyTUNEUNIBlgJBVV95cUxQNHJwR0JmLVhlVjNTeW5Qdk93UTdTU0Q0ODFxR2hZcDlvckZUbC1NQmVvakhNVHRCNFl4N2h1SmhxVUMtVE9pTWp6ekJBNElyR0s5VDltUFJLZWpIbG96dEtSVm5yRUo4NHJqalpXcTZVWWdVTy1rREstckRxamMyZXZqN05RTGhGel94UzB4SzJYRmdzb3ZSelp2SlJVS0Z4VDB6WENDd202RzQ5NUtGTHo5WVFtcnNad1BOU3BKWXJUYm56NkhMMkxyV2xlT0N3bE1DSHEzeV85c1NKeWVlQXpHVE5KdXFlN2UyRWwyNTZtaWlHUmJ2VTRLYWo1RkpmdVptUkJFSjVWZVZLcUtGa2F6LUFXZw?oc=5",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-19T10:38:42.000Z",
+      "latestAt": "2026-12-19T19:23:16.000Z",
+      "firstSeenAt": "2026-12-20T05:15:20.301Z",
+      "outlets": 6,
       "outletNames": [
-        "United News of Bangladesh",
-        "Daily Sun",
-        "The Business Standard",
-        "Jagonews24"
+        "Hindustan Times",
+        "CBS News",
+        "NBC Los Angeles",
+        "San Gabriel Valley Tribune",
+        "Los Angeles Daily News",
+        "Press Telegram"
       ],
-      "score": 2.58
+      "score": 2.47
     },
     {
       "id": "842d70a7ecf0",
@@ -440,25 +445,6 @@
         "KTLA"
       ],
       "score": 2.29
-    },
-    {
-      "id": "6cb57d4b3bf4",
-      "cat": "earth",
-      "kind": "news",
-      "title": "3.6 magnitude earthquake strikes near Simi Valley in Southern California, tremors felt across parts of Los Angeles | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQlRIX2YzSHJTdzhyUDdScE1xaklJU3RSUF9RQndScWFhM2RDUDB1aWpaQXNoWlk3VVZiOFNuZUpIN2dTUXZnT1NnVmpmX1BaMWo4RmtJRHQ2dDRFQk5YX0pPWDhPdlhieTFUSlhQektQLTRtbDJCM211VkN2V2lhd3ViU3d4LTZ3dEtmMlFoaVY4YkRWU2RVYlV1RTRYOXI5bzFxcGRpUEhsc2w2S0pZNGNkWUkzTlFRbWtLY1VScDkwMEt4MDJjSjROcXVJc0hWa1FRNFVQR0hXcmg5MnUtQzdlU3NyYkxNOFQ3XzB2bXpnTjEyaEF1SHZPQzdaVEhmcURwQll4cEhueldyTUNEUNIBlgJBVV95cUxQNHJwR0JmLVhlVjNTeW5Qdk93UTdTU0Q0ODFxR2hZcDlvckZUbC1NQmVvakhNVHRCNFl4N2h1SmhxVUMtVE9pTWp6ekJBNElyR0s5VDltUFJLZWpIbG96dEtSVm5yRUo4NHJqalpXcTZVWWdVTy1rREstckRxamMyZXZqN05RTGhGel94UzB4SzJYRmdzb3ZSelp2SlJVS0Z4VDB6WENDd202RzQ5NUtGTHo5WVFtcnNad1BOU3BKWXJUYm56NkhMMkxyV2xlT0N3bE1DSHEzeV85c1NKeWVlQXpHVE5KdXFlN2UyRWwyNTZtaWlHUmJ2VTRLYWo1RkpmdVptUkJFSjVWZVZLcUtGa2F6LUFXZw?oc=5",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-19T11:03:20.000Z",
-      "latestAt": "2026-12-19T19:23:16.000Z",
-      "firstSeenAt": "2026-12-20T05:15:20.301Z",
-      "outlets": 4,
-      "outletNames": [
-        "Hindustan Times",
-        "CBS News",
-        "NBC Los Angeles",
-        "San Gabriel Valley Tribune"
-      ],
-      "score": 2.09
     },
     {
       "id": "c8968b88a0f9",
@@ -531,6 +517,23 @@
       "score": 1.68
     },
     {
+      "id": "a0b084dfab4a",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Christmas week storm power outage risk: These areas could see strongest gusts",
+      "url": "https://www.msn.com/en-us/weather/extreme-weather-events/christmas-week-storm-power-outage-risk-these-areas-could-see-strongest-gusts/ar-AA2jVC4b",
+      "source": "Daily Voice on MSN",
+      "publishedAt": "2026-12-19T13:55:00.000Z",
+      "latestAt": "2026-12-19T16:01:50.000Z",
+      "firstSeenAt": "2026-12-20T01:15:04.815Z",
+      "outlets": 2,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts",
+        "Daily Voice on MSN"
+      ],
+      "score": 1.62
+    },
+    {
       "id": "6e500f2efdfb",
       "cat": "hacks",
       "kind": "news",
@@ -600,23 +603,6 @@
       "score": 1.73
     },
     {
-      "id": "a0b084dfab4a",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Christmas week storm power outage risk: These areas could see strongest gusts",
-      "url": "https://www.msn.com/en-us/weather/extreme-weather-events/christmas-week-storm-power-outage-risk-these-areas-could-see-strongest-gusts/ar-AA2jVC4b",
-      "source": "Daily Voice on MSN",
-      "publishedAt": "2026-12-19T13:55:00.000Z",
-      "latestAt": "2026-12-19T16:01:50.000Z",
-      "firstSeenAt": "2026-12-20T01:15:04.815Z",
-      "outlets": 2,
-      "outletNames": [
-        "NewsBreak: Local News & Alerts",
-        "Daily Voice on MSN"
-      ],
-      "score": 1.62
-    },
-    {
       "id": "7d46cdf43403",
       "cat": "grid",
       "kind": "news",
@@ -682,22 +668,6 @@
       "score": 1.38
     },
     {
-      "id": "e639eb3b76e6",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Winter storm to bring heavy snow, record cold temperatures to Greater Cincinnati",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNUVI3MXlBbmRkenJESlpQeTAyaENqYTJucTRoZndWNXFzbFlsMDJLOURrVEN1X2F1bFBrUHBPb1pOUXJIc0UxTndfc2hZMHFNZktocHR0Vm5Fc0dWVU1YM1ltcDAtOGJhS0NVVE5jWHVRZ1J6dlhwWGFmOS1LZzdIdUFyN3ZzbVVRQmJKUldUOHRpS3VDOE1iNHZZajV6YzlaOV9qbW5JTEtmMWx0R05vUk5lTjhlM0dpUDFzaEc3VTZXbjJzODlYZEozaTRkVm81VEdOX29PRkdOTFdIamhLdHcxWnVyaG10cWNaeGdtWktxdmFCQ2JLTHBocjlfSDB4QlY5ZUNza0JsWUxXTktuUkVvYlV1MjZBdWdJU212dzV1SFRCMmpIeXFXVllzV0cw?oc=5",
-      "source": "WKRC",
-      "publishedAt": "2026-12-19T07:15:59.000Z",
-      "latestAt": "2026-12-19T07:15:59.000Z",
-      "firstSeenAt": "2026-12-19T07:57:22.624Z",
-      "outlets": 1,
-      "outletNames": [
-        "WKRC"
-      ],
-      "score": 1.38
-    },
-    {
       "id": "5b0563347aad",
       "cat": "weather",
       "kind": "news",
@@ -712,6 +682,40 @@
         "WPEC"
       ],
       "score": 1.37
+    },
+    {
+      "id": "3a0bd6778c95",
+      "cat": "grid",
+      "kind": "news",
+      "title": "'Keep your flashlights on': Disneyland staff escort guests out during power outage",
+      "url": "https://www.thecooldown.com/green-tech/disneyland-power-outage-guests-escorted-attraction/",
+      "source": "The Cool Down",
+      "publishedAt": "2026-12-19T10:24:00.000Z",
+      "latestAt": "2026-12-19T18:24:00.000Z",
+      "firstSeenAt": "2026-12-20T07:30:40.516Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Cool Down",
+        "Yahoo"
+      ],
+      "score": 1.3
+    },
+    {
+      "id": "ef294ffee86a",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Lifts Ground Stop at LAX Following Radar System Glitch",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ldHJEWVNDcjlYS2JfdDV1aXROMjhFdjVxaF9SVzRaRDlCTF9uUUVYTjItOEdFMFBKUHVwZ3dzTldyT3dLcVQ1ZmRoV045ZmF1cTVLaXZ4YmlEZU0tS2JaVmFWY3BJUmVSZE9nRGFUVDlyQQ?oc=5",
+      "source": "Azat TV",
+      "publishedAt": "2026-12-19T09:30:00.000Z",
+      "latestAt": "2026-12-19T10:38:40.000Z",
+      "firstSeenAt": "2026-12-20T07:30:40.516Z",
+      "outlets": 2,
+      "outletNames": [
+        "Azat TV",
+        "cwibc.co.id"
+      ],
+      "score": 1.27
     },
     {
       "id": "c37ba21c47a7",
@@ -731,54 +735,6 @@
       "score": 1.25,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
-    },
-    {
-      "id": "4a89ce93752e",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Inside the ‘Black Sky’ plans for a nationwide blackout",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
-      "source": "Herald.Wales",
-      "publishedAt": "2026-12-19T10:27:52.000Z",
-      "latestAt": "2026-12-19T10:27:52.000Z",
-      "firstSeenAt": "2026-12-19T20:44:14.432Z",
-      "outlets": 1,
-      "outletNames": [
-        "Herald.Wales"
-      ],
-      "score": 1.16
-    },
-    {
-      "id": "49d414e652ab",
-      "cat": "internet",
-      "kind": "news",
-      "title": "PlayStation Network down: Worldwide outage stops users from signing in and playing online",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLW1XMHdpay02Q2x6Rmw0TFpDaDY3WVpLS3Uwa3lsbko4NU85Mk1hYU5NUUNNcXVfd0JrNjZ4dzlGLUNpbTJVVXdoMW1ndmFvUEsxV0lmeWZGaEZlWGNSY3FaM2NFZzE4Zk9zclZSd3hJbEVSNDZDNlJraEpBcVhrY0FMcFhzSWp0dFNNaFJKaWtXeDkxbkFDaTlra3Rqdw?oc=5",
-      "source": "The Sun",
-      "publishedAt": "2026-12-19T07:30:00.000Z",
-      "latestAt": "2026-12-20T00:01:00.000Z",
-      "firstSeenAt": "2026-12-19T19:29:01.917Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Sun"
-      ],
-      "score": 1.12
-    },
-    {
-      "id": "7a32fc6c258f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "One Router. Seventeen Air Traffic Centers. A Nationwide Ground Stop.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE1YaTdvOUhnckdHWnlFbzh0Nm1Cdm1aZEZEaDNEcVYtd3VnU1FkTC1idEdmNDV0dU0xZHJmVGdyREYyYnRIS1VNSlRGdUlTR2QySHl6emxPMW13YkxLcnFUS21oM0hWUXN2YWFDTHNZZUczVDhNdzRQMHBFVXJsanVtbWlXbHpfcVI3NmhFX1ZVdw?oc=5",
-      "source": "AeroVironment",
-      "publishedAt": "2026-12-19T15:23:33.000Z",
-      "latestAt": "2026-12-19T15:23:33.000Z",
-      "firstSeenAt": "2026-12-20T05:00:19.613Z",
-      "outlets": 1,
-      "outletNames": [
-        "AeroVironment"
-      ],
-      "score": 1.08
     },
     {
       "id": "64e7b8682639",
@@ -825,6 +781,54 @@
       "outlets": 1,
       "outletNames": [
         "Mehr News Agency"
+      ],
+      "score": 1
+    },
+    {
+      "id": "cbf18829d77f",
+      "cat": "earth",
+      "kind": "news",
+      "title": "The customer wearing headphones did not notice the 5.7-magnitude earthquake in Van! His reaction when warned was caught on camera.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZkMzd0NMMEl3SUVFZ0J1Q2k1NW9jYkVtaUQ3SjhFM2FCSTBCeHpxWVYxQmNKbEZpWVhPeVFSZy1GVGJNUWFvTWt4aGR4RXE5NTdLZ0VjdVRrRWJEZFhLUDNBQUhwVllVeUR0SElMLUdIeXU4VTlfdVdhbmdtQ3ZsOU04RTNaMlJ5MmZJ?oc=5",
+      "source": "Haberler.com",
+      "publishedAt": "2026-12-20T01:43:22.000Z",
+      "latestAt": "2026-12-20T01:43:22.000Z",
+      "firstSeenAt": "2026-12-20T01:44:53.047Z",
+      "outlets": 1,
+      "outletNames": [
+        "Haberler.com"
+      ],
+      "score": 1
+    },
+    {
+      "id": "f9725e57304c",
+      "cat": "germs",
+      "kind": "news",
+      "title": "LVV identifies two bird flu infected zones",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGNfV2YzeEpDLXJuV0pweFNZVkIydVhVS3lxV0U1UEFydTl5UnFPbWlGUGpFREZ0WTJTeURXOHdHdHVRekdYUGN4aWJoSDFkemN3WndCLU9DMlF0MldLWkJpWGNjOVppTFlaanRSWFZaX1FMeDdnSmVwZkJnX0FqTGxRYWRIQQ?oc=5",
+      "source": "Times of Suriname",
+      "publishedAt": "2026-12-19T23:01:52.000Z",
+      "latestAt": "2026-12-19T23:02:10.000Z",
+      "firstSeenAt": "2026-12-19T23:14:49.839Z",
+      "outlets": 1,
+      "outletNames": [
+        "Times of Suriname"
+      ],
+      "score": 1
+    },
+    {
+      "id": "de0e747e1b6b",
+      "cat": "germs",
+      "kind": "news",
+      "title": "South Dakota Court Upholds Conviction as Health Officials Flag Bird Flu",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZlJsSkplQm92bHp3Yk5DQW5Bd0lpSkQ1Qi1wemNjOFhHeV96WGdya3RxM0dCb0RHRDRuQ1BJM2FWQmdZWDU1TzctOHYzdnVPRXpWQ3BlRzFZdHZ3TXBzQjNOVGFMMEU?oc=5",
+      "source": "cwibc.co.id",
+      "publishedAt": "2026-12-19T20:28:00.000Z",
+      "latestAt": "2026-12-19T20:28:00.000Z",
+      "firstSeenAt": "2026-12-19T20:44:14.432Z",
+      "outlets": 1,
+      "outletNames": [
+        "cwibc.co.id"
       ],
       "score": 1
     },
@@ -1165,6 +1169,22 @@
       "score": 1.18
     },
     {
+      "id": "4a89ce93752e",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Inside the ‘Black Sky’ plans for a nationwide blackout",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+      "source": "Herald.Wales",
+      "publishedAt": "2026-12-19T10:27:52.000Z",
+      "latestAt": "2026-12-19T10:27:52.000Z",
+      "firstSeenAt": "2026-12-19T20:44:14.432Z",
+      "outlets": 1,
+      "outletNames": [
+        "Herald.Wales"
+      ],
+      "score": 1.16
+    },
+    {
       "id": "453591c84384",
       "cat": "grid",
       "kind": "news",
@@ -1195,6 +1215,38 @@
         "Jamaica Observer"
       ],
       "score": 1.08
+    },
+    {
+      "id": "7a32fc6c258f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "One Router. Seventeen Air Traffic Centers. A Nationwide Ground Stop.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE1YaTdvOUhnckdHWnlFbzh0Nm1Cdm1aZEZEaDNEcVYtd3VnU1FkTC1idEdmNDV0dU0xZHJmVGdyREYyYnRIS1VNSlRGdUlTR2QySHl6emxPMW13YkxLcnFUS21oM0hWUXN2YWFDTHNZZUczVDhNdzRQMHBFVXJsanVtbWlXbHpfcVI3NmhFX1ZVdw?oc=5",
+      "source": "AeroVironment",
+      "publishedAt": "2026-12-19T15:23:33.000Z",
+      "latestAt": "2026-12-19T15:23:33.000Z",
+      "firstSeenAt": "2026-12-20T05:00:19.613Z",
+      "outlets": 1,
+      "outletNames": [
+        "AeroVironment"
+      ],
+      "score": 1.08
+    },
+    {
+      "id": "463571abc175",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Bank of India Detects Cyberattack Attempt on Kenya Mobile Banking App, Suspends Services - Gulistan News",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5YZmZlN3dVbUZ2MDRTWTBDTHF0UXFrYmtFRDl5dTFDZ09uUm9HSEUzczFxa0FkSkl4QmlZ?oc=5",
+      "source": "Howl.link",
+      "publishedAt": "2026-12-20T07:12:55.000Z",
+      "latestAt": "2026-12-20T07:12:55.000Z",
+      "firstSeenAt": "2026-12-20T07:30:40.516Z",
+      "outlets": 1,
+      "outletNames": [
+        "Howl.link"
+      ],
+      "score": 1
     },
     {
       "id": "b09328b4e2b8",
@@ -1395,22 +1447,6 @@
       "score": 1
     },
     {
-      "id": "cbf18829d77f",
-      "cat": "earth",
-      "kind": "news",
-      "title": "The customer wearing headphones did not notice the 5.7-magnitude earthquake in Van! His reaction when warned was caught on camera.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZkMzd0NMMEl3SUVFZ0J1Q2k1NW9jYkVtaUQ3SjhFM2FCSTBCeHpxWVYxQmNKbEZpWVhPeVFSZy1GVGJNUWFvTWt4aGR4RXE5NTdLZ0VjdVRrRWJEZFhLUDNBQUhwVllVeUR0SElMLUdIeXU4VTlfdVdhbmdtQ3ZsOU04RTNaMlJ5MmZJ?oc=5",
-      "source": "Haberler.com",
-      "publishedAt": "2026-12-20T01:43:22.000Z",
-      "latestAt": "2026-12-20T01:43:22.000Z",
-      "firstSeenAt": "2026-12-20T01:44:53.047Z",
-      "outlets": 1,
-      "outletNames": [
-        "Haberler.com"
-      ],
-      "score": 1
-    },
-    {
       "id": "111b3e9ce463",
       "cat": "hacks",
       "kind": "news",
@@ -1507,38 +1543,6 @@
       "score": 1
     },
     {
-      "id": "32f9ee521cfa",
-      "cat": "earth",
-      "kind": "news",
-      "title": "5.8-magnitude earthquake shakes eastern Turkey",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0NITzlFTzJGSVpHbjF2UzljR2FFaHRUOUt6dVIyQUcyUjVYTWx2RmR3R0hicE1XajZjOEoydDhzSEFxdXhLeURWOGlydktOdnFxZzM4eE1ZN0dBMXhiZUo0a3NCMEZ3U3djVWE4VWdkMDdnQW00V2x1WG9UeU5RTEtVa3FlSFRkQVNjb1ozX00yUlBqQVE?oc=5",
-      "source": "Breakingthenews.net",
-      "publishedAt": "2026-12-19T23:14:00.000Z",
-      "latestAt": "2026-12-19T23:14:00.000Z",
-      "firstSeenAt": "2026-12-19T23:29:46.381Z",
-      "outlets": 1,
-      "outletNames": [
-        "Breakingthenews.net"
-      ],
-      "score": 1
-    },
-    {
-      "id": "f9725e57304c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "LVV identifies two bird flu infected zones",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGNfV2YzeEpDLXJuV0pweFNZVkIydVhVS3lxV0U1UEFydTl5UnFPbWlGUGpFREZ0WTJTeURXOHdHdHVRekdYUGN4aWJoSDFkemN3WndCLU9DMlF0MldLWkJpWGNjOVppTFlaanRSWFZaX1FMeDdnSmVwZkJnX0FqTGxRYWRIQQ?oc=5",
-      "source": "Times of Suriname",
-      "publishedAt": "2026-12-19T23:01:52.000Z",
-      "latestAt": "2026-12-19T23:02:10.000Z",
-      "firstSeenAt": "2026-12-19T23:14:49.839Z",
-      "outlets": 1,
-      "outletNames": [
-        "Times of Suriname"
-      ],
-      "score": 1
-    },
-    {
       "id": "26a043e66a4a",
       "cat": "grid",
       "kind": "news",
@@ -1599,22 +1603,6 @@
       "outlets": 1,
       "outletNames": [
         "Eurasia Review"
-      ],
-      "score": 1
-    },
-    {
-      "id": "de0e747e1b6b",
-      "cat": "germs",
-      "kind": "news",
-      "title": "South Dakota Court Upholds Conviction as Health Officials Flag Bird Flu",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZlJsSkplQm92bHp3Yk5DQW5Bd0lpSkQ1Qi1wemNjOFhHeV96WGdya3RxM0dCb0RHRDRuQ1BJM2FWQmdZWDU1TzctOHYzdnVPRXpWQ3BlRzFZdHZ3TXBzQjNOVGFMMEU?oc=5",
-      "source": "cwibc.co.id",
-      "publishedAt": "2026-12-19T20:28:00.000Z",
-      "latestAt": "2026-12-19T20:28:00.000Z",
-      "firstSeenAt": "2026-12-19T20:44:14.432Z",
-      "outlets": 1,
-      "outletNames": [
-        "cwibc.co.id"
       ],
       "score": 1
     },
@@ -1697,6 +1685,38 @@
         "Nation.Cymru"
       ],
       "score": 1
+    },
+    {
+      "id": "8880030eb10e",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Alberta offers credit monitoring and identity protection to 350,000 people after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQnFrZ241ZFJyQ1NicVc3T1B5bmhzbGFNdDdnQlBxQkl1SHd0WnF1NXFveXZfaWEtcTRoWXVYRlVpcE5hTW1IelZpc0E3UU1BNUFWcjF6TDhOenc0dlczV1NIX0Rabng1eExpUC1CNmFEV2NLR0xPekNxYTZLUGRJdjE1N2JxWVViWkM5TmFLaHh3Zzc4MDFTdDJGWmw2VkNyVERzM3hwWm9SaGd4UjlFZ0UxZjdVaUwyRVBtYnN0ODFaX0t1X1FoZTJqd1Y?oc=5",
+      "source": "Philippine Canadian Inquirer",
+      "publishedAt": "2026-12-20T07:10:34.000Z",
+      "latestAt": "2026-12-20T07:10:34.000Z",
+      "firstSeenAt": "2026-12-20T07:30:40.516Z",
+      "outlets": 1,
+      "outletNames": [
+        "Philippine Canadian Inquirer"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "32a9358eff76",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "BCCI targeted, money routed via 57 accounts: Inside the Rs 92.5-crore Bank of Maharashtra cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPekVNVFNRS0dwRDNWMThiTXoxZ3ZMTDFKa3V4eGpUaUt6cnAzR3RKcnpzdTlEa3lMZ01FQ3AzajB3bGNmNEpxXzZVOE5DQUhZLVRESF9WeFU1M1VBbjZtOV9ma19wTHFncDBFTGNZY2p3djFON0lic0hiWHE3ZllBYU9YcGZTbGl2ZjhIRU5OU3BlQlVvSDN3c3hmX1l4UUQ2TXZWVVBuQUktQdIBsAFBVV95cUxQcEx6QzZDQkhJUlpRQWdzcHJUY0s3c1VpUS1GaVFzek1rY2lEUXFTVzlkQzZCZDB3SGttWV8yY2hfcUFCa1FiUVpaTjM5djVrc2ppcWVrN3VyS3hsQ0hBbjJqLTFXQlhjWTRkQjZta3R3ekJJR21kdEhFdVF6dzYwYW9oZUZfVmdFTnZSWEZlTnBRZHBzMDFiYzlRX1JzSWRLeVRRSEY3MnVrVXhqNEg0dg?oc=5",
+      "source": "The Indian Express",
+      "publishedAt": "2026-12-20T06:57:49.000Z",
+      "latestAt": "2026-12-20T06:57:49.000Z",
+      "firstSeenAt": "2026-12-20T07:30:40.516Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Indian Express"
+      ],
+      "score": 0.99
     },
     {
       "id": "7b3a570c0953",
@@ -1813,22 +1833,6 @@
       "score": 0.99
     },
     {
-      "id": "4b243b055e67",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "No cyberattack has directly compromised Malaysians' bank savings, Fahmi assures public",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2Ywb2N2aTNHOTRUUjFMb05pRWlQQy1yc2J3MjFTeDBvNy1uQkthQzhoeDlMYnhDYlZiRHYxOXQ2TXJlYmJoeGliZk5DNkJPTE41bUt2ZVp2MUpLN0RyYjdhMDdJTVg2b3M5OUNvenBRRmNnSWtwUV82b1d3bmJGeGdIZU1WalluYXJNbHNramRKdS1teFpRUWFGZVB1d092SkdKUWVhSV9rT2laLUNydGVrSXJKYTg?oc=5",
-      "source": "Newswav",
-      "publishedAt": "2026-12-20T05:20:00.000Z",
-      "latestAt": "2026-12-20T05:20:00.000Z",
-      "firstSeenAt": "2026-12-20T06:30:31.315Z",
-      "outlets": 1,
-      "outletNames": [
-        "Newswav"
-      ],
-      "score": 0.98
-    },
-    {
       "id": "67e581aafdf1",
       "cat": "internet",
       "kind": "news",
@@ -1843,22 +1847,6 @@
         "DD News"
       ],
       "score": 0.98
-    },
-    {
-      "id": "e4e671376435",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Sleep Country says ‘certain personal information’ taken in recent security breach",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWE1QeGsxNHpXYy12LTFncXpiWkF3OEtRRThKY0hEQTJMMEdIS2RGUTVBR0RiQjFQQXBRbFRaR0ZaOEx3RThLMU9CTF9KeXJiNndBamRiLWhEVFhrTU9rM1R6bjNJTHFPTTdtNHBYOWxUblc3VnFnRW9KVS1nQ2NDTGpCUFRoMy1MS1dDbWRtZlNsZ2NFV0ZGai0zdWZmaWxWSXNON09NYVJPa1dycFlHQm5JNFByck1UbmJR?oc=5",
-      "source": "CityNews Toronto",
-      "publishedAt": "2026-12-20T02:31:00.000Z",
-      "latestAt": "2026-12-20T02:31:00.000Z",
-      "firstSeenAt": "2026-12-20T04:30:15.433Z",
-      "outlets": 1,
-      "outletNames": [
-        "CityNews Toronto"
-      ],
-      "score": 0.97
     },
     {
       "id": "a6f4673e7e12",
@@ -1957,6 +1945,22 @@
         "Fello AI"
       ],
       "score": 0.74
+    },
+    {
+      "id": "6f7f5f46310e",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Dealing with widespread tech outages in the workplace",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjhFZEM0ODZxMm9nRnlwMEdaYmVSVHJLRi1QR1lWY3c4b3BTeVpvVW4yR2hpV0JtTTRpTG0xT05uY2ZDMDVoWjJoQ29iVWx4UEtrc05nU3ViNno1RXdzOWd6UEtUQThqM00zZGMzWnZ1SDNReXRqX1VfaHZPdE1aVnA2UFBmVkZRNGVWZzVpQjd0am5hTkh4akxVeFFiYXJ0aHFfQl9wRnYwaGhENmc?oc=5",
+      "source": "Dallas News",
+      "publishedAt": "2026-12-19T12:10:16.000Z",
+      "latestAt": "2026-12-19T12:10:16.000Z",
+      "firstSeenAt": "2026-12-20T07:30:40.516Z",
+      "outlets": 1,
+      "outletNames": [
+        "Dallas News"
+      ],
+      "score": 0.68
     }
   ]
 }
