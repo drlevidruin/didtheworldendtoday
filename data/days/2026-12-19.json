@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "score": 66,
+  "score": 74,
   "fired": [
     "flights",
     "hacks",
@@ -18,9 +18,14 @@
       "key": "faa",
       "label": "Ground stop at a major hub",
       "points": 6
+    },
+    {
+      "key": "status",
+      "label": "Big status page in major outage",
+      "points": 8
     }
   ],
-  "change": -12,
+  "change": -4,
   "stories": [
     {
       "id": "sig:faa-stop:ORD:2026-12-19",
@@ -97,6 +102,28 @@
         "Airdrie City View"
       ],
       "score": 3.69
+    },
+    {
+      "id": "sig:status:openai:2026-12-19",
+      "cat": "internet",
+      "kind": "signal",
+      "title": "OpenAI reports a major outage on its status page",
+      "url": "https://status.openai.com/",
+      "source": "OpenAI status",
+      "publishedAt": "2026-12-20T01:15:04.815Z",
+      "latestAt": "2026-12-20T01:15:04.815Z",
+      "firstSeenAt": "2026-12-20T01:15:04.815Z",
+      "outlets": 1,
+      "outletNames": [
+        "OpenAI status"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "status",
+        "indicator": "major",
+        "page": "openai",
+        "description": "Partial System Outage"
+      }
     },
     {
       "id": "sig:faa-stop:RIL:2026-12-19",
@@ -237,6 +264,23 @@
       "score": 2.19
     },
     {
+      "id": "805c33203d78",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Schnucks recalls ground beef sold at Fenton store over possible plastic, metal contamination",
+      "url": "https://www.msn.com/en-us/food-and-drink/general/schnucks-recalls-ground-beef-sold-at-fenton-store-over-possible-plastic-metal-contamination/ar-AA2jXohK",
+      "source": "KSDK on MSN",
+      "publishedAt": "2026-12-19T15:47:31.000Z",
+      "latestAt": "2026-12-19T23:49:01.000Z",
+      "firstSeenAt": "2026-12-20T01:15:04.815Z",
+      "outlets": 2,
+      "outletNames": [
+        "KSDK on MSN",
+        "Yahoo"
+      ],
+      "score": 1.68
+    },
+    {
       "id": "e34dea5483eb",
       "cat": "grid",
       "kind": "news",
@@ -252,39 +296,6 @@
         "Fox News on MSN"
       ],
       "score": 1.64
-    },
-    {
-      "id": "a9785ab80304",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Columbus postal customers continue reporting mail delays after power outage",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU3lhdzBSZVVDNjVUdzZrRFNzZHFubW9sNGREU3JWTmNFQThvQm1WYXRkVzU5SVc2cnctdzdTYWl3ZndRN2IwZXAxb29EOGxuUjhtalZ2LU03cm1lZVdTNTV3OWVCeHF6RGk3MWFEOEFOXzZtb09hNE14SEh6QXE1REM2QTJqakRDMkdKdU5ZZGprSENpbDY5YUxDMkQ1WEt5RUhhdkdGV3BEUDFlUFlLWmhHYU1hdnlxZHBaRU5sNklYTElUZEZkLUJmTWx5VWo1NmI4RVc5OA?oc=5",
-      "source": "10TV",
-      "publishedAt": "2026-12-19T04:23:00.000Z",
-      "latestAt": "2026-12-19T04:23:00.000Z",
-      "firstSeenAt": "2026-12-19T16:28:31.256Z",
-      "outlets": 2,
-      "outletNames": [
-        "10TV",
-        "Yahoo"
-      ],
-      "score": 1.6
-    },
-    {
-      "id": "e639eb3b76e6",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Winter storm to bring heavy snow, record cold temperatures to Greater Cincinnati",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNUVI3MXlBbmRkenJESlpQeTAyaENqYTJucTRoZndWNXFzbFlsMDJLOURrVEN1X2F1bFBrUHBPb1pOUXJIc0UxTndfc2hZMHFNZktocHR0Vm5Fc0dWVU1YM1ltcDAtOGJhS0NVVE5jWHVRZ1J6dlhwWGFmOS1LZzdIdUFyN3ZzbVVRQmJKUldUOHRpS3VDOE1iNHZZajV6YzlaOV9qbW5JTEtmMWx0R05vUk5lTjhlM0dpUDFzaEc3VTZXbjJzODlYZEozaTRkVm81VEdOX29PRkdOTFdIamhLdHcxWnVyaG10cWNaeGdtWktxdmFCQ2JLTHBocjlfSDB4QlY5ZUNza0JsWUxXTktuUkVvYlV1MjZBdWdJU212dzV1SFRCMmpIeXFXVllzV0cw?oc=5",
-      "source": "WKRC",
-      "publishedAt": "2026-12-19T07:15:59.000Z",
-      "latestAt": "2026-12-19T07:15:59.000Z",
-      "firstSeenAt": "2026-12-19T07:57:22.624Z",
-      "outlets": 1,
-      "outletNames": [
-        "WKRC"
-      ],
-      "score": 1.38
     },
     {
       "id": "44a6ed8cbf1d",
@@ -410,6 +421,40 @@
       "score": 1.68
     },
     {
+      "id": "a0b084dfab4a",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Christmas week storm power outage risk: These areas could see strongest gusts",
+      "url": "https://www.msn.com/en-us/weather/extreme-weather-events/christmas-week-storm-power-outage-risk-these-areas-could-see-strongest-gusts/ar-AA2jVC4b",
+      "source": "Daily Voice on MSN",
+      "publishedAt": "2026-12-19T14:15:44.000Z",
+      "latestAt": "2026-12-19T16:01:50.000Z",
+      "firstSeenAt": "2026-12-20T01:15:04.815Z",
+      "outlets": 2,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts",
+        "Daily Voice on MSN"
+      ],
+      "score": 1.63
+    },
+    {
+      "id": "a9785ab80304",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Columbus postal customers continue reporting mail delays after power outage",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU3lhdzBSZVVDNjVUdzZrRFNzZHFubW9sNGREU3JWTmNFQThvQm1WYXRkVzU5SVc2cnctdzdTYWl3ZndRN2IwZXAxb29EOGxuUjhtalZ2LU03cm1lZVdTNTV3OWVCeHF6RGk3MWFEOEFOXzZtb09hNE14SEh6QXE1REM2QTJqakRDMkdKdU5ZZGprSENpbDY5YUxDMkQ1WEt5RUhhdkdGV3BEUDFlUFlLWmhHYU1hdnlxZHBaRU5sNklYTElUZEZkLUJmTWx5VWo1NmI4RVc5OA?oc=5",
+      "source": "10TV",
+      "publishedAt": "2026-12-19T04:23:00.000Z",
+      "latestAt": "2026-12-19T04:23:00.000Z",
+      "firstSeenAt": "2026-12-19T16:28:31.256Z",
+      "outlets": 2,
+      "outletNames": [
+        "10TV",
+        "Yahoo"
+      ],
+      "score": 1.6
+    },
+    {
       "id": "c8968b88a0f9",
       "cat": "grid",
       "kind": "news",
@@ -443,20 +488,20 @@
       "score": 1.4
     },
     {
-      "id": "9d18b6d22744",
-      "cat": "grid",
+      "id": "e639eb3b76e6",
+      "cat": "weather",
       "kind": "news",
-      "title": "Nationwide Blackout: NISO links second power grid collapse in 24 hours to sabotage",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmVORXFzUVZjelNGTnc3VlB1S0JCSnNGa3lmaGRtZTNWYWJyWWNYbnpLb0JuRlhJbE9kYWxqUlFjdU4yQWpfbWxaR2hOaFIxUl9mcHJyME1oYkhlMUN0WDhkRnFoVlF4R1BKbzg2SkhiWk1Zd0lvcTlyUmE5MmRPdTBoSWJSRkNhcUZza1p3S0poNk5ZLXQxU1ZLZnQ3Wm0tTVk1OVl4Vno?oc=5",
-      "source": "Peoples Gazette Nigeria",
-      "publishedAt": "2026-12-19T07:55:50.000Z",
-      "latestAt": "2026-12-19T19:06:09.000Z",
-      "firstSeenAt": "2026-12-19T08:12:23.425Z",
+      "title": "Winter storm to bring heavy snow, record cold temperatures to Greater Cincinnati",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNUVI3MXlBbmRkenJESlpQeTAyaENqYTJucTRoZndWNXFzbFlsMDJLOURrVEN1X2F1bFBrUHBPb1pOUXJIc0UxTndfc2hZMHFNZktocHR0Vm5Fc0dWVU1YM1ltcDAtOGJhS0NVVE5jWHVRZ1J6dlhwWGFmOS1LZzdIdUFyN3ZzbVVRQmJKUldUOHRpS3VDOE1iNHZZajV6YzlaOV9qbW5JTEtmMWx0R05vUk5lTjhlM0dpUDFzaEc3VTZXbjJzODlYZEozaTRkVm81VEdOX29PRkdOTFdIamhLdHcxWnVyaG10cWNaeGdtWktxdmFCQ2JLTHBocjlfSDB4QlY5ZUNza0JsWUxXTktuUkVvYlV1MjZBdWdJU212dzV1SFRCMmpIeXFXVllzV0cw?oc=5",
+      "source": "WKRC",
+      "publishedAt": "2026-12-19T07:15:59.000Z",
+      "latestAt": "2026-12-19T07:15:59.000Z",
+      "firstSeenAt": "2026-12-19T07:57:22.624Z",
       "outlets": 1,
       "outletNames": [
-        "Peoples Gazette Nigeria"
+        "WKRC"
       ],
-      "score": 1.39
+      "score": 1.38
     },
     {
       "id": "5b0563347aad",
@@ -541,47 +586,15 @@
       "score": 1.12
     },
     {
-      "id": "32f9ee521cfa",
+      "id": "073e3986f32a",
       "cat": "earth",
       "kind": "news",
-      "title": "5.8-magnitude earthquake shakes eastern Turkey",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0NITzlFTzJGSVpHbjF2UzljR2FFaHRUOUt6dVIyQUcyUjVYTWx2RmR3R0hicE1XajZjOEoydDhzSEFxdXhLeURWOGlydktOdnFxZzM4eE1ZN0dBMXhiZUo0a3NCMEZ3U3djVWE4VWdkMDdnQW00V2x1WG9UeU5RTEtVa3FlSFRkQVNjb1ozX00yUlBqQVE?oc=5",
-      "source": "Breakingthenews.net",
-      "publishedAt": "2026-12-19T23:14:00.000Z",
-      "latestAt": "2026-12-19T23:14:00.000Z",
-      "firstSeenAt": "2026-12-19T23:29:46.381Z",
-      "outlets": 1,
-      "outletNames": [
-        "Breakingthenews.net"
-      ],
-      "score": 1
-    },
-    {
-      "id": "f9725e57304c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "LVV identifies two bird flu infected zones",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGNfV2YzeEpDLXJuV0pweFNZVkIydVhVS3lxV0U1UEFydTl5UnFPbWlGUGpFREZ0WTJTeURXOHdHdHVRekdYUGN4aWJoSDFkemN3WndCLU9DMlF0MldLWkJpWGNjOVppTFlaanRSWFZaX1FMeDdnSmVwZkJnX0FqTGxRYWRIQQ?oc=5",
-      "source": "Times of Suriname",
-      "publishedAt": "2026-12-19T23:02:10.000Z",
-      "latestAt": "2026-12-19T23:02:10.000Z",
-      "firstSeenAt": "2026-12-19T23:14:49.839Z",
-      "outlets": 1,
-      "outletNames": [
-        "Times of Suriname"
-      ],
-      "score": 1
-    },
-    {
-      "id": "de0e747e1b6b",
-      "cat": "germs",
-      "kind": "news",
-      "title": "South Dakota Court Upholds Conviction as Health Officials Flag Bird Flu",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZlJsSkplQm92bHp3Yk5DQW5Bd0lpSkQ1Qi1wemNjOFhHeV96WGdya3RxM0dCb0RHRDRuQ1BJM2FWQmdZWDU1TzctOHYzdnVPRXpWQ3BlRzFZdHZ3TXBzQjNOVGFMMEU?oc=5",
+      "title": "Popocatepetl Volcano Erupts and Sends Ash Toward Three States",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2cWRVM0s4M2JPWXctRlBBWFpxR1J5X3ZfNV9WdnlXQWxHdFNDRlBmTmhQNDgzX09vZnd0OGhPdTNRN0R1aENPS2JYbnhycmJ2amhqSU10VDVKLU1MMHN6cGlwYUhOT3c?oc=5",
       "source": "cwibc.co.id",
-      "publishedAt": "2026-12-19T20:28:00.000Z",
-      "latestAt": "2026-12-19T20:28:00.000Z",
-      "firstSeenAt": "2026-12-19T20:44:14.432Z",
+      "publishedAt": "2026-12-20T01:03:51.000Z",
+      "latestAt": "2026-12-20T01:03:51.000Z",
+      "firstSeenAt": "2026-12-20T01:15:04.815Z",
       "outlets": 1,
       "outletNames": [
         "cwibc.co.id"
@@ -742,6 +755,23 @@
       "score": 1.46
     },
     {
+      "id": "effeb60bc1b0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Coinbase Severs Ties With AU10TIX Following Third-Party Identity Verification Data Breach",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX044dENVU0xjYWg0eHU3XzJZZmJOT2FfSkk2Ty1Wdy1CaEVwZ2RtUGtOR0xSNFBuVXZ6TlRLTDJyQzE5QU5KUWdFVDI3YXJZS3c3V3FHZDhiQXpUTUhUQktWbFVFWE9JYkU2VXJ1YlZnSzhzUF82ZWZucGE1Mnl5YllSaThFczBlZVRVUzhkY2lVSUw1Z2pTNDViM19LakhKRTA3YVVVeFR5aldxMFJMNWg0enJVWXU2Y0hEd0NyUm5PZy1BRWkwQ3pnOEtaeVNsM2tONA?oc=5",
+      "source": "Crowdfund Insider",
+      "publishedAt": "2026-12-19T07:49:20.000Z",
+      "latestAt": "2026-12-19T22:31:12.000Z",
+      "firstSeenAt": "2026-12-20T01:15:04.815Z",
+      "outlets": 2,
+      "outletNames": [
+        "Crowdfund Insider",
+        "WEEX"
+      ],
+      "score": 1.42
+    },
+    {
       "id": "813b302b9d6d",
       "cat": "hacks",
       "kind": "news",
@@ -772,6 +802,22 @@
         "varindia"
       ],
       "score": 1.4
+    },
+    {
+      "id": "9d18b6d22744",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Nationwide Blackout: NISO links second power grid collapse in 24 hours to sabotage",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmVORXFzUVZjelNGTnc3VlB1S0JCSnNGa3lmaGRtZTNWYWJyWWNYbnpLb0JuRlhJbE9kYWxqUlFjdU4yQWpfbWxaR2hOaFIxUl9mcHJyME1oYkhlMUN0WDhkRnFoVlF4R1BKbzg2SkhiWk1Zd0lvcTlyUmE5MmRPdTBoSWJSRkNhcUZza1p3S0poNk5ZLXQxU1ZLZnQ3Wm0tTVk1OVl4Vno?oc=5",
+      "source": "Peoples Gazette Nigeria",
+      "publishedAt": "2026-12-19T07:55:50.000Z",
+      "latestAt": "2026-12-19T19:06:09.000Z",
+      "firstSeenAt": "2026-12-19T08:12:23.425Z",
+      "outlets": 1,
+      "outletNames": [
+        "Peoples Gazette Nigeria"
+      ],
+      "score": 1.39
     },
     {
       "id": "0a90a711f330",
@@ -983,6 +1029,22 @@
       "score": 1.07
     },
     {
+      "id": "604af9c5ebfb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "₹92.5 crore siphoned from key Bank of Maharashtra accounts in cyberattack | India News",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQY0RkSXVsN3pqdzNLSGNlaFBpSVdWY1pFeV91SEd6aGs5cGlwdi12QkdYZkN2ZWtfUXZFWlNqR1R4VVladDBLM3hPSFhkSDlnSzNmZVNRSmF5UUlHSEZkdnlZcWVBWkRKdzN5VWhOVTZ6MkQ2MTUxYmpEMFJESUI2dU9xV3FqS0xGaGlPV2NiOG5tT2RrejNMRDgwWEUtTUxGN1FfZ1JadmlaSlBnRlFkbmZHLWFsTG41SkVzckp1V2x1VF9mdzFKSjJvX0ZiSm9rZFBRSzJ5LW1uakJTMzh5N3M5U09zLXcyWG9vYUhON2JSajFPZ0JpYUZpYkJYc3dtd1VyS1JZU0tPODVjTzlNclpPUVlEc1J2SVJ4QVJ3UTF2NzRaR2ppekVteHNPZ03SAbQCQVVfeXFMT3R5MUxIOGNtdlJnMTFmWTFEczc1RXRJRjh5cG84V0tqeEF3dHY4emNDY3ZoQ1VTb2xLMndTQXFib0Zhc2Npb0JwbE1iWTBNSnVaLURxenM0OHFSTHBONEQ4TjRuX0NVS18tbzJITHN3Y0ZJOF9kVUtPeVlKTjdHTzZJbzhWVGJRSTlkcld5OXlUNEpXbXpzY1lZd0NqLXlBbTMzV19QOEd0Sk9ONXFldHpBN3RteUlWRzJWcUNCdlloVlcxS0xmZWhhYzF3cG5STmRfWlkzNXlPVUdpLXdORjNFOWVJLUNyVS1lZll3cnNkLXN1bFVuam9mMVFEZGhCdDJzQTJJUmNhaFd4b1NkakFIWnExUVRrSlRUUnlUdl9QZHd3XzVDS19xbnJJTFpKdk1OUUM?oc=5",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-20T00:59:27.000Z",
+      "latestAt": "2026-12-20T00:59:27.000Z",
+      "firstSeenAt": "2026-12-20T01:15:04.815Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hindustan Times"
+      ],
+      "score": 1
+    },
+    {
       "id": "505dad330180",
       "cat": "hacks",
       "kind": "news",
@@ -1063,6 +1125,38 @@
       "score": 1
     },
     {
+      "id": "32f9ee521cfa",
+      "cat": "earth",
+      "kind": "news",
+      "title": "5.8-magnitude earthquake shakes eastern Turkey",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0NITzlFTzJGSVpHbjF2UzljR2FFaHRUOUt6dVIyQUcyUjVYTWx2RmR3R0hicE1XajZjOEoydDhzSEFxdXhLeURWOGlydktOdnFxZzM4eE1ZN0dBMXhiZUo0a3NCMEZ3U3djVWE4VWdkMDdnQW00V2x1WG9UeU5RTEtVa3FlSFRkQVNjb1ozX00yUlBqQVE?oc=5",
+      "source": "Breakingthenews.net",
+      "publishedAt": "2026-12-19T23:14:00.000Z",
+      "latestAt": "2026-12-19T23:14:00.000Z",
+      "firstSeenAt": "2026-12-19T23:29:46.381Z",
+      "outlets": 1,
+      "outletNames": [
+        "Breakingthenews.net"
+      ],
+      "score": 1
+    },
+    {
+      "id": "f9725e57304c",
+      "cat": "germs",
+      "kind": "news",
+      "title": "LVV identifies two bird flu infected zones",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGNfV2YzeEpDLXJuV0pweFNZVkIydVhVS3lxV0U1UEFydTl5UnFPbWlGUGpFREZ0WTJTeURXOHdHdHVRekdYUGN4aWJoSDFkemN3WndCLU9DMlF0MldLWkJpWGNjOVppTFlaanRSWFZaX1FMeDdnSmVwZkJnX0FqTGxRYWRIQQ?oc=5",
+      "source": "Times of Suriname",
+      "publishedAt": "2026-12-19T23:02:10.000Z",
+      "latestAt": "2026-12-19T23:02:10.000Z",
+      "firstSeenAt": "2026-12-19T23:14:49.839Z",
+      "outlets": 1,
+      "outletNames": [
+        "Times of Suriname"
+      ],
+      "score": 1
+    },
+    {
       "id": "26a043e66a4a",
       "cat": "grid",
       "kind": "news",
@@ -1139,6 +1233,22 @@
       "outlets": 1,
       "outletNames": [
         "Eurasia Review"
+      ],
+      "score": 1
+    },
+    {
+      "id": "de0e747e1b6b",
+      "cat": "germs",
+      "kind": "news",
+      "title": "South Dakota Court Upholds Conviction as Health Officials Flag Bird Flu",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZlJsSkplQm92bHp3Yk5DQW5Bd0lpSkQ1Qi1wemNjOFhHeV96WGdya3RxM0dCb0RHRDRuQ1BJM2FWQmdZWDU1TzctOHYzdnVPRXpWQ3BlRzFZdHZ3TXBzQjNOVGFMMEU?oc=5",
+      "source": "cwibc.co.id",
+      "publishedAt": "2026-12-19T20:28:00.000Z",
+      "latestAt": "2026-12-19T20:28:00.000Z",
+      "firstSeenAt": "2026-12-19T20:44:14.432Z",
+      "outlets": 1,
+      "outletNames": [
+        "cwibc.co.id"
       ],
       "score": 1
     },
@@ -1351,72 +1461,6 @@
       "score": 1
     },
     {
-      "id": "7c97a2eabbf7",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Ebonyi 2027: Odii promises to end 10 years electricity blackout in Ikwo communities",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3BpaC1Yb3ZvSFItR2JQLTZpUUlWSWxsLXNzd0tBUkN0S0x3cXdpT2RUejVSYVZ4dk9tT3dyWlgxaFBEOEdYcW5BaTBqX0Q0Y1QzanJhTEhzdTMybTY5RmZJLVdqMXNOZWJVLW1pSWdSUFRwVXI2X0dMb1VSdGFNNlRGZ1R6ZnN1Q2pOMEs2T3RuTGEzX05Db3lSZFlqY2NoYmlOdUptWnlTb0VyanBWNVJxSdIBuAFBVV95cUxOd3BldG56ZkY2LVBTdkV1dTdfWnphQjFHb0xxdHdIdnFDTkJaX0JOeXNPa2xCTjhRakVfT1FXVDh6NkVDOTh1eTJIT0h2Y1IycDM5dWNnSkFJTUxPRTd4THZaQ3hOOHREWGpORlhOeHdacmZ3bWNGc1JTeFFvRERGQk9lQTlnQXR1dUZRXzh3elBjS3hES3dHQmtmOG5Pbk5xZ2tkNjZEZnJPR200ekt4Z1NpLVJmZmQz?oc=5",
-      "source": "The Nation Newspaper",
-      "publishedAt": "2026-12-19T15:42:40.000Z",
-      "latestAt": "2026-12-19T15:42:40.000Z",
-      "firstSeenAt": "2026-12-19T15:58:31.576Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Nation Newspaper"
-      ],
-      "score": 1
-    },
-    {
-      "id": "75b7a7cdeebb",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power Outage in Kathmandu Valley Due to Transmission Line Incident",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONEFrZTN0VjB3YmlnRnJxMlJmc0dKSFY5YU1Fb0NEYk0xcGJISHZDaHJ2YWt0ZnpFTFAyYndMOXFmdFJ6Y2RaeHNBaVZZQmI3MDhTTnhTOVVGdVh1X3JuUUR5MzJLcVduOTluc0tEcHR6QVMtSlU2SGhldVpYVGthbmtoYTNtRW1mMk5sRGJtMmxfMWRJOHk3MWJyVXBZLUdQOUtzeVBPdEJNTWlKNTNvb25IbjNpRHRWZkF4eUhkbDZQMFBCcWxYMw?oc=5",
-      "source": "Ratopati",
-      "publishedAt": "2026-12-19T15:27:22.000Z",
-      "latestAt": "2026-12-19T15:34:05.000Z",
-      "firstSeenAt": "2026-12-19T15:28:26.970Z",
-      "outlets": 1,
-      "outletNames": [
-        "Ratopati"
-      ],
-      "score": 1
-    },
-    {
-      "id": "b7d556f059b1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Spain's Renfe says hackers took rider emails, phones and loyalty numbers",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjcxYTY4MmdLWmp5bWJuMzdhWFNaa0R4a2ZkY1pmVW5waUFyeGp3Ni11Nk9rdkFFQzFiYjA4Mk92WWJPTlVsNzRrOHRhSEh4SWNxejJGakpCbEh3elBzS1NIaFZ3dXpVOFlzdkkyMUM0ODNYNFZBdHROMGZOVkdNVU1BZWtUWEoyb3ljVlJzQzRPekNldEE?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-19T15:21:56.000Z",
-      "latestAt": "2026-12-19T15:21:56.000Z",
-      "firstSeenAt": "2026-12-19T15:28:26.970Z",
-      "outlets": 1,
-      "outletNames": [
-        "MLQ.ai"
-      ],
-      "score": 1
-    },
-    {
-      "id": "6c1afe27e1ff",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Japan earthquakes of 2026 hit Hokkaido, Sanriku and Kumamoto – magnitude 7.1-7.7",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hQ0E3OTRyQ1NDb1Fxc05VdmVSV1dFSUt6UUt1UWtSSDFXdkFwd19DdlFMVnJhR21Od0stS3BqZGp1cTdFM0JRSmxjTHoyNFFkVE03a2cyRHU3V0JzLVhudEJpTWVkSmRCRGg3SXkxQjNtLWRUNnRTZGFaVEVXQzA?oc=5",
-      "source": "Beinsure",
-      "publishedAt": "2026-12-19T15:19:44.000Z",
-      "latestAt": "2026-12-19T15:19:44.000Z",
-      "firstSeenAt": "2026-12-19T15:28:26.970Z",
-      "outlets": 1,
-      "outletNames": [
-        "Beinsure"
-      ],
-      "score": 1,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
-    },
-    {
       "id": "a52ee3451402",
       "cat": "sun",
       "kind": "news",
@@ -1547,22 +1591,6 @@
       "score": 0.98
     },
     {
-      "id": "f5e58ae727dd",
-      "cat": "germs",
-      "kind": "news",
-      "title": "South Dakota Reports Court Ruling, Bird Flu Alert and Water Bill",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nLS1TdEZEcUZyZXAwS2xYSElsVXpTUnVLTk9USHV1NjVtMkNJTE9xX3ljUXlnVllZeTlYRDR3dHgyNjdZY3hIeGdTQ1FoUnJWNnN4ZUd2eGZNTTVWOUozV2pZQkczY21RaGRLaWtPYXpZUXk4eGc?oc=5",
-      "source": "Demokratis.co.id",
-      "publishedAt": "2026-12-19T20:54:00.000Z",
-      "latestAt": "2026-12-19T20:54:00.000Z",
-      "firstSeenAt": "2026-12-20T00:29:40.140Z",
-      "outlets": 1,
-      "outletNames": [
-        "Demokratis.co.id"
-      ],
-      "score": 0.94
-    },
-    {
       "id": "dfd79eabacb5",
       "cat": "ai",
       "kind": "news",
@@ -1661,22 +1689,6 @@
       "quietReason": "headline mentions flooding"
     },
     {
-      "id": "6f7f5f46310e",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Dealing with widespread tech outages in the workplace",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjhFZEM0ODZxMm9nRnlwMEdaYmVSVHJLRi1QR1lWY3c4b3BTeVpvVW4yR2hpV0JtTTRpTG0xT05uY2ZDMDVoWjJoQ29iVWx4UEtrc05nU3ViNno1RXdzOWd6UEtUQThqM00zZGMzWnZ1SDNReXRqX1VfaHZPdE1aVnA2UFBmVkZRNGVWZzVpQjd0am5hTkh4akxVeFFiYXJ0aHFfQl9wRnYwaGhENmc?oc=5",
-      "source": "Dallas News",
-      "publishedAt": "2026-12-19T12:10:16.000Z",
-      "latestAt": "2026-12-19T12:10:16.000Z",
-      "firstSeenAt": "2026-12-20T00:14:41.791Z",
-      "outlets": 1,
-      "outletNames": [
-        "Dallas News"
-      ],
-      "score": 0.8
-    },
-    {
       "id": "76908b9b4b54",
       "cat": "sun",
       "kind": "news",
@@ -1709,5 +1721,5 @@
       "score": 0.65
     }
   ],
-  "updatedAt": "2026-12-20T00:59:54.991Z"
+  "updatedAt": "2026-12-20T01:15:04.815Z"
 }
