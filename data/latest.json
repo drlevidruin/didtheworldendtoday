@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-20T01:29:52.171Z",
+  "buildTime": "2026-12-20T01:44:53.047Z",
   "etDate": "2026-12-19",
-  "etStamp": "2026-12-19 20:29 ET",
+  "etStamp": "2026-12-19 20:44 ET",
   "score": 74,
   "fired": [
     "flights",
@@ -49,14 +49,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1072,
-  "lastSuccessAt": "2026-12-20T01:29:52.171Z",
+  "headlinesRead": 1074,
+  "lastSuccessAt": "2026-12-20T01:44:53.047Z",
   "rollingFallback": false,
   "cats": {
     "flights": 9,
-    "hacks": 42,
+    "hacks": 40,
     "internet": 4,
-    "earth": 9,
+    "earth": 11,
     "grid": 15,
     "germs": 4,
     "weather": 4,
@@ -180,80 +180,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 789,
+      "count": 810,
       "error": null,
-      "lastOkAt": "2026-12-20T01:29:52.171Z"
+      "lastOkAt": "2026-12-20T01:44:53.047Z"
     },
     "bing": {
       "ok": true,
-      "count": 244,
-      "error": null,
-      "lastOkAt": "2026-12-20T01:29:52.171Z"
+      "count": 225,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-20T01:44:53.047Z"
     },
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
-      "lastOkAt": "2026-12-19T23:44:36.940Z"
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "lastOkAt": "2026-12-20T01:44:53.047Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-20T01:29:52.171Z"
+      "lastOkAt": "2026-12-20T01:44:53.047Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T01:29:52.171Z"
+      "lastOkAt": "2026-12-20T01:44:53.047Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T01:29:52.171Z"
+      "lastOkAt": "2026-12-20T01:44:53.047Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T01:29:52.171Z"
+      "lastOkAt": "2026-12-20T01:44:53.047Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T01:29:52.171Z"
+      "lastOkAt": "2026-12-20T01:44:53.047Z"
     },
     "status": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-20T01:29:52.171Z"
+      "lastOkAt": "2026-12-20T01:44:53.047Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T01:29:52.171Z"
+      "lastOkAt": "2026-12-20T01:29:52.171Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T01:29:52.171Z"
+      "lastOkAt": "2026-12-20T01:44:53.047Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T01:29:52.171Z"
+      "lastOkAt": "2026-12-20T01:44:53.047Z"
     }
   },
   "stories": [
@@ -598,6 +599,24 @@
       "score": 2.29
     },
     {
+      "id": "8e6c4317e4be",
+      "cat": "earth",
+      "kind": "news",
+      "title": "5.8-magnitude earthquake strikes eastern Turkiye",
+      "url": "https://www.thevibes.com/articles/world/130969/5.8-magnitude-earthquake-strikes-eastern-turkiye",
+      "source": "The Vibes",
+      "publishedAt": "2026-12-19T11:18:00.000Z",
+      "latestAt": "2026-12-20T01:36:56.000Z",
+      "firstSeenAt": "2026-12-19T22:44:26.820Z",
+      "outlets": 3,
+      "outletNames": [
+        "Egyptian Gazette",
+        "The Vibes",
+        "TRT World"
+      ],
+      "score": 2.09
+    },
+    {
       "id": "e940431661fa",
       "cat": "hacks",
       "kind": "news",
@@ -613,6 +632,24 @@
         "CTV News"
       ],
       "score": 2
+    },
+    {
+      "id": "6cb57d4b3bf4",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.6 magnitude earthquake strikes near Simi Valley in Southern California, tremors felt across parts of Los Angeles | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQlRIX2YzSHJTdzhyUDdScE1xaklJU3RSUF9RQndScWFhM2RDUDB1aWpaQXNoWlk3VVZiOFNuZUpIN2dTUXZnT1NnVmpmX1BaMWo4RmtJRHQ2dDRFQk5YX0pPWDhPdlhieTFUSlhQektQLTRtbDJCM211VkN2V2lhd3ViU3d4LTZ3dEtmMlFoaVY4YkRWU2RVYlV1RTRYOXI5bzFxcGRpUEhsc2w2S0pZNGNkWUkzTlFRbWtLY1VScDkwMEt4MDJjSjROcXVJc0hWa1FRNFVQR0hXcmg5MnUtQzdlU3NyYkxNOFQ3XzB2bXpnTjEyaEF1SHZPQzdaVEhmcURwQll4cEhueldyTUNEUNIBlgJBVV95cUxQNHJwR0JmLVhlVjNTeW5Qdk93UTdTU0Q0ODFxR2hZcDlvckZUbC1NQmVvakhNVHRCNFl4N2h1SmhxVUMtVE9pTWp6ekJBNElyR0s5VDltUFJLZWpIbG96dEtSVm5yRUo4NHJqalpXcTZVWWdVTy1rREstckRxamMyZXZqN05RTGhGel94UzB4SzJYRmdzb3ZSelp2SlJVS0Z4VDB6WENDd202RzQ5NUtGTHo5WVFtcnNad1BOU3BKWXJUYm56NkhMMkxyV2xlT0N3bE1DSHEzeV85c1NKeWVlQXpHVE5KdXFlN2UyRWwyNTZtaWlHUmJ2VTRLYWo1RkpmdVptUkJFSjVWZVZLcUtGa2F6LUFXZw?oc=5",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-19T11:03:20.000Z",
+      "latestAt": "2026-12-19T17:21:41.000Z",
+      "firstSeenAt": "2026-12-20T01:44:53.047Z",
+      "outlets": 3,
+      "outletNames": [
+        "Hindustan Times",
+        "CBS News",
+        "NBC Los Angeles"
+      ],
+      "score": 1.95
     },
     {
       "id": "1fdce0c7b8c5",
@@ -750,40 +787,6 @@
       "score": 1.37
     },
     {
-      "id": "e9c3834e7655",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Tech This Week: AI agents, global outages and our ‘Fun Phones of the year’",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbmxzNjBHY3psYm43SUtVRG9tWEwxUGh6TU5wNGxwbTFCSElZOUJhTGs4d1lhbDRaUEJ2eGFIQ3JOTjZ4TFVhSWJ3YU1fX1Nrd3ZUdU43MDN1clhXTWpOOWpxb1l6ZUhhUlF4SDVPZ2JPVlc3VE00TXI3TGxkUWw0RUp5RG1xaXlENEFKdWN2d1BWcENLV0pTd1dBYmt5QkhEcDQ5OGlaMTRJbVRzdnhDT2tNU1N6UmE1NU1tbU1iV3gxWjNSd3hv0gHOAUFVX3lxTFB3TnNIOHF4VklpaWVPWUdvbGYwTW9GVHhMWUNfbDhzWGlfekdmdEZ0UFlxR2o3RWhuQVo1c3ZqeUVNNHktclVNLThJQ2dqUmt4Sk9xNmhvVVNmRTNGamRhdmR0Q2tCMVRZZTk4Sm4zN1F6ZU1TRjNSODgwWEFoOFlDQjdJRmZtN1pDQVNiRl8tRUVBTFRDeTJoVGZDeHhia1RiSndqQl9hY2RaR05yQnhURGhhVERGRF82amRERmpFU0FxMUxJcTRxdzQ1WlRR?oc=5",
-      "source": "The Financial Express",
-      "publishedAt": "2026-12-19T01:32:00.000Z",
-      "latestAt": "2026-12-19T01:32:00.000Z",
-      "firstSeenAt": "2026-12-19T08:57:32.613Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Financial Express"
-      ],
-      "score": 1.23
-    },
-    {
-      "id": "f1c1f5222612",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Japan on alert for major earthquake after magnitude 7.4 tremor off Hokkaido",
-      "url": "https://www.msn.com/en-us/news/other/japan-on-alert-for-major-earthquake-after-magnitude-7-4-tremor-off-hokkaido/ar-AA2jVlsD",
-      "source": "Minneapolis Bulletin on MSN",
-      "publishedAt": "2026-12-19T02:25:05.000Z",
-      "latestAt": "2026-12-19T02:25:05.000Z",
-      "firstSeenAt": "2026-12-19T10:42:43.508Z",
-      "outlets": 1,
-      "outletNames": [
-        "Minneapolis Bulletin on MSN"
-      ],
-      "score": 1.21,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
-    },
-    {
       "id": "122186776c32",
       "cat": "internet",
       "kind": "news",
@@ -816,18 +819,18 @@
       "score": 1.12
     },
     {
-      "id": "073e3986f32a",
-      "cat": "earth",
+      "id": "f9725e57304c",
+      "cat": "germs",
       "kind": "news",
-      "title": "Popocatepetl Volcano Erupts and Sends Ash Toward Three States",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2cWRVM0s4M2JPWXctRlBBWFpxR1J5X3ZfNV9WdnlXQWxHdFNDRlBmTmhQNDgzX09vZnd0OGhPdTNRN0R1aENPS2JYbnhycmJ2amhqSU10VDVKLU1MMHN6cGlwYUhOT3c?oc=5",
-      "source": "cwibc.co.id",
-      "publishedAt": "2026-12-20T01:03:51.000Z",
-      "latestAt": "2026-12-20T01:03:51.000Z",
-      "firstSeenAt": "2026-12-20T01:15:04.815Z",
+      "title": "LVV identifies two bird flu infected zones",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGNfV2YzeEpDLXJuV0pweFNZVkIydVhVS3lxV0U1UEFydTl5UnFPbWlGUGpFREZ0WTJTeURXOHdHdHVRekdYUGN4aWJoSDFkemN3WndCLU9DMlF0MldLWkJpWGNjOVppTFlaanRSWFZaX1FMeDdnSmVwZkJnX0FqTGxRYWRIQQ?oc=5",
+      "source": "Times of Suriname",
+      "publishedAt": "2026-12-19T23:02:10.000Z",
+      "latestAt": "2026-12-19T23:02:10.000Z",
+      "firstSeenAt": "2026-12-19T23:14:49.839Z",
       "outlets": 1,
       "outletNames": [
-        "cwibc.co.id"
+        "Times of Suriname"
       ],
       "score": 1
     },
@@ -847,6 +850,23 @@
         "https://unpublished.ca/"
       ],
       "score": 1.93
+    },
+    {
+      "id": "0a4a703b2c66",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Federal department and Aldi on hackers' weekend hitlist",
+      "url": "https://www.msn.com/en-au/news/other/federal-department-and-aldi-on-hackers-weekend-hitlist/ar-AA2jXeDs",
+      "source": "AAP Newsroom on MSN",
+      "publishedAt": "2026-12-19T17:37:53.000Z",
+      "latestAt": "2026-12-20T01:39:54.000Z",
+      "firstSeenAt": "2026-12-20T01:44:53.047Z",
+      "outlets": 2,
+      "outletNames": [
+        "AAP Newsroom on MSN",
+        "Redland City Bulletin"
+      ],
+      "score": 1.73
     },
     {
       "id": "f5adac7327c3",
@@ -1164,6 +1184,24 @@
       "score": 1.28
     },
     {
+      "id": "f1c1f5222612",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Japan on alert for major earthquake after magnitude 7.4 tremor off Hokkaido",
+      "url": "https://www.msn.com/en-us/news/other/japan-on-alert-for-major-earthquake-after-magnitude-7-4-tremor-off-hokkaido/ar-AA2jVlsD",
+      "source": "Minneapolis Bulletin on MSN",
+      "publishedAt": "2026-12-19T02:25:05.000Z",
+      "latestAt": "2026-12-19T02:25:05.000Z",
+      "firstSeenAt": "2026-12-19T10:42:43.508Z",
+      "outlets": 1,
+      "outletNames": [
+        "Minneapolis Bulletin on MSN"
+      ],
+      "score": 1.21,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "0b58ba910b50",
       "cat": "hacks",
       "kind": "news",
@@ -1276,6 +1314,86 @@
       "score": 1.07
     },
     {
+      "id": "cbf18829d77f",
+      "cat": "earth",
+      "kind": "news",
+      "title": "The customer wearing headphones did not notice the 5.7-magnitude earthquake in Van! His reaction when warned was caught on camera.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZkMzd0NMMEl3SUVFZ0J1Q2k1NW9jYkVtaUQ3SjhFM2FCSTBCeHpxWVYxQmNKbEZpWVhPeVFSZy1GVGJNUWFvTWt4aGR4RXE5NTdLZ0VjdVRrRWJEZFhLUDNBQUhwVllVeUR0SElMLUdIeXU4VTlfdVdhbmdtQ3ZsOU04RTNaMlJ5MmZJ?oc=5",
+      "source": "Haberler.com",
+      "publishedAt": "2026-12-20T01:43:22.000Z",
+      "latestAt": "2026-12-20T01:43:22.000Z",
+      "firstSeenAt": "2026-12-20T01:44:53.047Z",
+      "outlets": 1,
+      "outletNames": [
+        "Haberler.com"
+      ],
+      "score": 1
+    },
+    {
+      "id": "12bd2d993a80",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack, electoral maps, and involuntary rehabilitation discussed on Premier's radio show",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZGd4dTlWd0dyS3FlTVI2amgyS0NhNE1hOGw2S3V1a01PN1h0bmRVVlFsRWJmSndfcFNjRnZEYV8zWDJOTHI5VlFzUmlaRzliamYtaThhQzhhODlnUXVHOTlvRXlDYVEzUlhYNFAwQXlRbUxNYVRtNlFVTzJUd05qV0JyYWtUTzhvTmU0TlhCTXNjV3N5TXBmOHlOa0lZLWt4ZWF6NE4zeUM3MVZ1LVBMdXFUSVhRU2VZTDlXNjZ6cDd1VlVhUVdXcmsyMy1HRTYwY05n?oc=5",
+      "source": "CityNews Edmonton",
+      "publishedAt": "2026-12-20T01:41:46.000Z",
+      "latestAt": "2026-12-20T01:41:46.000Z",
+      "firstSeenAt": "2026-12-20T01:44:53.047Z",
+      "outlets": 1,
+      "outletNames": [
+        "CityNews Edmonton"
+      ],
+      "score": 1
+    },
+    {
+      "id": "111b3e9ce463",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Rocky View county responding to cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc2F3SHNfZXJSdGJ6WFB0VTI2VExZaGN4QmM5YzVKSXNUY0lGY0xEWW5WMlB2UTRjcUNyZExBcjRFV0hUU2JpT1VRb255Vzd4Z0N5cHVmYzU3bDFBQ3ZNTDRpbEl0X2M5WE1TaWlndTE3VlZSTlhNWjRXNlRGYVN0WmxfcFZrTk9DOFFHcFF2ZlRDVkk?oc=5",
+      "source": "CityNews Calgary",
+      "publishedAt": "2026-12-20T01:41:35.000Z",
+      "latestAt": "2026-12-20T01:41:35.000Z",
+      "firstSeenAt": "2026-12-20T01:44:53.047Z",
+      "outlets": 1,
+      "outletNames": [
+        "CityNews Calgary"
+      ],
+      "score": 1
+    },
+    {
+      "id": "989a473ac228",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hong Kong cyberattacks show how AI has lowered the bar for hackers",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTENOODhKSGMtTFVrdm9fWDZGUk9qQlhfQWhfRzFTZTA1bjNZT2hPUzRJby13b3ZsS1JKemZ4cG14SEJVdF9razItaFlJMmpycldPUk12TnBZeGZFVngzTllGU2tNX0cxalBQNGNULWxrU3A1dUpYbUR2WjBKNUNZZEZtMm5CTDFiZko4OXdqYlI4SHFPbFVZN24yUklYZUpHaVoyZEFtQnNnd1JnakdUOEl6Sm45T3c?oc=5",
+      "source": "The Business Times",
+      "publishedAt": "2026-12-20T01:35:00.000Z",
+      "latestAt": "2026-12-20T01:35:00.000Z",
+      "firstSeenAt": "2026-12-20T01:44:53.047Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Business Times"
+      ],
+      "score": 1
+    },
+    {
+      "id": "073e3986f32a",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Popocatepetl Volcano Erupts and Sends Ash Toward Three States",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2cWRVM0s4M2JPWXctRlBBWFpxR1J5X3ZfNV9WdnlXQWxHdFNDRlBmTmhQNDgzX09vZnd0OGhPdTNRN0R1aENPS2JYbnhycmJ2amhqSU10VDVKLU1MMHN6cGlwYUhOT3c?oc=5",
+      "source": "cwibc.co.id",
+      "publishedAt": "2026-12-20T01:03:51.000Z",
+      "latestAt": "2026-12-20T01:03:51.000Z",
+      "firstSeenAt": "2026-12-20T01:15:04.815Z",
+      "outlets": 1,
+      "outletNames": [
+        "cwibc.co.id"
+      ],
+      "score": 1
+    },
+    {
       "id": "505dad330180",
       "cat": "hacks",
       "kind": "news",
@@ -1372,22 +1490,6 @@
       "score": 1
     },
     {
-      "id": "f9725e57304c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "LVV identifies two bird flu infected zones",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGNfV2YzeEpDLXJuV0pweFNZVkIydVhVS3lxV0U1UEFydTl5UnFPbWlGUGpFREZ0WTJTeURXOHdHdHVRekdYUGN4aWJoSDFkemN3WndCLU9DMlF0MldLWkJpWGNjOVppTFlaanRSWFZaX1FMeDdnSmVwZkJnX0FqTGxRYWRIQQ?oc=5",
-      "source": "Times of Suriname",
-      "publishedAt": "2026-12-19T23:02:10.000Z",
-      "latestAt": "2026-12-19T23:02:10.000Z",
-      "firstSeenAt": "2026-12-19T23:14:49.839Z",
-      "outlets": 1,
-      "outletNames": [
-        "Times of Suriname"
-      ],
-      "score": 1
-    },
-    {
       "id": "26a043e66a4a",
       "cat": "grid",
       "kind": "news",
@@ -1400,22 +1502,6 @@
       "outlets": 1,
       "outletNames": [
         "WGAL"
-      ],
-      "score": 1
-    },
-    {
-      "id": "8e6c4317e4be",
-      "cat": "earth",
-      "kind": "news",
-      "title": "5.7-magnitude earthquake strikes Türkiye",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaktRNWY1THpiNDZibTdIQmVxeUJrY2NSNThydUZqemlSenRTMTBPWTdBam9uUlZfb25XZGpwWjEtdGcxSHUtVXI3YnNuRktsZk56Z0Jpb3FZWGZpU0NxdE96S0lVZ3g1TTM4dm9FTm5JNWh6S2ZSME5pTXZsNUtURkh3?oc=5",
-      "source": "Egyptian Gazette",
-      "publishedAt": "2026-12-19T22:33:58.000Z",
-      "latestAt": "2026-12-19T22:33:58.000Z",
-      "firstSeenAt": "2026-12-19T22:44:26.820Z",
-      "outlets": 1,
-      "outletNames": [
-        "Egyptian Gazette"
       ],
       "score": 1
     },
@@ -1592,102 +1678,6 @@
       "outlets": 1,
       "outletNames": [
         "NewsBytes"
-      ],
-      "score": 1
-    },
-    {
-      "id": "6b1531aedfa9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "ALERT: Hackers Steal Personal Data From Nigeria’s 190,000 LALIGA Fans",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjFHRWVzMXk2bkV5ZkhNRjYtTHMtMmhmSnl5QnJMU3JzOXFVbDdSNXM4SS05dDB2Y1pKaXh1RjRueXVvOTJsdXBLVERZRDhsbHRCUjJxR0kxREVRN3RudWVaR2dERnB2QXZSNUVRTU4tTjJjdXJqdkJrZzM2SjY2VVYtU3FsNm5LZkFEYXo1MTZvWDQt?oc=5",
-      "source": "FIJ NG",
-      "publishedAt": "2026-12-19T17:55:16.000Z",
-      "latestAt": "2026-12-19T17:55:16.000Z",
-      "firstSeenAt": "2026-12-19T17:58:50.863Z",
-      "outlets": 1,
-      "outletNames": [
-        "FIJ NG"
-      ],
-      "score": 1
-    },
-    {
-      "id": "e94364228064",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Kentucky to receive nearly $900K in AT&T data breach settlement",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWGlzZ2s1Rkl2LUVMM3NUMUJaakRLMlNmYVFjc1lPQVd2RmtGMWc4XzdYWVFpak91cG1YeUx2RUVSNXMyQzFFYUd5dnBSbDZlajNXb3NpZHBzWUlYVHBTc3RsS1YyMWlVQmRFMmRldlF5bGpKcnNNbENqX2dndGlDaVk0Y0xEaDF0dFpUV3c5ai1EYkc4S1NPYzAxOFVDTTdMRlB4clMzejhWckduLUlEQmJoNzRhcEtZUk5kZl9tQnNwWk56R0NBN3Ytd0phbzdWZTdGVmxxVndEUQ?oc=5",
-      "source": "WHAS11",
-      "publishedAt": "2026-12-19T17:43:00.000Z",
-      "latestAt": "2026-12-19T17:43:00.000Z",
-      "firstSeenAt": "2026-12-19T17:58:50.863Z",
-      "outlets": 1,
-      "outletNames": [
-        "WHAS11"
-      ],
-      "score": 1
-    },
-    {
-      "id": "ae2e487a954e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Exploit Two Acronis Backup Flaws, Putting Website Hosting Servers at Risk",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbFBZOTJzX2txZV9tTlk3aGJXTHZWeVU4MnF1LVRWMWNHWmlydDdJV1QzcTN4RFFIcDVhU3JzMG13WjJaeGVUZUd4NW1oaU1qRG0yWElxNzZCaTNYeUtxbW4zUjlOaDBpQ0xmUWE5STlOdjJkamhYQUVTLUdzVVpKVE9fMFBQTU5jY183Mm12aWVZTURKTGhPVjhzTFJXV0tX?oc=5",
-      "source": "The 420.in",
-      "publishedAt": "2026-12-19T17:19:09.000Z",
-      "latestAt": "2026-12-19T17:19:09.000Z",
-      "firstSeenAt": "2026-12-19T17:28:45.947Z",
-      "outlets": 1,
-      "outletNames": [
-        "The 420.in"
-      ],
-      "score": 1
-    },
-    {
-      "id": "457bf1766826",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "South Korea doubles jail terms for hackers as cyberattacks surge",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeHNEcUpYMmx0U3g4Mnc1NmJrMUhIZjlpQS1sMmdIOXBYb2xkcVA5N3FGQnNBNERYdkhwZEV5TXVHQXFqTDF4MGZwMXRpWlVDZ0VMSTdpR3g0a0NDb1JnV01ZY2R0Wk9IN0J2NVRMQXFpRG15aXZIdlBvSnFVRW42cWFqQWFfZkRTVEZNZUUwbFNnTG9PS1QwUndTeVJrTGp4?oc=5",
-      "source": "Bol News",
-      "publishedAt": "2026-12-19T16:59:57.000Z",
-      "latestAt": "2026-12-19T16:59:57.000Z",
-      "firstSeenAt": "2026-12-19T17:13:44.926Z",
-      "outlets": 1,
-      "outletNames": [
-        "Bol News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "1619792f0550",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "U.S. Banks Link Many AI-Assisted Attacks to State-Backed Hackers",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhNUdXMVJXZ29uMU1RSDBEOXVXQTVIQUJ2RWlWRTRoSkU5SEd4WHF2bk1CRTdTRWpUYnpxVi1WU1ZrVnJtOEtmeWxnRk95aGNQalhXc2JBUnhveWM?oc=5",
-      "source": "www.tokenpost.com",
-      "publishedAt": "2026-12-19T16:55:58.000Z",
-      "latestAt": "2026-12-19T16:55:58.000Z",
-      "firstSeenAt": "2026-12-19T17:13:44.926Z",
-      "outlets": 1,
-      "outletNames": [
-        "www.tokenpost.com"
-      ],
-      "score": 1
-    },
-    {
-      "id": "abe08aa8cd56",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyber Fraud Hits Bank of Maharashtra: Suspected Hackers Divert Nearly Rs 92 Crore; Pune Cyber Police Register Case",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa0k2c2l5WlFOTXEyY3B5N0paeXNoNUV2YU5NT0tPMlctVTlnLTFKelFHdnBEamliX0pLanRlZHF6bG84eFBlM3NsZ3ZLYmlxdVA4MG04YWd2a2NSZEJzU2RwUlBYTUZDUmZPaWFfaWIzdWg2WFNyR0J4RW42Vk1aRXdKNk8zQnVaOWtKb0JBNTlVYXBrZkVMT0lLX3gyMmxLMUs4TGw0SDk5Zll2cEl3Tl8wRnZaWmRNeWhWam1GQjlHWmhVQUhLa2lweXZwdzZFRmc1OU8tOA?oc=5",
-      "source": "Punekar News",
-      "publishedAt": "2026-12-19T16:49:16.000Z",
-      "latestAt": "2026-12-19T16:49:16.000Z",
-      "firstSeenAt": "2026-12-19T16:58:39.876Z",
-      "outlets": 1,
-      "outletNames": [
-        "Punekar News"
       ],
       "score": 1
     },
@@ -1934,6 +1924,22 @@
         "ESA"
       ],
       "score": 0.79
+    },
+    {
+      "id": "6f7f5f46310e",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Dealing with widespread tech outages in the workplace",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjhFZEM0ODZxMm9nRnlwMEdaYmVSVHJLRi1QR1lWY3c4b3BTeVpvVW4yR2hpV0JtTTRpTG0xT05uY2ZDMDVoWjJoQ29iVWx4UEtrc05nU3ViNno1RXdzOWd6UEtUQThqM00zZGMzWnZ1SDNReXRqX1VfaHZPdE1aVnA2UFBmVkZRNGVWZzVpQjd0am5hTkh4akxVeFFiYXJ0aHFfQl9wRnYwaGhENmc?oc=5",
+      "source": "Dallas News",
+      "publishedAt": "2026-12-19T12:10:16.000Z",
+      "latestAt": "2026-12-19T12:10:16.000Z",
+      "firstSeenAt": "2026-12-20T01:44:53.047Z",
+      "outlets": 1,
+      "outletNames": [
+        "Dallas News"
+      ],
+      "score": 0.77
     },
     {
       "id": "46057bb666e2",
