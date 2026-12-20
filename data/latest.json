@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-20T14:46:40.238Z",
+  "buildTime": "2026-12-20T15:01:51.152Z",
   "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 09:46 ET",
-  "score": 56,
+  "etStamp": "2026-12-20 10:01 ET",
+  "score": 62,
   "fired": [
     "flights",
     "hacks",
     "internet",
+    "sun",
     "earth",
     "markets",
     "grid",
@@ -21,7 +22,7 @@
       "points": 8
     }
   ],
-  "change": -12,
+  "change": -6,
   "yesterday": {
     "date": "2026-12-19",
     "score": 68,
@@ -41,20 +42,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1061,
-  "lastSuccessAt": "2026-12-20T14:46:40.238Z",
+  "headlinesRead": 426,
+  "lastSuccessAt": "2026-12-20T15:01:51.152Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 51,
     "internet": 4,
     "flights": 7,
-    "earth": 9,
+    "earth": 8,
     "germs": 5,
     "grid": 12,
     "weather": 4,
     "markets": 4,
-    "space": 2,
-    "sun": 2
+    "sun": 3,
+    "space": 2
   },
   "vital": {
     "quake": {
@@ -66,8 +67,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 0.33,
-      "time": "2026-12-20T09:00:00.000Z",
+      "value": 0.67,
+      "time": "2026-12-20T12:00:00.000Z",
       "max24": 2
     },
     "asteroid": {
@@ -157,9 +158,9 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
-      "headlines": 30,
+      "headlines": 27,
       "matched": 0,
       "tripAt": 3,
       "tripped": false,
@@ -171,85 +172,86 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 783,
-      "error": null,
-      "lastOkAt": "2026-12-20T14:46:40.238Z"
+      "count": 153,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 4 of 26 queries)",
+      "lastOkAt": "2026-12-20T15:01:51.152Z"
     },
     "bing": {
       "ok": true,
-      "count": 240,
+      "count": 237,
       "error": null,
-      "lastOkAt": "2026-12-20T14:46:40.238Z"
+      "lastOkAt": "2026-12-20T15:01:51.152Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-20T12:16:35.354Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-20T14:46:40.238Z"
+      "lastOkAt": "2026-12-20T15:01:51.152Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T14:46:40.238Z"
+      "lastOkAt": "2026-12-20T15:01:51.152Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T14:46:40.238Z"
+      "lastOkAt": "2026-12-20T15:01:51.152Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T14:46:40.238Z"
+      "lastOkAt": "2026-12-20T15:01:51.152Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T14:46:40.238Z"
+      "lastOkAt": "2026-12-20T15:01:51.152Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T14:46:40.238Z"
+      "lastOkAt": "2026-12-20T15:01:51.152Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T14:46:40.238Z"
+      "lastOkAt": "2026-12-20T14:46:40.238Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-20T14:46:40.238Z"
+      "lastOkAt": "2026-12-20T15:01:51.152Z"
     },
     "topstories": {
       "ok": true,
-      "count": 30,
+      "count": 27,
       "error": null,
-      "lastOkAt": "2026-12-20T14:46:40.238Z"
+      "lastOkAt": "2026-12-20T15:01:51.152Z"
     }
   },
   "stories": [
     {
-      "id": "e049e1e6cf36",
+      "id": "f2d66f0679b5",
       "cat": "hacks",
       "kind": "news",
       "title": "'Board's funds are fully secure': BCCI says no financial loss after Bank of Maharashtra cyberattack",
@@ -461,23 +463,22 @@
       "score": 1.97
     },
     {
-      "id": "d241cf8017c7",
+      "id": "eb66a58fa69c",
       "cat": "earth",
       "kind": "news",
-      "title": "3.6-magnitude earthquake recorded near Simi Valley - CBS Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON2lzSXV3ZEN0VXNWM2NlTDhabDVoQVlLSVpCYUs1VHVxZko1MWJFRzlYVWhFUjhoMmdGaGpRVmxZMFFULUFoQi1WekYzSUFORlNoV1dRWFM4Um00dUMzMDhlMjNydGIwM3BRMC1xRmNHTXgwYTlXVnotNVNESTY0cQ?oc=5",
-      "source": "CBS News",
-      "publishedAt": "2026-12-19T14:47:38.000Z",
-      "latestAt": "2026-12-20T01:50:04.000Z",
-      "firstSeenAt": "2026-12-20T14:46:40.238Z",
-      "outlets": 4,
+      "title": "3.9-magnitude earthquake shakes Monterey County",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYjU0MHNjdDhJZ3B2ems3MnpmWGRnVTh5MGZMaTF4djRtc1I1ckZvQmJJMFYxZXRRbjNGUU5PSUpoRy04dnBPQ003UDNXelhGSHg3RGF1LWVma3YySUFpZ0hyOHo0aTl0d0MwSld1WV9falR3d2twdTM4dzhWOWpPOEtMQXhlZWFmRldQdtIBkgFBVV95cUxOaHJScVFQY2txcmQ1WmZyRE5mQ0VEbGNuc01oa0diODJfS09jSGFINk9lRU4xanh3Y09FVEZlUnY2ZGwzbzFXZDBMNVFwWVN6ZHBhdmZzM2QwZEVHVm91Z3JiZ205MHYtNUwzU0h3MjZTUW5hR1ZwQlJrZVVwUGJ4d25iY1RSYVdKTmIyOWhhZWNndw?oc=5",
+      "source": "KRON4",
+      "publishedAt": "2026-12-19T16:52:12.000Z",
+      "latestAt": "2026-12-19T21:44:04.000Z",
+      "firstSeenAt": "2026-12-20T11:13:58.533Z",
+      "outlets": 3,
       "outletNames": [
-        "CBS News",
-        "San Gabriel Valley Tribune",
-        "NBC Los Angeles",
-        "Whittier Daily News"
+        "KRON4",
+        "Yahoo",
+        "NBC Bay Area"
       ],
-      "score": 1.8
+      "score": 1.79
     },
     {
       "id": "1a5fe374c55e",
@@ -567,24 +568,6 @@
         "MSN"
       ],
       "score": 2.58
-    },
-    {
-      "id": "eb66a58fa69c",
-      "cat": "earth",
-      "kind": "news",
-      "title": "3.9-magnitude earthquake shakes Monterey County",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYjU0MHNjdDhJZ3B2ems3MnpmWGRnVTh5MGZMaTF4djRtc1I1ckZvQmJJMFYxZXRRbjNGUU5PSUpoRy04dnBPQ003UDNXelhGSHg3RGF1LWVma3YySUFpZ0hyOHo0aTl0d0MwSld1WV9falR3d2twdTM4dzhWOWpPOEtMQXhlZWFmRldQdtIBkgFBVV95cUxOaHJScVFQY2txcmQ1WmZyRE5mQ0VEbGNuc01oa0diODJfS09jSGFINk9lRU4xanh3Y09FVEZlUnY2ZGwzbzFXZDBMNVFwWVN6ZHBhdmZzM2QwZEVHVm91Z3JiZ205MHYtNUwzU0h3MjZTUW5hR1ZwQlJrZVVwUGJ4d25iY1RSYVdKTmIyOWhhZWNndw?oc=5",
-      "source": "KRON4",
-      "publishedAt": "2026-12-19T16:52:12.000Z",
-      "latestAt": "2026-12-19T21:44:04.000Z",
-      "firstSeenAt": "2026-12-20T11:13:58.533Z",
-      "outlets": 3,
-      "outletNames": [
-        "KRON4",
-        "Yahoo",
-        "NBC Bay Area"
-      ],
-      "score": 1.79
     },
     {
       "id": "cf9644f06078",
@@ -810,6 +793,22 @@
       "outlets": 1,
       "outletNames": [
         "Haberler.com"
+      ],
+      "score": 1
+    },
+    {
+      "id": "adbfb5784574",
+      "cat": "markets",
+      "kind": "news",
+      "title": "5 penny stocks plunge up to 66% in the last 1 year",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3U0WXRycjVfRTZlM2NEQ01uZmVOUGw4Wk9UU0hEOUlwMHdFTGhOSHM1bEZCSGdFWXNNZVVFWHpXamllaUpSQkUzaG1ONUFnRENIbC1qc3ZvSXVvQ25yckIzU3Etelc1bDJFeUNXN281WDFPWUpLT3VzRnR6TnZ5d1NtVlhnSTVpa283RHpETWlhWFliOU41a1Z1dm0xMWU0b3AxdUNhbG9EMHlkVTFrYl9zM0RxSmVUMWdGU1NmWFJzQlF3WjVJaExR?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-20T04:48:07.000Z",
+      "latestAt": "2026-12-20T05:03:34.000Z",
+      "firstSeenAt": "2026-12-20T05:00:19.613Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Economic Times"
       ],
       "score": 1
     },
@@ -1337,22 +1336,6 @@
       "score": 1
     },
     {
-      "id": "adbfb5784574",
-      "cat": "markets",
-      "kind": "news",
-      "title": "5 penny stocks plunge up to 66% in the last 1 year",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3U0WXRycjVfRTZlM2NEQ01uZmVOUGw4Wk9UU0hEOUlwMHdFTGhOSHM1bEZCSGdFWXNNZVVFWHpXamllaUpSQkUzaG1ONUFnRENIbC1qc3ZvSXVvQ25yckIzU3Etelc1bDJFeUNXN281WDFPWUpLT3VzRnR6TnZ5d1NtVlhnSTVpa283RHpETWlhWFliOU41a1Z1dm0xMWU0b3AxdUNhbG9EMHlkVTFrYl9zM0RxSmVUMWdGU1NmWFJzQlF3WjVJaExR?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-20T04:48:07.000Z",
-      "latestAt": "2026-12-20T05:03:34.000Z",
-      "firstSeenAt": "2026-12-20T05:00:19.613Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Economic Times"
-      ],
-      "score": 1
-    },
-    {
       "id": "6692bd544adf",
       "cat": "hacks",
       "kind": "news",
@@ -1757,6 +1740,24 @@
         "arabcanadanews.ca"
       ],
       "score": 1
+    },
+    {
+      "id": "c4554872571d",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Updated Northern Lights Alert: 20 States May See Aurora Sunday Night",
+      "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/18/northern-lights-alert-20-states-may-see-aurora-this-solstice-weekend/",
+      "source": "Forbes",
+      "publishedAt": "2026-12-20T14:40:00.000Z",
+      "latestAt": "2026-12-20T14:40:00.000Z",
+      "firstSeenAt": "2026-12-20T15:01:51.152Z",
+      "outlets": 1,
+      "outletNames": [
+        "Forbes"
+      ],
+      "trending": 200,
+      "trendTerm": "noaa",
+      "score": 0.99
     },
     {
       "id": "748132c5014a",
