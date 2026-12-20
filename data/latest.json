@@ -1,14 +1,13 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-20T21:47:44.100Z",
+  "buildTime": "2026-12-20T22:02:46.532Z",
   "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 16:47 ET",
+  "etStamp": "2026-12-20 17:02 ET",
   "score": 68,
   "fired": [
     "flights",
     "hacks",
     "internet",
-    "sun",
     "earth",
     "markets",
     "grid",
@@ -17,6 +16,11 @@
     "animals"
   ],
   "bumps": [
+    {
+      "key": "faa",
+      "label": "Ground stop at a major hub",
+      "points": 6
+    },
     {
       "key": "status",
       "label": "Big status page in major outage",
@@ -43,17 +47,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 998,
-  "lastSuccessAt": "2026-12-20T21:47:44.100Z",
+  "headlinesRead": 1004,
+  "lastSuccessAt": "2026-12-20T22:02:46.532Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 49,
+    "flights": 7,
+    "hacks": 48,
     "internet": 4,
     "weather": 4,
     "earth": 6,
     "germs": 4,
     "grid": 13,
-    "flights": 6,
     "sun": 4,
     "markets": 4,
     "space": 2,
@@ -83,7 +87,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "SEA",
+          "hub": true,
+          "reason": "snow or ice"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -174,20 +184,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 729,
+      "count": 741,
       "error": null,
-      "lastOkAt": "2026-12-20T21:47:44.100Z"
+      "lastOkAt": "2026-12-20T22:02:46.532Z"
     },
     "bing": {
       "ok": true,
-      "count": 235,
+      "count": 231,
       "error": null,
-      "lastOkAt": "2026-12-20T21:47:44.100Z"
+      "lastOkAt": "2026-12-20T22:02:46.532Z"
     },
     "gdelt": {
       "ok": false,
@@ -197,61 +207,83 @@
     },
     "hn": {
       "ok": true,
-      "count": 4,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-20T21:47:44.100Z"
+      "lastOkAt": "2026-12-20T22:02:46.532Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T21:47:44.100Z"
+      "lastOkAt": "2026-12-20T22:02:46.532Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T21:47:44.100Z"
+      "lastOkAt": "2026-12-20T22:02:46.532Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T21:47:44.100Z"
+      "lastOkAt": "2026-12-20T22:02:46.532Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-20T21:47:44.100Z"
+      "lastOkAt": "2026-12-20T22:02:46.532Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T21:47:44.100Z"
+      "lastOkAt": "2026-12-20T22:02:46.532Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T21:02:33.636Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-20T22:02:46.532Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T21:47:44.100Z"
+      "lastOkAt": "2026-12-20T22:02:46.532Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T21:47:44.100Z"
+      "lastOkAt": "2026-12-20T22:02:46.532Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:SEA:2026-12-20",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SEA (snow or ice)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-20T22:02:46.532Z",
+      "latestAt": "2026-12-20T22:02:46.532Z",
+      "firstSeenAt": "2026-12-20T22:02:46.532Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SEA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "snow or ice"
+      }
+    },
     {
       "id": "e049e1e6cf36",
       "cat": "hacks",
@@ -478,39 +510,6 @@
       "score": 1.52
     },
     {
-      "id": "82218d53aaad",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Timeline of the FAA nationwide ground stop: How it developed",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGtmU3BzdllUMng4SXBOQzk1TWdnOFRTLUZQNkJManhIb1RQNXFNRWh3b3JNZnlhcVhydlNUa1VCWDc2Z01Lem5vOVZ3eFhKRUt0ZmdjLV9rbTFjRUNjLVJOSTBycmlGbVRZMjRodUhWWVpfaEt1Ny1jUWQybW5kd0U4MVZEYUdZa3dhT0d0NlfSAZYBQVVfeXFMTzhqZl81M2hodnN2dl8xYjFWay01bXNZRnF1aWdTejdKZUxGZ2lWa3pNWldIdlAwMC1YVjhZSUFHaTNHdnozUmZ0YkI0OHZJOFNmRVYtU1BneldYTHZTclZ4d0NZR1ZSdlhMbnJrY3VFd0pGUXNBdEw2T05relZIbFRDbkJ3UGYyNDhwTS1naEt3WDBTR1h3?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-20T10:58:26.000Z",
-      "latestAt": "2026-12-20T10:58:26.000Z",
-      "firstSeenAt": "2026-12-20T12:16:35.354Z",
-      "outlets": 1,
-      "outletNames": [
-        "ABC News - Breaking News, Latest News and Videos"
-      ],
-      "score": 1.37
-    },
-    {
-      "id": "6e500f2efdfb",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Crypto Theft Hits Record $10 Billion in 2026 as North Korea-Linked Hackers Take Nearly $8 Billion",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVlB4aEpqWU5nWkkwbnR0bEJ1UDRIMmtxYUVwRnVKSFl6cFhaN0owNnV5aXVtUGxZRV9tdXE2b0pGbW5FTVVMNGZDSGdPZWNKVTllYzJBbFFIbEVZRjNHa1JIWU9Wc0FDaUFGT3ZxekIwa0FUMzJGN0xUd0ZMZlBkVHR4UlMtenYyVWlVWlBvVjRNS2lVUXFjdTNQOTNYRzdIdlRrajJfLXBvTEk?oc=5",
-      "source": "PrimeXBT",
-      "publishedAt": "2026-12-19T22:01:59.000Z",
-      "latestAt": "2026-12-20T06:17:00.000Z",
-      "firstSeenAt": "2026-12-19T23:44:36.940Z",
-      "outlets": 2,
-      "outletNames": [
-        "PrimeXBT",
-        "Hokanews"
-      ],
-      "score": 2.72
-    },
-    {
       "id": "ab33fe51a396",
       "cat": "hacks",
       "kind": "news",
@@ -545,6 +544,40 @@
         "Dhaka Tribune"
       ],
       "score": 2.56
+    },
+    {
+      "id": "5de53e535a68",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack steals data on police and judges in Swiss region",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUU4VHRGNUw1blBydUtpRVZyUklvdXgzRVJIaldQc1c2TmVIb01CMGNMSWpVV0lTZFRvbXRjMHNJOHEtNkxrbm9vT2Y5OUhvR1d4VUlneXRaSnpDZXhYT3Z6TXlKY3R3VzVCaTFWUGQ3a3dxODYzcWRyc25YbFFReHk1TkNsYTFoblBpWU5qU1RqYVg5UjZMZA?oc=5",
+      "source": "The Local Switzerland",
+      "publishedAt": "2026-12-20T13:00:00.000Z",
+      "latestAt": "2026-12-20T19:29:00.000Z",
+      "firstSeenAt": "2026-12-20T13:46:36.705Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Local Switzerland",
+        "Times of Malta",
+        "The Daily Star"
+      ],
+      "score": 2.55
+    },
+    {
+      "id": "82218d53aaad",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Timeline of the FAA nationwide ground stop: How it developed",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGtmU3BzdllUMng4SXBOQzk1TWdnOFRTLUZQNkJManhIb1RQNXFNRWh3b3JNZnlhcVhydlNUa1VCWDc2Z01Lem5vOVZ3eFhKRUt0ZmdjLV9rbTFjRUNjLVJOSTBycmlGbVRZMjRodUhWWVpfaEt1Ny1jUWQybW5kd0U4MVZEYUdZa3dhT0d0NlfSAZYBQVVfeXFMTzhqZl81M2hodnN2dl8xYjFWay01bXNZRnF1aWdTejdKZUxGZ2lWa3pNWldIdlAwMC1YVjhZSUFHaTNHdnozUmZ0YkI0OHZJOFNmRVYtU1BneldYTHZTclZ4d0NZR1ZSdlhMbnJrY3VFd0pGUXNBdEw2T05relZIbFRDbkJ3UGYyNDhwTS1naEt3WDBTR1h3?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-20T10:58:26.000Z",
+      "latestAt": "2026-12-20T10:58:26.000Z",
+      "firstSeenAt": "2026-12-20T12:16:35.354Z",
+      "outlets": 1,
+      "outletNames": [
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      "score": 1.37
     },
     {
       "id": "9c2a2b97a7ed",
@@ -661,24 +694,6 @@
       "score": 1.2
     },
     {
-      "id": "cc0ad57eb1b2",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Prairie storms, record rainfall and destructive tornadoes among Canada's top weather stories of 2026",
-      "url": "https://westcentralonline.com/articles/prairie-storms-record-rainfall-and-destructive-tornadoes-among-canadas-top-weather-stories-of-2026",
-      "source": "WestCentralOnline",
-      "publishedAt": "2026-12-19T22:01:00.000Z",
-      "latestAt": "2026-12-19T22:01:00.000Z",
-      "firstSeenAt": "2026-12-20T12:46:28.986Z",
-      "outlets": 1,
-      "outletNames": [
-        "WestCentralOnline"
-      ],
-      "score": 1.06,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
-    },
-    {
       "id": "25b65f649a54",
       "cat": "germs",
       "kind": "news",
@@ -789,24 +804,6 @@
         "Peradaban.id"
       ],
       "score": 1
-    },
-    {
-      "id": "5de53e535a68",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack steals data on police and judges in Swiss region",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUU4VHRGNUw1blBydUtpRVZyUklvdXgzRVJIaldQc1c2TmVIb01CMGNMSWpVV0lTZFRvbXRjMHNJOHEtNkxrbm9vT2Y5OUhvR1d4VUlneXRaSnpDZXhYT3Z6TXlKY3R3VzVCaTFWUGQ3a3dxODYzcWRyc25YbFFReHk1TkNsYTFoblBpWU5qU1RqYVg5UjZMZA?oc=5",
-      "source": "The Local Switzerland",
-      "publishedAt": "2026-12-20T13:00:00.000Z",
-      "latestAt": "2026-12-20T19:29:00.000Z",
-      "firstSeenAt": "2026-12-20T13:46:36.705Z",
-      "outlets": 3,
-      "outletNames": [
-        "The Local Switzerland",
-        "Times of Malta",
-        "The Daily Star"
-      ],
-      "score": 2.55
     },
     {
       "id": "9bcead85334e",
@@ -1014,6 +1011,22 @@
       "score": 1.64
     },
     {
+      "id": "ff8241875f30",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Suspected North Korean hackers took $8bn of 2026's record $10bn crypto haul",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ3FyZ25DX1ZvOEpGa3pVdmRIWWw0bzB0UG54VnJZMVRmc1dWMXlPa2tqTXNreEx0czZWOGQ5VEQxRUY5cmg3Z1NsRWN4aWhxMkNwTFF3VjRmR2J5ejg1ZkNrQ0lRY0UtX0JHbV9ON3A4dEctU0NDSVlLWTRGVG9EMUhPOEpMSEFJQkRHQVVUejRPNm1E?oc=5",
+      "source": "PPC Land",
+      "publishedAt": "2026-12-20T21:51:25.000Z",
+      "latestAt": "2026-12-20T21:51:25.000Z",
+      "firstSeenAt": "2026-12-20T22:02:46.532Z",
+      "outlets": 1,
+      "outletNames": [
+        "PPC Land"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "11422ad57145",
       "cat": "hacks",
       "kind": "news",
@@ -1044,6 +1057,23 @@
         "Sahara Reporters"
       ],
       "score": 1.34
+    },
+    {
+      "id": "2e715f13fc11",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities",
+      "url": "https://www.aa.com.tr/en/americas/microsoft-ceo-warns-ai-gives-individuals-nation-state-cyberattack-capabilities/4165440",
+      "source": "Anadolu Agency",
+      "publishedAt": "2026-12-20T02:00:00.000Z",
+      "latestAt": "2026-12-20T21:54:49.000Z",
+      "firstSeenAt": "2026-12-20T22:02:46.532Z",
+      "outlets": 2,
+      "outletNames": [
+        "Anadolu Agency",
+        "Anadolu Ajansı"
+      ],
+      "score": 1.33
     },
     {
       "id": "03afd976be2d",
@@ -1674,38 +1704,6 @@
       "score": 1
     },
     {
-      "id": "a2f483f87003",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "HMRC Data Breach Left 8.5 Million People Unnotified",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdmFiZDJDdmY5T09hVzJsOXpiSks5d3N4OG4tcmI2Y09Db3V2UW52aE1LcG1CUGs5cXBTMlh2NTltWTVYY1owWWRSbW1ZcFpTWU1fc1dUcjhMVW5BTzVHNzFNbU5YYW5TWUlZQWRPWjkxUVhZNHRWUG1ibkpNSlVZWW4xRTg2QVBI?oc=5",
-      "source": "remio",
-      "publishedAt": "2026-12-20T03:30:31.000Z",
-      "latestAt": "2026-12-20T03:30:31.000Z",
-      "firstSeenAt": "2026-12-20T03:45:14.128Z",
-      "outlets": 1,
-      "outletNames": [
-        "remio"
-      ],
-      "score": 1
-    },
-    {
-      "id": "72190228aafb",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "ReEmployCT Cyberattack Recovery",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejNCeXRGQXpVU3BQVFNVd0JsZDU4Y0JRdjBZX21GTks2bTVpMmh0cGc1eHcwU2lIMF8waFEzUEVYUS1DTnFkczdqeWZhcVNEdEVDaG9ROElNbERvV0VFU0IxTWpxYV9IZWtTc0ttY0ZocE5Xb0dqTGV0ak1xdEZPeVNoakpfNWVE?oc=5",
-      "source": "CT.GOV-Connecticut's Official State Website (.gov)",
-      "publishedAt": "2026-12-20T02:43:56.000Z",
-      "latestAt": "2026-12-20T10:54:59.000Z",
-      "firstSeenAt": "2026-12-20T03:00:06.167Z",
-      "outlets": 1,
-      "outletNames": [
-        "CT.GOV-Connecticut's Official State Website (.gov)"
-      ],
-      "score": 1
-    },
-    {
       "id": "f9725e57304c",
       "cat": "germs",
       "kind": "news",
@@ -1720,22 +1718,6 @@
         "Times of Suriname"
       ],
       "score": 1
-    },
-    {
-      "id": "2b18408b9ba6",
-      "cat": "sun",
-      "kind": "news",
-      "title": "A Slow-Moving Solar Eruption Could Brush Past Earth And Ignite The Northern Lights: Here's When to Watch!",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96R0dTTkg2YjdDZzRRbV96UDlwcloybUk5VWp2eTVyNkVPVldfMFlFWFJabzdIZDltWHNsZllneXQ0SXZBdmtKb0h2Q2ZlT0pfY004X2lReDUxbE9IVkZ4YUg3MlBsX2pTNnZoSGlabnY?oc=5",
-      "source": "The Daily Galaxy",
-      "publishedAt": "2026-12-20T19:46:00.000Z",
-      "latestAt": "2026-12-20T19:46:00.000Z",
-      "firstSeenAt": "2026-12-20T20:32:32.104Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Daily Galaxy"
-      ],
-      "score": 0.99
     },
     {
       "id": "338417e12add",
@@ -1769,24 +1751,6 @@
       ],
       "trending": 500,
       "trendTerm": "noaa",
-      "score": 0.99
-    },
-    {
-      "id": "e7606f8c678b",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Atmospheric river to drench western Oregon this weekend",
-      "url": "https://www.oregonlive.com/weather/2026/12/atmospheric-river-will-bring-weekend-of-relentless-rain.html",
-      "source": "OregonLive.com",
-      "publishedAt": "2026-12-19T21:50:00.000Z",
-      "latestAt": "2026-12-19T22:50:00.000Z",
-      "firstSeenAt": "2026-12-19T22:14:43.060Z",
-      "outlets": 1,
-      "outletNames": [
-        "OregonLive.com"
-      ],
-      "trending": 2000,
-      "trendTerm": "winter storm",
       "score": 0.99
     },
     {
@@ -1870,6 +1834,38 @@
       "score": 0.9
     },
     {
+      "id": "9f286fb65313",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Scientists Track Solar Storm Risks as Aurora Forecasts Remain Uncertain",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RNHlSWWJZT1g4aUp4UVVjSmJlWDYtQWl5WUlLTkVVbnZYRlFkbjAwMUZYcHh6Tjg3YXZaV2R1Z2tHYWd5NjRlWVBoTThYQzJuQ1JYeWdGa3U2RFRNSk8tWDZsb3ZCMXU3LXF0ci1GQQ?oc=5",
+      "source": "cwibc.co.id",
+      "publishedAt": "2026-12-20T15:05:13.000Z",
+      "latestAt": "2026-12-20T15:05:13.000Z",
+      "firstSeenAt": "2026-12-20T22:02:46.532Z",
+      "outlets": 1,
+      "outletNames": [
+        "cwibc.co.id"
+      ],
+      "score": 0.88
+    },
+    {
+      "id": "4e2fb9d7dca6",
+      "cat": "weather",
+      "kind": "news",
+      "title": "After hail damage in Istog, institutions begin damage assessment and measures for agricultural recovery",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVTl2cjdSRnhqcFJuSzRBWjBVVHNEaDBNMXYxdG5lbllFVmhVbExDM0dmSnQ1Rmwzbm9xWHkzaHhkdlRGNEdPcEI0d2d4c0lEYnJ5SHAtNGJXaFhwVGpjc3hTOC1MTEkwekQ2Z0c3aWFuUV9GY1o3NjN1VUJSbUtud3pnZ2NveWxXVFlvMTRiMnh1VlJSNXFHVXg2Y3FvZ1g0cmsweGlHa2hFb3Q1SDI2UGZxOTlTWmtNSktpQU9tNEgxUHhTUmZzcFFESzlodFJjal9aY1RuZEloRkRtSEc4ZU9rQ2dMRWtqS0E?oc=5",
+      "source": "Bota Sot",
+      "publishedAt": "2026-12-20T14:31:13.000Z",
+      "latestAt": "2026-12-20T14:31:13.000Z",
+      "firstSeenAt": "2026-12-20T22:02:46.532Z",
+      "outlets": 1,
+      "outletNames": [
+        "Bota Sot"
+      ],
+      "score": 0.87
+    },
+    {
       "id": "0b1700f6883f",
       "cat": "markets",
       "kind": "news",
@@ -1900,6 +1896,22 @@
         "Southend Echo"
       ],
       "score": 0.85
+    },
+    {
+      "id": "3777975a1ffb",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Wyoming County family recounts frightening Thanksgiving ice storm",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQaDBCeWJLdXVpNjlxbVpzbUhIMmp6Q3p2ZFR5ZzFJT2Zha3A1Tjk0eHVvZHNidXBKTlVLMVR4cDBJWWFGenlKVHJfMlJLRkVZT1dkS1BtMjhmOFp6SVFrM1hzaE9YUUJvYkNpZnhFNGZsQlZ5TGQyd3QzYlJBMFdBb3ktLWZnRGRpcm5CRUZKRElxWnZZV2RnUXlmTkNROWJnZjAybWN3NDUwQkJVWVgteXhWbF9MbjJqRk13czNCbV9DSmYtRFpybjBla0dhNjFCQU9Xc0xDcmp3SkV4RGRHdS1EUUM0ZTZ2TEhjbzF3dkJlQzdoZDMwYVdWTGpsdkJVcE1IbVd6UmNQUGZzaGtLMWlWWVZubXNQUnd4b05VUldFTk56RHRN?oc=5",
+      "source": "13wham.com",
+      "publishedAt": "2026-12-20T12:16:21.000Z",
+      "latestAt": "2026-12-20T12:16:21.000Z",
+      "firstSeenAt": "2026-12-20T22:02:46.532Z",
+      "outlets": 1,
+      "outletNames": [
+        "13wham.com"
+      ],
+      "score": 0.84
     },
     {
       "id": "f2b4a64ddb58",
