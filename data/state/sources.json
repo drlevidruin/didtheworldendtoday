@@ -1,38 +1,38 @@
 {
   "google": {
-    "ok": false,
-    "count": 0,
-    "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
-    "lastTryAt": "2026-12-20T14:01:37.890Z",
-    "lastOkAt": "2026-12-20T13:46:36.705Z"
+    "ok": true,
+    "count": 778,
+    "error": null,
+    "lastTryAt": "2026-12-20T14:16:38.096Z",
+    "lastOkAt": "2026-12-20T14:16:38.096Z"
   },
   "bing": {
     "ok": true,
-    "count": 174,
-    "error": "7 of 26 queries failed: feed has no channel (not an RSS response)",
-    "lastTryAt": "2026-12-20T14:01:37.890Z",
-    "lastOkAt": "2026-12-20T14:01:37.890Z"
+    "count": 236,
+    "error": null,
+    "lastTryAt": "2026-12-20T14:16:38.096Z",
+    "lastOkAt": "2026-12-20T14:16:38.096Z"
   },
   "gdelt": {
     "ok": false,
     "count": 0,
-    "error": "network error: UND_ERR_CONNECT_TIMEOUT",
-    "lastTryAt": "2026-12-20T14:01:37.890Z",
+    "error": "rate limited (HTTP 429)",
+    "lastTryAt": "2026-12-20T14:16:38.096Z",
     "lastOkAt": "2026-12-20T12:16:35.354Z"
   },
   "hn": {
     "ok": true,
-    "count": 5,
+    "count": 8,
     "error": null,
-    "lastTryAt": "2026-12-20T14:01:37.890Z",
-    "lastOkAt": "2026-12-20T14:01:37.890Z"
+    "lastTryAt": "2026-12-20T14:16:38.096Z",
+    "lastOkAt": "2026-12-20T14:16:38.096Z"
   },
   "usgs": {
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-20T14:01:37.890Z",
-    "lastOkAt": "2026-12-20T14:01:37.890Z",
+    "lastTryAt": "2026-12-20T14:16:38.096Z",
+    "lastOkAt": "2026-12-20T14:16:38.096Z",
     "vital": {
       "quake": {
         "mag": 5.8,
@@ -48,8 +48,8 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-20T14:01:37.890Z",
-    "lastOkAt": "2026-12-20T14:01:37.890Z",
+    "lastTryAt": "2026-12-20T14:16:38.096Z",
+    "lastOkAt": "2026-12-20T14:16:38.096Z",
     "vital": {
       "kp": {
         "value": 0.33,
@@ -62,8 +62,8 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-20T14:01:37.890Z",
-    "lastOkAt": "2026-12-20T14:01:37.890Z",
+    "lastTryAt": "2026-12-20T14:16:38.096Z",
+    "lastOkAt": "2026-12-20T14:16:38.096Z",
     "vital": {
       "asteroid": {
         "des": "2026 YV",
@@ -80,8 +80,8 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-20T14:01:37.890Z",
-    "lastOkAt": "2026-12-20T14:01:37.890Z",
+    "lastTryAt": "2026-12-20T14:16:38.096Z",
+    "lastOkAt": "2026-12-20T14:16:38.096Z",
     "vital": {
       "faa": {
         "groundStops": [],
@@ -95,13 +95,19 @@
   "status": {
     "ok": true,
     "count": 0,
-    "error": "5 of 8 pages did not answer",
-    "lastTryAt": "2026-12-20T14:01:37.890Z",
-    "lastOkAt": "2026-12-20T14:01:37.890Z",
+    "error": null,
+    "lastTryAt": "2026-12-20T14:16:38.096Z",
+    "lastOkAt": "2026-12-20T14:16:38.096Z",
     "vital": {
       "status": {
         "worst": "minor",
         "pages": [
+          {
+            "id": "github",
+            "name": "GitHub",
+            "indicator": "none",
+            "description": "All Systems Operational"
+          },
           {
             "id": "cloudflare",
             "name": "Cloudflare",
@@ -115,13 +121,37 @@
             "description": "All Systems Operational"
           },
           {
+            "id": "claude",
+            "name": "Claude",
+            "indicator": "minor",
+            "description": "Partially Degraded Service"
+          },
+          {
+            "id": "discord",
+            "name": "Discord",
+            "indicator": "none",
+            "description": "All Systems Operational"
+          },
+          {
+            "id": "reddit",
+            "name": "Reddit",
+            "indicator": "none",
+            "description": "All Systems Operational"
+          },
+          {
+            "id": "zoom",
+            "name": "Zoom",
+            "indicator": "none",
+            "description": "All Systems Operational"
+          },
+          {
             "id": "coinbase",
             "name": "Coinbase",
             "indicator": "none",
             "description": "All Systems Operational"
           }
         ],
-        "unreachable": 5
+        "unreachable": 0
       }
     }
   },
@@ -129,21 +159,21 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-20T14:01:37.890Z",
+    "lastTryAt": "2026-12-20T14:16:38.096Z",
     "lastOkAt": "2026-12-20T13:31:54.702Z"
   },
   "trends": {
     "ok": true,
     "count": 30,
     "error": null,
-    "lastTryAt": "2026-12-20T14:01:37.890Z",
-    "lastOkAt": "2026-12-20T14:01:37.890Z"
+    "lastTryAt": "2026-12-20T14:16:38.096Z",
+    "lastOkAt": "2026-12-20T14:16:38.096Z"
   },
   "topstories": {
     "ok": true,
     "count": 30,
     "error": null,
-    "lastTryAt": "2026-12-20T14:01:37.890Z",
-    "lastOkAt": "2026-12-20T14:01:37.890Z"
+    "lastTryAt": "2026-12-20T14:16:38.096Z",
+    "lastOkAt": "2026-12-20T14:16:38.096Z"
   }
 }

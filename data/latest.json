@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-20T14:01:37.890Z",
+  "buildTime": "2026-12-20T14:16:38.096Z",
   "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 09:01 ET",
+  "etStamp": "2026-12-20 09:16 ET",
   "score": 56,
   "fired": [
     "flights",
@@ -41,18 +41,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 209,
-  "lastSuccessAt": "2026-12-20T14:01:37.890Z",
+  "headlinesRead": 1052,
+  "lastSuccessAt": "2026-12-20T14:16:38.096Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 50,
+    "hacks": 51,
     "internet": 4,
     "flights": 7,
-    "earth": 10,
+    "earth": 9,
     "germs": 5,
-    "grid": 11,
+    "grid": 12,
     "weather": 4,
-    "markets": 5,
+    "markets": 4,
     "space": 2,
     "sun": 2
   },
@@ -90,6 +90,12 @@
       "worst": "minor",
       "pages": [
         {
+          "id": "github",
+          "name": "GitHub",
+          "indicator": "none",
+          "description": "All Systems Operational"
+        },
+        {
           "id": "cloudflare",
           "name": "Cloudflare",
           "indicator": "minor",
@@ -102,13 +108,37 @@
           "description": "All Systems Operational"
         },
         {
+          "id": "claude",
+          "name": "Claude",
+          "indicator": "minor",
+          "description": "Partially Degraded Service"
+        },
+        {
+          "id": "discord",
+          "name": "Discord",
+          "indicator": "none",
+          "description": "All Systems Operational"
+        },
+        {
+          "id": "reddit",
+          "name": "Reddit",
+          "indicator": "none",
+          "description": "All Systems Operational"
+        },
+        {
+          "id": "zoom",
+          "name": "Zoom",
+          "indicator": "none",
+          "description": "All Systems Operational"
+        },
+        {
           "id": "coinbase",
           "name": "Coinbase",
           "indicator": "none",
           "description": "All Systems Operational"
         }
       ],
-      "unreachable": 5
+      "unreachable": 0
     },
     "clock": {
       "secondsToMidnight": 85,
@@ -145,58 +175,58 @@
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
-      "lastOkAt": "2026-12-20T13:46:36.705Z"
+      "ok": true,
+      "count": 778,
+      "error": null,
+      "lastOkAt": "2026-12-20T14:16:38.096Z"
     },
     "bing": {
       "ok": true,
-      "count": 174,
-      "error": "7 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-20T14:01:37.890Z"
+      "count": 236,
+      "error": null,
+      "lastOkAt": "2026-12-20T14:16:38.096Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-20T12:16:35.354Z"
     },
     "hn": {
       "ok": true,
-      "count": 5,
+      "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-20T14:01:37.890Z"
+      "lastOkAt": "2026-12-20T14:16:38.096Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T14:01:37.890Z"
+      "lastOkAt": "2026-12-20T14:16:38.096Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T14:01:37.890Z"
+      "lastOkAt": "2026-12-20T14:16:38.096Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T14:01:37.890Z"
+      "lastOkAt": "2026-12-20T14:16:38.096Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T14:01:37.890Z"
+      "lastOkAt": "2026-12-20T14:16:38.096Z"
     },
     "status": {
       "ok": true,
       "count": 0,
-      "error": "5 of 8 pages did not answer",
-      "lastOkAt": "2026-12-20T14:01:37.890Z"
+      "error": null,
+      "lastOkAt": "2026-12-20T14:16:38.096Z"
     },
     "x": {
       "ok": true,
@@ -209,18 +239,18 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T14:01:37.890Z"
+      "lastOkAt": "2026-12-20T14:16:38.096Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T14:01:37.890Z"
+      "lastOkAt": "2026-12-20T14:16:38.096Z"
     }
   },
   "stories": [
     {
-      "id": "f2d66f0679b5",
+      "id": "e049e1e6cf36",
       "cat": "hacks",
       "kind": "news",
       "title": "'Board's funds are fully secure': BCCI says no financial loss after Bank of Maharashtra cyberattack",
@@ -229,7 +259,7 @@
       "publishedAt": "2026-12-19T16:30:00.000Z",
       "latestAt": "2026-12-20T12:19:00.000Z",
       "firstSeenAt": "2026-12-20T04:30:15.433Z",
-      "outlets": 19,
+      "outlets": 20,
       "outletNames": [
         "Outlook India",
         "The Hans India",
@@ -249,9 +279,10 @@
         "Storyboard18",
         "Mid-Day",
         "The Pioneer",
-        "WION"
+        "WION",
+        "Dawn"
       ],
-      "score": 4.2
+      "score": 4.26
     },
     {
       "id": "sig:status:openai:2026-12-19",
@@ -376,6 +407,26 @@
       "score": 2.18
     },
     {
+      "id": "190a5dc81be4",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Update: Earthquake rattles region near Simi Valley, CA on Dec. 19 - 3.6 magnitude registered",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0SllSSXIzQnhBazQyX3Q2ZFZEVlNQZkZERDhwRWxzTi1fT3RhUnlOS3pic2JqMDVkX2JPczdZaFBOcXlQR0pfYmJ6ZGswMGxtUU9VSDhhWVBhM05pc19kOWNMNFR5NThBMTJyMkZqVHpsNmdjdnA0eE5uOTA?oc=5",
+      "source": "Sacramento Bee",
+      "publishedAt": "2026-12-19T14:29:06.000Z",
+      "latestAt": "2026-12-20T01:50:04.000Z",
+      "firstSeenAt": "2026-12-20T11:13:58.533Z",
+      "outlets": 5,
+      "outletNames": [
+        "Sacramento Bee",
+        "CBS News",
+        "San Gabriel Valley Tribune",
+        "NBC Los Angeles",
+        "Whittier Daily News"
+      ],
+      "score": 2.17
+    },
+    {
       "id": "5d2acbff62f8",
       "cat": "earth",
       "kind": "news",
@@ -383,7 +434,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVFZzLWYxR0MxTXdrVmxIQkNhX19TclBHZkJ5MjJjTmtpdV9qbXFFUjUwR0ZiMnVzVVFBdHhJVTNELXFBdDNObkMyWnNoakROVEcxT3pOR20yVS1waUdJNjlWR1A5Z0VuSk5Gb3ZpMklTUG9saW5yR3hNLU1sUFVNblZ4dmJBbDMyUGpaeUd6OEd5eTJERkFRSEtOX1RiZG8wenlfQlhYUU15RGk3a1Vvc1E4bzBVSWIwTWZ0UjVvb2d2bFp2Z2pLOFhUbTdDZG1RdkU0?oc=5",
       "source": "Whittier Daily News",
       "publishedAt": "2026-12-19T15:45:00.000Z",
-      "latestAt": "2026-12-20T08:03:45.000Z",
+      "latestAt": "2026-12-20T08:04:59.000Z",
       "firstSeenAt": "2026-12-20T04:30:15.433Z",
       "outlets": 3,
       "outletNames": [
@@ -426,25 +477,6 @@
         "Hamro Patro"
       ],
       "score": 1.97
-    },
-    {
-      "id": "190a5dc81be4",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Update: Earthquake rattles region near Simi Valley, CA on Dec. 19 - 3.6 magnitude registered",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0SllSSXIzQnhBazQyX3Q2ZFZEVlNQZkZERDhwRWxzTi1fT3RhUnlOS3pic2JqMDVkX2JPczdZaFBOcXlQR0pfYmJ6ZGswMGxtUU9VSDhhWVBhM05pc19kOWNMNFR5NThBMTJyMkZqVHpsNmdjdnA0eE5uOTA?oc=5",
-      "source": "Sacramento Bee",
-      "publishedAt": "2026-12-19T14:29:06.000Z",
-      "latestAt": "2026-12-19T17:21:41.000Z",
-      "firstSeenAt": "2026-12-20T11:13:58.533Z",
-      "outlets": 4,
-      "outletNames": [
-        "Sacramento Bee",
-        "CBS News",
-        "San Gabriel Valley Tribune",
-        "NBC Los Angeles"
-      ],
-      "score": 1.96
     },
     {
       "id": "1a5fe374c55e",
@@ -554,6 +586,22 @@
       "score": 1.79
     },
     {
+      "id": "cf9644f06078",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Crimea goes dark as occupation authorities report major power outage",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORXIxWjlTdTZEMl9nNWZTX1lNNTF2N2trT3kxS2lmQUt5cWFWakRfV0tYLTNMVzBkUGEzM3BSQlNyZERJTjQ2VXVUeEtZVk55cjZTc1NqbzNUcDJ0dWVVUWxrbHh2MzJpZ3NXdWY0MlZDQmdMVnBWZm5LWm9aaURTOFJUVVBzU2oxLWVBTTdxUDdfNjNT?oc=5",
+      "source": "RBC-Ukraine",
+      "publishedAt": "2026-12-20T13:46:11.000Z",
+      "latestAt": "2026-12-20T13:46:11.000Z",
+      "firstSeenAt": "2026-12-20T14:16:38.096Z",
+      "outlets": 1,
+      "outletNames": [
+        "RBC-Ukraine"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "6f02c3f8be1e",
       "cat": "flights",
       "kind": "news",
@@ -658,7 +706,7 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE1YaTdvOUhnckdHWnlFbzh0Nm1Cdm1aZEZEaDNEcVYtd3VnU1FkTC1idEdmNDV0dU0xZHJmVGdyREYyYnRIS1VNSlRGdUlTR2QySHl6emxPMW13YkxLcnFUS21oM0hWUXN2YWFDTHNZZUczVDhNdzRQMHBFVXJsanVtbWlXbHpfcVI3NmhFX1ZVdw?oc=5",
       "source": "AeroVironment",
       "publishedAt": "2026-12-19T15:23:33.000Z",
-      "latestAt": "2026-12-19T15:23:33.000Z",
+      "latestAt": "2026-12-20T14:00:38.000Z",
       "firstSeenAt": "2026-12-20T05:00:19.613Z",
       "outlets": 1,
       "outletNames": [
@@ -749,22 +797,6 @@
       "score": 1
     },
     {
-      "id": "ce18e6c585a9",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Hundreds of properties affected by power outage in Staffordshire",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNWxHOVB6NkMyM0VkWEllVGh3S21GQlE0akpRT2tNTU40OEFpV196NmVGbUJsbHJRX1FTVE9sT05zb0NucE1meXdYY1I4RjVqY2pBamVRLVBCNE02Q0hHbXIzVHdpeVN6OTMtRWt1VUxFNUhoSDJPelVaRF90NTlVUnhPc092ZU44NkphMmRoSExaZ0lUdWxGR1hkeXVTZ3h5TnZJbEZzc1lQSVhS?oc=5",
-      "source": "Express and Star",
-      "publishedAt": "2026-12-20T10:39:00.000Z",
-      "latestAt": "2026-12-20T10:39:00.000Z",
-      "firstSeenAt": "2026-12-20T10:46:08.733Z",
-      "outlets": 1,
-      "outletNames": [
-        "Express and Star"
-      ],
-      "score": 1
-    },
-    {
       "id": "64e7b8682639",
       "cat": "earth",
       "kind": "news",
@@ -788,7 +820,7 @@
       "url": "https://www.msn.com/en-us/technology/artificial-intelligence/how-artex-became-the-open-source-weapon-for-global-hackers/ar-AA2jYnMN",
       "source": "The Wall Street Journal on MSN",
       "publishedAt": "2026-12-20T02:30:00.000Z",
-      "latestAt": "2026-12-20T10:30:00.000Z",
+      "latestAt": "2026-12-20T10:30:54.000Z",
       "firstSeenAt": "2026-12-20T10:46:08.733Z",
       "outlets": 2,
       "outletNames": [
@@ -864,6 +896,23 @@
         "CityNews Calgary"
       ],
       "score": 1.99
+    },
+    {
+      "id": "5de53e535a68",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack steals data on police and judges in Swiss region",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUU4VHRGNUw1blBydUtpRVZyUklvdXgzRVJIaldQc1c2TmVIb01CMGNMSWpVV0lTZFRvbXRjMHNJOHEtNkxrbm9vT2Y5OUhvR1d4VUlneXRaSnpDZXhYT3Z6TXlKY3R3VzVCaTFWUGQ3a3dxODYzcWRyc25YbFFReHk1TkNsYTFoblBpWU5qU1RqYVg5UjZMZA?oc=5",
+      "source": "The Local Switzerland",
+      "publishedAt": "2026-12-20T13:00:00.000Z",
+      "latestAt": "2026-12-20T13:29:31.000Z",
+      "firstSeenAt": "2026-12-20T13:46:36.705Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Local Switzerland",
+        "Times of Malta"
+      ],
+      "score": 1.97
     },
     {
       "id": "4fcfb96da886",
@@ -949,23 +998,6 @@
         "Edmonton Journal"
       ],
       "score": 1.58
-    },
-    {
-      "id": "d6aa02882232",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Even central bankers are urging people to have enough cash handy as the financial sector faces mounting risks from AI-fueled cyberattacks",
-      "url": "https://finance.yahoo.com/economy/policy/articles/even-central-bankers-urging-people-220459469.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-19T14:04:00.000Z",
-      "latestAt": "2026-12-19T14:04:59.000Z",
-      "firstSeenAt": "2026-12-20T03:30:20.655Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo Finance",
-        "Fortune on MSN"
-      ],
-      "score": 1.55
     },
     {
       "id": "4910705fd09a",
@@ -1065,6 +1097,22 @@
       "score": 1.08
     },
     {
+      "id": "403918996e87",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack exposes personal data of Swiss canton civil servants",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSE9yZHljVFNGMHNsYU9KZXY0MUdPRkNqUURkczgxZVc5aE5nMEtxdC02WnVhRE1DTWxEeUJnOWk5bTJMT3RKcnJsdUJ1OVNIZVhFejZ1U00yYXN3SUg5SVJSNkQ4ZlRMSUxXS0JUVWxZeVR0Wk9IeWx2Ql9QOElJcVI4aV9RRU1FMGdtOG5QUDZWS2xXUzh6S25lbUVlZUJBWndYd3ZSWQ?oc=5",
+      "source": "Anadolu Ajansı",
+      "publishedAt": "2026-12-20T14:10:03.000Z",
+      "latestAt": "2026-12-20T14:10:03.000Z",
+      "firstSeenAt": "2026-12-20T14:16:38.096Z",
+      "outlets": 1,
+      "outletNames": [
+        "Anadolu Ajansı"
+      ],
+      "score": 1
+    },
+    {
       "id": "6cc28dc13902",
       "cat": "hacks",
       "kind": "news",
@@ -1077,22 +1125,6 @@
       "outlets": 1,
       "outletNames": [
         "shattered.io"
-      ],
-      "score": 1
-    },
-    {
-      "id": "5de53e535a68",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack steals data on police and judges in Swiss region",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUU4VHRGNUw1blBydUtpRVZyUklvdXgzRVJIaldQc1c2TmVIb01CMGNMSWpVV0lTZFRvbXRjMHNJOHEtNkxrbm9vT2Y5OUhvR1d4VUlneXRaSnpDZXhYT3Z6TXlKY3R3VzVCaTFWUGQ3a3dxODYzcWRyc25YbFFReHk1TkNsYTFoblBpWU5qU1RqYVg5UjZMZA?oc=5",
-      "source": "The Local Switzerland",
-      "publishedAt": "2026-12-20T13:29:31.000Z",
-      "latestAt": "2026-12-20T13:29:31.000Z",
-      "firstSeenAt": "2026-12-20T13:46:36.705Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Local Switzerland"
       ],
       "score": 1
     },
@@ -1173,6 +1205,22 @@
       "outlets": 1,
       "outletNames": [
         "www.mltzm.com"
+      ],
+      "score": 1
+    },
+    {
+      "id": "ce18e6c585a9",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Hundreds of properties affected by power outage in Staffordshire",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNWxHOVB6NkMyM0VkWEllVGh3S21GQlE0akpRT2tNTU40OEFpV196NmVGbUJsbHJRX1FTVE9sT05zb0NucE1meXdYY1I4RjVqY2pBamVRLVBCNE02Q0hHbXIzVHdpeVN6OTMtRWt1VUxFNUhoSDJPelVaRF90NTlVUnhPc092ZU44NkphMmRoSExaZ0lUdWxGR1hkeXVTZ3h5TnZJbEZzc1lQSVhS?oc=5",
+      "source": "Express and Star",
+      "publishedAt": "2026-12-20T10:39:00.000Z",
+      "latestAt": "2026-12-20T10:39:00.000Z",
+      "firstSeenAt": "2026-12-20T10:46:08.733Z",
+      "outlets": 1,
+      "outletNames": [
+        "Express and Star"
       ],
       "score": 1
     },
@@ -1567,22 +1615,6 @@
       "score": 1
     },
     {
-      "id": "32f9ee521cfa",
-      "cat": "earth",
-      "kind": "news",
-      "title": "5.8-magnitude earthquake shakes eastern Turkey",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0NITzlFTzJGSVpHbjF2UzljR2FFaHRUOUt6dVIyQUcyUjVYTWx2RmR3R0hicE1XajZjOEoydDhzSEFxdXhLeURWOGlydktOdnFxZzM4eE1ZN0dBMXhiZUo0a3NCMEZ3U3djVWE4VWdkMDdnQW00V2x1WG9UeU5RTEtVa3FlSFRkQVNjb1ozX00yUlBqQVE?oc=5",
-      "source": "Breakingthenews.net",
-      "publishedAt": "2026-12-19T23:14:00.000Z",
-      "latestAt": "2026-12-19T23:14:00.000Z",
-      "firstSeenAt": "2026-12-19T23:29:46.381Z",
-      "outlets": 1,
-      "outletNames": [
-        "Breakingthenews.net"
-      ],
-      "score": 1
-    },
-    {
       "id": "f9725e57304c",
       "cat": "germs",
       "kind": "news",
@@ -1727,6 +1759,22 @@
       "score": 1
     },
     {
+      "id": "ef9a77b30bca",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Yazio data breach impacts 26.5 million users, exposes health data",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oUGpjLWQ4d1ZKa2x1QjY1cENKY0VQMUlLdUh3S3RPV29QSVJHeEJ3NGFGU09lUkhHRGhIbE5PV09TVFc3MV8wU1d5bVdEYlljcGFweXRXVlhvd1lTZldfUnlsdXJzU2JOUUJPLQ?oc=5",
+      "source": "CyberInsider",
+      "publishedAt": "2026-12-20T13:48:13.000Z",
+      "latestAt": "2026-12-20T13:48:13.000Z",
+      "firstSeenAt": "2026-12-20T14:16:38.096Z",
+      "outlets": 1,
+      "outletNames": [
+        "CyberInsider"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "71f99b655854",
       "cat": "markets",
       "kind": "news",
@@ -1760,22 +1808,6 @@
       ],
       "trending": 2000,
       "trendTerm": "winter storm",
-      "score": 0.99
-    },
-    {
-      "id": "7d2c862c721e",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Crypto Stocks Plunge Amid AI and Quantum Fears",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmZpZy1ZZHE3M0h5QzB3Sm1xYlR0ejYwN2FfUHdKNEtPdmQzVWREYVlENEwwXzVHa3ozQXprUnZPenpNdWNKLThxSHJNUWY2MXNhLXFnN1NzbnJtT1RnaXpRUGhpMTV6Qk0yaVdQMjdjNUV2blNuTWZPYlRCX1pYUWdpN3N0dXVGMm9BY2lUZTdBdw?oc=5",
-      "source": "Briefs Finance",
-      "publishedAt": "2026-12-19T21:10:00.000Z",
-      "latestAt": "2026-12-19T21:10:00.000Z",
-      "firstSeenAt": "2026-12-19T21:29:15.206Z",
-      "outlets": 1,
-      "outletNames": [
-        "Briefs Finance"
-      ],
       "score": 0.99
     },
     {
