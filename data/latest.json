@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-20T08:00:46.891Z",
+  "buildTime": "2026-12-20T08:15:52.310Z",
   "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 03:00 ET",
+  "etStamp": "2026-12-20 03:15 ET",
   "score": 68,
   "fired": [
     "flights",
@@ -47,14 +47,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1062,
-  "lastSuccessAt": "2026-12-20T08:00:46.891Z",
+  "headlinesRead": 545,
+  "lastSuccessAt": "2026-12-20T08:15:52.310Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 6,
-    "hacks": 51,
+    "flights": 7,
+    "hacks": 49,
     "internet": 4,
-    "earth": 8,
+    "earth": 9,
     "grid": 13,
     "germs": 5,
     "weather": 3,
@@ -180,20 +180,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 783,
-      "error": null,
-      "lastOkAt": "2026-12-20T08:00:46.891Z"
+      "count": 270,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 11 of 26 queries)",
+      "lastOkAt": "2026-12-20T08:15:52.310Z"
     },
     "bing": {
       "ok": true,
-      "count": 240,
+      "count": 237,
       "error": null,
-      "lastOkAt": "2026-12-20T08:00:46.891Z"
+      "lastOkAt": "2026-12-20T08:15:52.310Z"
     },
     "gdelt": {
       "ok": false,
@@ -203,57 +203,58 @@
     },
     "hn": {
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-20T08:00:46.891Z"
+      "lastOkAt": "2026-12-20T08:15:52.310Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T08:00:46.891Z"
+      "lastOkAt": "2026-12-20T08:15:52.310Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T08:00:46.891Z"
+      "lastOkAt": "2026-12-20T08:15:52.310Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T08:00:46.891Z"
+      "lastOkAt": "2026-12-20T08:15:52.310Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T08:00:46.891Z"
+      "lastOkAt": "2026-12-20T08:15:52.310Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T08:00:46.891Z"
+      "lastOkAt": "2026-12-20T08:15:52.310Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T08:00:46.891Z"
+      "lastOkAt": "2026-12-20T08:00:46.891Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T08:00:46.891Z"
+      "lastOkAt": "2026-12-20T08:15:52.310Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T08:00:46.891Z"
+      "lastOkAt": "2026-12-20T08:15:52.310Z"
     }
   },
   "stories": [
@@ -290,7 +291,7 @@
       "publishedAt": "2026-12-19T12:29:00.000Z",
       "latestAt": "2026-12-20T07:39:07.000Z",
       "firstSeenAt": "2026-12-20T01:59:55.804Z",
-      "outlets": 25,
+      "outlets": 26,
       "outletNames": [
         "Otago Daily Times",
         "Reuters on MSN",
@@ -316,9 +317,10 @@
         "TRT World",
         "News of Bahrain",
         "Nine.com.au",
-        "SMH.com.au"
+        "SMH.com.au",
+        "PUKmedia"
       ],
-      "score": 4.37
+      "score": 4.42
     },
     {
       "id": "sig:status:openai:2026-12-19",
@@ -482,6 +484,23 @@
       "score": 1.97
     },
     {
+      "id": "32f9ee521cfa",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Turkey Earthquake Sends Residents Running As 5.7-Magnitude Tremor Shakes Van Province",
+      "url": "https://wakeup.sg/turkey-van-earthquake/",
+      "source": "Wake Up Singapore",
+      "publishedAt": "2026-12-19T16:00:00.000Z",
+      "latestAt": "2026-12-19T23:14:00.000Z",
+      "firstSeenAt": "2026-12-19T23:29:46.381Z",
+      "outlets": 2,
+      "outletNames": [
+        "Breakingthenews.net",
+        "Wake Up Singapore"
+      ],
+      "score": 1.75
+    },
+    {
       "id": "1fdce0c7b8c5",
       "cat": "flights",
       "kind": "news",
@@ -515,23 +534,6 @@
         "NBC Bay Area"
       ],
       "score": 1.72
-    },
-    {
-      "id": "805c33203d78",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Schnucks recalls ground beef sold at Fenton store over possible plastic, metal contamination",
-      "url": "https://www.msn.com/en-us/food-and-drink/general/schnucks-recalls-ground-beef-sold-at-fenton-store-over-possible-plastic-metal-contamination/ar-AA2jXohK",
-      "source": "KSDK on MSN",
-      "publishedAt": "2026-12-19T15:47:31.000Z",
-      "latestAt": "2026-12-20T04:08:16.000Z",
-      "firstSeenAt": "2026-12-20T01:15:04.815Z",
-      "outlets": 2,
-      "outletNames": [
-        "KSDK on MSN",
-        "Yahoo"
-      ],
-      "score": 1.68
     },
     {
       "id": "6e500f2efdfb",
@@ -586,6 +588,23 @@
       "score": 2.41
     },
     {
+      "id": "805c33203d78",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Schnucks recalls ground beef sold at Fenton store over possible plastic, metal contamination",
+      "url": "https://www.msn.com/en-us/food-and-drink/general/schnucks-recalls-ground-beef-sold-at-fenton-store-over-possible-plastic-metal-contamination/ar-AA2jXohK",
+      "source": "KSDK on MSN",
+      "publishedAt": "2026-12-19T15:47:31.000Z",
+      "latestAt": "2026-12-20T04:08:16.000Z",
+      "firstSeenAt": "2026-12-20T01:15:04.815Z",
+      "outlets": 2,
+      "outletNames": [
+        "KSDK on MSN",
+        "Yahoo"
+      ],
+      "score": 1.68
+    },
+    {
       "id": "a0b084dfab4a",
       "cat": "grid",
       "kind": "news",
@@ -601,6 +620,24 @@
         "Daily Voice on MSN"
       ],
       "score": 1.62
+    },
+    {
+      "id": "b4c3f635d080",
+      "cat": "flights",
+      "kind": "news",
+      "title": "LAX ground stop lifted after partial radar outage temporarily halts flights",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTZYeHN6VGlFd1JMMWRHb1M3YTY5SzM0NU5KMXcwSGNjSkhUZ05LVi1JWGVieU9YdUVTdzZ6bENMZ1dZWjNPVmlPV0wxTF81MzNFSk9OV0hLc3lZV3RNT0kyd0c2cDlGemMwRjdlbHdoemFqVjE0SjdHUF8tcjhKbzB6TGZCUnVhYVplZU5Ja3BybUxxTkNONWN3WVpTUQ?oc=5",
+      "source": "ABC7 Los Angeles",
+      "publishedAt": "2026-12-19T09:08:22.000Z",
+      "latestAt": "2026-12-19T11:33:15.000Z",
+      "firstSeenAt": "2026-12-20T08:15:52.310Z",
+      "outlets": 3,
+      "outletNames": [
+        "ABC7 Los Angeles",
+        "Yahoo",
+        "International Business Times Australia"
+      ],
+      "score": 1.59
     },
     {
       "id": "5d2acbff62f8",
@@ -719,22 +756,6 @@
       "score": 1.27
     },
     {
-      "id": "7a32fc6c258f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "One Router. Seventeen Air Traffic Centers. A Nationwide Ground Stop.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE1YaTdvOUhnckdHWnlFbzh0Nm1Cdm1aZEZEaDNEcVYtd3VnU1FkTC1idEdmNDV0dU0xZHJmVGdyREYyYnRIS1VNSlRGdUlTR2QySHl6emxPMW13YkxLcnFUS21oM0hWUXN2YWFDTHNZZUczVDhNdzRQMHBFVXJsanVtbWlXbHpfcVI3NmhFX1ZVdw?oc=5",
-      "source": "AeroVironment",
-      "publishedAt": "2026-12-19T15:23:33.000Z",
-      "latestAt": "2026-12-19T15:23:33.000Z",
-      "firstSeenAt": "2026-12-20T05:00:19.613Z",
-      "outlets": 1,
-      "outletNames": [
-        "AeroVironment"
-      ],
-      "score": 1.08
-    },
-    {
       "id": "64e7b8682639",
       "cat": "earth",
       "kind": "news",
@@ -779,22 +800,6 @@
       "outlets": 1,
       "outletNames": [
         "Mehr News Agency"
-      ],
-      "score": 1
-    },
-    {
-      "id": "cbf18829d77f",
-      "cat": "earth",
-      "kind": "news",
-      "title": "The customer wearing headphones did not notice the 5.7-magnitude earthquake in Van! His reaction when warned was caught on camera.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZkMzd0NMMEl3SUVFZ0J1Q2k1NW9jYkVtaUQ3SjhFM2FCSTBCeHpxWVYxQmNKbEZpWVhPeVFSZy1GVGJNUWFvTWt4aGR4RXE5NTdLZ0VjdVRrRWJEZFhLUDNBQUhwVllVeUR0SElMLUdIeXU4VTlfdVdhbmdtQ3ZsOU04RTNaMlJ5MmZJ?oc=5",
-      "source": "Haberler.com",
-      "publishedAt": "2026-12-20T01:43:22.000Z",
-      "latestAt": "2026-12-20T01:43:22.000Z",
-      "firstSeenAt": "2026-12-20T01:44:53.047Z",
-      "outlets": 1,
-      "outletNames": [
-        "Haberler.com"
       ],
       "score": 1
     },
@@ -1183,6 +1188,22 @@
       "score": 1.08
     },
     {
+      "id": "7a32fc6c258f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "One Router. Seventeen Air Traffic Centers. A Nationwide Ground Stop.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE1YaTdvOUhnckdHWnlFbzh0Nm1Cdm1aZEZEaDNEcVYtd3VnU1FkTC1idEdmNDV0dU0xZHJmVGdyREYyYnRIS1VNSlRGdUlTR2QySHl6emxPMW13YkxLcnFUS21oM0hWUXN2YWFDTHNZZUczVDhNdzRQMHBFVXJsanVtbWlXbHpfcVI3NmhFX1ZVdw?oc=5",
+      "source": "AeroVironment",
+      "publishedAt": "2026-12-19T15:23:33.000Z",
+      "latestAt": "2026-12-19T15:23:33.000Z",
+      "firstSeenAt": "2026-12-20T05:00:19.613Z",
+      "outlets": 1,
+      "outletNames": [
+        "AeroVironment"
+      ],
+      "score": 1.08
+    },
+    {
       "id": "5a2170ed317b",
       "cat": "grid",
       "kind": "news",
@@ -1409,6 +1430,22 @@
       "outlets": 1,
       "outletNames": [
         "WSJ"
+      ],
+      "score": 1
+    },
+    {
+      "id": "cbf18829d77f",
+      "cat": "earth",
+      "kind": "news",
+      "title": "The customer wearing headphones did not notice the 5.7-magnitude earthquake in Van! His reaction when warned was caught on camera.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZkMzd0NMMEl3SUVFZ0J1Q2k1NW9jYkVtaUQ3SjhFM2FCSTBCeHpxWVYxQmNKbEZpWVhPeVFSZy1GVGJNUWFvTWt4aGR4RXE5NTdLZ0VjdVRrRWJEZFhLUDNBQUhwVllVeUR0SElMLUdIeXU4VTlfdVdhbmdtQ3ZsOU04RTNaMlJ5MmZJ?oc=5",
+      "source": "Haberler.com",
+      "publishedAt": "2026-12-20T01:43:22.000Z",
+      "latestAt": "2026-12-20T01:43:22.000Z",
+      "firstSeenAt": "2026-12-20T01:44:53.047Z",
+      "outlets": 1,
+      "outletNames": [
+        "Haberler.com"
       ],
       "score": 1
     },
@@ -1813,38 +1850,6 @@
         "BusinessToday Malaysia"
       ],
       "score": 0.97
-    },
-    {
-      "id": "e4e671376435",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Sleep Country says ‘certain personal information’ taken in recent security breach",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWE1QeGsxNHpXYy12LTFncXpiWkF3OEtRRThKY0hEQTJMMEdIS2RGUTVBR0RiQjFQQXBRbFRaR0ZaOEx3RThLMU9CTF9KeXJiNndBamRiLWhEVFhrTU9rM1R6bjNJTHFPTTdtNHBYOWxUblc3VnFnRW9KVS1nQ2NDTGpCUFRoMy1MS1dDbWRtZlNsZ2NFV0ZGai0zdWZmaWxWSXNON09NYVJPa1dycFlHQm5JNFByck1UbmJR?oc=5",
-      "source": "CityNews Toronto",
-      "publishedAt": "2026-12-20T02:31:00.000Z",
-      "latestAt": "2026-12-20T02:31:00.000Z",
-      "firstSeenAt": "2026-12-20T04:30:15.433Z",
-      "outlets": 1,
-      "outletNames": [
-        "CityNews Toronto"
-      ],
-      "score": 0.97
-    },
-    {
-      "id": "75ac45e43094",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "South Korea: Cyberattack On Large Firms Surge Nearly Tenfold In First Half Of December",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeTZoODByS1p6Smp3STE2TGlxbW1oaGhTNFFJZTB6b1FxcS1OSkxvRHFHZ2VHMFZYSDQ5Ml9qTEtnMlRwY2ZZN1o2U2lUS1lLNGk5Y3VGeU1FNU9CSmVlVllJRVpNZHlfaWI0YXY5dlluRjF2ZEJJTF9QMVBOTVRCR0R2cm12RVJyTjNWYnlHcVp6MDJ5b3lJRlZ6M3hoRllfWWxNbVZHalNieGxVR2t1M2VzeUxpT1BV?oc=5",
-      "source": "Sarawak Tribune",
-      "publishedAt": "2026-12-20T05:39:51.000Z",
-      "latestAt": "2026-12-20T05:39:51.000Z",
-      "firstSeenAt": "2026-12-20T08:00:46.891Z",
-      "outlets": 1,
-      "outletNames": [
-        "Sarawak Tribune"
-      ],
-      "score": 0.96
     },
     {
       "id": "a6f4673e7e12",
