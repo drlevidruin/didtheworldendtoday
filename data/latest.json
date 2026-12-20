@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-20T17:47:06.331Z",
+  "buildTime": "2026-12-20T18:02:15.908Z",
   "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 12:47 ET",
+  "etStamp": "2026-12-20 13:02 ET",
   "score": 62,
   "fired": [
     "flights",
@@ -42,15 +42,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1033,
-  "lastSuccessAt": "2026-12-20T17:47:06.331Z",
+  "headlinesRead": 281,
+  "lastSuccessAt": "2026-12-20T18:02:15.908Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 49,
     "internet": 4,
-    "earth": 8,
+    "earth": 9,
     "germs": 4,
-    "grid": 14,
+    "grid": 13,
     "flights": 6,
     "weather": 4,
     "sun": 4,
@@ -68,9 +68,9 @@
       "tsunami": false
     },
     "kp": {
-      "value": 0.67,
-      "time": "2026-12-20T12:00:00.000Z",
-      "max24": 2
+      "value": 1,
+      "time": "2026-12-20T15:00:00.000Z",
+      "max24": 1.67
     },
     "asteroid": {
       "des": "2026 YV",
@@ -162,93 +162,92 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 761,
-      "error": null,
-      "lastOkAt": "2026-12-20T17:47:06.331Z"
+      "count": 10,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
+      "lastOkAt": "2026-12-20T18:02:15.908Z"
     },
     "bing": {
       "ok": true,
-      "count": 235,
+      "count": 234,
       "error": null,
-      "lastOkAt": "2026-12-20T17:47:06.331Z"
+      "lastOkAt": "2026-12-20T18:02:15.908Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-20T12:16:35.354Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-20T17:47:06.331Z"
+      "lastOkAt": "2026-12-20T18:02:15.908Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T17:47:06.331Z"
+      "lastOkAt": "2026-12-20T18:02:15.908Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T17:47:06.331Z"
+      "lastOkAt": "2026-12-20T18:02:15.908Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T17:47:06.331Z"
+      "lastOkAt": "2026-12-20T18:02:15.908Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T17:47:06.331Z"
+      "lastOkAt": "2026-12-20T18:02:15.908Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T17:47:06.331Z"
+      "lastOkAt": "2026-12-20T18:02:15.908Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T17:47:06.331Z"
+      "lastOkAt": "2026-12-20T17:47:06.331Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T17:47:06.331Z"
+      "lastOkAt": "2026-12-20T18:02:15.908Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T17:47:06.331Z"
+      "lastOkAt": "2026-12-20T18:02:15.908Z"
     }
   },
   "stories": [
@@ -1440,6 +1439,22 @@
       "score": 1
     },
     {
+      "id": "ada7eabcc540",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Powerful earthquake rocks eastern Turkey",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPalBFOEtQUzJFWkFlM1l1Z2p6TjJJQ001MHVOVXpEcDI1S0dEYmxFSWZoUVpHRzltYTVUWGRDQWl2dnhhMy1COG80b2tpWTZUS3hHNFRTNlBRNmJOS3BmRkNRbHA4a0k4U3RjcFJEX2k2WGNqNTV0T2kxS2wta1lKaXJ3?oc=5",
+      "source": "Mehr News Agency",
+      "publishedAt": "2026-12-20T03:43:00.000Z",
+      "latestAt": "2026-12-20T03:43:00.000Z",
+      "firstSeenAt": "2026-12-20T04:00:12.371Z",
+      "outlets": 1,
+      "outletNames": [
+        "Mehr News Agency"
+      ],
+      "score": 1
+    },
+    {
       "id": "a2f483f87003",
       "cat": "hacks",
       "kind": "news",
@@ -1650,6 +1665,22 @@
       "score": 1
     },
     {
+      "id": "32f9ee521cfa",
+      "cat": "earth",
+      "kind": "news",
+      "title": "5.8-magnitude earthquake shakes eastern Turkey",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0NITzlFTzJGSVpHbjF2UzljR2FFaHRUOUt6dVIyQUcyUjVYTWx2RmR3R0hicE1XajZjOEoydDhzSEFxdXhLeURWOGlydktOdnFxZzM4eE1ZN0dBMXhiZUo0a3NCMEZ3U3djVWE4VWdkMDdnQW00V2x1WG9UeU5RTEtVa3FlSFRkQVNjb1ozX00yUlBqQVE?oc=5",
+      "source": "Breakingthenews.net",
+      "publishedAt": "2026-12-19T23:14:00.000Z",
+      "latestAt": "2026-12-19T23:14:00.000Z",
+      "firstSeenAt": "2026-12-19T23:29:46.381Z",
+      "outlets": 1,
+      "outletNames": [
+        "Breakingthenews.net"
+      ],
+      "score": 1
+    },
+    {
       "id": "f9725e57304c",
       "cat": "germs",
       "kind": "news",
@@ -1678,38 +1709,6 @@
       "outlets": 1,
       "outletNames": [
         "WGAL"
-      ],
-      "score": 1
-    },
-    {
-      "id": "9de9f9ddd032",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Planned Holton power outage postponed again",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42Y2NBeGNIYS0zYUVBQkhSY2hNWWdjQlRFTWhjLWltTzZ4anN0dGoxVnJ4S25wLTdhdWVCV2Q2UlpHYXpCU0poMGxTalB0QQ?oc=5",
-      "source": "MSC News",
-      "publishedAt": "2026-12-19T21:57:44.000Z",
-      "latestAt": "2026-12-20T02:02:46.000Z",
-      "firstSeenAt": "2026-12-19T21:59:27.615Z",
-      "outlets": 1,
-      "outletNames": [
-        "MSC News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "37250610362a",
-      "cat": "earth",
-      "kind": "news",
-      "title": "A 5.7 magnitude earthquake in Van",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15SFlibkk1S19yR25ZNDRvRU9pbnh3MmxQeUY3QW8wZ2xwdDNsRkdIaEdIWTk1RS1VUVNjQUVtMk91ZTUwNjVwNWl4WFAydU05T0R3TGdGanlNMlBLTFJLcUFoby1JWGNvbUlXLWNRaWNaQ2Rm?oc=5",
-      "source": "Haberler.com",
-      "publishedAt": "2026-12-19T21:53:34.000Z",
-      "latestAt": "2026-12-20T03:43:31.000Z",
-      "firstSeenAt": "2026-12-19T21:59:27.615Z",
-      "outlets": 1,
-      "outletNames": [
-        "Haberler.com"
       ],
       "score": 1
     },
