@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-20T13:46:36.705Z",
+  "buildTime": "2026-12-20T14:01:37.890Z",
   "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 08:46 ET",
+  "etStamp": "2026-12-20 09:01 ET",
   "score": 56,
   "fired": [
     "flights",
@@ -41,18 +41,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1058,
-  "lastSuccessAt": "2026-12-20T13:46:36.705Z",
+  "headlinesRead": 209,
+  "lastSuccessAt": "2026-12-20T14:01:37.890Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 50,
     "internet": 4,
-    "flights": 8,
-    "earth": 9,
+    "flights": 7,
+    "earth": 10,
     "germs": 5,
-    "grid": 12,
+    "grid": 11,
     "weather": 4,
-    "markets": 4,
+    "markets": 5,
     "space": 2,
     "sun": 2
   },
@@ -83,18 +83,12 @@
       "groundStops": [],
       "nationwide": false,
       "groundDelays": 1,
-      "closures": 3,
+      "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
       "worst": "minor",
       "pages": [
-        {
-          "id": "github",
-          "name": "GitHub",
-          "indicator": "none",
-          "description": "All Systems Operational"
-        },
         {
           "id": "cloudflare",
           "name": "Cloudflare",
@@ -108,37 +102,13 @@
           "description": "All Systems Operational"
         },
         {
-          "id": "claude",
-          "name": "Claude",
-          "indicator": "minor",
-          "description": "Partially Degraded Service"
-        },
-        {
-          "id": "discord",
-          "name": "Discord",
-          "indicator": "none",
-          "description": "All Systems Operational"
-        },
-        {
-          "id": "reddit",
-          "name": "Reddit",
-          "indicator": "none",
-          "description": "All Systems Operational"
-        },
-        {
-          "id": "zoom",
-          "name": "Zoom",
-          "indicator": "none",
-          "description": "All Systems Operational"
-        },
-        {
           "id": "coinbase",
           "name": "Coinbase",
           "indicator": "none",
           "description": "All Systems Operational"
         }
       ],
-      "unreachable": 0
+      "unreachable": 5
     },
     "clock": {
       "secondsToMidnight": 85,
@@ -175,58 +145,58 @@
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 782,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-20T13:46:36.705Z"
     },
     "bing": {
       "ok": true,
-      "count": 238,
-      "error": null,
-      "lastOkAt": "2026-12-20T13:46:36.705Z"
+      "count": 174,
+      "error": "7 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-20T14:01:37.890Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-20T12:16:35.354Z"
     },
     "hn": {
       "ok": true,
-      "count": 8,
+      "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-20T13:46:36.705Z"
+      "lastOkAt": "2026-12-20T14:01:37.890Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T13:46:36.705Z"
+      "lastOkAt": "2026-12-20T14:01:37.890Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T13:46:36.705Z"
+      "lastOkAt": "2026-12-20T14:01:37.890Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T13:46:36.705Z"
+      "lastOkAt": "2026-12-20T14:01:37.890Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T13:46:36.705Z"
+      "lastOkAt": "2026-12-20T14:01:37.890Z"
     },
     "status": {
       "ok": true,
       "count": 0,
-      "error": null,
-      "lastOkAt": "2026-12-20T13:46:36.705Z"
+      "error": "5 of 8 pages did not answer",
+      "lastOkAt": "2026-12-20T14:01:37.890Z"
     },
     "x": {
       "ok": true,
@@ -239,18 +209,18 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T13:46:36.705Z"
+      "lastOkAt": "2026-12-20T14:01:37.890Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T13:46:36.705Z"
+      "lastOkAt": "2026-12-20T14:01:37.890Z"
     }
   },
   "stories": [
     {
-      "id": "e049e1e6cf36",
+      "id": "f2d66f0679b5",
       "cat": "hacks",
       "kind": "news",
       "title": "'Board's funds are fully secure': BCCI says no financial loss after Bank of Maharashtra cyberattack",
@@ -477,38 +447,37 @@
       "score": 1.96
     },
     {
-      "id": "1fdce0c7b8c5",
-      "cat": "flights",
+      "id": "1a5fe374c55e",
+      "cat": "germs",
       "kind": "news",
-      "title": "Fresno Yosemite Airport sees multiple cancellations and long delays as fog grounds flights",
-      "url": "https://www.msn.com/en-us/weather/general/fresno-yosemite-airport-sees-multiple-cancellations-and-long-delays-as-fog-grounds-flights/ar-AA2jXowh",
-      "source": "KMPH Fox 26 on MSN",
-      "publishedAt": "2026-12-19T16:33:33.000Z",
-      "latestAt": "2026-12-20T04:23:19.000Z",
-      "firstSeenAt": "2026-12-20T00:43:41.830Z",
+      "title": "Bread sold in 12 states recalled over possible aluminum contamination",
+      "url": "https://www.wkrn.com/news/national/bread-sold-in-12-states-recalled-over-possible-aluminum-contamination/",
+      "source": "WKRN",
+      "publishedAt": "2026-12-19T15:02:00.000Z",
+      "latestAt": "2026-12-19T23:02:22.000Z",
+      "firstSeenAt": "2026-12-20T04:45:31.413Z",
       "outlets": 2,
       "outletNames": [
-        "KMPH Fox 26",
-        "kmph.com"
+        "WKRN News 2",
+        "WKRN"
       ],
-      "score": 1.73
+      "score": 1.54
     },
     {
-      "id": "a0b084dfab4a",
+      "id": "7d46cdf43403",
       "cat": "grid",
       "kind": "news",
-      "title": "Christmas week storm power outage risk: These areas could see strongest gusts",
-      "url": "https://www.msn.com/en-us/weather/extreme-weather-events/christmas-week-storm-power-outage-risk-these-areas-could-see-strongest-gusts/ar-AA2jVC4b",
-      "source": "Daily Voice on MSN",
-      "publishedAt": "2026-12-19T13:55:00.000Z",
-      "latestAt": "2026-12-19T16:01:50.000Z",
-      "firstSeenAt": "2026-12-20T01:15:04.815Z",
-      "outlets": 2,
+      "title": "Power outages by state: hours without power per customer in 2025 and 2024, with and without major events",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05eUI0amNWbkVQNWJReGtrY0s2ZWktOHJMWXltWlJlVVpieTBBWkg2M2lUTGFLSk1YY3FRekItclpUZm44aVBObVRya0xfeUI5N3RjcGxMSHlnY3VIRjdGUjRsdGF2aXc2S0E?oc=5",
+      "source": "globaloilshock.com",
+      "publishedAt": "2026-12-19T18:19:25.000Z",
+      "latestAt": "2026-12-20T06:19:26.000Z",
+      "firstSeenAt": "2026-12-19T18:28:56.063Z",
+      "outlets": 1,
       "outletNames": [
-        "NewsBreak: Local News & Alerts",
-        "Daily Voice on MSN"
+        "globaloilshock.com"
       ],
-      "score": 1.62
+      "score": 1.4
     },
     {
       "id": "a270b9c984e5",
@@ -583,39 +552,6 @@
         "NBC Bay Area"
       ],
       "score": 1.79
-    },
-    {
-      "id": "1a5fe374c55e",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bread sold in 12 states recalled over possible aluminum contamination",
-      "url": "https://www.wkrn.com/news/national/bread-sold-in-12-states-recalled-over-possible-aluminum-contamination/",
-      "source": "WKRN",
-      "publishedAt": "2026-12-19T15:02:00.000Z",
-      "latestAt": "2026-12-19T23:02:22.000Z",
-      "firstSeenAt": "2026-12-20T04:45:31.413Z",
-      "outlets": 2,
-      "outletNames": [
-        "WKRN News 2",
-        "WKRN"
-      ],
-      "score": 1.54
-    },
-    {
-      "id": "7d46cdf43403",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outages by state: hours without power per customer in 2025 and 2024, with and without major events",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05eUI0amNWbkVQNWJReGtrY0s2ZWktOHJMWXltWlJlVVpieTBBWkg2M2lUTGFLSk1YY3FRekItclpUZm44aVBObVRya0xfeUI5N3RjcGxMSHlnY3VIRjdGUjRsdGF2aXc2S0E?oc=5",
-      "source": "globaloilshock.com",
-      "publishedAt": "2026-12-19T18:19:25.000Z",
-      "latestAt": "2026-12-20T06:19:26.000Z",
-      "firstSeenAt": "2026-12-19T18:28:56.063Z",
-      "outlets": 1,
-      "outletNames": [
-        "globaloilshock.com"
-      ],
-      "score": 1.4
     },
     {
       "id": "6f02c3f8be1e",
@@ -715,6 +651,22 @@
       "score": 1.2
     },
     {
+      "id": "7a32fc6c258f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "One Router. Seventeen Air Traffic Centers. A Nationwide Ground Stop.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE1YaTdvOUhnckdHWnlFbzh0Nm1Cdm1aZEZEaDNEcVYtd3VnU1FkTC1idEdmNDV0dU0xZHJmVGdyREYyYnRIS1VNSlRGdUlTR2QySHl6emxPMW13YkxLcnFUS21oM0hWUXN2YWFDTHNZZUczVDhNdzRQMHBFVXJsanVtbWlXbHpfcVI3NmhFX1ZVdw?oc=5",
+      "source": "AeroVironment",
+      "publishedAt": "2026-12-19T15:23:33.000Z",
+      "latestAt": "2026-12-19T15:23:33.000Z",
+      "firstSeenAt": "2026-12-20T05:00:19.613Z",
+      "outlets": 1,
+      "outletNames": [
+        "AeroVironment"
+      ],
+      "score": 1.08
+    },
+    {
       "id": "cc0ad57eb1b2",
       "cat": "weather",
       "kind": "news",
@@ -793,6 +745,22 @@
       "outlets": 1,
       "outletNames": [
         "Operativ Məlumat Mərkəzi"
+      ],
+      "score": 1
+    },
+    {
+      "id": "ce18e6c585a9",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Hundreds of properties affected by power outage in Staffordshire",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNWxHOVB6NkMyM0VkWEllVGh3S21GQlE0akpRT2tNTU40OEFpV196NmVGbUJsbHJRX1FTVE9sT05zb0NucE1meXdYY1I4RjVqY2pBamVRLVBCNE02Q0hHbXIzVHdpeVN6OTMtRWt1VUxFNUhoSDJPelVaRF90NTlVUnhPc092ZU44NkphMmRoSExaZ0lUdWxGR1hkeXVTZ3h5TnZJbEZzc1lQSVhS?oc=5",
+      "source": "Express and Star",
+      "publishedAt": "2026-12-20T10:39:00.000Z",
+      "latestAt": "2026-12-20T10:39:00.000Z",
+      "firstSeenAt": "2026-12-20T10:46:08.733Z",
+      "outlets": 1,
+      "outletNames": [
+        "Express and Star"
       ],
       "score": 1
     },
@@ -1097,22 +1065,6 @@
       "score": 1.08
     },
     {
-      "id": "7a32fc6c258f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "One Router. Seventeen Air Traffic Centers. A Nationwide Ground Stop.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE1YaTdvOUhnckdHWnlFbzh0Nm1Cdm1aZEZEaDNEcVYtd3VnU1FkTC1idEdmNDV0dU0xZHJmVGdyREYyYnRIS1VNSlRGdUlTR2QySHl6emxPMW13YkxLcnFUS21oM0hWUXN2YWFDTHNZZUczVDhNdzRQMHBFVXJsanVtbWlXbHpfcVI3NmhFX1ZVdw?oc=5",
-      "source": "AeroVironment",
-      "publishedAt": "2026-12-19T15:23:33.000Z",
-      "latestAt": "2026-12-19T15:23:33.000Z",
-      "firstSeenAt": "2026-12-20T05:00:19.613Z",
-      "outlets": 1,
-      "outletNames": [
-        "AeroVironment"
-      ],
-      "score": 1.08
-    },
-    {
       "id": "6cc28dc13902",
       "cat": "hacks",
       "kind": "news",
@@ -1221,22 +1173,6 @@
       "outlets": 1,
       "outletNames": [
         "www.mltzm.com"
-      ],
-      "score": 1
-    },
-    {
-      "id": "ce18e6c585a9",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Hundreds of properties affected by power outage in Staffordshire",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNWxHOVB6NkMyM0VkWEllVGh3S21GQlE0akpRT2tNTU40OEFpV196NmVGbUJsbHJRX1FTVE9sT05zb0NucE1meXdYY1I4RjVqY2pBamVRLVBCNE02Q0hHbXIzVHdpeVN6OTMtRWt1VUxFNUhoSDJPelVaRF90NTlVUnhPc092ZU44NkphMmRoSExaZ0lUdWxGR1hkeXVTZ3h5TnZJbEZzc1lQSVhS?oc=5",
-      "source": "Express and Star",
-      "publishedAt": "2026-12-20T10:39:00.000Z",
-      "latestAt": "2026-12-20T10:39:00.000Z",
-      "firstSeenAt": "2026-12-20T10:46:08.733Z",
-      "outlets": 1,
-      "outletNames": [
-        "Express and Star"
       ],
       "score": 1
     },
@@ -1631,6 +1567,22 @@
       "score": 1
     },
     {
+      "id": "32f9ee521cfa",
+      "cat": "earth",
+      "kind": "news",
+      "title": "5.8-magnitude earthquake shakes eastern Turkey",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0NITzlFTzJGSVpHbjF2UzljR2FFaHRUOUt6dVIyQUcyUjVYTWx2RmR3R0hicE1XajZjOEoydDhzSEFxdXhLeURWOGlydktOdnFxZzM4eE1ZN0dBMXhiZUo0a3NCMEZ3U3djVWE4VWdkMDdnQW00V2x1WG9UeU5RTEtVa3FlSFRkQVNjb1ozX00yUlBqQVE?oc=5",
+      "source": "Breakingthenews.net",
+      "publishedAt": "2026-12-19T23:14:00.000Z",
+      "latestAt": "2026-12-19T23:14:00.000Z",
+      "firstSeenAt": "2026-12-19T23:29:46.381Z",
+      "outlets": 1,
+      "outletNames": [
+        "Breakingthenews.net"
+      ],
+      "score": 1
+    },
+    {
       "id": "f9725e57304c",
       "cat": "germs",
       "kind": "news",
@@ -1808,6 +1760,22 @@
       ],
       "trending": 2000,
       "trendTerm": "winter storm",
+      "score": 0.99
+    },
+    {
+      "id": "7d2c862c721e",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Crypto Stocks Plunge Amid AI and Quantum Fears",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmZpZy1ZZHE3M0h5QzB3Sm1xYlR0ejYwN2FfUHdKNEtPdmQzVWREYVlENEwwXzVHa3ozQXprUnZPenpNdWNKLThxSHJNUWY2MXNhLXFnN1NzbnJtT1RnaXpRUGhpMTV6Qk0yaVdQMjdjNUV2blNuTWZPYlRCX1pYUWdpN3N0dXVGMm9BY2lUZTdBdw?oc=5",
+      "source": "Briefs Finance",
+      "publishedAt": "2026-12-19T21:10:00.000Z",
+      "latestAt": "2026-12-19T21:10:00.000Z",
+      "firstSeenAt": "2026-12-19T21:29:15.206Z",
+      "outlets": 1,
+      "outletNames": [
+        "Briefs Finance"
+      ],
       "score": 0.99
     },
     {

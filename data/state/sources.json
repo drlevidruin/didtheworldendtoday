@@ -1,38 +1,38 @@
 {
   "google": {
-    "ok": true,
-    "count": 782,
-    "error": null,
-    "lastTryAt": "2026-12-20T13:46:36.705Z",
+    "ok": false,
+    "count": 0,
+    "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
+    "lastTryAt": "2026-12-20T14:01:37.890Z",
     "lastOkAt": "2026-12-20T13:46:36.705Z"
   },
   "bing": {
     "ok": true,
-    "count": 238,
-    "error": null,
-    "lastTryAt": "2026-12-20T13:46:36.705Z",
-    "lastOkAt": "2026-12-20T13:46:36.705Z"
+    "count": 174,
+    "error": "7 of 26 queries failed: feed has no channel (not an RSS response)",
+    "lastTryAt": "2026-12-20T14:01:37.890Z",
+    "lastOkAt": "2026-12-20T14:01:37.890Z"
   },
   "gdelt": {
     "ok": false,
     "count": 0,
-    "error": "rate limited (HTTP 429)",
-    "lastTryAt": "2026-12-20T13:46:36.705Z",
+    "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+    "lastTryAt": "2026-12-20T14:01:37.890Z",
     "lastOkAt": "2026-12-20T12:16:35.354Z"
   },
   "hn": {
     "ok": true,
-    "count": 8,
+    "count": 5,
     "error": null,
-    "lastTryAt": "2026-12-20T13:46:36.705Z",
-    "lastOkAt": "2026-12-20T13:46:36.705Z"
+    "lastTryAt": "2026-12-20T14:01:37.890Z",
+    "lastOkAt": "2026-12-20T14:01:37.890Z"
   },
   "usgs": {
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-20T13:46:36.705Z",
-    "lastOkAt": "2026-12-20T13:46:36.705Z",
+    "lastTryAt": "2026-12-20T14:01:37.890Z",
+    "lastOkAt": "2026-12-20T14:01:37.890Z",
     "vital": {
       "quake": {
         "mag": 5.8,
@@ -48,8 +48,8 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-20T13:46:36.705Z",
-    "lastOkAt": "2026-12-20T13:46:36.705Z",
+    "lastTryAt": "2026-12-20T14:01:37.890Z",
+    "lastOkAt": "2026-12-20T14:01:37.890Z",
     "vital": {
       "kp": {
         "value": 0.33,
@@ -62,8 +62,8 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-20T13:46:36.705Z",
-    "lastOkAt": "2026-12-20T13:46:36.705Z",
+    "lastTryAt": "2026-12-20T14:01:37.890Z",
+    "lastOkAt": "2026-12-20T14:01:37.890Z",
     "vital": {
       "asteroid": {
         "des": "2026 YV",
@@ -80,14 +80,14 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-20T13:46:36.705Z",
-    "lastOkAt": "2026-12-20T13:46:36.705Z",
+    "lastTryAt": "2026-12-20T14:01:37.890Z",
+    "lastOkAt": "2026-12-20T14:01:37.890Z",
     "vital": {
       "faa": {
         "groundStops": [],
         "nationwide": false,
         "groundDelays": 1,
-        "closures": 3,
+        "closures": 2,
         "url": "https://nasstatus.faa.gov/"
       }
     }
@@ -95,19 +95,13 @@
   "status": {
     "ok": true,
     "count": 0,
-    "error": null,
-    "lastTryAt": "2026-12-20T13:46:36.705Z",
-    "lastOkAt": "2026-12-20T13:46:36.705Z",
+    "error": "5 of 8 pages did not answer",
+    "lastTryAt": "2026-12-20T14:01:37.890Z",
+    "lastOkAt": "2026-12-20T14:01:37.890Z",
     "vital": {
       "status": {
         "worst": "minor",
         "pages": [
-          {
-            "id": "github",
-            "name": "GitHub",
-            "indicator": "none",
-            "description": "All Systems Operational"
-          },
           {
             "id": "cloudflare",
             "name": "Cloudflare",
@@ -121,37 +115,13 @@
             "description": "All Systems Operational"
           },
           {
-            "id": "claude",
-            "name": "Claude",
-            "indicator": "minor",
-            "description": "Partially Degraded Service"
-          },
-          {
-            "id": "discord",
-            "name": "Discord",
-            "indicator": "none",
-            "description": "All Systems Operational"
-          },
-          {
-            "id": "reddit",
-            "name": "Reddit",
-            "indicator": "none",
-            "description": "All Systems Operational"
-          },
-          {
-            "id": "zoom",
-            "name": "Zoom",
-            "indicator": "none",
-            "description": "All Systems Operational"
-          },
-          {
             "id": "coinbase",
             "name": "Coinbase",
             "indicator": "none",
             "description": "All Systems Operational"
           }
         ],
-        "unreachable": 0
+        "unreachable": 5
       }
     }
   },
@@ -159,21 +129,21 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-20T13:46:36.705Z",
+    "lastTryAt": "2026-12-20T14:01:37.890Z",
     "lastOkAt": "2026-12-20T13:31:54.702Z"
   },
   "trends": {
     "ok": true,
     "count": 30,
     "error": null,
-    "lastTryAt": "2026-12-20T13:46:36.705Z",
-    "lastOkAt": "2026-12-20T13:46:36.705Z"
+    "lastTryAt": "2026-12-20T14:01:37.890Z",
+    "lastOkAt": "2026-12-20T14:01:37.890Z"
   },
   "topstories": {
     "ok": true,
     "count": 30,
     "error": null,
-    "lastTryAt": "2026-12-20T13:46:36.705Z",
-    "lastOkAt": "2026-12-20T13:46:36.705Z"
+    "lastTryAt": "2026-12-20T14:01:37.890Z",
+    "lastOkAt": "2026-12-20T14:01:37.890Z"
   }
 }
