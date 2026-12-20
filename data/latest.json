@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-20T11:31:16.396Z",
+  "buildTime": "2026-12-20T11:46:14.690Z",
   "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 06:31 ET",
-  "score": 68,
+  "etStamp": "2026-12-20 06:46 ET",
+  "score": 62,
   "fired": [
     "flights",
     "hacks",
@@ -17,17 +17,12 @@
   ],
   "bumps": [
     {
-      "key": "faa",
-      "label": "Ground stop at a major hub",
-      "points": 6
-    },
-    {
       "key": "status",
       "label": "Big status page in major outage",
       "points": 8
     }
   ],
-  "change": 0,
+  "change": -6,
   "yesterday": {
     "date": "2026-12-19",
     "score": 68,
@@ -47,16 +42,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 605,
-  "lastSuccessAt": "2026-12-20T11:31:16.396Z",
+  "headlinesRead": 287,
+  "lastSuccessAt": "2026-12-20T11:46:14.690Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 50,
-    "flights": 7,
     "internet": 4,
+    "flights": 5,
     "earth": 10,
-    "germs": 5,
-    "grid": 10,
+    "germs": 6,
+    "grid": 11,
     "weather": 4,
     "markets": 4,
     "sun": 4,
@@ -177,20 +172,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 330,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 12 of 26 queries)",
-      "lastOkAt": "2026-12-20T11:31:16.396Z"
+      "count": 11,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
+      "lastOkAt": "2026-12-20T11:46:14.690Z"
     },
     "bing": {
       "ok": true,
-      "count": 237,
+      "count": 238,
       "error": null,
-      "lastOkAt": "2026-12-20T11:31:16.396Z"
+      "lastOkAt": "2026-12-20T11:46:14.690Z"
     },
     "gdelt": {
       "ok": false,
@@ -202,55 +197,56 @@
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-20T11:31:16.396Z"
+      "lastOkAt": "2026-12-20T11:46:14.690Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T11:31:16.396Z"
+      "lastOkAt": "2026-12-20T11:46:14.690Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T11:31:16.396Z"
+      "lastOkAt": "2026-12-20T11:46:14.690Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T11:31:16.396Z"
+      "lastOkAt": "2026-12-20T11:46:14.690Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T11:31:16.396Z"
+      "lastOkAt": "2026-12-20T11:46:14.690Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T11:31:16.396Z"
+      "lastOkAt": "2026-12-20T11:46:14.690Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-20T11:31:16.396Z"
+      "lastOkAt": "2026-12-20T11:31:16.396Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T11:31:16.396Z"
+      "lastOkAt": "2026-12-20T11:46:14.690Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-20T11:31:16.396Z"
+      "lastOkAt": "2026-12-20T11:46:14.690Z"
     }
   },
   "stories": [
@@ -300,29 +296,6 @@
         "Sahara Reporters"
       ],
       "score": 4.65
-    },
-    {
-      "id": "sig:faa-stop:ORD:2026-12-19",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at ORD (STAFFING)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-19T11:42:53.068Z",
-      "latestAt": "2026-12-19T11:42:53.068Z",
-      "firstSeenAt": "2026-12-19T11:42:53.068Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "ORD",
-        "hub": true,
-        "nationwide": false,
-        "reason": "STAFFING"
-      }
     },
     {
       "id": "f2d66f0679b5",
@@ -512,23 +485,6 @@
       "score": 1.79
     },
     {
-      "id": "1fdce0c7b8c5",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Fresno Yosemite Airport sees multiple cancellations and long delays as fog grounds flights",
-      "url": "https://www.msn.com/en-us/weather/general/fresno-yosemite-airport-sees-multiple-cancellations-and-long-delays-as-fog-grounds-flights/ar-AA2jXowh",
-      "source": "KMPH Fox 26 on MSN",
-      "publishedAt": "2026-12-19T16:33:33.000Z",
-      "latestAt": "2026-12-20T00:44:34.000Z",
-      "firstSeenAt": "2026-12-20T00:43:41.830Z",
-      "outlets": 2,
-      "outletNames": [
-        "KMPH Fox 26",
-        "kmph.com"
-      ],
-      "score": 1.73
-    },
-    {
       "id": "805c33203d78",
       "cat": "germs",
       "kind": "news",
@@ -544,6 +500,40 @@
         "Yahoo"
       ],
       "score": 1.68
+    },
+    {
+      "id": "a0b084dfab4a",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Christmas week storm power outage risk: These areas could see strongest gusts",
+      "url": "https://www.msn.com/en-us/weather/extreme-weather-events/christmas-week-storm-power-outage-risk-these-areas-could-see-strongest-gusts/ar-AA2jVC4b",
+      "source": "Daily Voice on MSN",
+      "publishedAt": "2026-12-19T13:55:00.000Z",
+      "latestAt": "2026-12-19T16:01:50.000Z",
+      "firstSeenAt": "2026-12-20T01:15:04.815Z",
+      "outlets": 2,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts",
+        "Daily Voice on MSN"
+      ],
+      "score": 1.62
+    },
+    {
+      "id": "1a5fe374c55e",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bread sold in 12 states recalled over possible aluminum contamination",
+      "url": "https://www.wkrn.com/news/national/bread-sold-in-12-states-recalled-over-possible-aluminum-contamination/",
+      "source": "WKRN",
+      "publishedAt": "2026-12-19T15:02:00.000Z",
+      "latestAt": "2026-12-19T23:02:22.000Z",
+      "firstSeenAt": "2026-12-20T04:45:31.413Z",
+      "outlets": 2,
+      "outletNames": [
+        "WKRN News 2",
+        "WKRN"
+      ],
+      "score": 1.54
     },
     {
       "id": "0a4a703b2c66",
@@ -604,40 +594,6 @@
         "Howl.link"
       ],
       "score": 2.66
-    },
-    {
-      "id": "a0b084dfab4a",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Christmas week storm power outage risk: These areas could see strongest gusts",
-      "url": "https://www.msn.com/en-us/weather/extreme-weather-events/christmas-week-storm-power-outage-risk-these-areas-could-see-strongest-gusts/ar-AA2jVC4b",
-      "source": "Daily Voice on MSN",
-      "publishedAt": "2026-12-19T13:55:00.000Z",
-      "latestAt": "2026-12-19T16:01:50.000Z",
-      "firstSeenAt": "2026-12-20T01:15:04.815Z",
-      "outlets": 2,
-      "outletNames": [
-        "NewsBreak: Local News & Alerts",
-        "Daily Voice on MSN"
-      ],
-      "score": 1.62
-    },
-    {
-      "id": "1a5fe374c55e",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bread sold in 12 states recalled over possible aluminum contamination",
-      "url": "https://www.wkrn.com/news/national/bread-sold-in-12-states-recalled-over-possible-aluminum-contamination/",
-      "source": "WKRN",
-      "publishedAt": "2026-12-19T15:02:00.000Z",
-      "latestAt": "2026-12-19T23:02:22.000Z",
-      "firstSeenAt": "2026-12-20T04:45:31.413Z",
-      "outlets": 2,
-      "outletNames": [
-        "WKRN News 2",
-        "WKRN"
-      ],
-      "score": 1.54
     },
     {
       "id": "7d46cdf43403",
@@ -769,6 +725,22 @@
       "score": 1.14
     },
     {
+      "id": "7a32fc6c258f",
+      "cat": "flights",
+      "kind": "news",
+      "title": "One Router. Seventeen Air Traffic Centers. A Nationwide Ground Stop.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE1YaTdvOUhnckdHWnlFbzh0Nm1Cdm1aZEZEaDNEcVYtd3VnU1FkTC1idEdmNDV0dU0xZHJmVGdyREYyYnRIS1VNSlRGdUlTR2QySHl6emxPMW13YkxLcnFUS21oM0hWUXN2YWFDTHNZZUczVDhNdzRQMHBFVXJsanVtbWlXbHpfcVI3NmhFX1ZVdw?oc=5",
+      "source": "AeroVironment",
+      "publishedAt": "2026-12-19T15:23:33.000Z",
+      "latestAt": "2026-12-19T15:23:33.000Z",
+      "firstSeenAt": "2026-12-20T05:00:19.613Z",
+      "outlets": 1,
+      "outletNames": [
+        "AeroVironment"
+      ],
+      "score": 1.08
+    },
+    {
       "id": "ce18e6c585a9",
       "cat": "grid",
       "kind": "news",
@@ -845,6 +817,22 @@
       "outlets": 1,
       "outletNames": [
         "Times of Suriname"
+      ],
+      "score": 1
+    },
+    {
+      "id": "de0e747e1b6b",
+      "cat": "germs",
+      "kind": "news",
+      "title": "South Dakota Court Upholds Conviction as Health Officials Flag Bird Flu",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZlJsSkplQm92bHp3Yk5DQW5Bd0lpSkQ1Qi1wemNjOFhHeV96WGdya3RxM0dCb0RHRDRuQ1BJM2FWQmdZWDU1TzctOHYzdnVPRXpWQ3BlRzFZdHZ3TXBzQjNOVGFMMEU?oc=5",
+      "source": "cwibc.co.id",
+      "publishedAt": "2026-12-19T20:28:00.000Z",
+      "latestAt": "2026-12-19T20:28:00.000Z",
+      "firstSeenAt": "2026-12-19T20:44:14.432Z",
+      "outlets": 1,
+      "outletNames": [
+        "cwibc.co.id"
       ],
       "score": 1
     },
@@ -987,24 +975,6 @@
       "score": 1.93
     },
     {
-      "id": "a0adc61d90fd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers breach Bank of Maharashtra OTP system, siphon off Rs 92.5 crore",
-      "url": "https://www.nationalheraldindia.com/national/hackers-breach-bank-of-maharashtra-otp-system-siphon-off-rs-925-crore",
-      "source": "National Herald",
-      "publishedAt": "2026-12-19T11:37:00.000Z",
-      "latestAt": "2026-12-20T07:04:32.000Z",
-      "firstSeenAt": "2026-12-20T03:00:06.167Z",
-      "outlets": 3,
-      "outletNames": [
-        "MLQ.ai",
-        "National Herald",
-        "Odisha Bytes"
-      ],
-      "score": 1.92
-    },
-    {
       "id": "26d50d386452",
       "cat": "hacks",
       "kind": "news",
@@ -1037,23 +1007,6 @@
         "7NEWS"
       ],
       "score": 1.71
-    },
-    {
-      "id": "0fe81f87cc34",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Alberta premier backs use of real data in testing system hit by cyberattack",
-      "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879",
-      "source": "CBC.ca",
-      "publishedAt": "2026-12-19T11:37:00.000Z",
-      "latestAt": "2026-12-19T21:22:59.000Z",
-      "firstSeenAt": "2026-12-19T21:14:19.015Z",
-      "outlets": 2,
-      "outletNames": [
-        "CBC",
-        "Yahoo News Canada"
-      ],
-      "score": 1.68
     },
     {
       "id": "2a65e2bad5eb",
@@ -1201,22 +1154,6 @@
       "outlets": 1,
       "outletNames": [
         "Jamaica Observer"
-      ],
-      "score": 1.08
-    },
-    {
-      "id": "7a32fc6c258f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "One Router. Seventeen Air Traffic Centers. A Nationwide Ground Stop.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE1YaTdvOUhnckdHWnlFbzh0Nm1Cdm1aZEZEaDNEcVYtd3VnU1FkTC1idEdmNDV0dU0xZHJmVGdyREYyYnRIS1VNSlRGdUlTR2QySHl6emxPMW13YkxLcnFUS21oM0hWUXN2YWFDTHNZZUczVDhNdzRQMHBFVXJsanVtbWlXbHpfcVI3NmhFX1ZVdw?oc=5",
-      "source": "AeroVironment",
-      "publishedAt": "2026-12-19T15:23:33.000Z",
-      "latestAt": "2026-12-19T15:23:33.000Z",
-      "firstSeenAt": "2026-12-20T05:00:19.613Z",
-      "outlets": 1,
-      "outletNames": [
-        "AeroVironment"
       ],
       "score": 1.08
     },
@@ -1691,22 +1628,6 @@
       "score": 1
     },
     {
-      "id": "de0e747e1b6b",
-      "cat": "germs",
-      "kind": "news",
-      "title": "South Dakota Court Upholds Conviction as Health Officials Flag Bird Flu",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZlJsSkplQm92bHp3Yk5DQW5Bd0lpSkQ1Qi1wemNjOFhHeV96WGdya3RxM0dCb0RHRDRuQ1BJM2FWQmdZWDU1TzctOHYzdnVPRXpWQ3BlRzFZdHZ3TXBzQjNOVGFMMEU?oc=5",
-      "source": "cwibc.co.id",
-      "publishedAt": "2026-12-19T20:28:00.000Z",
-      "latestAt": "2026-12-19T20:28:00.000Z",
-      "firstSeenAt": "2026-12-19T20:44:14.432Z",
-      "outlets": 1,
-      "outletNames": [
-        "cwibc.co.id"
-      ],
-      "score": 1
-    },
-    {
       "id": "afde0062c3ef",
       "cat": "hacks",
       "kind": "news",
@@ -1739,6 +1660,22 @@
       "score": 1
     },
     {
+      "id": "036f21043a1d",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage in Aklavik enters its third day with equipment and maintenance teams sent to fix the faults",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd3U1dnVIaXlVOXpYeHJmVTZ3Zk1ERjVBVVQ5NXhnd3M3aUdMTnlVS3hYY0FmY2J0bWxQdDdaMW56NFRTU3RJTUNFYUZkYUl4OFFNUGVMa05aX2oyS0lYRENSSTBVRnV6RTZkeWJfa2I3dzdmSkFzSEcyNTJEUlN0dDktUnhBZ2VyUVdKNGNQeGluel9MeVZrZ1h3dnJhN0lGTGVISEp0bVAtU1lvSG5CN3AtMmlkOW92bXlURGNkUFJuWGNhZGhCLWtEUHVMWHhaekMxXzFtN0Y?oc=5",
+      "source": "arabcanadanews.ca",
+      "publishedAt": "2026-12-19T19:37:58.000Z",
+      "latestAt": "2026-12-19T19:37:58.000Z",
+      "firstSeenAt": "2026-12-19T19:44:02.800Z",
+      "outlets": 1,
+      "outletNames": [
+        "arabcanadanews.ca"
+      ],
+      "score": 1
+    },
+    {
       "id": "a52ee3451402",
       "cat": "sun",
       "kind": "news",
@@ -1751,6 +1688,22 @@
       "outlets": 1,
       "outletNames": [
         "Universe Today"
+      ],
+      "score": 1
+    },
+    {
+      "id": "ef492f371e45",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Increase in bird flu cases could see fewer swans a-swimming this Christmas",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONUdXZ0d3Yl81S1owSWVES3lwYzBNdVZzSGFlZjhiZFNRcWhRU1RNbUl1U3I3OHV6Z0laMHI4VkMxNjVndGRmZmdDSkNSUFkyTm5WXzZpbEhBTWtZN0FrR29hZHhMdHFBdFY3ZFpDWXlWem5IZXBkX1BnWXBnZkJQalB4cVpYV3p3bkxRcGFGdy1zeGxRV1RyMWE4OF8xX1hZR2JsVmJIcmpXemV1UWZZ?oc=5",
+      "source": "Nation.Cymru",
+      "publishedAt": "2026-12-19T12:02:12.000Z",
+      "latestAt": "2026-12-19T12:02:12.000Z",
+      "firstSeenAt": "2026-12-19T12:13:00.844Z",
+      "outlets": 1,
+      "outletNames": [
+        "Nation.Cymru"
       ],
       "score": 1
     },
@@ -1885,6 +1838,22 @@
       "score": 0.97
     },
     {
+      "id": "e4e671376435",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Sleep Country says ‘certain personal information’ taken in recent security breach",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWE1QeGsxNHpXYy12LTFncXpiWkF3OEtRRThKY0hEQTJMMEdIS2RGUTVBR0RiQjFQQXBRbFRaR0ZaOEx3RThLMU9CTF9KeXJiNndBamRiLWhEVFhrTU9rM1R6bjNJTHFPTTdtNHBYOWxUblc3VnFnRW9KVS1nQ2NDTGpCUFRoMy1MS1dDbWRtZlNsZ2NFV0ZGai0zdWZmaWxWSXNON09NYVJPa1dycFlHQm5JNFByck1UbmJR?oc=5",
+      "source": "CityNews Toronto",
+      "publishedAt": "2026-12-20T02:31:00.000Z",
+      "latestAt": "2026-12-20T02:31:00.000Z",
+      "firstSeenAt": "2026-12-20T04:30:15.433Z",
+      "outlets": 1,
+      "outletNames": [
+        "CityNews Toronto"
+      ],
+      "score": 0.97
+    },
+    {
       "id": "8ac1ecc48f46",
       "cat": "internet",
       "kind": "news",
@@ -1899,6 +1868,22 @@
         "KCRA"
       ],
       "score": 0.96
+    },
+    {
+      "id": "e049e1e6cf36",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Bank Of Maharashtra Cyber Theft: How Hackers Siphoned ₹92.5 Crore",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTjlWcUw1d2cxMGFOdFBMUWFiNXlaX3lvV1lMXzZncmVRbFkzSFctekQzSmNlQllIR3dGRXp2TG9UdTlUNGpHdHpKUDA0ZElxOEVvWVUtUFVtQUR1SFJ2N3pYLXFHMnp0VnVocnozS0czeE1UQ2ZNeC1fZmhZRy0ySFQtMkRIOTlESzNVbm1zR0ZDYTVoY2FRSDlJMEhUUWwtZUHSAa8BQVVfeXFMTm5kbFMxbThVY05nd0ZQVEdMcmtwNkhFYk0ySGZON0xlTC15Z1I2QXlSMi01RWdmUlZLb0VTR05yR1M4eWszUnZuQU1hQ09TamlibTJ1amxFaGcwLVZOT2lYNDNNckZ2c2tNd29ZYmtMSm53QXNQN2owZC05ZVBGUVNOZGhsMmE4WEZYZzJJT3RzM1dOZEZxYnd0MlNXUEw0OExOSzNLQU42QUpHU2k2cw?oc=5",
+      "source": "Outlook India",
+      "publishedAt": "2026-12-20T01:45:14.000Z",
+      "latestAt": "2026-12-20T01:45:14.000Z",
+      "firstSeenAt": "2026-12-20T04:30:15.433Z",
+      "outlets": 1,
+      "outletNames": [
+        "Outlook India"
+      ],
+      "score": 0.95
     },
     {
       "id": "a6f4673e7e12",
