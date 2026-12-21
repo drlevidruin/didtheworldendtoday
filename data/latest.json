@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-21T07:04:02.007Z",
+  "buildTime": "2026-12-21T07:19:01.776Z",
   "etDate": "2026-12-21",
-  "etStamp": "2026-12-21 02:04 ET",
+  "etStamp": "2026-12-21 02:19 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,14 +46,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1033,
-  "lastSuccessAt": "2026-12-21T07:04:02.007Z",
+  "headlinesRead": 265,
+  "lastSuccessAt": "2026-12-21T07:19:01.776Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 16,
-    "hacks": 37,
+    "flights": 15,
+    "hacks": 39,
     "weather": 4,
-    "grid": 14,
+    "grid": 13,
     "earth": 4,
     "germs": 4,
     "markets": 4,
@@ -89,7 +89,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 1,
+      "groundDelays": 0,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -178,81 +178,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 755,
-      "error": null,
-      "lastOkAt": "2026-12-21T07:04:02.007Z"
+      "count": 8,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
+      "lastOkAt": "2026-12-21T07:19:01.776Z"
     },
     "bing": {
       "ok": true,
-      "count": 241,
-      "error": null,
-      "lastOkAt": "2026-12-21T07:04:02.007Z"
+      "count": 221,
+      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-21T07:19:01.776Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-20T12:16:35.354Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-21T07:04:02.007Z"
+      "lastOkAt": "2026-12-21T07:19:01.776Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T07:04:02.007Z"
+      "lastOkAt": "2026-12-21T07:19:01.776Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T07:04:02.007Z"
+      "lastOkAt": "2026-12-21T07:19:01.776Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T07:04:02.007Z"
+      "lastOkAt": "2026-12-21T07:19:01.776Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T07:04:02.007Z"
+      "lastOkAt": "2026-12-21T07:19:01.776Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T07:04:02.007Z"
+      "lastOkAt": "2026-12-21T07:19:01.776Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T06:18:53.702Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-21T07:19:01.776Z"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-21T07:04:02.007Z"
+      "lastOkAt": "2026-12-21T07:19:01.776Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T07:04:02.007Z"
+      "lastOkAt": "2026-12-21T07:19:01.776Z"
     }
   },
   "stories": [
@@ -362,7 +361,7 @@
       "publishedAt": "2026-12-20T14:00:00.000Z",
       "latestAt": "2026-12-21T01:25:00.000Z",
       "firstSeenAt": "2026-12-21T01:33:15.893Z",
-      "outlets": 9,
+      "outlets": 10,
       "outletNames": [
         "Yahoo",
         "CP24",
@@ -372,9 +371,10 @@
         "The Economic Times on MSN",
         "The Star",
         "Iraqi News",
-        "The New Indian Express on MSN"
+        "The New Indian Express on MSN",
+        "CNBCTV18"
       ],
-      "score": 3.37
+      "score": 3.49
     },
     {
       "id": "f22dadec1a73",
@@ -541,33 +541,6 @@
       }
     },
     {
-      "id": "3c9e3a12c8c3",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA issues ground stop at Sea-Tac Airport due to snow and ice",
-      "url": "https://www.kiro7.com/news/local/faa-issues-ground-stop-sea-tac-airport-due-snow-ice/LQRM6WIYYVH47NL2MG7YSAPI4A/",
-      "source": "KIRO 7 News Seattle",
-      "publishedAt": "2026-12-20T07:10:00.000Z",
-      "latestAt": "2026-12-21T00:42:57.000Z",
-      "firstSeenAt": "2026-12-20T22:17:44.863Z",
-      "outlets": 10,
-      "outletNames": [
-        "KIRO 7 News Seattle",
-        "KING 5",
-        "KTVB",
-        "Yahoo",
-        "MyNorthwest.com",
-        "FOX 13 Seattle",
-        "KOMO",
-        "cedarnews.net",
-        "KXLY",
-        "KGW"
-      ],
-      "trending": 200,
-      "trendTerm": "seatac airport",
-      "score": 3.23
-    },
-    {
       "id": "44e336daa927",
       "cat": "flights",
       "kind": "news",
@@ -642,23 +615,22 @@
       "score": 2.57
     },
     {
-      "id": "9a2448edcc3e",
-      "cat": "earth",
+      "id": "7429761b19a6",
+      "cat": "flights",
       "kind": "news",
-      "title": "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido",
-      "url": "https://mb.com.ph/2026/12/20/japan-warns-of-possible-major-earthquake-after-magnitude-74-quake-off-hokkaido",
-      "source": "Manila Bulletin",
-      "publishedAt": "2026-12-20T07:11:00.000Z",
-      "latestAt": "2026-12-20T11:06:34.000Z",
-      "firstSeenAt": "2026-12-21T05:04:01.464Z",
-      "outlets": 2,
+      "title": "Seattle flights delayed as ground stop hits over snow, ice",
+      "url": "https://www.nbcrightnow.com/news/seattle-flights-delayed-as-ground-stop-hits-over-snow-ice/article_f8c34f10-75cf-5319-a020-7b7b634b996f.html",
+      "source": "nbcrightnow.com",
+      "publishedAt": "2026-12-20T15:33:00.000Z",
+      "latestAt": "2026-12-20T23:33:00.000Z",
+      "firstSeenAt": "2026-12-21T00:48:20.364Z",
+      "outlets": 3,
       "outletNames": [
-        "Manila Bulletin",
-        "Magzter"
+        "nbcrightnow.com",
+        "NonStop Local KHQ",
+        "KHQ"
       ],
-      "score": 1.78,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
+      "score": 2.19
     },
     {
       "id": "938f30aa0c8f",
@@ -845,6 +817,22 @@
       "score": 1
     },
     {
+      "id": "89cd629fc1bb",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Pakistan offers assistance to Turkiye after 5.7 magnitude earthquake hits Van province",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU1JMWlY5MGI3U21SbHJQc29TUkJUMUJTQU1KQkNMWGVXWmdaZW9IR1hNclhMczFWWjZmaWI1U1FjUnIxUC16WEdueHJsRC1QamJDSmxPZWlNMTAwNkE2d3d1YmVRT0NTR2RvZlFNTGhnYzlSemwxV2g4ZFVZZlZfZG4wUGZpN3ZCdmdnSzBqZGVMcXpNRmtHX0xMYmRiS0FwenFyZnRNVUdLanNmV3oxWnluSFdVQTFYQzJBSU1LaFF5dGF6?oc=5",
+      "source": "Arab News PK",
+      "publishedAt": "2026-12-21T05:11:27.000Z",
+      "latestAt": "2026-12-21T05:11:27.000Z",
+      "firstSeenAt": "2026-12-21T05:18:49.343Z",
+      "outlets": 1,
+      "outletNames": [
+        "Arab News PK"
+      ],
+      "score": 1
+    },
+    {
       "id": "5de53e535a68",
       "cat": "hacks",
       "kind": "news",
@@ -915,24 +903,6 @@
         "KMTV 3 News Now Omaha"
       ],
       "score": 2.21
-    },
-    {
-      "id": "7429761b19a6",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Seattle flights delayed as ground stop hits over snow, ice",
-      "url": "https://www.nbcrightnow.com/news/seattle-flights-delayed-as-ground-stop-hits-over-snow-ice/article_f8c34f10-75cf-5319-a020-7b7b634b996f.html",
-      "source": "nbcrightnow.com",
-      "publishedAt": "2026-12-20T15:33:00.000Z",
-      "latestAt": "2026-12-20T23:33:00.000Z",
-      "firstSeenAt": "2026-12-21T00:48:20.364Z",
-      "outlets": 3,
-      "outletNames": [
-        "nbcrightnow.com",
-        "NonStop Local KHQ",
-        "KHQ"
-      ],
-      "score": 2.19
     },
     {
       "id": "bfa3e8f9684b",
@@ -1174,23 +1144,6 @@
         "Livemint"
       ],
       "score": 1.72
-    },
-    {
-      "id": "2d6f78bd52fc",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Ukrenergo has released the power outage schedules for December 21",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUDZvNVNtTTBzQ0JNa0E0M3NHaEJwZEk3cW95TnRpU0std0NnazE5VHBlNHhQbFRHZ28wOFBQSkpHaHVZSEpIb1VFZWg4YmppbTZ6Vm5OYlktcVl4VVB0cFZFLWNMWU9NVU5WLWxMZWxFc2F3TUpKLS1Xd2RRRFVmLWxuLUpEWEo4N2d6Ymhn?oc=5",
-      "source": "UA.NEWS",
-      "publishedAt": "2026-12-20T17:14:38.000Z",
-      "latestAt": "2026-12-21T01:45:01.000Z",
-      "firstSeenAt": "2026-12-21T04:33:38.042Z",
-      "outlets": 2,
-      "outletNames": [
-        "UA.NEWS",
-        "ukranews"
-      ],
-      "score": 1.62
     },
     {
       "id": "17c3226dc3aa",
@@ -1665,18 +1618,34 @@
       "score": 1.1
     },
     {
-      "id": "89cd629fc1bb",
-      "cat": "earth",
+      "id": "8f143c5fdc80",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Pakistan offers assistance to Turkiye after 5.7 magnitude earthquake hits Van province",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU1JMWlY5MGI3U21SbHJQc29TUkJUMUJTQU1KQkNMWGVXWmdaZW9IR1hNclhMczFWWjZmaWI1U1FjUnIxUC16WEdueHJsRC1QamJDSmxPZWlNMTAwNkE2d3d1YmVRT0NTR2RvZlFNTGhnYzlSemwxV2g4ZFVZZlZfZG4wUGZpN3ZCdmdnSzBqZGVMcXpNRmtHX0xMYmRiS0FwenFyZnRNVUdLanNmV3oxWnluSFdVQTFYQzJBSU1LaFF5dGF6?oc=5",
-      "source": "Arab News PK",
-      "publishedAt": "2026-12-21T05:11:27.000Z",
-      "latestAt": "2026-12-21T05:11:27.000Z",
-      "firstSeenAt": "2026-12-21T05:18:49.343Z",
+      "title": "Chinese AI hacking tool fuels surge in attacks on global banks - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGNXOVk1X0FIYnhvNjZFNndWSFp5MHA2ekVkd1dHMWhVYTNOc0hXZDZNMWZwRzlraFpHUnVseEZhUFFOOXF5RmdCRzZTUk5HRkR4ajYwOWVlWHVVRDV6bnF6OXQwUFpoYXNDU0o2UWhLOEhrN2VER0wxeDd0TURtLUFtVm5tMHlqLW40WHZHNHd6WjRJdUhrcQ?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-20T11:31:29.000Z",
+      "latestAt": "2026-12-20T11:31:29.000Z",
+      "firstSeenAt": "2026-12-21T03:03:28.630Z",
       "outlets": 1,
       "outletNames": [
-        "Arab News PK"
+        "Yahoo Finance"
+      ],
+      "score": 1.04
+    },
+    {
+      "id": "2fbbc752d830",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Prosecutors Give Preliminary €220 Million Estimate for Arkéa Cyberattack Losses",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFhlZjhRQVNJNG1Da2FKSGtvX1psS28tZzJUYzRCckg4WFFPWXUwRTFXcXl5Znh2TFhCOUZzakExeU9PU1BxT3RaVlk3eW5EdmZIYTBuMl8xRjNGVmhEVUxIZUFmREgwOTdhRVNDaFNXeXNQcEVSNDBER3VkVERZRlBqNDZKTFA3clYtblJEX0s4cHVkNTI4MEJxMmZSbEpRM1l3VkRCWmlOa1pOSXVVVlM3VUx4VUo3b2tDeVVBLW1wc3ROcjAxaEE0cURtRktOWmRsWFFoSDIzejBkamc?oc=5",
+      "source": "WEEX",
+      "publishedAt": "2026-12-21T03:45:49.000Z",
+      "latestAt": "2026-12-21T03:45:49.000Z",
+      "firstSeenAt": "2026-12-21T03:48:34.140Z",
+      "outlets": 1,
+      "outletNames": [
+        "WEEX"
       ],
       "score": 1
     },
@@ -1693,6 +1662,22 @@
       "outlets": 1,
       "outletNames": [
         "Modern Ghana"
+      ],
+      "score": 1
+    },
+    {
+      "id": "5cee4e58df53",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.7-magnitude earthquake strikes Myanmar",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HRllCbkgxV3hGU296NnZoRnRRQk1JXzItOUhXdExaZlA4QVhIS3hFTzFhNm9RMzc3TkhTMFZyNU9oSHNNMDRMQUpEeU1IMHNvckNsbmplekEtbHVFMDZUc01ZcWZRaUZKa0xVcDlnS2FJYmhh?oc=5",
+      "source": "News On AIR",
+      "publishedAt": "2026-12-21T00:53:00.000Z",
+      "latestAt": "2026-12-21T00:53:00.000Z",
+      "firstSeenAt": "2026-12-21T01:03:14.253Z",
+      "outlets": 1,
+      "outletNames": [
+        "News On AIR"
       ],
       "score": 1
     },
@@ -1843,22 +1828,24 @@
       "score": 0.99
     },
     {
-      "id": "d59e28d02c97",
+      "id": "15007598fb82",
       "cat": "weather",
       "kind": "news",
-      "title": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes",
-      "url": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
-      "source": "CNN",
-      "publishedAt": "2026-12-20T08:30:00.000Z",
-      "latestAt": "2026-12-20T20:29:00.000Z",
-      "firstSeenAt": "2026-12-21T02:43:21.616Z",
+      "title": "Bay Area Storm Raises Waterspout and Tornado Risk",
+      "url": "https://cwibc.co.id/en/bay-area-storm-waterspout-risk",
+      "source": "cwibc.co.id",
+      "publishedAt": "2026-12-21T06:20:00.000Z",
+      "latestAt": "2026-12-21T06:20:00.000Z",
+      "firstSeenAt": "2026-12-21T07:19:01.776Z",
       "outlets": 1,
       "outletNames": [
-        "CNN"
+        "cwibc.co.id"
       ],
-      "score": 0.97,
+      "trending": 100,
+      "trendTerm": "sf weather",
+      "score": 0.98,
       "quiet": true,
-      "quietReason": "headline mentions tornadoes"
+      "quietReason": "headline mentions tornado"
     },
     {
       "id": "dc94ded23435",
