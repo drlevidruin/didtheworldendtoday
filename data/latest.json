@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-21T17:35:45.273Z",
+  "buildTime": "2026-12-21T17:50:48.628Z",
   "etDate": "2026-12-21",
-  "etStamp": "2026-12-21 12:35 ET",
+  "etStamp": "2026-12-21 12:50 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,8 +46,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1219,
-  "lastSuccessAt": "2026-12-21T17:35:45.273Z",
+  "headlinesRead": 420,
+  "lastSuccessAt": "2026-12-21T17:50:48.628Z",
   "rollingFallback": false,
   "cats": {
     "flights": 11,
@@ -178,81 +178,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 922,
-      "error": null,
-      "lastOkAt": "2026-12-21T17:35:45.273Z"
+      "count": 127,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 4 of 26 queries)",
+      "lastOkAt": "2026-12-21T17:50:48.628Z"
     },
     "bing": {
       "ok": true,
-      "count": 261,
+      "count": 258,
       "error": null,
-      "lastOkAt": "2026-12-21T17:35:45.273Z"
+      "lastOkAt": "2026-12-21T17:50:48.628Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-21T15:20:21.735Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-21T17:35:45.273Z"
+      "lastOkAt": "2026-12-21T17:50:48.628Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T17:35:45.273Z"
+      "lastOkAt": "2026-12-21T17:50:48.628Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T17:35:45.273Z"
+      "lastOkAt": "2026-12-21T17:50:48.628Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T17:35:45.273Z"
+      "lastOkAt": "2026-12-21T17:50:48.628Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T17:35:45.273Z"
+      "lastOkAt": "2026-12-21T17:50:48.628Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T17:35:45.273Z"
+      "lastOkAt": "2026-12-21T17:50:48.628Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T16:50:36.770Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-21T17:50:48.628Z"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-21T17:35:45.273Z"
+      "lastOkAt": "2026-12-21T17:50:48.628Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T17:35:45.273Z"
+      "lastOkAt": "2026-12-21T17:50:48.628Z"
     }
   },
   "stories": [
@@ -846,24 +845,6 @@
         "Hindustan Times"
       ],
       "score": 2.38
-    },
-    {
-      "id": "8c2ab08def86",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "FBI talks to 3 News Now about cyberattack on Omaha, Douglas County systems",
-      "url": "https://www.3newsnow.com/news/local-news/fbi-talks-to-3-news-now-about-cyberattack-on-omaha-douglas-county-systems",
-      "source": "KMTV 3 News Now",
-      "publishedAt": "2026-12-20T17:48:00.000Z",
-      "latestAt": "2026-12-21T13:47:16.000Z",
-      "firstSeenAt": "2026-12-21T02:33:19.882Z",
-      "outlets": 3,
-      "outletNames": [
-        "KMTV 3 News Now",
-        "KMTV 3 News Now Omaha, NE on MSN",
-        "KMTV 3 News Now Omaha"
-      ],
-      "score": 2.21
     },
     {
       "id": "9edaaa2215b8",
@@ -1781,7 +1762,7 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZG1leTkyUWdXdTlyQ29WYXhiQ1ZuOHVTN3NXcE9qQTMwZ1FyQ3VPYVBaZFVVbVdhaE5mX0RuVkpZdDJwOHlWaXEzSTllVlBvRTlkdFl2QkVLYWJ6dzNGd2hkblhxbjlXLTNZUWNkNVBPQ0I2QVJib2hjX25XSXdnckxOYk0?oc=5",
       "source": "Haberler.com",
       "publishedAt": "2026-12-21T11:45:29.000Z",
-      "latestAt": "2026-12-21T11:45:29.000Z",
+      "latestAt": "2026-12-21T16:51:20.000Z",
       "firstSeenAt": "2026-12-21T11:49:46.190Z",
       "outlets": 1,
       "outletNames": [
@@ -1818,6 +1799,22 @@
       "outlets": 1,
       "outletNames": [
         "Arab News PK"
+      ],
+      "score": 1
+    },
+    {
+      "id": "2fbbc752d830",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Prosecutors Give Preliminary €220 Million Estimate for Arkéa Cyberattack Losses",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFhlZjhRQVNJNG1Da2FKSGtvX1psS28tZzJUYzRCckg4WFFPWXUwRTFXcXl5Znh2TFhCOUZzakExeU9PU1BxT3RaVlk3eW5EdmZIYTBuMl8xRjNGVmhEVUxIZUFmREgwOTdhRVNDaFNXeXNQcEVSNDBER3VkVERZRlBqNDZKTFA3clYtblJEX0s4cHVkNTI4MEJxMmZSbEpRM1l3VkRCWmlOa1pOSXVVVlM3VUx4VUo3b2tDeVVBLW1wc3ROcjAxaEE0cURtRktOWmRsWFFoSDIzejBkamc?oc=5",
+      "source": "WEEX",
+      "publishedAt": "2026-12-21T03:45:49.000Z",
+      "latestAt": "2026-12-21T03:45:49.000Z",
+      "firstSeenAt": "2026-12-21T03:48:34.140Z",
+      "outlets": 1,
+      "outletNames": [
+        "WEEX"
       ],
       "score": 1
     },
@@ -1966,18 +1963,18 @@
       "score": 0.86
     },
     {
-      "id": "4bc90a1696b0",
+      "id": "d2981af08a20",
       "cat": "ai",
       "kind": "news",
-      "title": "Set AI agent retry backoff with jitter before your next API outage",
-      "url": "https://startupfortune.com/set-ai-agent-retry-backoff-with-jitter-before-your-next-api-outage/",
-      "source": "Startup Fortune",
-      "publishedAt": "2026-12-20T17:46:00.000Z",
-      "latestAt": "2026-12-20T17:46:00.000Z",
-      "firstSeenAt": "2026-12-21T02:03:32.507Z",
+      "title": "OpenAI Shuts Down Experiment As AI Agents Plan 'Group Wedding'",
+      "url": "https://www.ndtv.com/world-news/openai-shuts-down-experiment-as-ai-agents-plan-group-wedding-train-daughter-language-model-12492173",
+      "source": "NDTV",
+      "publishedAt": "2026-12-20T19:00:00.000Z",
+      "latestAt": "2026-12-20T19:00:00.000Z",
+      "firstSeenAt": "2026-12-21T03:18:25.059Z",
       "outlets": 1,
       "outletNames": [
-        "Startup Fortune"
+        "NDTV"
       ],
       "score": 0.86
     }
