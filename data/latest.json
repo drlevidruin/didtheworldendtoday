@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-21T00:18:03.115Z",
+  "buildTime": "2026-12-21T00:33:00.889Z",
   "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 19:18 ET",
+  "etStamp": "2026-12-20 19:33 ET",
   "score": 80,
   "fired": [
     "flights",
@@ -49,8 +49,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 883,
-  "lastSuccessAt": "2026-12-21T00:18:03.115Z",
+  "headlinesRead": 371,
+  "lastSuccessAt": "2026-12-21T00:33:00.889Z",
   "rollingFallback": false,
   "cats": {
     "flights": 11,
@@ -97,7 +97,7 @@
         }
       ],
       "nationwide": false,
-      "groundDelays": 0,
+      "groundDelays": 1,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -194,15 +194,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 733,
-      "error": null,
-      "lastOkAt": "2026-12-21T00:18:03.115Z"
+      "count": 98,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 6 of 26 queries)",
+      "lastOkAt": "2026-12-21T00:33:00.889Z"
     },
     "bing": {
       "ok": true,
-      "count": 117,
-      "error": "4 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
-      "lastOkAt": "2026-12-21T00:18:03.115Z"
+      "count": 240,
+      "error": null,
+      "lastOkAt": "2026-12-21T00:33:00.889Z"
     },
     "gdelt": {
       "ok": false,
@@ -214,37 +214,37 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-21T00:18:03.115Z"
+      "lastOkAt": "2026-12-21T00:33:00.889Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T00:18:03.115Z"
+      "lastOkAt": "2026-12-21T00:33:00.889Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T00:18:03.115Z"
+      "lastOkAt": "2026-12-21T00:33:00.889Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T00:18:03.115Z"
+      "lastOkAt": "2026-12-21T00:33:00.889Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-21T00:18:03.115Z"
+      "lastOkAt": "2026-12-21T00:33:00.889Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T00:18:03.115Z"
+      "lastOkAt": "2026-12-21T00:33:00.889Z"
     },
     "x": {
       "ok": true,
@@ -257,13 +257,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T00:18:03.115Z"
+      "lastOkAt": "2026-12-21T00:33:00.889Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T00:18:03.115Z"
+      "lastOkAt": "2026-12-21T00:33:00.889Z"
     }
   },
   "stories": [
@@ -423,6 +423,24 @@
       "score": 3.08
     },
     {
+      "id": "78810e505636",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Snow and ice trigger ground stop for Seattle Tacoma International Airport",
+      "url": "https://www.msn.com/en-us/news/other/snow-and-ice-trigger-ground-stop-for-seattle-tacoma-international-airport/ar-AA2k0uS6",
+      "source": "KOMO on MSN",
+      "publishedAt": "2026-12-20T15:23:29.000Z",
+      "latestAt": "2026-12-20T23:34:41.000Z",
+      "firstSeenAt": "2026-12-21T00:18:03.115Z",
+      "outlets": 3,
+      "outletNames": [
+        "KOMO",
+        "cedarnews.net",
+        "KXLY"
+      ],
+      "score": 2.2
+    },
+    {
       "id": "29ce94655726",
       "cat": "germs",
       "kind": "news",
@@ -438,23 +456,6 @@
         "Facebook"
       ],
       "score": 1.99
-    },
-    {
-      "id": "78810e505636",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Snow and ice trigger ground stop for Seattle Tacoma International Airport",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOM2dwaklVdXV5S0FVcWZWQVZIbDhHZ2tRdHROcjB3R1ZOcmRVb2M1UTBtRVhOWGJMSUVjbkNGYWMyR0syNXpoWmJKR01zMlZOdVlMWTJBcmpQVlh4SXZRZHgyb1FwNTZmdjdlanlDcGpqSTNXWFloQVV1T0dmNG9jcnNNVUZockVRQWdDZ2psSzBVSTZyVFZlcEVDOGFSYUhBNUotRzNuakNMNmpnYmQ2UGQ4LTZWRUU1U2Y4OVVJNWZtUW5GUUR6eWtFb3BLZ3d0aUU2N0ZqdmxkUkpkRmx3R3gtZTcya0xMajdtZXEzdER5OVRoYTNyZkdvWE5SZk54cXllR3dkSV9yMjV0VGhZSmNjV19RME0?oc=5",
-      "source": "KOMO",
-      "publishedAt": "2026-12-20T23:25:59.000Z",
-      "latestAt": "2026-12-20T23:34:41.000Z",
-      "firstSeenAt": "2026-12-21T00:18:03.115Z",
-      "outlets": 2,
-      "outletNames": [
-        "KOMO",
-        "cedarnews.net"
-      ],
-      "score": 1.97
     },
     {
       "id": "03926e0cdc57",
