@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-21T11:04:35.077Z",
+  "buildTime": "2026-12-21T11:19:40.586Z",
   "etDate": "2026-12-21",
-  "etStamp": "2026-12-21 06:04 ET",
+  "etStamp": "2026-12-21 06:19 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,14 +46,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1044,
-  "lastSuccessAt": "2026-12-21T11:04:35.077Z",
+  "headlinesRead": 783,
+  "lastSuccessAt": "2026-12-21T11:19:40.586Z",
   "rollingFallback": false,
   "cats": {
     "flights": 13,
-    "hacks": 41,
+    "hacks": 40,
     "weather": 4,
-    "ai": 3,
+    "ai": 4,
     "grid": 13,
     "earth": 4,
     "germs": 4,
@@ -183,57 +183,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 763,
-      "error": null,
-      "lastOkAt": "2026-12-21T11:04:35.077Z"
+      "count": 520,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 16 of 26 queries)",
+      "lastOkAt": "2026-12-21T11:19:40.586Z"
     },
     "bing": {
       "ok": true,
-      "count": 246,
-      "error": null,
-      "lastOkAt": "2026-12-21T11:04:35.077Z"
+      "count": 228,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-21T11:19:40.586Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-20T12:16:35.354Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-21T11:04:35.077Z"
+      "lastOkAt": "2026-12-21T11:19:40.586Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T11:04:35.077Z"
+      "lastOkAt": "2026-12-21T11:19:40.586Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T11:04:35.077Z"
+      "lastOkAt": "2026-12-21T11:19:40.586Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T11:04:35.077Z"
+      "lastOkAt": "2026-12-21T11:19:40.586Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T11:04:35.077Z"
+      "lastOkAt": "2026-12-21T11:19:40.586Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T11:04:35.077Z"
+      "lastOkAt": "2026-12-21T11:19:40.586Z"
     },
     "x": {
       "ok": true,
@@ -246,13 +246,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T11:04:35.077Z"
+      "lastOkAt": "2026-12-21T11:19:40.586Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T11:04:35.077Z"
+      "lastOkAt": "2026-12-21T11:19:40.586Z"
     }
   },
   "stories": [
@@ -418,7 +418,7 @@
       "score": 2.98
     },
     {
-      "id": "d2981af08a20",
+      "id": "e3eefc9a9944",
       "cat": "ai",
       "kind": "news",
       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
@@ -915,24 +915,6 @@
         "CP24"
       ],
       "score": 2.26
-    },
-    {
-      "id": "f5071f2f63bc",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Deposit insurance doesn’t cover cyberattack losses: CDIC",
-      "url": "https://www.ctvnews.ca/video/2026/12/20/deposit-insurance-doesnt-cover-cyberattack-losses-cdic/",
-      "source": "CTV News",
-      "publishedAt": "2026-12-20T11:16:00.000Z",
-      "latestAt": "2026-12-20T19:16:05.000Z",
-      "firstSeenAt": "2026-12-20T19:47:25.900Z",
-      "outlets": 3,
-      "outletNames": [
-        "CTV News",
-        "CP24",
-        "BNN Bloomberg"
-      ],
-      "score": 2.22
     },
     {
       "id": "8c2ab08def86",
@@ -1713,7 +1695,7 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU1JMWlY5MGI3U21SbHJQc29TUkJUMUJTQU1KQkNMWGVXWmdaZW9IR1hNclhMczFWWjZmaWI1U1FjUnIxUC16WEdueHJsRC1QamJDSmxPZWlNMTAwNkE2d3d1YmVRT0NTR2RvZlFNTGhnYzlSemwxV2g4ZFVZZlZfZG4wUGZpN3ZCdmdnSzBqZGVMcXpNRmtHX0xMYmRiS0FwenFyZnRNVUdLanNmV3oxWnluSFdVQTFYQzJBSU1LaFF5dGF6?oc=5",
       "source": "Arab News PK",
       "publishedAt": "2026-12-21T05:11:27.000Z",
-      "latestAt": "2026-12-21T05:11:27.000Z",
+      "latestAt": "2026-12-21T10:09:59.000Z",
       "firstSeenAt": "2026-12-21T05:18:49.343Z",
       "outlets": 1,
       "outletNames": [
@@ -1912,6 +1894,22 @@
         "MyNewsLA.com"
       ],
       "score": 0.9
+    },
+    {
+      "id": "d2981af08a20",
+      "cat": "ai",
+      "kind": "news",
+      "title": "OpenAI Shuts Down Experiment As AI Agents Plan 'Group Wedding'",
+      "url": "https://www.ndtv.com/world-news/openai-shuts-down-experiment-as-ai-agents-plan-group-wedding-train-daughter-language-model-12492173",
+      "source": "NDTV",
+      "publishedAt": "2026-12-20T19:00:00.000Z",
+      "latestAt": "2026-12-20T19:00:00.000Z",
+      "firstSeenAt": "2026-12-21T03:18:25.059Z",
+      "outlets": 1,
+      "outletNames": [
+        "NDTV"
+      ],
+      "score": 0.86
     },
     {
       "id": "4bc90a1696b0",
