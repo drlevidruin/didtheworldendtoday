@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-21T16:20:31.635Z",
+  "buildTime": "2026-12-21T16:35:35.255Z",
   "etDate": "2026-12-21",
-  "etStamp": "2026-12-21 11:20 ET",
+  "etStamp": "2026-12-21 11:35 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,16 +46,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1188,
-  "lastSuccessAt": "2026-12-21T16:20:31.635Z",
+  "headlinesRead": 1196,
+  "lastSuccessAt": "2026-12-21T16:35:35.255Z",
   "rollingFallback": false,
   "cats": {
     "flights": 9,
+    "weather": 5,
     "ai": 4,
-    "hacks": 43,
-    "weather": 6,
-    "grid": 14,
-    "animals": 3,
+    "hacks": 45,
+    "grid": 12,
+    "animals": 4,
     "germs": 4,
     "earth": 4,
     "markets": 4,
@@ -117,8 +117,8 @@
         {
           "id": "claude",
           "name": "Claude",
-          "indicator": "minor",
-          "description": "Partially Degraded Service"
+          "indicator": "none",
+          "description": "All Systems Operational"
         },
         {
           "id": "discord",
@@ -183,57 +183,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 902,
+      "count": 916,
       "error": null,
-      "lastOkAt": "2026-12-21T16:20:31.635Z"
+      "lastOkAt": "2026-12-21T16:35:35.255Z"
     },
     "bing": {
       "ok": true,
-      "count": 251,
+      "count": 245,
       "error": null,
-      "lastOkAt": "2026-12-21T16:20:31.635Z"
+      "lastOkAt": "2026-12-21T16:35:35.255Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-21T15:20:21.735Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-21T16:20:31.635Z"
+      "lastOkAt": "2026-12-21T16:35:35.255Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T16:20:31.635Z"
+      "lastOkAt": "2026-12-21T16:35:35.255Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T16:20:31.635Z"
+      "lastOkAt": "2026-12-21T16:35:35.255Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T16:20:31.635Z"
+      "lastOkAt": "2026-12-21T16:35:35.255Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T16:20:31.635Z"
+      "lastOkAt": "2026-12-21T16:35:35.255Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T16:20:31.635Z"
+      "lastOkAt": "2026-12-21T16:35:35.255Z"
     },
     "x": {
       "ok": true,
@@ -246,13 +246,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T16:20:31.635Z"
+      "lastOkAt": "2026-12-21T16:35:35.255Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T16:20:31.635Z"
+      "lastOkAt": "2026-12-21T16:35:35.255Z"
     }
   },
   "stories": [
@@ -326,6 +326,25 @@
       }
     },
     {
+      "id": "71d81b35a40b",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Florida Christmas forecast may get wild with record heat, storms and cold",
+      "url": "https://www.yahoo.com/news/weather-news/articles/florida-christmas-forecast-may-wild-144156818.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-21T06:41:00.000Z",
+      "latestAt": "2026-12-21T14:41:00.000Z",
+      "firstSeenAt": "2026-12-21T14:50:14.914Z",
+      "outlets": 4,
+      "outletNames": [
+        "The Palm Beach Post",
+        "Bradenton Herald",
+        "Yahoo",
+        "Tallahassee Democrat"
+      ],
+      "score": 3.63
+    },
+    {
       "id": "d2981af08a20",
       "cat": "ai",
       "kind": "news",
@@ -370,24 +389,6 @@
       "score": 3.25
     },
     {
-      "id": "71d81b35a40b",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Florida Christmas forecast may get wild with record heat, storms and cold",
-      "url": "https://www.yahoo.com/news/weather-news/articles/florida-christmas-forecast-may-wild-144156818.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-21T06:41:00.000Z",
-      "latestAt": "2026-12-21T14:41:00.000Z",
-      "firstSeenAt": "2026-12-21T14:50:14.914Z",
-      "outlets": 3,
-      "outletNames": [
-        "The Palm Beach Post",
-        "Bradenton Herald",
-        "Yahoo"
-      ],
-      "score": 3.13
-    },
-    {
       "id": "240e49cecacd",
       "cat": "hacks",
       "kind": "news",
@@ -405,23 +406,6 @@
         "New Age BD"
       ],
       "score": 2.98
-    },
-    {
-      "id": "83257918399c",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Palm Beach County Christmas weather may see record heat, storms, cold",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMzdWUVJUQ1E5TmxVNmdTOUtCMDBsQUh5OHBkSmhJMlZLYmtYU25ZdG80elVuSXhGUmFsWG5FUjIzemdLQzZlU3JteDRQZzNyNmFBUktBdVJPeXctREJDUDJ3RmNXSzNrTTBHUGpWRWhCZ3loQTFadkd3aGVHUTF4NHhKUHlSdmxMdHFXUWg1VU5fY2N1VFM4ZjNTbkxxWUI2?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-21T14:57:02.000Z",
-      "latestAt": "2026-12-21T15:29:16.000Z",
-      "firstSeenAt": "2026-12-21T15:35:25.276Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "Bradenton Herald"
-      ],
-      "score": 2.77
     },
     {
       "id": "0d706cba399c",
@@ -515,6 +499,23 @@
       "score": 2.41
     },
     {
+      "id": "83257918399c",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Palm Beach County Christmas weather may see record heat, storms, cold",
+      "url": "https://www.yahoo.com/news/weather-news/articles/palm-beach-county-christmas-weather-145702214.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-21T06:57:00.000Z",
+      "latestAt": "2026-12-21T15:29:16.000Z",
+      "firstSeenAt": "2026-12-21T15:35:25.276Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "Bradenton Herald"
+      ],
+      "score": 2.4
+    },
+    {
       "id": "sig:faa-stop:SEA:2026-12-20",
       "cat": "flights",
       "kind": "signal",
@@ -536,6 +537,44 @@
         "nationwide": false,
         "reason": "snow or ice"
       }
+    },
+    {
+      "id": "98a537d393cb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AT&T Agrees to an FCC Deal to Pay $75 Million to Improve Cybersecurity After Data Breach",
+      "url": "https://cordcuttersnews.com/att-agrees-to-an-fcc-deal-to-pay-75-million-to-improve-cybersecurity-after-data-breach/",
+      "source": "Cord Cutters News",
+      "publishedAt": "2026-12-21T00:39:06.000Z",
+      "latestAt": "2026-12-21T15:53:37.000Z",
+      "firstSeenAt": "2026-12-21T06:33:54.667Z",
+      "outlets": 4,
+      "outletNames": [
+        "West Kentucky Star",
+        "The News-Enterprise",
+        "grafa.com",
+        "Cord Cutters News"
+      ],
+      "score": 2.7
+    },
+    {
+      "id": "a8b488ec0b57",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Pre-Christmas carnage as winter storm grounds flights and causes travel chaos",
+      "url": "https://www.msn.com/en-us/news/other/pre-christmas-carnage-as-winter-storm-grounds-flights-and-causes-travel-chaos/vi-AA2k2F3Z",
+      "source": "The Daily Express on MSN",
+      "publishedAt": "2026-12-21T04:42:39.000Z",
+      "latestAt": "2026-12-21T11:35:10.000Z",
+      "firstSeenAt": "2026-12-21T12:04:51.288Z",
+      "outlets": 4,
+      "outletNames": [
+        "AOL.com",
+        "Daily Express US",
+        "The Daily Express on MSN",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 2.63
     },
     {
       "id": "9831d6f4926b",
@@ -563,7 +602,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOXzROc0JoV0NrZ0thSFpuSVVhbkE0Z3dkTnJLLUtEQUhnWnJIemY0NlFyNmpkS3F6QnFqX0ZrSERhckNkVHY0VDRJajZzc196aE5aY1A5NVhBaDZUQVJTa0ZIejg0ZlotWmJxcFNQMXoyT2l2OTJpdVpQWk9zN1VuUGpPVEdodDNhS1JtQlhMcUV6Q1hsM0ZGM2FzUzZheXU2MVRweF9GVFBzdlZR?oc=5",
       "source": "County 10",
       "publishedAt": "2026-12-20T21:26:00.000Z",
-      "latestAt": "2026-12-21T02:13:40.000Z",
+      "latestAt": "2026-12-21T09:46:58.000Z",
       "firstSeenAt": "2026-12-20T21:47:44.100Z",
       "outlets": 3,
       "outletNames": [
@@ -572,24 +611,6 @@
         "Rural Radio Network"
       ],
       "score": 2.57
-    },
-    {
-      "id": "98a537d393cb",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Kentucky joins $59 million AT&T data breach settlement",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRUtORC0xNDhKTVctSDRIdlNqRGh2ZDJTYnFKT1NSVnZCV1lYd2QwYkVtcDJ1SElfNGl3R05kaEIxMjhibFozREFsZS1vOGExbEtyR2lic2ZUMDBSMWFTMXBmcTJrbnBqNGM5ZmJQY0hRZHJKMXRIb2ctM2d6WDdwTmIxQVE5TmZlblpfUUxrWmhEelhuZ0JVZmJB?oc=5",
-      "source": "West Kentucky Star",
-      "publishedAt": "2026-12-21T00:39:06.000Z",
-      "latestAt": "2026-12-21T15:53:37.000Z",
-      "firstSeenAt": "2026-12-21T06:33:54.667Z",
-      "outlets": 3,
-      "outletNames": [
-        "West Kentucky Star",
-        "The News-Enterprise",
-        "grafa.com"
-      ],
-      "score": 2.33
     },
     {
       "id": "0f630a27d3e4",
@@ -608,24 +629,6 @@
         "nenow.in"
       ],
       "score": 2.31
-    },
-    {
-      "id": "a8b488ec0b57",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Pre-Christmas carnage as winter storm grounds flights and causes travel chaos",
-      "url": "https://www.msn.com/en-us/news/other/pre-christmas-carnage-as-winter-storm-grounds-flights-and-causes-travel-chaos/vi-AA2k2F3Z",
-      "source": "The Daily Express on MSN",
-      "publishedAt": "2026-12-21T04:42:39.000Z",
-      "latestAt": "2026-12-21T11:35:10.000Z",
-      "firstSeenAt": "2026-12-21T12:04:51.288Z",
-      "outlets": 3,
-      "outletNames": [
-        "AOL.com",
-        "Daily Express US",
-        "The Daily Express on MSN"
-      ],
-      "score": 2.27
     },
     {
       "id": "963ebf3e3ab8",
@@ -1064,6 +1067,23 @@
       "score": 1.88
     },
     {
+      "id": "43bfca18b2bd",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Portugal’s Caixa Geral de Depositos targeted by cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVlPUFJpdHdKbmJRb2c5OHAzdG9jcFRYZmJtSElfZ1p5NDJ4RVFhWVRITjdKYU5OT2ttMGdqcXJpWk9wR3dFaFMzeW9wTGRBSXNGb2hDQjVnUlJyaHZDUUhOWDV3eDc2LWVlZVc5dE9qdjlyNVowSUFWaGNILWh4dmVmRjNzUQ?oc=5",
+      "source": "SRN News",
+      "publishedAt": "2026-12-21T12:36:25.000Z",
+      "latestAt": "2026-12-21T13:35:19.000Z",
+      "firstSeenAt": "2026-12-21T16:35:35.255Z",
+      "outlets": 2,
+      "outletNames": [
+        "SRN News",
+        "Reuters"
+      ],
+      "score": 1.87
+    },
+    {
       "id": "2e715f13fc11",
       "cat": "hacks",
       "kind": "news",
@@ -1442,6 +1462,22 @@
       "score": 1.44
     },
     {
+      "id": "f1d943b30f7d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack disrupts major cable and internet providers: What Charlotte-area customers need to know",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONEluckpGT3dUdHVheXdRdjctMVRXdHF2R2dnM25VVlNlNURkWHE1LXVQbTdIeG1xLTBzT3plcHdPTDY0SlVpN18wWE43bHIxbTM1MEZrdFRDeXNoXzJRZUpVa1BMZkpmRWFfV1FkU1FRRjkya09rWklZYkFQZ0pFcXJ4bFI1SkgzM1BZX3VGWDRiVlp2ZWlMLTd0WVZJSWxjQ2RER1Y0X0FEZ3Fic3ZDN29Uakd5bWk2VlRWb0Nwa0RtR01FWWJVbE9WR3ZUZw?oc=5",
+      "source": "Queen City News",
+      "publishedAt": "2026-12-21T16:28:24.000Z",
+      "latestAt": "2026-12-21T16:28:24.000Z",
+      "firstSeenAt": "2026-12-21T16:35:35.255Z",
+      "outlets": 1,
+      "outletNames": [
+        "Queen City News"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "c13bad4e79dd",
       "cat": "hacks",
       "kind": "news",
@@ -1652,22 +1688,6 @@
       "score": 1.37
     },
     {
-      "id": "48b25f08f525",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Brewers-Rays matchup will open with Jacob Misiorowski's record heat",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT2xQZkVob0I4TGNqcXdsMG1TclpFTTBuTXVuVlZ4YVBzdktVbUp4QWlXWkVaQmlQXzdfR0lUdG5XcVR0X0RGa3hZLVN3TXctZWotLVoxaVpNalR4SnFMR2c0clJMUmc3eTN0djM5d1o4bmJhbzh0MXdvdHNIT0FrWG44WGtVZW5tOWJ4RGI1NlFTYnlVNDd4QlFoX1FsVkxXdXVFNVNkMWt3NktjelR4NEN4R3g5OGli?oc=5",
-      "source": "WLUK",
-      "publishedAt": "2026-12-21T02:56:14.000Z",
-      "latestAt": "2026-12-21T02:56:14.000Z",
-      "firstSeenAt": "2026-12-21T04:48:40.081Z",
-      "outlets": 1,
-      "outletNames": [
-        "WLUK"
-      ],
-      "score": 1.36
-    },
-    {
       "id": "fe946d14893f",
       "cat": "internet",
       "kind": "news",
@@ -1682,39 +1702,6 @@
         "The Griffins’ Nest"
       ],
       "score": 1.35
-    },
-    {
-      "id": "0240fe2094f6",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Nearly 27,000 Without Power in Snohomish County as Statewide Outages Remain at 400,000",
-      "url": "https://lynnwoodtimes.com/2026/12/21/power/",
-      "source": "Lynnwood Times",
-      "publishedAt": "2026-12-20T20:20:06.000Z",
-      "latestAt": "2026-12-21T15:20:25.000Z",
-      "firstSeenAt": "2026-12-21T16:05:30.747Z",
-      "outlets": 2,
-      "outletNames": [
-        "Electric Choice",
-        "Lynnwood Times"
-      ],
-      "score": 1.34
-    },
-    {
-      "id": "3aca0bd6a272",
-      "cat": "grid",
-      "kind": "news",
-      "title": "'Massive' power outage hits Argentina, Paraguay and Uruguay",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ0lVTU1ZWkpWZXI5YlA3UzJpTXU4VGRPWDkzTWcyZ20yeHdqRnpKX01yTnIxYWt0alB2NHFsMm1vSmxBTlZtVVJna3czS2VJemNDV3ZyNGVuSXAyYUxjUDJuSE1rNThaUkdhY2ZhMlFUUXZ5dzFyVExiSnZIUU5SRERrajg3V2lDcm43V0J2LWhWMk5Wak9MTkh1SQ?oc=5",
-      "source": "Yeni Safak English",
-      "publishedAt": "2026-12-20T17:03:54.000Z",
-      "latestAt": "2026-12-20T17:03:54.000Z",
-      "firstSeenAt": "2026-12-20T19:47:25.900Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yeni Safak English"
-      ],
-      "score": 1.34
     },
     {
       "id": "06b9b49672c6",
@@ -1939,6 +1926,22 @@
         "Fox News"
       ],
       "score": 0.87
+    },
+    {
+      "id": "0accd6544929",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Benin footballers duck for cover as bees swarm pitch",
+      "url": "https://www.msn.com/en-gb/news/other/benin-footballers-duck-for-cover-as-bees-swarm-pitch/ar-AA2k41K5",
+      "source": "Agence France-Presse on MSN",
+      "publishedAt": "2026-12-21T08:21:20.000Z",
+      "latestAt": "2026-12-21T08:21:20.000Z",
+      "firstSeenAt": "2026-12-21T16:35:35.255Z",
+      "outlets": 1,
+      "outletNames": [
+        "Agence France-Presse on MSN"
+      ],
+      "score": 0.86
     },
     {
       "id": "eb58686059bf",
