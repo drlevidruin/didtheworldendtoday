@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-21T23:06:32.152Z",
+  "buildTime": "2026-12-21T23:21:57.057Z",
   "etDate": "2026-12-21",
-  "etStamp": "2026-12-21 18:06 ET",
+  "etStamp": "2026-12-21 18:21 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,8 +46,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1286,
-  "lastSuccessAt": "2026-12-21T23:06:32.152Z",
+  "headlinesRead": 1285,
+  "lastSuccessAt": "2026-12-21T23:21:57.057Z",
   "rollingFallback": false,
   "cats": {
     "flights": 9,
@@ -87,7 +87,13 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "SEA",
+          "hub": true,
+          "reason": "snow or ice"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -183,15 +189,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 985,
+      "count": 982,
       "error": null,
-      "lastOkAt": "2026-12-21T23:06:32.152Z"
+      "lastOkAt": "2026-12-21T23:21:57.057Z"
     },
     "bing": {
       "ok": true,
-      "count": 263,
+      "count": 266,
       "error": null,
-      "lastOkAt": "2026-12-21T23:06:32.152Z"
+      "lastOkAt": "2026-12-21T23:21:57.057Z"
     },
     "gdelt": {
       "ok": false,
@@ -201,39 +207,39 @@
     },
     "hn": {
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-21T23:06:32.152Z"
+      "lastOkAt": "2026-12-21T23:21:57.057Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T23:06:32.152Z"
+      "lastOkAt": "2026-12-21T23:21:57.057Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T23:06:32.152Z"
+      "lastOkAt": "2026-12-21T23:21:57.057Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T23:06:32.152Z"
+      "lastOkAt": "2026-12-21T23:21:57.057Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-21T23:06:32.152Z"
+      "lastOkAt": "2026-12-21T23:21:57.057Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T23:06:32.152Z"
+      "lastOkAt": "2026-12-21T23:21:57.057Z"
     },
     "x": {
       "ok": true,
@@ -246,13 +252,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T23:06:32.152Z"
+      "lastOkAt": "2026-12-21T23:21:57.057Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T23:06:32.152Z"
+      "lastOkAt": "2026-12-21T23:21:57.057Z"
     }
   },
   "stories": [
@@ -949,6 +955,25 @@
       "score": 2.47
     },
     {
+      "id": "fd9e66a56bee",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "North Carolina to receive $2 million in AT&T data breach settlement",
+      "url": "https://www.wect.com/2026/12/21/north-carolina-receive-2-million-att-data-breach-settlement/",
+      "source": "WECT TV6",
+      "publishedAt": "2026-12-21T09:40:00.000Z",
+      "latestAt": "2026-12-21T22:18:00.000Z",
+      "firstSeenAt": "2026-12-21T20:51:11.095Z",
+      "outlets": 4,
+      "outletNames": [
+        "WECT TV6",
+        "WECT",
+        "FOX5 Vegas",
+        "KCRG"
+      ],
+      "score": 2.44
+    },
+    {
       "id": "b449fecdaae7",
       "cat": "hacks",
       "kind": "news",
@@ -981,24 +1006,6 @@
         "Yahoo"
       ],
       "score": 2.42
-    },
-    {
-      "id": "fd9e66a56bee",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "North Carolina to receive $2 million in AT&T data breach settlement",
-      "url": "https://www.wect.com/2026/12/21/north-carolina-receive-2-million-att-data-breach-settlement/",
-      "source": "WECT TV6",
-      "publishedAt": "2026-12-21T09:40:00.000Z",
-      "latestAt": "2026-12-21T22:18:00.000Z",
-      "firstSeenAt": "2026-12-21T20:51:11.095Z",
-      "outlets": 3,
-      "outletNames": [
-        "WECT TV6",
-        "WECT",
-        "FOX5 Vegas"
-      ],
-      "score": 2.1
     },
     {
       "id": "0d0aa5466705",
@@ -1566,6 +1573,23 @@
       "score": 1.62
     },
     {
+      "id": "b692d811ff34",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Georgia unemployment system still offline after data breach",
+      "url": "https://www.yahoo.com/news/us/articles/georgia-unemployment-system-still-offline-185112013.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-21T10:51:00.000Z",
+      "latestAt": "2026-12-21T18:51:12.000Z",
+      "firstSeenAt": "2026-12-21T23:21:57.057Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "FOX 5 Atlanta"
+      ],
+      "score": 1.58
+    },
+    {
       "id": "572923937c08",
       "cat": "flights",
       "kind": "news",
@@ -1661,22 +1685,6 @@
       "outlets": 1,
       "outletNames": [
         "teiss"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "d95256a88b5e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada AI Cyberattack: 125,000 Global Affairs Files Compromised",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2h3OHVKMlZjU1ZaVjJVTTJRdk1ZUFE5VUVWVFk2UkRMcENWMWNDajRDWXc3LThkTDBEcGxQbTdwRnpaV2VEUjZCbmpkT1FaMXBJY21POW1lYmxXbVV2UndiaXNwX2RoT2luNEVDdGtuTXRKOEN4TmRYcm1ZR29mdGduUzVWNFh1M25TV19DTXo4TExPa29nOHJtS2llbzl6NDZwQncxcDRzZnhJSnU2c1U1T0ZXSWJkbUhsQTdrSHA?oc=5",
-      "source": "ClashReport",
-      "publishedAt": "2026-12-21T04:29:00.000Z",
-      "latestAt": "2026-12-21T04:29:00.000Z",
-      "firstSeenAt": "2026-12-21T04:33:38.042Z",
-      "outlets": 1,
-      "outletNames": [
-        "ClashReport"
       ],
       "score": 1.4
     },
