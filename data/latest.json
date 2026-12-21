@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-21T04:48:40.081Z",
-  "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 23:48 ET",
-  "score": 72,
+  "buildTime": "2026-12-21T05:04:01.464Z",
+  "etDate": "2026-12-21",
+  "etStamp": "2026-12-21 00:04 ET",
+  "score": 78,
   "fired": [
     "flights",
     "hacks",
@@ -12,6 +12,7 @@
     "sun",
     "earth",
     "markets",
+    "ai",
     "grid",
     "germs",
     "weather",
@@ -24,20 +25,22 @@
       "points": 6
     }
   ],
-  "change": 4,
+  "change": 6,
   "yesterday": {
-    "date": "2026-12-19",
-    "score": 68,
+    "date": "2026-12-20",
+    "score": 72,
     "fired": [
       "flights",
       "hacks",
       "internet",
+      "space",
       "sun",
       "earth",
       "markets",
       "grid",
       "germs",
-      "weather"
+      "weather",
+      "animals"
     ]
   },
   "record": {
@@ -45,21 +48,21 @@
     "score": 94
   },
   "headlinesRead": 1028,
-  "lastSuccessAt": "2026-12-21T04:48:40.081Z",
+  "lastSuccessAt": "2026-12-21T05:04:01.464Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 13,
-    "hacks": 43,
+    "flights": 14,
+    "hacks": 41,
     "weather": 4,
-    "grid": 12,
+    "grid": 11,
     "earth": 4,
     "space": 3,
     "germs": 4,
     "internet": 4,
     "sun": 4,
     "markets": 4,
-    "animals": 3,
-    "ai": 2
+    "ai": 3,
+    "animals": 4
   },
   "vital": {
     "quake": {
@@ -86,11 +89,6 @@
     },
     "faa": {
       "groundStops": [
-        {
-          "airport": "SFO",
-          "hub": true,
-          "reason": "low ceilings"
-        },
         {
           "airport": "SEA",
           "hub": true,
@@ -192,57 +190,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 755,
+      "count": 758,
       "error": null,
-      "lastOkAt": "2026-12-21T04:48:40.081Z"
+      "lastOkAt": "2026-12-21T05:04:01.464Z"
     },
     "bing": {
       "ok": true,
       "count": 236,
       "error": null,
-      "lastOkAt": "2026-12-21T04:48:40.081Z"
+      "lastOkAt": "2026-12-21T05:04:01.464Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-20T12:16:35.354Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-21T04:48:40.081Z"
+      "lastOkAt": "2026-12-21T05:04:01.464Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T04:48:40.081Z"
+      "lastOkAt": "2026-12-21T05:04:01.464Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T04:48:40.081Z"
+      "lastOkAt": "2026-12-21T05:04:01.464Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T04:48:40.081Z"
+      "lastOkAt": "2026-12-21T05:04:01.464Z"
     },
     "faa": {
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-21T04:48:40.081Z"
+      "lastOkAt": "2026-12-21T05:04:01.464Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T04:48:40.081Z"
+      "lastOkAt": "2026-12-21T05:04:01.464Z"
     },
     "x": {
       "ok": true,
@@ -253,18 +251,41 @@
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 27,
       "error": null,
-      "lastOkAt": "2026-12-21T04:48:40.081Z"
+      "lastOkAt": "2026-12-21T05:04:01.464Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T04:48:40.081Z"
+      "lastOkAt": "2026-12-21T05:04:01.464Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:SEA:2026-12-21",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SEA (snow or ice)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-21T05:04:01.464Z",
+      "latestAt": "2026-12-21T05:04:01.464Z",
+      "firstSeenAt": "2026-12-21T05:04:01.464Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SEA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "snow or ice"
+      }
+    },
     {
       "id": "sig:faa-stop:SFO:2026-12-20",
       "cat": "flights",
@@ -309,29 +330,6 @@
         "hub": true,
         "nationwide": false,
         "reason": "airspace volume"
-      }
-    },
-    {
-      "id": "sig:faa-stop:SEA:2026-12-20",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SEA (snow or ice)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-20T22:02:46.532Z",
-      "latestAt": "2026-12-20T22:02:46.532Z",
-      "firstSeenAt": "2026-12-20T22:02:46.532Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SEA",
-        "hub": true,
-        "nationwide": false,
-        "reason": "snow or ice"
       }
     },
     {
@@ -507,21 +505,46 @@
       "score": 1.8
     },
     {
-      "id": "b3b71764d74b",
-      "cat": "space",
+      "id": "9a2448edcc3e",
+      "cat": "earth",
       "kind": "news",
-      "title": "NASA's Lucy spacecraft flyby asteroid Dinkinesh at 10,000 mph",
-      "url": "https://www.msn.com/en-us/science/astronomy/nasa-s-lucy-spacecraft-flyby-asteroid-dinkinesh-at-10-000-mph/vi-AA2k0dHk",
-      "source": "Space on MSN",
-      "publishedAt": "2026-12-20T14:50:00.000Z",
-      "latestAt": "2026-12-20T15:02:36.000Z",
-      "firstSeenAt": "2026-12-20T23:17:55.744Z",
+      "title": "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido",
+      "url": "https://mb.com.ph/2026/12/20/japan-warns-of-possible-major-earthquake-after-magnitude-74-quake-off-hokkaido",
+      "source": "Manila Bulletin",
+      "publishedAt": "2026-12-20T07:11:00.000Z",
+      "latestAt": "2026-12-20T11:06:34.000Z",
+      "firstSeenAt": "2026-12-21T05:04:01.464Z",
       "outlets": 2,
       "outletNames": [
-        "Space on MSN",
-        "Dailymotion on MSN"
+        "Manila Bulletin",
+        "Magzter"
       ],
-      "score": 1.72
+      "score": 1.78,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
+      "id": "sig:faa-stop:SEA:2026-12-20",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SEA (snow or ice)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-20T22:02:46.532Z",
+      "latestAt": "2026-12-20T22:02:46.532Z",
+      "firstSeenAt": "2026-12-20T22:02:46.532Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SEA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "snow or ice"
+      }
     },
     {
       "id": "3c9e3a12c8c3",
@@ -626,24 +649,6 @@
       "score": 2.57
     },
     {
-      "id": "7429761b19a6",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Seattle flights delayed as ground stop hits over snow, ice",
-      "url": "https://www.nbcrightnow.com/news/seattle-flights-delayed-as-ground-stop-hits-over-snow-ice/article_f8c34f10-75cf-5319-a020-7b7b634b996f.html",
-      "source": "nbcrightnow.com",
-      "publishedAt": "2026-12-20T15:33:00.000Z",
-      "latestAt": "2026-12-20T23:33:00.000Z",
-      "firstSeenAt": "2026-12-21T00:48:20.364Z",
-      "outlets": 3,
-      "outletNames": [
-        "nbcrightnow.com",
-        "NonStop Local KHQ",
-        "KHQ"
-      ],
-      "score": 2.19
-    },
-    {
       "id": "03926e0cdc57",
       "cat": "grid",
       "kind": "news",
@@ -676,6 +681,23 @@
         "KSBW Channel 8 on MSN"
       ],
       "score": 1.73
+    },
+    {
+      "id": "b3b71764d74b",
+      "cat": "space",
+      "kind": "news",
+      "title": "NASA's Lucy spacecraft flyby asteroid Dinkinesh at 10,000 mph",
+      "url": "https://www.msn.com/en-us/science/astronomy/nasa-s-lucy-spacecraft-flyby-asteroid-dinkinesh-at-10-000-mph/vi-AA2k0dHk",
+      "source": "Space on MSN",
+      "publishedAt": "2026-12-20T14:50:00.000Z",
+      "latestAt": "2026-12-20T15:02:36.000Z",
+      "firstSeenAt": "2026-12-20T23:17:55.744Z",
+      "outlets": 2,
+      "outletNames": [
+        "Space on MSN",
+        "Dailymotion on MSN"
+      ],
+      "score": 1.72
     },
     {
       "id": "260736ff21f2",
@@ -725,6 +747,22 @@
         "The Standard (HK)"
       ],
       "score": 1.02
+    },
+    {
+      "id": "0f630a27d3e4",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Assam declares 10-km surveillance zone after H5N1 bird flu confirmed in Kamrup",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDVrX1UxRUMzOGl2SUpCVk1ER1l0ZXRxNGFLZUoxdXc2azBxdGtBM1NmMWNUWDlNZjNFdTBTZFlYWE9SeVQ4TmtLUzkxYzdudlpBaTZHY2JGdElXS0NwME9FR2NrQTc5SXd2d1FaR3ByNDNXTlI5b1otWnctcW1NcWx2SERXekRlV05MNURrZGQ3NWpNMkpoQUh6QXBkanB1N1c0?oc=5",
+      "source": "Hub News",
+      "publishedAt": "2026-12-21T04:46:05.000Z",
+      "latestAt": "2026-12-21T04:46:05.000Z",
+      "firstSeenAt": "2026-12-21T05:04:01.464Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hub News"
+      ],
+      "score": 1
     },
     {
       "id": "e31c60c192e5",
@@ -807,38 +845,6 @@
       "score": 1
     },
     {
-      "id": "3ecc997050f7",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird carcasses found on Sengottai streets amid bird flu in Kerala",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNjJXSmZiXzgzNUdMaDVxZ2FudGZNMzV3cWt1OUU1QkkwcnhpVV94MkcwcXotaE9ZblQ2VjU3ajFOWVRrUlJoMElqRkdSSnZuckZBWmdFWS1rSXNIbVQtNmlUZEVreW5aQjdBU2UxYklTYXd2SklFUFRDRmxPMWJSY1R0MUpCbDFNUnkyVFE3SWV1cGFBbEotWTMxUC13bGNnTGREOdIBsgFBVV95cUxOcjVjbkxYUl80QWJvbWsyVmxJOFV4MW12cnlwNnNYeGFONDBMVDdJVzlTY1NBY19IYVQzeEp1ei1zcGNBQll5Q25BbEJfUmxRdjR3dlFVYVRxbTgyNWFDM1NyM3NLLUJDaFp2dmp0YzhnNkxKWEc4SWtGcXF3cUlveEFQcFlNNjNBRlp1UlQ5WG1LY1ZiS01NMDlGZS1jUjJxb2JvNy10N3RyU0N5N2FUeFRn?oc=5",
-      "source": "DT Next",
-      "publishedAt": "2026-12-20T16:35:58.000Z",
-      "latestAt": "2026-12-20T16:35:58.000Z",
-      "firstSeenAt": "2026-12-20T16:47:04.748Z",
-      "outlets": 1,
-      "outletNames": [
-        "DT Next"
-      ],
-      "score": 1
-    },
-    {
-      "id": "78d52a635775",
-      "cat": "earth",
-      "kind": "news",
-      "title": "2.9-magnitude earthquake jolts Uttarkashi",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yalZadGR2N1pjSTBNM0RodngyNW1KWmJRcHl2VXdHQ08zTk53UGpBQkN0bnBIZkdtazdHRDU2MUpoWjl4Q05jZ2lSOXN5UmZHa05zaHNOUnFIcG9QcXFKTm9jS20wd3VRUURNdjdmVnBfbGc?oc=5",
-      "source": "Pioneer Edge",
-      "publishedAt": "2026-12-20T15:20:29.000Z",
-      "latestAt": "2026-12-20T15:20:29.000Z",
-      "firstSeenAt": "2026-12-20T15:32:08.363Z",
-      "outlets": 1,
-      "outletNames": [
-        "Pioneer Edge"
-      ],
-      "score": 1
-    },
-    {
       "id": "240e49cecacd",
       "cat": "hacks",
       "kind": "news",
@@ -891,6 +897,24 @@
         "BNN Bloomberg"
       ],
       "score": 2.22
+    },
+    {
+      "id": "7429761b19a6",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Seattle flights delayed as ground stop hits over snow, ice",
+      "url": "https://www.nbcrightnow.com/news/seattle-flights-delayed-as-ground-stop-hits-over-snow-ice/article_f8c34f10-75cf-5319-a020-7b7b634b996f.html",
+      "source": "nbcrightnow.com",
+      "publishedAt": "2026-12-20T15:33:00.000Z",
+      "latestAt": "2026-12-20T23:33:00.000Z",
+      "firstSeenAt": "2026-12-21T00:48:20.364Z",
+      "outlets": 3,
+      "outletNames": [
+        "nbcrightnow.com",
+        "NonStop Local KHQ",
+        "KHQ"
+      ],
+      "score": 2.19
     },
     {
       "id": "bfa3e8f9684b",
@@ -1503,6 +1527,22 @@
       "score": 1.04
     },
     {
+      "id": "bcc0eb98d409",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Rolex Australia Confirms Data Breach, Warns Customers of Potential Phishing Attacks",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VVDZEWGdXbE0wWENZak8waGJrR3VXazJ5SlMySHI4dERKNWtsYURTaFZDakJxamhUb3YyNTZ6MWhyRjJLXzBBLXlmMnpfOFRqZ1dGNG5vb09wczNQM0dFM042a3FiM1RQTnfSAW9BVV95cUxPSC1MS1A2MFNyOTVMb3h5bkYxWjdqaTF3cEt2OEl5OWlVVG1DeWk2OWJ5bEpEMWtqWDgwSWtwRlZSNEtSMXhycl8tOGpwd1V5dDcxYUtGSjhZd0FjZWVOSVhON2p6VGd5LVprUVNibkk?oc=5",
+      "source": "CyberSecurityNews",
+      "publishedAt": "2026-12-21T05:01:34.000Z",
+      "latestAt": "2026-12-21T05:01:34.000Z",
+      "firstSeenAt": "2026-12-21T05:04:01.464Z",
+      "outlets": 1,
+      "outletNames": [
+        "CyberSecurityNews"
+      ],
+      "score": 1
+    },
+    {
       "id": "2fbbc752d830",
       "cat": "hacks",
       "kind": "news",
@@ -1599,66 +1639,18 @@
       "score": 1
     },
     {
-      "id": "ec68ac539396",
-      "cat": "grid",
+      "id": "3ecc997050f7",
+      "cat": "germs",
       "kind": "news",
-      "title": "Powerful Storm Batters North Coast: Nearly 19,000 Without Power in Humboldt, Highway 101 Closed in Del Norte",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQjZlaVpZYkY4b1A5Rm9ZN2ZXaEgzNUcwS2JQUTVJb2F2LWVfNkwySzktMUZGeWpvLVF4YXpfZW1Nd28xbkRQU1NtRVE1UEZfd2J1ZGJjTm5NNW9mQXRFeDhlY1BIWGotMDd1cnlYR0VCd0I4MlVBQkdWSFVzeGdSZ3Z2dmY1RHI2d1lQc0J4M3pRMUYxRmZEYnVHQ2Mtck9lQzd3NmJJSXpmM3E5RFpONG1jVWJPR3JxWXhrM1JJNHMzZ3lBRVNETnE1Y3pwUGt2QmVZ?oc=5",
-      "source": "Redheaded Blackbelt",
-      "publishedAt": "2026-12-21T01:16:21.000Z",
-      "latestAt": "2026-12-21T01:16:21.000Z",
-      "firstSeenAt": "2026-12-21T01:33:15.893Z",
+      "title": "Bird carcasses found on Sengottai streets amid bird flu in Kerala",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNjJXSmZiXzgzNUdMaDVxZ2FudGZNMzV3cWt1OUU1QkkwcnhpVV94MkcwcXotaE9ZblQ2VjU3ajFOWVRrUlJoMElqRkdSSnZuckZBWmdFWS1rSXNIbVQtNmlUZEVreW5aQjdBU2UxYklTYXd2SklFUFRDRmxPMWJSY1R0MUpCbDFNUnkyVFE3SWV1cGFBbEotWTMxUC13bGNnTGREOdIBsgFBVV95cUxOcjVjbkxYUl80QWJvbWsyVmxJOFV4MW12cnlwNnNYeGFONDBMVDdJVzlTY1NBY19IYVQzeEp1ei1zcGNBQll5Q25BbEJfUmxRdjR3dlFVYVRxbTgyNWFDM1NyM3NLLUJDaFp2dmp0YzhnNkxKWEc4SWtGcXF3cUlveEFQcFlNNjNBRlp1UlQ5WG1LY1ZiS01NMDlGZS1jUjJxb2JvNy10N3RyU0N5N2FUeFRn?oc=5",
+      "source": "DT Next",
+      "publishedAt": "2026-12-20T16:35:58.000Z",
+      "latestAt": "2026-12-20T16:35:58.000Z",
+      "firstSeenAt": "2026-12-20T16:47:04.748Z",
       "outlets": 1,
       "outletNames": [
-        "Redheaded Blackbelt"
-      ],
-      "score": 1
-    },
-    {
-      "id": "4704703d5f10",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Seedly Data Breach Exposes Expense Tracker Records",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94a1dwQWRKZjdmQkdxRHpnQTV5ZkpQUTZjLTU5bkRYRDB0QXZEYmpWZnl2MHZQZHZOT0NjbGI1b1oyQ2Eya29aTHZFTFh3aWI3N2FKTDFHQXA0YmZOZU9wWXAxc3hLaFJwd3JsLXZscGI?oc=5",
-      "source": "Gridinsoft",
-      "publishedAt": "2026-12-21T00:32:32.000Z",
-      "latestAt": "2026-12-21T00:32:32.000Z",
-      "firstSeenAt": "2026-12-21T00:48:20.364Z",
-      "outlets": 1,
-      "outletNames": [
-        "Gridinsoft"
-      ],
-      "score": 1
-    },
-    {
-      "id": "f94a322a233a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Ransomware: at SIPEN 2026, preparation rather than ransom",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdE9ERnRPR0s1QnJJNmtOYmNqZVJkalZmaTA4cDdzUlJya2hTSzNtb2JBZ1BrOENwdEtZWExrNGd2VC16VzEyeG5iU01lVEdvSV9ZVDZWeGwwcHRnWGlTbkMyX3VDd0lDX20wZzZTblVEODRUdE1Rd0NwQzdVc0k5S2MwUTRSRk5vUjZxMjB6QQ?oc=5",
-      "source": "Socialnetlink",
-      "publishedAt": "2026-12-21T00:30:32.000Z",
-      "latestAt": "2026-12-21T00:30:32.000Z",
-      "firstSeenAt": "2026-12-21T00:48:20.364Z",
-      "outlets": 1,
-      "outletNames": [
-        "Socialnetlink"
-      ],
-      "score": 1
-    },
-    {
-      "id": "fe2e969299e4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack Detected On Several Wyoming State Web Servers",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWm5iVklBZzJtNWFvMTdfSTBNblVSbTVzRWM4d0FDTXp2RmdKWXNveEJSTzlOTWRFb2l2SzNDd0t1OFY0VnpKZ0RNV3U1dmJTYVFpT0dyLUl0d2NPWnhjSDZKMmhRYTUwRVpMc1o5WjluTjJTSmdsMHRpd0s5WDE3RmxVYUFUeVhJYXE4NUlYaTV5NTByaUw1dTVoT0g?oc=5",
-      "source": "Sheridan Media",
-      "publishedAt": "2026-12-21T00:02:05.000Z",
-      "latestAt": "2026-12-21T00:03:05.000Z",
-      "firstSeenAt": "2026-12-21T00:18:03.115Z",
-      "outlets": 1,
-      "outletNames": [
-        "Sheridan Media"
+        "DT Next"
       ],
       "score": 1
     },
@@ -1725,6 +1717,24 @@
         "BeritaJejaring.co.id"
       ],
       "score": 1
+    },
+    {
+      "id": "e3eefc9a9944",
+      "cat": "ai",
+      "kind": "news",
+      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-21T04:20:00.000Z",
+      "latestAt": "2026-12-21T04:20:00.000Z",
+      "firstSeenAt": "2026-12-21T05:04:01.464Z",
+      "outlets": 1,
+      "outletNames": [
+        "CNBC"
+      ],
+      "trending": 1000,
+      "trendTerm": "open ai model wedding",
+      "score": 0.99
     },
     {
       "id": "a5268cedc780",
@@ -1939,22 +1949,6 @@
       "score": 0.85
     },
     {
-      "id": "ac1c723e6b15",
-      "cat": "germs",
-      "kind": "news",
-      "title": "DA declares Misamis Occidental bird flu-free",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYnRJbk5JbHVhYXRCR2x1R1F6MHc4andxQ1RQZHdudkJaWHNQc2NRajRHN2o5Q3pLQ1NPbklHNjVNbWE5YjhCbTE2a2dCOWVPb3lLXy02T29fM3BLdzJWOEplRXBTVjhnVlVUcTlqSHlwM3BZNnNyNEwtZHlMaFkxQ0Q5RXBOSXdmLXd4V2NmaG9xcHAwc0NqN09IRG0zdXd1RTY1alNaNzBGQzR4eGVNOW8tVdIBuAFBVV95cUxQMkwxYVRMVWZXS2hrWTNhMWhQbGxPcF9kOE1sb3prTFIwaUhDdThyMkV6Q19mMjdIUHBTVjhiQm1YWFdkdWkzSVFaZUphRWt2TVFjYmF3TnQteWJJTHNWaTlmWU1HcHk0VGN2dkNPOFlYYk5oVmJ1bmdVZDJQd3lucEtoYjd3MkdOeGh2MjZpSXdDTnBva0NlZFJqZmVlQUFfZ3pHTExiS2FrQlJRVlF3MlptODdhQTJk?oc=5",
-      "source": "The Manila Times",
-      "publishedAt": "2026-12-20T16:13:00.000Z",
-      "latestAt": "2026-12-20T16:13:00.000Z",
-      "firstSeenAt": "2026-12-21T03:48:34.140Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Manila Times"
-      ],
-      "score": 0.81
-    },
-    {
       "id": "98edf8f5defc",
       "cat": "markets",
       "kind": "news",
@@ -1969,6 +1963,22 @@
         "Stocktwits"
       ],
       "score": 0.75
+    },
+    {
+      "id": "63b69d63a897",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Moulivakkam Rescue Drone Returns: Skywatch Helps Track Tiger Escaped from Vandalur Zoo",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fcm80SUx2bGdwXy1pVEthNlFGTV93ZGFFQ201TkV2TGFwcXY3N3llZWZHdmVyUVBEcVFJdXBleDVQRU16MkZlVFczNEpPWjB1bngwRVdPdG5XU0VubkFTUnJUajVpV0xVUzVTOWdJUWJ3dFE?oc=5",
+      "source": "LiveChennai",
+      "publishedAt": "2026-12-20T12:24:08.000Z",
+      "latestAt": "2026-12-20T12:24:08.000Z",
+      "firstSeenAt": "2026-12-21T05:04:01.464Z",
+      "outlets": 1,
+      "outletNames": [
+        "LiveChennai"
+      ],
+      "score": 0.72
     }
   ]
 }
