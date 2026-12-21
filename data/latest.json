@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-21T09:19:31.287Z",
+  "buildTime": "2026-12-21T09:34:32.172Z",
   "etDate": "2026-12-21",
-  "etStamp": "2026-12-21 04:19 ET",
+  "etStamp": "2026-12-21 04:34 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,8 +46,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1034,
-  "lastSuccessAt": "2026-12-21T09:19:31.287Z",
+  "headlinesRead": 1032,
+  "lastSuccessAt": "2026-12-21T09:34:32.172Z",
   "rollingFallback": false,
   "cats": {
     "flights": 15,
@@ -178,80 +178,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 754,
+      "count": 755,
       "error": null,
-      "lastOkAt": "2026-12-21T09:19:31.287Z"
+      "lastOkAt": "2026-12-21T09:34:32.172Z"
     },
     "bing": {
       "ok": true,
-      "count": 244,
+      "count": 241,
       "error": null,
-      "lastOkAt": "2026-12-21T09:19:31.287Z"
+      "lastOkAt": "2026-12-21T09:34:32.172Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-20T12:16:35.354Z"
     },
     "hn": {
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-21T09:19:31.287Z"
+      "lastOkAt": "2026-12-21T09:34:32.172Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T09:19:31.287Z"
+      "lastOkAt": "2026-12-21T09:34:32.172Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T09:19:31.287Z"
+      "lastOkAt": "2026-12-21T09:34:32.172Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T09:19:31.287Z"
+      "lastOkAt": "2026-12-21T09:34:32.172Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T09:19:31.287Z"
+      "lastOkAt": "2026-12-21T09:34:32.172Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T09:19:31.287Z"
+      "lastOkAt": "2026-12-21T09:34:32.172Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T09:19:31.287Z"
+      "lastOkAt": "2026-12-21T09:19:31.287Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T09:19:31.287Z"
+      "lastOkAt": "2026-12-21T09:34:32.172Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T09:19:31.287Z"
+      "lastOkAt": "2026-12-21T09:34:32.172Z"
     }
   },
   "stories": [
@@ -424,16 +425,17 @@
       "publishedAt": "2026-12-20T17:20:00.000Z",
       "latestAt": "2026-12-21T09:09:42.000Z",
       "firstSeenAt": "2026-12-21T03:18:25.059Z",
-      "outlets": 4,
+      "outlets": 5,
       "outletNames": [
         "NDTV",
         "Daily Mail on MSN",
         "CNBC",
-        "The Tech Portal"
+        "The Tech Portal",
+        "CoinDesk"
       ],
       "trending": 2000,
       "trendTerm": "open ai model wedding",
-      "score": 2.5
+      "score": 2.77
     },
     {
       "id": "cc8a71c02c8c",
@@ -1139,6 +1141,23 @@
       "score": 1.72
     },
     {
+      "id": "cbc6e0c5fd64",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
+      "url": "https://edition.cnn.com/2026/12/21/economy/banks-ai-encryption-protections",
+      "source": "CNN International",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "latestAt": "2026-12-21T01:00:00.000Z",
+      "firstSeenAt": "2026-12-21T09:34:32.172Z",
+      "outlets": 2,
+      "outletNames": [
+        "CNN International",
+        "CNN"
+      ],
+      "score": 1.71
+    },
+    {
       "id": "334f6abfaed0",
       "cat": "grid",
       "kind": "news",
@@ -1156,6 +1175,23 @@
       "trending": 200,
       "trendTerm": "pge power outage",
       "score": 1.71
+    },
+    {
+      "id": "6df1e0a21b54",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Belgian tax authority hit by cyberattack affecting 600,000 people",
+      "url": "https://www.aol.co.uk/articles/belgian-tax-authority-hit-cyberattack-082517000.html",
+      "source": "AOL.co.uk",
+      "publishedAt": "2026-12-21T00:25:00.000Z",
+      "latestAt": "2026-12-21T08:25:17.000Z",
+      "firstSeenAt": "2026-12-21T09:34:32.172Z",
+      "outlets": 2,
+      "outletNames": [
+        "AOL.co.uk",
+        "Euronews.com"
+      ],
+      "score": 1.69
     },
     {
       "id": "9edaaa2215b8",
@@ -1631,38 +1667,6 @@
         "news.com.au"
       ],
       "score": 1.14
-    },
-    {
-      "id": "932649abf54a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "₹92.54 crore stolen in major Indian bank cyberattack; BCCI account also hit",
-      "url": "https://www.newswire.lk/2026/12/21/%e2%82%b992-54-crore-stolen-in-major-indian-bank-cyberattack-bcci-account-also-hit/",
-      "source": "Newswire",
-      "publishedAt": "2026-12-20T16:00:00.000Z",
-      "latestAt": "2026-12-20T16:00:00.000Z",
-      "firstSeenAt": "2026-12-21T04:48:40.081Z",
-      "outlets": 1,
-      "outletNames": [
-        "Newswire"
-      ],
-      "score": 1.1
-    },
-    {
-      "id": "8f143c5fdc80",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Chinese AI hacking tool fuels surge in attacks on global banks - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGNXOVk1X0FIYnhvNjZFNndWSFp5MHA2ekVkd1dHMWhVYTNOc0hXZDZNMWZwRzlraFpHUnVseEZhUFFOOXF5RmdCRzZTUk5HRkR4ajYwOWVlWHVVRDV6bnF6OXQwUFpoYXNDU0o2UWhLOEhrN2VER0wxeDd0TURtLUFtVm5tMHlqLW40WHZHNHd6WjRJdUhrcQ?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-20T11:31:29.000Z",
-      "latestAt": "2026-12-20T11:31:29.000Z",
-      "firstSeenAt": "2026-12-21T03:03:28.630Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo Finance"
-      ],
-      "score": 1.04
     },
     {
       "id": "cdd5ee2a2c5b",
