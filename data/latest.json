@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-21T04:03:32.610Z",
+  "buildTime": "2026-12-21T04:18:39.684Z",
   "etDate": "2026-12-20",
-  "etStamp": "2026-12-20 23:03 ET",
+  "etStamp": "2026-12-20 23:18 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -44,15 +44,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1029,
-  "lastSuccessAt": "2026-12-21T04:03:32.610Z",
+  "headlinesRead": 1035,
+  "lastSuccessAt": "2026-12-21T04:18:39.684Z",
   "rollingFallback": false,
   "cats": {
     "flights": 13,
     "hacks": 44,
     "weather": 4,
-    "grid": 11,
-    "earth": 4,
+    "grid": 10,
+    "earth": 5,
     "space": 3,
     "germs": 4,
     "internet": 4,
@@ -187,81 +187,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 755,
+      "count": 759,
       "error": null,
-      "lastOkAt": "2026-12-21T04:03:32.610Z"
+      "lastOkAt": "2026-12-21T04:18:39.684Z"
     },
     "bing": {
       "ok": true,
-      "count": 237,
+      "count": 239,
       "error": null,
-      "lastOkAt": "2026-12-21T04:03:32.610Z"
+      "lastOkAt": "2026-12-21T04:18:39.684Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-20T12:16:35.354Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-21T04:03:32.610Z"
+      "lastOkAt": "2026-12-21T04:18:39.684Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T04:03:32.610Z"
+      "lastOkAt": "2026-12-21T04:18:39.684Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T04:03:32.610Z"
+      "lastOkAt": "2026-12-21T04:18:39.684Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T04:03:32.610Z"
+      "lastOkAt": "2026-12-21T04:18:39.684Z"
     },
     "faa": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-21T04:03:32.610Z"
+      "lastOkAt": "2026-12-21T04:18:39.684Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T04:03:32.610Z"
+      "lastOkAt": "2026-12-21T04:18:39.684Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T03:18:25.059Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-21T04:18:39.684Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T04:03:32.610Z"
+      "lastOkAt": "2026-12-21T04:18:39.684Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T04:03:32.610Z"
+      "lastOkAt": "2026-12-21T04:18:39.684Z"
     }
   },
   "stories": [
@@ -361,32 +360,6 @@
       "score": 3.85
     },
     {
-      "id": "a270b9c984e5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack disrupts Libyan state websites",
-      "url": "https://www.msn.com/en-us/news/other/cyberattack-disrupts-libyan-state-websites/ar-AA2jZ7wz",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-20T04:18:00.000Z",
-      "latestAt": "2026-12-20T22:09:14.000Z",
-      "firstSeenAt": "2026-12-20T12:46:28.986Z",
-      "outlets": 10,
-      "outletNames": [
-        "Reuters on MSN",
-        "CNA",
-        "Firstpost",
-        "@Reuters on X",
-        "Johannesburg Sunday World",
-        "StratNews Global",
-        "The Times of India",
-        "US Muslims",
-        "Sada Elbalad English",
-        "Independent Journal Review"
-      ],
-      "xUrl": "https://x.com/Reuters/status/2134629940586815660",
-      "score": 3.71
-    },
-    {
       "id": "f22dadec1a73",
       "cat": "weather",
       "kind": "news",
@@ -414,15 +387,33 @@
       "publishedAt": "2026-12-20T16:00:00.000Z",
       "latestAt": "2026-12-21T01:25:00.000Z",
       "firstSeenAt": "2026-12-21T01:33:15.893Z",
-      "outlets": 5,
+      "outlets": 6,
       "outletNames": [
         "Yahoo",
         "CP24",
         "CTV News",
         "The Japan Times",
-        "Radio France Internationale"
+        "Radio France Internationale",
+        "The Economic Times on MSN"
       ],
-      "score": 2.79
+      "score": 3.01
+    },
+    {
+      "id": "0d706cba399c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Global cyberattacks are on the rise, and artificial intelligence is making hackers even more dangerous.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa2ZybUVRdjJPMnhfV1FBOElXT2VlalBXQUQ3c3hnQW1ObTh5bHdoWmVYRVo4SjJCc2x4Yl9wUG5FLXhqbVRxSXVnR2ZfcmlzSUxNeHNpMjJ2d0swTFREUmFjOS10NE1BR0p6NFRZUnlHam5UVDNSZjZCZF9ydmlTaDJCWFFSdnJFU0xjX2xxYWNKYzBSdTVvNEo1OTJISi0zb1dhSFVfVnktZkJ0eVlBYTV4dnc?oc=5",
+      "source": "Báo Nghệ An",
+      "publishedAt": "2026-12-21T00:07:01.000Z",
+      "latestAt": "2026-12-21T02:44:39.000Z",
+      "firstSeenAt": "2026-12-21T00:48:20.364Z",
+      "outlets": 2,
+      "outletNames": [
+        "Báo Nghệ An",
+        "Vietnam.vn"
+      ],
+      "score": 2.77
     },
     {
       "id": "cc8a71c02c8c",
@@ -461,6 +452,23 @@
       "score": 2
     },
     {
+      "id": "f193c9f9f209",
+      "cat": "grid",
+      "kind": "news",
+      "title": "US winter storm leaves 230,000 without power",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPZ3pNcDVLbWdYT0ZkTlk2N3VtWm01eFNpY3FKdjA5c1hUMnR2UXc3bHJRZ1NyaFhBSkdjbFBUN2luaHFWckRGaGVpZlJSSFM5dHFlVUxjWUp0UHdXZHVlT2NNMW1DeUFyVUxSeVRJSng2NU43cDliVjR2cw?oc=5",
+      "source": "Telangana Today",
+      "publishedAt": "2026-12-21T02:53:46.000Z",
+      "latestAt": "2026-12-21T04:02:13.000Z",
+      "firstSeenAt": "2026-12-21T03:03:28.630Z",
+      "outlets": 2,
+      "outletNames": [
+        "Telangana Today",
+        "Gulf News"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "784decfe3f67",
       "cat": "grid",
       "kind": "news",
@@ -476,23 +484,6 @@
         "cedarnews.net"
       ],
       "score": 1.99
-    },
-    {
-      "id": "03926e0cdc57",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage affects several areas of Kathmandu until 4 pm",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlAwaGJ5V2xpU25SMlJ3TnVCZU5PaEpVVDlfWTJmNVJvVzM4T1NIUy1CeHBnZ1ZFNWIxemZmbHpaOUpBaV9OOXVndjJnYV9CMlNyZnJWU0JqU2FWdGRmclNWVFBtUXNLcERxNTlyaUkxeXhUb3JBNzJFVzRfenJWR2MzVU1VTXNlWk5NYUl0ek8tRWFYRkhvTjhHZzF3Y2tBdTE5LTQ0ZGtZUV9mOWZpSXhzMA?oc=5",
-      "source": "myRepublica",
-      "publishedAt": "2026-12-20T06:45:00.000Z",
-      "latestAt": "2026-12-20T06:45:00.000Z",
-      "firstSeenAt": "2026-12-20T07:45:41.989Z",
-      "outlets": 2,
-      "outletNames": [
-        "myRepublica",
-        "Hamro Patro"
-      ],
-      "score": 1.97
     },
     {
       "id": "30edc7dfa950",
@@ -577,23 +568,6 @@
       "score": 2.89
     },
     {
-      "id": "0d706cba399c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Global cyberattacks are on the rise, and artificial intelligence is making hackers even more dangerous.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa2ZybUVRdjJPMnhfV1FBOElXT2VlalBXQUQ3c3hnQW1ObTh5bHdoWmVYRVo4SjJCc2x4Yl9wUG5FLXhqbVRxSXVnR2ZfcmlzSUxNeHNpMjJ2d0swTFREUmFjOS10NE1BR0p6NFRZUnlHam5UVDNSZjZCZF9ydmlTaDJCWFFSdnJFU0xjX2xxYWNKYzBSdTVvNEo1OTJISi0zb1dhSFVfVnktZkJ0eVlBYTV4dnc?oc=5",
-      "source": "Báo Nghệ An",
-      "publishedAt": "2026-12-21T00:07:01.000Z",
-      "latestAt": "2026-12-21T02:44:39.000Z",
-      "firstSeenAt": "2026-12-21T00:48:20.364Z",
-      "outlets": 2,
-      "outletNames": [
-        "Báo Nghệ An",
-        "Vietnam.vn"
-      ],
-      "score": 2.77
-    },
-    {
       "id": "9831d6f4926b",
       "cat": "hacks",
       "kind": "news",
@@ -630,6 +604,24 @@
       "score": 2.58
     },
     {
+      "id": "967d6d31ab2b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Gov. Gordon shares release following cyberattack that impacted State government servers",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOXzROc0JoV0NrZ0thSFpuSVVhbkE0Z3dkTnJLLUtEQUhnWnJIemY0NlFyNmpkS3F6QnFqX0ZrSERhckNkVHY0VDRJajZzc196aE5aY1A5NVhBaDZUQVJTa0ZIejg0ZlotWmJxcFNQMXoyT2l2OTJpdVpQWk9zN1VuUGpPVEdodDNhS1JtQlhMcUV6Q1hsM0ZGM2FzUzZheXU2MVRweF9GVFBzdlZR?oc=5",
+      "source": "County 10",
+      "publishedAt": "2026-12-20T21:26:00.000Z",
+      "latestAt": "2026-12-21T02:13:40.000Z",
+      "firstSeenAt": "2026-12-20T21:47:44.100Z",
+      "outlets": 3,
+      "outletNames": [
+        "County 10",
+        "wyomingnewsnow.tv",
+        "Rural Radio Network"
+      ],
+      "score": 2.57
+    },
+    {
       "id": "7429761b19a6",
       "cat": "flights",
       "kind": "news",
@@ -648,22 +640,21 @@
       "score": 2.19
     },
     {
-      "id": "2d6f78bd52fc",
+      "id": "03926e0cdc57",
       "cat": "grid",
       "kind": "news",
-      "title": "Ukrenergo has released the power outage schedules for December 21",
-      "url": "https://ua.news/en/ukraine/ukrenergo-dalo-grafiki-vidkliuchennia-svitla-na-21-grudnia",
-      "source": "UA.NEWS",
-      "publishedAt": "2026-12-20T04:10:00.000Z",
-      "latestAt": "2026-12-21T01:45:01.000Z",
-      "firstSeenAt": "2026-12-20T21:32:38.628Z",
-      "outlets": 3,
+      "title": "Power outage affects several areas of Kathmandu until 4 pm",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlAwaGJ5V2xpU25SMlJ3TnVCZU5PaEpVVDlfWTJmNVJvVzM4T1NIUy1CeHBnZ1ZFNWIxemZmbHpaOUpBaV9OOXVndjJnYV9CMlNyZnJWU0JqU2FWdGRmclNWVFBtUXNLcERxNTlyaUkxeXhUb3JBNzJFVzRfenJWR2MzVU1VTXNlWk5NYUl0ek8tRWFYRkhvTjhHZzF3Y2tBdTE5LTQ0ZGtZUV9mOWZpSXhzMA?oc=5",
+      "source": "myRepublica",
+      "publishedAt": "2026-12-20T06:45:00.000Z",
+      "latestAt": "2026-12-20T06:45:00.000Z",
+      "firstSeenAt": "2026-12-20T07:45:41.989Z",
+      "outlets": 2,
       "outletNames": [
-        "UA.NEWS",
-        "ukranews",
-        "Ukrainian News"
+        "myRepublica",
+        "Hamro Patro"
       ],
-      "score": 1.84
+      "score": 1.97
     },
     {
       "id": "938f30aa0c8f",
@@ -842,24 +833,6 @@
         "BeritaJejaring.co.id"
       ],
       "score": 1
-    },
-    {
-      "id": "967d6d31ab2b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Gov. Gordon shares release following cyberattack that impacted State government servers",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOXzROc0JoV0NrZ0thSFpuSVVhbkE0Z3dkTnJLLUtEQUhnWnJIemY0NlFyNmpkS3F6QnFqX0ZrSERhckNkVHY0VDRJajZzc196aE5aY1A5NVhBaDZUQVJTa0ZIejg0ZlotWmJxcFNQMXoyT2l2OTJpdVpQWk9zN1VuUGpPVEdodDNhS1JtQlhMcUV6Q1hsM0ZGM2FzUzZheXU2MVRweF9GVFBzdlZR?oc=5",
-      "source": "County 10",
-      "publishedAt": "2026-12-20T21:26:00.000Z",
-      "latestAt": "2026-12-21T02:13:40.000Z",
-      "firstSeenAt": "2026-12-20T21:47:44.100Z",
-      "outlets": 3,
-      "outletNames": [
-        "County 10",
-        "wyomingnewsnow.tv",
-        "Rural Radio Network"
-      ],
-      "score": 2.57
     },
     {
       "id": "240e49cecacd",
@@ -1369,7 +1342,7 @@
       "url": "https://www.livenowfox.com/news/christmas-week-winter-weather-begins-major-delays-seattle-airport-widespread-power-outages",
       "source": "LiveNOW from FOX",
       "publishedAt": "2026-12-20T19:45:00.000Z",
-      "latestAt": "2026-12-20T19:45:00.000Z",
+      "latestAt": "2026-12-21T03:46:22.000Z",
       "firstSeenAt": "2026-12-21T04:03:32.610Z",
       "outlets": 1,
       "outletNames": [
@@ -1454,22 +1427,6 @@
       "outlets": 1,
       "outletNames": [
         "WEEX"
-      ],
-      "score": 1
-    },
-    {
-      "id": "f193c9f9f209",
-      "cat": "grid",
-      "kind": "news",
-      "title": "US winter storm leaves 230,000 without power",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPZ3pNcDVLbWdYT0ZkTlk2N3VtWm01eFNpY3FKdjA5c1hUMnR2UXc3bHJRZ1NyaFhBSkdjbFBUN2luaHFWckRGaGVpZlJSSFM5dHFlVUxjWUp0UHdXZHVlT2NNMW1DeUFyVUxSeVRJSng2NU43cDliVjR2cw?oc=5",
-      "source": "Telangana Today",
-      "publishedAt": "2026-12-21T02:53:46.000Z",
-      "latestAt": "2026-12-21T02:53:46.000Z",
-      "firstSeenAt": "2026-12-21T03:03:28.630Z",
-      "outlets": 1,
-      "outletNames": [
-        "Telangana Today"
       ],
       "score": 1
     },
@@ -1762,6 +1719,38 @@
       "trending": 500,
       "trendTerm": "noaa",
       "score": 0.99
+    },
+    {
+      "id": "dc92ea8564d8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Satya Nadella warns AI gives individuals cyberattack power once limited to nation-states",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORG40b2hHMkIzRVlCTUpicUNuTjJqUjZHNXNnRjE4dllWaE1ycWthbmxHVjh5UThwazVQMUN6VmIyRUcyRnZNUUwwU1l0ZTdwOFdYMXA2MTVmYzgxZVpWQWF3Z25kQlF3SmVVcDN1S1h2aG9OTGVqeUpRY1lSVi1VN3dSUnNReVB1VURNbVdiNF9FampoMXY0Y1J0TTRUT0FGdUEzSU1tMDFfel9tOVhsdmd2S3ZqV0FIaUhULWd1YVE0R0QyNGNvVnUzVjEtY3RmeE9BOXFHbXlkQzRoNnVHWXNONjUzS2d2b2dtMmZwb3ZNUDhxd1RIeDJB0gH_AUFVX3lxTE9KYzRET01YeGU0VW96MDBSZlpjMjdDc3JBVFJYVkVfQUJNbHJlSUpqZWVxM3JaYTd1eExSY3pjZDNWWTctTENNVkZyd1BLTFB0NzcyX1h5SWxISTlCMExQdnFwaVJJeWdmYkpqcmhrLUdudkNNaFltSUQxQjZPMWRCMHpvRXRBc3lMZFJ5SG14SlNHTXpxdFVtMmh0T3JuZWNOSDBESUZuYTNrMzd0NThtMHNrdVBianIxdmhyenVzQVZ6eVZYdWRnVTFENmNKTVBtd0lFLWNac3dlaF91d1liM3hIUS1DbEZLOUxHUU9kVUFwNVVrRUo5ZXl4QU5rdw?oc=5",
+      "source": "India Today",
+      "publishedAt": "2026-12-21T03:06:12.000Z",
+      "latestAt": "2026-12-21T03:06:12.000Z",
+      "firstSeenAt": "2026-12-21T04:18:39.684Z",
+      "outlets": 1,
+      "outletNames": [
+        "India Today"
+      ],
+      "score": 0.98
+    },
+    {
+      "id": "52c559ca9fb4",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Hawaii’s Kilauea Volcano Erupts Again, Shoots Lava Fountain 200 Metres Into The Air | #shorts #shorts #shortvideo",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1T0lRVnozaTZQUFA2RFNUSXd4V3pZUUlTb1VPU1M2SXRhQTNPbEUzWHlMR3prb0NmOE1qcWRaYXU4Vm9oVTVHd0lKN1JLOVJrSXdPSUFaNjlER1RuYkNjakdBbWE?oc=5",
+      "source": "Hindustan",
+      "publishedAt": "2026-12-21T03:01:59.000Z",
+      "latestAt": "2026-12-21T03:01:59.000Z",
+      "firstSeenAt": "2026-12-21T04:18:39.684Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hindustan"
+      ],
+      "score": 0.98
     },
     {
       "id": "c12ae294badc",
