@@ -1,11 +1,12 @@
 {
   "date": "2026-12-20",
-  "score": 66,
+  "score": 72,
   "fired": [
     "flights",
     "hacks",
     "internet",
     "space",
+    "sun",
     "earth",
     "markets",
     "grid",
@@ -20,8 +21,31 @@
       "points": 6
     }
   ],
-  "change": -2,
+  "change": 4,
   "stories": [
+    {
+      "id": "sig:faa-stop:SFO:2026-12-20",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SFO (low ceilings)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-21T04:03:32.610Z",
+      "latestAt": "2026-12-21T04:03:32.610Z",
+      "firstSeenAt": "2026-12-21T04:03:32.610Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SFO",
+        "hub": true,
+        "nationwide": false,
+        "reason": "low ceilings"
+      }
+    },
     {
       "id": "sig:faa-stop:EWR:2026-12-20",
       "cat": "flights",
@@ -121,33 +145,6 @@
       "score": 3.71
     },
     {
-      "id": "3c9e3a12c8c3",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA issues ground stop at Sea-Tac Airport due to snow and ice",
-      "url": "https://www.kiro7.com/news/local/faa-issues-ground-stop-sea-tac-airport-due-snow-ice/LQRM6WIYYVH47NL2MG7YSAPI4A/",
-      "source": "KIRO 7 News Seattle",
-      "publishedAt": "2026-12-20T07:10:00.000Z",
-      "latestAt": "2026-12-21T00:42:57.000Z",
-      "firstSeenAt": "2026-12-20T22:17:44.863Z",
-      "outlets": 10,
-      "outletNames": [
-        "KIRO 7 News Seattle",
-        "KING 5",
-        "KTVB",
-        "Yahoo",
-        "MyNorthwest.com",
-        "FOX 13 Seattle",
-        "KOMO",
-        "cedarnews.net",
-        "KXLY",
-        "KGW"
-      ],
-      "trending": 200,
-      "trendTerm": "seatac airport",
-      "score": 3.23
-    },
-    {
       "id": "f22dadec1a73",
       "cat": "weather",
       "kind": "news",
@@ -155,7 +152,7 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONk9CTGE0VDZPckltNFAzdWlKSjhhVm9lOEFyVXpIcDR0eVNvbThzMXZKRGc2UjZIelBaTTVzSXkyVFBueTBwVEpEY3phSVY3YXljMzJod3BFRDFHZjl6VkJJWjhGZnVqanltelZFMF9SQ0JQWFdnOVpqN2t6X1liTGFLekh5bjc3d1FXdUZ2d0dtUlNxU0lkTFlNeE1mZGIyOUJF?oc=5",
       "source": "Yahoo",
       "publishedAt": "2026-12-20T12:03:58.000Z",
-      "latestAt": "2026-12-20T23:40:54.000Z",
+      "latestAt": "2026-12-21T03:41:41.000Z",
       "firstSeenAt": "2026-12-20T21:02:33.636Z",
       "outlets": 3,
       "outletNames": [
@@ -222,6 +219,23 @@
       "score": 2
     },
     {
+      "id": "784decfe3f67",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Xcel says power outage likely in foothills for high winds Monday",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQzFkWE1QczFSdFVCaDBBa0xOaE9jaHZVUWZPbEJuWHU4SngyZUFCOU8yQzRnQzRvQ20xcmw3OHg0WklHMVh1Z1p0ODNEWnJlOUppS2VaVTBTbGlWVlpZMUxpRUp1MF9fM1JkemQ5S0p5RGpIYVRvZWpnMGY3WHFHbGc3QzNEaVZBT3pRNDdxanBrVjFqUFBneFVOdjVfeF9hS1JHSWNJeUpJZw?oc=5",
+      "source": "Denver Gazette",
+      "publishedAt": "2026-12-21T02:45:56.000Z",
+      "latestAt": "2026-12-21T02:49:43.000Z",
+      "firstSeenAt": "2026-12-21T03:03:28.630Z",
+      "outlets": 2,
+      "outletNames": [
+        "Denver Gazette",
+        "cedarnews.net"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "03926e0cdc57",
       "cat": "grid",
       "kind": "news",
@@ -237,24 +251,6 @@
         "Hamro Patro"
       ],
       "score": 1.97
-    },
-    {
-      "id": "2d6f78bd52fc",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Ukrenergo has released the power outage schedules for December 21",
-      "url": "https://ua.news/en/ukraine/ukrenergo-dalo-grafiki-vidkliuchennia-svitla-na-21-grudnia",
-      "source": "UA.NEWS",
-      "publishedAt": "2026-12-20T04:10:00.000Z",
-      "latestAt": "2026-12-21T01:45:01.000Z",
-      "firstSeenAt": "2026-12-20T21:32:38.628Z",
-      "outlets": 3,
-      "outletNames": [
-        "UA.NEWS",
-        "ukranews",
-        "Ukrainian News"
-      ],
-      "score": 1.84
     },
     {
       "id": "30edc7dfa950",
@@ -289,6 +285,33 @@
         "Dailymotion on MSN"
       ],
       "score": 1.72
+    },
+    {
+      "id": "3c9e3a12c8c3",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA issues ground stop at Sea-Tac Airport due to snow and ice",
+      "url": "https://www.kiro7.com/news/local/faa-issues-ground-stop-sea-tac-airport-due-snow-ice/LQRM6WIYYVH47NL2MG7YSAPI4A/",
+      "source": "KIRO 7 News Seattle",
+      "publishedAt": "2026-12-20T07:10:00.000Z",
+      "latestAt": "2026-12-21T00:42:57.000Z",
+      "firstSeenAt": "2026-12-20T22:17:44.863Z",
+      "outlets": 10,
+      "outletNames": [
+        "KIRO 7 News Seattle",
+        "KING 5",
+        "KTVB",
+        "Yahoo",
+        "MyNorthwest.com",
+        "FOX 13 Seattle",
+        "KOMO",
+        "cedarnews.net",
+        "KXLY",
+        "KGW"
+      ],
+      "trending": 200,
+      "trendTerm": "seatac airport",
+      "score": 3.23
     },
     {
       "id": "44e336daa927",
@@ -383,21 +406,22 @@
       "score": 2.19
     },
     {
-      "id": "958664dcf441",
-      "cat": "flights",
+      "id": "2d6f78bd52fc",
+      "cat": "grid",
       "kind": "news",
-      "title": "Snow and ice trigger ground stop for Seattle, Washington Tacoma International Airport",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY2VYX1h6ZkpzY2ZheTVfZUFvQjVleWRJNTJuQzBTQ25jcERfcEZSOUlLQWs5RDFhV3AzYnZmQnczWWdudWxNSGU5Q09vcHZub2N2SEY3VU1tcjY4U2FnZ1lwTGNqRnczMVhob2lodHVZLUp0MjJfaVlGMG5JMjh2M1BTT1N3dlVUWXFMQjVoMEpoUQ?oc=5",
-      "source": "cedarnews.net",
-      "publishedAt": "2026-12-20T23:34:41.000Z",
-      "latestAt": "2026-12-21T00:32:24.000Z",
-      "firstSeenAt": "2026-12-21T03:03:28.630Z",
-      "outlets": 2,
+      "title": "Ukrenergo has released the power outage schedules for December 21",
+      "url": "https://ua.news/en/ukraine/ukrenergo-dalo-grafiki-vidkliuchennia-svitla-na-21-grudnia",
+      "source": "UA.NEWS",
+      "publishedAt": "2026-12-20T04:10:00.000Z",
+      "latestAt": "2026-12-21T01:45:01.000Z",
+      "firstSeenAt": "2026-12-20T21:32:38.628Z",
+      "outlets": 3,
       "outletNames": [
-        "cedarnews.net",
-        "KXLY.com"
+        "UA.NEWS",
+        "ukranews",
+        "Ukrainian News"
       ],
-      "score": 1.88
+      "score": 1.84
     },
     {
       "id": "938f30aa0c8f",
@@ -432,22 +456,6 @@
         "News On 6"
       ],
       "score": 1.65
-    },
-    {
-      "id": "3aca0bd6a272",
-      "cat": "grid",
-      "kind": "news",
-      "title": "'Massive' power outage hits Argentina, Paraguay and Uruguay",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ0lVTU1ZWkpWZXI5YlA3UzJpTXU4VGRPWDkzTWcyZ20yeHdqRnpKX01yTnIxYWt0alB2NHFsMm1vSmxBTlZtVVJna3czS2VJemNDV3ZyNGVuSXAyYUxjUDJuSE1rNThaUkdhY2ZhMlFUUXZ5dzFyVExiSnZIUU5SRERrajg3V2lDcm43V0J2LWhWMk5Wak9MTkh1SQ?oc=5",
-      "source": "Yeni Safak English",
-      "publishedAt": "2026-12-20T17:03:54.000Z",
-      "latestAt": "2026-12-20T17:03:54.000Z",
-      "firstSeenAt": "2026-12-20T19:47:25.900Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yeni Safak English"
-      ],
-      "score": 1.34
     },
     {
       "id": "9ca365012417",
@@ -735,6 +743,23 @@
       "score": 1.99
     },
     {
+      "id": "958664dcf441",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Snow and ice trigger ground stop for Seattle, Washington Tacoma International Airport",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY2VYX1h6ZkpzY2ZheTVfZUFvQjVleWRJNTJuQzBTQ25jcERfcEZSOUlLQWs5RDFhV3AzYnZmQnczWWdudWxNSGU5Q09vcHZub2N2SEY3VU1tcjY4U2FnZ1lwTGNqRnczMVhob2lodHVZLUp0MjJfaVlGMG5JMjh2M1BTT1N3dlVUWXFMQjVoMEpoUQ?oc=5",
+      "source": "cedarnews.net",
+      "publishedAt": "2026-12-20T23:34:41.000Z",
+      "latestAt": "2026-12-21T00:32:24.000Z",
+      "firstSeenAt": "2026-12-21T03:03:28.630Z",
+      "outlets": 2,
+      "outletNames": [
+        "cedarnews.net",
+        "KXLY.com"
+      ],
+      "score": 1.88
+    },
+    {
       "id": "748132c5014a",
       "cat": "hacks",
       "kind": "news",
@@ -871,6 +896,22 @@
       "score": 1.56
     },
     {
+      "id": "3c9b1dfa76e7",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cybersecurity AI tools now help hackers attack major organizations",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeTZSNEdaX0ZneHoyM0FLYUVFYVFjNk1XeGZVWGtIRW16bS1vbVlEMExhUXBGSUNXMktDOVRpbmlkYUtqaVJSZUp2NmRUZ19XX0U3SGh2YWczaGRRNk9rUTJjVVNRNUpBWnJRSEE2TTQyOWZkVmNFZFVVZk9VVGgtMU5GQm5qakxMTTNKa0pLRmxNSkFqTENKMHhDcHlvbkJ5ZlFRX2MwemlIdnFMeWJNZmlaTQ?oc=5",
+      "source": "NewsBytes",
+      "publishedAt": "2026-12-21T03:50:53.000Z",
+      "latestAt": "2026-12-21T03:50:53.000Z",
+      "firstSeenAt": "2026-12-21T04:03:32.610Z",
+      "outlets": 1,
+      "outletNames": [
+        "NewsBytes"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "3b95821436b9",
       "cat": "hacks",
       "kind": "news",
@@ -983,6 +1024,22 @@
       "score": 1.36
     },
     {
+      "id": "3aca0bd6a272",
+      "cat": "grid",
+      "kind": "news",
+      "title": "'Massive' power outage hits Argentina, Paraguay and Uruguay",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ0lVTU1ZWkpWZXI5YlA3UzJpTXU4VGRPWDkzTWcyZ20yeHdqRnpKX01yTnIxYWt0alB2NHFsMm1vSmxBTlZtVVJna3czS2VJemNDV3ZyNGVuSXAyYUxjUDJuSE1rNThaUkdhY2ZhMlFUUXZ5dzFyVExiSnZIUU5SRERrajg3V2lDcm43V0J2LWhWMk5Wak9MTkh1SQ?oc=5",
+      "source": "Yeni Safak English",
+      "publishedAt": "2026-12-20T17:03:54.000Z",
+      "latestAt": "2026-12-20T17:03:54.000Z",
+      "firstSeenAt": "2026-12-20T19:47:25.900Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yeni Safak English"
+      ],
+      "score": 1.34
+    },
+    {
       "id": "c6885ae7184c",
       "cat": "hacks",
       "kind": "news",
@@ -1061,6 +1118,22 @@
         "The National News Desk"
       ],
       "score": 1.23
+    },
+    {
+      "id": "78ed4c4faa0e",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Christmas week winter weather begins with major delays at Seattle airport, widespread power outages",
+      "url": "https://www.livenowfox.com/news/christmas-week-winter-weather-begins-major-delays-seattle-airport-widespread-power-outages",
+      "source": "LiveNOW from FOX",
+      "publishedAt": "2026-12-20T19:45:00.000Z",
+      "latestAt": "2026-12-20T19:45:00.000Z",
+      "firstSeenAt": "2026-12-21T04:03:32.610Z",
+      "outlets": 1,
+      "outletNames": [
+        "LiveNOW from FOX"
+      ],
+      "score": 1.21
     },
     {
       "id": "03afd976be2d",
@@ -1155,22 +1228,6 @@
       "outlets": 1,
       "outletNames": [
         "Telangana Today"
-      ],
-      "score": 1
-    },
-    {
-      "id": "784decfe3f67",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Xcel says power outage likely in foothills for high winds Monday",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQzFkWE1QczFSdFVCaDBBa0xOaE9jaHZVUWZPbEJuWHU4SngyZUFCOU8yQzRnQzRvQ20xcmw3OHg0WklHMVh1Z1p0ODNEWnJlOUppS2VaVTBTbGlWVlpZMUxpRUp1MF9fM1JkemQ5S0p5RGpIYVRvZWpnMGY3WHFHbGc3QzNEaVZBT3pRNDdxanBrVjFqUFBneFVOdjVfeF9hS1JHSWNJeUpJZw?oc=5",
-      "source": "Denver Gazette",
-      "publishedAt": "2026-12-21T02:45:56.000Z",
-      "latestAt": "2026-12-21T02:45:56.000Z",
-      "firstSeenAt": "2026-12-21T03:03:28.630Z",
-      "outlets": 1,
-      "outletNames": [
-        "Denver Gazette"
       ],
       "score": 1
     },
@@ -1363,54 +1420,6 @@
       "outlets": 1,
       "outletNames": [
         "CityNews Calgary"
-      ],
-      "score": 1
-    },
-    {
-      "id": "bf107018b7ce",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Spanberger says hackers got into Virginia networks but took no citizen data",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjBDdDE5bDNHcmdwbGF5VnJvZ0lmdTlETHJ2OGoyNXduUlFfQU91RWlQazQ4NklFczJ1eVNmc3F4LXZLaUZWTmROY0F5UWR4NWg5NU9TYnlTczJTYTJKdjhFZFFmNW05dEkyVXJuQTVDMnBrOHZUSEFkODFZcV9WWXZxanhhQTFkeFNjbUdrUnVENm44c2tZSFdmUkE?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-20T19:17:10.000Z",
-      "latestAt": "2026-12-20T19:18:46.000Z",
-      "firstSeenAt": "2026-12-20T19:17:22.464Z",
-      "outlets": 1,
-      "outletNames": [
-        "MLQ.ai"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2ffa8a19449f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DUST Ransomware and .DUST File Recovery",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0RUxsR0xtS1NVZHFsNTQ3MVllcEZ5SEJNVl9zOW5pWHJTUUZaX1Y3cmhnRjlRY1NTR3RBLVQzSnhQdWJ2bW92MG00dUY3UEVMR3labGdJcw?oc=5",
-      "source": "Gridinsoft",
-      "publishedAt": "2026-12-20T18:35:12.000Z",
-      "latestAt": "2026-12-20T18:35:12.000Z",
-      "firstSeenAt": "2026-12-20T18:47:32.077Z",
-      "outlets": 1,
-      "outletNames": [
-        "Gridinsoft"
-      ],
-      "score": 1
-    },
-    {
-      "id": "8747cf288985",
-      "cat": "grid",
-      "kind": "news",
-      "title": "FSP puts a built-in battery inside PC power supplies for blackout survival",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVpUYWpNNEZXd2hINDNTOUFLaW5LTHEtMlhaRmlJcmRHY2hsV3dvanZwbjNkbVBiUGNpejhmaE90bWlHdGZ6bFpab0hqWXJkLVF0SVlWa3hlU0o4MU5mOWtBTnhZdUt1RDNMcTR5X2FIZnVtT2xCaFBud3dSYzlweTlfS1ozYlZ3dEZ2YjVlUTZ6dUh6MG42dy1LdU42Z19VRUthTzJR?oc=5",
-      "source": "news.lavx.hu",
-      "publishedAt": "2026-12-20T18:30:35.000Z",
-      "latestAt": "2026-12-20T18:30:35.000Z",
-      "firstSeenAt": "2026-12-20T18:47:32.077Z",
-      "outlets": 1,
-      "outletNames": [
-        "news.lavx.hu"
       ],
       "score": 1
     },
@@ -1643,6 +1652,22 @@
       "score": 0.87
     },
     {
+      "id": "2b18408b9ba6",
+      "cat": "sun",
+      "kind": "news",
+      "title": "A Slow-Moving Solar Eruption Could Brush Past Earth And Ignite The Northern Lights: Here's When to Watch!",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96R0dTTkg2YjdDZzRRbV96UDlwcloybUk5VWp2eTVyNkVPVldfMFlFWFJabzdIZDltWHNsZllneXQ0SXZBdmtKb0h2Q2ZlT0pfY004X2lReDUxbE9IVkZ4YUg3MlBsX2pTNnZoSGlabnY?oc=5",
+      "source": "The Daily Galaxy",
+      "publishedAt": "2026-12-20T19:46:00.000Z",
+      "latestAt": "2026-12-20T19:46:00.000Z",
+      "firstSeenAt": "2026-12-21T04:03:32.610Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Daily Galaxy"
+      ],
+      "score": 0.86
+    },
+    {
       "id": "d2981af08a20",
       "cat": "ai",
       "kind": "news",
@@ -1705,23 +1730,7 @@
         "The Manila Times"
       ],
       "score": 0.81
-    },
-    {
-      "id": "9f286fb65313",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Scientists Track Solar Storm Risks as Aurora Forecasts Remain Uncertain",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RNHlSWWJZT1g4aUp4UVVjSmJlWDYtQWl5WUlLTkVVbnZYRlFkbjAwMUZYcHh6Tjg3YXZaV2R1Z2tHYWd5NjRlWVBoTThYQzJuQ1JYeWdGa3U2RFRNSk8tWDZsb3ZCMXU3LXF0ci1GQQ?oc=5",
-      "source": "cwibc.co.id",
-      "publishedAt": "2026-12-20T15:05:13.000Z",
-      "latestAt": "2026-12-20T15:05:13.000Z",
-      "firstSeenAt": "2026-12-21T02:43:21.616Z",
-      "outlets": 1,
-      "outletNames": [
-        "cwibc.co.id"
-      ],
-      "score": 0.81
     }
   ],
-  "updatedAt": "2026-12-21T03:48:34.140Z"
+  "updatedAt": "2026-12-21T04:03:32.610Z"
 }
