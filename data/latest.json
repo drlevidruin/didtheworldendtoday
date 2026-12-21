@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-21T09:34:32.172Z",
+  "buildTime": "2026-12-21T09:45:48.455Z",
   "etDate": "2026-12-21",
-  "etStamp": "2026-12-21 04:34 ET",
+  "etStamp": "2026-12-21 04:45 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,14 +46,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1032,
-  "lastSuccessAt": "2026-12-21T09:34:32.172Z",
+  "headlinesRead": 1005,
+  "lastSuccessAt": "2026-12-21T09:45:48.455Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 15,
+    "flights": 14,
     "hacks": 39,
     "weather": 4,
-    "ai": 3,
+    "ai": 4,
     "grid": 13,
     "earth": 4,
     "germs": 4,
@@ -183,15 +183,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 755,
-      "error": null,
-      "lastOkAt": "2026-12-21T09:34:32.172Z"
+      "count": 727,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 24 of 26 queries)",
+      "lastOkAt": "2026-12-21T09:45:48.455Z"
     },
     "bing": {
       "ok": true,
       "count": 241,
       "error": null,
-      "lastOkAt": "2026-12-21T09:34:32.172Z"
+      "lastOkAt": "2026-12-21T09:45:48.455Z"
     },
     "gdelt": {
       "ok": false,
@@ -201,39 +201,39 @@
     },
     "hn": {
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-21T09:34:32.172Z"
+      "lastOkAt": "2026-12-21T09:45:48.455Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T09:34:32.172Z"
+      "lastOkAt": "2026-12-21T09:45:48.455Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T09:34:32.172Z"
+      "lastOkAt": "2026-12-21T09:45:48.455Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T09:34:32.172Z"
+      "lastOkAt": "2026-12-21T09:45:48.455Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T09:34:32.172Z"
+      "lastOkAt": "2026-12-21T09:45:48.455Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T09:34:32.172Z"
+      "lastOkAt": "2026-12-21T09:45:48.455Z"
     },
     "x": {
       "ok": true,
@@ -246,13 +246,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T09:34:32.172Z"
+      "lastOkAt": "2026-12-21T09:45:48.455Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-21T09:34:32.172Z"
+      "lastOkAt": "2026-12-21T09:45:48.455Z"
     }
   },
   "stories": [
@@ -1381,6 +1381,22 @@
       "score": 1.44
     },
     {
+      "id": "c13bad4e79dd",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "News - MetLife reports major data breach exposing customer data",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUC1FZXhidWlCdkM3ODBKbjRjUHNlODdXSmVFZnF3eU9fZjROdU9fc0ZHNUhrTUY3YnA2Uk4wT0JlZ0NVMEgzU2ZERHU2RFBmTmJiSkRZd2dLVHdienE4dk82WGVGLTV1MnlvZ3BKS2FZWkhEWC03YzNCS0lzTEJSMDJHUDBkX09yYUM1QXphZzFiYWlDOUE?oc=5",
+      "source": "teiss",
+      "publishedAt": "2026-12-21T09:33:39.000Z",
+      "latestAt": "2026-12-21T09:33:39.000Z",
+      "firstSeenAt": "2026-12-21T09:45:48.455Z",
+      "outlets": 1,
+      "outletNames": [
+        "teiss"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "f248efe2768e",
       "cat": "grid",
       "kind": "news",
@@ -1525,22 +1541,6 @@
       "score": 1.37
     },
     {
-      "id": "9c2a2b97a7ed",
-      "cat": "flights",
-      "kind": "news",
-      "title": "L3Harris says 'incompatibility' between routers led to nationwide ground stop",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGtjY3IxYlVRU2pCczd2SWZiQVJtSWhBc0NVdlA1b2ZqUDhUdjZYWndJMTdoTVNFWmsyYUV2SWdPN1NLUVdKRnQ5LXBuekN0TW12Y09vaHBVYW9DeTU1N0lrbUhYajRXd3JMM203c2tBZ1hXRnEtcUpVRTY3c3pXSWU5dVVOU0ZqTTVyVXdqb2tvbGJ0dWlKNlEtbDJlbUszenNNeS1MUlhIOTRkMmdTS2JJSm5MeFNfdlRIeGpR?oc=5",
-      "source": "13wham.com",
-      "publishedAt": "2026-12-20T09:39:21.000Z",
-      "latestAt": "2026-12-20T21:16:43.000Z",
-      "firstSeenAt": "2026-12-20T10:46:08.733Z",
-      "outlets": 1,
-      "outletNames": [
-        "13wham.com"
-      ],
-      "score": 1.37
-    },
-    {
       "id": "7a32fc6c258f",
       "cat": "flights",
       "kind": "news",
@@ -1651,22 +1651,6 @@
         "Digit on MSN"
       ],
       "score": 1.18
-    },
-    {
-      "id": "7b053f7d8965",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Coles ramps up nationwide deliveries as Woolworths cyber attack triggers shopping rush",
-      "url": "https://www.news.com.au/finance/business/retail/coles-ramps-up-nationwide-deliveries-as-woolworths-cyber-attack-triggers-shopping-rush/news-story/a66cbb0290f46184b3a990d1d9c1847e",
-      "source": "news.com.au",
-      "publishedAt": "2026-12-20T15:29:00.000Z",
-      "latestAt": "2026-12-20T15:29:00.000Z",
-      "firstSeenAt": "2026-12-21T02:43:21.616Z",
-      "outlets": 1,
-      "outletNames": [
-        "news.com.au"
-      ],
-      "score": 1.14
     },
     {
       "id": "cdd5ee2a2c5b",
@@ -1893,22 +1877,6 @@
       "score": 0.92
     },
     {
-      "id": "0b1700f6883f",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Ackman’s Pershing Square on Track for Worst Performance in 10 Years as Key Stocks Plunge",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUVAxY0VkSHVaOGhHTzFmMGV0U2luY0FkdnZLVU1MSl9wS2VueGcxVG9tcjFvT08xTXFhQ3RYb2IwMnFlMzF6cGx0amVseTM3ZEZON2QzNWMwT3VCdHN6MDltV3VNT3JCanpQUjQ0MS1WQVVfeU1RNWR2MHJiYzQ0ZTZpbkVQQy1ISDlUd1dhVVNfR2gwNlBFMjRYTE9wZDZnQTJGSVpEa1FMR0pybG5RMkM3OFQyT21mMnlTaGRqTUtaNThnQWtkZEtLZ3huZzE2RmR3?oc=5",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-20T20:30:07.000Z",
-      "latestAt": "2026-12-20T20:30:07.000Z",
-      "firstSeenAt": "2026-12-21T01:48:15.694Z",
-      "outlets": 1,
-      "outletNames": [
-        "Benzinga"
-      ],
-      "score": 0.91
-    },
-    {
       "id": "cfbde76338af",
       "cat": "space",
       "kind": "news",
@@ -1971,6 +1939,38 @@
         "Southend Echo"
       ],
       "score": 0.85
+    },
+    {
+      "id": "0b1700f6883f",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Ackman’s Pershing Square on track for worst performance in 10 years as key stocks plunge",
+      "url": "https://www.msn.com/en-us/money/top-stocks/ackman-s-pershing-square-on-track-for-worst-performance-in-10-years-as-key-stocks-plunge/ar-AA2k00zk",
+      "source": "Benzinga on MSN",
+      "publishedAt": "2026-12-20T12:30:07.000Z",
+      "latestAt": "2026-12-20T20:30:07.000Z",
+      "firstSeenAt": "2026-12-21T01:48:15.694Z",
+      "outlets": 1,
+      "outletNames": [
+        "Benzinga"
+      ],
+      "score": 0.78
+    },
+    {
+      "id": "e3eefc9a9944",
+      "cat": "ai",
+      "kind": "news",
+      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-20T17:20:00.000Z",
+      "latestAt": "2026-12-20T17:20:00.000Z",
+      "firstSeenAt": "2026-12-21T09:45:48.455Z",
+      "outlets": 1,
+      "outletNames": [
+        "CNBC"
+      ],
+      "score": 0.73
     },
     {
       "id": "2c189ab4d390",
