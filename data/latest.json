@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-22T18:09:49.842Z",
+  "buildTime": "2026-12-22T18:25:05.565Z",
   "etDate": "2026-12-22",
-  "etStamp": "2026-12-22 13:09 ET",
+  "etStamp": "2026-12-22 13:25 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -46,16 +46,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1354,
-  "lastSuccessAt": "2026-12-22T18:09:49.842Z",
+  "headlinesRead": 1359,
+  "lastSuccessAt": "2026-12-22T18:25:05.565Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 18,
-    "flights": 5,
+    "internet": 20,
+    "flights": 4,
     "hacks": 35,
     "germs": 4,
     "markets": 4,
-    "weather": 8,
+    "weather": 7,
     "grid": 14,
     "animals": 4,
     "earth": 4,
@@ -177,80 +177,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1037,
+      "count": 1043,
       "error": null,
-      "lastOkAt": "2026-12-22T18:09:49.842Z"
+      "lastOkAt": "2026-12-22T18:25:05.565Z"
     },
     "bing": {
       "ok": true,
       "count": 282,
       "error": null,
-      "lastOkAt": "2026-12-22T18:09:49.842Z"
+      "lastOkAt": "2026-12-22T18:25:05.565Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-22T10:08:23.480Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-22T18:09:49.842Z"
+      "lastOkAt": "2026-12-22T18:25:05.565Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T18:09:49.842Z"
+      "lastOkAt": "2026-12-22T18:25:05.565Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T18:09:49.842Z"
+      "lastOkAt": "2026-12-22T18:25:05.565Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T18:09:49.842Z"
+      "lastOkAt": "2026-12-22T18:25:05.565Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T18:09:49.842Z"
+      "lastOkAt": "2026-12-22T18:25:05.565Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T18:09:49.842Z"
+      "lastOkAt": "2026-12-22T18:25:05.565Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T18:09:49.842Z"
+      "lastOkAt": "2026-12-22T18:09:49.842Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T18:09:49.842Z"
+      "lastOkAt": "2026-12-22T18:25:05.565Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T18:09:49.842Z"
+      "lastOkAt": "2026-12-22T18:25:05.565Z"
     }
   },
   "stories": [
@@ -405,7 +406,7 @@
       "url": "https://www.newsweek.com/xbox-outage-latest-updates-sign-in-12852452",
       "source": "Newsweek",
       "publishedAt": "2026-12-22T06:52:00.000Z",
-      "latestAt": "2026-12-22T08:25:00.000Z",
+      "latestAt": "2026-12-22T08:58:00.000Z",
       "firstSeenAt": "2026-12-22T14:54:13.582Z",
       "outlets": 3,
       "outletNames": [
@@ -636,6 +637,26 @@
       "score": 2.22
     },
     {
+      "id": "5537f695f125",
+      "cat": "weather",
+      "kind": "news",
+      "title": "TIMELINE: Severe storms with threat of tornadoes and hail Tuesday, snow possible afterward",
+      "url": "https://www.koco.com/article/oklahoma-weather-tornado-hail-storm-snow-tuesday/74769636",
+      "source": "KOCO 5 News",
+      "publishedAt": "2026-12-22T04:10:00.000Z",
+      "latestAt": "2026-12-22T17:08:00.000Z",
+      "firstSeenAt": "2026-12-22T12:38:52.119Z",
+      "outlets": 3,
+      "outletNames": [
+        "KOCO 5 News",
+        "KOCO",
+        "Yahoo"
+      ],
+      "score": 2.22,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
+    },
+    {
       "id": "e1c938be23e3",
       "cat": "internet",
       "kind": "news",
@@ -775,25 +796,6 @@
       "score": 1.73,
       "quiet": true,
       "quietReason": "headline mentions tsunami"
-    },
-    {
-      "id": "5537f695f125",
-      "cat": "weather",
-      "kind": "news",
-      "title": "TIMELINE: Severe storms with threat of tornadoes and hail Tuesday, snow possible afterward",
-      "url": "https://www.koco.com/article/oklahoma-weather-tornado-hail-storm-snow-tuesday/74769636",
-      "source": "KOCO 5 News",
-      "publishedAt": "2026-12-22T04:10:00.000Z",
-      "latestAt": "2026-12-22T12:59:00.000Z",
-      "firstSeenAt": "2026-12-22T12:38:52.119Z",
-      "outlets": 2,
-      "outletNames": [
-        "KOCO 5 News",
-        "KOCO"
-      ],
-      "score": 1.72,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "c6667ea00e04",
@@ -1054,6 +1056,23 @@
       "score": 1.82
     },
     {
+      "id": "d5cce53081e6",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Xbox Live and Xbox Cloud Gaming hit by widespread outage",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEtvVThXV3dCMlUzazEzeFdpM0FGZDd6V21udVlxbDA3WVgxcm9aeDhvbnVCLWM0dFRxR2hyeHlCY3gxaHZrdU9BRDFaY2ktTDJZeElZZF9NZldzQ0FJSXhndmtwZVczTGM1Ti1HTVB3Q0FPOUxIMEhOeWQxSnNUanVBaGJxd1REemRUWnZ1OXpHd2E5Y2VHMDYtM1czdXlMNzhZ?oc=5",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-22T12:21:00.000Z",
+      "latestAt": "2026-12-22T12:39:54.000Z",
+      "firstSeenAt": "2026-12-22T18:25:05.565Z",
+      "outlets": 2,
+      "outletNames": [
+        "Notebookcheck",
+        "News9live"
+      ],
+      "score": 1.8
+    },
+    {
       "id": "cbe3cbc033fc",
       "cat": "grid",
       "kind": "news",
@@ -1307,6 +1326,22 @@
         "Jackson Hole News&Guide"
       ],
       "score": 1.45
+    },
+    {
+      "id": "21fd1b2e7f2d",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft Xbox suffers major outage ahead of Christmas, halting logins",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNenZsQTBkNE9na2M1bFJCdmx2TmJsSy1RT2JXZl9qc2MwWkNDX0YtbHc3MVB2Vnp2dEdiMXlFaVlFWV9zWl9MWlU4MmZKQjdsQWFiNkZiX2lRT2RyYXk1U3NIbGMtTFFidUQ3OXk2RlpocWZSZmZzR1kzRElGa3RyWjJXM2tQempZMVo5Uzh4eDBHZWkxTmZJMWtscTJ0NXJ2bTFyeVFjdXBDZDB0NVktUnNsbUJWRnMwS2RpUXl3?oc=5",
+      "source": "The Standard (HK)",
+      "publishedAt": "2026-12-22T18:16:52.000Z",
+      "latestAt": "2026-12-22T18:16:52.000Z",
+      "firstSeenAt": "2026-12-22T18:25:05.565Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Standard (HK)"
+      ],
+      "score": 1.4
     },
     {
       "id": "f01b6a2ec470",
@@ -1693,18 +1728,18 @@
       "score": 1.27
     },
     {
-      "id": "4753f561f96b",
-      "cat": "weather",
+      "id": "ba4f5bba0e61",
+      "cat": "internet",
       "kind": "news",
-      "title": "South Florida faces a Christmas weather roller coaster with near-record heat, rain and storms",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMkc1ODA0SUlIa0V3Q0xsTy1pQWxFdXZwcHFudkVjQ012Y08ta3NYS1pIeC1BZ1d1WDhKWVZUckZuOFJkcFUyYTRaN1Q4TXdaeVhzNWRQV1dHSng1RVBoQThMMnIzc0p6Rk9WUVJCblJ3alVydGtNRlV2dlJ0R1lDVFExSU5saFJvb2ZBV2RjZkkyamFaWjQzM2kyQzU5bE1M?oc=5",
-      "source": "CBS News",
-      "publishedAt": "2026-12-22T11:31:00.000Z",
-      "latestAt": "2026-12-22T11:31:00.000Z",
-      "firstSeenAt": "2026-12-22T17:40:07.638Z",
+      "title": "Xbox Investigates Global Outage Affecting Live, Cloud Gaming and PC App",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDF6RV8tZzVJOXFRaTI2dTdjN3doeHFfbTE3bEVscXg3YXRlMWxPXzBLVXpqQjlHVDJfYVlnbWpNUUx0TkplTG1BS012eDJydFZIMExIV3ZfZVdkQTQ5REVwNFJJSkxBbFdNcFhab0ZkYW1CanMzLUJNUXFnOFhwUjg4QnJHeVV2WkVzaVQ3Z2w3WUNWUUc0?oc=5",
+      "source": "gadget.qoo10.co.id",
+      "publishedAt": "2026-12-22T12:23:35.000Z",
+      "latestAt": "2026-12-22T12:23:35.000Z",
+      "firstSeenAt": "2026-12-22T18:25:05.565Z",
       "outlets": 1,
       "outletNames": [
-        "CBS News"
+        "gadget.qoo10.co.id"
       ],
       "score": 1.26
     },
@@ -1774,52 +1809,20 @@
       "score": 1.16
     },
     {
-      "id": "75bb0730c4f3",
+      "id": "4753f561f96b",
       "cat": "weather",
       "kind": "news",
-      "title": "Tuesday forecast: Record highs possible for Chicagoland as unseasonably warm air moves in before Christmas",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56NkRKN1ZnM3haa1ZPNG1CallOVDBUdElKVWFIdEwyVHVMUXNVakxUQUZoVml1UWxsdFFhMmtnVzg2NF9DSG85aXNBaHlhR1VwS2R6WDRVSzRpUWNBVmt2Mk1tV3ZWSDNFR0dv0gFwQVVfeXFMT1gwZmZ1aGRsSU1Odkc4WEllekZQQ0hwanc5cjZNeDRzd1ROcElNc04xSjFHRldTNTJ1TWV5eDBJNFR3X0o2TDlfWUpZUHZuWWt4SUhlUm9Ud3YxTUJyR3AyY3JnVk5SWUptdWFWZEtFYQ?oc=5",
-      "source": "WGN-TV",
-      "publishedAt": "2026-12-22T02:15:06.000Z",
-      "latestAt": "2026-12-22T02:15:06.000Z",
-      "firstSeenAt": "2026-12-22T18:09:49.842Z",
-      "outlets": 1,
-      "outletNames": [
-        "WGN-TV"
-      ],
-      "score": 1.03
-    },
-    {
-      "id": "48758d6a7fca",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Major IT outage at HUG: \"All the truly urgent services have been restored\"",
-      "url": "https://www.letemps.ch/en/switzerland/geneva/major-it-outage-at-hug-all-the-truly-urgent-services-have-been-restored",
-      "source": "Le Temps",
-      "publishedAt": "2026-12-22T01:37:00.000Z",
-      "latestAt": "2026-12-22T01:37:00.000Z",
+      "title": "South Florida faces a Christmas weather roller coaster with near-record heat, rain and storms",
+      "url": "https://www.cbsnews.com/miami/news/south-florida-weather-christmas-eve-day-rain-storms-record-heat/",
+      "source": "CBS News",
+      "publishedAt": "2026-12-22T03:32:00.000Z",
+      "latestAt": "2026-12-22T11:31:00.000Z",
       "firstSeenAt": "2026-12-22T17:40:07.638Z",
       "outlets": 1,
       "outletNames": [
-        "Le Temps"
+        "CBS News"
       ],
-      "score": 1.03
-    },
-    {
-      "id": "61c863897a97",
-      "cat": "flights",
-      "kind": "news",
-      "title": "The FAA outage and the cable plant inside the building",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNME1WaVBSZzNjbkY4OC1TWVQ1UVd5TTZaLWJqdU9BaGRscGJuZmx5aHczZU9XVTdoOXItQlZ6N203NW5ZMDhHREdVU3JXSVJqdWVveGpCS2JLcEFKc243dDZVdnR2eTYxT29QX0hRRU0yRlZnUzRvVTVBdE9qR0hkS2owTDJSLXowWllTLW9VTGVkRzhFMkJ2aWptdVl1MkRmVngtZUFFRnB6bk9T?oc=5",
-      "source": "Lightwave Online",
-      "publishedAt": "2026-12-22T17:47:16.000Z",
-      "latestAt": "2026-12-22T17:47:55.000Z",
-      "firstSeenAt": "2026-12-22T17:55:10.720Z",
-      "outlets": 1,
-      "outletNames": [
-        "Lightwave Online"
-      ],
-      "score": 1
+      "score": 1.07
     },
     {
       "id": "ea0970e65df3",
