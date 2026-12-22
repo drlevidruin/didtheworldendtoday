@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-22T03:07:18.404Z",
+  "buildTime": "2026-12-22T03:22:16.634Z",
   "etDate": "2026-12-21",
-  "etStamp": "2026-12-21 22:07 ET",
+  "etStamp": "2026-12-21 22:22 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -47,12 +47,12 @@
     "score": 94
   },
   "headlinesRead": 1300,
-  "lastSuccessAt": "2026-12-22T03:07:18.404Z",
+  "lastSuccessAt": "2026-12-22T03:22:16.634Z",
   "rollingFallback": false,
   "cats": {
     "flights": 8,
-    "weather": 4,
-    "hacks": 43,
+    "weather": 5,
+    "hacks": 42,
     "animals": 4,
     "grid": 15,
     "germs": 4,
@@ -178,80 +178,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1006,
+      "count": 1002,
       "error": null,
-      "lastOkAt": "2026-12-22T03:07:18.404Z"
+      "lastOkAt": "2026-12-22T03:22:16.634Z"
     },
     "bing": {
       "ok": true,
-      "count": 260,
+      "count": 264,
       "error": null,
-      "lastOkAt": "2026-12-22T03:07:18.404Z"
+      "lastOkAt": "2026-12-22T03:22:16.634Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-22T02:37:09.561Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-22T03:07:18.404Z"
+      "lastOkAt": "2026-12-22T03:22:16.634Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T03:07:18.404Z"
+      "lastOkAt": "2026-12-22T03:22:16.634Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T03:07:18.404Z"
+      "lastOkAt": "2026-12-22T03:22:16.634Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T03:07:18.404Z"
+      "lastOkAt": "2026-12-22T03:22:16.634Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T03:07:18.404Z"
+      "lastOkAt": "2026-12-22T03:22:16.634Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T03:07:18.404Z"
+      "lastOkAt": "2026-12-22T03:22:16.634Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T03:07:18.404Z"
+      "lastOkAt": "2026-12-22T03:07:18.404Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T03:07:18.404Z"
+      "lastOkAt": "2026-12-22T03:22:16.634Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T03:07:18.404Z"
+      "lastOkAt": "2026-12-22T03:22:16.634Z"
     }
   },
   "stories": [
@@ -544,6 +545,27 @@
       "score": 3.02
     },
     {
+      "id": "3076393825a4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kansas Gov. Kelly issues disaster declaration after AI-driven cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWhxekxXTUhPb1ljT3dFVi1EeklqdllLRWUwcW9TeXAtaWc0R09yc2R4RW93c2N2NkRiUXBNclQ1VFJDUGswR3BacndnT2gzTmk5LU92cXQwd1BQWDJqeG1vVExFdnZjR2M1NkF5TnhnSUJYVnlLdWY4ZE92QXZ5UGZ6cU5OUnd4N3oxR3RhQ1BXaU50T3M1YmpYNWFsclhmQVRTSDllUUp1NFF0Y0E?oc=5",
+      "source": "KSHB 41 Kansas City",
+      "publishedAt": "2026-12-21T16:58:00.000Z",
+      "latestAt": "2026-12-21T23:13:00.000Z",
+      "firstSeenAt": "2026-12-22T03:22:16.634Z",
+      "outlets": 6,
+      "outletNames": [
+        "KSHB 41 Kansas City",
+        "KWCH",
+        "KZTV10",
+        "DysruptionHub",
+        "FOX4KC.com",
+        "WIBW"
+      ],
+      "score": 2.96
+    },
+    {
       "id": "fad4bcfa5e99",
       "cat": "hacks",
       "kind": "news",
@@ -564,25 +586,6 @@
         "Pioneer Press"
       ],
       "score": 2.84
-    },
-    {
-      "id": "7ebaacdea5f6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Microsoft CEO Satya Nadella warns costs of defending against AI hackers could impose ‘permanent tax on the world’",
-      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-warns-183841863.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-21T10:38:00.000Z",
-      "latestAt": "2026-12-21T18:38:00.000Z",
-      "firstSeenAt": "2026-12-21T19:31:44.808Z",
-      "outlets": 4,
-      "outletNames": [
-        "Yahoo Finance",
-        "New York Post",
-        "AOL",
-        "Android Headlines on MSN"
-      ],
-      "score": 2.56
     },
     {
       "id": "85c2478cb1d7",
@@ -843,6 +846,25 @@
         "cwibc.co.id"
       ],
       "score": 1.39
+    },
+    {
+      "id": "7ebaacdea5f6",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Microsoft CEO Satya Nadella warns costs of defending against AI hackers could impose ‘permanent tax on the world’",
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-warns-183841863.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-21T10:38:00.000Z",
+      "latestAt": "2026-12-21T18:38:00.000Z",
+      "firstSeenAt": "2026-12-21T19:31:44.808Z",
+      "outlets": 4,
+      "outletNames": [
+        "Yahoo Finance",
+        "New York Post",
+        "AOL",
+        "Android Headlines on MSN"
+      ],
+      "score": 2.56
     },
     {
       "id": "d951b159688d",
@@ -1235,23 +1257,6 @@
       "outletNames": [
         "The Citizen-Times",
         "The Asheville Citizen Times"
-      ],
-      "score": 1.72
-    },
-    {
-      "id": "0f156a1fc374",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Eurostar suffers cyberattack affecting customer data",
-      "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/",
-      "source": "Politico Europe",
-      "publishedAt": "2026-12-21T03:22:00.000Z",
-      "latestAt": "2026-12-21T11:22:00.000Z",
-      "firstSeenAt": "2026-12-21T11:49:46.190Z",
-      "outlets": 2,
-      "outletNames": [
-        "Politico Europe",
-        "POLITICO.eu"
       ],
       "score": 1.72
     },
@@ -1671,6 +1676,24 @@
       "score": 1.23
     },
     {
+      "id": "662ce2f62965",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Texas Panhandle faces record heat, critical fire danger as cold front nears",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMlc2LTJwMWNyM1VYZ0RTR0FCN05tazJMaGxtekFMVnpNS3JNcFhMVEstWkRZeXMzOTEyWnJvNXZKd2xMbU1YZDZBTDdQWXBLRFk5S3pITXFjRjdrZVFCd1BlU0tQZW9maTZkbzdoaWpxeFV5aERpZFpmVDZJN19pUHlLNFlxYmREWGtZOENCVjd6TDZhbG83R0JXTlVKLWgwdUNyd2Y0akx5S2ExWk9YRVBmV2lSZzRmRDJrQkRRaVQxWDJJ?oc=5",
+      "source": "KVII",
+      "publishedAt": "2026-12-21T14:48:35.000Z",
+      "latestAt": "2026-12-21T14:48:35.000Z",
+      "firstSeenAt": "2026-12-22T03:22:16.634Z",
+      "outlets": 1,
+      "outletNames": [
+        "KVII"
+      ],
+      "score": 1.11,
+      "quiet": true,
+      "quietReason": "headline mentions fire"
+    },
+    {
       "id": "dae58452a8f9",
       "cat": "hacks",
       "kind": "news",
@@ -1685,22 +1708,6 @@
         "Engadget"
       ],
       "score": 1.03
-    },
-    {
-      "id": "c218bb3ea729",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers post AI-generated fake fixes on GitHub to distribute malware",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdWhGNU81WmNwTlk5M1ZNRDAyZ2ktREtfNGh0QVhCZVVjaWFDWnd3TDBnNzZxRVJSNmRFYmNRZFlSVjVWTHVpMHoyUV9md2lUTzV1UDBjRFQyeGpkdEhUVkxUMjVaUDUzaEV0WWtzRlF6dWRqRUJKWTBpYU4xR3FQZVJLWGhkRGpGNlp0Y0pEYWhNdlJETWk5NE1LaXNZOUFUYUlMZ1JhUXVtWUc5RFBGbmItSU9OYjhJYnhqVWdwd05HRG5uNkhSb3F3MnNNYXYwNTBSSE14NVpEckdpUDNNYXhReFl6dzB2SFVsS1pR0gG-AUFVX3lxTFBic29pamUwYmRWcnNvc3FZNEZUQmpEOUNhUlRjYjBVRmhvcHVyTDhTblBQSnAtdlY0WnJqQjF3by05Tk1zOTJZS1E1SE5oMTY0WUk4YlB0ci13dXN5OXRyYnZBZmRYSmRxam50WEtGcE9sRG1Sbi1YTEVkSDlHcGVkV24zeXFreGlkcGt0LWFyTjU5eXZOVlhxRU9oSzgxYmgzajJHTWNka0NDS2VIUjJGVWZTYjBYamNPY21zeWc?oc=5",
-      "source": "TechGig",
-      "publishedAt": "2026-12-22T03:00:25.000Z",
-      "latestAt": "2026-12-22T03:00:25.000Z",
-      "firstSeenAt": "2026-12-22T03:07:18.404Z",
-      "outlets": 1,
-      "outletNames": [
-        "TechGig"
-      ],
-      "score": 1
     },
     {
       "id": "2a119863524e",
