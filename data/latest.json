@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-22T14:39:13.386Z",
+  "buildTime": "2026-12-22T14:54:13.582Z",
   "etDate": "2026-12-22",
-  "etStamp": "2026-12-22 09:39 ET",
+  "etStamp": "2026-12-22 09:54 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -45,19 +45,19 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1278,
-  "lastSuccessAt": "2026-12-22T14:39:13.386Z",
+  "headlinesRead": 314,
+  "lastSuccessAt": "2026-12-22T14:54:13.582Z",
   "rollingFallback": false,
   "cats": {
+    "internet": 19,
     "flights": 4,
-    "hacks": 38,
-    "internet": 22,
+    "hacks": 39,
     "grid": 11,
     "animals": 4,
     "germs": 4,
     "markets": 4,
     "earth": 4,
-    "weather": 4,
+    "weather": 6,
     "ai": 1,
     "space": 2,
     "sun": 2
@@ -181,58 +181,58 @@
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 962,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-22T14:39:13.386Z"
     },
     "bing": {
       "ok": true,
-      "count": 280,
+      "count": 279,
       "error": null,
-      "lastOkAt": "2026-12-22T14:39:13.386Z"
+      "lastOkAt": "2026-12-22T14:54:13.582Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-22T10:08:23.480Z"
     },
     "hn": {
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-22T14:39:13.386Z"
+      "lastOkAt": "2026-12-22T14:54:13.582Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T14:39:13.386Z"
+      "lastOkAt": "2026-12-22T14:54:13.582Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T14:39:13.386Z"
+      "lastOkAt": "2026-12-22T14:54:13.582Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T14:39:13.386Z"
+      "lastOkAt": "2026-12-22T14:54:13.582Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T14:39:13.386Z"
+      "lastOkAt": "2026-12-22T14:54:13.582Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T14:39:13.386Z"
+      "lastOkAt": "2026-12-22T14:54:13.582Z"
     },
     "x": {
       "ok": true,
@@ -245,16 +245,43 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T14:39:13.386Z"
+      "lastOkAt": "2026-12-22T14:54:13.582Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T14:39:13.386Z"
+      "lastOkAt": "2026-12-22T14:54:13.582Z"
     }
   },
   "stories": [
+    {
+      "id": "9681bcac5a06",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Xbox Live Reports ‘Major Outage’ Preventing Users From Signing In",
+      "url": "https://variety.com/2026/digital/news/xbox-live-major-outage-1236982521/",
+      "source": "Variety",
+      "publishedAt": "2026-12-22T04:16:00.000Z",
+      "latestAt": "2026-12-22T14:36:48.000Z",
+      "firstSeenAt": "2026-12-22T13:38:59.179Z",
+      "outlets": 12,
+      "outletNames": [
+        "Variety",
+        "Android Authority",
+        "Forbes",
+        "Plataforma Media",
+        "powerupgaming.co.uk",
+        "CBS News",
+        "The Independent on MSN",
+        "Yahoo News UK",
+        "MySA",
+        "Windows Report",
+        "Men's Journal",
+        "WGN-TV"
+      ],
+      "score": 5.42
+    },
     {
       "id": "sig:faa-stop:SEA:2026-12-22",
       "cat": "flights",
@@ -373,24 +400,6 @@
       "score": 3.15
     },
     {
-      "id": "9681bcac5a06",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Xbox Live Reports ‘Major Outage’ Preventing Users From Signing In",
-      "url": "https://variety.com/2026/digital/news/xbox-live-major-outage-1236982521/",
-      "source": "Variety",
-      "publishedAt": "2026-12-22T05:29:00.000Z",
-      "latestAt": "2026-12-22T14:34:00.000Z",
-      "firstSeenAt": "2026-12-22T13:38:59.179Z",
-      "outlets": 3,
-      "outletNames": [
-        "Variety",
-        "Android Authority",
-        "Forbes"
-      ],
-      "score": 3.13
-    },
-    {
       "id": "b864abc2c4d2",
       "cat": "hacks",
       "kind": "news",
@@ -409,21 +418,21 @@
       "score": 3.12
     },
     {
-      "id": "2586dd619864",
+      "id": "a3a5fd2ce182",
       "cat": "internet",
       "kind": "news",
-      "title": "Xbox Live suffers major global outage, leaving players unable to sign in or play games",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWUlySzFTT1JtYnZFbzhrMTlsVjluQ2FtbHZqbnFFbUp0V0hQOG5NQUJzTFppN29MWG53R0NYOTFTSGJwSXBkeXdMX2NlNG1BS2oyVlEwSVY2STlNSURUYkVIc25NaVRLVmZiTFlmZzNHcTRRLUd5bnVFNVctU3M4Z2RFWkh4VnZMYndfaUpqNkVPTzlDektwYnpFaldyeWlvbDBlYldCY19Ea0ljLWllWXMtMzk4TUhVTEhuZTd2QWZxSnFvSEpaR2hkTjE?oc=5",
-      "source": "Plataforma Media",
-      "publishedAt": "2026-12-22T13:58:05.000Z",
-      "latestAt": "2026-12-22T14:05:14.000Z",
-      "firstSeenAt": "2026-12-22T14:24:11.200Z",
+      "title": "Are you prepared for a major outage? There's a new checklist to help during digital disruptions",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44NGFiZDdzZElHZGJmb01xTV9YY0JNTjBEMFAtbm9GTnVxcmFLd2RQbWM1TGpfR1JOUjN4YlV3STd6T05TMlRBV1BXdkZNNWhvMlRuLXdoNVc2QQ?oc=5",
+      "source": "CBC",
+      "publishedAt": "2026-12-22T09:34:49.000Z",
+      "latestAt": "2026-12-22T10:23:03.000Z",
+      "firstSeenAt": "2026-12-22T10:08:23.480Z",
       "outlets": 2,
       "outletNames": [
-        "Plataforma Media",
-        "powerupgaming.co.uk"
+        "CBC",
+        "Yahoo News Canada"
       ],
-      "score": 2.78
+      "score": 2.77
     },
     {
       "id": "e058e3102b7b",
@@ -567,23 +576,6 @@
       "score": 2.94
     },
     {
-      "id": "a3a5fd2ce182",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Are you prepared for a major outage? There's a new checklist to help during digital disruptions",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44NGFiZDdzZElHZGJmb01xTV9YY0JNTjBEMFAtbm9GTnVxcmFLd2RQbWM1TGpfR1JOUjN4YlV3STd6T05TMlRBV1BXdkZNNWhvMlRuLXdoNVc2QQ?oc=5",
-      "source": "CBC",
-      "publishedAt": "2026-12-22T09:34:49.000Z",
-      "latestAt": "2026-12-22T10:23:03.000Z",
-      "firstSeenAt": "2026-12-22T10:08:23.480Z",
-      "outlets": 2,
-      "outletNames": [
-        "CBC",
-        "Yahoo News Canada"
-      ],
-      "score": 2.77
-    },
-    {
       "id": "a12bc10e4993",
       "cat": "hacks",
       "kind": "news",
@@ -621,21 +613,40 @@
       "score": 2.49
     },
     {
-      "id": "b1bb53363f92",
+      "id": "6941939f4dbc",
       "cat": "internet",
       "kind": "news",
-      "title": "Xbox down latest: GTA6 and Minecraft among games hit by major outage",
-      "url": "https://www.msn.com/en-us/news/other/xbox-down-latest-gta6-and-minecraft-among-games-hit-by-major-outage/ar-AA2k8ANB",
-      "source": "The Independent on MSN",
-      "publishedAt": "2026-12-22T06:23:25.000Z",
-      "latestAt": "2026-12-22T14:23:25.000Z",
-      "firstSeenAt": "2026-12-22T14:39:13.386Z",
+      "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
+      "url": "https://gamedev.net/news/7958-four-generations-of-xbox-one-game-pass-subscription-and-countless-ways-to-play/",
+      "source": "GameDev.net",
+      "publishedAt": "2026-12-22T11:20:00.000Z",
+      "latestAt": "2026-12-22T11:20:00.000Z",
+      "firstSeenAt": "2026-12-22T11:38:53.462Z",
       "outlets": 2,
       "outletNames": [
-        "The Independent on MSN",
-        "Yahoo News UK"
+        "GameDev.net",
+        "XBOX Wire"
       ],
-      "score": 2.41
+      "trending": 200,
+      "trendTerm": "xbox outage",
+      "score": 1.99
+    },
+    {
+      "id": "98b5a0980d99",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Xbox Live goes DOWN as thousands unable to play GTA 6, Fortnite and Minecraft",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQlN6UTBWcTdUeGZ5RG9Lb3NIZFBXY2Jzb01LZGE2MFFJWEZHRV85a2tLNDJyNVRsdXdpTi00bC13d3hwZkVGM1lUVnA1X2xoT3RLLVZST2hQemhDZWRrcnVYcGFfZmJWMVB6NHAzaWxVRGNVTzFzeGZLNHlVS0xfUWJPTlNyZERkNklGYmJHTQ?oc=5",
+      "source": "The Sun",
+      "publishedAt": "2026-12-22T13:29:00.000Z",
+      "latestAt": "2026-12-22T13:47:19.000Z",
+      "firstSeenAt": "2026-12-22T14:24:11.200Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Sun",
+        "The Irish Sun"
+      ],
+      "score": 1.97
     },
     {
       "id": "cbe3cbc033fc",
@@ -841,6 +852,24 @@
       "score": 1.27
     },
     {
+      "id": "d951b159688d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Oklahoma to receive nearly $1M in multistate AT&T data breach settlement",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTy1UV3dvSlM0UWxpeFAxMFZOWkEtM2JUanpERlEybEJaVXpCNkk1UEg3VHk0NDVRbzMyY0xubDZPRkk0dTZTbHVPTTMweXg5X2htREVHVnlsMGJMR3piM2JlUjNKTjdhQ2Q5NWRXcVMwbnB3U0NvdllScTNzTFdVYmhDSzZSN0R6UHhkSElxLVR5RGJpbmpHZlJyUU1IM1RC?oc=5",
+      "source": "KOKI FOX 23",
+      "publishedAt": "2026-12-21T17:02:51.000Z",
+      "latestAt": "2026-12-21T19:07:47.000Z",
+      "firstSeenAt": "2026-12-21T18:05:49.646Z",
+      "outlets": 3,
+      "outletNames": [
+        "KOKI FOX 23",
+        "The Journal Record",
+        "KRMG"
+      ],
+      "score": 2.54
+    },
+    {
       "id": "7478e0a93906",
       "cat": "hacks",
       "kind": "news",
@@ -984,25 +1013,6 @@
       "score": 2.01
     },
     {
-      "id": "6941939f4dbc",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
-      "url": "https://gamedev.net/news/7958-four-generations-of-xbox-one-game-pass-subscription-and-countless-ways-to-play/",
-      "source": "GameDev.net",
-      "publishedAt": "2026-12-22T11:20:00.000Z",
-      "latestAt": "2026-12-22T11:20:00.000Z",
-      "firstSeenAt": "2026-12-22T11:38:53.462Z",
-      "outlets": 2,
-      "outletNames": [
-        "GameDev.net",
-        "XBOX Wire"
-      ],
-      "trending": 200,
-      "trendTerm": "xbox outage",
-      "score": 1.99
-    },
-    {
       "id": "ed0ac79828a5",
       "cat": "hacks",
       "kind": "news",
@@ -1018,23 +1028,6 @@
         "marketscreener.com"
       ],
       "score": 1.98
-    },
-    {
-      "id": "98b5a0980d99",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Xbox Live goes DOWN as thousands unable to play GTA 6, Fortnite and Minecraft",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQlN6UTBWcTdUeGZ5RG9Lb3NIZFBXY2Jzb01LZGE2MFFJWEZHRV85a2tLNDJyNVRsdXdpTi00bC13d3hwZkVGM1lUVnA1X2xoT3RLLVZST2hQemhDZWRrcnVYcGFfZmJWMVB6NHAzaWxVRGNVTzFzeGZLNHlVS0xfUWJPTlNyZERkNklGYmJHTQ?oc=5",
-      "source": "The Sun",
-      "publishedAt": "2026-12-22T13:29:00.000Z",
-      "latestAt": "2026-12-22T13:47:19.000Z",
-      "firstSeenAt": "2026-12-22T14:24:11.200Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Sun",
-        "The Irish Sun"
-      ],
-      "score": 1.97
     },
     {
       "id": "4aeb678495fa",
@@ -1343,22 +1336,6 @@
       "score": 1.47
     },
     {
-      "id": "c5860e28dddc",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft investigating major outage impacting XBOX Live",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ1NVY3NQaFZMNjJ2dENYcmxkWkxiZzVBREl2N3lhTnBvR3FZS1VpTDQzT3pVdlFvSkJKZkpKejRJeU5HZExxY3BkR2RRRENxbGRENW0xVF96Rkc1aGdENG5adHRrN3gxVVZFUGQ1QllkRmc5d082YjJrTFRObUZ6MA?oc=5",
-      "source": "MySA",
-      "publishedAt": "2026-12-22T14:36:48.000Z",
-      "latestAt": "2026-12-22T14:36:48.000Z",
-      "firstSeenAt": "2026-12-22T14:39:13.386Z",
-      "outlets": 1,
-      "outletNames": [
-        "MySA"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "f01b6a2ec470",
       "cat": "internet",
       "kind": "news",
@@ -1569,22 +1546,6 @@
       "score": 1.35
     },
     {
-      "id": "fd059c29a80a",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Xbox Network is down in a major outage today; sign-in, app, and online games aren't working right now",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlFRWmx2akQxbG5rT2x6dHo3NDZlWG9ZMDBRT2w1a1QwNllCQ3FNR2hUczEtVlpxVl9FcEVzbnpsdWtUbkY4Q0QyUTJLQ2hudi0tYlptOUtCZTN3RkV4UzhERkpIUVdFQlU4d0VGWlVJSFVCYmhjYkxGNHhWRW9YeXNDUkF6LXVraWJKTVlidFppVFJkSGZ0NHFlTzB6RFVQZzRJM3BvM3g1MUw5aDNkdExLOWtDYW50MW5GLUFhQQ?oc=5",
-      "source": "Windows Report",
-      "publishedAt": "2026-12-22T12:31:21.000Z",
-      "latestAt": "2026-12-22T12:31:21.000Z",
-      "firstSeenAt": "2026-12-22T14:39:13.386Z",
-      "outlets": 1,
-      "outletNames": [
-        "Windows Report"
-      ],
-      "score": 1.35
-    },
-    {
       "id": "0984e0c02444",
       "cat": "grid",
       "kind": "news",
@@ -1716,18 +1677,18 @@
       "score": 1.24
     },
     {
-      "id": "bbce3aacf61e",
+      "id": "c9cc92b19eb0",
       "cat": "internet",
       "kind": "news",
-      "title": "Xbox is down for thousands. See which devices may be affected by the \"major outage.\"",
-      "url": "https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/",
-      "source": "CBS News",
-      "publishedAt": "2026-12-22T06:10:00.000Z",
-      "latestAt": "2026-12-22T14:10:07.000Z",
-      "firstSeenAt": "2026-12-22T14:24:11.200Z",
+      "title": "Major Xbox Outage Leaves Users Locked Out Of GTA 6, Online Games For Hours",
+      "url": "https://www.newsweek.com/xbox-outage-latest-updates-sign-in-12852452",
+      "source": "Newsweek",
+      "publishedAt": "2026-12-22T06:52:00.000Z",
+      "latestAt": "2026-12-22T06:52:00.000Z",
+      "firstSeenAt": "2026-12-22T14:54:13.582Z",
       "outlets": 1,
       "outletNames": [
-        "CBS News"
+        "Newsweek"
       ],
       "score": 1.21
     },
@@ -1746,6 +1707,22 @@
         "CBS News"
       ],
       "score": 1.21
+    },
+    {
+      "id": "48758d6a7fca",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Major IT outage at HUG: \"All the truly urgent services have been restored\"",
+      "url": "https://www.letemps.ch/en/switzerland/geneva/major-it-outage-at-hug-all-the-truly-urgent-services-have-been-restored",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-22T01:37:00.000Z",
+      "latestAt": "2026-12-22T01:37:00.000Z",
+      "firstSeenAt": "2026-12-22T14:54:13.582Z",
+      "outlets": 1,
+      "outletNames": [
+        "Le Temps"
+      ],
+      "score": 1.09
     },
     {
       "id": "6a2e090fbc5b",
@@ -1846,6 +1823,40 @@
       "score": 1,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
+    },
+    {
+      "id": "882b9f2a985e",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Oklahoma roofers urge homeowners to check hail damage repairs ahead of Tuesday's storms",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVkNURFFZcVNQSXlVY29GQWVoamNBZ0I4QkxPbk15cE5zbFRUSkVoVVNiVzdJbURubE1UclY0NC01UTNGby1lZ3k3RURZWWEzMHM3TU1OQTJRMXJKMGg1Nlk5TVllb244eG5MX1N0SFlXRDZ2MjBmQWFobWd0WHV0SWc1MWZqTEhlR2Q2LV9GZVNtVUs5N3BxQ1hTcHNTUFkyUXN6QU5wZGxxaUdTc1AybjhEQnViSVZGQ1R3SHFSTQ?oc=5",
+      "source": "News 9",
+      "publishedAt": "2026-12-22T04:30:41.000Z",
+      "latestAt": "2026-12-22T04:30:41.000Z",
+      "firstSeenAt": "2026-12-22T04:37:31.889Z",
+      "outlets": 1,
+      "outletNames": [
+        "News 9"
+      ],
+      "score": 1
+    },
+    {
+      "id": "9b7a0b06e9d4",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Thunderstorms, hail, tornadoes possible in North Texas on Tuesday",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWFiVEt4S0xpTFFSeFhRay1IQXM4RjFEMnJfcHJBMTk2Q0NaZW5jcFk3M1N4LTJraEFuSHY5enk2bXVJWVZ2dFltSHhwYzU1dWxpN3lQN0VxVFNDaWpBdTBMclVfeE5IcExPSmhrT19VZ1I0WVgtSk5zOGNfUmY1WmJ4MVBwQmJBOGN6QkVGdko2czVKcmdwamNjUlhYZ3FRc2c?oc=5",
+      "source": "CBS News",
+      "publishedAt": "2026-12-22T04:21:00.000Z",
+      "latestAt": "2026-12-22T04:21:00.000Z",
+      "firstSeenAt": "2026-12-22T04:37:31.889Z",
+      "outlets": 1,
+      "outletNames": [
+        "CBS News"
+      ],
+      "score": 1,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "858a421374b8",
