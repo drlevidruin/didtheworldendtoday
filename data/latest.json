@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-22T06:23:04.068Z",
+  "buildTime": "2026-12-22T06:37:45.823Z",
   "etDate": "2026-12-22",
-  "etStamp": "2026-12-22 01:23 ET",
+  "etStamp": "2026-12-22 01:37 ET",
   "score": 78,
   "fired": [
     "flights",
@@ -48,17 +48,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1290,
-  "lastSuccessAt": "2026-12-22T06:23:04.068Z",
+  "headlinesRead": 1291,
+  "lastSuccessAt": "2026-12-22T06:37:45.823Z",
   "rollingFallback": false,
   "cats": {
     "flights": 7,
     "weather": 5,
-    "hacks": 46,
+    "hacks": 47,
     "animals": 4,
     "grid": 11,
     "markets": 4,
-    "ai": 4,
+    "ai": 3,
     "internet": 5,
     "space": 3,
     "earth": 4,
@@ -180,80 +180,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 989,
+      "count": 987,
       "error": null,
-      "lastOkAt": "2026-12-22T06:23:04.068Z"
+      "lastOkAt": "2026-12-22T06:37:45.823Z"
     },
     "bing": {
       "ok": true,
-      "count": 265,
+      "count": 267,
       "error": null,
-      "lastOkAt": "2026-12-22T06:23:04.068Z"
+      "lastOkAt": "2026-12-22T06:37:45.823Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-22T04:22:25.943Z"
     },
     "hn": {
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-22T06:23:04.068Z"
+      "lastOkAt": "2026-12-22T06:37:45.823Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T06:23:04.068Z"
+      "lastOkAt": "2026-12-22T06:37:45.823Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T06:23:04.068Z"
+      "lastOkAt": "2026-12-22T06:37:45.823Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T06:23:04.068Z"
+      "lastOkAt": "2026-12-22T06:37:45.823Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T06:23:04.068Z"
+      "lastOkAt": "2026-12-22T06:37:45.823Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T06:23:04.068Z"
+      "lastOkAt": "2026-12-22T06:37:45.823Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T06:23:04.068Z"
+      "lastOkAt": "2026-12-22T06:23:04.068Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T06:23:04.068Z"
+      "lastOkAt": "2026-12-22T06:37:45.823Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T06:23:04.068Z"
+      "lastOkAt": "2026-12-22T06:37:45.823Z"
     }
   },
   "stories": [
@@ -1369,6 +1370,40 @@
       "score": 1.58
     },
     {
+      "id": "7c1142802699",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "url": "https://www.newsday.com/news/nation/cyberattacks-australia-woolworths-christmas-supply-disruptions-t50625",
+      "source": "Newsday",
+      "publishedAt": "2026-12-21T17:16:00.000Z",
+      "latestAt": "2026-12-21T22:15:38.000Z",
+      "firstSeenAt": "2026-12-22T06:37:45.823Z",
+      "outlets": 2,
+      "outletNames": [
+        "Newsday",
+        "Associated Press News on MSN"
+      ],
+      "score": 1.55
+    },
+    {
+      "id": "052c69eb20d6",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage causes wastewater spill on Talifax Road area in Albany",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUEp5bzVyRVJlZ0tQdkVQTXV1clZPWFczNjloVVlYUFNvY3dmbUZZRGhLSFE3NUUyOVczX1JBMjZ2Z3VxTGczVFBXcEI3bWVydGZkck9RekFCYmdvSWdrUDd6X3QyRzh6aUJfRktzdnBVTWFvckhvamkzdDhOOFF3WDNvTVBIWjFoWE5UVW03cGpESWJ3SmRoTlc5b20wbnFCaUE?oc=5",
+      "source": "WALB",
+      "publishedAt": "2026-12-21T16:41:00.000Z",
+      "latestAt": "2026-12-21T16:52:45.000Z",
+      "firstSeenAt": "2026-12-22T06:37:45.823Z",
+      "outlets": 2,
+      "outletNames": [
+        "WALB",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 1.54
+    },
+    {
       "id": "a8e8dee85720",
       "cat": "hacks",
       "kind": "news",
@@ -1434,23 +1469,6 @@
       "score": 1.4
     },
     {
-      "id": "9bb9a5299a18",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Nearly 7,000 Xcel customers without power as strong winds hit Front Range",
-      "url": "https://www.denverpost.com/2026/12/21/denver-weather-wind-power-outages-xcel/",
-      "source": "The Denver Post",
-      "publishedAt": "2026-12-21T06:31:00.000Z",
-      "latestAt": "2026-12-21T21:17:55.000Z",
-      "firstSeenAt": "2026-12-22T02:52:08.833Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Denver Post",
-        "Daily Camera"
-      ],
-      "score": 1.32
-    },
-    {
       "id": "c93bfcd0cc3b",
       "cat": "hacks",
       "kind": "news",
@@ -1481,6 +1499,22 @@
         "LADbible"
       ],
       "score": 1.28
+    },
+    {
+      "id": "3ef6048d0d32",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Turn AI-Powered Cybersecurity Tools Into Weapons for Global Attacks",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1VsZzc4TUtzeURiU3ZjM19BQlF1V3MxU0dDUV9wU2JWMElLZXpLN0hXdTdCS2x1eC1iYzJuWFphUUw3VVhSQklNT05XWTJoVzdqQ0MtYnpldGFKMWZwejhNQm5xazhVeVRaOTk1bkREWkNKQ2F6TldUT1hvV3l6UUJPLUM1UnNsTE0yUmtheVJnYll3cGNzRlNRbnAxLV9R?oc=5",
+      "source": "TVC News",
+      "publishedAt": "2026-12-21T23:50:00.000Z",
+      "latestAt": "2026-12-21T23:50:00.000Z",
+      "firstSeenAt": "2026-12-22T06:37:45.823Z",
+      "outlets": 1,
+      "outletNames": [
+        "TVC News"
+      ],
+      "score": 1.24
     },
     {
       "id": "d9ececdc3710",
@@ -1773,22 +1807,6 @@
       "score": 0.99
     },
     {
-      "id": "df428549bfe9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yNFJGM2pSbWxiS1JvUU5fMjN0TUFCY0Z1MWVqTnpYaGwzRVFVakFXTkJIU2JkRlZEdFU5YnJIU2puMkRxTU1hUnpGU0NZTUN1VTRhbUZtQ2ZXR0E0TmdXS2ZpT0N2RWZ6OHBzUFQzVTdLM1pTUHfSAXtBVV95cUxNcGlpbnptYW5qaXFUUVhVVVJTZ1ZqYkVQN1RzVDd2d0dqbk1rOTBUNmxtNE9iWDB0anlxWXlHcXhNLS1VM3dEN0tLS0w1REFpWmhGdzhUWXJVVllqX2xjdmY0bE0wd2ZIS00wRTBITUU2SFpxeXoxLWVJREE?oc=5",
-      "source": "GBHackers News",
-      "publishedAt": "2026-12-22T05:30:58.000Z",
-      "latestAt": "2026-12-22T05:30:58.000Z",
-      "firstSeenAt": "2026-12-22T06:23:04.068Z",
-      "outlets": 1,
-      "outletNames": [
-        "GBHackers News"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "1207e91c994d",
       "cat": "germs",
       "kind": "news",
@@ -1885,20 +1903,20 @@
       "score": 0.89
     },
     {
-      "id": "953f62daf717",
-      "cat": "ai",
+      "id": "c6667ea00e04",
+      "cat": "markets",
       "kind": "news",
-      "title": "OpenAI shuts down experimental AI model after agents begin pursuing their own goals",
-      "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
-      "source": "Fox News",
-      "publishedAt": "2026-12-21T06:32:00.000Z",
-      "latestAt": "2026-12-21T13:53:00.000Z",
-      "firstSeenAt": "2026-12-21T14:35:11.860Z",
+      "title": "Sensex tumbles 600 points: Why stock market is down today?",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-tumbles-600-points-nifty-below-25400-4-reasons-behind-why-stock-market-is-down-today-3066470-2026-12-22",
+      "source": "India Today",
+      "publishedAt": "2026-12-21T22:16:00.000Z",
+      "latestAt": "2026-12-21T22:16:00.000Z",
+      "firstSeenAt": "2026-12-22T06:37:45.823Z",
       "outlets": 1,
       "outletNames": [
-        "Fox News"
+        "India Today"
       ],
-      "score": 0.87
+      "score": 0.86
     },
     {
       "id": "248da8827e29",
@@ -1915,22 +1933,6 @@
         "Dailymotion on MSN"
       ],
       "score": 0.85
-    },
-    {
-      "id": "08ed967258b3",
-      "cat": "markets",
-      "kind": "news",
-      "title": "LNG Theme Stocks Plunge 10% After Summit Omits Alaska Project",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN01nLXpHOWgzUTFxVW1LbF9IUEIyLWVyM25NcVAyYy1BMU9PVDJNT0ZJSnAyWGtOV0xBZUt2RHNYdmhaV1o5b0tVOFNXbEl4MUp2eXJEVUJhLVpPVFlxU2hsMFl6TVVKbWI3ZU8yWFhrRWZsSXhERDlWbndVV01JTWNqTThORWtCdnI3eW5OdC1ZZ00tSkxTQ1V3?oc=5",
-      "source": "Seoul Economic Daily",
-      "publishedAt": "2026-12-21T21:00:18.000Z",
-      "latestAt": "2026-12-21T21:00:18.000Z",
-      "firstSeenAt": "2026-12-22T06:23:04.068Z",
-      "outlets": 1,
-      "outletNames": [
-        "Seoul Economic Daily"
-      ],
-      "score": 0.84
     },
     {
       "id": "a6fb3ce4dc81",
