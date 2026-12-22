@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-22T12:38:52.119Z",
+  "buildTime": "2026-12-22T12:53:53.696Z",
   "etDate": "2026-12-22",
-  "etStamp": "2026-12-22 07:38 ET",
+  "etStamp": "2026-12-22 07:53 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -47,18 +47,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1022,
-  "lastSuccessAt": "2026-12-22T12:38:52.119Z",
+  "headlinesRead": 1297,
+  "lastSuccessAt": "2026-12-22T12:53:53.696Z",
   "rollingFallback": false,
   "cats": {
+    "internet": 15,
     "flights": 4,
-    "internet": 13,
-    "hacks": 41,
-    "grid": 12,
+    "hacks": 43,
+    "grid": 11,
     "animals": 4,
     "markets": 4,
     "earth": 4,
-    "weather": 7,
+    "weather": 4,
     "ai": 1,
     "space": 3,
     "germs": 4,
@@ -179,84 +179,106 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 718,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 19 of 26 queries)",
-      "lastOkAt": "2026-12-22T12:38:52.119Z"
+      "count": 992,
+      "error": null,
+      "lastOkAt": "2026-12-22T12:53:53.696Z"
     },
     "bing": {
       "ok": true,
       "count": 268,
       "error": null,
-      "lastOkAt": "2026-12-22T12:38:52.119Z"
+      "lastOkAt": "2026-12-22T12:53:53.696Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-22T10:08:23.480Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-22T12:38:52.119Z"
+      "lastOkAt": "2026-12-22T12:53:53.696Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T12:38:52.119Z"
+      "lastOkAt": "2026-12-22T12:53:53.696Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T12:38:52.119Z"
+      "lastOkAt": "2026-12-22T12:53:53.696Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T12:38:52.119Z"
+      "lastOkAt": "2026-12-22T12:53:53.696Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T12:38:52.119Z"
+      "lastOkAt": "2026-12-22T12:53:53.696Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T12:38:52.119Z"
+      "lastOkAt": "2026-12-22T12:53:53.696Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-22T11:38:53.462Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-22T12:53:53.696Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T12:38:52.119Z"
+      "lastOkAt": "2026-12-22T12:53:53.696Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T12:38:52.119Z"
+      "lastOkAt": "2026-12-22T12:53:53.696Z"
     }
   },
   "stories": [
+    {
+      "id": "f7ddbaf87e07",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Xbox Servers Down as Microsoft Confirms Major Outage, GTA 6 and Cloud Gaming Players Locked Out",
+      "url": "https://www.talkesport.com/news/gaming/xbox-servers-down-gta-6-cloud-gaming/",
+      "source": "TalkEsport",
+      "publishedAt": "2026-12-22T03:51:00.000Z",
+      "latestAt": "2026-12-22T12:34:25.000Z",
+      "firstSeenAt": "2026-12-22T11:53:33.338Z",
+      "outlets": 8,
+      "outletNames": [
+        "TalkEsport",
+        "nxsmediawire.com",
+        "Men's Journal",
+        "PHL17.com",
+        "NEWS10 ABC",
+        "WRIC ABC 8News on MSN",
+        "Daily Mail",
+        "FOX 8 News"
+      ],
+      "score": 4.85
+    },
     {
       "id": "sig:faa-stop:SEA:2026-12-22",
       "cat": "flights",
@@ -281,27 +303,6 @@
       }
     },
     {
-      "id": "f7ddbaf87e07",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Xbox Servers Down as Microsoft Confirms Major Outage, GTA 6 and Cloud Gaming Players Locked Out",
-      "url": "https://www.talkesport.com/news/gaming/xbox-servers-down-gta-6-cloud-gaming/",
-      "source": "TalkEsport",
-      "publishedAt": "2026-12-22T03:51:00.000Z",
-      "latestAt": "2026-12-22T12:17:19.000Z",
-      "firstSeenAt": "2026-12-22T11:53:33.338Z",
-      "outlets": 6,
-      "outletNames": [
-        "TalkEsport",
-        "nxsmediawire.com",
-        "Men's Journal",
-        "PHL17.com",
-        "NEWS10 ABC",
-        "WRIC ABC 8News on MSN"
-      ],
-      "score": 4.35
-    },
-    {
       "id": "54911f58066f",
       "cat": "hacks",
       "kind": "news",
@@ -309,9 +310,9 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLXV4ZURaZlF5SEM1NENBb29DTmxOdHNFQkwzc2daUklQTWpsRG9hcFpodTZXYkZCZWo3OTN0NXUyUWR4LWlQUHBfVEVCdUNOb0dYT1EwZ2FRMjhKY0Rmd1lOdktieUFfLUE4dFhLeVZFMjdOdW9jZWEwdG9Va25nTHpzNG1qMjR0QVVFenNNSUJOZUFvXzRNUExob1RIb0JQTjR6ZDZPVXAtU3dnTEZxSFZBaldtR2p4VXA0WlI3a3diRGtjZmlROVdoN3J2aGlVdFY5RE1GcFNRa00?oc=5",
       "source": "TradingView",
       "publishedAt": "2026-12-22T01:50:00.000Z",
-      "latestAt": "2026-12-22T12:18:08.000Z",
+      "latestAt": "2026-12-22T12:28:56.000Z",
       "firstSeenAt": "2026-12-22T08:23:05.519Z",
-      "outlets": 10,
+      "outlets": 11,
       "outletNames": [
         "TradingView",
         "The Hacker News",
@@ -322,9 +323,10 @@
         "Cybernews",
         "BleepingComputer",
         "Bitdefender",
-        "The Register"
+        "The Register",
+        "Crypto Briefing"
       ],
-      "score": 3.85
+      "score": 3.97
     },
     {
       "id": "3076393825a4",
@@ -390,16 +392,17 @@
       "title": "Xbox Live is Down Right Now",
       "url": "https://gamerant.com/is-xbox-live-down-cant-sign-in-december-2026/",
       "source": "Game Rant",
-      "publishedAt": "2026-12-22T04:09:00.000Z",
-      "latestAt": "2026-12-22T12:20:17.000Z",
+      "publishedAt": "2026-12-21T23:40:00.000Z",
+      "latestAt": "2026-12-22T12:44:24.000Z",
       "firstSeenAt": "2026-12-22T12:23:47.982Z",
-      "outlets": 3,
+      "outlets": 4,
       "outletNames": [
         "GameRant",
         "VICE",
-        "OpenCritic"
+        "OpenCritic",
+        "Kotaku"
       ],
-      "score": 2.23
+      "score": 2.36
     },
     {
       "id": "e058e3102b7b",
@@ -544,22 +547,24 @@
       "score": 2.94
     },
     {
-      "id": "d951b159688d",
+      "id": "a12bc10e4993",
       "cat": "hacks",
       "kind": "news",
-      "title": "Oklahoma to receive nearly $1M in multistate AT&T data breach settlement",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTy1UV3dvSlM0UWxpeFAxMFZOWkEtM2JUanpERlEybEJaVXpCNkk1UEg3VHk0NDVRbzMyY0xubDZPRkk0dTZTbHVPTTMweXg5X2htREVHVnlsMGJMR3piM2JlUjNKTjdhQ2Q5NWRXcVMwbnB3U0NvdllScTNzTFdVYmhDSzZSN0R6UHhkSElxLVR5RGJpbmpHZlJyUU1IM1RC?oc=5",
-      "source": "KOKI FOX 23",
-      "publishedAt": "2026-12-21T17:02:51.000Z",
-      "latestAt": "2026-12-21T19:07:47.000Z",
-      "firstSeenAt": "2026-12-21T18:05:49.646Z",
-      "outlets": 3,
+      "title": "Spain's traffic authority says services hit by cyberattack",
+      "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-hit-cyberattack-6730286",
+      "source": "CNA",
+      "publishedAt": "2026-12-21T16:14:00.000Z",
+      "latestAt": "2026-12-22T11:05:29.000Z",
+      "firstSeenAt": "2026-12-22T02:37:09.561Z",
+      "outlets": 5,
       "outletNames": [
-        "KOKI FOX 23",
-        "The Journal Record",
-        "KRMG"
+        "Reuters",
+        "Al Jazeera",
+        "CNA",
+        "Intelligent CISO",
+        "The Times of India"
       ],
-      "score": 2.54
+      "score": 2.75
     },
     {
       "id": "6941939f4dbc",
@@ -596,6 +601,23 @@
         "Vallejo Times Herald"
       ],
       "score": 1.76
+    },
+    {
+      "id": "afc9914012a2",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft Confirms Xbox Sign-In Outage Hitting Consoles, PC And Cloud Gaming",
+      "url": "https://www.ndtv.com/world-news/microsoft-confirms-xbox-sign-in-outage-hitting-consoles-pc-and-cloud-gaming-12499650",
+      "source": "NDTV",
+      "publishedAt": "2026-12-22T04:45:00.000Z",
+      "latestAt": "2026-12-22T12:40:05.000Z",
+      "firstSeenAt": "2026-12-22T12:23:47.982Z",
+      "outlets": 2,
+      "outletNames": [
+        "Nacionale",
+        "NDTV"
+      ],
+      "score": 1.75
     },
     {
       "id": "5537f695f125",
@@ -675,7 +697,7 @@
       "url": "https://www.msn.com/en-ca/news/other/aklavik-nwt-pulls-together-as-power-outage-passes-fifth-day/vi-AA2k5kJF",
       "source": "CBC.ca on MSN",
       "publishedAt": "2026-12-21T15:15:00.000Z",
-      "latestAt": "2026-12-22T01:48:38.000Z",
+      "latestAt": "2026-12-22T01:48:39.000Z",
       "firstSeenAt": "2026-12-22T01:06:54.041Z",
       "outlets": 2,
       "outletNames": [
@@ -768,22 +790,6 @@
       "score": 1.39
     },
     {
-      "id": "84648628fa24",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Czech energy workers at Dukovany to launch major outage of second unit over holidays",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMzlPZGJJRWpHWV9iTG91Rk1LWUk2eTE1bTd2UUx2YmcyV2FVZ0k0ZzBjMnNDX1FfdzkwNUx5U2RSLW1yOGhkTmgyRkF4bnVkSmlCQllaRi1IbVdWYmFUSEhESV9tcHBHTGZ6VWhrdjRVdzljNE5oVnY4WTBpc1dSbUl2Vjd6Smw4eGFuM1ltN29rVUtjMHhzWlBSbU5iMUR4aGJKOXdpdUc4dUJyV2Q3cXhwSmtxay0wVmt5WERBUkFIUkNWVVhJ?oc=5",
-      "source": "oEnergetice.cz",
-      "publishedAt": "2026-12-22T07:44:00.000Z",
-      "latestAt": "2026-12-22T07:44:00.000Z",
-      "firstSeenAt": "2026-12-22T08:03:12.734Z",
-      "outlets": 1,
-      "outletNames": [
-        "oEnergetice.cz"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "c1db15e23a09",
       "cat": "markets",
       "kind": "news",
@@ -816,6 +822,24 @@
       "score": 1.27
     },
     {
+      "id": "d951b159688d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Oklahoma to receive nearly $1M in multistate AT&T data breach settlement",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTy1UV3dvSlM0UWxpeFAxMFZOWkEtM2JUanpERlEybEJaVXpCNkk1UEg3VHk0NDVRbzMyY0xubDZPRkk0dTZTbHVPTTMweXg5X2htREVHVnlsMGJMR3piM2JlUjNKTjdhQ2Q5NWRXcVMwbnB3U0NvdllScTNzTFdVYmhDSzZSN0R6UHhkSElxLVR5RGJpbmpHZlJyUU1IM1RC?oc=5",
+      "source": "KOKI FOX 23",
+      "publishedAt": "2026-12-21T17:02:51.000Z",
+      "latestAt": "2026-12-21T19:07:47.000Z",
+      "firstSeenAt": "2026-12-21T18:05:49.646Z",
+      "outlets": 3,
+      "outletNames": [
+        "KOKI FOX 23",
+        "The Journal Record",
+        "KRMG"
+      ],
+      "score": 2.54
+    },
+    {
       "id": "7478e0a93906",
       "cat": "hacks",
       "kind": "news",
@@ -832,25 +856,6 @@
         "Salina Post"
       ],
       "score": 2.51
-    },
-    {
-      "id": "a12bc10e4993",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Spain's traffic authority says services hit by cyberattack",
-      "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-hit-cyberattack-6730286",
-      "source": "CNA",
-      "publishedAt": "2026-12-21T16:14:00.000Z",
-      "latestAt": "2026-12-22T11:05:29.000Z",
-      "firstSeenAt": "2026-12-22T02:37:09.561Z",
-      "outlets": 4,
-      "outletNames": [
-        "Reuters",
-        "Al Jazeera",
-        "CNA",
-        "Intelligent CISO"
-      ],
-      "score": 2.48
     },
     {
       "id": "3c552fe28776",
@@ -924,6 +929,24 @@
       "score": 2.18
     },
     {
+      "id": "573f8759780c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Beset by cyberattacks, 'outgunned' states brace for an AI crisis",
+      "url": "https://www.aol.com/articles/beset-cyberattacks-outgunned-states-brace-094552000.html",
+      "source": "AOL",
+      "publishedAt": "2026-12-22T01:45:00.000Z",
+      "latestAt": "2026-12-22T09:45:00.000Z",
+      "firstSeenAt": "2026-12-22T11:23:30.865Z",
+      "outlets": 3,
+      "outletNames": [
+        "Kewanee Star Courier",
+        "Rockford Register Star",
+        "AOL"
+      ],
+      "score": 2.17
+    },
+    {
       "id": "e3dbf5a399f6",
       "cat": "hacks",
       "kind": "news",
@@ -959,21 +982,21 @@
       "score": 1.98
     },
     {
-      "id": "573f8759780c",
+      "id": "4aeb678495fa",
       "cat": "hacks",
       "kind": "news",
-      "title": "Beset by cyberattacks, 'outgunned' states brace for an AI crisis",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOFkzdkRIdWotN3N3VUhpZGNlVjFhN1h0U19wdDk4X0tUWEpxVzBXVzBvanc0dXVLWWJEei1JYjQ4NmFZd2ludldCTUZfa3VPTnFsQ1AwSl9sTGN6dHpsamE5NnBjUWlobDFmLUlmZDlQQ0l4UjVtbGNwaFdmZ2szYWR3Rm1rdW1hcXBMOHhVU2E4S0hJM1dDT1VCellkWnpuSk52LVM1d2txWEJrY1J6ODJESFNnaGZvYnk2ai05OVl3T0xCdG92MEZnQm9kRUNOa0E?oc=5",
-      "source": "Kewanee Star Courier",
-      "publishedAt": "2026-12-22T09:45:00.000Z",
-      "latestAt": "2026-12-22T09:45:00.000Z",
-      "firstSeenAt": "2026-12-22T11:23:30.865Z",
+      "title": "Canada urges households to keep cash reserves on hand in case of cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVHVzYnAzNlFCckEycUdxXzJUbmFrei1LdUxXNDZ1Mng5bkNueVNKMFI4ZjQzMUxXSXBDU0JJdzlVS212X1Rib1ZEaGRtNjBkcHZ4MXFMVnZHRGZyLVE1S2x2V2FvZ2ZQZ3FiaUR0NFFaYndsWTdWM3pwVFJpWnBKaXRwdC1uT3dPZ045X2pMOXNFVXNKQmUwWllDcXExTW1SRl9VekNzMEN0SFg4TGMwMmtsYTU?oc=5",
+      "source": "Anadolu Ajansı",
+      "publishedAt": "2026-12-22T12:06:16.000Z",
+      "latestAt": "2026-12-22T12:37:32.000Z",
+      "firstSeenAt": "2026-12-22T12:53:53.696Z",
       "outlets": 2,
       "outletNames": [
-        "Kewanee Star Courier",
-        "Rockford Register Star"
+        "Anadolu Ajansı",
+        "A News"
       ],
-      "score": 1.95
+      "score": 1.97
     },
     {
       "id": "a2c307f1587d",
@@ -991,23 +1014,6 @@
         "GhanaWeb"
       ],
       "score": 1.94
-    },
-    {
-      "id": "38a036e4e691",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Eurostar hit by cyberattack potentially exposing passengers’ personal data",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0duZUJ2UTBBU2x1Sjc2VUowa3JFcVJrZ3c2M3JlRjl6UkFFQUhzODhDRlpqakVRX2RfYVFfTDNCUUltRUxmZUMzSW9sekhNa1AxTUdLandzZDhzS2tZOVptX0NDTVpNRktYaTFvZm9aMXlPYlJCUFJpX0hUOUFDX1NrY0NqWi1xZmpJSGd3bFlVU2hrX2h1cmFiTTNILVRpeWxr?oc=5",
-      "source": "Travel Tomorrow",
-      "publishedAt": "2026-12-21T12:40:35.000Z",
-      "latestAt": "2026-12-21T14:52:12.000Z",
-      "firstSeenAt": "2026-12-21T15:05:19.024Z",
-      "outlets": 2,
-      "outletNames": [
-        "Travel Tomorrow",
-        "The Local France"
-      ],
-      "score": 1.92
     },
     {
       "id": "2d97b3320441",
@@ -1057,23 +1063,6 @@
       "outletNames": [
         "Free Press Kashmir",
         "The Guardian"
-      ],
-      "score": 1.73
-    },
-    {
-      "id": "a124f3400883",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "INEC Raises Concerns Over Foreign Hackers, Seeks NCC’s Intervention",
-      "url": "https://leadership.ng/inec-raises-concerns-over-foreign-hackers-seeks-nccs-intervention/",
-      "source": "Leadership",
-      "publishedAt": "2026-12-21T12:40:00.000Z",
-      "latestAt": "2026-12-21T20:40:58.000Z",
-      "firstSeenAt": "2026-12-21T20:51:11.095Z",
-      "outlets": 2,
-      "outletNames": [
-        "Leadership",
-        "LEADERSHIP Newspapers"
       ],
       "score": 1.73
     },
@@ -1214,6 +1203,23 @@
       "score": 1.55
     },
     {
+      "id": "eff80c9f54c4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc1JJLXVkbFk2V0luUTMwTTRSRnJiVnpLVjhia0tvZm42cjRGNER4bGtiUWkyWFhWV2F1Y2Mxb0JTajJQSFh6b2RSRVo2UGozdG5VbVBpSnpjdUR0N3BxQ3FCZVNMZGNMOEdrT1VuV08wdXY5WDJybTd0T0E1U1ppQVlONWdfSGlXOTF1WkxKaXRTZHoyb080RHZZRUppUkt0eGxDLUVlQkFRN0Ri?oc=5",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-21T23:00:16.000Z",
+      "latestAt": "2026-12-22T12:39:05.000Z",
+      "firstSeenAt": "2026-12-22T12:53:53.696Z",
+      "outlets": 2,
+      "outletNames": [
+        "BleepingComputer",
+        "Bitdefender"
+      ],
+      "score": 1.54
+    },
+    {
       "id": "052c69eb20d6",
       "cat": "grid",
       "kind": "news",
@@ -1229,6 +1235,23 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 1.54
+    },
+    {
+      "id": "84822cca180f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Officials offer way to file weekly Kansas unemployment claims after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRW9OcWhpQ1l3My1GSjJPMzZZMGhVQmlUaThWckpmSkdqbzNkSS1Sc0xJakptRXZxVWdzemFHZ1ExNzFJVFY4M2J6TjZvM1ZJTWU1eWlzd0ozYVdRN2p4V2RRSnNQMzN4UFNqX3U4aUZjMkRaNThlclNUeTRuaHVldndlYkVFWlpKSklqSU5ONzF6R3F5UURMQ2JPdUw1eFJVQnY1U2ZCQ0tKVVNienNSdE0xZHpOZmRWYll3?oc=5",
+      "source": "Kansas Reflector",
+      "publishedAt": "2026-12-21T22:48:39.000Z",
+      "latestAt": "2026-12-22T12:20:12.000Z",
+      "firstSeenAt": "2026-12-22T12:53:53.696Z",
+      "outlets": 2,
+      "outletNames": [
+        "Kansas Reflector",
+        "Kiowa County Press"
+      ],
+      "score": 1.53
     },
     {
       "id": "7c70f0e01ddd",
@@ -1263,6 +1286,22 @@
         "KSNT 27 News"
       ],
       "score": 1.47
+    },
+    {
+      "id": "6a62f88d9a37",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Xbox global outage hits thousands, leaves gamers unable to sign in or play digital games",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSU1aSURzb3dQM1RsOEw2R2E1bmZrNGh2S1hHU0tzbE14MkowQ2w0UUFPeUQ5eWtxR0U2Ui1CNTVMeFRZV3o0ekM3U1M0aXJCLVo5aWRvdTBMVEhfQlpPM1p5OGVKNXA2d2JCRGZjWW5zZTJZOXB6OVJlc2o0TkxYeWtmaU5nVDhBZmlfbUI1MzRKQWY0Z2RHbGtKWEtFc0sweTZVZ21ka2JER2toZTJ5TjVYM0NLc195OWw4RXYwSnlTS1dPS2dHNzlFa1M1Vm9SRUJZcmw4MU9rWUV4ZmhCTmpKZ9IB6AFBVV95cUxNdWl1QmJMcWFsWnF4UmRVNHhpb2I5cnlRYXFCWm53WV9qWnBNLV9ZSy1hUkJmbGotcER5NlpseUN3bU1CTWE2SDI5VnpfSFNLY2NZOE5SWUlxVEVwSjNwQnk3YndLay1FOHBtOVh6WXJwX3VpX1h6cFVaNXA3N2Q1T09aNF9XZkZUeExjYUFPdWRvY0FLSzBHbGYzYmpyR2xDR2toVERfRkZEZGxOaGk5LWVyZDFqdUlkc2o4UG9ZeDlva3ltYVZBRkJhQmdydkxIWm1QRW1SazV1UFhjZ3F1R1Y5emN2dk50?oc=5",
+      "source": "India Today",
+      "publishedAt": "2026-12-22T12:48:52.000Z",
+      "latestAt": "2026-12-22T12:48:52.000Z",
+      "firstSeenAt": "2026-12-22T12:53:53.696Z",
+      "outlets": 1,
+      "outletNames": [
+        "India Today"
+      ],
+      "score": 1.4
     },
     {
       "id": "93bded431d6f",
@@ -1327,6 +1366,22 @@
         "The San Joaquin Valley Sun"
       ],
       "score": 1.4
+    },
+    {
+      "id": "84648628fa24",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Czech energy workers at Dukovany to launch major outage of second unit over holidays",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMzlPZGJJRWpHWV9iTG91Rk1LWUk2eTE1bTd2UUx2YmcyV2FVZ0k0ZzBjMnNDX1FfdzkwNUx5U2RSLW1yOGhkTmgyRkF4bnVkSmlCQllaRi1IbVdWYmFUSEhESV9tcHBHTGZ6VWhrdjRVdzljNE5oVnY4WTBpc1dSbUl2Vjd6Smw4eGFuM1ltN29rVUtjMHhzWlBSbU5iMUR4aGJKOXdpdUc4dUJyV2Q3cXhwSmtxay0wVmt5WERBUkFIUkNWVVhJ?oc=5",
+      "source": "oEnergetice.cz",
+      "publishedAt": "2026-12-22T07:44:00.000Z",
+      "latestAt": "2026-12-22T07:44:00.000Z",
+      "firstSeenAt": "2026-12-22T08:03:12.734Z",
+      "outlets": 1,
+      "outletNames": [
+        "oEnergetice.cz"
+      ],
+      "score": 1.39
     },
     {
       "id": "0da9236e0f60",
@@ -1415,6 +1470,23 @@
       "score": 1.3
     },
     {
+      "id": "d5cce53081e6",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Xbox Live and Xbox Cloud Gaming hit by widespread outage",
+      "url": "https://www.notebookcheck.net/Xbox-Live-and-Xbox-Cloud-Gaming-hit-by-widespread-outage.1486281.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-21T15:37:00.000Z",
+      "latestAt": "2026-12-22T12:39:54.000Z",
+      "firstSeenAt": "2026-12-22T12:53:53.696Z",
+      "outlets": 2,
+      "outletNames": [
+        "Notebookcheck",
+        "News9Live"
+      ],
+      "score": 1.29
+    },
+    {
       "id": "8a441e48f17a",
       "cat": "grid",
       "kind": "news",
@@ -1454,7 +1526,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRU9xQmt6emJHc1l5cERtbkFJc2VsT2QtTnBGOV94bzlKTWx4dE5IeTNXc2pEMG9JMG5MWlp0OFpyT290b3plSVplaURqamJOM2s5R2RURG16bGFrSVh4UnVobmY0dFlTYzJQQUk2UlRMRG05c2pPX0NhOXB3QVFXOGNKM0phMkVUMEYwRW92eWxsTWlGOVZUNURjTmliZw?oc=5",
       "source": "The Sun",
       "publishedAt": "2026-12-21T22:57:35.000Z",
-      "latestAt": "2026-12-22T06:26:33.000Z",
+      "latestAt": "2026-12-22T11:04:46.000Z",
       "firstSeenAt": "2026-12-22T05:37:52.048Z",
       "outlets": 1,
       "outletNames": [
@@ -1470,7 +1542,7 @@
       "url": "https://www.msn.com/en-xl/news/other/xbox-network-is-down-in-a-major-outage-today-affecting-live-core-services-app-and-access-to-popular-games-like-gta-6/ar-AA2k7cEW",
       "source": "Windows Report on MSN",
       "publishedAt": "2026-12-22T04:31:21.000Z",
-      "latestAt": "2026-12-22T04:31:21.000Z",
+      "latestAt": "2026-12-22T12:31:21.000Z",
       "firstSeenAt": "2026-12-22T12:38:52.119Z",
       "outlets": 1,
       "outletNames": [
@@ -1509,6 +1581,22 @@
         "Times Now on MSN"
       ],
       "score": 1.21
+    },
+    {
+      "id": "c03ddb6c10b0",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Xbox suffers 'major outage' ahead of Christmas as users totally locked out of accounts",
+      "url": "https://www.gamingbible.com/news/platform/xbox/xbox-console-outage-users-blocked-accounts-810469-20261222",
+      "source": "gamingbible.com",
+      "publishedAt": "2026-12-22T04:32:00.000Z",
+      "latestAt": "2026-12-22T12:32:43.000Z",
+      "firstSeenAt": "2026-12-22T12:53:53.696Z",
+      "outlets": 1,
+      "outletNames": [
+        "gamingbible.com"
+      ],
+      "score": 1.2
     },
     {
       "id": "48758d6a7fca",
@@ -1593,82 +1681,34 @@
       "score": 1.09
     },
     {
-      "id": "67e83cee2542",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Hail, damaging winds, storms possible in North Texas Tuesday afternoon for First Alert Weather Day",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hNW42ZjBTVnl5c2ZWVElwLVZfbDJhcXZNdGMyYmV3LU5KbTdORUJocVFfTGZXZEtyclViUjZsZE5hbUlJWHFVZjQ2NHU4SDRER3RtclJxUzRILVRERjFyZ1M4UTdsMTVWUW05cWNWaENoaWNfLWtFZUlR?oc=5",
-      "source": "CBS News",
-      "publishedAt": "2026-12-22T12:33:09.000Z",
-      "latestAt": "2026-12-22T12:33:09.000Z",
-      "firstSeenAt": "2026-12-22T12:38:52.119Z",
-      "outlets": 1,
-      "outletNames": [
-        "CBS News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "db20f3288964",
-      "cat": "grid",
-      "kind": "news",
-      "title": "US power outage warnings: 80mph winds threaten eight states",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzZoTW1YazRYTUp2NGhkSFY3a0tLM0NXUmtwOG9OUXJhWEE3T2ZVeHcwTTNBNm0xSXgyZkN1dW8zQ05jMkozem5DZWtRT2tkY3J0bEJoclU0Q1NTS3ZOY1VtRXJ2U0tpVGd1ZDNQXzh4RW9IQ3NDSDhtNWgzTjRwcHVLSjRTclNHVEJHV1FlN1EwaUFWYkRiYzZxN052S2hhNV84czJ4Z2tRLWltWFE?oc=5",
-      "source": "UKNIP",
-      "publishedAt": "2026-12-22T12:28:00.000Z",
-      "latestAt": "2026-12-22T12:28:00.000Z",
-      "firstSeenAt": "2026-12-22T12:38:52.119Z",
-      "outlets": 1,
-      "outletNames": [
-        "UKNIP"
-      ],
-      "score": 1
-    },
-    {
-      "id": "1992cba79dcd",
+      "id": "af16ae0c14ae",
       "cat": "hacks",
       "kind": "news",
-      "title": "Latest Apple OS patches fixes flaw actively being exploited by hackers",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZEdGeC1TN2VQMFIxTU1uUHhHeUtDUXNVNVlxbWxjbG9MLXZZcFFRUlhQQUtuRUtLQ0RVZ0xWTzBJRGZzRkhEN2UyTUtvUER3dW1OWlRhNC1UQ0UxV2pvbGtKNnJFOF9valRCUUYzaktzckwwemVDWmhQX0VYRWhkMnhYcFlSTmxCYm5JeFVSbS0tcWUyenRzWnFLZjBST0NadlB3MUlrVjg1eWFJZ0o0VVRYaw?oc=5",
-      "source": "AppleInsider",
-      "publishedAt": "2026-12-22T12:21:00.000Z",
-      "latestAt": "2026-12-22T12:21:00.000Z",
-      "firstSeenAt": "2026-12-22T12:23:47.982Z",
+      "title": "Czech Cyber Chief Lukáš Kintr Fired After Hackers Breach Interior Ministry",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV0p4LUNxTEdyd01WdXVESmd6TUxTTXFGTDBVbTJJSzZlM3IxamZBR1pRRDFKN0ZIX1NoWGdTaldwTlFrZ0NFUFprQXRCeXh0eGRmUGxxZkE3Vl9rWUVDSFlvX0Y0Zml5cUdFd3RBMXFfaW9rOGkwdjVIVWxiWWZOeDJPREZfNnNLQ01sTUVaQlFkX3B4cnVLQzgyZHktSnJLZ1NQYmJkX1hTOFUzVkVNTXhyTE9jbmoxdEw4eDJNSmoxY09VNzdPaw?oc=5",
+      "source": "Tech Times",
+      "publishedAt": "2026-12-22T12:50:43.000Z",
+      "latestAt": "2026-12-22T12:50:43.000Z",
+      "firstSeenAt": "2026-12-22T12:53:53.696Z",
       "outlets": 1,
       "outletNames": [
-        "AppleInsider"
+        "Tech Times"
       ],
       "score": 1
     },
     {
-      "id": "e0a6fe5d880c",
-      "cat": "internet",
+      "id": "c5f6f2ca99e6",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Xbox outage locks simmers out of Microsoft Flight Simulator just before Christmas",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmlVMGhoNUVxSFhpaFpUSDNsdm5xSEJQUVh0WkJFN2QybVZSbFU4ZkFXRGpCVnVPTDgyMkhVcWsxczN2Ylk4SFBrdUJORWZNNlFzZWk1ZXZ2Y0lwR2ViWThyamJSalh1eGRnZWQ1cDlEUzNTMVZpZnczX0FSYUIzakFoY0NYa2RHSGJaMGlISnBzMVNUX3F2WHRmZUxwVjhFNHdsNjEyR3VCR3cwZGhtRnFhUEtDaTA?oc=5",
-      "source": "MSFS Addons",
-      "publishedAt": "2026-12-22T12:19:48.000Z",
-      "latestAt": "2026-12-22T12:19:48.000Z",
-      "firstSeenAt": "2026-12-22T12:23:47.982Z",
+      "title": "Hackers Hide iPhone Exploit Kits on Hundreds of Webpages, Many Missed by Security Scanners",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlTVZGU19rblZySGY4Ykw2UWZXYURkVmRsZzVNbl9GNThSYkN6V2R4dmFiV0s5Y0xPRG1oa3IxN0ZtcFlpS0p3VExBdmN3OHV3X1Y4WFpBNE1ObFhfTUo40gFkQVVfeXFMUDQtMWxSLWJkWnBkVkxKT2kyclJiSnZwd1p0LWFNUXVxaWxxeVI5SlVENHZDWEF5SnBmaENLNHl4TUpIWjIwS0VoaERST1JqY1gwaHRxSklUVGFCakVXdjZJVVB1RQ?oc=5",
+      "source": "CyberSecurityNews",
+      "publishedAt": "2026-12-22T12:38:50.000Z",
+      "latestAt": "2026-12-22T12:38:50.000Z",
+      "firstSeenAt": "2026-12-22T12:53:53.696Z",
       "outlets": 1,
       "outletNames": [
-        "MSFS Addons"
-      ],
-      "score": 1
-    },
-    {
-      "id": "afc9914012a2",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Is Xbox down? Yes: Microsoft confirms a sign-in outage hitting consoles, PC and cloud gaming",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQXpOV3hZb2ZMUWp3U2hoMGZYVkdmdVU0a2w2QXpaa1ExS2NfTmZvRlpJVzhtb3Z1U2ZHSGRXel9CZ2VCNDdTOUZPSVlrR0Z4SlFjSHJIVU1NQ3FyM1oyRVlRNDlnUDRoT0lvdU9oYnIwWVh2VHdwS25HMmpRUUVPRUFhQUsta25nV3NSd1hIUTNPUV8zclhWWHFuLUk?oc=5",
-      "source": "Nacionale",
-      "publishedAt": "2026-12-22T12:15:55.000Z",
-      "latestAt": "2026-12-22T12:15:55.000Z",
-      "firstSeenAt": "2026-12-22T12:23:47.982Z",
-      "outlets": 1,
-      "outletNames": [
-        "Nacionale"
+        "CyberSecurityNews"
       ],
       "score": 1
     },
@@ -1771,40 +1811,6 @@
       "score": 1,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
-    },
-    {
-      "id": "882b9f2a985e",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Oklahoma roofers urge homeowners to check hail damage repairs ahead of Tuesday's storms",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVkNURFFZcVNQSXlVY29GQWVoamNBZ0I4QkxPbk15cE5zbFRUSkVoVVNiVzdJbURubE1UclY0NC01UTNGby1lZ3k3RURZWWEzMHM3TU1OQTJRMXJKMGg1Nlk5TVllb244eG5MX1N0SFlXRDZ2MjBmQWFobWd0WHV0SWc1MWZqTEhlR2Q2LV9GZVNtVUs5N3BxQ1hTcHNTUFkyUXN6QU5wZGxxaUdTc1AybjhEQnViSVZGQ1R3SHFSTQ?oc=5",
-      "source": "News 9",
-      "publishedAt": "2026-12-22T04:30:41.000Z",
-      "latestAt": "2026-12-22T04:30:41.000Z",
-      "firstSeenAt": "2026-12-22T04:37:31.889Z",
-      "outlets": 1,
-      "outletNames": [
-        "News 9"
-      ],
-      "score": 1
-    },
-    {
-      "id": "9b7a0b06e9d4",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Thunderstorms, hail, tornadoes possible in North Texas on Tuesday",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWFiVEt4S0xpTFFSeFhRay1IQXM4RjFEMnJfcHJBMTk2Q0NaZW5jcFk3M1N4LTJraEFuSHY5enk2bXVJWVZ2dFltSHhwYzU1dWxpN3lQN0VxVFNDaWpBdTBMclVfeE5IcExPSmhrT19VZ1I0WVgtSk5zOGNfUmY1WmJ4MVBwQmJBOGN6QkVGdko2czVKcmdwamNjUlhYZ3FRc2c?oc=5",
-      "source": "CBS News",
-      "publishedAt": "2026-12-22T04:21:00.000Z",
-      "latestAt": "2026-12-22T04:21:00.000Z",
-      "firstSeenAt": "2026-12-22T04:37:31.889Z",
-      "outlets": 1,
-      "outletNames": [
-        "CBS News"
-      ],
-      "score": 1,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "858a421374b8",
