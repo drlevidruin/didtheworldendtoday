@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-22T00:37:13.050Z",
+  "buildTime": "2026-12-22T00:51:55.356Z",
   "etDate": "2026-12-21",
-  "etStamp": "2026-12-21 19:37 ET",
+  "etStamp": "2026-12-21 19:51 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,8 +46,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1286,
-  "lastSuccessAt": "2026-12-22T00:37:13.050Z",
+  "headlinesRead": 531,
+  "lastSuccessAt": "2026-12-22T00:51:55.356Z",
   "rollingFallback": false,
   "cats": {
     "flights": 7,
@@ -178,81 +178,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 989,
-      "error": null,
-      "lastOkAt": "2026-12-22T00:37:13.050Z"
+      "count": 231,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 5 of 26 queries)",
+      "lastOkAt": "2026-12-22T00:51:55.356Z"
     },
     "bing": {
       "ok": true,
-      "count": 262,
+      "count": 265,
       "error": null,
-      "lastOkAt": "2026-12-22T00:37:13.050Z"
+      "lastOkAt": "2026-12-22T00:51:55.356Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-21T15:20:21.735Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-22T00:37:13.050Z"
+      "lastOkAt": "2026-12-22T00:51:55.356Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T00:37:13.050Z"
+      "lastOkAt": "2026-12-22T00:51:55.356Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T00:37:13.050Z"
+      "lastOkAt": "2026-12-22T00:51:55.356Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T00:37:13.050Z"
+      "lastOkAt": "2026-12-22T00:51:55.356Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T00:37:13.050Z"
+      "lastOkAt": "2026-12-22T00:51:55.356Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T00:37:13.050Z"
+      "lastOkAt": "2026-12-22T00:51:55.356Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-21T23:51:40.075Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-22T00:51:55.356Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T00:37:13.050Z"
+      "lastOkAt": "2026-12-22T00:51:55.356Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T00:37:13.050Z"
+      "lastOkAt": "2026-12-22T00:51:55.356Z"
     }
   },
   "stories": [
@@ -322,6 +321,29 @@
       "score": 3.63
     },
     {
+      "id": "fd9e66a56bee",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "North Carolina to receive $2 million in AT&T data breach settlement",
+      "url": "https://www.wect.com/2026/12/21/north-carolina-receive-2-million-att-data-breach-settlement/",
+      "source": "WECT TV6",
+      "publishedAt": "2026-12-21T09:40:00.000Z",
+      "latestAt": "2026-12-21T22:18:00.000Z",
+      "firstSeenAt": "2026-12-21T20:51:11.095Z",
+      "outlets": 8,
+      "outletNames": [
+        "WECT TV6",
+        "WECT",
+        "FOX5 Vegas",
+        "KCRG",
+        "Atlanta News First",
+        "WAFB",
+        "WCAX",
+        "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE"
+      ],
+      "score": 3.25
+    },
+    {
       "id": "40d55b86cd4d",
       "cat": "hacks",
       "kind": "news",
@@ -363,28 +385,6 @@
         "FourStatesHomepage.com"
       ],
       "score": 3.16
-    },
-    {
-      "id": "fd9e66a56bee",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "North Carolina to receive $2 million in AT&T data breach settlement",
-      "url": "https://www.wect.com/2026/12/21/north-carolina-receive-2-million-att-data-breach-settlement/",
-      "source": "WECT TV6",
-      "publishedAt": "2026-12-21T09:40:00.000Z",
-      "latestAt": "2026-12-21T22:18:00.000Z",
-      "firstSeenAt": "2026-12-21T20:51:11.095Z",
-      "outlets": 7,
-      "outletNames": [
-        "WECT TV6",
-        "WECT",
-        "FOX5 Vegas",
-        "KCRG",
-        "Atlanta News First",
-        "WAFB",
-        "WCAX"
-      ],
-      "score": 3.1
     },
     {
       "id": "83257918399c",
@@ -561,23 +561,22 @@
       "score": 2.7
     },
     {
-      "id": "98a537d393cb",
+      "id": "9831d6f4926b",
       "cat": "hacks",
       "kind": "news",
-      "title": "AT&T Agrees to an FCC Deal to Pay $75 Million to Improve Cybersecurity After Data Breach",
-      "url": "https://cordcuttersnews.com/att-agrees-to-an-fcc-deal-to-pay-75-million-to-improve-cybersecurity-after-data-breach/",
-      "source": "Cord Cutters News",
-      "publishedAt": "2026-12-21T00:39:06.000Z",
-      "latestAt": "2026-12-21T15:53:37.000Z",
-      "firstSeenAt": "2026-12-21T06:33:54.667Z",
-      "outlets": 4,
+      "title": "Eurostar reports data breach, says no payment data exposed By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQazZhd1BPX1UzRGJFTS1iakN5ZEhwZ056cDBKTjJpNmFyTVJTcFg3YXpqVHRFT1dfendXdE1fZHlHcEFLTGEzMERtdFJBbC02RmhCaU1TMUJqMkRsUE9ETEVqRzNnQ1BIQWlRT29VYy1OcnFETGEtekg4aThzV0dVMnhyQVYtNWZmZ1ZrMlRUR3lCcXZKdmVnY3JkRFZLcFM0d3BOeks2VXpfSllUcWFRbDlYeDYyendVQmc?oc=5",
+      "source": "Investing.com Canada",
+      "publishedAt": "2026-12-21T03:06:41.000Z",
+      "latestAt": "2026-12-21T03:07:33.000Z",
+      "firstSeenAt": "2026-12-21T03:18:25.059Z",
+      "outlets": 3,
       "outletNames": [
-        "West Kentucky Star",
-        "The News-Enterprise",
-        "grafa.com",
-        "Cord Cutters News"
+        "Investing.com Canada",
+        "Investing.com Australia",
+        "Investing.com"
       ],
-      "score": 2.7
+      "score": 2.58
     },
     {
       "id": "3df240f2735f",
@@ -839,24 +838,6 @@
         "cwibc.co.id"
       ],
       "score": 1.39
-    },
-    {
-      "id": "9831d6f4926b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Eurostar reports data breach, says no payment data exposed By Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQazZhd1BPX1UzRGJFTS1iakN5ZEhwZ056cDBKTjJpNmFyTVJTcFg3YXpqVHRFT1dfendXdE1fZHlHcEFLTGEzMERtdFJBbC02RmhCaU1TMUJqMkRsUE9ETEVqRzNnQ1BIQWlRT29VYy1OcnFETGEtekg4aThzV0dVMnhyQVYtNWZmZ1ZrMlRUR3lCcXZKdmVnY3JkRFZLcFM0d3BOeks2VXpfSllUcWFRbDlYeDYyendVQmc?oc=5",
-      "source": "Investing.com Canada",
-      "publishedAt": "2026-12-21T03:06:41.000Z",
-      "latestAt": "2026-12-21T03:07:33.000Z",
-      "firstSeenAt": "2026-12-21T03:18:25.059Z",
-      "outlets": 3,
-      "outletNames": [
-        "Investing.com Canada",
-        "Investing.com Australia",
-        "Investing.com"
-      ],
-      "score": 2.58
     },
     {
       "id": "7ebaacdea5f6",
@@ -1626,6 +1607,23 @@
         "IOL"
       ],
       "score": 1.38
+    },
+    {
+      "id": "5b275a8dc0d6",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Carnegie Mellon says an AI-assisted cyberattack hit its computing systems on 18 December",
+      "url": "https://casrai.org/news/carnegie-mellon-ai-assisted-cyberattack-duke-2026",
+      "source": "casrai.org",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "latestAt": "2026-12-22T00:33:03.000Z",
+      "firstSeenAt": "2026-12-22T00:51:55.356Z",
+      "outlets": 2,
+      "outletNames": [
+        "casrai.org",
+        "CBS News"
+      ],
+      "score": 1.37
     },
     {
       "id": "48b25f08f525",
