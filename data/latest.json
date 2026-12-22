@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-22T04:52:31.556Z",
-  "etDate": "2026-12-21",
-  "etStamp": "2026-12-21 23:52 ET",
+  "buildTime": "2026-12-22T05:07:56.581Z",
+  "etDate": "2026-12-22",
+  "etStamp": "2026-12-22 00:07 ET",
   "score": 78,
   "fired": [
     "flights",
@@ -25,10 +25,10 @@
       "points": 6
     }
   ],
-  "change": 6,
+  "change": 0,
   "yesterday": {
-    "date": "2026-12-20",
-    "score": 72,
+    "date": "2026-12-21",
+    "score": 78,
     "fired": [
       "flights",
       "hacks",
@@ -37,6 +37,7 @@
       "sun",
       "earth",
       "markets",
+      "ai",
       "grid",
       "germs",
       "weather",
@@ -47,13 +48,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1301,
-  "lastSuccessAt": "2026-12-22T04:52:31.556Z",
+  "headlinesRead": 349,
+  "lastSuccessAt": "2026-12-22T05:07:56.581Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 7,
+    "flights": 8,
     "weather": 6,
-    "hacks": 42,
+    "hacks": 41,
     "animals": 4,
     "grid": 14,
     "markets": 4,
@@ -185,94 +186,93 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1011,
-      "error": null,
-      "lastOkAt": "2026-12-22T04:52:31.556Z"
+      "count": 53,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
+      "lastOkAt": "2026-12-22T05:07:56.581Z"
     },
     "bing": {
       "ok": true,
-      "count": 255,
+      "count": 261,
       "error": null,
-      "lastOkAt": "2026-12-22T04:52:31.556Z"
+      "lastOkAt": "2026-12-22T05:07:56.581Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-22T04:22:25.943Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-22T04:52:31.556Z"
+      "lastOkAt": "2026-12-22T05:07:56.581Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T04:52:31.556Z"
+      "lastOkAt": "2026-12-22T05:07:56.581Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T04:52:31.556Z"
+      "lastOkAt": "2026-12-22T05:07:56.581Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T04:52:31.556Z"
+      "lastOkAt": "2026-12-22T05:07:56.581Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-22T04:52:31.556Z"
+      "lastOkAt": "2026-12-22T05:07:56.581Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T04:52:31.556Z"
+      "lastOkAt": "2026-12-22T05:07:56.581Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T04:07:22.693Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-22T05:07:56.581Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T04:52:31.556Z"
+      "lastOkAt": "2026-12-22T05:07:56.581Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T04:52:31.556Z"
+      "lastOkAt": "2026-12-22T05:07:56.581Z"
     }
   },
   "stories": [
     {
-      "id": "sig:faa-stop:SEA:2026-12-21",
+      "id": "sig:faa-stop:SEA:2026-12-22",
       "cat": "flights",
       "kind": "signal",
       "title": "FAA ground stop at SEA (snow or ice)",
       "url": "https://nasstatus.faa.gov/",
       "source": "FAA",
-      "publishedAt": "2026-12-21T05:04:01.464Z",
-      "latestAt": "2026-12-21T05:04:01.464Z",
-      "firstSeenAt": "2026-12-21T05:04:01.464Z",
+      "publishedAt": "2026-12-22T05:07:56.581Z",
+      "latestAt": "2026-12-22T05:07:56.581Z",
+      "firstSeenAt": "2026-12-22T05:07:56.581Z",
       "outlets": 1,
       "outletNames": [
         "FAA"
@@ -356,24 +356,6 @@
       "score": 3.63
     },
     {
-      "id": "40d55b86cd4d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "How Artex Became the Open-Source Weapon for Global Hackers",
-      "url": "https://www.wsj.com/pro/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-98c06a71",
-      "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-21T04:58:00.000Z",
-      "latestAt": "2026-12-21T12:59:00.000Z",
-      "firstSeenAt": "2026-12-21T11:04:35.077Z",
-      "outlets": 3,
-      "outletNames": [
-        "OrcaRouter",
-        "The Wall Street Journal",
-        "WSJ"
-      ],
-      "score": 3.25
-    },
-    {
       "id": "4238e320d6ab",
       "cat": "animals",
       "kind": "news",
@@ -394,6 +376,28 @@
         "inkl"
       ],
       "score": 3.19
+    },
+    {
+      "id": "3076393825a4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Governor issues disaster declaration, executive order in response to cyberattack on Kansas Department of Labor",
+      "url": "https://www.msn.com/en-us/news/other/governor-issues-disaster-declaration-executive-order-in-response-to-cyberattack-on-kansas-department-of-labor/ar-AA2k481d",
+      "source": "KWCH on MSN",
+      "publishedAt": "2026-12-21T16:58:00.000Z",
+      "latestAt": "2026-12-21T23:13:00.000Z",
+      "firstSeenAt": "2026-12-22T03:22:16.634Z",
+      "outlets": 7,
+      "outletNames": [
+        "KSHB 41 Kansas City",
+        "KWCH",
+        "KZTV10",
+        "DysruptionHub",
+        "FOX4KC.com",
+        "WIBW",
+        "FourStatesHomepage.com"
+      ],
+      "score": 3.15
     },
     {
       "id": "83257918399c",
@@ -522,28 +526,6 @@
       "score": 1.78
     },
     {
-      "id": "3076393825a4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Governor issues disaster declaration, executive order in response to cyberattack on Kansas Department of Labor",
-      "url": "https://www.msn.com/en-us/news/other/governor-issues-disaster-declaration-executive-order-in-response-to-cyberattack-on-kansas-department-of-labor/ar-AA2k481d",
-      "source": "KWCH on MSN",
-      "publishedAt": "2026-12-21T16:58:00.000Z",
-      "latestAt": "2026-12-21T23:13:00.000Z",
-      "firstSeenAt": "2026-12-22T03:22:16.634Z",
-      "outlets": 7,
-      "outletNames": [
-        "KSHB 41 Kansas City",
-        "KWCH",
-        "KZTV10",
-        "DysruptionHub",
-        "FOX4KC.com",
-        "WIBW",
-        "FourStatesHomepage.com"
-      ],
-      "score": 3.15
-    },
-    {
       "id": "43264623def8",
       "cat": "hacks",
       "kind": "news",
@@ -574,7 +556,7 @@
       "publishedAt": "2026-12-21T07:23:00.000Z",
       "latestAt": "2026-12-21T21:17:00.000Z",
       "firstSeenAt": "2026-12-21T22:36:28.858Z",
-      "outlets": 7,
+      "outlets": 8,
       "outletNames": [
         "Delco Times",
         "The Mercury News",
@@ -582,9 +564,27 @@
         "The Independent",
         "Newsday",
         "Boston Herald",
-        "Pioneer Press"
+        "Pioneer Press",
+        "Orange County Register"
       ],
-      "score": 2.84
+      "score": 2.99
+    },
+    {
+      "id": "649e2327cfab",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers demand millions of baht to unlock Thai hotel servers",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoZ1RmYmhIVEFuUkt2UklvUzdibWRTeHVrbkRLdUJxZHFWWkczYjh5YnpRX0dONHRLRDV5NDVQb0tvWDF2eFAxQ1U2QnNhVEVsSGV2d2pmTjRrbnU3ZmRwdXBhRQ?oc=5",
+      "source": "Nation Thailand",
+      "publishedAt": "2026-12-22T01:38:00.000Z",
+      "latestAt": "2026-12-22T04:11:05.000Z",
+      "firstSeenAt": "2026-12-22T02:22:08.666Z",
+      "outlets": 2,
+      "outletNames": [
+        "Nation Thailand",
+        "Asia News Network"
+      ],
+      "score": 2.77
     },
     {
       "id": "bd421520a8e5",
@@ -839,23 +839,6 @@
         "The Griffins’ Nest"
       ],
       "score": 1.35
-    },
-    {
-      "id": "649e2327cfab",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers demand millions of baht to unlock Thai hotel servers",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoZ1RmYmhIVEFuUkt2UklvUzdibWRTeHVrbkRLdUJxZHFWWkczYjh5YnpRX0dONHRLRDV5NDVQb0tvWDF2eFAxQ1U2QnNhVEVsSGV2d2pmTjRrbnU3ZmRwdXBhRQ?oc=5",
-      "source": "Nation Thailand",
-      "publishedAt": "2026-12-22T01:38:00.000Z",
-      "latestAt": "2026-12-22T04:11:05.000Z",
-      "firstSeenAt": "2026-12-22T02:22:08.666Z",
-      "outlets": 2,
-      "outletNames": [
-        "Nation Thailand",
-        "Asia News Network"
-      ],
-      "score": 2.77
     },
     {
       "id": "7ebaacdea5f6",
@@ -1897,6 +1880,22 @@
         "Universe Space Tech"
       ],
       "score": 0.96
+    },
+    {
+      "id": "8cca49ea878b",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Spokane travelers face ripple effects from Sea-Tac ground stop",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNek5URWl1NEFxMUpEY1ItWmlUS2tPY09sT21xYmhaQ2JUeFJvczl5N3FNQmN0eDVIVmlmXzdkZmRHR0VQWkgtbWVsbE9jUnN4NEZSQ19oX3ZBU3NRd0Z6UVNFa2dDUEVmb25na2htaTNTOHJIZTJUckVTTFU5OEU2OXlidDFtUGFvOFVVeTVnZnF5aldNMjF1NGV6RXZzcUxsOHZhbENDY3Z1N1R5NVBBZnhQVkNidlRzUkJoQzlxS0lSdngyUjQ3QkdJY2tLZlBENXBGSA?oc=5",
+      "source": "KXLY.com",
+      "publishedAt": "2026-12-22T01:35:55.000Z",
+      "latestAt": "2026-12-22T01:35:55.000Z",
+      "firstSeenAt": "2026-12-22T05:07:56.581Z",
+      "outlets": 1,
+      "outletNames": [
+        "KXLY.com"
+      ],
+      "score": 0.94
     },
     {
       "id": "1f7d6fe45285",
