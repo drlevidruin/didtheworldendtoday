@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-22T04:22:25.943Z",
+  "buildTime": "2026-12-22T04:37:31.889Z",
   "etDate": "2026-12-21",
-  "etStamp": "2026-12-21 23:22 ET",
-  "score": 72,
+  "etStamp": "2026-12-21 23:37 ET",
+  "score": 78,
   "fired": [
     "flights",
     "hacks",
     "internet",
+    "space",
     "sun",
     "earth",
     "markets",
@@ -24,7 +25,7 @@
       "points": 6
     }
   ],
-  "change": 0,
+  "change": 6,
   "yesterday": {
     "date": "2026-12-20",
     "score": 72,
@@ -46,21 +47,21 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1345,
-  "lastSuccessAt": "2026-12-22T04:22:25.943Z",
+  "headlinesRead": 1308,
+  "lastSuccessAt": "2026-12-22T04:37:31.889Z",
   "rollingFallback": false,
   "cats": {
     "flights": 8,
-    "weather": 4,
-    "hacks": 44,
+    "weather": 6,
+    "hacks": 42,
     "animals": 4,
-    "grid": 14,
+    "grid": 13,
     "markets": 4,
     "ai": 4,
     "sun": 4,
     "internet": 4,
+    "space": 3,
     "earth": 4,
-    "space": 2,
     "germs": 4
   },
   "vital": {
@@ -87,7 +88,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "SEA",
+          "hub": true,
+          "reason": "snow or ice"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 2,
       "closures": 2,
@@ -183,57 +190,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1010,
+      "count": 1013,
       "error": null,
-      "lastOkAt": "2026-12-22T04:22:25.943Z"
+      "lastOkAt": "2026-12-22T04:37:31.889Z"
     },
     "bing": {
       "ok": true,
-      "count": 255,
+      "count": 260,
       "error": null,
-      "lastOkAt": "2026-12-22T04:22:25.943Z"
+      "lastOkAt": "2026-12-22T04:37:31.889Z"
     },
     "gdelt": {
-      "ok": true,
-      "count": 46,
-      "error": "rate limited (HTTP 429)",
+      "ok": false,
+      "count": 0,
+      "error": "timeout",
       "lastOkAt": "2026-12-22T04:22:25.943Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-22T04:22:25.943Z"
+      "lastOkAt": "2026-12-22T04:37:31.889Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T04:22:25.943Z"
+      "lastOkAt": "2026-12-22T04:37:31.889Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T04:22:25.943Z"
+      "lastOkAt": "2026-12-22T04:37:31.889Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T04:22:25.943Z"
+      "lastOkAt": "2026-12-22T04:37:31.889Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-22T04:22:25.943Z"
+      "lastOkAt": "2026-12-22T04:37:31.889Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-22T04:22:25.943Z"
+      "lastOkAt": "2026-12-22T04:37:31.889Z"
     },
     "x": {
       "ok": true,
@@ -244,15 +251,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T04:22:25.943Z"
+      "lastOkAt": "2026-12-22T04:37:31.889Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-22T04:22:25.943Z"
+      "lastOkAt": "2026-12-22T04:37:31.889Z"
     }
   },
   "stories": [
@@ -1489,23 +1496,6 @@
       "score": 1.48
     },
     {
-      "id": "c0ded69272e0",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage affects several PG&E customers in San Francisco",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaHRFM0ZkS3BkTURiRDZNSVhaZ2tOcjNPQnV3TFd0U0U2czRhdk1JZE55SkZLMnFsNFBZY28yYnlVWGQ3dzF1Wl9USk5PNTNzbWc1RzNrWkU5ZWxZMFJXREw2cG9zNFhTR3czZXRzOUFlYzJKV2dOZkFYTWJoaU9mZV9WY9IBiwFBVV95cUxQOE1UN3pqTlkzTm01Vk85TjdJUkUydmdEUVpjTjduTmVLZjdQVm41VTRMMW9Ga2dpcnp0Q3BrOHFGamtQVXNYSEYzVG9FTEVOb1NMTTJncUprZHVONlA1UmxERmlNS1VONk1GSGQ4RXp5VzlyNW14OWNmemFaZXZVQmxNZDhadUliOHRZ?oc=5",
-      "source": "NBC Bay Area",
-      "publishedAt": "2026-12-21T04:28:32.000Z",
-      "latestAt": "2026-12-21T05:10:12.000Z",
-      "firstSeenAt": "2026-12-21T20:51:11.095Z",
-      "outlets": 2,
-      "outletNames": [
-        "NBC Bay Area",
-        "cedarnews.net"
-      ],
-      "score": 1.45
-    },
-    {
       "id": "ad1a0ddf2175",
       "cat": "hacks",
       "kind": "news",
@@ -1550,22 +1540,6 @@
       "outlets": 1,
       "outletNames": [
         "teiss"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "d95256a88b5e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada AI Cyberattack: 125,000 Global Affairs Files Compromised",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2h3OHVKMlZjU1ZaVjJVTTJRdk1ZUFE5VUVWVFk2UkRMcENWMWNDajRDWXc3LThkTDBEcGxQbTdwRnpaV2VEUjZCbmpkT1FaMXBJY21POW1lYmxXbVV2UndiaXNwX2RoT2luNEVDdGtuTXRKOEN4TmRYcm1ZR29mdGduUzVWNFh1M25TV19DTXo4TExPa29nOHJtS2llbzl6NDZwQncxcDRzZnhJSnU2c1U1T0ZXSWJkbUhsQTdrSHA?oc=5",
-      "source": "ClashReport",
-      "publishedAt": "2026-12-21T04:29:00.000Z",
-      "latestAt": "2026-12-21T04:29:00.000Z",
-      "firstSeenAt": "2026-12-21T04:33:38.042Z",
-      "outlets": 1,
-      "outletNames": [
-        "ClashReport"
       ],
       "score": 1.4
     },
@@ -1619,6 +1593,22 @@
       "score": 1.28
     },
     {
+      "id": "23b41bf07393",
+      "cat": "space",
+      "kind": "news",
+      "title": "2027 Skywatching Guide: Meteors, Massive Asteroid Flyby, Planetary Parades",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUlMalRTZHBwMklzQkxTNFlnMGJhd1pOSkI4eXhYcFFFbmJXcldSbEl5MGtzSW9zTkRUVS1sdDhHOXhjVFk1T1dXN2d4S2pNS0dUVjJuSFotTmlrRUtkakdwVVZVTFpNODlnVUdqZ0VLeXBHX3JQV3k5aHpra3o2RW9CZF9ya0tzZl94ejJSQ1VaTlhYclJnTmlybURfT3BNRWNWeGJINlhfZ03SAbwBQVVfeXFMTko4QUt5Yzl5dDExX0xBbWhweFdzRDV3VWxLUWluR3ZBNjBCN2tlME1LNXZpYWtEa2d0aGhOMW5UVlF4UzVoUXhsSmpSejdHRnBHcTVBbV95V0ZwcDdxSzNXUVo1Y2JmVGFxa3plcmZUaTRhU2tuZndzbktlVjRKaE9BYjJYOUh3MzRFWDlDRnJJR3ZsWkF4cldmVkJYTnRQWUlCU3pRZHoxZTgyVENYc191X1BEM21fS3FtbW4?oc=5",
+      "source": "Patch",
+      "publishedAt": "2026-12-21T22:51:32.000Z",
+      "latestAt": "2026-12-21T22:51:32.000Z",
+      "firstSeenAt": "2026-12-22T04:37:31.889Z",
+      "outlets": 1,
+      "outletNames": [
+        "Patch"
+      ],
+      "score": 1.27
+    },
+    {
       "id": "662ce2f62965",
       "cat": "weather",
       "kind": "news",
@@ -1669,20 +1659,38 @@
       "score": 1.02
     },
     {
-      "id": "320eb108c710",
-      "cat": "hacks",
+      "id": "882b9f2a985e",
+      "cat": "weather",
       "kind": "news",
-      "title": "OpenAI's GPT-6.2 Cyber Discovers Flaws That Could Give Hackers Root Access to Routers and Firewalls",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVldyUEZWSllLdTVCc0JoN1JEMWFBN1pjTjlMRlBWU2xpTEQxdFB3SWJYMTZhOUhkWGc1a3VtcHpGb2lodjdDWllHWFJKeFNwbTdubS1mWEp3S0U4bl9BZTdYVGJYcUlPWXNwSzFCbkk0dnYyd0JJ0gF8QVVfeXFMTks2RVg3b3NZX2JjbDZtYWF1LVJHbVVrRTkzSkZWZWpvVzhNcGdxOVBxdThpSW9pa2EtTlRiaFZXTTJwOVlDeGEwYnRVWHJ6SXNSVG0wcFRTMWNmSGpvbGhycDlWaEMtc0FsZmQtZV9qanE4cWJPVnVzU1pubQ?oc=5",
-      "source": "CyberSecurityNews",
-      "publishedAt": "2026-12-22T04:08:50.000Z",
-      "latestAt": "2026-12-22T04:08:50.000Z",
-      "firstSeenAt": "2026-12-22T04:22:25.943Z",
+      "title": "Oklahoma roofers urge homeowners to check hail damage repairs ahead of Tuesday's storms",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVkNURFFZcVNQSXlVY29GQWVoamNBZ0I4QkxPbk15cE5zbFRUSkVoVVNiVzdJbURubE1UclY0NC01UTNGby1lZ3k3RURZWWEzMHM3TU1OQTJRMXJKMGg1Nlk5TVllb244eG5MX1N0SFlXRDZ2MjBmQWFobWd0WHV0SWc1MWZqTEhlR2Q2LV9GZVNtVUs5N3BxQ1hTcHNTUFkyUXN6QU5wZGxxaUdTc1AybjhEQnViSVZGQ1R3SHFSTQ?oc=5",
+      "source": "News 9",
+      "publishedAt": "2026-12-22T04:30:41.000Z",
+      "latestAt": "2026-12-22T04:30:41.000Z",
+      "firstSeenAt": "2026-12-22T04:37:31.889Z",
       "outlets": 1,
       "outletNames": [
-        "CyberSecurityNews"
+        "News 9"
       ],
       "score": 1
+    },
+    {
+      "id": "9b7a0b06e9d4",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Thunderstorms, hail, tornadoes possible in North Texas on Tuesday",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWFiVEt4S0xpTFFSeFhRay1IQXM4RjFEMnJfcHJBMTk2Q0NaZW5jcFk3M1N4LTJraEFuSHY5enk2bXVJWVZ2dFltSHhwYzU1dWxpN3lQN0VxVFNDaWpBdTBMclVfeE5IcExPSmhrT19VZ1I0WVgtSk5zOGNfUmY1WmJ4MVBwQmJBOGN6QkVGdko2czVKcmdwamNjUlhYZ3FRc2c?oc=5",
+      "source": "CBS News",
+      "publishedAt": "2026-12-22T04:21:00.000Z",
+      "latestAt": "2026-12-22T04:21:00.000Z",
+      "firstSeenAt": "2026-12-22T04:37:31.889Z",
+      "outlets": 1,
+      "outletNames": [
+        "CBS News"
+      ],
+      "score": 1,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "2a119863524e",
