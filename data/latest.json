@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-23T05:45:52.326Z",
+  "buildTime": "2026-12-23T06:00:57.378Z",
   "etDate": "2026-12-23",
-  "etStamp": "2026-12-23 00:45 ET",
+  "etStamp": "2026-12-23 01:00 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -46,8 +46,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 564,
-  "lastSuccessAt": "2026-12-23T05:45:52.326Z",
+  "headlinesRead": 317,
+  "lastSuccessAt": "2026-12-23T06:00:57.378Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 27,
@@ -74,7 +74,7 @@
     "kp": {
       "value": 0.67,
       "time": "2026-12-23T00:00:00.000Z",
-      "max24": 1
+      "max24": 0.67
     },
     "asteroid": {
       "des": "2026 YO1",
@@ -166,31 +166,33 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Pakistani airstrike in Afghanistan kills 12, Taliban government says"
+      ]
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 267,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 7 of 26 queries)",
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-23T05:45:52.326Z"
     },
     "bing": {
       "ok": true,
-      "count": 256,
-      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-23T05:45:52.326Z"
+      "count": 276,
+      "error": null,
+      "lastOkAt": "2026-12-23T06:00:57.378Z"
     },
     "gdelt": {
       "ok": false,
@@ -202,56 +204,55 @@
       "ok": true,
       "count": 11,
       "error": null,
-      "lastOkAt": "2026-12-23T05:45:52.326Z"
+      "lastOkAt": "2026-12-23T06:00:57.378Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T05:45:52.326Z"
+      "lastOkAt": "2026-12-23T06:00:57.378Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T05:45:52.326Z"
+      "lastOkAt": "2026-12-23T06:00:57.378Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T05:45:52.326Z"
+      "lastOkAt": "2026-12-23T06:00:57.378Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T05:45:52.326Z"
+      "lastOkAt": "2026-12-23T06:00:57.378Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T05:45:52.326Z"
+      "lastOkAt": "2026-12-23T06:00:57.378Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T05:00:43.493Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-23T06:00:57.378Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T05:45:52.326Z"
+      "lastOkAt": "2026-12-23T06:00:57.378Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T05:45:52.326Z"
+      "lastOkAt": "2026-12-23T06:00:57.378Z"
     }
   },
   "stories": [
@@ -953,6 +954,24 @@
       "score": 2.22
     },
     {
+      "id": "2d824b48702e",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kansas declares disaster emergency as AI cyberattack shuts down unemployment system before Christmas",
+      "url": "https://news.meaww.com/kansas-declares-disaster-emergency-as-ai-cyberattack-shuts-down-unemployment-system-before-christmas",
+      "source": "MEAWW News",
+      "publishedAt": "2026-12-22T16:01:00.000Z",
+      "latestAt": "2026-12-23T01:37:15.000Z",
+      "firstSeenAt": "2026-12-23T02:00:17.577Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "CEO Economy",
+        "MEAWW News"
+      ],
+      "score": 2.15
+    },
+    {
       "id": "519c0de01c58",
       "cat": "hacks",
       "kind": "news",
@@ -1111,23 +1130,6 @@
         "The 420.in"
       ],
       "score": 1.75
-    },
-    {
-      "id": "2d824b48702e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Kansas Declares Emergency After AI Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZS1ZYi1hbnRwN05PWjdPU01FUF92ZENhbzg2bTRIRDJtYndhd0ZVVndVMWZ1cXFZZzY3WmFhWEtxb2NsQVdfby01QktjajFQVWtZcHZvMkhBSU9nS3Nhb21vaFNjRF9GT0pKdkNralpta0h3RVdnczB2YkI1N1Q2NFJsVENzUlB4bzdNcW93b3paUXpzalJKODdn?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-22T18:00:37.000Z",
-      "latestAt": "2026-12-23T01:37:15.000Z",
-      "firstSeenAt": "2026-12-23T02:00:17.577Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "CEO Economy"
-      ],
-      "score": 1.73
     },
     {
       "id": "79d81e47f5aa",
