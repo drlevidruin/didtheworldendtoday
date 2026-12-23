@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-23T12:16:54.771Z",
+  "buildTime": "2026-12-23T12:31:59.349Z",
   "etDate": "2026-12-23",
-  "etStamp": "2026-12-23 07:16 ET",
+  "etStamp": "2026-12-23 07:31 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -45,8 +45,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 587,
-  "lastSuccessAt": "2026-12-23T12:16:54.771Z",
+  "headlinesRead": 327,
+  "lastSuccessAt": "2026-12-23T12:31:59.349Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 39,
@@ -162,34 +162,36 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire"
+      ]
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 273,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 11 of 26 queries)",
-      "lastOkAt": "2026-12-23T12:16:54.771Z"
+      "count": 1,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
+      "lastOkAt": "2026-12-23T12:31:59.349Z"
     },
     "bing": {
       "ok": true,
-      "count": 273,
-      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-23T12:16:54.771Z"
+      "count": 286,
+      "error": null,
+      "lastOkAt": "2026-12-23T12:31:59.349Z"
     },
     "gdelt": {
       "ok": false,
@@ -201,55 +203,56 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "lastOkAt": "2026-12-23T12:16:54.771Z"
+      "lastOkAt": "2026-12-23T12:31:59.349Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T12:16:54.771Z"
+      "lastOkAt": "2026-12-23T12:31:59.349Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T12:16:54.771Z"
+      "lastOkAt": "2026-12-23T12:31:59.349Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T12:16:54.771Z"
+      "lastOkAt": "2026-12-23T12:31:59.349Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T12:16:54.771Z"
+      "lastOkAt": "2026-12-23T12:31:59.349Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T12:16:54.771Z"
+      "lastOkAt": "2026-12-23T12:31:59.349Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T12:16:54.771Z"
+      "lastOkAt": "2026-12-23T12:16:54.771Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T12:16:54.771Z"
+      "lastOkAt": "2026-12-23T12:31:59.349Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T12:16:54.771Z"
+      "lastOkAt": "2026-12-23T12:31:59.349Z"
     }
   },
   "stories": [
@@ -976,6 +979,24 @@
       "score": 1.97
     },
     {
+      "id": "bad40e6ddd3d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Canada’s banks bolster cyberattack defences as government tells consumers to keep cash on hand",
+      "url": "https://www.straitstimes.com/world/canadas-banks-bolster-cyberattack-defences-as-government-tells-consumers-to-keep-cash-on-hand",
+      "source": "The Straits Times",
+      "publishedAt": "2026-12-22T21:33:00.000Z",
+      "latestAt": "2026-12-23T03:02:00.000Z",
+      "firstSeenAt": "2026-12-23T12:01:50.256Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Straits Times",
+        "Reuters on MSN",
+        "WHTC"
+      ],
+      "score": 1.96
+    },
+    {
       "id": "9701fd480045",
       "cat": "hacks",
       "kind": "news",
@@ -1231,23 +1252,6 @@
         "KIRO 7 News Seattle"
       ],
       "score": 1.54
-    },
-    {
-      "id": "bad40e6ddd3d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Canada’s banks bolster cyberattack defences as government tells consumers to keep cash on hand",
-      "url": "https://www.straitstimes.com/world/canadas-banks-bolster-cyberattack-defences-as-government-tells-consumers-to-keep-cash-on-hand",
-      "source": "The Straits Times",
-      "publishedAt": "2026-12-22T21:33:00.000Z",
-      "latestAt": "2026-12-23T03:02:00.000Z",
-      "firstSeenAt": "2026-12-23T12:01:50.256Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Straits Times",
-        "Reuters on MSN"
-      ],
-      "score": 1.52
     },
     {
       "id": "3d3910f44dca",
@@ -1606,21 +1610,20 @@
       "score": 1.21
     },
     {
-      "id": "d5cce53081e6",
+      "id": "61a6b6232a7b",
       "cat": "internet",
       "kind": "news",
-      "title": "Xbox Live and Xbox Cloud Gaming hit by widespread outage",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEtvVThXV3dCMlUzazEzeFdpM0FGZDd6V21udVlxbDA3WVgxcm9aeDhvbnVCLWM0dFRxR2hyeHlCY3gxaHZrdU9BRDFaY2ktTDJZeElZZF9NZldzQ0FJSXhndmtwZVczTGM1Ti1HTVB3Q0FPOUxIMEhOeWQxSnNUanVBaGJxd1REemRUWnZ1OXpHd2E5Y2VHMDYtM1czdXlMNzhZ?oc=5",
-      "source": "Notebookcheck",
-      "publishedAt": "2026-12-22T12:21:00.000Z",
-      "latestAt": "2026-12-22T12:39:54.000Z",
-      "firstSeenAt": "2026-12-23T12:16:54.771Z",
-      "outlets": 2,
+      "title": "Xbox reveals what caused major outage days before Christmas",
+      "url": "https://www.uniladtech.com/gaming/xbox/xbox-outage-cause-december-2026-122496-20261223",
+      "source": "uniladtech",
+      "publishedAt": "2026-12-23T03:20:00.000Z",
+      "latestAt": "2026-12-23T03:20:00.000Z",
+      "firstSeenAt": "2026-12-23T12:31:59.349Z",
+      "outlets": 1,
       "outletNames": [
-        "Notebookcheck",
-        "News9live"
+        "uniladtech"
       ],
-      "score": 1.2
+      "score": 1.19
     },
     {
       "id": "3aca0bd6a272",
