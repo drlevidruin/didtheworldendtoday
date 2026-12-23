@@ -1,14 +1,13 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-23T14:32:27.713Z",
+  "buildTime": "2026-12-23T14:47:24.617Z",
   "etDate": "2026-12-23",
-  "etStamp": "2026-12-23 09:32 ET",
-  "score": 66,
+  "etStamp": "2026-12-23 09:47 ET",
+  "score": 60,
   "fired": [
     "flights",
     "hacks",
     "internet",
-    "space",
     "sun",
     "earth",
     "markets",
@@ -23,7 +22,7 @@
       "points": 6
     }
   ],
-  "change": -6,
+  "change": -12,
   "yesterday": {
     "date": "2026-12-22",
     "score": 72,
@@ -45,19 +44,19 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1367,
-  "lastSuccessAt": "2026-12-23T14:32:27.713Z",
+  "headlinesRead": 1350,
+  "lastSuccessAt": "2026-12-23T14:47:24.617Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 38,
-    "internet": 10,
-    "germs": 4,
+    "hacks": 40,
     "flights": 6,
     "grid": 12,
+    "internet": 9,
     "weather": 14,
     "earth": 4,
     "markets": 4,
-    "space": 3,
+    "germs": 4,
+    "space": 2,
     "sun": 3,
     "animals": 1,
     "ai": 1
@@ -166,93 +165,92 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1042,
+      "count": 1026,
       "error": null,
-      "lastOkAt": "2026-12-23T14:32:27.713Z"
+      "lastOkAt": "2026-12-23T14:47:24.617Z"
     },
     "bing": {
       "ok": true,
-      "count": 285,
+      "count": 283,
       "error": null,
-      "lastOkAt": "2026-12-23T14:32:27.713Z"
+      "lastOkAt": "2026-12-23T14:47:24.617Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-22T20:55:15.018Z"
     },
     "hn": {
       "ok": true,
       "count": 11,
       "error": null,
-      "lastOkAt": "2026-12-23T14:32:27.713Z"
+      "lastOkAt": "2026-12-23T14:47:24.617Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T14:32:27.713Z"
+      "lastOkAt": "2026-12-23T14:47:24.617Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T14:32:27.713Z"
+      "lastOkAt": "2026-12-23T14:47:24.617Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T14:32:27.713Z"
+      "lastOkAt": "2026-12-23T14:47:24.617Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T14:32:27.713Z"
+      "lastOkAt": "2026-12-23T14:47:24.617Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T14:32:27.713Z"
+      "lastOkAt": "2026-12-23T14:47:24.617Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T14:32:27.713Z"
+      "lastOkAt": "2026-12-23T14:32:27.713Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T14:32:27.713Z"
+      "lastOkAt": "2026-12-23T14:47:24.617Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T14:32:27.713Z"
+      "lastOkAt": "2026-12-23T14:47:24.617Z"
     }
   },
   "stories": [
@@ -289,83 +287,6 @@
         "KTUL"
       ],
       "score": 7.23
-    },
-    {
-      "id": "4231e1743bd4",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Xbox Says Most Players Can Now Sign In After ‘Major Outage’",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjNfX2tXSUNzLVFRM2N3azZuLTlwSVd6VUQ5SGwxb1hWVUMwZUJlZTNIM05lUldSZFY5ZXo5c2dkaEd1WlotTUNHZFlOd3pkUFlGckhMSHg2VkdTXzBsaDh4dWpWOXp6NXRCT2hRVTJ3MDZ0SktfUm9JVmtwTzYyWDRRcTVmSVVabkg4?oc=5",
-      "source": "Forbes",
-      "publishedAt": "2026-12-22T14:33:23.000Z",
-      "latestAt": "2026-12-23T05:50:27.000Z",
-      "firstSeenAt": "2026-12-23T14:17:19.596Z",
-      "outlets": 32,
-      "outletNames": [
-        "Forbes",
-        "Android Authority",
-        "KRQE",
-        "MySA",
-        "Breakingthenews.net",
-        "The Times of India",
-        "NBC Palm Springs",
-        "KeenGamer",
-        "PlayDayOne",
-        "BBC",
-        "Geek Ireland",
-        "Thurrott.com",
-        "Latest news from Azerbaijan",
-        "GuruFocus",
-        "Fox 59",
-        "Yahoo",
-        "Plataforma Media",
-        "MEAWW News",
-        "NewsGram",
-        "TechTimes Vietnam",
-        "TalkEsport",
-        "Wolf's Gaming Blog",
-        "NewsNation",
-        "WTAJ",
-        "The Standard (HK)",
-        "Yahoo Tech",
-        "The Western Journal",
-        "primetimer.com",
-        "Republic World",
-        "Central Oregon Daily",
-        "ABC News - Breaking News, Latest News and Videos",
-        "Modern Ghana"
-      ],
-      "score": 5.08
-    },
-    {
-      "id": "e06c75d463aa",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird flu confirmed in Waupaca County flock, Wisconsin's 11th case this year",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSEVpVVo5MXZqTkNRSEI3RkI4aVRkeS1fRzB3d1g0R29KTzJOaV9aZVNvbmxUTTdQWHRzeFEzbjFuX01yWmZ1Z1pFN1ZucThNQ0dXaGNob2l0c3BFVDFuYnVvN1A4S3JUeXAxLVIxS2kwZFlOSF9Ybmd0bV9lWGU0bzF1YlJIYkR6YVRJb1Nja0RPVU9jVUNvWXV1d05xLUJNM2xKV3BndDZ4VmNTR1BuaTd3UlNfdEdaZW8weXJaaHU2dFpWSWpFam03a3pJdzhERGJCemR2UmhDZExLVGc4REo3aWZ5WVB4eFlBSDFyZWp6Qy1WZ0tHall6NDc?oc=5",
-      "source": "news8000.com",
-      "publishedAt": "2026-12-22T14:38:00.000Z",
-      "latestAt": "2026-12-23T11:06:46.000Z",
-      "firstSeenAt": "2026-12-22T15:39:20.973Z",
-      "outlets": 15,
-      "outletNames": [
-        "news8000.com",
-        "WSAW",
-        "WSAU",
-        "NBC26",
-        "WDEZ",
-        "Wisconsin State Journal",
-        "radioplusinfo.com",
-        "TCH Daily News",
-        "WAOW",
-        "NewsBreak: Local News & Alerts",
-        "Hoodline",
-        "Channel 3000",
-        "Wisconsin Right Now",
-        "CBS17.com",
-        "Nature World News"
-      ],
-      "score": 4.82
     },
     {
       "id": "sig:faa-stop:IAH:2026-12-22",
@@ -581,6 +502,43 @@
       "score": 2.58
     },
     {
+      "id": "577026d47f77",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.7 Magnitude Earthquake Strikes Near San Ramon After Earlier Tremors",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wWjBIRkhOTmVPaXdFVXRHeWF0OHNDOFpldWQ2c2VtSTNCUWV1VTJydTBtazUyaXROeUlROVJWSzNJTGE5Xzh3R1I3bmZxaUFyY2E3aWNuU2tYNDhmeFcw?oc=5",
+      "source": "cwibc.co.id",
+      "publishedAt": "2026-12-22T23:38:07.000Z",
+      "latestAt": "2026-12-22T23:56:31.000Z",
+      "firstSeenAt": "2026-12-23T03:00:27.833Z",
+      "outlets": 3,
+      "outletNames": [
+        "cwibc.co.id",
+        "SFGATE",
+        "NBC Bay Area"
+      ],
+      "score": 2.44
+    },
+    {
+      "id": "3b9150af39d4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Retail traders flock to Xerox, Kodak as cyberattack fears revive analog bets",
+      "url": "https://www.msn.com/en-ca/news/other/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets/ar-AA2kcudN",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-23T06:22:49.000Z",
+      "latestAt": "2026-12-23T14:38:57.000Z",
+      "firstSeenAt": "2026-12-23T14:32:27.713Z",
+      "outlets": 4,
+      "outletNames": [
+        "Reuters on MSN",
+        "StreetInsider",
+        "The Globe and Mail",
+        "Yahoo Finance Singapore"
+      ],
+      "score": 2.59
+    },
+    {
       "id": "2157ef1d4122",
       "cat": "hacks",
       "kind": "news",
@@ -614,25 +572,6 @@
         "The Telegraph",
         "AOL",
         "Daily Mail on MSN"
-      ],
-      "score": 2.48
-    },
-    {
-      "id": "fe8c4280b580",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Kansas resumes unemployment benefit payments after AI-driven cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdldlSmljZ0VOWXF4eFNoWDI0T3U2X0ZJNzdzM0stbWRMMUdnUDNFS242NXVoenVSWkoxa1BwTzZMdFoxOUxBeUl3YXhvNG1PdXZRVFpxVy1sT3FVa0lWNGJQUFIwNG9DTU1IcnJHOEp0NXJnWTJPa2N5TW80OFVWSW9zOVhoMEpUY2FKN3pHR0I4aFpmcnFORkpCOTFzYmNXQWc5ckZOTFk4bXAyWlE?oc=5",
-      "source": "KSHB 41 Kansas City",
-      "publishedAt": "2026-12-22T18:07:00.000Z",
-      "latestAt": "2026-12-23T07:20:30.000Z",
-      "firstSeenAt": "2026-12-23T04:30:37.720Z",
-      "outlets": 4,
-      "outletNames": [
-        "KSHB 41 Kansas City",
-        "KCTV",
-        "KSN.com",
-        "KMBC"
       ],
       "score": 2.48
     },
@@ -799,25 +738,6 @@
       "score": 1.66
     },
     {
-      "id": "08cc5af32119",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Volcano ERUPTS and tsunami alerts spread to South America after mega quake",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQem5ERHBhN1NUWU1SXzYtOTVSQzBrV29va1JHeXM0NjJfeWcwdk5WSmo1YXliY0dtQXBUUVZNT2JEOWlMdFNZZnQtaEZFaWtHTHU1VmdhZHo1VVBaSWhVM0djamw1TThsZ0VqcnI2OEZab2VSdHlwc1Z2SlpQdm51bUVYblg5bHlKbk1fc19KMGd4Zm1Ec2NVMHhQTnliZ0x6N3RFcg?oc=5",
-      "source": "The Sun",
-      "publishedAt": "2026-12-22T14:43:17.000Z",
-      "latestAt": "2026-12-22T22:15:55.000Z",
-      "firstSeenAt": "2026-12-23T02:45:46.782Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Sun",
-        "The Irish Sun"
-      ],
-      "score": 1.6,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
-    },
-    {
       "id": "b3048d5ae96c",
       "cat": "markets",
       "kind": "news",
@@ -882,6 +802,57 @@
         "WLUK"
       ],
       "score": 1.4
+    },
+    {
+      "id": "9ec53610deaf",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Why hail risk matters for solar projects worldwide",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnB4X1F3Z2VabUNVMVlzbEhtLWFONEFLYk5tUzUyWDEzajJvWFUwNDBFVmd5MW1iWENaV0lqUFozY2d4WndaYTItYmsweUxBMU5KXzY4SnV1cVktd1o4NWFLTXMzVk5qUU56bUpGMGVqQ0t3dks4X1lTUzlwdlBWWGdkbUFNdlN4TExGUkJaaWFYSUtk?oc=5",
+      "source": "pv magazine USA",
+      "publishedAt": "2026-12-22T17:04:25.000Z",
+      "latestAt": "2026-12-22T17:04:46.000Z",
+      "firstSeenAt": "2026-12-22T17:09:37.021Z",
+      "outlets": 1,
+      "outletNames": [
+        "pv magazine USA"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "3c75a84cf16e",
+      "cat": "internet",
+      "kind": "news",
+      "title": "X Faces Widespread Outage as Reports Surge Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9keWtjWnBtZjlvbXJXN2szemFsZ3pQM1QxSzVWaGszMjNCX256RlNZeE12MWtKUDg3V29lUldjUG9wbEVUemZDRC1YVU45aWE3eEdfQm51TkdUSTkwOU95U2szMFlHT0MzU3dpa2Z1Y1hjVDli?oc=5",
+      "source": "www.suaralandak.co.id",
+      "publishedAt": "2026-12-22T19:33:00.000Z",
+      "latestAt": "2026-12-22T19:33:00.000Z",
+      "firstSeenAt": "2026-12-22T20:10:07.807Z",
+      "outlets": 1,
+      "outletNames": [
+        "www.suaralandak.co.id"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "fe8c4280b580",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kansas resumes unemployment benefit payments after AI-driven cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdldlSmljZ0VOWXF4eFNoWDI0T3U2X0ZJNzdzM0stbWRMMUdnUDNFS242NXVoenVSWkoxa1BwTzZMdFoxOUxBeUl3YXhvNG1PdXZRVFpxVy1sT3FVa0lWNGJQUFIwNG9DTU1IcnJHOEp0NXJnWTJPa2N5TW80OFVWSW9zOVhoMEpUY2FKN3pHR0I4aFpmcnFORkpCOTFzYmNXQWc5ckZOTFk4bXAyWlE?oc=5",
+      "source": "KSHB 41 Kansas City",
+      "publishedAt": "2026-12-22T18:07:00.000Z",
+      "latestAt": "2026-12-23T07:20:30.000Z",
+      "firstSeenAt": "2026-12-23T04:30:37.720Z",
+      "outlets": 4,
+      "outletNames": [
+        "KSHB 41 Kansas City",
+        "KCTV",
+        "KSN.com",
+        "KMBC"
+      ],
+      "score": 2.48
     },
     {
       "id": "bfb2fe1c6be1",
@@ -974,6 +945,23 @@
       "score": 2.04
     },
     {
+      "id": "210d0e9b4369",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "French Journalist Body Says 157,000 Accounts Hit In Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdndZbHNWWWZya2gyTXZmX3NwWmZsZC1YZ2ozOWpiRUtHaVNGcnplQzZmb1VESy03STJYWGFCcmdILW0zaFRIeWpSd1ZidzR3a2pSSVVhTUlyNkI0NmExUlJOUWxxS1ZuaWNyMG5FYk1LbWtDX3plTkVJMEJkeVljbERtY2FXZTZEQ2NJRG9GcUczMGFTdVhUOEZEZEc0LUZNNFpr?oc=5",
+      "source": "Barron's",
+      "publishedAt": "2026-12-23T14:27:00.000Z",
+      "latestAt": "2026-12-23T14:29:34.000Z",
+      "firstSeenAt": "2026-12-23T14:32:27.713Z",
+      "outlets": 2,
+      "outletNames": [
+        "Barron's",
+        "France 24"
+      ],
+      "score": 2
+    },
+    {
       "id": "f8df2f0c8ee0",
       "cat": "hacks",
       "kind": "news",
@@ -1041,23 +1029,6 @@
         "The Quint"
       ],
       "score": 1.77
-    },
-    {
-      "id": "3b9150af39d4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Retail traders flock to Xerox, Kodak as cyberattack fears revive analog bets",
-      "url": "https://www.msn.com/en-ca/news/other/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets/ar-AA2kcudN",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-23T06:22:49.000Z",
-      "latestAt": "2026-12-23T14:23:43.000Z",
-      "firstSeenAt": "2026-12-23T14:32:27.713Z",
-      "outlets": 2,
-      "outletNames": [
-        "Reuters on MSN",
-        "StreetInsider"
-      ],
-      "score": 1.73
     },
     {
       "id": "1fe49308d3b5",
@@ -1281,22 +1252,6 @@
       "score": 1.4
     },
     {
-      "id": "9ec53610deaf",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Why hail risk matters for solar projects worldwide",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnB4X1F3Z2VabUNVMVlzbEhtLWFONEFLYk5tUzUyWDEzajJvWFUwNDBFVmd5MW1iWENaV0lqUFozY2d4WndaYTItYmsweUxBMU5KXzY4SnV1cVktd1o4NWFLTXMzVk5qUU56bUpGMGVqQ0t3dks4X1lTUzlwdlBWWGdkbUFNdlN4TExGUkJaaWFYSUtk?oc=5",
-      "source": "pv magazine USA",
-      "publishedAt": "2026-12-22T17:04:25.000Z",
-      "latestAt": "2026-12-22T17:04:46.000Z",
-      "firstSeenAt": "2026-12-22T17:09:37.021Z",
-      "outlets": 1,
-      "outletNames": [
-        "pv magazine USA"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "1ffadc2b4554",
       "cat": "hacks",
       "kind": "news",
@@ -1376,22 +1331,6 @@
       "outlets": 1,
       "outletNames": [
         "KTLA"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "3c75a84cf16e",
-      "cat": "internet",
-      "kind": "news",
-      "title": "X Faces Widespread Outage as Reports Surge Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9keWtjWnBtZjlvbXJXN2szemFsZ3pQM1QxSzVWaGszMjNCX256RlNZeE12MWtKUDg3V29lUldjUG9wbEVUemZDRC1YVU45aWE3eEdfQm51TkdUSTkwOU95U2szMFlHT0MzU3dpa2Z1Y1hjVDli?oc=5",
-      "source": "www.suaralandak.co.id",
-      "publishedAt": "2026-12-22T19:33:00.000Z",
-      "latestAt": "2026-12-22T19:33:00.000Z",
-      "firstSeenAt": "2026-12-22T20:10:07.807Z",
-      "outlets": 1,
-      "outletNames": [
-        "www.suaralandak.co.id"
       ],
       "score": 1.39
     },
@@ -1753,18 +1692,18 @@
       "score": 1.02
     },
     {
-      "id": "210d0e9b4369",
+      "id": "320eb108c710",
       "cat": "hacks",
       "kind": "news",
-      "title": "French Journalist Body Says 157,000 Accounts Hit In Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdndZbHNWWWZya2gyTXZmX3NwWmZsZC1YZ2ozOWpiRUtHaVNGcnplQzZmb1VESy03STJYWGFCcmdILW0zaFRIeWpSd1ZidzR3a2pSSVVhTUlyNkI0NmExUlJOUWxxS1ZuaWNyMG5FYk1LbWtDX3plTkVJMEJkeVljbERtY2FXZTZEQ2NJRG9GcUczMGFTdVhUOEZEZEc0LUZNNFpr?oc=5",
-      "source": "Barron's",
-      "publishedAt": "2026-12-23T14:27:00.000Z",
-      "latestAt": "2026-12-23T14:27:00.000Z",
-      "firstSeenAt": "2026-12-23T14:32:27.713Z",
+      "title": "OpenAI's GPT-6.2 Cyber Discovers Flaws That Could Give Hackers Root Access to Routers and Firewalls",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVldyUEZWSllLdTVCc0JoN1JEMWFBN1pjTjlMRlBWU2xpTEQxdFB3SWJYMTZhOUhkWGc1a3VtcHpGb2lodjdDWllHWFJKeFNwbTdubS1mWEp3S0U4bl9BZTdYVGJYcUlPWXNwSzFCbkk0dnYyd0JJ0gF8QVVfeXFMTks2RVg3b3NZX2JjbDZtYWF1LVJHbVVrRTkzSkZWZWpvVzhNcGdxOVBxdThpSW9pa2EtTlRiaFZXTTJwOVlDeGEwYnRVWHJ6SXNSVG0wcFRTMWNmSGpvbGhycDlWaEMtc0FsZmQtZV9qanE4cWJPVnVzU1pubQ?oc=5",
+      "source": "CyberSecurityNews",
+      "publishedAt": "2026-12-23T14:36:07.000Z",
+      "latestAt": "2026-12-23T14:36:07.000Z",
+      "firstSeenAt": "2026-12-23T14:47:24.617Z",
       "outlets": 1,
       "outletNames": [
-        "Barron's"
+        "CyberSecurityNews"
       ],
       "score": 1
     },
@@ -1863,6 +1802,22 @@
         "The Zimbabwe Mail"
       ],
       "score": 1
+    },
+    {
+      "id": "1f880fbb4c9b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "SouthGobi Resources Ltd. (SGQ) Reports Ransomware Incident; Mine Operations Continue",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVEY5MTYyOWtnM0dhSlVyem1ZMlQ1NDdWcl95aGRyT1pPM2cwRzlBd3FZSS00eG1LbU8tU1VoUUhEMHRBNzhuZmYxSVZId25CLTZVdU9lbEQwaWd2dzNkeVBKLVY3bVNfenAwd29pSUY2TU5pcUZtZlJkTDJSa0ZzMEhPMUFENlJiSFBBUk9ZZ2xkanpOV1RnRUJLb0ZubjZIZThmRmQtMXIxdUtGRzRqa185cHRvdDZvazBndU1uMzFRUlBqZTFVRkJKWFU0MWVPNXNjb3BSczNidw?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-23T14:20:00.000Z",
+      "latestAt": "2026-12-23T14:20:00.000Z",
+      "firstSeenAt": "2026-12-23T14:47:24.617Z",
+      "outlets": 1,
+      "outletNames": [
+        "TradingView"
+      ],
+      "score": 0.99
     },
     {
       "id": "7deed33634dd",
@@ -2013,20 +1968,20 @@
       "score": 0.83
     },
     {
-      "id": "102776250dde",
-      "cat": "space",
+      "id": "4b981ddfe641",
+      "cat": "germs",
       "kind": "news",
-      "title": "Asteroid samples suggest half of Earth's mercury came from the outer solar system",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uOHJjTkYxUm0xTVZfU0JDR2VIbmpQYlpYanZicWp5Mk5IOEowYTRkNE5CaUFjT3gzWElvVE8tZ3FJTWkxMlZxd09tNkNUMUZkeGt1YkZhbFBscDdpazMyX3hKUDQtdXBHRE5IT2VWS2ozYkdHWmNlWTRIaw?oc=5",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-22T14:40:06.000Z",
-      "latestAt": "2026-12-22T14:40:06.000Z",
-      "firstSeenAt": "2026-12-23T13:32:30.185Z",
+      "title": "Peanut Butter Cookie Dough Bites Recall: Metal Shavings",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSjNwdlk4RXZCTGV5alJQYzJ4b00td0J3YVR5NjZzOXZTUm9WNllUMzZDdnZXR2Zibjd4M2xnaU5YZFVwMFlyeGZFcl9xQnl1MWtmY0t4YzJ4YzF4X0c5MnpORDM2RFlxSFpBdXJJc1hjMk9jTzFqWVE2SThiT1c4Z1JDekE2aU1FSFdV?oc=5",
+      "source": "openclassactions.com",
+      "publishedAt": "2026-12-22T20:31:00.000Z",
+      "latestAt": "2026-12-22T20:31:00.000Z",
+      "firstSeenAt": "2026-12-23T14:47:24.617Z",
       "outlets": 1,
       "outletNames": [
-        "Phys.org"
+        "openclassactions.com"
       ],
-      "score": 0.62
+      "score": 0.7
     }
   ]
 }
