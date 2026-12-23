@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-23T13:17:29.574Z",
+  "buildTime": "2026-12-23T13:32:30.185Z",
   "etDate": "2026-12-23",
-  "etStamp": "2026-12-23 08:17 ET",
-  "score": 60,
+  "etStamp": "2026-12-23 08:32 ET",
+  "score": 66,
   "fired": [
     "flights",
     "hacks",
     "internet",
+    "space",
     "sun",
     "earth",
     "markets",
@@ -22,7 +23,7 @@
       "points": 6
     }
   ],
-  "change": -12,
+  "change": -6,
   "yesterday": {
     "date": "2026-12-22",
     "score": 72,
@@ -44,20 +45,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 332,
-  "lastSuccessAt": "2026-12-23T13:17:29.574Z",
+  "headlinesRead": 1392,
+  "lastSuccessAt": "2026-12-23T13:32:30.185Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 41,
+    "hacks": 38,
+    "internet": 12,
     "germs": 4,
     "flights": 5,
-    "internet": 12,
     "grid": 13,
+    "weather": 13,
     "earth": 4,
-    "weather": 11,
     "sun": 3,
     "markets": 4,
-    "space": 2,
+    "space": 3,
     "animals": 1
   },
   "vital": {
@@ -161,15 +162,16 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 2,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire"
+        "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel",
+        "2 killed in U.S. strike on alleged drug trafficking boat in Caribbean, Pentagon says"
       ]
     },
     "holdUntil": null,
@@ -177,80 +179,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "4 of 26 queries failed: HTTP 503 (gave up after 4 failures in a row)",
-      "lastOkAt": "2026-12-23T13:02:28.409Z"
+      "ok": true,
+      "count": 1062,
+      "error": null,
+      "lastOkAt": "2026-12-23T13:32:30.185Z"
     },
     "bing": {
       "ok": true,
-      "count": 291,
+      "count": 289,
       "error": null,
-      "lastOkAt": "2026-12-23T13:17:29.574Z"
+      "lastOkAt": "2026-12-23T13:32:30.185Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-22T20:55:15.018Z"
     },
     "hn": {
       "ok": true,
       "count": 11,
       "error": null,
-      "lastOkAt": "2026-12-23T13:17:29.574Z"
+      "lastOkAt": "2026-12-23T13:32:30.185Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T13:17:29.574Z"
+      "lastOkAt": "2026-12-23T13:32:30.185Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T13:17:29.574Z"
+      "lastOkAt": "2026-12-23T13:32:30.185Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T13:17:29.574Z"
+      "lastOkAt": "2026-12-23T13:32:30.185Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T13:17:29.574Z"
+      "lastOkAt": "2026-12-23T13:32:30.185Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T13:17:29.574Z"
+      "lastOkAt": "2026-12-23T13:32:30.185Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T13:17:29.574Z"
+      "lastOkAt": "2026-12-23T13:17:29.574Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T13:17:29.574Z"
+      "lastOkAt": "2026-12-23T13:32:30.185Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T13:17:29.574Z"
+      "lastOkAt": "2026-12-23T13:32:30.185Z"
     }
   },
   "stories": [
@@ -287,6 +290,53 @@
         "KTUL"
       ],
       "score": 7.23
+    },
+    {
+      "id": "0c661cf8f5f1",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Xbox Hit by Major Outage—Players Can’t Sign In to Accounts or Launch Games",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XczFzempiZ05lanA0UnE4N3RPWXVycmtJbUxVY3FBV290UFE0Y2dwbG1MQW9OSERjS1NBUG9YM2gyX2VfbzhBVFN5eW1BQ3M4Vlo5Q0lWT1lOSl9VTlkyOVcwektrV28zaXc?oc=5",
+      "source": "Mezha",
+      "publishedAt": "2026-12-22T13:44:00.000Z",
+      "latestAt": "2026-12-23T05:50:27.000Z",
+      "firstSeenAt": "2026-12-23T13:32:30.185Z",
+      "outlets": 32,
+      "outletNames": [
+        "Mezha",
+        "ComicBook.com",
+        "Power Up Gaming",
+        "FOX16.com",
+        "Female First",
+        "Forbes",
+        "Android Authority",
+        "KRQE",
+        "MySA",
+        "Breakingthenews.net",
+        "The Times of India",
+        "NBC Palm Springs",
+        "KeenGamer",
+        "PlayDayOne",
+        "BBC",
+        "Geek Ireland",
+        "Thurrott.com",
+        "Latest news from Azerbaijan",
+        "GuruFocus",
+        "International Business Times Australia",
+        "Fox 59",
+        "Yahoo",
+        "Plataforma Media",
+        "Extra.ie",
+        "TVC News",
+        "MEAWW News",
+        "NewsGram",
+        "TechTimes Vietnam",
+        "TalkEsport",
+        "Wolf's Gaming Blog",
+        "Syracuse.com",
+        "NewsNation"
+      ],
+      "score": 5.07
     },
     {
       "id": "e06c75d463aa",
@@ -351,15 +401,16 @@
       "publishedAt": "2026-12-22T14:23:25.000Z",
       "latestAt": "2026-12-23T08:21:32.000Z",
       "firstSeenAt": "2026-12-22T20:55:15.018Z",
-      "outlets": 5,
+      "outlets": 6,
       "outletNames": [
         "Yahoo News UK",
         "inkl",
         "Newswav",
         "Hiru News",
-        "The Independent on MSN"
+        "The Independent on MSN",
+        "NewsBreak: Local News & Alerts"
       ],
-      "score": 4.14
+      "score": 4.47
     },
     {
       "id": "742270fe9475",
@@ -421,6 +472,23 @@
       "score": 3.32
     },
     {
+      "id": "e153998f287e",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Frigid Temperatures and potentially record High Tides",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UZlhVTFdxby0yUU16Y1lxVUdrQmVIRUxGVkdveVhrRHV4OUpoaGZFempkVlBRWTJDV3FLNHFIdi1fZDJGX0R1bmd1ZFNuUkpoLS1nV252eUxWNzTSAWBBVV95cUxQQWVfdzE0WkdMb3lTbFd5MlRwc19nSDUxQzlCMHljd1VVOVhmVUVuLV9IUkF6blByektTOVRwaWR4alVxQ3ViR0FPRmZra1k2Q3JsTmplaVdnU1JObmZkTjg?oc=5",
+      "source": "KTVU",
+      "publishedAt": "2026-12-23T07:01:00.000Z",
+      "latestAt": "2026-12-23T07:01:07.000Z",
+      "firstSeenAt": "2026-12-23T07:16:03.021Z",
+      "outlets": 2,
+      "outletNames": [
+        "KTVU",
+        "Yahoo"
+      ],
+      "score": 2.79
+    },
+    {
       "id": "86edc9e99ca1",
       "cat": "earth",
       "kind": "news",
@@ -478,6 +546,24 @@
       "score": 2.62
     },
     {
+      "id": "59278005d403",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Over 145,000 still without power in Washington",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jNU5FY0F2RzJwbDJNTFlsUlJPdmFPRlpqTDY0YzNfcDVMRlN4SS1rT1lzbmhST1Y3eHVvSldrS2dvVDB5VmtDZ19teGZvSmNUS1VnM2RWQ0sxU2RxMDNZc0RyeklsMG80eE5hSlVwV0Ixc2trMzFZU2RKY2tGUdIBfkFVX3lxTE9jNU5FY0F2RzJwbDJNTFlsUlJPdmFPRlpqTDY0YzNfcDVMRlN4SS1rT1lzbmhST1Y3eHVvSldrS2dvVDB5VmtDZ19teGZvSmNUS1VnM2RWQ0sxU2RxMDNZc0RyeklsMG80eE5hSlVwV0Ixc2trMzFZU2RKY2tGUQ?oc=5",
+      "source": "OrissaPOST",
+      "publishedAt": "2026-12-22T17:27:38.000Z",
+      "latestAt": "2026-12-22T20:03:29.000Z",
+      "firstSeenAt": "2026-12-22T17:40:07.638Z",
+      "outlets": 3,
+      "outletNames": [
+        "OrissaPOST",
+        "Social News XYZ",
+        "India Tribune - Chicago"
+      ],
+      "score": 2.58
+    },
+    {
       "id": "850b7ff37b76",
       "cat": "internet",
       "kind": "news",
@@ -493,24 +579,6 @@
         "Treasure Coast News",
         "YAHOO!",
         "The Palm Beach Post"
-      ],
-      "score": 2.58
-    },
-    {
-      "id": "59278005d403",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Over 145,000 still without power in Washington",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jNU5FY0F2RzJwbDJNTFlsUlJPdmFPRlpqTDY0YzNfcDVMRlN4SS1rT1lzbmhST1Y3eHVvSldrS2dvVDB5VmtDZ19teGZvSmNUS1VnM2RWQ0sxU2RxMDNZc0RyeklsMG80eE5hSlVwV0Ixc2trMzFZU2RKY2tGUdIBfkFVX3lxTE9jNU5FY0F2RzJwbDJNTFlsUlJPdmFPRlpqTDY0YzNfcDVMRlN4SS1rT1lzbmhST1Y3eHVvSldrS2dvVDB5VmtDZ19teGZvSmNUS1VnM2RWQ0sxU2RxMDNZc0RyeklsMG80eE5hSlVwV0Ixc2trMzFZU2RKY2tGUQ?oc=5",
-      "source": "OrissaPOST",
-      "publishedAt": "2026-12-22T17:27:38.000Z",
-      "latestAt": "2026-12-22T20:03:29.000Z",
-      "firstSeenAt": "2026-12-22T17:40:07.638Z",
-      "outlets": 3,
-      "outletNames": [
-        "OrissaPOST",
-        "Social News XYZ",
-        "India Tribune - Chicago"
       ],
       "score": 2.58
     },
@@ -605,6 +673,24 @@
       "score": 2.47
     },
     {
+      "id": "577026d47f77",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.7 Magnitude Earthquake Strikes Near San Ramon After Earlier Tremors",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wWjBIRkhOTmVPaXdFVXRHeWF0OHNDOFpldWQ2c2VtSTNCUWV1VTJydTBtazUyaXROeUlROVJWSzNJTGE5Xzh3R1I3bmZxaUFyY2E3aWNuU2tYNDhmeFcw?oc=5",
+      "source": "cwibc.co.id",
+      "publishedAt": "2026-12-22T23:38:07.000Z",
+      "latestAt": "2026-12-22T23:56:31.000Z",
+      "firstSeenAt": "2026-12-23T03:00:27.833Z",
+      "outlets": 3,
+      "outletNames": [
+        "cwibc.co.id",
+        "SFGATE",
+        "NBC Bay Area"
+      ],
+      "score": 2.44
+    },
+    {
       "id": "20874923061a",
       "cat": "grid",
       "kind": "news",
@@ -637,23 +723,6 @@
       "outletNames": [
         "Click2Houston",
         "cedarnews.net"
-      ],
-      "score": 1.97
-    },
-    {
-      "id": "98b5a0980d99",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Xbox Live goes DOWN as thousands unable to play GTA 6, Fortnite and Minecraft",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQlN6UTBWcTdUeGZ5RG9Lb3NIZFBXY2Jzb01LZGE2MFFJWEZHRV85a2tLNDJyNVRsdXdpTi00bC13d3hwZkVGM1lUVnA1X2xoT3RLLVZST2hQemhDZWRrcnVYcGFfZmJWMVB6NHAzaWxVRGNVTzFzeGZLNHlVS0xfUWJPTlNyZERkNklGYmJHTQ?oc=5",
-      "source": "The Sun",
-      "publishedAt": "2026-12-22T13:29:00.000Z",
-      "latestAt": "2026-12-22T13:47:19.000Z",
-      "firstSeenAt": "2026-12-22T14:24:11.200Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Sun",
-        "The Irish Sun"
       ],
       "score": 1.97
     },
@@ -817,40 +886,6 @@
         "Stocktwits"
       ],
       "score": 1.58
-    },
-    {
-      "id": "dd34da408350",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
-      "url": "https://www.aol.com/articles/nasdaq-tanks-nvidia-slides-china-213204000.html",
-      "source": "AOL",
-      "publishedAt": "2026-12-22T13:32:00.000Z",
-      "latestAt": "2026-12-22T21:32:00.000Z",
-      "firstSeenAt": "2026-12-23T03:45:35.230Z",
-      "outlets": 2,
-      "outletNames": [
-        "AOL",
-        "New York Post"
-      ],
-      "score": 1.53
-    },
-    {
-      "id": "7baa02059897",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Update: Seismic activity on Dec. 22 - 2.6 magnitude earthquake close to Bridgeport, CA recorded",
-      "url": "https://www.sacbee.com/news/california/earthquakes/article318697158.html",
-      "source": "The Sacramento Bee",
-      "publishedAt": "2026-12-22T15:19:00.000Z",
-      "latestAt": "2026-12-23T07:19:07.000Z",
-      "firstSeenAt": "2026-12-23T08:01:15.499Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Sacramento Bee",
-        "Fresno Bee"
-      ],
-      "score": 1.44
     },
     {
       "id": "1f8e71b730b0",
@@ -1028,23 +1063,6 @@
         "The Quint"
       ],
       "score": 1.77
-    },
-    {
-      "id": "2c83caa2e370",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack on Omaha, Douglas County was ransomware attack, officials say",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlMtLUZCSEUtWEJLd2NQQl8zbTItcnh6RHF3ckNCZWsyQTRaSUZHV0RUTXZ1RUJuS0kwcFlPN213Qi02RENxYmp6VEpmS1hPa185ZkZnbmlrTWJMQ0QwbnUtX0pBQVRjYWY1T3RfWVF2UnNLVUMtcmU1OWk3Z1N2TG9SNTJMcC1iTUdfWW8zU1JfRkN5Ym1QYmhiMmtPM0xXZXZj?oc=5",
-      "source": "WOWT",
-      "publishedAt": "2026-12-22T18:21:00.000Z",
-      "latestAt": "2026-12-22T18:21:00.000Z",
-      "firstSeenAt": "2026-12-23T02:45:46.782Z",
-      "outlets": 2,
-      "outletNames": [
-        "WOWT",
-        "KSNB"
-      ],
-      "score": 1.72
     },
     {
       "id": "edb26d473b60",
@@ -1252,21 +1270,21 @@
       "score": 1.51
     },
     {
-      "id": "8571d9176140",
-      "cat": "hacks",
+      "id": "7baa02059897",
+      "cat": "earth",
       "kind": "news",
-      "title": "4,405 Golfers Caught in Cyber Attack as Hackers Breach National Handicapping System",
-      "url": "https://www.aol.com/articles/4-405-golfers-caught-cyber-154941000.html",
-      "source": "AOL",
-      "publishedAt": "2026-12-22T13:30:00.000Z",
-      "latestAt": "2026-12-22T15:49:00.000Z",
-      "firstSeenAt": "2026-12-23T04:45:45.068Z",
+      "title": "Update: Seismic activity on Dec. 22 - 2.6 magnitude earthquake close to Bridgeport, CA recorded",
+      "url": "https://www.sacbee.com/news/california/earthquakes/article318697158.html",
+      "source": "The Sacramento Bee",
+      "publishedAt": "2026-12-22T15:19:00.000Z",
+      "latestAt": "2026-12-23T07:19:07.000Z",
+      "firstSeenAt": "2026-12-23T08:01:15.499Z",
       "outlets": 2,
       "outletNames": [
-        "AOL",
-        "EssentiallySports"
+        "The Sacramento Bee",
+        "Fresno Bee"
       ],
-      "score": 1.49
+      "score": 1.44
     },
     {
       "id": "b733d98ef90a",
@@ -1334,6 +1352,24 @@
       "score": 1.4
     },
     {
+      "id": "9c2751102b2f",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Record temperatures possible in Metro Detroit on Wednesday",
+      "url": "https://www.fox2detroit.com/news/warm-temperatures-rain-wednesday-wind-advisory-effect-overnight",
+      "source": "FOX 2 Detroit",
+      "publishedAt": "2026-12-23T13:10:00.000Z",
+      "latestAt": "2026-12-23T13:10:00.000Z",
+      "firstSeenAt": "2026-12-23T13:32:30.185Z",
+      "outlets": 1,
+      "outletNames": [
+        "FOX 2 Detroit"
+      ],
+      "trending": 100,
+      "trendTerm": "detroit weather",
+      "score": 1.39
+    },
+    {
       "id": "fc015c3d5bc8",
       "cat": "hacks",
       "kind": "news",
@@ -1346,22 +1382,6 @@
       "outlets": 1,
       "outletNames": [
         "TechPana"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "e153998f287e",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Frigid Temperatures and potentially record High Tides",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UZlhVTFdxby0yUU16Y1lxVUdrQmVIRUxGVkdveVhrRHV4OUpoaGZFempkVlBRWTJDV3FLNHFIdi1fZDJGX0R1bmd1ZFNuUkpoLS1nV252eUxWNzTSAWBBVV95cUxQQWVfdzE0WkdMb3lTbFd5MlRwc19nSDUxQzlCMHljd1VVOVhmVUVuLV9IUkF6blByektTOVRwaWR4alVxQ3ViR0FPRmZra1k2Q3JsTmplaVdnU1JObmZkTjg?oc=5",
-      "source": "KTVU",
-      "publishedAt": "2026-12-23T07:01:07.000Z",
-      "latestAt": "2026-12-23T07:01:07.000Z",
-      "firstSeenAt": "2026-12-23T07:16:03.021Z",
-      "outlets": 1,
-      "outletNames": [
-        "KTVU"
       ],
       "score": 1.39
     },
@@ -1510,6 +1530,23 @@
       "score": 1.34
     },
     {
+      "id": "f4c5fcdbf045",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Over 18,000 in Kitsap still without power after Sunday's snowstorm",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LcVd1LURfSVRibnpLVUQ5N1lVSDdSaXBIRnpkd1htV1o0Zlhwc3l6QmNzaTZtMnZKWV9hOXB4d1VFM05jT09uQUpWbTJZWXREMXVtSkpKdkhYOEVTVjk2dnBiQVA1RFloLWpFY2ZfMnFmSEtNYVZCU2VQU25sRHM?oc=5",
+      "source": "Tri-City Herald",
+      "publishedAt": "2026-12-22T17:47:00.000Z",
+      "latestAt": "2026-12-22T18:57:00.000Z",
+      "firstSeenAt": "2026-12-23T13:32:30.185Z",
+      "outlets": 2,
+      "outletNames": [
+        "Tri-City Herald",
+        "Kitsap Sun"
+      ],
+      "score": 1.34
+    },
+    {
       "id": "aece32534503",
       "cat": "hacks",
       "kind": "news",
@@ -1524,6 +1561,22 @@
         "China Labour Bulletin"
       ],
       "score": 1.31
+    },
+    {
+      "id": "76e63b89ce7a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Apple Faces Threat of Major Data Leak as SafePay Claims to Have Stolen Thousands of Internal Documents",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbHJIRno4U2Z3ZC1OSUdBdDVFNGRQTXhaTkFCdVhFc3kyejRLeU04M2ZKeTNSOVBRbWdvMFN2alRvb2NmQjFCLWVjR2pTVldiSUNhZFVRVzhtOU1MU0dJNWpIR0k2aXRDNDVYaDlPWlNZOC1MNWJZbFlqOEZYU3BfRzlkNkpna0RkR3JUQXRDTnRDNUJ3dW5TWGpMam5NaHpr?oc=5",
+      "source": "Root-Nation.com",
+      "publishedAt": "2026-12-23T07:29:14.000Z",
+      "latestAt": "2026-12-23T07:29:14.000Z",
+      "firstSeenAt": "2026-12-23T13:32:30.185Z",
+      "outlets": 1,
+      "outletNames": [
+        "Root-Nation.com"
+      ],
+      "score": 1.26
     },
     {
       "id": "9c03accc8ad5",
@@ -1597,7 +1650,7 @@
       "url": "https://www.uniladtech.com/gaming/xbox/xbox-outage-cause-december-2026-122496-20261223",
       "source": "uniladtech",
       "publishedAt": "2026-12-23T03:20:00.000Z",
-      "latestAt": "2026-12-23T03:20:00.000Z",
+      "latestAt": "2026-12-23T11:21:58.000Z",
       "firstSeenAt": "2026-12-23T13:17:29.574Z",
       "outlets": 1,
       "outletNames": [
@@ -1718,6 +1771,70 @@
       "score": 1.02
     },
     {
+      "id": "9fa53377cab5",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Asansol Mine Tragedy: Survivor recalls blast that tossed him into air, coal dust storm that scorched him",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcTRqWGdVQjE4enpsV1hlYnEzeDg3Mk9zM1pWSWMycVFURkNabEs1S2tCQmozRFdZQklmbFhtR1hEOF9URFlxUWRlRUFOU3lhTWJNMk1qNEktYS0tMWpwM1pXVi1zQnNPb21TdTlnX2VHMkNyVkUxRWlNY1dwYUV4VzhUclRRQWhYVkF6aUtjNElQTkowUGYxbVZnbHJKaHFMdXJBcjh1QlQxdjlZQjlIT2Jrd0pZY05OUkVHRHdDeTRheVY0eWduTE80Z1NIb1RIRjA1SlF4T0plT3EwaEQtS1U0YXRyRDBrZ18yMtIB8gFBVV95cUxOcHhmdGFJZ2hLMWY1T0pkdDVRR202S3UtalN5OE1fcHdvYTlFSHRadGhFcFZQLWs5d21MdGhQd1A2YjJrS1hWemJtVFQ2TVlHOXA4OERXcjVxNVBUVWttOXNiWi1Oak5kVy1mV2hQZnlKcEdjYzhWWGNvc3dXY25mU0VjYkk5U3BWSkpxSHRtRHpKeUV3bXpMX3JQSWpjZk5oUGcxUk1yY2VOY2RWQ1QzaW1kcmhvRjFZR2Q5U1BDeGQwWlU5SEVBT1YyYzJ1MWQtQng2bnpybzJ1OUowVTRzaGl2Q0sxNlI1dnpObEZpb21VZw?oc=5",
+      "source": "DNA India",
+      "publishedAt": "2026-12-23T13:24:22.000Z",
+      "latestAt": "2026-12-23T13:24:22.000Z",
+      "firstSeenAt": "2026-12-23T13:32:30.185Z",
+      "outlets": 1,
+      "outletNames": [
+        "DNA India"
+      ],
+      "score": 1
+    },
+    {
+      "id": "f99857f6abfc",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cybersecurity expert warns of AI threat to unemployment systems after Kansas cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zXzFXUS1INlVuUVFMbE9oQ0FJM05jQUtmRjQ4b2RzaWFLamxmOS12Q1pqUEtZdm11STl2X2cwZzFUbkFLdFAxaW5VNERyeUFqSm1hQnFR?oc=5",
+      "source": "Fox News",
+      "publishedAt": "2026-12-23T13:21:31.000Z",
+      "latestAt": "2026-12-23T13:21:31.000Z",
+      "firstSeenAt": "2026-12-23T13:32:30.185Z",
+      "outlets": 1,
+      "outletNames": [
+        "Fox News"
+      ],
+      "score": 1
+    },
+    {
+      "id": "78387e3dcaa5",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "USPS Confirms Cyberattack as Hackers Claim Data Theft",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTJtUjBaVmRwbWhleDlURWQtZ1lBYlBySUNiMEFmT0NxWXd1SGg5TXNHZ2FNZ1ZZY2pHY2tNRGxCT1pJcjBlRWRxNGRUVzNSaEdJT1hES2hQejA5SWJLQWpiMmt3Y3RDWWdybEIwQVVqb01MdW9IRmZpLXpjby1pUnJtb2t6UG8?oc=5",
+      "source": "eSecurity Planet",
+      "publishedAt": "2026-12-23T13:19:01.000Z",
+      "latestAt": "2026-12-23T13:19:01.000Z",
+      "firstSeenAt": "2026-12-23T13:32:30.185Z",
+      "outlets": 1,
+      "outletNames": [
+        "eSecurity Planet"
+      ],
+      "score": 1
+    },
+    {
+      "id": "3b7dd8fe5818",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "iOS Zero-Day",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYWRRSVhaSV9COEpFWm04YmJDRmVYOWJPVlU2N1VWRFIwV1FZQ0pqbGc4OHF6T1cwdnM2dzNXVUVkSnNTUV96Mi1uRUZlOGxCNVQ2dUNscWxUM3BweVNYTEFLMm0xd0FXeVEyMkluYXNvRWt0TFhvRm13cEttNTZ2OEdn?oc=5",
+      "source": "eSecurity Planet",
+      "publishedAt": "2026-12-23T13:17:45.000Z",
+      "latestAt": "2026-12-23T13:17:45.000Z",
+      "firstSeenAt": "2026-12-23T13:32:30.185Z",
+      "outlets": 1,
+      "outletNames": [
+        "eSecurity Planet"
+      ],
+      "score": 1
+    },
+    {
       "id": "ad40a8c969ec",
       "cat": "hacks",
       "kind": "news",
@@ -1727,102 +1844,6 @@
       "publishedAt": "2026-12-23T12:57:47.000Z",
       "latestAt": "2026-12-23T12:57:47.000Z",
       "firstSeenAt": "2026-12-23T13:02:28.409Z",
-      "outlets": 1,
-      "outletNames": [
-        "CyberSecurityNews"
-      ],
-      "score": 1
-    },
-    {
-      "id": "ddc5437d6c1e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack at Visilab: health data exposed",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSXMxWWZ2TndvMXRFSE93VTJlMUhHY3BzWHlJTTM3Tlpabi1GRnVqMUdGMTNscTl3UTdpUlVXLW9EMU9ULXBGUndweG9FYmM4LWc3S0JUd25IU3lSWVk5eDVweE9pZEJteWdYak1IT0tKbzA5ajJaZnlScWgxM1VlUTlOcmtJNG9kNTBWOThmT21sOWFOdlhLWm1yemYxcmM3M3BNWHZyN3dyOUlob3VZeU1WT0VkeXA0OXJOdlZZalJSQQ?oc=5",
-      "source": "French Breaches",
-      "publishedAt": "2026-12-23T12:50:00.000Z",
-      "latestAt": "2026-12-23T12:50:00.000Z",
-      "firstSeenAt": "2026-12-23T13:02:28.409Z",
-      "outlets": 1,
-      "outletNames": [
-        "French Breaches"
-      ],
-      "score": 1
-    },
-    {
-      "id": "dbffaece4b0a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers get AI, most banks run on old defences",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXJFVFc0T3BXZXhQZHRxSm1xbWNXU0dnRW5xMGl6dGJGLVhyMzFCamJqeUh2ODc0d3o1c2pmb1FlMFVZWWI0ZXBJWEZuWUpiRUxXVGMzQ0V5b0hzRlJfTUlYTVZ0NWRtREtiMV9QZ0YzVnpqa0ZyQjN0UUpMY2hfMmZSaXFqNU5XeWs1X3dDUjhpdl9YRVpQTA?oc=5",
-      "source": "The Business Standard",
-      "publishedAt": "2026-12-23T12:45:00.000Z",
-      "latestAt": "2026-12-23T12:45:00.000Z",
-      "firstSeenAt": "2026-12-23T13:02:28.409Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Business Standard"
-      ],
-      "score": 1
-    },
-    {
-      "id": "b5428110dff1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Microsoft reveals extent of AI-assisted cyberattack targeting Ivanti customer environments",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVVZWnI3a3lUQU1PWmdNWFpUU2xUS2hWa2RjSTlRNzk3elltUjhGSVpZd2NfajV1UnRZOVgyZVZZNWU1UFVuYWJ3Zk9PaFQyQk4wdzhDelNGX1pxaHVDNjJfNTFFZGw2WEZJeWVRMVJGSlpmbGk3X3BuNjUxUGRrc3VBVUxHTDBrUUp3TEd2RWM3cXRraGNYdUJ3Rk0ydzdPTTZLckpUTTljVENEb0N4cFMyQW5FaHUzbXBqVmFfTVhFLUt6b2lOVVNudGdGbTA?oc=5",
-      "source": "Intelligent CISO",
-      "publishedAt": "2026-12-23T12:30:36.000Z",
-      "latestAt": "2026-12-23T12:30:36.000Z",
-      "firstSeenAt": "2026-12-23T12:47:00.457Z",
-      "outlets": 1,
-      "outletNames": [
-        "Intelligent CISO"
-      ],
-      "score": 1
-    },
-    {
-      "id": "8caddc5b1ddc",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR0ItSnIwX3hwRmtzbTFBU1hoWjYyaDRRQ2N4T2toc0ZpWGIyQVNOQkVKeFZodlpZcHR6aDA1SjVfd0N5SERlUnpFaVVmYnc0M1hpZWNCSzIwMG9JeVlpcWI4ZmtrUnlLcXA4SGJQaDZvOW5zSHlaVTZzaXlZMlZjamdoQQ?oc=5",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-23T11:41:00.000Z",
-      "latestAt": "2026-12-23T11:41:00.000Z",
-      "firstSeenAt": "2026-12-23T11:46:46.639Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Hacker News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2827a4f836e5",
-      "cat": "grid",
-      "kind": "news",
-      "title": "OVER 300 PACIFIC POWER CUSTOMERS STILL WITHOUT POWER IN DOUGLAS COUNTY",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlBsUUpRMUZFS05yWVRPWE5rdEN3a3hDWV9pYjdTZTU0OEFrMVE5VjFnemFHSlVZamp5Z0dRTXdzNFRYVUJUS2c4Y2NBVk5qRnhCbHh3c0tvaG90UExkWGtZaGZ1S3pRVkJVTGtTVW9taEo5SzlIZU5Ed0pseFp1VlFHb2Q3MHJoQjdRaGVFWFVTSjNjMTlTbXM3WDg2Z29Fd3otRE9VZ3BtQmNn?oc=5",
-      "source": "KQEN News Radio",
-      "publishedAt": "2026-12-23T11:38:46.000Z",
-      "latestAt": "2026-12-23T11:38:46.000Z",
-      "firstSeenAt": "2026-12-23T11:46:46.639Z",
-      "outlets": 1,
-      "outletNames": [
-        "KQEN News Radio"
-      ],
-      "score": 1
-    },
-    {
-      "id": "9e182c90288f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUSnE3LTNNYlNjMWEyVk5Ia0NGcm9FRy1vZVdGSzMxTm5STllSdjJ0S1lVQ3NxMDRBcGZEOENjYjJsWEM1UHlvOHlPNThieXBLdl84cllUclFBV0RBUDIzTkI4MNIBaEFVX3lxTE42Z0sxS0treFNNd1IwcnF0RHlIR0FsUzduTWtsZEdvWFFyR1hIZ3dWNVlyX1FUSkVxa3FTRDU3OUZ1TzhCVC1UdE9CTlhlRTVGcFVyXzMxRnV6eXhHOU5FWTNHM1A1aDZi?oc=5",
-      "source": "CyberSecurityNews",
-      "publishedAt": "2026-12-23T11:37:30.000Z",
-      "latestAt": "2026-12-23T11:37:30.000Z",
-      "firstSeenAt": "2026-12-23T11:46:46.639Z",
       "outlets": 1,
       "outletNames": [
         "CyberSecurityNews"
@@ -1842,22 +1863,6 @@
       "outlets": 1,
       "outletNames": [
         "Foodmarket"
-      ],
-      "score": 1
-    },
-    {
-      "id": "b1aeff804a61",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Strong Earthquake Rattles East Bay After Morning Quake Swarm",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa0dIN3ZCZmIxM3pjVC1wZjNqWUUzUDRIZkFPajRTRWE2bWhoczNvWWQyeUlCY3ZYbmstdHdTdHpXT2lMV0FMRkNETzd4OFNvYnlvdlV5MFFTRk9SNFdVZXBxd3Voem9VdlJqLXd1bjhoX2I0ZG5vVXRiTkwzVE9mcjRmV1hvRjFPWGxUT2Nvak5RT1psSVlpM2dxaGVKcVHSAbABQVVfeXFMTlFUdEIySmJNU3RkMXRMczJDUW4ycHBSOVpXREpiZ1VBcmZmNlVaMjZySXkxR2RObkExVUFMY0EtR0tGNUo4NGVXQlJDWW51RVpLaFkzUXU4eDJzN29sSzZzR01zbFRNRmt2T3d0ZjFvUlNwSWxWUUs1RTJlQldyd0hRdnZKVEVydVZrb1RreUkzUnQxSVZuUDVHTGMzRk9HUFlVMnBza2IxRG1aN3lXemw?oc=5",
-      "source": "Patch",
-      "publishedAt": "2026-12-22T23:45:38.000Z",
-      "latestAt": "2026-12-22T23:45:38.000Z",
-      "firstSeenAt": "2026-12-22T23:55:44.633Z",
-      "outlets": 1,
-      "outletNames": [
-        "Patch"
       ],
       "score": 1
     },
@@ -1992,6 +1997,38 @@
         "Tengrinews.kz"
       ],
       "score": 0.86
+    },
+    {
+      "id": "7e20c11ca655",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Circuit Breaker Expands Reach for Safer Territory This Summer",
+      "url": "https://www.miragenews.com/circuit-breaker-expands-reach-for-safer-1799418/",
+      "source": "Mirage News",
+      "publishedAt": "2026-12-23T03:36:00.000Z",
+      "latestAt": "2026-12-23T03:36:00.000Z",
+      "firstSeenAt": "2026-12-23T13:32:30.185Z",
+      "outlets": 1,
+      "outletNames": [
+        "Mirage News"
+      ],
+      "score": 0.83
+    },
+    {
+      "id": "102776250dde",
+      "cat": "space",
+      "kind": "news",
+      "title": "Asteroid samples suggest half of Earth's mercury came from the outer solar system",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uOHJjTkYxUm0xTVZfU0JDR2VIbmpQYlpYanZicWp5Mk5IOEowYTRkNE5CaUFjT3gzWElvVE8tZ3FJTWkxMlZxd09tNkNUMUZkeGt1YkZhbFBscDdpazMyX3hKUDQtdXBHRE5IT2VWS2ozYkdHWmNlWTRIaw?oc=5",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-22T14:40:06.000Z",
+      "latestAt": "2026-12-22T14:40:06.000Z",
+      "firstSeenAt": "2026-12-23T13:32:30.185Z",
+      "outlets": 1,
+      "outletNames": [
+        "Phys.org"
+      ],
+      "score": 0.62
     }
   ]
 }
