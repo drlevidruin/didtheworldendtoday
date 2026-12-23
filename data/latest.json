@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-23T04:00:36.447Z",
+  "buildTime": "2026-12-23T04:15:36.815Z",
   "etDate": "2026-12-22",
-  "etStamp": "2026-12-22 23:00 ET",
+  "etStamp": "2026-12-22 23:15 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -47,18 +47,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1386,
-  "lastSuccessAt": "2026-12-23T04:00:36.447Z",
+  "headlinesRead": 1180,
+  "lastSuccessAt": "2026-12-23T04:15:36.815Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 26,
+    "hacks": 25,
     "germs": 4,
     "flights": 6,
     "internet": 19,
-    "grid": 17,
+    "grid": 19,
     "earth": 4,
-    "weather": 12,
-    "animals": 2,
+    "animals": 3,
+    "weather": 10,
     "sun": 3,
     "space": 3,
     "markets": 4
@@ -178,80 +178,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 1060,
-      "error": null,
-      "lastOkAt": "2026-12-23T04:00:36.447Z"
+      "count": 854,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 23 of 26 queries)",
+      "lastOkAt": "2026-12-23T04:15:36.815Z"
     },
     "bing": {
       "ok": true,
-      "count": 286,
+      "count": 287,
       "error": null,
-      "lastOkAt": "2026-12-23T04:00:36.447Z"
+      "lastOkAt": "2026-12-23T04:15:36.815Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-22T20:55:15.018Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-23T04:00:36.447Z"
+      "lastOkAt": "2026-12-23T04:15:36.815Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T04:00:36.447Z"
+      "lastOkAt": "2026-12-23T04:15:36.815Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T04:00:36.447Z"
+      "lastOkAt": "2026-12-23T04:15:36.815Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T04:00:36.447Z"
+      "lastOkAt": "2026-12-23T04:15:36.815Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T04:00:36.447Z"
+      "lastOkAt": "2026-12-23T04:15:36.815Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T04:00:36.447Z"
+      "lastOkAt": "2026-12-23T04:15:36.815Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T04:00:36.447Z"
+      "lastOkAt": "2026-12-23T04:00:36.447Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T04:00:36.447Z"
+      "lastOkAt": "2026-12-23T04:15:36.815Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T04:00:36.447Z"
+      "lastOkAt": "2026-12-23T04:15:36.815Z"
     }
   },
   "stories": [
@@ -404,6 +405,24 @@
       "score": 3.32
     },
     {
+      "id": "b1bb53363f92",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Xbox down latest: GTA6 and Minecraft among games hit by major outage",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdzUxenQ4VTdycTlLOThzOUYyUFBXZFhNRElxX3hjNW1XejBTMWNTWWw0NW5YUXlhcGx3ekFyWF9ZalpJZmZ5ZVlnU3RDWXJwQ1NlMXVJaERndnZmNENJUFNQaVpMMDFIUS02a2tscVRUWmVfT015X1kwQ1A?oc=5",
+      "source": "Yahoo News UK",
+      "publishedAt": "2026-12-22T14:23:25.000Z",
+      "latestAt": "2026-12-22T14:56:45.000Z",
+      "firstSeenAt": "2026-12-22T20:55:15.018Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo News UK",
+        "inkl",
+        "Newswav"
+      ],
+      "score": 3.23
+    },
+    {
       "id": "c9cc92b19eb0",
       "cat": "internet",
       "kind": "news",
@@ -483,23 +502,6 @@
       "score": 2.79
     },
     {
-      "id": "a3a5fd2ce182",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Are you prepared for a major outage? There's a new checklist to help during digital disruptions",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44NGFiZDdzZElHZGJmb01xTV9YY0JNTjBEMFAtbm9GTnVxcmFLd2RQbWM1TGpfR1JOUjN4YlV3STd6T05TMlRBV1BXdkZNNWhvMlRuLXdoNVc2QQ?oc=5",
-      "source": "CBC",
-      "publishedAt": "2026-12-22T09:34:49.000Z",
-      "latestAt": "2026-12-22T10:23:03.000Z",
-      "firstSeenAt": "2026-12-22T10:08:23.480Z",
-      "outlets": 2,
-      "outletNames": [
-        "CBC",
-        "Yahoo News Canada"
-      ],
-      "score": 2.77
-    },
-    {
       "id": "0984e0c02444",
       "cat": "grid",
       "kind": "news",
@@ -535,27 +537,21 @@
       "score": 2.58
     },
     {
-      "id": "8416aacd6494",
-      "cat": "hacks",
+      "id": "a3a5fd2ce182",
+      "cat": "internet",
       "kind": "news",
-      "title": "KDOL resumes unemployment benefit payments after AI-driven cyberattack",
-      "url": "https://www.msn.com/en-us/news/other/kdol-resumes-unemployment-benefit-payments-after-ai-driven-cyberattack/ar-AA2k9kcy",
-      "source": "WIBW on MSN",
-      "publishedAt": "2026-12-22T04:06:00.000Z",
-      "latestAt": "2026-12-23T00:54:36.000Z",
-      "firstSeenAt": "2026-12-22T20:40:11.029Z",
-      "outlets": 8,
+      "title": "Are you prepared for a major outage? There's a new checklist to help during digital disruptions",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44NGFiZDdzZElHZGJmb01xTV9YY0JNTjBEMFAtbm9GTnVxcmFLd2RQbWM1TGpfR1JOUjN4YlV3STd6T05TMlRBV1BXdkZNNWhvMlRuLXdoNVc2QQ?oc=5",
+      "source": "CBC",
+      "publishedAt": "2026-12-22T09:34:49.000Z",
+      "latestAt": "2026-12-22T10:23:03.000Z",
+      "firstSeenAt": "2026-12-22T10:08:23.480Z",
+      "outlets": 2,
       "outletNames": [
-        "WIBW on MSN",
-        "KSHB 41 Kansas City",
-        "KAKE",
-        "KMBC",
-        "KSNT 27 News",
-        "Yahoo",
-        "KCTV",
-        "KSN.com"
+        "CBC",
+        "Yahoo News Canada"
       ],
-      "score": 2.9
+      "score": 2.77
     },
     {
       "id": "27bc359e3543",
@@ -617,21 +613,22 @@
       "score": 2.52
     },
     {
-      "id": "b1bb53363f92",
-      "cat": "internet",
+      "id": "2157ef1d4122",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Xbox down latest: GTA6 and Minecraft among games hit by major outage",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdzUxenQ4VTdycTlLOThzOUYyUFBXZFhNRElxX3hjNW1XejBTMWNTWWw0NW5YUXlhcGx3ekFyWF9ZalpJZmZ5ZVlnU3RDWXJwQ1NlMXVJaERndnZmNENJUFNQaVpMMDFIUS02a2tscVRUWmVfT015X1kwQ1A?oc=5",
-      "source": "Yahoo News UK",
-      "publishedAt": "2026-12-22T14:23:25.000Z",
-      "latestAt": "2026-12-22T14:23:25.000Z",
-      "firstSeenAt": "2026-12-22T20:55:15.018Z",
-      "outlets": 2,
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmdLNE5OZUhIWUFEaHY0cTFkNnNON1NXSzdNaXhDZzItNGNOQnNfUEZHa2xackhKaU45cFhIcEJ4TnVZeE1jSWE0MGVRaERsRGVidy1hakZZa1YzOVBYQVhMMlN6Q0g3SzFEVE1vdUc0Q0VUOTA5S05Tb1laN0d1clpoVkZ4NHlxMnZpbjVRQkRrRk13YzBQYUNwM2FCbnJ5cWRveXQyMFA3cms?oc=5",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-22T15:36:47.000Z",
+      "latestAt": "2026-12-22T21:29:42.000Z",
+      "firstSeenAt": "2026-12-22T17:55:10.720Z",
+      "outlets": 3,
       "outletNames": [
-        "Yahoo News UK",
-        "inkl"
+        "BleepingComputer",
+        "CyberScoop",
+        "CEO Economy"
       ],
-      "score": 2.5
+      "score": 2.49
     },
     {
       "id": "aa730332af2e",
@@ -685,28 +682,6 @@
         "AOL.com"
       ],
       "score": 2.35
-    },
-    {
-      "id": "5537f695f125",
-      "cat": "weather",
-      "kind": "news",
-      "title": "TIMELINE: Severe storms with threat of tornadoes and hail Tuesday, snow possible afterward",
-      "url": "https://www.koco.com/article/oklahoma-weather-tornado-hail-storm-snow-tuesday/74769636",
-      "source": "KOCO 5 News",
-      "publishedAt": "2026-12-22T04:10:00.000Z",
-      "latestAt": "2026-12-22T23:50:00.000Z",
-      "firstSeenAt": "2026-12-22T12:38:52.119Z",
-      "outlets": 3,
-      "outletNames": [
-        "KOCO 5 News",
-        "KOCO",
-        "Yahoo"
-      ],
-      "trending": 500,
-      "trendTerm": "okc weather",
-      "score": 2.22,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "2aa52e69446e",
@@ -871,22 +846,21 @@
       "score": 1.71
     },
     {
-      "id": "2157ef1d4122",
-      "cat": "hacks",
+      "id": "bdfa7a0fced5",
+      "cat": "sun",
       "kind": "news",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmdLNE5OZUhIWUFEaHY0cTFkNnNON1NXSzdNaXhDZzItNGNOQnNfUEZHa2xackhKaU45cFhIcEJ4TnVZeE1jSWE0MGVRaERsRGVidy1hakZZa1YzOVBYQVhMMlN6Q0g3SzFEVE1vdUc0Q0VUOTA5S05Tb1laN0d1clpoVkZ4NHlxMnZpbjVRQkRrRk13YzBQYUNwM2FCbnJ5cWRveXQyMFA3cms?oc=5",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-22T15:36:47.000Z",
-      "latestAt": "2026-12-22T21:29:42.000Z",
-      "firstSeenAt": "2026-12-22T17:55:10.720Z",
-      "outlets": 3,
+      "title": "What makes a cannibal coronal mass ejection",
+      "url": "https://www.msn.com/en-us/science/biology/what-makes-a-cannibal-coronal-mass-ejection/vi-AA2k8PeB",
+      "source": "Live Science on MSN",
+      "publishedAt": "2026-12-22T10:15:00.000Z",
+      "latestAt": "2026-12-22T11:02:08.000Z",
+      "firstSeenAt": "2026-12-22T18:54:53.636Z",
+      "outlets": 2,
       "outletNames": [
-        "BleepingComputer",
-        "CyberScoop",
-        "CEO Economy"
+        "Live Science on MSN",
+        "Dailymotion on MSN"
       ],
-      "score": 2.49
+      "score": 1.71
     },
     {
       "id": "bfb2fe1c6be1",
@@ -1051,6 +1025,24 @@
       "score": 1.97
     },
     {
+      "id": "51dbf36938d8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Indian Bank net banking outage hits 1.2 crore users",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/indian-bank-net-banking-outage-hits-1-2-crore-users/articleshow/136961212.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-22T10:09:58.000Z",
+      "latestAt": "2026-12-23T00:25:00.000Z",
+      "firstSeenAt": "2026-12-23T04:15:36.815Z",
+      "outlets": 3,
+      "outletNames": [
+        "India Today",
+        "The Times of India",
+        "Asian News International"
+      ],
+      "score": 1.81
+    },
+    {
       "id": "ad6575306a7c",
       "cat": "hacks",
       "kind": "news",
@@ -1183,23 +1175,6 @@
       "outletNames": [
         "Yahoo",
         "WGRZ"
-      ],
-      "score": 1.71
-    },
-    {
-      "id": "bdfa7a0fced5",
-      "cat": "sun",
-      "kind": "news",
-      "title": "What makes a cannibal coronal mass ejection",
-      "url": "https://www.msn.com/en-us/science/biology/what-makes-a-cannibal-coronal-mass-ejection/vi-AA2k8PeB",
-      "source": "Live Science on MSN",
-      "publishedAt": "2026-12-22T10:15:00.000Z",
-      "latestAt": "2026-12-22T11:02:08.000Z",
-      "firstSeenAt": "2026-12-22T18:54:53.636Z",
-      "outlets": 2,
-      "outletNames": [
-        "Live Science on MSN",
-        "Dailymotion on MSN"
       ],
       "score": 1.71
     },
@@ -1442,6 +1417,23 @@
         "Space on MSN"
       ],
       "score": 1.55
+    },
+    {
+      "id": "7fdee9da32d4",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Nearly 150,000 remain without power across WA as storm recovery continues",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwSFFPT2JHWXBxaDY5NUQ0bjhUdGtzMFlnM2NCU3F5WnJqcWtfYjdpYXpOZUtncDh4bEFzT2VKZDE2ZmdJWXBIdGNlVWZlTkdHRnczTDJiZUJRa0FWc0UwaDVQSGF3MXJzNFlVNlFMOWxNeVk0MFFfT09uWFZ4TUU?oc=5",
+      "source": "MyNorthwest.com",
+      "publishedAt": "2026-12-22T14:25:59.000Z",
+      "latestAt": "2026-12-22T15:28:47.000Z",
+      "firstSeenAt": "2026-12-23T04:15:36.815Z",
+      "outlets": 2,
+      "outletNames": [
+        "MyNorthwest.com",
+        "KIRO 7 News Seattle"
+      ],
+      "score": 1.54
     },
     {
       "id": "dd34da408350",
@@ -1790,6 +1782,23 @@
       "score": 1.37
     },
     {
+      "id": "79c0b06dbc52",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
+      "url": "https://www.bostonherald.com/2026/12/22/severe-us-weather-holiday-travel/",
+      "source": "Boston Herald",
+      "publishedAt": "2026-12-22T09:13:00.000Z",
+      "latestAt": "2026-12-22T13:21:00.000Z",
+      "firstSeenAt": "2026-12-23T04:15:36.815Z",
+      "outlets": 2,
+      "outletNames": [
+        "Boston Herald",
+        "Pioneer Press"
+      ],
+      "score": 1.37
+    },
+    {
       "id": "12cfec2e8544",
       "cat": "grid",
       "kind": "news",
@@ -1904,40 +1913,6 @@
       "score": 1.2
     },
     {
-      "id": "7962730b33c0",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Tornado causes major damage in Buna, Evadale areas",
-      "url": "https://www.khou.com/article/weather/severe-weather/tornado-touches-down-just-south-beaumont/502-53885433-53f1-41e1-a2a8-eed54c51e057",
-      "source": "KHOU",
-      "publishedAt": "2026-12-22T16:52:00.000Z",
-      "latestAt": "2026-12-22T16:52:00.000Z",
-      "firstSeenAt": "2026-12-23T04:00:36.447Z",
-      "outlets": 1,
-      "outletNames": [
-        "KHOU"
-      ],
-      "score": 1.14,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
-      "id": "6dc565c5cd09",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "U.S. Indicts Two ShinyHunters Hackers and BreachForums Founders Over Massive Data Theft",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRENBWUp3WjB0MWJ6ZlNlVEJWaXZNV05sb1dEVFJ5UTFrZTg5cEtyX05uejVHSGhLekVFZkpjNlpYZkR3LWh6clhyOTJVcnVod21mWlBzTFNTX0FndnJ6RzFJSWNQUHBvRVNDRzcyUk15U3NJRmtEYkVQby1XdEl1dl9WQ3lfUDJ2Yi1WQkRR0gGTAUFVX3lxTE4zaFYwRmM5THNYeGU1RXZVMDNlZU5SSlJuWmJVUFI2cUxZLVhmSU5xNVlXQXJVR2J4NlFLMWRtLVExcDNxZVVSNlBjVEZiRUdxd0swanZ6Sjl4UDd4UVFMcFY5ZzZiOFl6TnpMUDQ5TmdmQTE1VWI4TnJPT3VjWlpmTE1MME9QbTJyT2NFSEx4bmpWcw?oc=5",
-      "source": "GBHackers News",
-      "publishedAt": "2026-12-22T13:29:28.000Z",
-      "latestAt": "2026-12-22T13:29:28.000Z",
-      "firstSeenAt": "2026-12-23T04:00:36.447Z",
-      "outlets": 1,
-      "outletNames": [
-        "GBHackers News"
-      ],
-      "score": 1.06
-    },
-    {
       "id": "b1aeff804a61",
       "cat": "earth",
       "kind": "news",
@@ -2016,6 +1991,22 @@
         "KUOW"
       ],
       "score": 1
+    },
+    {
+      "id": "63b69d63a897",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Moulivakkam Rescue Drone Returns: Skywatch Helps Track Tiger Escaped from Vandalur Zoo",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzVnBlcWhSTE5VNzNYcmRTMldZZ05hS184SnQyMXl1TFJiNVdjb19XR0NXQ1gwY0hkVUd1NnpZSDFQR3E5M0NIbGRKYk1lcHpCLXMzbUNSYU9GajRpbzI4S1BmeXMzczVVVU5vOElhZEFMZw?oc=5",
+      "source": "LiveChennai",
+      "publishedAt": "2026-12-22T23:31:51.000Z",
+      "latestAt": "2026-12-22T23:31:51.000Z",
+      "firstSeenAt": "2026-12-23T04:15:36.815Z",
+      "outlets": 1,
+      "outletNames": [
+        "LiveChennai"
+      ],
+      "score": 0.92
     },
     {
       "id": "102776250dde",
