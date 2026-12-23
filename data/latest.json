@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-23T01:15:08.438Z",
+  "buildTime": "2026-12-23T01:27:38.072Z",
   "etDate": "2026-12-22",
-  "etStamp": "2026-12-22 20:15 ET",
+  "etStamp": "2026-12-22 20:27 ET",
   "score": 72,
   "fired": [
     "flights",
@@ -47,18 +47,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1348,
-  "lastSuccessAt": "2026-12-23T01:15:08.438Z",
+  "headlinesRead": 1377,
+  "lastSuccessAt": "2026-12-23T01:27:38.072Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 27,
+    "hacks": 28,
     "flights": 6,
     "germs": 4,
-    "internet": 19,
+    "internet": 20,
     "markets": 4,
-    "weather": 11,
     "earth": 4,
-    "grid": 16,
+    "grid": 15,
+    "weather": 10,
     "animals": 3,
     "sun": 3,
     "space": 3
@@ -183,57 +183,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 1026,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 25 of 26 queries)",
-      "lastOkAt": "2026-12-23T01:15:08.438Z"
+      "count": 1063,
+      "error": null,
+      "lastOkAt": "2026-12-23T01:27:38.072Z"
     },
     "bing": {
       "ok": true,
-      "count": 283,
-      "error": null,
-      "lastOkAt": "2026-12-23T01:15:08.438Z"
+      "count": 275,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-23T01:27:38.072Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "timeout",
       "lastOkAt": "2026-12-22T20:55:15.018Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-23T01:15:08.438Z"
+      "lastOkAt": "2026-12-23T01:27:38.072Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T01:15:08.438Z"
+      "lastOkAt": "2026-12-23T01:27:38.072Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T01:15:08.438Z"
+      "lastOkAt": "2026-12-23T01:27:38.072Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T01:15:08.438Z"
+      "lastOkAt": "2026-12-23T01:27:38.072Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T01:15:08.438Z"
+      "lastOkAt": "2026-12-23T01:27:38.072Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T01:15:08.438Z"
+      "lastOkAt": "2026-12-23T01:27:38.072Z"
     },
     "x": {
       "ok": true,
@@ -246,13 +246,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T01:15:08.438Z"
+      "lastOkAt": "2026-12-23T01:27:38.072Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T01:15:08.438Z"
+      "lastOkAt": "2026-12-23T01:27:38.072Z"
     }
   },
   "stories": [
@@ -512,24 +512,6 @@
       "score": 2.77
     },
     {
-      "id": "c6ac4977c3d0",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Christmas cold snap could hit 160 million as East sees record warmth",
-      "url": "https://www.mlive.com/news/2026/12/christmas-cold-snap-could-hit-160-million-as-east-sees-record-warmth.html",
-      "source": "mlive",
-      "publishedAt": "2026-12-22T01:24:00.000Z",
-      "latestAt": "2026-12-22T02:21:00.000Z",
-      "firstSeenAt": "2026-12-22T15:47:55.162Z",
-      "outlets": 3,
-      "outletNames": [
-        "mlive",
-        "NJ.com",
-        "al.com"
-      ],
-      "score": 2.75
-    },
-    {
       "id": "397f6420ee0a",
       "cat": "earth",
       "kind": "news",
@@ -551,6 +533,23 @@
       "trending": 2000,
       "trendTerm": "earthquake san ramon",
       "score": 2.72
+    },
+    {
+      "id": "0984e0c02444",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Major damage across island and around 20,000 still without power after N.L. winter storm",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTVJoeHV4YTRROXg4VVFvMGlHQlFkMTNfUjNzMUpjTDV2Q1VQYk44MEktUmtpeVlLbGQ5SlY5UHcza0tERXNvNTYzczBsOFo3dWtOT19NZnhqeU91OUpnbkRyZGRLZGpvbFFNWlotcklSNWFNRmxKc1U5UmsxeElSRW9TUEZUU1RndFRFZ2JmS1hSektUWDNKdjliVUtiWDRXc2dEdHRJbUJma0FIdC00aXBtLTNyNlN3Nk9RZDhtcE9RMGUwRkRFYzBGaHNscnI0c1VEV242NFJQa09WWHdLcVdJVWc?oc=5",
+      "source": "CBC",
+      "publishedAt": "2026-12-22T11:59:38.000Z",
+      "latestAt": "2026-12-22T16:21:58.000Z",
+      "firstSeenAt": "2026-12-22T14:24:11.200Z",
+      "outlets": 2,
+      "outletNames": [
+        "CBC",
+        "NewsCord"
+      ],
+      "score": 2.69
     },
     {
       "id": "b864abc2c4d2",
@@ -605,23 +604,6 @@
         "Asia News Network"
       ],
       "score": 2.77
-    },
-    {
-      "id": "0984e0c02444",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Major damage across island and around 20,000 still without power after N.L. winter storm",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTVJoeHV4YTRROXg4VVFvMGlHQlFkMTNfUjNzMUpjTDV2Q1VQYk44MEktUmtpeVlLbGQ5SlY5UHcza0tERXNvNTYzczBsOFo3dWtOT19NZnhqeU91OUpnbkRyZGRLZGpvbFFNWlotcklSNWFNRmxKc1U5UmsxeElSRW9TUEZUU1RndFRFZ2JmS1hSektUWDNKdjliVUtiWDRXc2dEdHRJbUJma0FIdC00aXBtLTNyNlN3Nk9RZDhtcE9RMGUwRkRFYzBGaHNscnI0c1VEV242NFJQa09WWHdLcVdJVWc?oc=5",
-      "source": "CBC",
-      "publishedAt": "2026-12-22T11:59:38.000Z",
-      "latestAt": "2026-12-22T16:21:58.000Z",
-      "firstSeenAt": "2026-12-22T14:24:11.200Z",
-      "outlets": 2,
-      "outletNames": [
-        "CBC",
-        "NewsCord"
-      ],
-      "score": 2.69
     },
     {
       "id": "59278005d403",
@@ -880,6 +862,23 @@
       "score": 1.73,
       "quiet": true,
       "quietReason": "headline mentions tsunami"
+    },
+    {
+      "id": "75c00368c23d",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Sun blasts strong M7.9 solar flare viewed from NASA spacecraft",
+      "url": "https://www.msn.com/en-us/science/astronomy/sun-blasts-strong-m7-9-solar-flare-viewed-from-nasa-spacecraft/vi-AA2k9BNb",
+      "source": "Dailymotion on MSN",
+      "publishedAt": "2026-12-22T14:00:00.000Z",
+      "latestAt": "2026-12-22T14:02:12.000Z",
+      "firstSeenAt": "2026-12-22T22:40:34.831Z",
+      "outlets": 2,
+      "outletNames": [
+        "Dailymotion on MSN",
+        "Space on MSN"
+      ],
+      "score": 1.71
     },
     {
       "id": "2157ef1d4122",
@@ -1235,23 +1234,6 @@
       "score": 1.71
     },
     {
-      "id": "75c00368c23d",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Sun blasts strong M7.9 solar flare viewed from NASA spacecraft",
-      "url": "https://www.msn.com/en-us/science/astronomy/sun-blasts-strong-m7-9-solar-flare-viewed-from-nasa-spacecraft/vi-AA2k9BNb",
-      "source": "Dailymotion on MSN",
-      "publishedAt": "2026-12-22T14:00:00.000Z",
-      "latestAt": "2026-12-22T14:02:12.000Z",
-      "firstSeenAt": "2026-12-22T22:40:34.831Z",
-      "outlets": 2,
-      "outletNames": [
-        "Dailymotion on MSN",
-        "Space on MSN"
-      ],
-      "score": 1.71
-    },
-    {
       "id": "5efab0861ea0",
       "cat": "space",
       "kind": "news",
@@ -1301,6 +1283,23 @@
         "Cybernews"
       ],
       "score": 1.71
+    },
+    {
+      "id": "b00a546f94f2",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Group chat reveals cyberattack, widespread disruptions at Orlando Health",
+      "url": "https://www.yahoo.com/news/us/articles/group-chat-reveals-cyberattack-widespread-011319834.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-22T16:01:00.000Z",
+      "latestAt": "2026-12-23T01:13:00.000Z",
+      "firstSeenAt": "2026-12-23T01:27:38.072Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "WFTV"
+      ],
+      "score": 1.69
     },
     {
       "id": "71c65fa2903d",
@@ -1403,6 +1402,23 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 1.57
+    },
+    {
+      "id": "d5cce53081e6",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Xbox Live and Xbox Cloud Gaming hit by widespread outage",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEtvVThXV3dCMlUzazEzeFdpM0FGZDd6V21udVlxbDA3WVgxcm9aeDhvbnVCLWM0dFRxR2hyeHlCY3gxaHZrdU9BRDFaY2ktTDJZeElZZF9NZldzQ0FJSXhndmtwZVczTGM1Ti1HTVB3Q0FPOUxIMEhOeWQxSnNUanVBaGJxd1REemRUWnZ1OXpHd2E5Y2VHMDYtM1czdXlMNzhZ?oc=5",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-22T12:21:00.000Z",
+      "latestAt": "2026-12-22T12:39:54.000Z",
+      "firstSeenAt": "2026-12-23T01:27:38.072Z",
+      "outlets": 2,
+      "outletNames": [
+        "Notebookcheck",
+        "News9live"
+      ],
+      "score": 1.56
     },
     {
       "id": "41772a76498a",
@@ -1862,22 +1878,6 @@
         "India Today"
       ],
       "score": 1.12
-    },
-    {
-      "id": "4a89ce93752e",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Inside the ‘Black Sky’ plans for a nationwide blackout",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
-      "source": "Herald.Wales",
-      "publishedAt": "2026-12-22T12:33:08.000Z",
-      "latestAt": "2026-12-22T12:33:08.000Z",
-      "firstSeenAt": "2026-12-23T01:00:06.945Z",
-      "outlets": 1,
-      "outletNames": [
-        "Herald.Wales"
-      ],
-      "score": 1.11
     },
     {
       "id": "b1aeff804a61",
