@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-23T22:33:50.081Z",
+  "buildTime": "2026-12-23T22:48:56.041Z",
   "etDate": "2026-12-23",
-  "etStamp": "2026-12-23 17:33 ET",
+  "etStamp": "2026-12-23 17:48 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -39,14 +39,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1309,
-  "lastSuccessAt": "2026-12-23T22:33:50.081Z",
+  "headlinesRead": 583,
+  "lastSuccessAt": "2026-12-23T22:48:56.041Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 37,
+    "hacks": 38,
     "grid": 18,
     "flights": 7,
-    "internet": 7,
+    "internet": 6,
     "weather": 10,
     "earth": 4,
     "ai": 1,
@@ -173,81 +173,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 997,
-      "error": null,
-      "lastOkAt": "2026-12-23T22:33:50.081Z"
+      "count": 272,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 8 of 26 queries)",
+      "lastOkAt": "2026-12-23T22:48:56.041Z"
     },
     "bing": {
       "ok": true,
-      "count": 270,
+      "count": 267,
       "error": null,
-      "lastOkAt": "2026-12-23T22:33:50.081Z"
+      "lastOkAt": "2026-12-23T22:48:56.041Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-23T21:18:38.479Z"
     },
     "hn": {
       "ok": true,
       "count": 12,
       "error": null,
-      "lastOkAt": "2026-12-23T22:33:50.081Z"
+      "lastOkAt": "2026-12-23T22:48:56.041Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T22:33:50.081Z"
+      "lastOkAt": "2026-12-23T22:48:56.041Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T22:33:50.081Z"
+      "lastOkAt": "2026-12-23T22:48:56.041Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T22:33:50.081Z"
+      "lastOkAt": "2026-12-23T22:48:56.041Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T22:33:50.081Z"
+      "lastOkAt": "2026-12-23T22:48:56.041Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-23T22:33:50.081Z"
+      "lastOkAt": "2026-12-23T22:48:56.041Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-23T21:33:59.275Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-23T22:48:56.041Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T22:33:50.081Z"
+      "lastOkAt": "2026-12-23T22:48:56.041Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-23T22:33:50.081Z"
+      "lastOkAt": "2026-12-23T22:48:56.041Z"
     }
   },
   "stories": [
@@ -1683,6 +1682,22 @@
       "score": 1.26
     },
     {
+      "id": "4a0cce002724",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "All the major organisations hit by cyber attacks as hackers target Fidelity",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQl9DLVkyZUhHSGc3MXBKeWdybEZRMU81WWJ2cmFBNVViUG9fcEVLSzlpWW84X2Q1X2lPemNyZGtFS0ljU0Y3TEFQbUdrOG03a2loOS1nN1RENDB5eERjckpQYVFqNlVKUzB4VDNVSkhvQS1XNmpSQnVvYXBRbnZZZTRZWDlNTkc1blBNYkxpa1MxYzl5bTFlV043WW5NanVJNldZN3d2cUx3UXBhUEhQNXVFQlQ?oc=5",
+      "source": "The Independent",
+      "publishedAt": "2026-12-23T15:39:00.000Z",
+      "latestAt": "2026-12-23T15:39:00.000Z",
+      "firstSeenAt": "2026-12-23T22:48:56.041Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Independent"
+      ],
+      "score": 1.23
+    },
+    {
       "id": "d92ede4226f8",
       "cat": "hacks",
       "kind": "news",
@@ -1715,22 +1730,6 @@
       "score": 1.21,
       "quiet": true,
       "quietReason": "headline mentions tornado"
-    },
-    {
-      "id": "9782c585d834",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Key facts: Classified an Xbox service disruption as a major outage, blocking some users from signing in or accessing online games; recovery was taking longer than anticipated.",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPVkNuOHZTUmswbjFTU1VhMzFRdGJwdkxHNC1mcjZtNjFOU0hPek9YcVQ3ZEs5cTNPN2dQRDVLZUNIUkQ5LWxURk9FcGlrMmg4X0FPWFBjbnNYUGtVTTQ4NWZHbGFFd25FNk9DRWdPR25iOWtmSjBUNWxGcEpkWHRhTF9iMWRrNUVnRTBuVXNoZFRwSnJhN1g1RXVYUVlhbVExRmplUEV6U2hwT2EwNVgxckNtNE45N3p0QktiNzM2MGJMWmZHU3Q1QnVuYnNOLVVCWEV5cm4tQXhNY29UbWNlcVU3ZmcxTFVGUUdBdEtCWlltcnlmQnVnR0o1dG5MWGdpcHNUWE9rNGtsM29OMFJxRmNOSmNfUW56RVVsa3p5T0M4UDlqM3JleUJkNnZidVcwY2VWckNzWTVEU1AwRmVjUHVkblo1QWFWTzlRREQyYzdqdTQ?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "latestAt": "2026-12-23T08:00:00.000Z",
-      "firstSeenAt": "2026-12-23T22:03:52.625Z",
-      "outlets": 1,
-      "outletNames": [
-        "TradingView"
-      ],
-      "score": 1.07
     },
     {
       "id": "787b58262e42",
