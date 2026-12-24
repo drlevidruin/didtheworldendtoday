@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "score": 59,
+  "score": 65,
   "fired": [
     "flights",
     "hacks",
@@ -17,10 +17,38 @@
       "key": "kp",
       "label": "Kp 5 or more",
       "points": 5
+    },
+    {
+      "key": "faa",
+      "label": "Ground stop at a major hub",
+      "points": 6
     }
   ],
-  "change": 5,
+  "change": 11,
   "stories": [
+    {
+      "id": "sig:faa-stop:LGA:2026-12-24",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at LGA (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-24T13:22:44.236Z",
+      "latestAt": "2026-12-24T13:22:44.236Z",
+      "firstSeenAt": "2026-12-24T13:22:44.236Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "LGA",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
     {
       "id": "210d0e9b4369",
       "cat": "hacks",
@@ -170,27 +198,6 @@
       "score": 3.13
     },
     {
-      "id": "78ed55bf0400",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Thousands of flights delayed as winter weather snarls holiday travel",
-      "url": "https://www.jsonline.com/story/news/weather/2026/12/23/winter-storm-holiday-christmas-travel-updates--live/93359906007/",
-      "source": "Milwaukee Journal Sentinel",
-      "publishedAt": "2026-12-23T16:00:00.000Z",
-      "latestAt": "2026-12-23T20:06:00.000Z",
-      "firstSeenAt": "2026-12-24T00:56:07.281Z",
-      "outlets": 6,
-      "outletNames": [
-        "Milwaukee Journal Sentinel",
-        "The Indianapolis Star",
-        "The Des Moines Register",
-        "The Tennessean",
-        "USA TODAY",
-        "The Columbus Dispatch"
-      ],
-      "score": 3.05
-    },
-    {
       "id": "3a08c469463c",
       "cat": "hacks",
       "kind": "news",
@@ -284,6 +291,27 @@
       "trending": 1000,
       "trendTerm": "iowa road conditions",
       "score": 2.5
+    },
+    {
+      "id": "78ed55bf0400",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Thousands of flights delayed as winter weather snarls holiday travel",
+      "url": "https://www.jsonline.com/story/news/weather/2026/12/23/winter-storm-holiday-christmas-travel-updates--live/93359906007/",
+      "source": "Milwaukee Journal Sentinel",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "latestAt": "2026-12-23T20:06:00.000Z",
+      "firstSeenAt": "2026-12-24T00:56:07.281Z",
+      "outlets": 6,
+      "outletNames": [
+        "Milwaukee Journal Sentinel",
+        "The Indianapolis Star",
+        "The Des Moines Register",
+        "The Tennessean",
+        "USA TODAY",
+        "The Columbus Dispatch"
+      ],
+      "score": 3.05
     },
     {
       "id": "2283441fe288",
@@ -520,23 +548,6 @@
         "Fresno Bee"
       ],
       "score": 1.91
-    },
-    {
-      "id": "dfdeb97af11e",
-      "cat": "flights",
-      "kind": "news",
-      "title": "System outage disrupts passport checks at Paris airports",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEV5WjhCcG5kZ2cweW52Zk9seVRTWTg2bUoxemtpWlR5RTRWUVJuRGhZY2Y4LTVVbXVGRjAwMTEtd0tNQ3NVNkpRZ1pkQWx5UXo1Wi03SUk5NGF3dWUtRUdCQnRrUmpwang2eDdjRHF0RkZEcFNIVlBubHpuWDdBaUkyUG5tM2Q3cDZhSWJiYWk0N2RLazRTdTJR0gGqAUFVX3lxTE9DSkVpVXA3eTVDbENlOTVkNUtVSVhJdmFrZkFuYl9HN2puU2dOZ2pNbE5FVXhhVlA3V1R0dEdPaTVDTE50SEZnYzFCUlJ3b1VHTW0zdzUtSV9MVTBPWmdoejNDVkprTnJCc0hZSWdjRTFJOXUwcDQ0ZXZWZ1F5TEVTQUxkNU1CQUxGbUdla2pJWndzajJuaFdMaFlubWdCbFh6bXhYWlpDLW9B?oc=5",
-      "source": "US Muslims",
-      "publishedAt": "2026-12-23T13:14:11.000Z",
-      "latestAt": "2026-12-23T13:49:23.000Z",
-      "firstSeenAt": "2026-12-23T16:32:40.112Z",
-      "outlets": 2,
-      "outletNames": [
-        "US Muslims",
-        "Operativ Məlumat Mərkəzi"
-      ],
-      "score": 1.89
     },
     {
       "id": "a11529b1ae95",
@@ -1163,24 +1174,6 @@
       "score": 1.39
     },
     {
-      "id": "9c2751102b2f",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Record temperatures possible in Metro Detroit on Wednesday",
-      "url": "https://www.fox2detroit.com/news/warm-temperatures-rain-wednesday-wind-advisory-effect-overnight",
-      "source": "FOX 2 Detroit",
-      "publishedAt": "2026-12-23T13:10:00.000Z",
-      "latestAt": "2026-12-23T13:10:00.000Z",
-      "firstSeenAt": "2026-12-23T13:32:30.185Z",
-      "outlets": 1,
-      "outletNames": [
-        "FOX 2 Detroit"
-      ],
-      "trending": 100,
-      "trendTerm": "detroit weather",
-      "score": 1.39
-    },
-    {
       "id": "f68e6917035e",
       "cat": "earth",
       "kind": "news",
@@ -1296,6 +1289,39 @@
         "The Sun"
       ],
       "score": 1.35
+    },
+    {
+      "id": "64974f1e1771",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "France’s Interior Ministry hit by suspected cyberattack targeting staff phones",
+      "url": "https://www.anews.com.tr/world/2026/12/24/frances-interior-ministry-hit-by-suspected-cyberattack-targeting-staff-phones",
+      "source": "anews",
+      "publishedAt": "2026-12-23T17:43:00.000Z",
+      "latestAt": "2026-12-24T12:03:00.000Z",
+      "firstSeenAt": "2026-12-24T13:22:44.236Z",
+      "outlets": 2,
+      "outletNames": [
+        "anews",
+        "Anadolu Ajansı"
+      ],
+      "score": 1.34
+    },
+    {
+      "id": "ff20c54e1fe5",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Yahoo Mail hit by major outage, thousands of users without access",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOelB6djN5dldGamk0TExTSEF5UmRESkdKX2RUSWswVWVFVkVpR1FwRHFTd3NfTjV5Z1d0eHA2UVNzRjNHcEQ0M0lzNERIX2RmdjU1aWdnbG92bUU2R21WbnFtX0Vrb1pBaTJPOExCbVVmeUFvcGdrMG1SZ0ppWjZsemhEbEZmLVdYNVRnRkpR?oc=5",
+      "source": "Koha Jone",
+      "publishedAt": "2026-12-24T10:32:50.000Z",
+      "latestAt": "2026-12-24T10:32:50.000Z",
+      "firstSeenAt": "2026-12-24T13:22:44.236Z",
+      "outlets": 1,
+      "outletNames": [
+        "Koha Jone"
+      ],
+      "score": 1.33
     },
     {
       "id": "d5a7a7f720a2",
@@ -1492,50 +1518,34 @@
       "score": 1.02
     },
     {
-      "id": "cd0729e1dbfb",
-      "cat": "hacks",
+      "id": "f14eff1f4431",
+      "cat": "grid",
       "kind": "news",
-      "title": "IKEA confirms some customer details exposed following data breach at third-party provider",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlRudmloYlZ3TENiUWkwMmFQWndRMXlJanNGcWFoV0lWVGFSdV9vRlBYU2gtNlh1OGpKYzE0UldzR2dsVi14cU1yMi1PS1BiMll1ZkNYaUI0eDZpQVhTOTdJaUdRNUIzVlRrb1AtaTRzbzE4eHlKRjlEOEJ6QklEQ3lWMVp1Ym5Zdkdua1lXUjJTUjRrSXpzZ2lkZWFTTzZneTZQdE0xcUhsT2Z2b2lNc1oxWXhMUXFqWGd5U2xTWmZJWkZOOXY4?oc=5",
-      "source": "TechRadar",
-      "publishedAt": "2026-12-24T13:05:00.000Z",
-      "latestAt": "2026-12-24T13:05:00.000Z",
-      "firstSeenAt": "2026-12-24T13:07:45.598Z",
+      "title": "Passengers Use Phone Flashlights For Over Hours As Blackout Hits US Airport During Christmas Travel Rush",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHJleWkwRGxkdXVmblpzc1pLUmQwbTJlRFJfMi1na25Ed2JPa19YZ214WWRQRzIzNm9sakloSXdKQjRoNHlNVTRiUzVLbU1BY1RGemtJaWw3cUlaamNsbGZGUGtvRktwUmZRXzVrcW9EZG1oQkF4SE5rNlZKR2JqWGRoNkNqekpPWWpnR2ZkanNsYlNydUFJRm1JUDc5MXVHcUF3R1RzNWJVWUU2dXZvQkRDYl9qUzA5TlhWZ3pEZzJZdw?oc=5",
+      "source": "Sahara Reporters",
+      "publishedAt": "2026-12-24T13:15:30.000Z",
+      "latestAt": "2026-12-24T13:15:30.000Z",
+      "firstSeenAt": "2026-12-24T13:22:44.236Z",
       "outlets": 1,
       "outletNames": [
-        "TechRadar"
+        "Sahara Reporters"
       ],
       "score": 1
     },
     {
-      "id": "850e8f6536e0",
-      "cat": "hacks",
+      "id": "171e97665ba1",
+      "cat": "internet",
       "kind": "news",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR3ZMUnloOU5KakZpd2U4Zlk2NldYeHRuM19EZEh0WGRpbVc4bkNPUENKR0F3NnNLRnA5RlF1WXU0c3E3clA1VVlsMDJwZjBYQWJJcUZtMXdNYzJ2RTlMTEVlb1dFY2Jtay16cERWNm1NSGN5eGJ6M1o0YU9US0VmRUdZdkIteU1BSjhXY2poYUx3djZ2dnZSZTNReHg3Yzd3WUlpeW83VUcwUzc0Qi05Yg?oc=5",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-24T13:02:50.000Z",
-      "latestAt": "2026-12-24T13:02:50.000Z",
-      "firstSeenAt": "2026-12-24T13:07:45.598Z",
+      "title": "Spotify Restores Music Streaming After Widespread Outage",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yTXU5UW91Smd0OXFiR2t4V2Y0N1ZfeGRyS2hhOFNOdlVFT0F1Ukl0TjY3b0NndzBHeGZmVUxZTUxvWnFFTnF1WkRCbVVTQlNGSnlhYUc0NXNkQ2ZDUnFDMXlXTDEwVkRleDVuZnd2VzZpT3py?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "publishedAt": "2026-12-24T13:06:20.000Z",
+      "latestAt": "2026-12-24T13:06:20.000Z",
+      "firstSeenAt": "2026-12-24T13:22:44.236Z",
       "outlets": 1,
       "outletNames": [
-        "BleepingComputer"
-      ],
-      "score": 1
-    },
-    {
-      "id": "b8dc89369c44",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "DIAS interbank payment system targeted in AI-assisted cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM0UwdkY2cU1DNHBXOTh2Vld5aVBmYjJvRTNsdGNrZlE1eHhNbDVfX0NpY3lJSmtCbE9UWmNFclFGTlV3SFRXTHlTamh3TF9pQ0xWNTR4azJLSDNSS2VFVV9LTHV1UVpjNEdTdS1mNzN2Y0xPWS0ySjU4NTg2SVNCcU1sNEVzMU1SeW81WVVHVDFhMnY3NmJIb2tSTmdlMjQ1cndBaFlWUXFKRkxt?oc=5",
-      "source": "eKathimerini.com",
-      "publishedAt": "2026-12-24T13:02:27.000Z",
-      "latestAt": "2026-12-24T13:02:27.000Z",
-      "firstSeenAt": "2026-12-24T13:07:45.598Z",
-      "outlets": 1,
-      "outletNames": [
-        "eKathimerini.com"
+        "BeritaJejaring.co.id"
       ],
       "score": 1
     },
@@ -1750,5 +1760,5 @@
       "score": 0.86
     }
   ],
-  "updatedAt": "2026-12-24T13:07:45.598Z"
+  "updatedAt": "2026-12-24T13:22:44.236Z"
 }
