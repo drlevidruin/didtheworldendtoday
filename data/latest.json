@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-24T20:54:13.673Z",
+  "buildTime": "2026-12-24T21:08:55.802Z",
   "etDate": "2026-12-24",
-  "etStamp": "2026-12-24 15:54 ET",
+  "etStamp": "2026-12-24 16:08 ET",
   "score": 71,
   "fired": [
     "flights",
@@ -48,15 +48,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 307,
-  "lastSuccessAt": "2026-12-24T20:54:13.673Z",
+  "headlinesRead": 1239,
+  "lastSuccessAt": "2026-12-24T21:08:55.802Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 14,
+    "flights": 15,
     "earth": 4,
     "grid": 12,
     "sun": 4,
-    "hacks": 37,
+    "hacks": 36,
     "internet": 11,
     "markets": 4,
     "weather": 6,
@@ -73,8 +73,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 5.33,
-      "time": "2026-12-24T15:00:00.000Z",
+      "value": 5.67,
+      "time": "2026-12-24T18:00:00.000Z",
       "max24": 5.67
     },
     "asteroid": {
@@ -87,18 +87,7 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "TPA",
-          "hub": true,
-          "reason": "thunderstorms"
-        },
-        {
-          "airport": "JFK",
-          "hub": true,
-          "reason": "wind"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
       "groundDelays": 3,
       "closures": 3,
@@ -175,15 +164,16 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 2,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "At least 19 people killed in suicide bombing at Pakistan funeral"
+        "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+        "A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa"
       ]
     },
     "holdUntil": null,
@@ -191,80 +181,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "4 of 26 queries failed: HTTP 503 (gave up after 4 failures in a row)",
-      "lastOkAt": "2026-12-24T20:33:29.953Z"
+      "ok": true,
+      "count": 963,
+      "error": null,
+      "lastOkAt": "2026-12-24T21:08:55.802Z"
     },
     "bing": {
       "ok": true,
-      "count": 273,
-      "error": null,
-      "lastOkAt": "2026-12-24T20:54:13.673Z"
+      "count": 243,
+      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-24T21:08:55.802Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-24T15:23:05.035Z"
     },
     "hn": {
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-24T20:54:13.673Z"
+      "lastOkAt": "2026-12-24T21:08:55.802Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T20:54:13.673Z"
+      "lastOkAt": "2026-12-24T21:08:55.802Z"
     },
     "swpc": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-24T20:54:13.673Z"
+      "lastOkAt": "2026-12-24T21:08:55.802Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T20:54:13.673Z"
+      "lastOkAt": "2026-12-24T21:08:55.802Z"
     },
     "faa": {
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T20:54:13.673Z"
+      "lastOkAt": "2026-12-24T21:08:55.802Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T20:54:13.673Z"
+      "lastOkAt": "2026-12-24T21:08:55.802Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T20:54:13.673Z"
+      "lastOkAt": "2026-12-24T20:54:13.673Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T20:54:13.673Z"
+      "lastOkAt": "2026-12-24T21:08:55.802Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T20:54:13.673Z"
+      "lastOkAt": "2026-12-24T21:08:55.802Z"
     }
   },
   "stories": [
@@ -493,25 +484,6 @@
       "score": 3.13
     },
     {
-      "id": "3a08c469463c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Lexington computer network data breach forwarded to FBI for potential investigation",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnBOVVVWSWZmcTdSR3RjYlEtOWZ6ejJkZWlVTGlnUUhlQ1pOTFBLOHVZb0dUdWd6Q2l2Z0FGbU12bWlLUVZKd05makNzNHVIR2x3NGlHNUpHOS13WlN0X1AyUzdhdm5yd3NKTkR6RmlWUmZGS0VTV283YUJvLTNVSzNWZUNpSWpHM0NpR0ZVd1ZtZzV5QVZqTjlnVlhIb0tLaVFveDZ3YXF2ZHEtVVE?oc=5",
-      "source": "WKYT",
-      "publishedAt": "2026-12-23T20:59:00.000Z",
-      "latestAt": "2026-12-23T21:37:00.000Z",
-      "firstSeenAt": "2026-12-23T23:19:01.428Z",
-      "outlets": 4,
-      "outletNames": [
-        "WKYT",
-        "FOX Carolina News",
-        "Hawaii News Now",
-        "fox10tv.com"
-      ],
-      "score": 2.88
-    },
-    {
       "id": "b3e65a009f77",
       "cat": "internet",
       "kind": "news",
@@ -547,6 +519,23 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 2.8
+    },
+    {
+      "id": "a4a6d0b9ddce",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattacks and outages in Canada: Why the biggest threat might come from a phone call",
+      "url": "https://ca.news.yahoo.com/cyberattacks-and-outages-in-canada-why-the-biggest-threat-might-come-from-a-phone-call-131959392.html",
+      "source": "Yahoo News Canada",
+      "publishedAt": "2026-12-24T05:19:00.000Z",
+      "latestAt": "2026-12-24T05:19:00.000Z",
+      "firstSeenAt": "2026-12-24T13:52:52.301Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo News Canada",
+        "AOL"
+      ],
+      "score": 2.4
     },
     {
       "id": "sig:faa-stop:LGA:2026-12-24",
@@ -661,23 +650,6 @@
         "Yahoo Sports"
       ],
       "score": 2.41
-    },
-    {
-      "id": "a4a6d0b9ddce",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattacks and outages in Canada: Why the biggest threat might come from a phone call",
-      "url": "https://ca.news.yahoo.com/cyberattacks-and-outages-in-canada-why-the-biggest-threat-might-come-from-a-phone-call-131959392.html",
-      "source": "Yahoo News Canada",
-      "publishedAt": "2026-12-24T05:19:00.000Z",
-      "latestAt": "2026-12-24T05:19:00.000Z",
-      "firstSeenAt": "2026-12-24T13:52:52.301Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo News Canada",
-        "AOL"
-      ],
-      "score": 2.4
     },
     {
       "id": "8d993930d9ae",
@@ -819,6 +791,23 @@
       "score": 1.95
     },
     {
+      "id": "7a181e82ee56",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Fbi Investigates Cyberattack That Disrupted Online Tax Payments In Numerous Li Towns",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONkdrS2JVYUJ1VklDR2ZiM1JEZ0l4N3pXZkY5QVlzaXplWTdYLS12eVFpR1NlanQtRXZ1LVA5cTh4cU5fMHZLZ29fTVlnOXBlc3YyR2xYSHUycmkybnhuMHduVE1nM2RibW9SNklocVJjZjh6S3hEejREZ3FCLUZYZTJMTkZUYU0zWVNuWWN5OC1jdEQ2d1BLdHVUeEdpeEZjMmVYV3gxbTdMQm8xM1o3cExkOHg5ZTM5OXluMUpWT2xyUmhJTThITXB3b3U1SXU0VmN3d3lYUEgwcmlsa3MxMjZ3?oc=5",
+      "source": "News12 | Long Island",
+      "publishedAt": "2026-12-23T21:26:34.000Z",
+      "latestAt": "2026-12-23T22:13:03.000Z",
+      "firstSeenAt": "2026-12-23T23:03:57.739Z",
+      "outlets": 2,
+      "outletNames": [
+        "News12 | Long Island",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 1.95
+    },
+    {
       "id": "dc4305b3b971",
       "cat": "earth",
       "kind": "news",
@@ -892,6 +881,24 @@
       "score": 2.57
     },
     {
+      "id": "92016902681a",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Ground stop issued at Tampa International Airport",
+      "url": "https://www.tampabay28.com/news/local-news/ground-stop-issued-at-tampa-international-airport",
+      "source": "tampabay28",
+      "publishedAt": "2026-12-24T12:44:00.000Z",
+      "latestAt": "2026-12-24T20:49:43.000Z",
+      "firstSeenAt": "2026-12-24T21:08:55.802Z",
+      "outlets": 3,
+      "outletNames": [
+        "tampabay28",
+        "wtsp.com",
+        "cedarnews.net"
+      ],
+      "score": 2.22
+    },
+    {
       "id": "1347c2720b41",
       "cat": "flights",
       "kind": "news",
@@ -960,23 +967,6 @@
         "cedarnews.net"
       ],
       "score": 1.98
-    },
-    {
-      "id": "7a181e82ee56",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Fbi Investigates Cyberattack That Disrupted Online Tax Payments In Numerous Li Towns",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONkdrS2JVYUJ1VklDR2ZiM1JEZ0l4N3pXZkY5QVlzaXplWTdYLS12eVFpR1NlanQtRXZ1LVA5cTh4cU5fMHZLZ29fTVlnOXBlc3YyR2xYSHUycmkybnhuMHduVE1nM2RibW9SNklocVJjZjh6S3hEejREZ3FCLUZYZTJMTkZUYU0zWVNuWWN5OC1jdEQ2d1BLdHVUeEdpeEZjMmVYV3gxbTdMQm8xM1o3cExkOHg5ZTM5OXluMUpWT2xyUmhJTThITXB3b3U1SXU0VmN3d3lYUEgwcmlsa3MxMjZ3?oc=5",
-      "source": "News12 | Long Island",
-      "publishedAt": "2026-12-23T21:26:34.000Z",
-      "latestAt": "2026-12-23T22:13:03.000Z",
-      "firstSeenAt": "2026-12-23T23:03:57.739Z",
-      "outlets": 2,
-      "outletNames": [
-        "News12 | Long Island",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.95
     },
     {
       "id": "d22de25885ff",
