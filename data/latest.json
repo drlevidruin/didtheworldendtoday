@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-24T02:19:45.435Z",
+  "buildTime": "2026-12-24T02:35:00.682Z",
   "etDate": "2026-12-23",
-  "etStamp": "2026-12-23 21:19 ET",
+  "etStamp": "2026-12-23 21:35 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -39,20 +39,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1264,
-  "lastSuccessAt": "2026-12-24T02:19:45.435Z",
+  "headlinesRead": 616,
+  "lastSuccessAt": "2026-12-24T02:35:00.682Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 40,
+    "hacks": 41,
     "flights": 6,
     "grid": 19,
-    "internet": 6,
     "weather": 8,
+    "internet": 6,
     "earth": 4,
     "space": 3,
     "ai": 1,
     "germs": 4,
-    "sun": 4,
+    "sun": 3,
     "markets": 4,
     "animals": 1
   },
@@ -160,13 +160,11 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
@@ -178,57 +176,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 968,
-      "error": null,
-      "lastOkAt": "2026-12-24T02:19:45.435Z"
+      "count": 307,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 7 of 26 queries)",
+      "lastOkAt": "2026-12-24T02:35:00.682Z"
     },
     "bing": {
       "ok": true,
-      "count": 256,
-      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-24T02:19:45.435Z"
+      "count": 269,
+      "error": null,
+      "lastOkAt": "2026-12-24T02:35:00.682Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-23T23:19:01.428Z"
     },
     "hn": {
       "ok": true,
-      "count": 11,
+      "count": 10,
       "error": null,
-      "lastOkAt": "2026-12-24T02:19:45.435Z"
+      "lastOkAt": "2026-12-24T02:35:00.682Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T02:19:45.435Z"
+      "lastOkAt": "2026-12-24T02:35:00.682Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T02:19:45.435Z"
+      "lastOkAt": "2026-12-24T02:35:00.682Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T02:19:45.435Z"
+      "lastOkAt": "2026-12-24T02:35:00.682Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T02:19:45.435Z"
+      "lastOkAt": "2026-12-24T02:35:00.682Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T02:19:45.435Z"
+      "lastOkAt": "2026-12-24T02:35:00.682Z"
     },
     "x": {
       "ok": true,
@@ -239,15 +237,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T02:19:45.435Z"
+      "lastOkAt": "2026-12-24T02:35:00.682Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T02:19:45.435Z"
+      "lastOkAt": "2026-12-24T02:35:00.682Z"
     }
   },
   "stories": [
@@ -387,28 +385,6 @@
       "score": 2.91
     },
     {
-      "id": "850b7ff37b76",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Discord users reporting problems, outage with messaging platform",
-      "url": "https://www.msn.com/en-us/news/news/discord-users-reporting-problems-outage-with-messaging-platform/ar-AA2kca3V",
-      "source": "Daytona Beach News-Journal on MSN",
-      "publishedAt": "2026-12-23T02:25:55.000Z",
-      "latestAt": "2026-12-23T14:50:00.000Z",
-      "firstSeenAt": "2026-12-23T10:46:42.023Z",
-      "outlets": 5,
-      "outletNames": [
-        "Daytona Beach News-Journal on MSN",
-        "Treasure Coast News",
-        "YAHOO!",
-        "The Palm Beach Post",
-        "AOL.co.uk"
-      ],
-      "trending": 200,
-      "trendTerm": "discord downdetector",
-      "score": 2.86
-    },
-    {
       "id": "e153998f287e",
       "cat": "weather",
       "kind": "news",
@@ -519,6 +495,23 @@
       "score": 2.22
     },
     {
+      "id": "dc4305b3b971",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Update: Dec. 23 - 2.7 magnitude earthquake detected close to Brawley, CA",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QRUhISWEtVVpQSTFlbEx1aThDVTUwWXdURWp3WEQteERpTi1IbmxsdmR5WEo5RXBVNWQ1QzVvVnFESktuMnNlX2xBdkhpZ2U1XzRaYUJWeFJyQ19mRzBDeTdPaVlBMTFnM2dkdkgwd1U3Z2F5Z1JrTl9BRlg?oc=5",
+      "source": "Sacramento Bee",
+      "publishedAt": "2026-12-23T21:47:10.000Z",
+      "latestAt": "2026-12-23T21:47:10.000Z",
+      "firstSeenAt": "2026-12-24T00:34:31.097Z",
+      "outlets": 2,
+      "outletNames": [
+        "Sacramento Bee",
+        "Fresno Bee"
+      ],
+      "score": 1.91
+    },
+    {
       "id": "73d9d1bceea2",
       "cat": "hacks",
       "kind": "news",
@@ -558,22 +551,22 @@
       "score": 3.13
     },
     {
-      "id": "f8df2f0c8ee0",
+      "id": "d92ede4226f8",
       "cat": "hacks",
       "kind": "news",
-      "title": "AI advances raise hacking, cyberattack risks",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmZuYk1xWmlxTnZMM1E3cVYxVnRXNDdxbkRVVFFPZkpjNUZLZEJEYVdXNXBrRVZqX0NKWGtJZVh4Uy1Dc1h3Smtpc2N5Z19OQ1pCSVZmM0JsQWpLZmFlaEwyMDFMbzZxS0U1WDdnX2ZlRjJtcTE2RVE0WW0yd0ltazZDcHBEVnZLVU9meFhpN1A4dVF3UVJRR2J5b0ZZZTlwTE1Nc0lYTjZOTlNEdkxNTmZwTFJHdGhV?oc=5",
-      "source": "ET Manufacturing",
-      "publishedAt": "2026-12-23T07:52:30.000Z",
-      "latestAt": "2026-12-23T11:03:41.000Z",
-      "firstSeenAt": "2026-12-23T08:46:21.311Z",
+      "title": "Officials say Albertans affected by major cyberattack to be contacted early January",
+      "url": "https://www.msn.com/en-ca/news/canada/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january/ar-AA2ke17M",
+      "source": "The Canadian Press on MSN",
+      "publishedAt": "2026-12-23T14:20:31.000Z",
+      "latestAt": "2026-12-23T23:32:41.000Z",
+      "firstSeenAt": "2026-12-23T23:34:08.834Z",
       "outlets": 3,
       "outletNames": [
-        "ET Manufacturing",
-        "ET Enterprise AI",
-        "Hürriyet Daily News"
+        "thecanadianpressnews.ca",
+        "The Canadian Press on MSN",
+        "Yahoo! Finance Canada"
       ],
-      "score": 2.55
+      "score": 3.06
     },
     {
       "id": "ccd5239df2cc",
@@ -628,23 +621,6 @@
         "KWCH"
       ],
       "score": 2.17
-    },
-    {
-      "id": "dc4305b3b971",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Update: Dec. 23 - 2.7 magnitude earthquake detected close to Brawley, CA",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QRUhISWEtVVpQSTFlbEx1aThDVTUwWXdURWp3WEQteERpTi1IbmxsdmR5WEo5RXBVNWQ1QzVvVnFESktuMnNlX2xBdkhpZ2U1XzRaYUJWeFJyQ19mRzBDeTdPaVlBMTFnM2dkdkgwd1U3Z2F5Z1JrTl9BRlg?oc=5",
-      "source": "Sacramento Bee",
-      "publishedAt": "2026-12-23T21:47:10.000Z",
-      "latestAt": "2026-12-23T21:47:10.000Z",
-      "firstSeenAt": "2026-12-24T00:34:31.097Z",
-      "outlets": 2,
-      "outletNames": [
-        "Sacramento Bee",
-        "Fresno Bee"
-      ],
-      "score": 1.91
     },
     {
       "id": "dfdeb97af11e",
@@ -831,6 +807,40 @@
       "score": 1.39
     },
     {
+      "id": "352729cde6dc",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Xbox Global Outage Disrupts User Sign-Ins And Digital Games Across Consoles",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGRYSWl5VlFEYkJpQ1VjVEphSDFlZFNZYko2NlpzU3k2elI1MjRQVm1fR2NmbVRqbk5jaTZWRUVzYlVwemZNS3o1eHNXaXpmQjFvSVhDbXlJM3pnMjluVGdHcVhMOExiZWRreHZNVHRJYThiV2FCNlJvVmh0MzB1TF96Vi1ydFI3WEdBeWVJczVySTNqWTE1N084c1BUV05td3ZsdzlORXM4SGFnSHVjTkpBWDdUaWM1dC1HckhLd18yQ2VzYXc?oc=5",
+      "source": "Livemint",
+      "publishedAt": "2026-12-23T14:44:42.000Z",
+      "latestAt": "2026-12-23T14:44:42.000Z",
+      "firstSeenAt": "2026-12-23T15:02:32.367Z",
+      "outlets": 1,
+      "outletNames": [
+        "Livemint"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "f8df2f0c8ee0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AI advances raise hacking, cyberattack risks",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmZuYk1xWmlxTnZMM1E3cVYxVnRXNDdxbkRVVFFPZkpjNUZLZEJEYVdXNXBrRVZqX0NKWGtJZVh4Uy1Dc1h3Smtpc2N5Z19OQ1pCSVZmM0JsQWpLZmFlaEwyMDFMbzZxS0U1WDdnX2ZlRjJtcTE2RVE0WW0yd0ltazZDcHBEVnZLVU9meFhpN1A4dVF3UVJRR2J5b0ZZZTlwTE1Nc0lYTjZOTlNEdkxNTmZwTFJHdGhV?oc=5",
+      "source": "ET Manufacturing",
+      "publishedAt": "2026-12-23T07:52:30.000Z",
+      "latestAt": "2026-12-23T11:03:41.000Z",
+      "firstSeenAt": "2026-12-23T08:46:21.311Z",
+      "outlets": 3,
+      "outletNames": [
+        "ET Manufacturing",
+        "ET Enterprise AI",
+        "Hürriyet Daily News"
+      ],
+      "score": 2.55
+    },
+    {
       "id": "3a08c469463c",
       "cat": "hacks",
       "kind": "news",
@@ -847,23 +857,6 @@
         "Hawaii News Now"
       ],
       "score": 2.48
-    },
-    {
-      "id": "d92ede4226f8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Officials say Albertans affected by major cyberattack to be contacted early January",
-      "url": "https://www.msn.com/en-ca/news/canada/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january/ar-AA2ke17M",
-      "source": "The Canadian Press on MSN",
-      "publishedAt": "2026-12-23T14:20:31.000Z",
-      "latestAt": "2026-12-23T21:18:44.000Z",
-      "firstSeenAt": "2026-12-23T23:34:08.834Z",
-      "outlets": 2,
-      "outletNames": [
-        "thecanadianpressnews.ca",
-        "The Canadian Press on MSN"
-      ],
-      "score": 2.37
     },
     {
       "id": "1f7f9cb41bfe",
@@ -1390,6 +1383,23 @@
       "score": 1.65
     },
     {
+      "id": "62e7a6fee8ce",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack exposes health exchange data of thousands in multiple states",
+      "url": "https://www.yahoo.com/news/us/articles/cyberattack-exposes-health-exchange-data-234858128.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-23T15:48:00.000Z",
+      "latestAt": "2026-12-24T00:10:09.000Z",
+      "firstSeenAt": "2026-12-24T02:35:00.682Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "NewsNation"
+      ],
+      "score": 1.64
+    },
+    {
       "id": "128aa916c509",
       "cat": "hacks",
       "kind": "news",
@@ -1574,22 +1584,6 @@
       "score": 1.4
     },
     {
-      "id": "352729cde6dc",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Xbox Global Outage Disrupts User Sign-Ins And Digital Games Across Consoles",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGRYSWl5VlFEYkJpQ1VjVEphSDFlZFNZYko2NlpzU3k2elI1MjRQVm1fR2NmbVRqbk5jaTZWRUVzYlVwemZNS3o1eHNXaXpmQjFvSVhDbXlJM3pnMjluVGdHcVhMOExiZWRreHZNVHRJYThiV2FCNlJvVmh0MzB1TF96Vi1ydFI3WEdBeWVJczVySTNqWTE1N084c1BUV05td3ZsdzlORXM4SGFnSHVjTkpBWDdUaWM1dC1HckhLd18yQ2VzYXc?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-23T14:44:42.000Z",
-      "latestAt": "2026-12-23T14:44:42.000Z",
-      "firstSeenAt": "2026-12-23T15:02:32.367Z",
-      "outlets": 1,
-      "outletNames": [
-        "Livemint"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "9c2751102b2f",
       "cat": "weather",
       "kind": "news",
@@ -1755,6 +1749,22 @@
         "cbs19.tv"
       ],
       "score": 1.22
+    },
+    {
+      "id": "49d414e652ab",
+      "cat": "internet",
+      "kind": "news",
+      "title": "PlayStation Network down: Worldwide outage stops users from signing in and playing online",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQUkxZjdIeERCRU9YTmhYbVF0aERDdENMWTEtcXlWcjhhZkJBNXh1TU9mZ3NjMERUV1YtbWlLYllFbE5qMl8yWEhkU1NrQTllcmpFZl9nWjF2UmM5UmhyVlVRTkZBcWI3MHpnazNwSWp0UFFFWG94RnlSNHFxNDB6RTRXZnhuY3VaU2djTFZ0VTlQUHNrMW1GT0tjRmc?oc=5",
+      "source": "The Sun",
+      "publishedAt": "2026-12-23T16:42:51.000Z",
+      "latestAt": "2026-12-23T16:42:51.000Z",
+      "firstSeenAt": "2026-12-24T02:35:00.682Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Sun"
+      ],
+      "score": 1.17
     },
     {
       "id": "20e312fcb8d3",
@@ -1981,22 +1991,6 @@
       "outlets": 1,
       "outletNames": [
         "IEEE Spectrum on MSN"
-      ],
-      "score": 0.86
-    },
-    {
-      "id": "1d9f56d72979",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Solar eruption could hit European spacecraft near Mercury",
-      "url": "https://en.tengrinews.kz/environment/solar-eruption-could-hit-european-spacecraft-near-mercury-275617/",
-      "source": "Tengrinews.kz",
-      "publishedAt": "2026-12-23T02:32:00.000Z",
-      "latestAt": "2026-12-23T02:32:00.000Z",
-      "firstSeenAt": "2026-12-23T11:01:50.825Z",
-      "outlets": 1,
-      "outletNames": [
-        "Tengrinews.kz"
       ],
       "score": 0.86
     }
