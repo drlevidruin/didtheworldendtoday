@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-24T13:52:52.301Z",
+  "buildTime": "2026-12-24T14:07:54.864Z",
   "etDate": "2026-12-24",
-  "etStamp": "2026-12-24 08:52 ET",
+  "etStamp": "2026-12-24 09:07 ET",
   "score": 71,
   "fired": [
     "flights",
@@ -48,8 +48,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1242,
-  "lastSuccessAt": "2026-12-24T13:52:52.301Z",
+  "headlinesRead": 633,
+  "lastSuccessAt": "2026-12-24T14:07:54.864Z",
   "rollingFallback": false,
   "cats": {
     "flights": 8,
@@ -186,20 +186,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 937,
-      "error": null,
-      "lastOkAt": "2026-12-24T13:52:52.301Z"
+      "count": 332,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 10 of 26 queries)",
+      "lastOkAt": "2026-12-24T14:07:54.864Z"
     },
     "bing": {
       "ok": true,
-      "count": 268,
+      "count": 266,
       "error": null,
-      "lastOkAt": "2026-12-24T13:52:52.301Z"
+      "lastOkAt": "2026-12-24T14:07:54.864Z"
     },
     "gdelt": {
       "ok": false,
@@ -209,57 +209,58 @@
     },
     "hn": {
       "ok": true,
-      "count": 7,
+      "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-24T13:52:52.301Z"
+      "lastOkAt": "2026-12-24T14:07:54.864Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T13:52:52.301Z"
+      "lastOkAt": "2026-12-24T14:07:54.864Z"
     },
     "swpc": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-24T13:52:52.301Z"
+      "lastOkAt": "2026-12-24T14:07:54.864Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T13:52:52.301Z"
+      "lastOkAt": "2026-12-24T14:07:54.864Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-24T13:52:52.301Z"
+      "lastOkAt": "2026-12-24T14:07:54.864Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T13:52:52.301Z"
+      "lastOkAt": "2026-12-24T14:07:54.864Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T13:52:52.301Z"
+      "lastOkAt": "2026-12-24T13:52:52.301Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T13:52:52.301Z"
+      "lastOkAt": "2026-12-24T14:07:54.864Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T13:52:52.301Z"
+      "lastOkAt": "2026-12-24T14:07:54.864Z"
     }
   },
   "stories": [
@@ -958,23 +959,6 @@
       "score": 1.94
     },
     {
-      "id": "47a39eb314db",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc3hnZFc1VDMxN3UyR0RtMkg5c1VwV0w1aF9Mc3N4c21xQnBqR3ZtSEtuVllET2R3TzBsS1I2dmVEd3ljSTNTSmZKU0xuMWdlR28yQUNFX3NlUTNrakRaamhjcmk5V0RTLUpZZVN3Nk01OFY2VGtsN0l6aUJGU3htazNucXo?oc=5",
-      "source": "Infosecurity Magazine",
-      "publishedAt": "2026-12-23T14:00:00.000Z",
-      "latestAt": "2026-12-23T15:35:40.000Z",
-      "firstSeenAt": "2026-12-23T15:47:37.513Z",
-      "outlets": 2,
-      "outletNames": [
-        "Infosecurity Magazine",
-        "CEO Economy"
-      ],
-      "score": 1.94
-    },
-    {
       "id": "2630deda01b2",
       "cat": "hacks",
       "kind": "news",
@@ -1266,6 +1250,22 @@
       "score": 1.64
     },
     {
+      "id": "dbdb89ef4f79",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Fidelity data breach cyberattack: 1.2 million customers' data exposed in major breach – Are US customers a",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQT3F2cUdoMFVEMDk1cFNvTnJBNXY3SDVtUUdkUlFadGQwWTRUc0gtcXZCNmtoc0IwUXAtUDd0WC1PU3VDNHdDSVI4bnh3TDgzMEtoeGVOdFloOGRVcFBxUkFXUVdrYlY2TmwzTmkxSFJBbVBKNEllci0wVEY5ZDFFanlrcHFaeEdoQTdGck43UXpyNzZQMzUyU2pFRV9KQ2loNFdOclVsaTYtMGJWMmZ3UnV3RHhlaFBTbWZTM2pUWk5xbHVFMV9hWW5PZDJsWXRUMlZUS1VVTGU3VVBIWU1HX1FJZUllaXRtOGdpUDFrUUhIWkVHRlpxbWEzTzhiWjVBR0dhMFBtUTdIck9QUHZWYnpGTDNTYVkyTS0tQnAxS3MxWEh6M3l3UDJ4WEQxMkVORjN1V0gtSUxoQVdxbGVUMlFsci1XNHdzZG1oS29oemXSAdYCQVVfeXFMUGRJeTVhOUhpcy1BTzRzWWlUdi11b1VrWGtkTWlCTjhhZHF2VmFncVoyRXBidm02cmxEaUpnUUM5d2Q4YWlNNklwMUdvdjRCNE9meVBVemFRVlYzRVFpMEVrQnBneFc5S1pyNllPWG1COFdBaDVCNV9GYm9SXzZCZFdKeldCTWZVMzlCckQ1REZKdENwNUw5dExVbmVUbjlpQmVWUWRYRXRGZHFZTWJmNm82bDdkTzNIR01HNW5wSU9xRVM4R25KdjZzeVlGSUZYUVJndFVSakFrcjd5RWZybHMyenp3aFoxbTJjQ3RHb1hyOFJjMTJRekpsbWpNbmZPR3BoNUlUeWdXNHdTRXZqRll5cTdsMnZ3bVhGalNhQmZiOFVkcF9qLXctQUtycGROdXAwOFFjVlQ1OWRhcElWYmlRMm8tcHRydVUtWkZQTmxxVktzWXhR?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-24T13:58:49.000Z",
+      "latestAt": "2026-12-24T13:58:49.000Z",
+      "firstSeenAt": "2026-12-24T14:07:54.864Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Economic Times"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "c665db4539ec",
       "cat": "hacks",
       "kind": "news",
@@ -1402,7 +1402,7 @@
       "url": "https://www.msn.com/en-in/news/other/xbox-global-outage-disrupts-user-sign-ins-and-digital-games-across-consoles-pc-cloud/vi-AA2kggOl",
       "source": "Live Mint on MSN",
       "publishedAt": "2026-12-23T14:44:42.000Z",
-      "latestAt": "2026-12-23T22:01:00.000Z",
+      "latestAt": "2026-12-24T06:01:42.000Z",
       "firstSeenAt": "2026-12-23T15:02:32.367Z",
       "outlets": 1,
       "outletNames": [
@@ -1540,22 +1540,6 @@
         "LiveChennai"
       ],
       "score": 1.33
-    },
-    {
-      "id": "4a0cce002724",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "All the major organisations hit by cyber attacks as hackers target Fidelity",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWmhhazRBUFZQeEFhSXdPb2VzUVpCcVY5aXIxMEpldGU4T0o3LVVrTEdqNDVSZTZ0bUtLVWtDWENXcjJja2NkZ1c4TTVNeHNlOUJhWXE2M3lHOWdyekk3b2JMN0JZd1ZNcDQ2VDJ0ZzRDcGxJZzZBcFN5ZU9BVzBlb2RVb2FCdDRzdHdBWjdfSDBQM05WMVNRR2Z6RkU0cVFCaDdQMFNxS1ZYTEVlbmttOGpB?oc=5",
-      "source": "The Independent",
-      "publishedAt": "2026-12-24T08:58:00.000Z",
-      "latestAt": "2026-12-24T08:58:00.000Z",
-      "firstSeenAt": "2026-12-24T13:07:45.598Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Independent"
-      ],
-      "score": 1.3
     },
     {
       "id": "d4988006b13c",
@@ -1736,6 +1720,38 @@
       "score": 1.02
     },
     {
+      "id": "4e248df86a5b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWlltUTJEdzVMSVRNeUphbzlkWHE4RkZKSmxTUkh4ZWxfSXBmeTJiSmplSjRQcnQ0ZmNQaFdHS2FHOUR3eDQ5b25XLU8tVUJDZnN0N0xKWEJIMXdWRG9yTkJaVEhhSzZlSnFROTZGM1ZTS1VjS0N0TkRWZVBnSmJORkZiT1Y2UlU1ZWZfSW1QUEJyamVuT3c5dkpYU2JZUWhjQUF6RzNoVU1KSTZQZkh5VVJrTG15ZnJq?oc=5",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-24T14:00:43.000Z",
+      "latestAt": "2026-12-24T14:00:43.000Z",
+      "firstSeenAt": "2026-12-24T14:07:54.864Z",
+      "outlets": 1,
+      "outletNames": [
+        "BleepingComputer"
+      ],
+      "score": 1
+    },
+    {
+      "id": "b04531781423",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Interdiscount hacked: customer data leak in Switzerland",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT3VkcC1uVElPOGlmV25TWWZlcTNoSzZYcGJVTWJTMGhmQVc4elhpRUtHY0RhMmRWUDNZNnZ0c2E0clBUQnJReGtpV1lIUnlMUHMxLTRuZVZnWXJaWWFuU3VHQTBLcngyOWh0azZTX3RqbEYtX0RyWm83bk5xOEQ4X3FEVXFUeGJrWmM3T2N3WF9UY1JwNk1YY1ZmY3gyM0czcHRvckp6aTBKcEFRZ0QtN19IWFNUM2lGUmZ3?oc=5",
+      "source": "French Breaches",
+      "publishedAt": "2026-12-24T13:57:00.000Z",
+      "latestAt": "2026-12-24T13:57:00.000Z",
+      "firstSeenAt": "2026-12-24T14:07:54.864Z",
+      "outlets": 1,
+      "outletNames": [
+        "French Breaches"
+      ],
+      "score": 1
+    },
+    {
       "id": "ae73769b075e",
       "cat": "hacks",
       "kind": "news",
@@ -1748,38 +1764,6 @@
       "outlets": 1,
       "outletNames": [
         "The Business Standard"
-      ],
-      "score": 1
-    },
-    {
-      "id": "37142cbf411a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Kaliti Hacked: Homebuyers' Data Exposed",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVTFHamdJVU5maFRDb0FmMk9mUXJtb2VzaEhoSVNNejdOQ0JQaTk2d2NzQlZPQWR0MzI5ZGpKSlVpUkVLbW9MX2xtLXBwRTBBZjZTbkw0eEVTMW54RkI4UmZzZm1nTS1PVDFrWEgxNVlGMmZpOUxKdDQwUmg4aTd5Nm02S1JyUExEbjdqWmhiUUNwSms4R2FVNE80Q29ONnFKcGN2Uw?oc=5",
-      "source": "French Breaches",
-      "publishedAt": "2026-12-24T13:44:00.000Z",
-      "latestAt": "2026-12-24T13:44:00.000Z",
-      "firstSeenAt": "2026-12-24T13:52:52.301Z",
-      "outlets": 1,
-      "outletNames": [
-        "French Breaches"
-      ],
-      "score": 1
-    },
-    {
-      "id": "0dce3d1f42be",
-      "cat": "earth",
-      "kind": "news",
-      "title": "A Swarm Of 288 Earthquakes Hits Europe's Largest Supervolcano: If It Erupts It Could Plunge The Entire World Into A Volcanic Winter",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFFha1B0N1NyRm9GeUM5b29SVWY5WU1CVC1SMUc0MHhuX0doMWpVaUhYN2xaT1pwa1VEdDhDRTdOMGhUUDNGa00tVzg2eHdqa1l1aTEtUDdKakhLZlcweDlmaGxHNVRUSlNqV0lMSVpoSVFFUkVQMVF5UGpHNzJpUGVMeVJWV2dMUmUtZUs3em9XeHk4b0hENFZWMkxUM3FKX285cW5ta3V2aGtheGtzZGlnUG5pSjhmNmI3VkpYanp3M1dLNjN3VTJBb3MtVFZnVzdaYVg4VjBTYjBpRF9PTmhpM0tQeWM0Vl9oV2phSQ?oc=5",
-      "source": "Charisma Magazine Online",
-      "publishedAt": "2026-12-24T13:39:14.000Z",
-      "latestAt": "2026-12-24T13:39:14.000Z",
-      "firstSeenAt": "2026-12-24T13:52:52.301Z",
-      "outlets": 1,
-      "outletNames": [
-        "Charisma Magazine Online"
       ],
       "score": 1
     },
@@ -1908,6 +1892,22 @@
       "outlets": 1,
       "outletNames": [
         "Chosunbiz"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "037ff86c4656",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.8-magnitude earthquake shakes Contra Costa County, USGS says",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkVZRGFha0lOQnNjd2o4RlBnQ1MzSmxiVFNkd1pzVy1jUGJvNHpxVHNtNWVpaEVlV1ZERHFTN2hDelpzUTc1b3BCdjlDZ3N3OXBqUW1IQ2J4V05HTldHbmduZ1hnc210b1lPZmhLWDJNMkQ1bUdNeUJBNFpfUG5oV043OE1RaTA?oc=5",
+      "source": "KCRA",
+      "publishedAt": "2026-12-23T23:29:43.000Z",
+      "latestAt": "2026-12-24T00:40:50.000Z",
+      "firstSeenAt": "2026-12-24T00:04:34.460Z",
+      "outlets": 1,
+      "outletNames": [
+        "KCRA"
       ],
       "score": 0.99
     },
