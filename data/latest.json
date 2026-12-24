@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-24T10:52:32.020Z",
+  "buildTime": "2026-12-24T11:07:24.961Z",
   "etDate": "2026-12-24",
-  "etStamp": "2026-12-24 05:52 ET",
+  "etStamp": "2026-12-24 06:07 ET",
   "score": 59,
   "fired": [
     "flights",
@@ -42,14 +42,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1306,
-  "lastSuccessAt": "2026-12-24T10:52:32.020Z",
+  "headlinesRead": 1260,
+  "lastSuccessAt": "2026-12-24T11:07:24.961Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 47,
+    "hacks": 48,
     "sun": 4,
     "flights": 7,
-    "grid": 11,
+    "grid": 10,
     "internet": 7,
     "germs": 4,
     "weather": 9,
@@ -167,7 +167,7 @@
       "tripped": false,
       "reason": null,
       "matches": [
-        "3 Workers Are Killed, as Warehouse Under Construction Collapses in Texas"
+        "3 Workers Killed at Warehouse Construction Site Near Laredo, Texas"
       ]
     },
     "holdUntil": null,
@@ -175,80 +175,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 990,
+      "count": 969,
       "error": null,
-      "lastOkAt": "2026-12-24T10:52:32.020Z"
+      "lastOkAt": "2026-12-24T11:07:24.961Z"
     },
     "bing": {
       "ok": true,
-      "count": 278,
-      "error": null,
-      "lastOkAt": "2026-12-24T10:52:32.020Z"
+      "count": 253,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-24T11:07:24.961Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-24T08:51:50.373Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-24T10:52:32.020Z"
+      "lastOkAt": "2026-12-24T11:07:24.961Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T10:52:32.020Z"
+      "lastOkAt": "2026-12-24T11:07:24.961Z"
     },
     "swpc": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-24T10:52:32.020Z"
+      "lastOkAt": "2026-12-24T11:07:24.961Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T10:52:32.020Z"
+      "lastOkAt": "2026-12-24T11:07:24.961Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T10:52:32.020Z"
+      "lastOkAt": "2026-12-24T11:07:24.961Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T10:52:32.020Z"
+      "lastOkAt": "2026-12-24T11:07:24.961Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T10:52:32.020Z"
+      "lastOkAt": "2026-12-24T10:52:32.020Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T10:52:32.020Z"
+      "lastOkAt": "2026-12-24T11:07:24.961Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T10:52:32.020Z"
+      "lastOkAt": "2026-12-24T11:07:24.961Z"
     }
   },
   "stories": [
@@ -342,6 +343,27 @@
       }
     },
     {
+      "id": "41c5328d61f2",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power Outage Disrupts Raleigh-Durham Holiday Travel",
+      "url": "https://ijr.com/discover/power-outage-disrupts-raleigh-durham-holiday-travel-e6749f00",
+      "source": "Independent Journal Review",
+      "publishedAt": "2026-12-23T23:41:00.000Z",
+      "latestAt": "2026-12-24T08:02:27.000Z",
+      "firstSeenAt": "2026-12-24T03:50:25.199Z",
+      "outlets": 6,
+      "outletNames": [
+        "bsinews.id",
+        "Limapagi",
+        "WBTV",
+        "SSBCrack",
+        "Independent Journal Review",
+        "Rustourismnews.com"
+      ],
+      "score": 3.34
+    },
+    {
       "id": "73d9d1bceea2",
       "cat": "hacks",
       "kind": "news",
@@ -360,26 +382,6 @@
       "score": 3.13
     },
     {
-      "id": "41c5328d61f2",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power Outage Disrupts Raleigh-Durham Holiday Travel",
-      "url": "https://ijr.com/discover/power-outage-disrupts-raleigh-durham-holiday-travel-e6749f00",
-      "source": "Independent Journal Review",
-      "publishedAt": "2026-12-23T23:41:00.000Z",
-      "latestAt": "2026-12-24T08:02:27.000Z",
-      "firstSeenAt": "2026-12-24T03:50:25.199Z",
-      "outlets": 5,
-      "outletNames": [
-        "bsinews.id",
-        "Limapagi",
-        "WBTV",
-        "SSBCrack",
-        "Independent Journal Review"
-      ],
-      "score": 3.09
-    },
-    {
       "id": "d92ede4226f8",
       "cat": "hacks",
       "kind": "news",
@@ -396,25 +398,6 @@
         "Yahoo! Finance Canada"
       ],
       "score": 3.06
-    },
-    {
-      "id": "e01b08691e4d",
-      "cat": "grid",
-      "kind": "news",
-      "title": "ECG announces power outage in parts of Tema",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXlFcXcxalRFMW5qV2d5aG9TbFdVaG5LRFNJT3BLaVFrb201QjcyWEJfQ1h5NG9MMjl6dkRweEFQTTBnaUV0SnVqSUwwdkRtby1JX1VXVk5MSW8xLW5nekY4NFV6ZWNBdWlwMWxJSFRkSktPWjJxRnlwclp1ZjhaQnRkaXlkbTZh?oc=5",
-      "source": "CitiNewsroom.com",
-      "publishedAt": "2026-12-23T11:03:45.000Z",
-      "latestAt": "2026-12-23T13:46:54.000Z",
-      "firstSeenAt": "2026-12-23T12:47:00.457Z",
-      "outlets": 4,
-      "outletNames": [
-        "CitiNewsroom.com",
-        "3News",
-        "Adomonline.com",
-        "MyJoyOnline"
-      ],
-      "score": 2.91
     },
     {
       "id": "78ed55bf0400",
@@ -455,6 +438,23 @@
       "score": 2.82
     },
     {
+      "id": "375693579039",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Yahoo Mail down for many as accounts hit by major global outage",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObDhFWUhzcXVrYTh1a2JjclBkRVRyc2drUmFWbkJKUW1xVkJzY1FLcEgyckZOR2NlUkFvbDd3UVhvX25RNlIzeS1VNk12c0JhNEhmOFpjU2hxWE9hS19hOUpRaUtybkx6d29vUTVBSFBRSlg4eHFib0tVcHc0SEdRSGVR?oc=5",
+      "source": "The Independent",
+      "publishedAt": "2026-12-24T09:48:00.000Z",
+      "latestAt": "2026-12-24T09:48:26.000Z",
+      "firstSeenAt": "2026-12-24T09:52:16.517Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Independent",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 2.8
+    },
+    {
       "id": "c817549cb055",
       "cat": "grid",
       "kind": "news",
@@ -475,6 +475,24 @@
       "quietReason": "headline mentions tornado"
     },
     {
+      "id": "9e8674808812",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Pacific Power: About 3,100 still without power after storm in Oregon, N. California",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3JkTzBSNG1QQm9TcXlWMkdrN2FjV0V6OGNlckQtNUptak5oeUNfTE9mUVVMZ0hpcm1tcC1QTndlSk5nR2ZFVS0xZW1kZmhKbmRmTmNoR3o2eXR0NkpTaXF5Z2xoSXk4WS0wQi1sdGRhcW11R0lFVFd2MTNMejlVNmN6Zkgza1hnUEtmdHNrbGc2S1ZXYXpNdFhkMXRWQW5sNm1GZ0xVdW1TcTQ?oc=5",
+      "source": "KCBY",
+      "publishedAt": "2026-12-23T19:14:12.000Z",
+      "latestAt": "2026-12-24T07:07:30.000Z",
+      "firstSeenAt": "2026-12-23T21:33:59.275Z",
+      "outlets": 3,
+      "outletNames": [
+        "KCBY",
+        "KVAL",
+        "KMTR"
+      ],
+      "score": 2.48
+    },
+    {
       "id": "943774fdfcfd",
       "cat": "internet",
       "kind": "news",
@@ -490,24 +508,6 @@
         "The News International"
       ],
       "score": 2.42
-    },
-    {
-      "id": "9f6921f92cb7",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Aerial survey shows bird flu has not yet spread to Australia's wetlands",
-      "url": "https://www.yahoo.com/news/videos/aerial-survey-shows-bird-flu-035040190.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-23T19:50:00.000Z",
-      "latestAt": "2026-12-24T03:51:00.000Z",
-      "firstSeenAt": "2026-12-24T04:05:31.152Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "Yahoo News Canada",
-        "The Canadian Press on MSN"
-      ],
-      "score": 2.23
     },
     {
       "id": "3a08c469463c",
@@ -549,42 +549,42 @@
       "score": 2.58
     },
     {
-      "id": "9e8674808812",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Pacific Power: About 3,100 still without power after storm in Oregon, N. California",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3JkTzBSNG1QQm9TcXlWMkdrN2FjV0V6OGNlckQtNUptak5oeUNfTE9mUVVMZ0hpcm1tcC1QTndlSk5nR2ZFVS0xZW1kZmhKbmRmTmNoR3o2eXR0NkpTaXF5Z2xoSXk4WS0wQi1sdGRhcW11R0lFVFd2MTNMejlVNmN6Zkgza1hnUEtmdHNrbGc2S1ZXYXpNdFhkMXRWQW5sNm1GZ0xVdW1TcTQ?oc=5",
-      "source": "KCBY",
-      "publishedAt": "2026-12-23T19:14:12.000Z",
-      "latestAt": "2026-12-24T07:07:30.000Z",
-      "firstSeenAt": "2026-12-23T21:33:59.275Z",
-      "outlets": 3,
-      "outletNames": [
-        "KCBY",
-        "KVAL",
-        "KMTR"
-      ],
-      "score": 2.48
-    },
-    {
-      "id": "a07f01a6ab54",
+      "id": "d17e970ffb43",
       "cat": "hacks",
       "kind": "news",
-      "title": "AI cuts cost of cyberattacks, allows hackers to target multiple institutions: Microsoft",
-      "url": "https://www.thehindubusinessline.com/info-tech/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-microsoft/article71851428.ece",
-      "source": "The Hindu BusinessLine",
-      "publishedAt": "2026-12-23T12:18:00.000Z",
-      "latestAt": "2026-12-24T04:47:11.000Z",
-      "firstSeenAt": "2026-12-24T04:50:52.153Z",
+      "title": "Data breach at South Korean power corp leads to leak of classified military documents",
+      "url": "https://www.kansascity.com/news/nation-world/world/article318712392.html",
+      "source": "The Kansas City Star",
+      "publishedAt": "2026-12-23T12:49:00.000Z",
+      "latestAt": "2026-12-24T07:42:21.000Z",
+      "firstSeenAt": "2026-12-24T03:04:59.500Z",
       "outlets": 5,
       "outletNames": [
-        "The Hindu BusinessLine",
-        "ANI News",
-        "The Economic Times on MSN",
+        "The Kansas City Star",
         "BusinessLine",
-        "www.irishsun.com"
+        "Reuters",
+        "Firstpost",
+        "Arise News"
       ],
-      "score": 2.41
+      "score": 2.53
+    },
+    {
+      "id": "9f6921f92cb7",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Aerial survey shows bird flu has not yet spread to Australia's wetlands",
+      "url": "https://www.yahoo.com/news/videos/aerial-survey-shows-bird-flu-035040190.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-23T19:50:00.000Z",
+      "latestAt": "2026-12-24T03:51:00.000Z",
+      "firstSeenAt": "2026-12-24T04:05:31.152Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "Yahoo News Canada",
+        "The Canadian Press on MSN"
+      ],
+      "score": 2.23
     },
     {
       "id": "ccd5239df2cc",
@@ -679,6 +679,23 @@
       "score": 2
     },
     {
+      "id": "84a1b5e6d81d",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Large power outage affecting residents in portions of Austin and Lansing",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkFiY2VlNThDc0k2YkNJTUpaWUF4dExDMlhPYUZCTjFfS015blVaQWQ5cXFxeTQwenEzemFzeUpBcTJ5bXhYTkotNjd0Q0NCaldrRW1zbEVfZUNVaE5EVm93TjhoWGZZVjJlNDV1bnZOaTgyQm1HcHlRZlU0R2xNTzRlbk4taWFRNkd0S3loeHBZUXBlZ1FObFhEdw?oc=5",
+      "source": "KTTC | Rochester, MN",
+      "publishedAt": "2026-12-23T22:04:00.000Z",
+      "latestAt": "2026-12-23T22:09:42.000Z",
+      "firstSeenAt": "2026-12-23T22:18:48.157Z",
+      "outlets": 2,
+      "outletNames": [
+        "KTTC | Rochester, MN",
+        "cedarnews.net"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "dc4305b3b971",
       "cat": "earth",
       "kind": "news",
@@ -747,22 +764,6 @@
       "score": 1.42
     },
     {
-      "id": "375693579039",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Yahoo Mail down for many as accounts hit by major global outage",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObDhFWUhzcXVrYTh1a2JjclBkRVRyc2drUmFWbkJKUW1xVkJzY1FLcEgyckZOR2NlUkFvbDd3UVhvX25RNlIzeS1VNk12c0JhNEhmOFpjU2hxWE9hS19hOUpRaUtybkx6d29vUTVBSFBRSlg4eHFib0tVcHc0SEdRSGVR?oc=5",
-      "source": "The Independent",
-      "publishedAt": "2026-12-24T09:48:00.000Z",
-      "latestAt": "2026-12-24T09:48:00.000Z",
-      "firstSeenAt": "2026-12-24T09:52:16.517Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Independent"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "74dcf69c6414",
       "cat": "weather",
       "kind": "news",
@@ -825,6 +826,26 @@
         "Livemint"
       ],
       "score": 1.39
+    },
+    {
+      "id": "a07f01a6ab54",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AI cuts cost of cyberattacks, allows hackers to target multiple institutions: Microsoft",
+      "url": "https://www.thehindubusinessline.com/info-tech/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-microsoft/article71851428.ece",
+      "source": "The Hindu BusinessLine",
+      "publishedAt": "2026-12-23T12:18:00.000Z",
+      "latestAt": "2026-12-24T04:47:11.000Z",
+      "firstSeenAt": "2026-12-24T04:50:52.153Z",
+      "outlets": 5,
+      "outletNames": [
+        "The Hindu BusinessLine",
+        "ANI News",
+        "The Economic Times on MSN",
+        "BusinessLine",
+        "www.irishsun.com"
+      ],
+      "score": 2.41
     },
     {
       "id": "a5c24d06893e",
@@ -897,23 +918,6 @@
         "News From The States"
       ],
       "score": 2.04
-    },
-    {
-      "id": "84a1b5e6d81d",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Large power outage affecting residents in portions of Austin and Lansing",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkFiY2VlNThDc0k2YkNJTUpaWUF4dExDMlhPYUZCTjFfS015blVaQWQ5cXFxeTQwenEzemFzeUpBcTJ5bXhYTkotNjd0Q0NCaldrRW1zbEVfZUNVaE5EVm93TjhoWGZZVjJlNDV1bnZOaTgyQm1HcHlRZlU0R2xNTzRlbk4taWFRNkd0S3loeHBZUXBlZ1FObFhEdw?oc=5",
-      "source": "KTTC | Rochester, MN",
-      "publishedAt": "2026-12-23T22:04:00.000Z",
-      "latestAt": "2026-12-23T22:09:42.000Z",
-      "firstSeenAt": "2026-12-23T22:18:48.157Z",
-      "outlets": 2,
-      "outletNames": [
-        "KTTC | Rochester, MN",
-        "cedarnews.net"
-      ],
-      "score": 1.99
     },
     {
       "id": "17d66100f37d",
@@ -1007,7 +1011,7 @@
       "title": "Casio confirms third-party data breach affecting 1.35 million customer records",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkRhMmpqdXFLYkZFR0ZxdWgzUVdqVFRFd0xBWjNkTVdMcjNHaWtyX2FpVEpYelFjMkNldlpRekZ2Sm1ZX1Jjc0oyMTkzU05WakhMZXZNallFbnJwQW9FNExuRlYtMTZla3YxNDRjLW9Ed2o1NGpzVXR3S285TmxQYmVtUEljTE14ZE8xOTc4UEtZX01Md3l3TTJ5TXRIYXNYSWluZ1JLbmQ2dw?oc=5",
       "source": "Neowin",
-      "publishedAt": "2026-12-24T04:54:22.000Z",
+      "publishedAt": "2026-12-24T04:52:00.000Z",
       "latestAt": "2026-12-24T09:36:19.000Z",
       "firstSeenAt": "2026-12-24T09:52:16.517Z",
       "outlets": 2,
@@ -1242,23 +1246,6 @@
       "score": 1.64
     },
     {
-      "id": "06d9344fe466",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "1.2 million Fidelity customers’ details at risk after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjR4Si1SZUh3bXE2X0V6Uy1PX3NQbUpYVDhFMElOaFFfNkNLSnBOODBSNmxxOFZoWExPb3NVV19HZlpyTFBnVm5KV1dYcEw0LWhNalAzc3hRSTBiZWtvN1pwc2c2YTdaODhrY0RKTmlyWVZCc2dfTExZS0FnTlM5a2xVSHlyaWJHQVVxSjBNLWYydlZnX3ZCSXlCSjJpYjF3YjNqOGpYc1g3Z0hjZHc?oc=5",
-      "source": "The Telegraph",
-      "publishedAt": "2026-12-23T11:05:00.000Z",
-      "latestAt": "2026-12-23T11:05:10.000Z",
-      "firstSeenAt": "2026-12-24T03:35:15.712Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Telegraph",
-        "Yahoo"
-      ],
-      "score": 1.45
-    },
-    {
       "id": "266564f57074",
       "cat": "hacks",
       "kind": "news",
@@ -1323,6 +1310,22 @@
       "score": 1.4
     },
     {
+      "id": "38a60bac125a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Major UK investment firm admits hackers stole data on account numbers and values",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNE1KN1FjbDhJeEFLbDl1Qkw0cGtUdmJsYTVKeU9jd1cyWTBJZmU3eGdWeUZ2eUZTTEpFQmg2YlNVSXl0dHNvVFNNYnNMZHFKaHhTWmkzUW4xWkJJWkdZUHJvNDBDYlZybjI4VG5fVDBfMkY4dFJ1ejZkTF8ydnBGdGNXMGRfVDlUbUFBbg?oc=5",
+      "source": "The Sun",
+      "publishedAt": "2026-12-24T10:48:00.000Z",
+      "latestAt": "2026-12-24T10:48:00.000Z",
+      "firstSeenAt": "2026-12-24T11:07:24.961Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Sun"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "03afd976be2d",
       "cat": "hacks",
       "kind": "news",
@@ -1354,23 +1357,6 @@
       ],
       "trending": 100,
       "trendTerm": "detroit weather",
-      "score": 1.39
-    },
-    {
-      "id": "88894e114ee5",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Geomagnetic storm expected to hit Earth",
-      "url": "https://en.apa.az/cis-countries/geomagnetic-storm-expected-to-hit-earth-544116",
-      "source": "APA.AZ",
-      "publishedAt": "2026-12-23T11:03:00.000Z",
-      "latestAt": "2026-12-24T05:05:16.000Z",
-      "firstSeenAt": "2026-12-24T05:21:22.776Z",
-      "outlets": 2,
-      "outletNames": [
-        "APA.AZ",
-        "TodayPress.tv"
-      ],
       "score": 1.39
     },
     {
@@ -1622,6 +1608,38 @@
       "score": 1.02
     },
     {
+      "id": "8d923f519c7c",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Circuit Breaker industry welcomes PM's endorsement",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUEUtQmNlUzBBcVh0WkF5ZHpLeG83eEVxUUJGTDNpcFk2bEFnZnZxLTRiWktmRVVJei00RE9Ld2NUcGNXS2RRV3RSTU54SmlYN21vODBEb0VIZ3FHTVpxRGt3ckg3NzJ5YTZ6c0U1WGFlTWpIb3ZsaVBRZ2tMelh6TExxeXNERUFyVnJv?oc=5",
+      "source": "NewsBiscuit",
+      "publishedAt": "2026-12-24T11:00:33.000Z",
+      "latestAt": "2026-12-24T11:00:33.000Z",
+      "firstSeenAt": "2026-12-24T11:07:24.961Z",
+      "outlets": 1,
+      "outletNames": [
+        "NewsBiscuit"
+      ],
+      "score": 1
+    },
+    {
+      "id": "e69a0e45e906",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Xerox stock soars as AI cyberattack fears revive paper bet",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFRjdWdrczE5YktHQlluQXd4eWNUQ1lOeHU3RDl4U0NDdlE2NUlYZ2ViYnJZamJnMVd2OXF0NUEtN25nMTkzYXlmMGYtVFVxbVQ2Znh3aG52RWxHQlBBdkZYOVJrX3NUVVJXMXkya0ltbWVBOENwYUdoc0VoZXFKLXY4SUU?oc=5",
+      "source": "Israel Hayom",
+      "publishedAt": "2026-12-24T10:57:20.000Z",
+      "latestAt": "2026-12-24T10:57:20.000Z",
+      "firstSeenAt": "2026-12-24T11:07:24.961Z",
+      "outlets": 1,
+      "outletNames": [
+        "Israel Hayom"
+      ],
+      "score": 1
+    },
+    {
       "id": "9958f66c39e1",
       "cat": "hacks",
       "kind": "news",
@@ -1830,22 +1848,6 @@
       "score": 0.99
     },
     {
-      "id": "7461b5da83b7",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Experts give warnings after CNY Fertility reveals November data breach",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHlQbWphR0lpWXh0aWMyMGJuWTY1TGplMDRUTVZMaXlheVh3R3V1TVRxWlZPdjV1WmZIZzkwNUx3cVd1VERVRldNbm9oSFhGdHNHamUtT3c4NGxyNml4aC1VdHZlT3NBRnhBbzN2LWpNb0J1dmdEaFRVNk1QRWFBTGhhZFpLVEdFdk50U1lZTHlZREhWMGVkSVVWeU1RSklnNl9ta0NEVQ?oc=5",
-      "source": "WSTM",
-      "publishedAt": "2026-12-24T10:01:30.000Z",
-      "latestAt": "2026-12-24T10:01:30.000Z",
-      "firstSeenAt": "2026-12-24T10:52:32.020Z",
-      "outlets": 1,
-      "outletNames": [
-        "WSTM"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "8658d62ad4cd",
       "cat": "earth",
       "kind": "news",
@@ -1912,22 +1914,6 @@
       "score": 0.98
     },
     {
-      "id": "918b0314a3f4",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Tom Lee Links October Crypto Selloff to Cryptography Research",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUm9oTUIyaWptR2VlTkVZV2k4UTVtV1g0ekcxelBRYklJSWltMGNlQkJ6bEZ6NTZJNV9DSndBX2NhS0RseHhwRzFYSEk3SVZZaE9xTGtIdm9lQ2trTXhNcUppN2VyOWwyd1BaN2FvWGRKN1g5T0x0VmtMRlg4Qk93b1E1eGN5M2IwU3VQTUdR?oc=5",
-      "source": "Blockonomi",
-      "publishedAt": "2026-12-23T18:18:09.000Z",
-      "latestAt": "2026-12-23T18:18:09.000Z",
-      "firstSeenAt": "2026-12-23T23:34:08.834Z",
-      "outlets": 1,
-      "outletNames": [
-        "Blockonomi"
-      ],
-      "score": 0.91
-    },
-    {
       "id": "72c4e276721e",
       "cat": "ai",
       "kind": "news",
@@ -1958,6 +1944,22 @@
         "Feed Strategy"
       ],
       "score": 0.82
+    },
+    {
+      "id": "ef598fc8b33d",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Scientists report first geomagnetic storm of December",
+      "url": "https://en.tengrinews.kz/tech/scientists-report-first-geomagnetic-storm-of-december-275635/",
+      "source": "Tengrinews.kz",
+      "publishedAt": "2026-12-23T23:27:00.000Z",
+      "latestAt": "2026-12-23T23:27:00.000Z",
+      "firstSeenAt": "2026-12-24T11:07:24.961Z",
+      "outlets": 1,
+      "outletNames": [
+        "Tengrinews.kz"
+      ],
+      "score": 0.81
     },
     {
       "id": "d5e4bcffe966",
