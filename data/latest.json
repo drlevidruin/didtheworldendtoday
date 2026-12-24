@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-24T14:56:30.651Z",
+  "buildTime": "2026-12-24T15:23:05.035Z",
   "etDate": "2026-12-24",
-  "etStamp": "2026-12-24 09:56 ET",
+  "etStamp": "2026-12-24 10:23 ET",
   "score": 71,
   "fired": [
     "flights",
@@ -48,15 +48,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1229,
-  "lastSuccessAt": "2026-12-24T14:56:30.651Z",
+  "headlinesRead": 1222,
+  "lastSuccessAt": "2026-12-24T15:23:05.035Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 9,
-    "grid": 14,
+    "flights": 8,
+    "grid": 18,
     "sun": 4,
     "internet": 11,
-    "hacks": 41,
+    "hacks": 38,
     "weather": 6,
     "germs": 4,
     "markets": 4,
@@ -73,8 +73,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 4,
-      "time": "2026-12-24T09:00:00.000Z",
+      "value": 4.67,
+      "time": "2026-12-24T12:00:00.000Z",
       "max24": 5.67
     },
     "asteroid": {
@@ -89,19 +89,24 @@
     "faa": {
       "groundStops": [
         {
+          "airport": "JFK",
+          "hub": true,
+          "reason": "wind"
+        },
+        {
           "airport": "LGA",
           "hub": true,
           "reason": "wind"
         },
         {
-          "airport": "JFK",
+          "airport": "EWR",
           "hub": true,
           "reason": "wind"
         }
       ],
       "nationwide": false,
       "groundDelays": 1,
-      "closures": 2,
+      "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
     "status": {
@@ -178,13 +183,11 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
@@ -196,57 +199,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 928,
+      "count": 922,
       "error": null,
-      "lastOkAt": "2026-12-24T14:56:30.651Z"
+      "lastOkAt": "2026-12-24T15:23:05.035Z"
     },
     "bing": {
       "ok": true,
-      "count": 266,
+      "count": 265,
       "error": null,
-      "lastOkAt": "2026-12-24T14:56:30.651Z"
+      "lastOkAt": "2026-12-24T15:23:05.035Z"
     },
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
-      "lastOkAt": "2026-12-24T08:51:50.373Z"
+      "error": "timeout",
+      "lastOkAt": "2026-12-24T15:23:05.035Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-24T14:56:30.651Z"
+      "lastOkAt": "2026-12-24T15:23:05.035Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T14:56:30.651Z"
+      "lastOkAt": "2026-12-24T15:23:05.035Z"
     },
     "swpc": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-24T14:56:30.651Z"
+      "lastOkAt": "2026-12-24T15:23:05.035Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T14:56:30.651Z"
+      "lastOkAt": "2026-12-24T15:23:05.035Z"
     },
     "faa": {
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-24T14:56:30.651Z"
+      "lastOkAt": "2026-12-24T15:23:05.035Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T14:56:30.651Z"
+      "lastOkAt": "2026-12-24T15:23:05.035Z"
     },
     "x": {
       "ok": true,
@@ -259,16 +262,39 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T14:56:30.651Z"
+      "lastOkAt": "2026-12-24T15:23:05.035Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T14:56:30.651Z"
+      "lastOkAt": "2026-12-24T15:23:05.035Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:EWR:2026-12-24",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at EWR (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-24T15:23:05.035Z",
+      "latestAt": "2026-12-24T15:23:05.035Z",
+      "firstSeenAt": "2026-12-24T15:23:05.035Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "EWR",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
     {
       "id": "sig:faa-stop:JFK:2026-12-24",
       "cat": "flights",
@@ -359,29 +385,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:ASE:2026-12-23",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at ASE (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-23T19:18:17.281Z",
-      "latestAt": "2026-12-23T19:18:17.281Z",
-      "firstSeenAt": "2026-12-23T19:18:17.281Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "ASE",
-        "hub": false,
-        "nationwide": false,
-        "reason": "wind"
-      }
-    },
-    {
       "id": "943774fdfcfd",
       "cat": "internet",
       "kind": "news",
@@ -419,6 +422,46 @@
       "score": 2.88
     },
     {
+      "id": "99e623b1a2ce",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Personal data of over million people exposed by Singapore cyberattack",
+      "url": "https://www.msn.com/en-ca/news/other/personal-data-of-over-million-people-exposed-by-singapore-cyberattack/ar-AA2kgxO3",
+      "source": "The Independent on MSN",
+      "publishedAt": "2026-12-24T03:58:01.000Z",
+      "latestAt": "2026-12-24T15:00:28.000Z",
+      "firstSeenAt": "2026-12-24T12:07:31.387Z",
+      "outlets": 5,
+      "outletNames": [
+        "Plataforma Media",
+        "The Independent",
+        "MLex",
+        "Startup Fortune",
+        "Firstpost"
+      ],
+      "score": 2.87
+    },
+    {
+      "id": "b3e65a009f77",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Spotify down as thousands of users report issues",
+      "url": "https://www.thenational.scot/news/26846179.spotify-thousands-users-report-issues/",
+      "source": "The National",
+      "publishedAt": "2026-12-24T03:44:00.000Z",
+      "latestAt": "2026-12-24T12:52:07.000Z",
+      "firstSeenAt": "2026-12-24T12:37:51.022Z",
+      "outlets": 5,
+      "outletNames": [
+        "The National",
+        "Digit on MSN",
+        "Howl.link",
+        "The National Scot",
+        "inkl"
+      ],
+      "score": 2.83
+    },
+    {
       "id": "375693579039",
       "cat": "internet",
       "kind": "news",
@@ -434,42 +477,6 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 2.8
-    },
-    {
-      "id": "2283441fe288",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Yahoo Mail was affected by a global outage / Users were unable to log in or send emails",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUmZMa21CdnBiUnJkaTNfUXdoV1lFU0Z2by0tcjEtT29tLVFxTnR0XzRmR1RTQlRLdHJ3MWtZQW5YNThrV3pJOTJJNDFrUVBiMV9XNjNRVV9sTVlyS3I1b3JlVWo0d2hva2RBd3NKRmdMSWlSQ1B6Y0V0bndkYzBGZGJpMDN3SVdMelM5UWNvNnFnTVdlazZ0WmhOOEZsMmluUHhHRTgzU1NEZUNHblNoYQ?oc=5",
-      "source": "Informat.ro",
-      "publishedAt": "2026-12-24T12:07:49.000Z",
-      "latestAt": "2026-12-24T13:01:01.000Z",
-      "firstSeenAt": "2026-12-24T12:52:46.045Z",
-      "outlets": 2,
-      "outletNames": [
-        "Informat.ro",
-        "International Business Times, Singapore Edition"
-      ],
-      "score": 2.77
-    },
-    {
-      "id": "99e623b1a2ce",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Personal data of over million people exposed by Singapore cyberattack",
-      "url": "https://www.msn.com/en-ca/news/other/personal-data-of-over-million-people-exposed-by-singapore-cyberattack/ar-AA2kgxO3",
-      "source": "The Independent on MSN",
-      "publishedAt": "2026-12-24T03:58:01.000Z",
-      "latestAt": "2026-12-24T11:58:00.000Z",
-      "firstSeenAt": "2026-12-24T12:07:31.387Z",
-      "outlets": 4,
-      "outletNames": [
-        "Plataforma Media",
-        "The Independent",
-        "MLex",
-        "Startup Fortune"
-      ],
-      "score": 2.59
     },
     {
       "id": "c817549cb055",
@@ -531,6 +538,29 @@
       "score": 2.48
     },
     {
+      "id": "sig:faa-stop:ASE:2026-12-23",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at ASE (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-23T19:18:17.281Z",
+      "latestAt": "2026-12-23T19:18:17.281Z",
+      "firstSeenAt": "2026-12-23T19:18:17.281Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "ASE",
+        "hub": false,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
+    {
       "id": "sig:faa-stop:RIL:2026-12-23",
       "cat": "flights",
       "kind": "signal",
@@ -575,23 +605,21 @@
       "score": 3.05
     },
     {
-      "id": "b3e65a009f77",
+      "id": "2283441fe288",
       "cat": "internet",
       "kind": "news",
-      "title": "Spotify down as thousands of users report issues",
-      "url": "https://www.thenational.scot/news/26846179.spotify-thousands-users-report-issues/",
-      "source": "The National",
-      "publishedAt": "2026-12-24T03:44:00.000Z",
-      "latestAt": "2026-12-24T12:52:07.000Z",
-      "firstSeenAt": "2026-12-24T12:37:51.022Z",
-      "outlets": 4,
+      "title": "Yahoo Mail was affected by a global outage / Users were unable to log in or send emails",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUmZMa21CdnBiUnJkaTNfUXdoV1lFU0Z2by0tcjEtT29tLVFxTnR0XzRmR1RTQlRLdHJ3MWtZQW5YNThrV3pJOTJJNDFrUVBiMV9XNjNRVV9sTVlyS3I1b3JlVWo0d2hva2RBd3NKRmdMSWlSQ1B6Y0V0bndkYzBGZGJpMDN3SVdMelM5UWNvNnFnTVdlazZ0WmhOOEZsMmluUHhHRTgzU1NEZUNHblNoYQ?oc=5",
+      "source": "Informat.ro",
+      "publishedAt": "2026-12-24T12:07:49.000Z",
+      "latestAt": "2026-12-24T13:01:01.000Z",
+      "firstSeenAt": "2026-12-24T12:52:46.045Z",
+      "outlets": 2,
       "outletNames": [
-        "The National",
-        "Digit on MSN",
-        "Howl.link",
-        "The National Scot"
+        "Informat.ro",
+        "International Business Times, Singapore Edition"
       ],
-      "score": 2.56
+      "score": 2.77
     },
     {
       "id": "098b89e01213",
@@ -701,22 +729,21 @@
       "score": 2.18
     },
     {
-      "id": "b11024a415ec",
-      "cat": "hacks",
+      "id": "fb5bf65742e0",
+      "cat": "internet",
       "kind": "news",
-      "title": "Former employee faces financial strain after MDES cyberattack",
-      "url": "https://www.aol.com/articles/former-employee-faces-financial-strain-232335000.html",
-      "source": "AOL",
-      "publishedAt": "2026-12-23T15:23:00.000Z",
-      "latestAt": "2026-12-24T04:13:00.000Z",
-      "firstSeenAt": "2026-12-24T00:49:33.091Z",
-      "outlets": 3,
+      "title": "Xbox Outage Resolved: Microsoft Restores Gaming Services After Major Disruption Days Before Christmas",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0FuX29VM1RqN3RCdGhwRXh5MVVNNTI4RjRlRVZVVXVLNjFCN1F5bTU5aC1GUXZMejc5bTAzbUIzYl9xUjZDMFFjbFAxMG1NU0ZMb2VJaTk0aUlxTzIxQ1R2R2k4NWxjTnlETzlHYnpkbERoYU9zYXRINklKX2FCMFJ2cTNGVkcxOGxsOGxrNGdOWFNtbEktd3p5ek0xbUtqTUFhd3hoVFFSYndyRi01b3RZOWljejhnYkxUekw4czdjT1RTTnhHbFpfcw?oc=5",
+      "source": "inkl",
+      "publishedAt": "2026-12-23T21:33:42.000Z",
+      "latestAt": "2026-12-23T21:33:42.000Z",
+      "firstSeenAt": "2026-12-24T11:22:24.120Z",
+      "outlets": 2,
       "outletNames": [
-        "AOL",
-        "WJTV",
-        "Yahoo"
+        "inkl",
+        "International Business Times UK"
       ],
-      "score": 2.18
+      "score": 2.16
     },
     {
       "id": "ca26bca56807",
@@ -754,6 +781,23 @@
       "score": 2
     },
     {
+      "id": "ba7df3a3421c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Portugal’s Largest Bank Hit by Cyberattack Ahead of Holidays",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0JLdi1pU3F3UXgyNHdIT0RZZ2ZBcGRaRjdEVzk1aF84WWl4T0VnTHJVODh2dTYyTW5YaU84ZDNOQ2NaaFZCR0wtdWN1M1hXUVl2bXFLcVI3aTl2cWZTcjQzUlpjRGNOZVZLV29IUmZlYzIwQnU0RlpXUWxhbkhfaUFPa3RjQTB2MjVJSVBpQ3IyUQ?oc=5",
+      "source": "Gadget Review",
+      "publishedAt": "2026-12-23T19:24:45.000Z",
+      "latestAt": "2026-12-23T19:24:45.000Z",
+      "firstSeenAt": "2026-12-23T19:33:23.103Z",
+      "outlets": 2,
+      "outletNames": [
+        "Gadget Review",
+        "Yahoo"
+      ],
+      "score": 2
+    },
+    {
       "id": "dc4305b3b971",
       "cat": "earth",
       "kind": "news",
@@ -769,23 +813,6 @@
         "Fresno Bee"
       ],
       "score": 1.91
-    },
-    {
-      "id": "a11529b1ae95",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Christmas travel nightmare looms as FAA warns of possible ground stops at 13 US airports",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNDFSaUh2c20xZkxFdHZybVlHclFKaUlmV0k2Uk9qTG9EaDYtWm1hQjBZS0FuMU1Nd1RpNzRCcjhDRnZNRUp6Q1dvUzhsYWdPR0J1emtPZWw1Ry1lWVJCdGJ1SmNQY21VSnlNOEVmbUFic1RYTWU0eERwS1pYazNVVmoxV3ZrRVFEMFlRTVBVdWg2YmdYSUxRbnRKdjgydzRYUXFsdlMtMWw5WjY3TXVpZkZiUWlEbVEzc1dLeVRR?oc=5",
-      "source": "Daily Mail",
-      "publishedAt": "2026-12-23T15:07:53.000Z",
-      "latestAt": "2026-12-23T15:08:12.000Z",
-      "firstSeenAt": "2026-12-23T19:18:17.281Z",
-      "outlets": 2,
-      "outletNames": [
-        "Daily Mail",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.86
     },
     {
       "id": "8de04cf1800a",
@@ -834,61 +861,6 @@
         "WPEC"
       ],
       "score": 1.4
-    },
-    {
-      "id": "fe6bc8ef2a70",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-24T03:20:00.000Z",
-      "latestAt": "2026-12-24T03:20:00.000Z",
-      "firstSeenAt": "2026-12-24T03:35:15.712Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Guardian"
-      ],
-      "trending": 200,
-      "trendTerm": "king",
-      "score": 1.39,
-      "quiet": true,
-      "quietReason": "headline mentions flooding"
-    },
-    {
-      "id": "2232ead1df45",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Some Kansans go without unemployment payments ahead of holidays as state recovers from data breach",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOElZUVo4UU50Y2M5Z1BkMWNQYVhIZlEwWTBSTDF2OEhBaVV6LVBPTWNGbGx0N21uVlkwbGVPOHdHVU1lZEo3QUVFdXNybWswYWZ4cTBWNjgtYVRPS25kS1c5c2M1MmJQNkczcjBQMjVQR2YxaF9wR0s3RDVwRExVakM4dlVWMWNsWlFrMVhhX29HUEZhdDNPRFhIVThkT2FFSGtMSWl2VElvODFsRGxSNVg2LU1ZTU45NmNFNm1Jd29semRJUzFTU0E4a0xmd1lzeTdBbw?oc=5",
-      "source": "Kansas Reflector",
-      "publishedAt": "2026-12-23T15:23:00.000Z",
-      "latestAt": "2026-12-23T20:05:51.000Z",
-      "firstSeenAt": "2026-12-24T04:05:31.152Z",
-      "outlets": 3,
-      "outletNames": [
-        "Kansas Reflector",
-        "The Lawrence Times",
-        "News From The States"
-      ],
-      "score": 2.04
-    },
-    {
-      "id": "ba7df3a3421c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Portugal’s Largest Bank Hit by Cyberattack Ahead of Holidays",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0JLdi1pU3F3UXgyNHdIT0RZZ2ZBcGRaRjdEVzk1aF84WWl4T0VnTHJVODh2dTYyTW5YaU84ZDNOQ2NaaFZCR0wtdWN1M1hXUVl2bXFLcVI3aTl2cWZTcjQzUlpjRGNOZVZLV29IUmZlYzIwQnU0RlpXUWxhbkhfaUFPa3RjQTB2MjVJSVBpQ3IyUQ?oc=5",
-      "source": "Gadget Review",
-      "publishedAt": "2026-12-23T19:24:45.000Z",
-      "latestAt": "2026-12-23T19:24:45.000Z",
-      "firstSeenAt": "2026-12-23T19:33:23.103Z",
-      "outlets": 2,
-      "outletNames": [
-        "Gadget Review",
-        "Yahoo"
-      ],
-      "score": 2
     },
     {
       "id": "84a1b5e6d81d",
@@ -957,6 +929,23 @@
         "Press Trust of India"
       ],
       "score": 1.96
+    },
+    {
+      "id": "68674895fa0e",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Thousands without power across Pennsylvania as crews respond to storm outages",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc1RlV1dUWFNIOXJMZVoydDVYOTk4Zmp3dy1tS1pManRRd3JZNnJGRjVNZWdCakFqMW9NZm02Z1hCT3I5TnhCMHo1V3NpamI1X0hFazJXbTd5c1pSSW5JbnpETk40ZHN0WjJaTTdKRmlHWHczekxUOW5udUJveWFEVW1mZTJmSzZLM1ZSc0xuQXk0ZzJhOE91T2t3a2o2NHlMWUpVNWVkUGhOaFdUbG9Gc1UxcG95aWRSdGtIWHlOYw?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-24T13:59:44.000Z",
+      "latestAt": "2026-12-24T14:01:52.000Z",
+      "firstSeenAt": "2026-12-24T15:23:05.035Z",
+      "outlets": 2,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts",
+        "fox56.com"
+      ],
+      "score": 1.95
     },
     {
       "id": "7a181e82ee56",
@@ -1397,6 +1386,26 @@
       "score": 1.39
     },
     {
+      "id": "fe6bc8ef2a70",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-24T03:20:00.000Z",
+      "latestAt": "2026-12-24T03:20:00.000Z",
+      "firstSeenAt": "2026-12-24T03:35:15.712Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Guardian"
+      ],
+      "trending": 200,
+      "trendTerm": "king",
+      "score": 1.39,
+      "quiet": true,
+      "quietReason": "headline mentions flooding"
+    },
+    {
       "id": "4d4ee8607b89",
       "cat": "weather",
       "kind": "news",
@@ -1460,22 +1469,6 @@
       "outlets": 1,
       "outletNames": [
         "FrenchBreaches"
-      ],
-      "score": 1.36
-    },
-    {
-      "id": "7a32fc6c258f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "One Router. Seventeen Air Traffic Centers. A Nationwide Ground Stop.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE1YaTdvOUhnckdHWnlFbzh0Nm1Cdm1aZEZEaDNEcVYtd3VnU1FkTC1idEdmNDV0dU0xZHJmVGdyREYyYnRIS1VNSlRGdUlTR2QySHl6emxPMW13YkxLcnFUS21oM0hWUXN2YWFDTHNZZUczVDhNdzRQMHBFVXJsanVtbWlXbHpfcVI3NmhFX1ZVdw?oc=5",
-      "source": "AeroVironment",
-      "publishedAt": "2026-12-23T15:09:40.000Z",
-      "latestAt": "2026-12-24T12:41:34.000Z",
-      "firstSeenAt": "2026-12-23T16:47:46.876Z",
-      "outlets": 1,
-      "outletNames": [
-        "AeroVironment"
       ],
       "score": 1.36
     },
@@ -1559,6 +1552,23 @@
         "LiveChennai"
       ],
       "score": 1.33
+    },
+    {
+      "id": "a65e746663c3",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Earthquake rattles area near San Pedro, CA: 2.8 magnitude reported on Dec. 24",
+      "url": "https://www.sacbee.com/news/california/earthquakes/article318716856.html",
+      "source": "The Sacramento Bee",
+      "publishedAt": "2026-12-23T18:08:00.000Z",
+      "latestAt": "2026-12-24T13:24:07.000Z",
+      "firstSeenAt": "2026-12-24T15:23:05.035Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Sacramento Bee",
+        "Modesto Bee"
+      ],
+      "score": 1.29
     },
     {
       "id": "d4988006b13c",
@@ -1659,22 +1669,6 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
-      "id": "fb5bf65742e0",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Xbox Outage Resolved: Microsoft Restores Gaming Services After Major Disruption Days Before Christmas",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0FuX29VM1RqN3RCdGhwRXh5MVVNNTI4RjRlRVZVVXVLNjFCN1F5bTU5aC1GUXZMejc5bTAzbUIzYl9xUjZDMFFjbFAxMG1NU0ZMb2VJaTk0aUlxTzIxQ1R2R2k4NWxjTnlETzlHYnpkbERoYU9zYXRINklKX2FCMFJ2cTNGVkcxOGxsOGxrNGdOWFNtbEktd3p5ek0xbUtqTUFhd3hoVFFSYndyRi01b3RZOWljejhnYkxUekw4czdjT1RTTnhHbFpfcw?oc=5",
-      "source": "inkl",
-      "publishedAt": "2026-12-23T21:33:42.000Z",
-      "latestAt": "2026-12-23T21:33:42.000Z",
-      "firstSeenAt": "2026-12-24T11:22:24.120Z",
-      "outlets": 1,
-      "outletNames": [
-        "inkl"
-      ],
-      "score": 1.08
-    },
-    {
       "id": "82218d53aaad",
       "cat": "flights",
       "kind": "news",
@@ -1723,34 +1717,114 @@
       "score": 1.02
     },
     {
-      "id": "1f7d66b287f4",
-      "cat": "hacks",
+      "id": "ca2be81a2b49",
+      "cat": "grid",
       "kind": "news",
-      "title": "Gunzilla Games Suspends Off The Grid and GUNZ Following Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ012VHozbkVBYTRLTUE5Xy1zMEFRU2NTR0xsSG9qSlNiblVjZkcyMlBPamJtQk1uM25LbXRZY2ZURU43ejduTnY4RmppeWFsZnRVLWg1eXdoTzFpMjBkVFBTSE5RbDE0SWhadEFZZDRPMzkyWDJ1QnVBd3o4eDJtaVZHT3E3N0VCQW5DNzV6RkhBV0NpQno5MkROTVhrbm92bW95STZHMDJXUlpRTnVTU1BJOU1KNW0wY1BjcmtBanlIaG5FMkxCNA?oc=5",
-      "source": "WEEX",
-      "publishedAt": "2026-12-24T14:44:24.000Z",
-      "latestAt": "2026-12-24T14:44:24.000Z",
-      "firstSeenAt": "2026-12-24T14:53:02.196Z",
+      "title": "Power outage affecting Gananoque and Kingston",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN3JUWkptcG5HZDVqWmRvdTBvYW5ORzFZSmZVSDFBRERSU2g0YWR3RzRDS0VtaGxKSEw1NWRpdUNBVm1UNWxjZzl0dFZLTU0zSFVadlhpTnhlM3lxRmtKQjlVY0JDdTdudmpOeUNQYkZxc0FUZFR1dll0N0pmWUxhMVg1NnBmVHlmNmc3cFdkUTd4RG9qNGdVUWZPcFU2dU5Y?oc=5",
+      "source": "Kingston Daily",
+      "publishedAt": "2026-12-24T15:20:21.000Z",
+      "latestAt": "2026-12-24T15:20:21.000Z",
+      "firstSeenAt": "2026-12-24T15:23:05.035Z",
       "outlets": 1,
       "outletNames": [
-        "WEEX"
+        "Kingston Daily"
       ],
       "score": 1
     },
     {
-      "id": "5cf33e10d0b0",
+      "id": "f3ffe1a46e8a",
       "cat": "hacks",
       "kind": "news",
-      "title": "Spain’s DGT suspends deadlines for fines and driving licences after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFUENnMkZ5b29UbXRYZGZnTmlEelFxNkQtTDRKYzFyYjZjeTlBMTE2UzlYTmp4WXBZbjB4anJ2NVJxUkRBWUVCcXB0eGlsd191aWFVamwzQUVkZ0szMlAxdlVCYmVtS2lXQWdz?oc=5",
-      "source": "International Business Times",
-      "publishedAt": "2026-12-24T14:40:30.000Z",
-      "latestAt": "2026-12-24T14:40:30.000Z",
-      "firstSeenAt": "2026-12-24T14:53:02.196Z",
+      "title": "DigiCert website hit in supply chain attack — hackers use credit card skimmer to plant malicious code which stole payment card data",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcGdzMDJhdnRMeFU0VWJuQ19QRWZFaXpjWk9IQ3BKQUdIYlVyUnNaSjNDVTMtQzE5R2MxbnBZcktpdExmUFFLVWl4QndfN3d3LXhsRG5ycUtYd3lMemE5Qlo0WDB5elZGdEI5QjNhRXNCWjNCd1VIbkV3Z2dLSlpDZEwxU0dIcFJzcExzSm9UU0trRVhmb21OWDVQS1lNM2txVEhPbk5WeWxILUpyREhUMFZQdWg1M1ptclFWZHVpNGZJMU5CcVNBaks2T0FwRTZ3azBMemktZE1KdXlOY3JYNXNfWi1ZMjNwUW8zdEtzS3ZFbFlaV1BEc2lfdE0?oc=5",
+      "source": "TechRadar",
+      "publishedAt": "2026-12-24T15:20:00.000Z",
+      "latestAt": "2026-12-24T15:20:00.000Z",
+      "firstSeenAt": "2026-12-24T15:23:05.035Z",
       "outlets": 1,
       "outletNames": [
-        "International Business Times"
+        "TechRadar"
+      ],
+      "score": 1
+    },
+    {
+      "id": "5dd0c99949ba",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AI-assisted cyberattack exposes personal data at Greece's DIAS payment system",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbzV5cmFaSkt3RnNGWjhjR29CaTdPc0NvRURLd25xT2plSmxOMjNJc3A3MzFmMEI3T0JpTEktSThYVXJHVlNFdTI0cTBmZ1lwQ19qb0hIWVNvOUZRWVEwaGNCUnlVUUdYTzdRRGp2SVUwWjAwMzFlZU1BM1BlMWNDYzY2VWNjamNrem83eXdXN0tGcExGVVFIZUgwa3R3aDAxWXlBNUhmMTRqYi1yMUdZSUJ3bXMtZlU?oc=5",
+      "source": "Anadolu Ajansı",
+      "publishedAt": "2026-12-24T15:17:10.000Z",
+      "latestAt": "2026-12-24T15:17:10.000Z",
+      "firstSeenAt": "2026-12-24T15:23:05.035Z",
+      "outlets": 1,
+      "outletNames": [
+        "Anadolu Ajansı"
+      ],
+      "score": 1
+    },
+    {
+      "id": "f0f92a7b5036",
+      "cat": "earth",
+      "kind": "news",
+      "title": "6.0-magnitude quake hits off Sarangani Island on Christmas eve",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNS0tY1RnaGFSdUtYYTFOME84b1VpR0Q5aE9hNWFtRUJzNklEZjRwY2ZGRWZxVWZQckhERnQwRnQyMFJuY1BKOFcxeDRQaWNlbTlNS05YcWRmbTFPMllNbkswZndCZC1aMlh4WVloYVJSQXZvNFRoWEJHcW5NNjFRN3M0NEFnaTI5b1hLYjZxZnVBRXVY?oc=5",
+      "source": "Manila Bulletin",
+      "publishedAt": "2026-12-24T15:16:22.000Z",
+      "latestAt": "2026-12-24T15:16:22.000Z",
+      "firstSeenAt": "2026-12-24T15:23:05.035Z",
+      "outlets": 1,
+      "outletNames": [
+        "Manila Bulletin"
+      ],
+      "score": 1
+    },
+    {
+      "id": "91ddca050e0e",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Christmas Eve storm leaves thousands without power across Pennsylvania, New Jersey and Delaware",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMG1zR005VFRvTjBQN0dNWlYwRno1SEtId3ZibXJtNmZGamhENkk5Tjk1b0ZJNEg2bGVPcU1zd2EwdU16VkpKamtSUHNNMTZMRnpJRTUxSjlCMHBFVUJCMF9VbXh2Q0RXekt3bUp1MEV4b0RuRU11cEN4dldSdGgzMGR0b05fS3FJNWk3bFhnSDU4dTdQRDdjUlVrTUtOY19WRFptbmFQSkU1SjQ3ckwxT01tUmVyTXQ5eTRUODFB?oc=5",
+      "source": "SSBCrack",
+      "publishedAt": "2026-12-24T15:15:12.000Z",
+      "latestAt": "2026-12-24T15:15:12.000Z",
+      "firstSeenAt": "2026-12-24T15:23:05.035Z",
+      "outlets": 1,
+      "outletNames": [
+        "SSBCrack"
+      ],
+      "score": 1
+    },
+    {
+      "id": "cadbd04cb566",
+      "cat": "germs",
+      "kind": "news",
+      "title": "RAWR Recalled One Lot of Chicken Eats Raw Cat Food After an FDA Sample Found Salmonellaat a Distributor. The Company Says Its Own Test Came Back Negative and Wants FDA’s Paperwork. Fifteen Months Ago It Was the Same Product, Bird Flu, a Dea",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQemNkQXpVejZtTW1sVVpYV3RHclk0VGpUZjVGb3RCV3BqSjlqWGZHS0xwU0VSUTNodnpENHNXOWlPOUJ0Q2xnT2luaWdlTTVkZ01yNktfR0FMOXY4anJFajY0aXBkMENubHRxQ2JsQkNRbXVONkx1dVJQOXpOMzBVV2w0OUh6LTdZTHlaeDFxRkpvNGpDYWFoU0hyMkhGOXVMcTk4alJvRFB4ODBKT1BhdnpHZXI4Tzh2X3EwS0xENmY5MGdwTmZyZUMtNWQ4QkpTQjA2NXRkNHNFZUZhaGZkZzFMNDJhWkw2LW9DSUMtN0FVMW1JLWY1WEpKeG1WZzJ6V2ZaZjdxZ3VGWUs1S1Y5TU90N3FxdXdwWDc0OXdqQnZRYUdsdExBU3lYUTJHbTNXQkpkUmZkdWlWV3liSXpNU1BpeUwtLTE2dktSTTlQM0tPSXJWSmpDZS1zSUtKYU50Tk85eg?oc=5",
+      "source": "Food Poison Journal",
+      "publishedAt": "2026-12-24T15:13:51.000Z",
+      "latestAt": "2026-12-24T15:13:51.000Z",
+      "firstSeenAt": "2026-12-24T15:23:05.035Z",
+      "outlets": 1,
+      "outletNames": [
+        "Food Poison Journal"
+      ],
+      "score": 1
+    },
+    {
+      "id": "ac8c25a970bc",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Passengers at RDU used cell phone flashlights during Wednesday night power outage (Video)",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMenJSNFoxYzhpTTBhSjJIMU90ZWpTeTM2TnlHU2NqY1B0MkVpSWVaOGI0bG9RLV83bzd2MGQzME5uVUNQRzRobnA1ZndlU2VPMGN5Z1Q0SWlORDhFaDdnUVljUUFQTlFpc1dZQWd3?oc=5",
+      "source": "Raleigh News & Observer",
+      "publishedAt": "2026-12-24T15:07:47.000Z",
+      "latestAt": "2026-12-24T15:07:47.000Z",
+      "firstSeenAt": "2026-12-24T15:23:05.035Z",
+      "outlets": 1,
+      "outletNames": [
+        "Raleigh News & Observer"
       ],
       "score": 1
     },
@@ -1849,70 +1923,6 @@
         "International Business Times"
       ],
       "score": 1
-    },
-    {
-      "id": "341e5d7d4874",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Cantabria Bird Flu Confirmed in Wild Goose at Santoña as Region Warns Poultry Owners",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU21YdDFkekUxaUtwVkxIcXNXMXZyV0JWWGd2eE9PVWhWNUxIX3h5ek1mRGpyYTRpcmMzajFoZl9DbnM3UVNLaFdhVmhjb3Q1WFpMbFMxb0k4QTg5ZG1qcHBaVXM2ekJJV19BbWpIS0dqSW9KbVdTd3NtTXdEVTdUOV83eUUwQUx6MzNyWnlJd2FhZWtJbEFGMEotYkZBVHU5alhBVC02YTgxV0t6VWQyUE9WOENTYXZGTWNxM2tyejRvTUNaNVdLMTdSTFVTeGNf?oc=5",
-      "source": "Nature World News",
-      "publishedAt": "2026-12-23T15:54:46.000Z",
-      "latestAt": "2026-12-23T15:54:46.000Z",
-      "firstSeenAt": "2026-12-23T16:02:41.423Z",
-      "outlets": 1,
-      "outletNames": [
-        "Nature World News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "4355c7a453b2",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEt0U01xYi1CaTJGQTFOM1o1VHdacVZqS09JNlowWGRIQjdydXUzT3RLX0h2WEtGb28yZ01iRUpxQS1qbUMwcjhyd0Nlamh4LXFiOV9wdVhUYW9UcGZuak5iUFoydGtuWnNsQkxLVm04MVFRc1dPRnA2ZnNRdHJZUkgyUDhKNjVWbkHSAY8BQVVfeXFMTXd0Ym9EZGo5ZGZtblJvbDdHN21fMy00REhhbm9RYjI3OTJDb2swYlhzVDNCMmNJU0dyNGxvVWdLR3ItUnNEQVNKMk1KT1BMNmk3c05DLXlHdkRZTVpCTTdfS2VDRHJYZDNDbzZfNENCaWlTM25lVXQ4RW9INUw4TUFJdGRmbXNJM3E2RlRvYzA?oc=5",
-      "source": "CyberSecurityNews",
-      "publishedAt": "2026-12-24T14:38:10.000Z",
-      "latestAt": "2026-12-24T14:38:10.000Z",
-      "firstSeenAt": "2026-12-24T14:56:30.651Z",
-      "outlets": 1,
-      "outletNames": [
-        "CyberSecurityNews"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "8658d62ad4cd",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Korean-led study links ancient cold period to tropical volcanic eruption",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWlMM2hMYTU5Sk9WLUY5alVXdWQyYkRoNFpQNUJoV2FYU19MU1pDWmg4dTNiaHI3OUpIWUNyYjNpQ2VOeGRKalBuZHBtcHpyUmdVckxnclhPaGwydWtBSnFEQzBhLTJzM05UdV9qbDlrY2c2cHpQdmtoeW1aSzlWTdIBlAFBVV95cUxNTzdTVTF2eVROOUVyc2tISm9KM2FmZjBLWGktSWtFWlJoczlCLW4zM09pSlVKdUE3UTFPYkR5WjNfMGhLZDRndlMtX0EyaDBHRTRFT0x2VldMQkczeWhhUjBCdmpOOFh0N3Y0Mm93YzMtOG5WSDlaWEJMNFVnV0FrcXNzYS0yZlBtS0psbW5PUDlOYlMw?oc=5",
-      "source": "Chosunbiz",
-      "publishedAt": "2026-12-24T07:58:00.000Z",
-      "latestAt": "2026-12-24T07:58:00.000Z",
-      "firstSeenAt": "2026-12-24T08:36:46.232Z",
-      "outlets": 1,
-      "outletNames": [
-        "Chosunbiz"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "037ff86c4656",
-      "cat": "earth",
-      "kind": "news",
-      "title": "3.8-magnitude earthquake shakes Contra Costa County, USGS says",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkVZRGFha0lOQnNjd2o4RlBnQ1MzSmxiVFNkd1pzVy1jUGJvNHpxVHNtNWVpaEVlV1ZERHFTN2hDelpzUTc1b3BCdjlDZ3N3OXBqUW1IQ2J4V05HTldHbmduZ1hnc210b1lPZmhLWDJNMkQ1bUdNeUJBNFpfUG5oV043OE1RaTA?oc=5",
-      "source": "KCRA",
-      "publishedAt": "2026-12-23T23:29:43.000Z",
-      "latestAt": "2026-12-24T06:53:08.000Z",
-      "firstSeenAt": "2026-12-24T00:04:34.460Z",
-      "outlets": 1,
-      "outletNames": [
-        "KCRA"
-      ],
-      "score": 0.99
     },
     {
       "id": "326d123de1e7",
