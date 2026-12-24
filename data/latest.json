@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-24T00:49:33.091Z",
+  "buildTime": "2026-12-24T00:56:07.281Z",
   "etDate": "2026-12-23",
-  "etStamp": "2026-12-23 19:49 ET",
+  "etStamp": "2026-12-23 19:56 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -39,14 +39,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1283,
-  "lastSuccessAt": "2026-12-24T00:49:33.091Z",
+  "headlinesRead": 305,
+  "lastSuccessAt": "2026-12-24T00:56:07.281Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 42,
-    "flights": 5,
+    "flights": 6,
     "internet": 6,
-    "grid": 18,
+    "grid": 17,
     "weather": 8,
     "earth": 4,
     "space": 3,
@@ -160,91 +160,94 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire"
+      ]
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 976,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-24T00:49:33.091Z"
     },
     "bing": {
       "ok": true,
-      "count": 267,
+      "count": 266,
       "error": null,
-      "lastOkAt": "2026-12-24T00:49:33.091Z"
+      "lastOkAt": "2026-12-24T00:56:07.281Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-23T23:19:01.428Z"
     },
     "hn": {
       "ok": true,
       "count": 11,
       "error": null,
-      "lastOkAt": "2026-12-24T00:49:33.091Z"
+      "lastOkAt": "2026-12-24T00:56:07.281Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T00:49:33.091Z"
+      "lastOkAt": "2026-12-24T00:56:07.281Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T00:49:33.091Z"
+      "lastOkAt": "2026-12-24T00:56:07.281Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T00:49:33.091Z"
+      "lastOkAt": "2026-12-24T00:56:07.281Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T00:49:33.091Z"
+      "lastOkAt": "2026-12-24T00:56:07.281Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T00:49:33.091Z"
+      "lastOkAt": "2026-12-24T00:56:07.281Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T00:49:33.091Z"
+      "lastOkAt": "2026-12-24T00:49:33.091Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-24T00:49:33.091Z"
+      "lastOkAt": "2026-12-24T00:56:07.281Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T00:49:33.091Z"
+      "lastOkAt": "2026-12-24T00:56:07.281Z"
     }
   },
   "stories": [
@@ -731,6 +734,23 @@
       "score": 1.72
     },
     {
+      "id": "78ed55bf0400",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Thousands of flights delayed as winter weather snarls holiday travel",
+      "url": "https://www.jsonline.com/story/news/weather/2026/12/23/winter-storm-holiday-christmas-travel-updates--live/93359906007/",
+      "source": "Milwaukee Journal Sentinel",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "latestAt": "2026-12-23T16:22:00.000Z",
+      "firstSeenAt": "2026-12-24T00:56:07.281Z",
+      "outlets": 2,
+      "outletNames": [
+        "Milwaukee Journal Sentinel",
+        "The Indianapolis Star"
+      ],
+      "score": 1.7
+    },
+    {
       "id": "bd2c8e93923a",
       "cat": "germs",
       "kind": "news",
@@ -811,22 +831,6 @@
         "X"
       ],
       "score": 1.4
-    },
-    {
-      "id": "4d4ee8607b89",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Near-record heat grips South Florida ahead of Christmas cold front",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZFdFN3dlVTRmNmRDOG5XZFNEckVjOE5jWnZ3a3ZKdVZvWGpUdFZmcnkzeFd1Q21TVTBiMU9YQjZmRThleVpnMlliR3JqV1BEQlI4Y2VjWUlvR1gtYlZTTHJyamVacEJsSnlRTlBSbGlYRTFNT3FQa1g4Q21mcWlvcFpiZG11OGVtcFRLcWo4SXloNFpjU2t4b3lrY2tBVlVGSFBOOFh3?oc=5",
-      "source": "CBS News",
-      "publishedAt": "2026-12-23T17:34:00.000Z",
-      "latestAt": "2026-12-23T17:34:00.000Z",
-      "firstSeenAt": "2026-12-23T17:47:54.515Z",
-      "outlets": 1,
-      "outletNames": [
-        "CBS News"
-      ],
-      "score": 1.39
     },
     {
       "id": "3a08c469463c",
@@ -1591,6 +1595,22 @@
       "score": 1.4
     },
     {
+      "id": "4d4ee8607b89",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Near-record heat grips South Florida ahead of Christmas cold front",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZFdFN3dlVTRmNmRDOG5XZFNEckVjOE5jWnZ3a3ZKdVZvWGpUdFZmcnkzeFd1Q21TVTBiMU9YQjZmRThleVpnMlliR3JqV1BEQlI4Y2VjWUlvR1gtYlZTTHJyamVacEJsSnlRTlBSbGlYRTFNT3FQa1g4Q21mcWlvcFpiZG11OGVtcFRLcWo4SXloNFpjU2t4b3lrY2tBVlVGSFBOOFh3?oc=5",
+      "source": "CBS News",
+      "publishedAt": "2026-12-23T17:34:00.000Z",
+      "latestAt": "2026-12-23T17:34:00.000Z",
+      "firstSeenAt": "2026-12-23T17:47:54.515Z",
+      "outlets": 1,
+      "outletNames": [
+        "CBS News"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "352729cde6dc",
       "cat": "internet",
       "kind": "news",
@@ -1740,22 +1760,6 @@
         "ET CISO"
       ],
       "score": 1.34
-    },
-    {
-      "id": "d4988006b13c",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Austin Utilities reports \"major power outage\" impacting Lansing, NE Austin",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLWd3cFl4TGZ0RDhGc2N1ZnlNV0RiLUtoRFhVaTBhb1JtS1V5WGdaWmtjVWg3MmxaOERLUXo3SU5PNTk4TEgwek5UY25obkhQdzJyekNTUE04TTFwZnZ4WXNJZVhNV2w5alZOaWpuc0tMNW9CRUkxSHJGU1ZaSjZwemh6cUZBUDBFMlBKM096Y1o3Wm11cmpRSlV4ckFQSzNfSXc?oc=5",
-      "source": "kaaltv.com",
-      "publishedAt": "2026-12-23T19:43:00.000Z",
-      "latestAt": "2026-12-23T19:43:00.000Z",
-      "firstSeenAt": "2026-12-23T22:33:50.081Z",
-      "outlets": 1,
-      "outletNames": [
-        "kaaltv.com"
-      ],
-      "score": 1.33
     },
     {
       "id": "6ae85140d0a1",
