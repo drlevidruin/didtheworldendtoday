@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-24T02:35:00.682Z",
+  "buildTime": "2026-12-24T02:49:52.170Z",
   "etDate": "2026-12-23",
-  "etStamp": "2026-12-23 21:35 ET",
+  "etStamp": "2026-12-23 21:49 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -39,15 +39,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 616,
-  "lastSuccessAt": "2026-12-24T02:35:00.682Z",
+  "headlinesRead": 570,
+  "lastSuccessAt": "2026-12-24T02:49:52.170Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 41,
     "flights": 6,
     "grid": 19,
-    "weather": 8,
-    "internet": 6,
+    "weather": 7,
+    "internet": 7,
     "earth": 4,
     "space": 3,
     "ai": 1,
@@ -82,7 +82,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 2,
+      "groundDelays": 1,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -171,81 +171,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 307,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 7 of 26 queries)",
-      "lastOkAt": "2026-12-24T02:35:00.682Z"
+      "count": 259,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 10 of 26 queries)",
+      "lastOkAt": "2026-12-24T02:49:52.170Z"
     },
     "bing": {
       "ok": true,
-      "count": 269,
+      "count": 271,
       "error": null,
-      "lastOkAt": "2026-12-24T02:35:00.682Z"
+      "lastOkAt": "2026-12-24T02:49:52.170Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "timeout",
       "lastOkAt": "2026-12-23T23:19:01.428Z"
     },
     "hn": {
       "ok": true,
       "count": 10,
       "error": null,
-      "lastOkAt": "2026-12-24T02:35:00.682Z"
+      "lastOkAt": "2026-12-24T02:49:52.170Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T02:35:00.682Z"
+      "lastOkAt": "2026-12-24T02:49:52.170Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T02:35:00.682Z"
+      "lastOkAt": "2026-12-24T02:49:52.170Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T02:35:00.682Z"
+      "lastOkAt": "2026-12-24T02:49:52.170Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T02:35:00.682Z"
+      "lastOkAt": "2026-12-24T02:49:52.170Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T02:35:00.682Z"
+      "lastOkAt": "2026-12-24T02:49:52.170Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T01:49:40.090Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-24T02:49:52.170Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T02:35:00.682Z"
+      "lastOkAt": "2026-12-24T02:49:52.170Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T02:35:00.682Z"
+      "lastOkAt": "2026-12-24T02:49:52.170Z"
     }
   },
   "stories": [
@@ -587,24 +586,6 @@
       "score": 2.21
     },
     {
-      "id": "eeec302065b1",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Unplanned power outage hits Eskom customers in George and Knysna",
-      "url": "https://novanews.co.za/unplanned-power-outage-hits-eskom-customers-in-george-and-knysna/",
-      "source": "novanews",
-      "publishedAt": "2026-12-23T02:39:00.000Z",
-      "latestAt": "2026-12-23T10:39:23.000Z",
-      "firstSeenAt": "2026-12-23T11:46:46.639Z",
-      "outlets": 3,
-      "outletNames": [
-        "novanews",
-        "novanews.co.za",
-        "https://novanews.co.za/"
-      ],
-      "score": 2.19
-    },
-    {
       "id": "d80ba00047ef",
       "cat": "grid",
       "kind": "news",
@@ -621,6 +602,23 @@
         "KWCH"
       ],
       "score": 2.17
+    },
+    {
+      "id": "84a1b5e6d81d",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Large power outage affecting residents in portions of Austin and Lansing",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkFiY2VlNThDc0k2YkNJTUpaWUF4dExDMlhPYUZCTjFfS015blVaQWQ5cXFxeTQwenEzemFzeUpBcTJ5bXhYTkotNjd0Q0NCaldrRW1zbEVfZUNVaE5EVm93TjhoWGZZVjJlNDV1bnZOaTgyQm1HcHlRZlU0R2xNTzRlbk4taWFRNkd0S3loeHBZUXBlZ1FObFhEdw?oc=5",
+      "source": "KTTC | Rochester, MN",
+      "publishedAt": "2026-12-23T22:04:00.000Z",
+      "latestAt": "2026-12-23T22:09:42.000Z",
+      "firstSeenAt": "2026-12-23T22:18:48.157Z",
+      "outlets": 2,
+      "outletNames": [
+        "KTTC | Rochester, MN",
+        "cedarnews.net"
+      ],
+      "score": 1.99
     },
     {
       "id": "dfdeb97af11e",
@@ -1003,23 +1001,6 @@
         "Yahoo"
       ],
       "score": 2
-    },
-    {
-      "id": "84a1b5e6d81d",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Large power outage affecting residents in portions of Austin and Lansing",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkFiY2VlNThDc0k2YkNJTUpaWUF4dExDMlhPYUZCTjFfS015blVaQWQ5cXFxeTQwenEzemFzeUpBcTJ5bXhYTkotNjd0Q0NCaldrRW1zbEVfZUNVaE5EVm93TjhoWGZZVjJlNDV1bnZOaTgyQm1HcHlRZlU0R2xNTzRlbk4taWFRNkd0S3loeHBZUXBlZ1FObFhEdw?oc=5",
-      "source": "KTTC | Rochester, MN",
-      "publishedAt": "2026-12-23T22:04:00.000Z",
-      "latestAt": "2026-12-23T22:09:42.000Z",
-      "firstSeenAt": "2026-12-23T22:18:48.157Z",
-      "outlets": 2,
-      "outletNames": [
-        "KTTC | Rochester, MN",
-        "cedarnews.net"
-      ],
-      "score": 1.99
     },
     {
       "id": "17d66100f37d",
@@ -1618,22 +1599,6 @@
       "score": 1.39
     },
     {
-      "id": "8762e2006828",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Unprecedented El Niño to Peak in January, WMO Warns of Record Heat and Prolonged Climate Chaos Through 2027",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZl9qVEpvclc5VEVzRG1GQzBtSU1SdkU0Q3lBZXRUYUdja0ZTV2NHVHE2YnJpbU43UjFZVWM2TVh4Z1Fkcy1wbGh6SUYtUWU0TFk1a2hfMDE2dkFjekdGekNsQWJERHE3TlVTNWhyUGJtRlMtQjJlWUVQZm1QMlB3SVhsOGJfSDNQSi1XWU9pWGpjVFJLYUZiVzVqTmVPUlZyN2QxbG1ER3lGdGJZbHVTSnFxT1JHRWFVTXhpQUJEeU5iU1hrd3MtWVJiWQ?oc=5",
-      "source": "Vocal",
-      "publishedAt": "2026-12-23T02:46:16.000Z",
-      "latestAt": "2026-12-23T02:46:16.000Z",
-      "firstSeenAt": "2026-12-23T03:00:27.833Z",
-      "outlets": 1,
-      "outletNames": [
-        "Vocal"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "f68e6917035e",
       "cat": "earth",
       "kind": "news",
@@ -1765,6 +1730,38 @@
         "The Sun"
       ],
       "score": 1.17
+    },
+    {
+      "id": "705033778f80",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Xbox Live suffers major global outage due to server syncing error",
+      "url": "https://www.yahoo.com/news/videos/xbox-live-suffers-major-global-223546225.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-23T14:35:00.000Z",
+      "latestAt": "2026-12-23T14:35:00.000Z",
+      "firstSeenAt": "2026-12-24T02:49:52.170Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
+      ],
+      "score": 1.11
+    },
+    {
+      "id": "4a89ce93752e",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Inside the ‘Black Sky’ plans for a nationwide blackout",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+      "source": "Herald.Wales",
+      "publishedAt": "2026-12-23T14:31:51.000Z",
+      "latestAt": "2026-12-23T14:31:51.000Z",
+      "firstSeenAt": "2026-12-24T02:49:52.170Z",
+      "outlets": 1,
+      "outletNames": [
+        "Herald.Wales"
+      ],
+      "score": 1.11
     },
     {
       "id": "20e312fcb8d3",
