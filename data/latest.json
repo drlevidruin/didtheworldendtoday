@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-24T15:53:11.589Z",
+  "buildTime": "2026-12-24T16:08:13.332Z",
   "etDate": "2026-12-24",
-  "etStamp": "2026-12-24 10:53 ET",
+  "etStamp": "2026-12-24 11:08 ET",
   "score": 71,
   "fired": [
     "flights",
@@ -48,15 +48,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1226,
-  "lastSuccessAt": "2026-12-24T15:53:11.589Z",
+  "headlinesRead": 1067,
+  "lastSuccessAt": "2026-12-24T16:08:13.332Z",
   "rollingFallback": false,
   "cats": {
     "flights": 8,
-    "grid": 17,
+    "grid": 16,
     "sun": 4,
     "internet": 11,
-    "hacks": 39,
+    "hacks": 40,
     "weather": 6,
     "germs": 4,
     "markets": 4,
@@ -97,15 +97,10 @@
           "airport": "LGA",
           "hub": true,
           "reason": "wind"
-        },
-        {
-          "airport": "EWR",
-          "hub": true,
-          "reason": "wind"
         }
       ],
       "nationwide": false,
-      "groundDelays": 1,
+      "groundDelays": 2,
       "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -196,20 +191,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 920,
+      "count": 926,
       "error": null,
-      "lastOkAt": "2026-12-24T15:53:11.589Z"
+      "lastOkAt": "2026-12-24T16:08:13.332Z"
     },
     "bing": {
       "ok": true,
-      "count": 272,
-      "error": null,
-      "lastOkAt": "2026-12-24T15:53:11.589Z"
+      "count": 106,
+      "error": "7 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
+      "lastOkAt": "2026-12-24T16:08:13.332Z"
     },
     "gdelt": {
       "ok": false,
@@ -221,55 +216,56 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-24T15:53:11.589Z"
+      "lastOkAt": "2026-12-24T16:08:13.332Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T15:53:11.589Z"
+      "lastOkAt": "2026-12-24T16:08:13.332Z"
     },
     "swpc": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-24T15:53:11.589Z"
+      "lastOkAt": "2026-12-24T16:08:13.332Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T15:53:11.589Z"
+      "lastOkAt": "2026-12-24T16:08:13.332Z"
     },
     "faa": {
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-24T15:53:11.589Z"
+      "lastOkAt": "2026-12-24T16:08:13.332Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T15:53:11.589Z"
+      "lastOkAt": "2026-12-24T16:08:13.332Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T15:53:11.589Z"
+      "lastOkAt": "2026-12-24T15:53:11.589Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T15:53:11.589Z"
+      "lastOkAt": "2026-12-24T16:08:13.332Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-24T15:53:11.589Z"
+      "lastOkAt": "2026-12-24T16:08:13.332Z"
     }
   },
   "stories": [
@@ -585,27 +581,6 @@
       }
     },
     {
-      "id": "78ed55bf0400",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Thousands of flights delayed as winter weather snarls holiday travel",
-      "url": "https://www.jsonline.com/story/news/weather/2026/12/23/winter-storm-holiday-christmas-travel-updates--live/93359906007/",
-      "source": "Milwaukee Journal Sentinel",
-      "publishedAt": "2026-12-23T16:00:00.000Z",
-      "latestAt": "2026-12-23T20:06:00.000Z",
-      "firstSeenAt": "2026-12-24T00:56:07.281Z",
-      "outlets": 6,
-      "outletNames": [
-        "Milwaukee Journal Sentinel",
-        "The Indianapolis Star",
-        "The Des Moines Register",
-        "The Tennessean",
-        "USA TODAY",
-        "The Columbus Dispatch"
-      ],
-      "score": 3.05
-    },
-    {
       "id": "2283441fe288",
       "cat": "internet",
       "kind": "news",
@@ -694,6 +669,24 @@
       "score": 2.23
     },
     {
+      "id": "57ce7d639807",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA WARNS OF POSSIBLE GROUND STOP AT TPA AS WEATHER, TRAVEL RAMPS UP",
+      "url": "https://www.yahoo.com/news/videos/faa-warns-possible-ground-stop-132239943.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-24T05:22:00.000Z",
+      "latestAt": "2026-12-24T14:37:20.000Z",
+      "firstSeenAt": "2026-12-24T13:52:52.301Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "WFLA",
+        "WFLA Tampa on MSN"
+      ],
+      "score": 2.22
+    },
+    {
       "id": "8d993930d9ae",
       "cat": "grid",
       "kind": "news",
@@ -712,24 +705,6 @@
       "score": 2.22
     },
     {
-      "id": "09d138ada67a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack hits Bavarian financial services provider Paycenter",
-      "url": "https://www.msn.com/en-ca/news/other/cyberattack-hits-bavarian-financial-services-provider-paycenter/ar-AA2keLuq",
-      "source": "DPA International on MSN",
-      "publishedAt": "2026-12-23T16:00:00.000Z",
-      "latestAt": "2026-12-24T03:03:00.000Z",
-      "firstSeenAt": "2026-12-24T01:19:35.800Z",
-      "outlets": 3,
-      "outletNames": [
-        "DPA International on MSN",
-        "Yahoo",
-        "Yahoo Finance"
-      ],
-      "score": 2.18
-    },
-    {
       "id": "fb5bf65742e0",
       "cat": "internet",
       "kind": "news",
@@ -745,24 +720,6 @@
         "International Business Times UK"
       ],
       "score": 2.16
-    },
-    {
-      "id": "ca26bca56807",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage closes Oakville Town Hall today, Dec. 23",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2JKaHRRRENyaktHVFdqbmVLc0ZsY19iSTV2R0xRbnZlSVVWcXFRZzgyOWpaX2VvTmN1NlF3ekxGVDZGX3ZqWjFlQkNKal9Mc1o1amxnamxYRGVmdkNKZXZCLU9zeG55RklFbWFDb2xpN2pINXVtc1NiWTVpV2pJZEhLaWNQMWpOcjhHV0JNWl9iNk1QY3lCUlhHZGtWZlhYV3c?oc=5",
-      "source": "Oakville News",
-      "publishedAt": "2026-12-23T16:00:00.000Z",
-      "latestAt": "2026-12-23T21:00:00.000Z",
-      "firstSeenAt": "2026-12-24T03:20:08.109Z",
-      "outlets": 3,
-      "outletNames": [
-        "Oakville News",
-        "CHCH",
-        "Inside Halton"
-      ],
-      "score": 2.1
     },
     {
       "id": "7a6b46d48684",
@@ -797,6 +754,40 @@
         "Yahoo"
       ],
       "score": 2
+    },
+    {
+      "id": "84a1b5e6d81d",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Large power outage affecting residents in portions of Austin and Lansing",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkFiY2VlNThDc0k2YkNJTUpaWUF4dExDMlhPYUZCTjFfS015blVaQWQ5cXFxeTQwenEzemFzeUpBcTJ5bXhYTkotNjd0Q0NCaldrRW1zbEVfZUNVaE5EVm93TjhoWGZZVjJlNDV1bnZOaTgyQm1HcHlRZlU0R2xNTzRlbk4taWFRNkd0S3loeHBZUXBlZ1FObFhEdw?oc=5",
+      "source": "KTTC | Rochester, MN",
+      "publishedAt": "2026-12-23T22:04:00.000Z",
+      "latestAt": "2026-12-23T22:09:42.000Z",
+      "firstSeenAt": "2026-12-23T22:18:48.157Z",
+      "outlets": 2,
+      "outletNames": [
+        "KTTC | Rochester, MN",
+        "cedarnews.net"
+      ],
+      "score": 1.99
+    },
+    {
+      "id": "17d66100f37d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Stryker Investors Allege Misleading Cyberattack Recovery Claims",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1NRUkcwSGhfdDNRcXpUbkV0aXJWTDJleFlfS1B3Tjk5WVVrcEhoMVJXSmgxaXhqZ2l4OUFtZE9sMkoxVWdQV3N5QTJqdUpLOUVnb0g3UHVsck5jbkJVQkY3WUlfLUl1U1RLQmhQX1U4NUNrMTk3LURWa1lHSFRNS1NXVXItOGhiVkVhRWU5M2ZxUTRnZGxGdmFIbTIyUjgyWlIzclJCamk?oc=5",
+      "source": "Bloomberg Law News",
+      "publishedAt": "2026-12-23T19:16:00.000Z",
+      "latestAt": "2026-12-23T19:16:00.000Z",
+      "firstSeenAt": "2026-12-23T19:33:23.103Z",
+      "outlets": 2,
+      "outletNames": [
+        "Bloomberg Law News",
+        "Bloomberg Tax"
+      ],
+      "score": 1.99
     },
     {
       "id": "dc4305b3b971",
@@ -862,58 +853,6 @@
         "WPEC"
       ],
       "score": 1.4
-    },
-    {
-      "id": "57ce7d639807",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA WARNS OF POSSIBLE GROUND STOP AT TPA AS WEATHER, TRAVEL RAMPS UP",
-      "url": "https://www.yahoo.com/news/videos/faa-warns-possible-ground-stop-132239943.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-24T05:22:00.000Z",
-      "latestAt": "2026-12-24T14:37:20.000Z",
-      "firstSeenAt": "2026-12-24T13:52:52.301Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "WFLA",
-        "WFLA Tampa on MSN"
-      ],
-      "score": 2.22
-    },
-    {
-      "id": "84a1b5e6d81d",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Large power outage affecting residents in portions of Austin and Lansing",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkFiY2VlNThDc0k2YkNJTUpaWUF4dExDMlhPYUZCTjFfS015blVaQWQ5cXFxeTQwenEzemFzeUpBcTJ5bXhYTkotNjd0Q0NCaldrRW1zbEVfZUNVaE5EVm93TjhoWGZZVjJlNDV1bnZOaTgyQm1HcHlRZlU0R2xNTzRlbk4taWFRNkd0S3loeHBZUXBlZ1FObFhEdw?oc=5",
-      "source": "KTTC | Rochester, MN",
-      "publishedAt": "2026-12-23T22:04:00.000Z",
-      "latestAt": "2026-12-23T22:09:42.000Z",
-      "firstSeenAt": "2026-12-23T22:18:48.157Z",
-      "outlets": 2,
-      "outletNames": [
-        "KTTC | Rochester, MN",
-        "cedarnews.net"
-      ],
-      "score": 1.99
-    },
-    {
-      "id": "17d66100f37d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Stryker Investors Allege Misleading Cyberattack Recovery Claims",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1NRUkcwSGhfdDNRcXpUbkV0aXJWTDJleFlfS1B3Tjk5WVVrcEhoMVJXSmgxaXhqZ2l4OUFtZE9sMkoxVWdQV3N5QTJqdUpLOUVnb0g3UHVsck5jbkJVQkY3WUlfLUl1U1RLQmhQX1U4NUNrMTk3LURWa1lHSFRNS1NXVXItOGhiVkVhRWU5M2ZxUTRnZGxGdmFIbTIyUjgyWlIzclJCamk?oc=5",
-      "source": "Bloomberg Law News",
-      "publishedAt": "2026-12-23T19:16:00.000Z",
-      "latestAt": "2026-12-23T19:16:00.000Z",
-      "firstSeenAt": "2026-12-23T19:33:23.103Z",
-      "outlets": 2,
-      "outletNames": [
-        "Bloomberg Law News",
-        "Bloomberg Tax"
-      ],
-      "score": 1.99
     },
     {
       "id": "2e122ee7aac6",
@@ -1205,23 +1144,6 @@
         "KSNB"
       ],
       "score": 1.71
-    },
-    {
-      "id": "61e57946fbc3",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage catches travelers off guard at RDU Airport",
-      "url": "https://www.wral.com/news/local/rdu-airport-power-outage-december-2026/",
-      "source": "WRAL",
-      "publishedAt": "2026-12-23T16:00:00.000Z",
-      "latestAt": "2026-12-24T04:02:36.000Z",
-      "firstSeenAt": "2026-12-24T01:34:38.043Z",
-      "outlets": 2,
-      "outletNames": [
-        "WRAL",
-        "cedarnews.net"
-      ],
-      "score": 1.68
     },
     {
       "id": "cd0729e1dbfb",
@@ -1703,36 +1625,20 @@
       "score": 1.06
     },
     {
-      "id": "98dd3bbbd56c",
+      "id": "2dd44d67c8dd",
       "cat": "hacks",
       "kind": "news",
-      "title": "Microsoft warns hackers can target 25 financial institutions worldwide for $30 using AI agents",
-      "url": "https://news.meaww.com/microsoft-warns-hackers-can-target-25-financial-institutions-worldwide-for-30-using-ai-agents",
-      "source": "MEAWW News",
-      "publishedAt": "2026-12-23T16:00:00.000Z",
-      "latestAt": "2026-12-23T23:39:00.000Z",
-      "firstSeenAt": "2026-12-24T08:06:43.347Z",
+      "title": "Audiophonics hacked: its customers' data stolen",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc2ZWOUxsdGdrclBEcVZPN2tMM09kemd1TjVtbXJoWUQ3VjNqbS0yTWJmaXpQV0thN0JJb2VwYThOTFdBOEJfc0dWUEdzXy1NdWZRRnFFQy1PeFlEQVRjNFgwNmNxcDBzV1F1WHF3aGFjVGtjTHVBRmxzVjV5SDZTQ2dOVElkUVo5UDVNME10UmQzaTFaWHF5aU83cEZTbV9tVHc?oc=5",
+      "source": "FrenchBreaches",
+      "publishedAt": "2026-12-24T15:57:00.000Z",
+      "latestAt": "2026-12-24T15:57:00.000Z",
+      "firstSeenAt": "2026-12-24T16:08:13.332Z",
       "outlets": 1,
       "outletNames": [
-        "MEAWW News"
+        "FrenchBreaches"
       ],
-      "score": 1.02
-    },
-    {
-      "id": "fa74b932fc4a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Use AI Agents to Steal Millions of Bank Records, Passports and Customer Documents",
-      "url": "https://cyberpress.org/ai-agents-fuel-data-theft/",
-      "source": "cyberpress",
-      "publishedAt": "2026-12-23T16:00:00.000Z",
-      "latestAt": "2026-12-23T16:00:00.000Z",
-      "firstSeenAt": "2026-12-24T08:06:43.347Z",
-      "outlets": 1,
-      "outletNames": [
-        "cyberpress"
-      ],
-      "score": 1.02
+      "score": 1
     },
     {
       "id": "193dffcc013b",
@@ -1925,6 +1831,86 @@
         "International Business Times"
       ],
       "score": 1
+    },
+    {
+      "id": "ea5a891b57cd",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Is Yahoo Mail down? Yahoo email outage hits Europe after power failure in Dublin",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTXJSWF93MWZBdUUxTXlaMlhtTkNPdHJoWkx3a3ZsMXlld2hHd05CTWRUYlhkMHV1Y2pjcUVJcTluVnNCY0ZocWNZbGZXQWFkNmJ4amFkOUNmWDBMdlo1a3BvNEZ0MXpXaWNWYXZBR0JvVHF4UUNzeVZ6R29tS0pIVFZ3?oc=5",
+      "source": "Beinsure",
+      "publishedAt": "2026-12-24T15:42:49.000Z",
+      "latestAt": "2026-12-24T15:42:49.000Z",
+      "firstSeenAt": "2026-12-24T16:08:13.332Z",
+      "outlets": 1,
+      "outletNames": [
+        "Beinsure"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "327920d48200",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Update: CGD restores online banking following cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVkpIX185b3ktZDYtak13ZGhrS0g1eWd5akwxN3F5LWduTEFaUjFKSC10US1yUzJjQm1HV3RNaXdpMEVuVUlfZDVyYi11MkMyQmtjY2hJWjM1T2libENObWQ0QVVuZHZHeEs1ZnptUTVDdktvMmc0VGdya2FUU0c1WGxKdFFJU0FHV0YzNUItUTY2SnZnMXdaWE4yVkJWSlZU?oc=5",
+      "source": "Portugal Resident",
+      "publishedAt": "2026-12-24T15:41:13.000Z",
+      "latestAt": "2026-12-24T15:41:13.000Z",
+      "firstSeenAt": "2026-12-24T16:08:13.332Z",
+      "outlets": 1,
+      "outletNames": [
+        "Portugal Resident"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "4b18a0c3109d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ycHZIdEw1c2ZkYmdNYUNnUG9oVzMxOXl6OEduYU1iT3d5TFFUY1N2Y1BCOUIzLUNNMDNhR0V2TVdhQWpyeXJhMmxwN2xLNVFuQnZDR2dHSERBNzA0S0lRVVdqczhDZExFWTFrStIBckFVX3lxTE81OWd5VkdZQjJYQllfWDhHalNIbmNoQjVaQ080NkgyQ3ZfenpGVmxnVWJLa2lXTko1QVdMNHVmaDJqU0hJNDRrS2xfT3kwQVJ1czRHd1VzbFdlc2l3eUI2bzVsekN5YXpBU2h6b2JBNlJjQQ?oc=5",
+      "source": "CyberSecurityNews",
+      "publishedAt": "2026-12-24T15:33:54.000Z",
+      "latestAt": "2026-12-24T15:33:54.000Z",
+      "firstSeenAt": "2026-12-24T16:08:13.332Z",
+      "outlets": 1,
+      "outletNames": [
+        "CyberSecurityNews"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "51a635331d3d",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Storm snarls holiday travel; FAA issues ground stop at all NYC airports",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdHhXZ25aZmhWQmMtLVRsNGhoNUwxb096bGdCeFdKLWczY1BCOHdlZ3NtaWtYYU5LQktsTkd0Y2NHbWNOUHYyWk9OQWMxQ1J1c0doYUpZbDN3SmtmeEZPZjJPS25RTUJvd1pXSUVjb0NqSF9Rb1NyMHdQeUZ2dUwyQzd5UlY?oc=5",
+      "source": "New York Daily News",
+      "publishedAt": "2026-12-24T15:33:40.000Z",
+      "latestAt": "2026-12-24T15:33:40.000Z",
+      "firstSeenAt": "2026-12-24T16:08:13.332Z",
+      "outlets": 1,
+      "outletNames": [
+        "New York Daily News"
+      ],
+      "score": 0.99
+    },
+    {
+      "id": "d7e806202a87",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack: NetWalkerStore customer data stolen after a service provider was hacked",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRzVVRDFkZThDNG1EU2tYbUEwVG8tNEhWWDJPNDM5ZzhhbDZmSHVTYUNSTmM1VS1zYmVSTUxsUUVpMWIwMV9yd2FGdzJiS0xsVWxzZmI2LUoxalBjV29XVnJVVmZ4OUlIRmdwWk9neEJFMVJRRmtUbEd4TjBaci1YX3drQkc5alZBb3lGNnFTbFRDbk1SLVF6OHBGVTVCMk8xdjdZRw?oc=5",
+      "source": "FrenchBreaches",
+      "publishedAt": "2026-12-24T15:29:00.000Z",
+      "latestAt": "2026-12-24T15:29:00.000Z",
+      "firstSeenAt": "2026-12-24T16:08:13.332Z",
+      "outlets": 1,
+      "outletNames": [
+        "FrenchBreaches"
+      ],
+      "score": 0.99
     },
     {
       "id": "326d123de1e7",
