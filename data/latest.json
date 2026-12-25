@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-25T13:41:41.334Z",
+  "buildTime": "2026-12-25T13:56:36.491Z",
   "etDate": "2026-12-25",
-  "etStamp": "2026-12-25 08:41 ET",
+  "etStamp": "2026-12-25 08:56 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -48,13 +48,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1126,
-  "lastSuccessAt": "2026-12-25T13:41:41.334Z",
+  "headlinesRead": 1115,
+  "lastSuccessAt": "2026-12-25T13:56:36.491Z",
   "rollingFallback": false,
   "cats": {
     "grid": 9,
-    "flights": 10,
-    "hacks": 51,
+    "flights": 9,
+    "hacks": 52,
     "sun": 3,
     "weather": 8,
     "earth": 4,
@@ -178,80 +178,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 847,
+      "count": 841,
       "error": null,
-      "lastOkAt": "2026-12-25T13:41:41.334Z"
+      "lastOkAt": "2026-12-25T13:56:36.491Z"
     },
     "bing": {
       "ok": true,
-      "count": 243,
-      "error": null,
-      "lastOkAt": "2026-12-25T13:41:41.334Z"
+      "count": 238,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-25T13:56:36.491Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-24T22:54:14.300Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-25T13:41:41.334Z"
+      "lastOkAt": "2026-12-25T13:56:36.491Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T13:41:41.334Z"
+      "lastOkAt": "2026-12-25T13:56:36.491Z"
     },
     "swpc": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-25T13:41:41.334Z"
+      "lastOkAt": "2026-12-25T13:56:36.491Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T13:41:41.334Z"
+      "lastOkAt": "2026-12-25T13:56:36.491Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T13:41:41.334Z"
+      "lastOkAt": "2026-12-25T13:56:36.491Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T13:41:41.334Z"
+      "lastOkAt": "2026-12-25T13:56:36.491Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T13:41:41.334Z"
+      "lastOkAt": "2026-12-25T13:41:41.334Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T13:41:41.334Z"
+      "lastOkAt": "2026-12-25T13:56:36.491Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T13:41:41.334Z"
+      "lastOkAt": "2026-12-25T13:56:36.491Z"
     }
   },
   "stories": [
@@ -265,7 +266,7 @@
       "publishedAt": "2026-12-24T14:06:36.000Z",
       "latestAt": "2026-12-25T13:20:00.000Z",
       "firstSeenAt": "2026-12-25T00:54:36.679Z",
-      "outlets": 24,
+      "outlets": 25,
       "outletNames": [
         "Howl.link",
         "CTV News",
@@ -290,9 +291,10 @@
         "CP24",
         "Fox 28",
         "WTOV",
-        "MassLive"
+        "MassLive",
+        "Hindustan Times"
       ],
-      "score": 4.58
+      "score": 4.63
     },
     {
       "id": "sig:faa-stop:MCO:2026-12-24",
@@ -558,28 +560,6 @@
       }
     },
     {
-      "id": "e1341097b717",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide",
-      "url": "https://www.ketv.com/article/winter-storm-flooding-outages-northeast-disrupt-flights-nationwide/74792864",
-      "source": "KETV",
-      "publishedAt": "2026-12-24T13:56:13.000Z",
-      "latestAt": "2026-12-25T02:18:43.000Z",
-      "firstSeenAt": "2026-12-25T06:10:36.671Z",
-      "outlets": 5,
-      "outletNames": [
-        "KETV",
-        "WVTM Channel 13",
-        "WLKY",
-        "CNN on MSN",
-        "KSBW Channel 8"
-      ],
-      "score": 3.39,
-      "quiet": true,
-      "quietReason": "headline mentions flooding"
-    },
-    {
       "id": "5d3bbca05f8c",
       "cat": "hacks",
       "kind": "news",
@@ -663,6 +643,24 @@
         "YourStory"
       ],
       "score": 2.58
+    },
+    {
+      "id": "820217200057",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Snow grounds flights at Srinagar airport, all scheduled services cancelled",
+      "url": "https://www.greaterkashmir.com/kashmir/snow-grounds-flights-at-srinagar-airport-all-scheduled-services-cancelled-12946704",
+      "source": "Greater Kashmir",
+      "publishedAt": "2026-12-24T20:43:00.000Z",
+      "latestAt": "2026-12-25T04:52:32.000Z",
+      "firstSeenAt": "2026-12-25T04:25:10.517Z",
+      "outlets": 3,
+      "outletNames": [
+        "Roshan Kashmir",
+        "Kashmir News Observer",
+        "Greater Kashmir"
+      ],
+      "score": 2.25
     },
     {
       "id": "c47f7535d79f",
@@ -934,24 +932,6 @@
       "score": 2.35
     },
     {
-      "id": "820217200057",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Snow grounds flights at Srinagar airport, all scheduled services cancelled",
-      "url": "https://www.greaterkashmir.com/kashmir/snow-grounds-flights-at-srinagar-airport-all-scheduled-services-cancelled-12946704",
-      "source": "Greater Kashmir",
-      "publishedAt": "2026-12-24T20:43:00.000Z",
-      "latestAt": "2026-12-25T04:52:32.000Z",
-      "firstSeenAt": "2026-12-25T04:25:10.517Z",
-      "outlets": 3,
-      "outletNames": [
-        "Roshan Kashmir",
-        "Kashmir News Observer",
-        "Greater Kashmir"
-      ],
-      "score": 2.25
-    },
-    {
       "id": "a77742484b7b",
       "cat": "hacks",
       "kind": "news",
@@ -1220,6 +1200,22 @@
       "score": 1.34
     },
     {
+      "id": "a658bc079145",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Moneris restores two major merchant services after cyberattack as Canadian businesses face continuing payment disruptions before Christmas",
+      "url": "https://www.msn.com/en-ca/news/other/moneris-restores-two-major-merchant-services-after-cyberattack-as-canadian-businesses-face-continuing-payment-disruptions-before-christmas/ar-AA2kkjcr",
+      "source": "Trendonomist on MSN",
+      "publishedAt": "2026-12-25T05:36:40.000Z",
+      "latestAt": "2026-12-25T05:36:40.000Z",
+      "firstSeenAt": "2026-12-25T13:56:36.491Z",
+      "outlets": 1,
+      "outletNames": [
+        "Trendonomist on MSN"
+      ],
+      "score": 1.21
+    },
+    {
       "id": "5d5db685bf82",
       "cat": "hacks",
       "kind": "news",
@@ -1298,6 +1294,22 @@
         "pv magazine Global"
       ],
       "score": 1.05
+    },
+    {
+      "id": "08460a55d836",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "ServiceNow patches critical zero-day vulnerability in AI platform",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0x3a2QtRHVadjNZcUY4c0kwZm1pUGRCWk5mOWllaFJ3TlpHN3U2VEtMOUxRWGhLb0ZlUGhBR1lyOVc1MElGV01QX0ZDZVB3SEh6Z2wtbWNPNlE3clRWNVRiRkxaSjdVR0lSQnNMUHktSVRlV2p0UmZpVzRsOWUzQjZkcUtKUVNIRHlDZjRvZW1UWUpIRng4MVZDNA?oc=5",
+      "source": "SC Media",
+      "publishedAt": "2026-12-25T13:49:16.000Z",
+      "latestAt": "2026-12-25T13:49:16.000Z",
+      "firstSeenAt": "2026-12-25T13:56:36.491Z",
+      "outlets": 1,
+      "outletNames": [
+        "SC Media"
+      ],
+      "score": 1
     },
     {
       "id": "db03c80980ce",
@@ -1800,22 +1812,6 @@
         "SCVNews.com"
       ],
       "score": 1
-    },
-    {
-      "id": "358bdf692a70",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI-Assisted Hackers Target Chipmakers Using Stolen Credentials",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnVy01YV9rOENMck1tS2JlUUZMN3ZJanA1dVMtcWhzdV8xbXlmOWpJV0htZUJXMTBETnlQN3Zjak1TN0E3YXpnRGVDbDM3dDgwNUVFbmt2QTFXUFE?oc=5",
-      "source": "TOKENPOST",
-      "publishedAt": "2026-12-25T12:34:57.000Z",
-      "latestAt": "2026-12-25T12:34:57.000Z",
-      "firstSeenAt": "2026-12-25T12:56:44.755Z",
-      "outlets": 1,
-      "outletNames": [
-        "TOKENPOST"
-      ],
-      "score": 0.99
     },
     {
       "id": "ca097a7c9c9e",
