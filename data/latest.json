@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-25T05:25:17.441Z",
+  "buildTime": "2026-12-25T05:40:15.729Z",
   "etDate": "2026-12-25",
-  "etStamp": "2026-12-25 00:25 ET",
+  "etStamp": "2026-12-25 00:40 ET",
   "score": 71,
   "fired": [
     "flights",
@@ -49,20 +49,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1231,
-  "lastSuccessAt": "2026-12-25T05:25:17.441Z",
+  "headlinesRead": 1043,
+  "lastSuccessAt": "2026-12-25T05:40:15.729Z",
   "rollingFallback": false,
   "cats": {
     "flights": 21,
+    "hacks": 33,
     "earth": 4,
-    "grid": 11,
-    "hacks": 31,
-    "internet": 9,
+    "grid": 10,
+    "internet": 10,
     "sun": 4,
-    "markets": 4,
     "germs": 4,
-    "weather": 8,
-    "ai": 4
+    "weather": 7,
+    "ai": 4,
+    "markets": 3
   },
   "vital": {
     "quake": {
@@ -179,81 +179,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 931,
+      "count": 928,
       "error": null,
-      "lastOkAt": "2026-12-25T05:25:17.441Z"
+      "lastOkAt": "2026-12-25T05:40:15.729Z"
     },
     "bing": {
       "ok": true,
-      "count": 266,
-      "error": null,
-      "lastOkAt": "2026-12-25T05:25:17.441Z"
+      "count": 81,
+      "error": "9 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
+      "lastOkAt": "2026-12-25T05:40:15.729Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-24T22:54:14.300Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-25T05:25:17.441Z"
+      "lastOkAt": "2026-12-25T05:40:15.729Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T05:25:17.441Z"
+      "lastOkAt": "2026-12-25T05:40:15.729Z"
     },
     "swpc": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-25T05:25:17.441Z"
+      "lastOkAt": "2026-12-25T05:40:15.729Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T05:25:17.441Z"
+      "lastOkAt": "2026-12-25T05:40:15.729Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T05:25:17.441Z"
+      "lastOkAt": "2026-12-25T05:40:15.729Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T05:25:17.441Z"
+      "lastOkAt": "2026-12-25T05:40:15.729Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T04:40:06.453Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-25T05:40:15.729Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T05:25:17.441Z"
+      "lastOkAt": "2026-12-25T05:40:15.729Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T05:25:17.441Z"
+      "lastOkAt": "2026-12-25T05:40:15.729Z"
     }
   },
   "stories": [
@@ -327,6 +326,27 @@
       }
     },
     {
+      "id": "3c37e6b72d04",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Card details stolen in major hack on popular Australian label",
+      "url": "https://www.1news.co.nz/2026/12/25/card-details-stolen-in-major-hack-on-popular-australian-label/",
+      "source": "1News",
+      "publishedAt": "2026-12-24T16:00:00.000Z",
+      "latestAt": "2026-12-25T05:19:00.000Z",
+      "firstSeenAt": "2026-12-25T02:09:47.455Z",
+      "outlets": 6,
+      "outletNames": [
+        "1News",
+        "Illawarra Mercury",
+        "The Northern Daily Leader",
+        "The Canberra Times",
+        "AFR",
+        "Australian Financial Review"
+      ],
+      "score": 4.17
+    },
+    {
       "id": "55375639dd36",
       "cat": "earth",
       "kind": "news",
@@ -383,26 +403,6 @@
         "WEAR-TV"
       ],
       "score": 4.02
-    },
-    {
-      "id": "3c37e6b72d04",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Card details stolen in major hack on popular Australian label",
-      "url": "https://www.1news.co.nz/2026/12/25/card-details-stolen-in-major-hack-on-popular-australian-label/",
-      "source": "1News",
-      "publishedAt": "2026-12-24T16:00:00.000Z",
-      "latestAt": "2026-12-25T05:19:00.000Z",
-      "firstSeenAt": "2026-12-25T02:09:47.455Z",
-      "outlets": 5,
-      "outletNames": [
-        "1News",
-        "Illawarra Mercury",
-        "The Northern Daily Leader",
-        "The Canberra Times",
-        "AFR"
-      ],
-      "score": 3.86
     },
     {
       "id": "375693579039",
@@ -692,23 +692,6 @@
       "score": 2
     },
     {
-      "id": "7a6b46d48684",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Taiwan Stocks Plunge on Christmas Eve as TAIEX Sheds Nearly 4%",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVFmWWpqck02b3V2a19nX2l0UTFNaXZuYjJ2Q3ZvTVVCR3FSSXhzeHpSN19yUlFJbFV3Q3FJZS1USHZTUHZIYWc0Ry1zdDVadXNnMkhoNTdfbVNidjMyX29yWmRMSHIzM1RBem5FYlplbHBvQmFzMlI4ajlUYnhBRlAtOElaS3NfbjVrWjJhZURVa3dGMEQzY1dsR05qcW9IYnVBY29OazgzVnVjOE5kbg?oc=5",
-      "source": "Business Upturn",
-      "publishedAt": "2026-12-24T05:29:04.000Z",
-      "latestAt": "2026-12-24T09:31:20.000Z",
-      "firstSeenAt": "2026-12-24T05:36:14.530Z",
-      "outlets": 2,
-      "outletNames": [
-        "Business Upturn",
-        "Vietnam.vn"
-      ],
-      "score": 2
-    },
-    {
       "id": "818bf4a9bbe0",
       "cat": "hacks",
       "kind": "news",
@@ -776,6 +759,24 @@
         "Yahoo"
       ],
       "score": 1.83
+    },
+    {
+      "id": "ce4c7b313bf9",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Spotify down as thousands of users report issues amid outage",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNPalJteGNWemxYUFdHUWpPYkx1azFEdHk5QVRxRTVXM2cyN2VvUGlLeFFVb19BWlRScGN1VkdkSnc3S0lJb042aFVSUEFnWVpoekZfWnRLYTRXUzdwckoyU2FuVVpyenBYN0oxQjhfQ29FcTM1TW5UZk1idHVJdlVKX3BMdmVVVHdDcXdSRQ?oc=5",
+      "source": "inkl",
+      "publishedAt": "2026-12-24T11:44:17.000Z",
+      "latestAt": "2026-12-24T12:52:07.000Z",
+      "firstSeenAt": "2026-12-25T05:40:15.729Z",
+      "outlets": 3,
+      "outletNames": [
+        "inkl",
+        "Digit",
+        "The National Scot"
+      ],
+      "score": 1.81
     },
     {
       "id": "c123f328493a",
@@ -872,7 +873,7 @@
       "url": "https://www.msn.com/en-us/news/other/a-christmas-eve-storm-briefly-grounded-flights-at-nyc-airports-and-wreaked-havoc-on-the-subway/ar-AA2khBjU",
       "source": "Time Out on MSN",
       "publishedAt": "2026-12-24T10:22:00.000Z",
-      "latestAt": "2026-12-24T21:15:39.000Z",
+      "latestAt": "2026-12-24T23:22:40.000Z",
       "firstSeenAt": "2026-12-24T18:53:38.470Z",
       "outlets": 4,
       "outletNames": [
@@ -1354,6 +1355,22 @@
       "quietReason": "headline mentions fire"
     },
     {
+      "id": "d27734018baf",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "The biggest tech outages in recent times as frequency grows amid cyber attacks",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRFdTOU5BVVlnSXVaQ19UeWNFeDdLdGhiTVoxbGNnN3dZVUR2T2dlaVhhUENaT24tZElKY3V6ejlJMTZrWHZGXzBpYV85dy1qZkJETnpEdTR1T2RDTTc0Q1JGYnJXd18tQjdkYlpObllQdzAwSWpRVVFIRkJ5Z0p3MTVIM1U0Y2lUTXhPajQ4ZDN2XzlaRU56NXk4Tk1Ra05KX0M3Szl2LWI4ZjJxNmtzdzlJSENDODlyZDBTZlpRWGJZOXJ1M0dxOXVkWTlEdw?oc=5",
+      "source": "Irish Independent",
+      "publishedAt": "2026-12-25T05:31:00.000Z",
+      "latestAt": "2026-12-25T05:31:00.000Z",
+      "firstSeenAt": "2026-12-25T05:40:15.729Z",
+      "outlets": 1,
+      "outletNames": [
+        "Irish Independent"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "f8f551d38fd3",
       "cat": "weather",
       "kind": "news",
@@ -1691,6 +1708,22 @@
       "score": 1.03
     },
     {
+      "id": "6438c229aebb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Apple AirDrop Flaw Lets Hackers Take Control of iPhones Without User Interaction",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlZzhkN05ZellBWjRpSWlSVWxiYmtQdWd5U0ZGenJfR2U4dE9NNUdwNkpqY1RQR0pmZ2VXcE5EQk1YZzhnRjdDdG5jYS1JUHBYYzE40gFYQVVfeXFMUEhWNFN0aEIyTHNiTjBoMERBT05oc3VQRGR5QjFBSmtZWmpzRWZYRTY5aGlYR3dieEVlbDJnV2hPT0k2ZGloTXJGT0tkeUNuS01jY3dyX1RIQg?oc=5",
+      "source": "GBHackers News",
+      "publishedAt": "2026-12-25T05:24:38.000Z",
+      "latestAt": "2026-12-25T05:24:38.000Z",
+      "firstSeenAt": "2026-12-25T05:40:15.729Z",
+      "outlets": 1,
+      "outletNames": [
+        "GBHackers News"
+      ],
+      "score": 1
+    },
+    {
       "id": "7992ed6e62b3",
       "cat": "flights",
       "kind": "news",
@@ -1767,22 +1800,6 @@
       "outlets": 1,
       "outletNames": [
         "Bloomberg.com"
-      ],
-      "score": 1
-    },
-    {
-      "id": "b12ddf35fbff",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Yahoo Mail outage traced to power failure at Dublin data center",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTHdSNk1ERXVtS0M4eFVUT2dQeDFGZDhxamp3NUtvTjF0UElmSUF3Q1luQm1qMVJDb0U4eDVwbjZaakxVVmNWMDF6ekgwSTdUZzV4ZmFlSEtVbjJaeE9aMUtkY096M3BVTkYtYlZUeFBaYkxhTUFiWVduX04za2JxMFlRTGdMYXhUN1FqSkdGWU9PYTdqeENKMDQwT2F0dzlW?oc=5",
-      "source": "Daily Voice Of Asia",
-      "publishedAt": "2026-12-25T03:41:02.000Z",
-      "latestAt": "2026-12-25T03:41:02.000Z",
-      "firstSeenAt": "2026-12-25T03:55:05.664Z",
-      "outlets": 1,
-      "outletNames": [
-        "Daily Voice Of Asia"
       ],
       "score": 1
     },
@@ -1921,38 +1938,18 @@
       "score": 1
     },
     {
-      "id": "65407677c727",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Tornadoes, damaging winds threaten Chicago area on one of busiest holiday travel days",
-      "url": "https://www.nbcchicago.com/weather/tornadoes-damaging-winds-threaten-chicago-area-on-one-of-busiest-holiday-travel-days/4032387/",
-      "source": "NBC 5 Chicago",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "latestAt": "2026-12-25T05:00:00.000Z",
-      "firstSeenAt": "2026-12-25T05:25:17.441Z",
-      "outlets": 1,
-      "outletNames": [
-        "NBC 5 Chicago"
-      ],
-      "trending": 1000,
-      "trendTerm": "chicago weather",
-      "score": 0.99,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
-    },
-    {
-      "id": "ec14dff1eb37",
+      "id": "a122c6ad9dff",
       "cat": "germs",
       "kind": "news",
-      "title": "Greater crested tern at Port Elliot tests positive to bird flu",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRHamg5UzRpSFZfdXFSaGx5OXVNNEZNRjJWeEROZ0VQOVhyTUxWX1BpUmx4dm04ZUJya3pIMHNhbF9ybmZwWWl2X0p3bE1OSng3clA4VVNCXzBuY21ldEdveVVJaEZfa3lsOFg1a2xUbDQ3bDFQOWpydGFFN3NVUmF2aFN4d2ZOUGZXRGJaeU5RSE9JV3FqeU8xMGUya2tuT00wSEdycnRoVmJkcXlYUEdB?oc=5",
-      "source": "The Victor Harbor Times",
-      "publishedAt": "2026-12-25T04:35:03.000Z",
-      "latestAt": "2026-12-25T04:35:03.000Z",
-      "firstSeenAt": "2026-12-25T04:55:12.711Z",
+      "title": "Bird flu threat: L.A. county issues health order as new cases are tied to live poultry markets",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3FFcGFOVnZ2WnduZ3A5VDdjQ3VKOWltSkREdUJNcnRwdzlNV2lIeEFTU0dNTzBfQ1BPZzhXbHZDWV9pUG1fUTN0QzlYTUFwMW1HOXJkbDNIcXo2dXlVekhyNmljZTZlQmh5WjhXM25weHJKeHNuYjZJeUc1TTVaNEQwRXBHWlhaZzQ2cnc4R1FSa3k4a1R1QmV3bWYtVUZseU9BQ2RVWDkxdFU3djJtVGhsSzhaUHhiRUV4ekdOeVdEVXRwVWprTHVZZUROcWJpbko1OHNDVWlib00?oc=5",
+      "source": "Los Angeles Times",
+      "publishedAt": "2026-12-25T05:02:00.000Z",
+      "latestAt": "2026-12-25T05:02:00.000Z",
+      "firstSeenAt": "2026-12-25T05:40:15.729Z",
       "outlets": 1,
       "outletNames": [
-        "The Victor Harbor Times"
+        "Los Angeles Times"
       ],
       "score": 0.99
     },
