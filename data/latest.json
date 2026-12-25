@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-25T07:40:45.223Z",
+  "buildTime": "2026-12-25T08:10:59.082Z",
   "etDate": "2026-12-25",
-  "etStamp": "2026-12-25 02:40 ET",
+  "etStamp": "2026-12-25 03:10 ET",
   "score": 71,
   "fired": [
     "flights",
@@ -49,13 +49,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1207,
-  "lastSuccessAt": "2026-12-25T07:40:45.223Z",
+  "headlinesRead": 943,
+  "lastSuccessAt": "2026-12-25T08:10:59.082Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 20,
+    "flights": 19,
     "earth": 4,
-    "hacks": 36,
+    "hacks": 37,
     "grid": 11,
     "internet": 8,
     "sun": 4,
@@ -179,20 +179,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 912,
-      "error": null,
-      "lastOkAt": "2026-12-25T07:40:45.223Z"
+      "count": 647,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 20 of 26 queries)",
+      "lastOkAt": "2026-12-25T08:10:59.082Z"
     },
     "bing": {
       "ok": true,
-      "count": 259,
+      "count": 261,
       "error": null,
-      "lastOkAt": "2026-12-25T07:40:45.223Z"
+      "lastOkAt": "2026-12-25T08:10:59.082Z"
     },
     "gdelt": {
       "ok": false,
@@ -202,57 +202,58 @@
     },
     "hn": {
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-25T07:40:45.223Z"
+      "lastOkAt": "2026-12-25T08:10:59.082Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T07:40:45.223Z"
+      "lastOkAt": "2026-12-25T08:10:59.082Z"
     },
     "swpc": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-25T07:40:45.223Z"
+      "lastOkAt": "2026-12-25T08:10:59.082Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T07:40:45.223Z"
+      "lastOkAt": "2026-12-25T08:10:59.082Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T07:40:45.223Z"
+      "lastOkAt": "2026-12-25T08:10:59.082Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T07:40:45.223Z"
+      "lastOkAt": "2026-12-25T08:10:59.082Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T07:40:45.223Z"
+      "lastOkAt": "2026-12-25T07:40:45.223Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T07:40:45.223Z"
+      "lastOkAt": "2026-12-25T08:10:59.082Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T07:40:45.223Z"
+      "lastOkAt": "2026-12-25T08:10:59.082Z"
     }
   },
   "stories": [
@@ -887,26 +888,6 @@
       "score": 3.12,
       "quiet": true,
       "quietReason": "headline mentions flooding"
-    },
-    {
-      "id": "1347c2720b41",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Christmas storms are forcing FAA ground stops across the Northeast",
-      "url": "https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12",
-      "source": "Insider",
-      "publishedAt": "2026-12-24T07:57:00.000Z",
-      "latestAt": "2026-12-24T19:24:53.000Z",
-      "firstSeenAt": "2026-12-24T16:53:17.389Z",
-      "outlets": 5,
-      "outletNames": [
-        "Insider",
-        "Yahoo Life UK",
-        "Business Insider",
-        "Business Insider Africa",
-        "AOL"
-      ],
-      "score": 2.83
     },
     {
       "id": "ae6fdc81b808",
@@ -1798,6 +1779,22 @@
         "The Independent"
       ],
       "score": 1.03
+    },
+    {
+      "id": "4ec08705b917",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack exposes data of 1.1M people at Singapore health group",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlQ0ZjJrV3FNQTlRY2tDNmtQTTliVUE2R3RiN25UZzRZekJlemx3cmZ3UGhrMVJybjF4RGNjNF9Zd0c3ejFjZXppQVpwUnVXVGNMbnpobkp2VUUzWGRONnRMaDRjNE1TbzkwcXR3eVRRQ21BcjBaQ0Nlakp0TFI3eHhZZmRoM0ZYaG5CYllZaThFT0VFTlZfa2NVSGs1SWlaZi04N09mYnlGekFp?oc=5",
+      "source": "Yeni Safak English",
+      "publishedAt": "2026-12-25T07:55:19.000Z",
+      "latestAt": "2026-12-25T07:55:19.000Z",
+      "firstSeenAt": "2026-12-25T08:10:59.082Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yeni Safak English"
+      ],
+      "score": 1
     },
     {
       "id": "e206aa82d705",
