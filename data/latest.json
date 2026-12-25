@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-25T09:10:59.268Z",
+  "buildTime": "2026-12-25T09:26:14.397Z",
   "etDate": "2026-12-25",
-  "etStamp": "2026-12-25 04:10 ET",
+  "etStamp": "2026-12-25 04:26 ET",
   "score": 71,
   "fired": [
     "flights",
@@ -49,18 +49,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 389,
-  "lastSuccessAt": "2026-12-25T09:10:59.268Z",
+  "headlinesRead": 297,
+  "lastSuccessAt": "2026-12-25T09:26:14.397Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 17,
-    "hacks": 39,
-    "grid": 9,
+    "flights": 16,
+    "hacks": 38,
+    "grid": 10,
     "internet": 8,
     "sun": 4,
     "weather": 6,
     "earth": 4,
-    "germs": 6,
+    "germs": 7,
     "ai": 4,
     "markets": 3
   },
@@ -142,8 +142,8 @@
         {
           "id": "coinbase",
           "name": "Coinbase",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "minor",
+          "description": "Partially Degraded Service"
         }
       ],
       "unreachable": 0
@@ -184,57 +184,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 98,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 6 of 26 queries)",
-      "lastOkAt": "2026-12-25T09:10:59.268Z"
+      "count": 6,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
+      "lastOkAt": "2026-12-25T09:26:14.397Z"
     },
     "bing": {
       "ok": true,
       "count": 256,
       "error": null,
-      "lastOkAt": "2026-12-25T09:10:59.268Z"
+      "lastOkAt": "2026-12-25T09:26:14.397Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-24T22:54:14.300Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-25T09:10:59.268Z"
+      "lastOkAt": "2026-12-25T09:26:14.397Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T09:10:59.268Z"
+      "lastOkAt": "2026-12-25T09:26:14.397Z"
     },
     "swpc": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-25T09:10:59.268Z"
+      "lastOkAt": "2026-12-25T09:26:14.397Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T09:10:59.268Z"
+      "lastOkAt": "2026-12-25T09:26:14.397Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T09:10:59.268Z"
+      "lastOkAt": "2026-12-25T09:26:14.397Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T09:10:59.268Z"
+      "lastOkAt": "2026-12-25T09:26:14.397Z"
     },
     "x": {
       "ok": true,
@@ -247,13 +247,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T09:10:59.268Z"
+      "lastOkAt": "2026-12-25T09:26:14.397Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T09:10:59.268Z"
+      "lastOkAt": "2026-12-25T09:26:14.397Z"
     }
   },
   "stories": [
@@ -654,23 +654,6 @@
       "score": 2.48
     },
     {
-      "id": "6ea4787f067e",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Brian Windhorst calls out 76ers star LeBron James for major failure with Lakers fans compared to Luka Doncic",
-      "url": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-brian-windhorst-calls-out-lebron-james-major-failure-with-la-fans-compared-luka-doncic",
-      "source": "ClutchPoints",
-      "publishedAt": "2026-12-24T09:14:00.000Z",
-      "latestAt": "2026-12-24T10:13:00.000Z",
-      "firstSeenAt": "2026-12-24T17:38:27.268Z",
-      "outlets": 2,
-      "outletNames": [
-        "ClutchPoints",
-        "Yahoo Sports"
-      ],
-      "score": 2.41
-    },
-    {
       "id": "565dc9179852",
       "cat": "grid",
       "kind": "news",
@@ -859,6 +842,22 @@
       "score": 1.4
     },
     {
+      "id": "8de04cf1800a",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Yahoo Mail Down: Thousands Unable To Log In Or Access Emails In Major Outage",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOanI0c1FnZGFHM3JlbEZNOHdfYVFyWHM2d1ZoQmNZVFRXeVk2Q1B5aVNyckM1R0xVb1gzLUo5Rk9UOUUwZllJaUs0NVBtTGxtNzlRWnEwWFIwcjBkQk1pV3VTWUwtbXJ2dTI4ZTNZZU44TVVldUtSS1JNTGJwY0o5Mm52Qi05LXlmTG1aaTFxWU84ZHJsSTZScHFIaFZjWjhzVnEySzhRR3l1QTNfWTJEOGp3X1EzT3N3LWVKWFA5N07SAcYBQVVfeXFMTS1Pa09faUFyQmdtTUtMcTlNbmg2Rmp1QUN5ampzVFJURzdPRV9qZTMzaFowbmZOdnlvVXBRS1l2V3Jia1J0ZTBndjEwT2lVR3hnX01hZnlBYTRUd25tZ05EMFVrVVdaYXhqRmVBZlA1bjBtelpleUt4UlFhcDdmMVk4T0tFS3lwQlFlMXRzUjdzcTRMWFhrOWNPOFpGNWc3d2NwanhsLWFNdVdKZ1NHQm9CTXN4Z01HeEJIay1WcXluUHJxNlNB?oc=5",
+      "source": "News18",
+      "publishedAt": "2026-12-24T11:30:17.000Z",
+      "latestAt": "2026-12-24T11:30:17.000Z",
+      "firstSeenAt": "2026-12-24T11:37:24.319Z",
+      "outlets": 1,
+      "outletNames": [
+        "News18"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "e1341097b717",
       "cat": "flights",
       "kind": "news",
@@ -898,6 +897,26 @@
       "score": 2.57
     },
     {
+      "id": "90bc3b1ef8db",
+      "cat": "flights",
+      "kind": "news",
+      "title": "2026 Tech Outages: Flights, Payments, Emails Halted Repeatedly",
+      "url": "https://money.rediff.com/news/market/2026-tech-outages-flights-payments-emails-halted-repeatedly/60793220261225",
+      "source": "Rediff Money",
+      "publishedAt": "2026-12-24T16:09:00.000Z",
+      "latestAt": "2026-12-25T08:53:19.000Z",
+      "firstSeenAt": "2026-12-25T08:55:55.352Z",
+      "outlets": 5,
+      "outletNames": [
+        "Rediff Money",
+        "Mint",
+        "Livemint",
+        "Mathrubhumi English",
+        "The Economic Times on MSN"
+      ],
+      "score": 2.39
+    },
+    {
       "id": "385c4422a813",
       "cat": "hacks",
       "kind": "news",
@@ -932,62 +951,6 @@
         "Greater Kashmir"
       ],
       "score": 2.25
-    },
-    {
-      "id": "f0e385dc848c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Bank of India suspends digital services amid cyberattack attempts; SBI Life reports incident",
-      "url": "https://www.hindustantimes.com/india-news/bank-of-india-suspends-digital-services-amid-cyberattack-attempts-sbi-life-reports-incident-101798159425560.html",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-24T09:25:00.000Z",
-      "latestAt": "2026-12-25T02:10:00.000Z",
-      "firstSeenAt": "2026-12-25T01:39:42.612Z",
-      "outlets": 4,
-      "outletNames": [
-        "Hindustan Times",
-        "Times Now on MSN",
-        "The Hindu BusinessLine",
-        "TradingView"
-      ],
-      "score": 2.19
-    },
-    {
-      "id": "90bc3b1ef8db",
-      "cat": "flights",
-      "kind": "news",
-      "title": "2026 Tech Outages: Flights, Payments, Emails Halted Repeatedly",
-      "url": "https://money.rediff.com/news/market/2026-tech-outages-flights-payments-emails-halted-repeatedly/60793220261225",
-      "source": "Rediff Money",
-      "publishedAt": "2026-12-24T16:09:00.000Z",
-      "latestAt": "2026-12-25T08:53:19.000Z",
-      "firstSeenAt": "2026-12-25T08:55:55.352Z",
-      "outlets": 4,
-      "outletNames": [
-        "Rediff Money",
-        "Mint",
-        "Livemint",
-        "Mathrubhumi English"
-      ],
-      "score": 2.16
-    },
-    {
-      "id": "89e60f74c0de",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Ground stop lifted, but flight nightmares persist amid Christmas Eve storm",
-      "url": "https://www.nydailynews.com/2026/12/24/christmas-eve-storm-nyc-flights-travel/",
-      "source": "New York Daily News",
-      "publishedAt": "2026-12-24T09:12:00.000Z",
-      "latestAt": "2026-12-24T18:44:00.000Z",
-      "firstSeenAt": "2026-12-24T19:08:38.917Z",
-      "outlets": 3,
-      "outletNames": [
-        "New York Daily News",
-        "Yahoo",
-        "Hanford Sentinel"
-      ],
-      "score": 2.16
     },
     {
       "id": "77bcc629aab9",
@@ -1057,23 +1020,6 @@
         "Latest news from Azerbaijan"
       ],
       "score": 1.95
-    },
-    {
-      "id": "2630deda01b2",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "French Interior Ministry Targeted by Cyberattack on Phone System",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1cyWmczNnhGYWwycUVEMlkyWHpyTzZsZmMtdzNTWnZnTlhaZ1d0emFtVXEyZ1lsOXpfMjZObVp2MS1aalZ5MUphd2x6WDhMSWh2UklFaEp5dkt3NlB2aHZkcjBOSEdmeEtDLU9xalVleGxWeGtBREFUUXo2Qzh1Z09adnBHZmZ1Mmlac3RvZTgwb0F0LVZmZlB3RUtUZURwN0dQeTlEUXRFMFZKSzdZZE5jNzBvZw?oc=5",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-24T09:21:47.000Z",
-      "latestAt": "2026-12-24T11:38:00.000Z",
-      "firstSeenAt": "2026-12-24T11:52:36.779Z",
-      "outlets": 2,
-      "outletNames": [
-        "Bloomberg.com",
-        "Breakingthenews.net"
-      ],
-      "score": 1.92
     },
     {
       "id": "39a006c488d0",
@@ -1157,23 +1103,6 @@
       "outletNames": [
         "NewsNation",
         "Yahoo"
-      ],
-      "score": 1.73
-    },
-    {
-      "id": "c951b19ec624",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Read the conversations between hackers and AI agents as they execute cyberattacks",
-      "url": "https://www.businessinsider.com/ai-agents-hackers-conversations-cyberattacks-microsoft-2026-12",
-      "source": "Insider",
-      "publishedAt": "2026-12-24T09:26:00.000Z",
-      "latestAt": "2026-12-24T17:26:00.000Z",
-      "firstSeenAt": "2026-12-24T17:38:27.268Z",
-      "outlets": 2,
-      "outletNames": [
-        "Insider",
-        "Business Insider"
       ],
       "score": 1.73
     },
@@ -1309,22 +1238,6 @@
       "outlets": 1,
       "outletNames": [
         "The Economic Times"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "8de04cf1800a",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Yahoo Mail Down: Thousands Unable To Log In Or Access Emails In Major Outage",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOanI0c1FnZGFHM3JlbEZNOHdfYVFyWHM2d1ZoQmNZVFRXeVk2Q1B5aVNyckM1R0xVb1gzLUo5Rk9UOUUwZllJaUs0NVBtTGxtNzlRWnEwWFIwcjBkQk1pV3VTWUwtbXJ2dTI4ZTNZZU44TVVldUtSS1JNTGJwY0o5Mm52Qi05LXlmTG1aaTFxWU84ZHJsSTZScHFIaFZjWjhzVnEySzhRR3l1QTNfWTJEOGp3X1EzT3N3LWVKWFA5N07SAcYBQVVfeXFMTS1Pa09faUFyQmdtTUtMcTlNbmg2Rmp1QUN5ampzVFJURzdPRV9qZTMzaFowbmZOdnlvVXBRS1l2V3Jia1J0ZTBndjEwT2lVR3hnX01hZnlBYTRUd25tZ05EMFVrVVdaYXhqRmVBZlA1bjBtelpleUt4UlFhcDdmMVk4T0tFS3lwQlFlMXRzUjdzcTRMWFhrOWNPOFpGNWc3d2NwanhsLWFNdVdKZ1NHQm9CTXN4Z01HeEJIay1WcXluUHJxNlNB?oc=5",
-      "source": "News18",
-      "publishedAt": "2026-12-24T11:30:17.000Z",
-      "latestAt": "2026-12-24T11:30:17.000Z",
-      "firstSeenAt": "2026-12-24T11:37:24.319Z",
-      "outlets": 1,
-      "outletNames": [
-        "News18"
       ],
       "score": 1.4
     },
@@ -1979,6 +1892,56 @@
       "score": 0.95
     },
     {
+      "id": "444fe7bccdeb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Binance Hack: $4.8M TRX Traced to HitBTC, Investigator Says Exchange Now Works Like a Mixer",
+      "url": "https://www.cryptotimes.io/2026/12/25/binance-hack-4-8m-trx-traced-to-hitbtc-investigator-says-exchange-now-works-like-a-mixer/",
+      "source": "The Crypto Times",
+      "publishedAt": "2026-12-25T00:58:00.000Z",
+      "latestAt": "2026-12-25T00:58:00.000Z",
+      "firstSeenAt": "2026-12-25T09:26:14.397Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Crypto Times"
+      ],
+      "score": 0.86
+    },
+    {
+      "id": "e6ac4882b061",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Families forced to evacuate Christmas experience following power cut",
+      "url": "https://www.msn.com/en-za/news/other/families-forced-to-evacuate-christmas-experience-following-power-cut/ar-AA2kj9SU",
+      "source": "Daily Mail on MSN",
+      "publishedAt": "2026-12-25T00:29:53.000Z",
+      "latestAt": "2026-12-25T00:29:53.000Z",
+      "firstSeenAt": "2026-12-25T09:26:14.397Z",
+      "outlets": 1,
+      "outletNames": [
+        "Daily Mail on MSN"
+      ],
+      "score": 0.85,
+      "quiet": true,
+      "quietReason": "headline mentions evacuate"
+    },
+    {
+      "id": "824f66032394",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Over 160 Rajasthan Government Websites Go Offline After Cyberattack Threat",
+      "url": "https://www.ndtv.com/india-news/over-160-rajasthan-government-websites-go-offline-after-cyberattack-threat-12511527",
+      "source": "NDTV",
+      "publishedAt": "2026-12-25T00:08:00.000Z",
+      "latestAt": "2026-12-25T00:08:00.000Z",
+      "firstSeenAt": "2026-12-25T09:26:14.397Z",
+      "outlets": 1,
+      "outletNames": [
+        "NDTV"
+      ],
+      "score": 0.84
+    },
+    {
       "id": "a3bb9e5708e0",
       "cat": "markets",
       "kind": "news",
@@ -1993,6 +1956,38 @@
         "Hunker on MSN"
       ],
       "score": 0.84
+    },
+    {
+      "id": "ba67b7c8a157",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Second recall issued over protein pudding with possible glass fragments",
+      "url": "https://www.msn.com/en-us/news/other/second-recall-issued-over-protein-pudding-with-possible-glass-fragments/ar-AA2kjaYg",
+      "source": "The Cool Down on MSN",
+      "publishedAt": "2026-12-24T21:53:00.000Z",
+      "latestAt": "2026-12-24T21:53:00.000Z",
+      "firstSeenAt": "2026-12-25T09:26:14.397Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Cool Down on MSN"
+      ],
+      "score": 0.81
+    },
+    {
+      "id": "1678d2d15a05",
+      "cat": "internet",
+      "kind": "news",
+      "title": "India’s undersea cable diplomacy: Critical initiative in data geopolitics",
+      "url": "https://www.hindustantimes.com/ht-insight/governance/indias-undersea-cable-diplomacy-critical-initiative-in-data-geopolitics-101798021605105.html",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-24T19:29:00.000Z",
+      "latestAt": "2026-12-24T19:29:00.000Z",
+      "firstSeenAt": "2026-12-25T09:26:14.397Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hindustan Times"
+      ],
+      "score": 0.77
     },
     {
       "id": "fcd8d847fd7f",
