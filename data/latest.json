@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-25T13:11:30.475Z",
+  "buildTime": "2026-12-25T13:26:42.322Z",
   "etDate": "2026-12-25",
-  "etStamp": "2026-12-25 08:11 ET",
+  "etStamp": "2026-12-25 08:26 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -48,12 +48,12 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1123,
-  "lastSuccessAt": "2026-12-25T13:11:30.475Z",
+  "headlinesRead": 1057,
+  "lastSuccessAt": "2026-12-25T13:26:42.322Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 11,
-    "grid": 11,
+    "grid": 12,
+    "flights": 10,
     "hacks": 49,
     "sun": 3,
     "weather": 7,
@@ -183,15 +183,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 843,
-      "error": null,
-      "lastOkAt": "2026-12-25T13:11:30.475Z"
+      "count": 779,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 21 of 26 queries)",
+      "lastOkAt": "2026-12-25T13:26:42.322Z"
     },
     "bing": {
       "ok": true,
-      "count": 244,
+      "count": 242,
       "error": null,
-      "lastOkAt": "2026-12-25T13:11:30.475Z"
+      "lastOkAt": "2026-12-25T13:26:42.322Z"
     },
     "gdelt": {
       "ok": false,
@@ -203,37 +203,37 @@
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-25T13:11:30.475Z"
+      "lastOkAt": "2026-12-25T13:26:42.322Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T13:11:30.475Z"
+      "lastOkAt": "2026-12-25T13:26:42.322Z"
     },
     "swpc": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-25T13:11:30.475Z"
+      "lastOkAt": "2026-12-25T13:26:42.322Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T13:11:30.475Z"
+      "lastOkAt": "2026-12-25T13:26:42.322Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T13:11:30.475Z"
+      "lastOkAt": "2026-12-25T13:26:42.322Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T13:11:30.475Z"
+      "lastOkAt": "2026-12-25T13:26:42.322Z"
     },
     "x": {
       "ok": true,
@@ -246,16 +246,55 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T13:11:30.475Z"
+      "lastOkAt": "2026-12-25T13:26:42.322Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T13:11:30.475Z"
+      "lastOkAt": "2026-12-25T13:26:42.322Z"
     }
   },
   "stories": [
+    {
+      "id": "32b2c9ec775c",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Thousands of Mass. customers without power on Christmas Day after storm",
+      "url": "https://www.masslive.com/news/2026/12/thousands-of-mass-customers-without-power-on-christmas-day-after-storm.html",
+      "source": "MassLive",
+      "publishedAt": "2026-12-24T14:06:36.000Z",
+      "latestAt": "2026-12-25T12:15:40.000Z",
+      "firstSeenAt": "2026-12-25T00:54:36.679Z",
+      "outlets": 24,
+      "outletNames": [
+        "Howl.link",
+        "CTV News",
+        "KTUL",
+        "KIRO 7 News Seattle",
+        "WHP Harrisburg",
+        "WFMZ.com",
+        "Boston 25 News",
+        "fox56.com",
+        "WKEF",
+        "Yahoo",
+        "SSBCrack",
+        "KOMO",
+        "Nacionale",
+        "WPEC",
+        "WEAR-TV",
+        "NewsBreak: Local News & Alerts",
+        "WABI",
+        "cwibc.co.id",
+        "newscentermaine.com",
+        "NewsCord",
+        "CP24",
+        "Fox 28",
+        "WTOV",
+        "MassLive"
+      ],
+      "score": 4.58
+    },
     {
       "id": "sig:faa-stop:MCO:2026-12-24",
       "cat": "flights",
@@ -324,43 +363,6 @@
         "nationwide": false,
         "reason": "wind"
       }
-    },
-    {
-      "id": "32b2c9ec775c",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Thousands without power across Pennsylvania as crews respond to storm outages",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaGxwVlBBc3FjSzc5dmd1QTFqQ0JpTkpwOGRmX04zQU5HSWgybFRueDBsNXJuTmdPOTFPZ0czOFVlZ01JVkxtd1p5NUk4RFQ2TVg2dU1TVGhRSWd3bVZ4UEx2cEotcHAzZDBpc2Q1ZjVFZG5BS3ZXemhUVlR4Sm9CR3pWVkVhTkxzYXp5aW1aSDRYLS1MYXpFc3FXMnJiNDRXWXo3QVNaUldiSlNiNDcwbENR?oc=5",
-      "source": "KTUL",
-      "publishedAt": "2026-12-24T14:06:36.000Z",
-      "latestAt": "2026-12-25T12:15:40.000Z",
-      "firstSeenAt": "2026-12-25T00:54:36.679Z",
-      "outlets": 22,
-      "outletNames": [
-        "Howl.link",
-        "CTV News",
-        "KTUL",
-        "KIRO 7 News Seattle",
-        "WHP Harrisburg",
-        "WFMZ.com",
-        "Boston 25 News",
-        "fox56.com",
-        "WKEF",
-        "Yahoo",
-        "SSBCrack",
-        "KOMO",
-        "Nacionale",
-        "WPEC",
-        "WEAR-TV",
-        "NewsBreak: Local News & Alerts",
-        "WABI",
-        "cwibc.co.id",
-        "newscentermaine.com",
-        "NewsCord",
-        "CP24",
-        "Fox 28"
-      ],
-      "score": 4.48
     },
     {
       "id": "3c37e6b72d04",
@@ -557,29 +559,6 @@
       }
     },
     {
-      "id": "sig:faa-stop:LGA:2026-12-24",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at LGA (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-24T13:22:44.236Z",
-      "latestAt": "2026-12-24T13:22:44.236Z",
-      "firstSeenAt": "2026-12-24T13:22:44.236Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "LGA",
-        "hub": true,
-        "nationwide": false,
-        "reason": "wind"
-      }
-    },
-    {
       "id": "e1341097b717",
       "cat": "flights",
       "kind": "news",
@@ -633,7 +612,7 @@
       "publishedAt": "2026-12-24T14:26:00.000Z",
       "latestAt": "2026-12-25T11:36:00.000Z",
       "firstSeenAt": "2026-12-25T06:55:38.268Z",
-      "outlets": 8,
+      "outlets": 9,
       "outletNames": [
         "Reuters",
         "The Kansas City Star",
@@ -642,9 +621,10 @@
         "The News Tribune",
         "The News & Observer",
         "Firstpost",
-        "The Independent"
+        "The Independent",
+        "Digital Trends"
       ],
-      "score": 2.9
+      "score": 3.02
     },
     {
       "id": "9524e5db866f",
@@ -662,6 +642,27 @@
         "News24"
       ],
       "score": 2.73
+    },
+    {
+      "id": "90bc3b1ef8db",
+      "cat": "flights",
+      "kind": "news",
+      "title": "2026 Tech Outages: Flights, Payments, Emails Halted Repeatedly",
+      "url": "https://money.rediff.com/news/market/2026-tech-outages-flights-payments-emails-halted-repeatedly/60793220261225",
+      "source": "Rediff Money",
+      "publishedAt": "2026-12-24T16:09:00.000Z",
+      "latestAt": "2026-12-25T08:53:19.000Z",
+      "firstSeenAt": "2026-12-25T08:55:55.352Z",
+      "outlets": 6,
+      "outletNames": [
+        "Rediff Money",
+        "Mint",
+        "Livemint",
+        "Mathrubhumi English",
+        "The Economic Times on MSN",
+        "YourStory"
+      ],
+      "score": 2.58
     },
     {
       "id": "f04e338c775a",
@@ -722,7 +723,7 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdmVLeVB5MHBHTDQzRHltWkpxOTVPczBhaURIdHdDZ3BpQ21pRVpmSlJ6YWJNQmJfemRYelBWZnRkWVNwdjFXTk1mdUFBZzZWNGVTNkotdzNHTWpYalZMeTAwNzBXRjVZZWplV2FBU0xsNEFtYi1ZOGo5RVhndHF5UXdvOHdGeVdDdHRCZllkWHFGdEnSAaABQVVfeXFMTndHdEVWV0JWb2laSmRnNDBNVFpiREQ0Z0E2WGpTbzU5eFBIUndXNVlYZjNCTEVJbzBWbTNtU1FuS2NCU3BNaHluRWlaQlVSRm1kQmNybWFza1pEWTRIMGYzNzR5bWVyM0hLQjRMVUpIVExZSW5faDJFeFFibmd0SlFwcGd6TTJHWklQaEI1LTBNYjM3VEY2dVFCeVRzbS1NRw?oc=5",
       "source": "DT Next",
       "publishedAt": "2026-12-24T17:10:13.000Z",
-      "latestAt": "2026-12-25T07:20:33.000Z",
+      "latestAt": "2026-12-25T09:19:57.000Z",
       "firstSeenAt": "2026-12-25T07:25:48.930Z",
       "outlets": 2,
       "outletNames": [
@@ -812,6 +813,22 @@
       "score": 1.14
     },
     {
+      "id": "42216153cb5f",
+      "cat": "grid",
+      "kind": "news",
+      "title": "More than 16,000 without power in Mass. on Christmas morning after powerful storm",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY0RraDNlU0c1OVpYQy1pNnZRWkhaUk40dkVyQldQbEZvdDg4MEMwby1GaGxvMFlmVFZMTTR6eGRHMXpmbkpVU2MxaW5Qa29Ub1ZVd0lFemw3RkYxb2hJV1VXa1BUNlQwVGVrOHBnaHpXc0Nmc2FYeXo3QXJyNlBwVDZBNHoyNWNxUHVtNFlibjc4SVA1ZElPeXI2OXBPd3B1TENaT2NQZDQ3MTNVZ0JfV18zUkdBSkhiS3NfZFZWMllTYjFpWTBkVklkX0tuZGRqVUJuRnItMU3SAewBQVVfeXFMTTN4U25zbC0zN21hbmhKdXJYcG5zMy1NY1ZaTTRnQmlPZHJmUGp1STdwUkxGdEU2bG5KVElwXzcwb0w5YXBTUVNzTExBTkJpQWR4enpsWldDd0hkMGUzUXE2Y1l0REloTG0xWm96VEdDZWFyaHAwN2Zvbjc0ZE1OZ0tFMVpzUnVtOFBOVjNTUndvWUU5R09Jc1VVc3ZRdDBKNDFSdWVHbHAzVEc5NE93T2x0VHJYYWtVWWtMSmVXVE5oTXNXMTBNY0hZanVEcnloS0lodGphV0tGOHRTeEZNMmo3SUlhZUlrSi0ydEQ?oc=5",
+      "source": "Boston 25 News",
+      "publishedAt": "2026-12-25T13:19:27.000Z",
+      "latestAt": "2026-12-25T13:19:27.000Z",
+      "firstSeenAt": "2026-12-25T13:26:42.322Z",
+      "outlets": 1,
+      "outletNames": [
+        "Boston 25 News"
+      ],
+      "score": 1
+    },
+    {
       "id": "ab791eaea3c5",
       "cat": "germs",
       "kind": "news",
@@ -844,22 +861,6 @@
       "score": 1
     },
     {
-      "id": "4b69825d1678",
-      "cat": "grid",
-      "kind": "news",
-      "title": "16,000 West Aussies left without power on Christmas Day",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaXJBN25OekhmbU13RXpIa2Z2NXFwQXRJdk1MUTdVaWRwOF82UGQ4MVg5aE41NVFjYkZienQ5cTd5NGJ4eGJoM290Sm9ydm5qcC1NTWVldTNSaFZtb3JqS3d2YjZLdkxBTGZsV1RJcjk2N21EYlV6b0JWVU5aSk5jYy1rZWduRXB5eElPWEM4M09TWjlsR1JGQWFIMnpodEdyT1RuR2g1TDB0ZER5RHY2YnhoZUpyeFI2RlZpd0h5U09BLU5IYnRfdDVtR0Q?oc=5",
-      "source": "PerthNow",
-      "publishedAt": "2026-12-25T10:21:00.000Z",
-      "latestAt": "2026-12-25T10:21:00.000Z",
-      "firstSeenAt": "2026-12-25T10:26:08.694Z",
-      "outlets": 1,
-      "outletNames": [
-        "PerthNow"
-      ],
-      "score": 1
-    },
-    {
       "id": "7e79b542539e",
       "cat": "hacks",
       "kind": "news",
@@ -874,27 +875,6 @@
         "Bloomberg.com",
         "Anadolu Ajansı",
         "Latest news from Azerbaijan"
-      ],
-      "score": 2.58
-    },
-    {
-      "id": "90bc3b1ef8db",
-      "cat": "flights",
-      "kind": "news",
-      "title": "2026 Tech Outages: Flights, Payments, Emails Halted Repeatedly",
-      "url": "https://money.rediff.com/news/market/2026-tech-outages-flights-payments-emails-halted-repeatedly/60793220261225",
-      "source": "Rediff Money",
-      "publishedAt": "2026-12-24T16:09:00.000Z",
-      "latestAt": "2026-12-25T08:53:19.000Z",
-      "firstSeenAt": "2026-12-25T08:55:55.352Z",
-      "outlets": 6,
-      "outletNames": [
-        "Rediff Money",
-        "Mint",
-        "Livemint",
-        "Mathrubhumi English",
-        "The Economic Times on MSN",
-        "YourStory"
       ],
       "score": 2.58
     },
@@ -1303,6 +1283,22 @@
       "score": 1.05
     },
     {
+      "id": "cab77c8b0745",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "48-hour data breach reporting rule needed to counter AI attacks, official says",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaTJXSTZJUklUQ1lRNHBDRTlzcVc0V0FCallQdEZPLXRsSVZZR2MzYjRVamN1SWx3QXBIeWE1N2pUMTFhQldDaTgtX3dPeUJCaTRCbllWVXhuM01HRnRqSFN1aWVlMk8wV0pEdnlnX0JBMk5Tb2JmbXRtb0tmZlYxa2R2MTB0eDBhMHZTYTJfRUpBWkl6QzRTSVNueHVIS04temhQZG04VjNzWGhsWldyQ2NUNXNaSXg1aTdNenI2RHJrQnB3bHV3OW81UUxxYXFPODBCSVJHWQ?oc=5",
+      "source": "The Star",
+      "publishedAt": "2026-12-25T13:11:00.000Z",
+      "latestAt": "2026-12-25T13:11:00.000Z",
+      "firstSeenAt": "2026-12-25T13:26:42.322Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Star"
+      ],
+      "score": 1
+    },
+    {
       "id": "1155dd25efe1",
       "cat": "hacks",
       "kind": "news",
@@ -1495,6 +1491,22 @@
       "score": 1
     },
     {
+      "id": "4b69825d1678",
+      "cat": "grid",
+      "kind": "news",
+      "title": "16,000 West Aussies left without power on Christmas Day",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaXJBN25OekhmbU13RXpIa2Z2NXFwQXRJdk1MUTdVaWRwOF82UGQ4MVg5aE41NVFjYkZienQ5cTd5NGJ4eGJoM290Sm9ydm5qcC1NTWVldTNSaFZtb3JqS3d2YjZLdkxBTGZsV1RJcjk2N21EYlV6b0JWVU5aSk5jYy1rZWduRXB5eElPWEM4M09TWjlsR1JGQWFIMnpodEdyT1RuR2g1TDB0ZER5RHY2YnhoZUpyeFI2RlZpd0h5U09BLU5IYnRfdDVtR0Q?oc=5",
+      "source": "PerthNow",
+      "publishedAt": "2026-12-25T10:21:00.000Z",
+      "latestAt": "2026-12-25T10:21:00.000Z",
+      "firstSeenAt": "2026-12-25T10:26:08.694Z",
+      "outlets": 1,
+      "outletNames": [
+        "PerthNow"
+      ],
+      "score": 1
+    },
+    {
       "id": "0ef18e28a3af",
       "cat": "hacks",
       "kind": "news",
@@ -1566,7 +1578,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE5fSkdGYk5hdngxbm1DeDFjZmdfbjY4cXN1dldFVU5ncG1kcFRKZUJjbjZ4azFlWXFrbG5qOXNCQU1wQmhPRkhXUGR4WVNkaGdacHg1VjhmeVdyMi1VVzVIeFN5d0xkN0M3eFdLMGkzSUM1cTAtNDRHa3I4VG0tU2tjdXdOZW40WTdMZVFpcU9PX2JqSG9TQzVXanJGS2p3dS15MzZNTUJnaTBRNG9qVg?oc=5",
       "source": "Security Boulevard",
       "publishedAt": "2026-12-25T07:18:45.000Z",
-      "latestAt": "2026-12-25T07:18:45.000Z",
+      "latestAt": "2026-12-25T07:22:32.000Z",
       "firstSeenAt": "2026-12-25T07:25:48.930Z",
       "outlets": 1,
       "outletNames": [
@@ -1837,22 +1849,6 @@
       "score": 0.99
     },
     {
-      "id": "ea0776efc32e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack hits Japan government portal, exposes data of 300,000 users",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWG1Oc1hHY2ViVjFkdXJYLW5qME9yNDJvRWRvVjl6Sm95WDFISmNsTklmQVhsYnVhdFhlMGZLZDFrXzFXZklrTnpqRjFnWElSUlNxTlFiYUdaQ0lFOUdaWjlyYjE4R215T1VCMTdTTVlxNTdndzBuUVNMUy1Qc1dnQWxubHcyRkNGbVEtdWZxUUpWdw?oc=5",
-      "source": "The Sun Nigeria",
-      "publishedAt": "2026-12-25T11:41:54.000Z",
-      "latestAt": "2026-12-25T11:41:54.000Z",
-      "firstSeenAt": "2026-12-25T12:26:26.911Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Sun Nigeria"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "45ecd7a6a53b",
       "cat": "ai",
       "kind": "news",
@@ -1869,6 +1865,22 @@
       "trending": 500,
       "trendTerm": "openai rogue ai story debunked",
       "score": 0.99
+    },
+    {
+      "id": "f3cd4b41c542",
+      "cat": "internet",
+      "kind": "news",
+      "title": "CenturyLink Outage Today: Is CenturyLink Down in the US? Users Report Internet Connection, Wi-Fi, Broadband, TV and Phone Service Issues | Check Latest Downdetector Status",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQUWlVSnAxRFdMeDNMbFlnU3lFTVFYLUt5c2tNbU9nMlpSdHZLZFo2d0ZPbm9RbEppSFFudTZBcHRJZ0RDclRyX05pWXBqWENYWlVvcGlEYzlsZDZ6bWliVVdVUXMweUJnWTRQWkdrNzloQ09vSjNxQ1BqcEh2azFmN3JQZktvMGFjekEwNU04MHdyWFpmczF3UlY2ZWI4bE9vMVExcmxnUDFXdEgtOGdKYXBlQXJmdV94R2ZqSFdRR0lUVzJKQnN4alNXb3BXRnFGY0VROFVjRkV3dkMzY3VaNXpMaDU4YVpKV1l3VExtTE1kUW5OU3U1Uk93U0V5WnYxTjUxMTdkNzl5V2FDN3l5bzdKXzRRUWIyODVpSXZHTC0yS3VFTndVcjc0aXRrTURGa29SSFZLMNIBvAJBVV95cUxNOG9tdHVNNVItV1dLLXNtT3hGc0psNUctXzhBeEJIRmREb1A3dDR6UlRTdUMxWFVkNzNiWmMwRWNrcXpxM191OTk4LUhNdmR4TzRpSTlhOFExMUpuaGFLTnVOWkhzTlg0dExva2FHV042d01IVWZxRlgwcGZsNS1IQ1hvVXJ2YWJlMXVHSWE3WFVFRzJwMC1CVEo2MlpWa3RYUVdqTVVFUWJmb1pTelZMb3hfV2l4Vmp5T2hqY1VhQklzQllNZHRUWnZfd2hPOUVIU1lZUDRhcUw3c3Uyci05WUVPd2dOUFFyc2Y5UjNfWGxyM2NUWFJxeVR5T3BqU2VtNFdUSnU1RmpFMzdYTkNnNkJ2TlFtTXNiTC1qVE5ZdHBOZERMTE1rV28xZWdnVDA2T1dlWlFNRnJ6RFpF?oc=5",
+      "source": "The Sunday Guardian",
+      "publishedAt": "2026-12-25T12:25:34.000Z",
+      "latestAt": "2026-12-25T12:25:34.000Z",
+      "firstSeenAt": "2026-12-25T13:26:42.322Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Sunday Guardian"
+      ],
+      "score": 0.98
     },
     {
       "id": "6a2e090fbc5b",
@@ -1965,22 +1977,6 @@
         "cwibc.co.id"
       ],
       "score": 0.77
-    },
-    {
-      "id": "1678d2d15a05",
-      "cat": "internet",
-      "kind": "news",
-      "title": "India’s undersea cable diplomacy: Critical initiative in data geopolitics",
-      "url": "https://www.hindustantimes.com/ht-insight/governance/indias-undersea-cable-diplomacy-critical-initiative-in-data-geopolitics-101798021605105.html",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-24T19:29:00.000Z",
-      "latestAt": "2026-12-25T03:29:59.000Z",
-      "firstSeenAt": "2026-12-25T12:11:24.561Z",
-      "outlets": 1,
-      "outletNames": [
-        "Hindustan Times"
-      ],
-      "score": 0.72
     },
     {
       "id": "551d533db31b",
