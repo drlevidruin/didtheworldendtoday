@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-25T21:43:01.293Z",
+  "buildTime": "2026-12-25T21:58:06.638Z",
   "etDate": "2026-12-25",
-  "etStamp": "2026-12-25 16:43 ET",
-  "score": 54,
+  "etStamp": "2026-12-25 16:58 ET",
+  "score": 48,
   "fired": [
     "flights",
     "hacks",
@@ -14,14 +14,8 @@
     "germs",
     "weather"
   ],
-  "bumps": [
-    {
-      "key": "faa",
-      "label": "Ground stop at a major hub",
-      "points": 6
-    }
-  ],
-  "change": -17,
+  "bumps": [],
+  "change": -23,
   "yesterday": {
     "date": "2026-12-24",
     "score": 71,
@@ -42,15 +36,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1011,
-  "lastSuccessAt": "2026-12-25T21:43:01.293Z",
+  "headlinesRead": 1006,
+  "lastSuccessAt": "2026-12-25T21:58:06.638Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 6,
     "hacks": 52,
     "grid": 14,
-    "weather": 5,
+    "weather": 6,
     "earth": 7,
+    "flights": 5,
     "germs": 4,
     "internet": 4,
     "space": 1,
@@ -176,24 +170,24 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 724,
+      "count": 737,
       "error": null,
-      "lastOkAt": "2026-12-25T21:43:01.293Z"
+      "lastOkAt": "2026-12-25T21:58:06.638Z"
     },
     "bing": {
       "ok": true,
-      "count": 240,
+      "count": 234,
       "error": null,
-      "lastOkAt": "2026-12-25T21:43:01.293Z"
+      "lastOkAt": "2026-12-25T21:58:06.638Z"
     },
     "gdelt": {
-      "ok": true,
-      "count": 10,
+      "ok": false,
+      "count": 0,
       "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-25T21:43:01.293Z"
     },
@@ -201,82 +195,58 @@
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-25T21:43:01.293Z"
+      "lastOkAt": "2026-12-25T21:58:06.638Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T21:43:01.293Z"
+      "lastOkAt": "2026-12-25T21:58:06.638Z"
     },
     "swpc": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-25T21:43:01.293Z"
+      "lastOkAt": "2026-12-25T21:58:06.638Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T21:43:01.293Z"
+      "lastOkAt": "2026-12-25T21:58:06.638Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T21:43:01.293Z"
+      "lastOkAt": "2026-12-25T21:58:06.638Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T21:43:01.293Z"
+      "lastOkAt": "2026-12-25T21:58:06.638Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T20:57:38.271Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-25T21:58:06.638Z"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-25T21:43:01.293Z"
+      "lastOkAt": "2026-12-25T21:58:06.638Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T21:43:01.293Z"
+      "lastOkAt": "2026-12-25T21:58:06.638Z"
     }
   },
   "stories": [
-    {
-      "id": "sig:faa-stop:MCO:2026-12-24",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at MCO (thunderstorms)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-24T21:54:05.599Z",
-      "latestAt": "2026-12-24T21:54:05.599Z",
-      "firstSeenAt": "2026-12-24T21:54:05.599Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "MCO",
-        "hub": true,
-        "nationwide": false,
-        "reason": "thunderstorms"
-      }
-    },
     {
       "id": "32fc9b98bf8d",
       "cat": "hacks",
@@ -507,7 +477,7 @@
       "url": "https://www.aol.com/articles/usda-announces-recall-popular-frozen-193000000.html",
       "source": "AOL",
       "publishedAt": "2026-12-25T11:30:00.000Z",
-      "latestAt": "2026-12-25T19:30:00.000Z",
+      "latestAt": "2026-12-25T21:40:00.000Z",
       "firstSeenAt": "2026-12-25T19:42:35.931Z",
       "outlets": 3,
       "outletNames": [
@@ -515,7 +485,26 @@
         "AOL",
         "Yahoo"
       ],
+      "trending": 200,
+      "trendTerm": "home run inn pizza recall",
       "score": 2.23
+    },
+    {
+      "id": "ab4df3005867",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Santa Rosa police phone outage diverts 911 calls",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSHhudUE0OVFPbjlyMUlNYklXQVJHR0ZPenpuWk05NzlkME1oNUtVdzA5VjNqdVduR3VhMWx6dVY2emVNeFZreVV5SU5qMU1xUkFzb3E0bmEyVU1vZDNDV2hsdUdTNDJiME9VUGpFaWZDMzlyVkhjTjY4NXRzUjlJR3haQWM1bmZhVWww?oc=5",
+      "source": "DysruptionHub",
+      "publishedAt": "2026-12-25T19:28:18.000Z",
+      "latestAt": "2026-12-25T19:33:47.000Z",
+      "firstSeenAt": "2026-12-25T19:42:35.931Z",
+      "outlets": 2,
+      "outletNames": [
+        "DysruptionHub",
+        "cedarnews.net"
+      ],
+      "score": 1.99
     },
     {
       "id": "3a1fcd38818a",
@@ -572,23 +561,6 @@
         "News24"
       ],
       "score": 2.73
-    },
-    {
-      "id": "ab4df3005867",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Santa Rosa police phone outage diverts 911 calls",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSHhudUE0OVFPbjlyMUlNYklXQVJHR0ZPenpuWk05NzlkME1oNUtVdzA5VjNqdVduR3VhMWx6dVY2emVNeFZreVV5SU5qMU1xUkFzb3E0bmEyVU1vZDNDV2hsdUdTNDJiME9VUGpFaWZDMzlyVkhjTjY4NXRzUjlJR3haQWM1bmZhVWww?oc=5",
-      "source": "DysruptionHub",
-      "publishedAt": "2026-12-25T19:28:18.000Z",
-      "latestAt": "2026-12-25T19:33:47.000Z",
-      "firstSeenAt": "2026-12-25T19:42:35.931Z",
-      "outlets": 2,
-      "outletNames": [
-        "DysruptionHub",
-        "cedarnews.net"
-      ],
-      "score": 1.99
     },
     {
       "id": "4797bbea6dd5",
@@ -779,6 +751,22 @@
         "CBC.ca"
       ],
       "score": 1.59
+    },
+    {
+      "id": "3e71134ba976",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Florida Wakes to Unusually Cold Christmas After Record Heat",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWUp1dXJHREMxM05MX2N2bEY4RGRYcEFnM3N0S0pvY2VMbTc2bFUzRTVOVWcyQ0lrZU40bHBqLTJSS01vSG9BdzhmMlFqaWZVTE5rLWdWYXZHZWZTZmtISENHcjNNakN3RHlwZWEzdzZzV2NjcXNHckhTMDBYd0VIWFFVZVpOeUxaVUJn?oc=5",
+      "source": "Weatherboy",
+      "publishedAt": "2026-12-25T21:48:11.000Z",
+      "latestAt": "2026-12-25T21:48:11.000Z",
+      "firstSeenAt": "2026-12-25T21:58:06.638Z",
+      "outlets": 1,
+      "outletNames": [
+        "Weatherboy"
+      ],
+      "score": 1.4
     },
     {
       "id": "65a15658c9a8",
