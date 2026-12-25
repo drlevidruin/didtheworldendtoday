@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-25T10:26:08.694Z",
+  "buildTime": "2026-12-25T10:41:08.491Z",
   "etDate": "2026-12-25",
-  "etStamp": "2026-12-25 05:26 ET",
+  "etStamp": "2026-12-25 05:41 ET",
   "score": 71,
   "fired": [
     "flights",
@@ -49,18 +49,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1134,
-  "lastSuccessAt": "2026-12-25T10:26:08.694Z",
+  "headlinesRead": 225,
+  "lastSuccessAt": "2026-12-25T10:41:08.491Z",
   "rollingFallback": false,
   "cats": {
     "flights": 14,
-    "hacks": 41,
+    "hacks": 43,
     "grid": 13,
     "sun": 4,
     "weather": 6,
     "earth": 4,
-    "internet": 5,
-    "germs": 6,
+    "internet": 4,
+    "germs": 5,
     "ai": 4,
     "markets": 3
   },
@@ -142,8 +142,8 @@
         {
           "id": "coinbase",
           "name": "Coinbase",
-          "indicator": "minor",
-          "description": "Partially Degraded Service"
+          "indicator": "none",
+          "description": "All Systems Operational"
         }
       ],
       "unreachable": 0
@@ -179,81 +179,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 864,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-25T10:26:08.694Z"
     },
     "bing": {
       "ok": true,
-      "count": 235,
-      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-25T10:26:08.694Z"
+      "count": 190,
+      "error": "6 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-25T10:41:08.491Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-24T22:54:14.300Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-25T10:26:08.694Z"
+      "lastOkAt": "2026-12-25T10:41:08.491Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T10:26:08.694Z"
+      "lastOkAt": "2026-12-25T10:41:08.491Z"
     },
     "swpc": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-25T10:26:08.694Z"
+      "lastOkAt": "2026-12-25T10:41:08.491Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T10:26:08.694Z"
+      "lastOkAt": "2026-12-25T10:41:08.491Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T10:26:08.694Z"
+      "lastOkAt": "2026-12-25T10:41:08.491Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T10:26:08.694Z"
+      "lastOkAt": "2026-12-25T10:41:08.491Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T09:41:03.174Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-25T10:41:08.491Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T10:26:08.694Z"
+      "lastOkAt": "2026-12-25T10:41:08.491Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T10:26:08.694Z"
+      "lastOkAt": "2026-12-25T10:41:08.491Z"
     }
   },
   "stories": [
@@ -385,7 +384,7 @@
       "title": "Bank of India suspends online transfers, QR payments after cyberattack attempt: Full story in 5 points",
       "url": "https://www.msn.com/en-in/news/other/bank-of-india-suspends-online-transfers-qr-payments-after-cyberattack-attempt-full-story-in-5-points/ar-AA2kjQOD",
       "source": "India Today on MSN",
-      "publishedAt": "2026-12-25T01:58:21.000Z",
+      "publishedAt": "2026-12-25T01:58:00.000Z",
       "latestAt": "2026-12-25T08:17:02.000Z",
       "firstSeenAt": "2026-12-25T03:55:05.664Z",
       "outlets": 7,
@@ -512,21 +511,22 @@
       "score": 2.42
     },
     {
-      "id": "4a78c0bae3df",
-      "cat": "germs",
+      "id": "883d8e68d43b",
+      "cat": "grid",
       "kind": "news",
-      "title": "Bird flu restrictions lifted near Biggar after surveillance completed",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zbFhXekxfNy1feFdIUTRaOW1Weml3UlRkNXlwWFR6ZFlkbnloUVlfRENoQjhrZ1lHU2tV?oc=5",
-      "source": "Howl.link",
-      "publishedAt": "2026-12-24T10:30:00.000Z",
-      "latestAt": "2026-12-24T11:43:38.000Z",
-      "firstSeenAt": "2026-12-24T11:52:36.779Z",
-      "outlets": 2,
+      "title": "N.J. live power outage tracker: Strong gusty winds knock out power to thousands of homes",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYXhPY0ZqM3U4SENySkdkRmNGNTU0TjZER1dKNlVpN3lkcGp6cHVVbkZFSE9OMFJCNTdCWVFaOHRvYWtwYnlueXF3Q1dkR0MzZFpZdk9tRzlSd1dweWFSWWNCd0kzZzhDTm5JYng3QWVqbmhtYzA5djVsNHpfbkxlOHNaMlQ1Q2QwcWhaVi1US25qZERHV3VTaTJBVVpmYkdXZTJISFJ6SjQ5SVNCeUF2NzhRU3lMakhyQXM3aGR3LWVPeDB6R1E?oc=5",
+      "source": "NJ.com",
+      "publishedAt": "2026-12-24T11:20:00.000Z",
+      "latestAt": "2026-12-24T23:08:40.000Z",
+      "firstSeenAt": "2026-12-25T04:55:12.711Z",
+      "outlets": 3,
       "outletNames": [
-        "Howl.link",
-        "The Scottish Farmer"
+        "NJ.com",
+        "NewsBreak: Local News & Alerts",
+        "Yahoo"
       ],
-      "score": 1.95
+      "score": 1.83
     },
     {
       "id": "sig:faa-stop:JFK:2026-12-24",
@@ -657,24 +657,6 @@
       "score": 2.59
     },
     {
-      "id": "883d8e68d43b",
-      "cat": "grid",
-      "kind": "news",
-      "title": "N.J. live power outage tracker: Strong gusty winds knock out power to thousands of homes",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYXhPY0ZqM3U4SENySkdkRmNGNTU0TjZER1dKNlVpN3lkcGp6cHVVbkZFSE9OMFJCNTdCWVFaOHRvYWtwYnlueXF3Q1dkR0MzZFpZdk9tRzlSd1dweWFSWWNCd0kzZzhDTm5JYng3QWVqbmhtYzA5djVsNHpfbkxlOHNaMlQ1Q2QwcWhaVi1US25qZERHV3VTaTJBVVpmYkdXZTJISFJ6SjQ5SVNCeUF2NzhRU3lMakhyQXM3aGR3LWVPeDB6R1E?oc=5",
-      "source": "NJ.com",
-      "publishedAt": "2026-12-24T11:20:00.000Z",
-      "latestAt": "2026-12-24T23:08:40.000Z",
-      "firstSeenAt": "2026-12-25T04:55:12.711Z",
-      "outlets": 3,
-      "outletNames": [
-        "NJ.com",
-        "NewsBreak: Local News & Alerts",
-        "Yahoo"
-      ],
-      "score": 1.83
-    },
-    {
       "id": "438f9849c434",
       "cat": "earth",
       "kind": "news",
@@ -706,23 +688,6 @@
       "outletNames": [
         "newscentermaine.com",
         "Yahoo"
-      ],
-      "score": 1.79
-    },
-    {
-      "id": "f04e338c775a",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Preliminary 2.8-magnitude earthquake strikes near San Pedro",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUE9BSk8tWHVpMVBZbjRiOXp1WDFZUENCVFB0ZzBTc2dLNDdZbWhrdHB4YXNvWnEyNVVSMHRmY2J6WklKbEJvc3pocHd5TXhKcEkxYXR1TXpVejBzd3IxWDE5UHRwNEdQNk1XWjRaVG1MM2hVTFp3cGc2a0NPZWYzR0lZb2RVaGpNQ3FZY2VJZnhPS2JrM0tIbA?oc=5",
-      "source": "CBS News",
-      "publishedAt": "2026-12-24T13:30:00.000Z",
-      "latestAt": "2026-12-24T19:42:33.000Z",
-      "firstSeenAt": "2026-12-24T19:53:47.909Z",
-      "outlets": 2,
-      "outletNames": [
-        "CBS News",
-        "Patch"
       ],
       "score": 1.79
     },
@@ -858,6 +823,38 @@
         "Pakistan Observer"
       ],
       "score": 1.39
+    },
+    {
+      "id": "b8630e4503e3",
+      "cat": "weather",
+      "kind": "news",
+      "title": "South Florida braces for Christmas chill after record heat",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbnBCN1ZKMUhzbU1OMEpRbmh0QXU4bkJIbTloUDVBX0lCSW1FZTBVYV9WREZmZlV6c2djd212dm45TFYyMGdodzBEcWVDODRFMUc5VmxkRngwUXJRdHl6Ql9pTldCUEtxQWNjdlJGcm9TTnkwbkpGR3lSZW8wWUdiMHJzdThzYm1mamROdllmYWNRRzBQUkY1T0lKOA?oc=5",
+      "source": "CBS News",
+      "publishedAt": "2026-12-24T22:26:00.000Z",
+      "latestAt": "2026-12-24T22:26:00.000Z",
+      "firstSeenAt": "2026-12-24T22:39:10.037Z",
+      "outlets": 1,
+      "outletNames": [
+        "CBS News"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "6feb1ef90cf9",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Christmas Eve Storm Threatens Record Rainfall Across Massachusetts",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCTVRIdmpueENxNjUycGIxRUFGbXVQTE9Md0tJbG5JR2ZCbzZWMGJiMFc2ZGNTSXZZb0NiNmMtV09TNWpRNnlwZGlKZUJRajM2RnZ6R19sZUlEY0RhdzNzazNIVGlHV19PM3hwV3JR?oc=5",
+      "source": "Demokratis.co.id",
+      "publishedAt": "2026-12-24T15:56:01.000Z",
+      "latestAt": "2026-12-24T15:56:01.000Z",
+      "firstSeenAt": "2026-12-24T18:08:33.858Z",
+      "outlets": 1,
+      "outletNames": [
+        "Demokratis.co.id"
+      ],
+      "score": 1.35
     },
     {
       "id": "e1341097b717",
@@ -1023,23 +1020,6 @@
         "Latest news from Azerbaijan"
       ],
       "score": 1.95
-    },
-    {
-      "id": "39a006c488d0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "French police detain suspect over cyberattack exposing journalists' data",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ1hLVXdkVm1OdFJQQ0RLX0EtcXFBWU9KMFlwVTVMVUFqUkZnbHR1cEVGWUN4X2lYQ1dyTnhQbVNzNTZQR29icmVUZURVbklLdDVWcWkwS3dlTVo5N2JqRVNLTHNaVko4cEY4aS1sSDJkNDd3X2ZBQjIzWklrbjFXRTFPSDBnMDFTSlZ1bmlHc2hOYTRtUDREdEFteTRESGY0MTFUQWZGZ0Y2NUpLNnc?oc=5",
-      "source": "RFI",
-      "publishedAt": "2026-12-24T10:29:31.000Z",
-      "latestAt": "2026-12-24T10:38:00.000Z",
-      "firstSeenAt": "2026-12-24T13:52:52.301Z",
-      "outlets": 2,
-      "outletNames": [
-        "RFI",
-        "Modern Ghana"
-      ],
-      "score": 1.89
     },
     {
       "id": "9cf90c748bc8",
@@ -1226,22 +1206,6 @@
       "score": 1.4
     },
     {
-      "id": "b8630e4503e3",
-      "cat": "weather",
-      "kind": "news",
-      "title": "South Florida braces for Christmas chill after record heat",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbnBCN1ZKMUhzbU1OMEpRbmh0QXU4bkJIbTloUDVBX0lCSW1FZTBVYV9WREZmZlV6c2djd212dm45TFYyMGdodzBEcWVDODRFMUc5VmxkRngwUXJRdHl6Ql9pTldCUEtxQWNjdlJGcm9TTnkwbkpGR3lSZW8wWUdiMHJzdThzYm1mamROdllmYWNRRzBQUkY1T0lKOA?oc=5",
-      "source": "CBS News",
-      "publishedAt": "2026-12-24T22:26:00.000Z",
-      "latestAt": "2026-12-24T22:26:00.000Z",
-      "firstSeenAt": "2026-12-24T22:39:10.037Z",
-      "outlets": 1,
-      "outletNames": [
-        "CBS News"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "aa49adce5c0e",
       "cat": "hacks",
       "kind": "news",
@@ -1290,22 +1254,6 @@
       "score": 1.38
     },
     {
-      "id": "6feb1ef90cf9",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Christmas Eve Storm Threatens Record Rainfall Across Massachusetts",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCTVRIdmpueENxNjUycGIxRUFGbXVQTE9Md0tJbG5JR2ZCbzZWMGJiMFc2ZGNTSXZZb0NiNmMtV09TNWpRNnlwZGlKZUJRajM2RnZ6R19sZUlEY0RhdzNzazNIVGlHV19PM3hwV3JR?oc=5",
-      "source": "Demokratis.co.id",
-      "publishedAt": "2026-12-24T15:56:01.000Z",
-      "latestAt": "2026-12-24T15:56:01.000Z",
-      "firstSeenAt": "2026-12-24T18:08:33.858Z",
-      "outlets": 1,
-      "outletNames": [
-        "Demokratis.co.id"
-      ],
-      "score": 1.35
-    },
-    {
       "id": "c27d62e8f679",
       "cat": "hacks",
       "kind": "news",
@@ -1337,22 +1285,6 @@
         "Pasquale Pillitteri"
       ],
       "score": 1.34
-    },
-    {
-      "id": "ff20c54e1fe5",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Yahoo Mail hit by major outage, thousands of users without access",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOelB6djN5dldGamk0TExTSEF5UmRESkdKX2RUSWswVWVFVkVpR1FwRHFTd3NfTjV5Z1d0eHA2UVNzRjNHcEQ0M0lzNERIX2RmdjU1aWdnbG92bUU2R21WbnFtX0Vrb1pBaTJPOExCbVVmeUFvcGdrMG1SZ0ppWjZsemhEbEZmLVdYNVRnRkpR?oc=5",
-      "source": "Koha Jone",
-      "publishedAt": "2026-12-24T10:32:50.000Z",
-      "latestAt": "2026-12-24T10:32:50.000Z",
-      "firstSeenAt": "2026-12-24T13:22:44.236Z",
-      "outlets": 1,
-      "outletNames": [
-        "Koha Jone"
-      ],
-      "score": 1.33
     },
     {
       "id": "23e6c1b19cd4",
@@ -1627,6 +1559,22 @@
       "score": 1
     },
     {
+      "id": "7e79b542539e",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Bank of India Halts Fund Transfers After Suspected Data Breach",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-25T03:43:00.000Z",
+      "latestAt": "2026-12-25T03:43:00.000Z",
+      "firstSeenAt": "2026-12-25T03:55:05.664Z",
+      "outlets": 1,
+      "outletNames": [
+        "Bloomberg.com"
+      ],
+      "score": 1
+    },
+    {
       "id": "b12ddf35fbff",
       "cat": "grid",
       "kind": "news",
@@ -1639,6 +1587,22 @@
       "outlets": 1,
       "outletNames": [
         "Daily Voice Of Asia"
+      ],
+      "score": 1
+    },
+    {
+      "id": "7c80b610d950",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Panic in Kangra After 4.8-Magnitude Earthquake Jolts Region",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGVBZDItaGVoRkxUNzNZNk1MZVRueU9zUEFTNnJZSUprTWdxOFJGRmlzem1Pd0NDUUwwdWVoRURLMWUtU0w3T2ZsSG5qQ0NyOGJmemd6ampFaWV2WUhYV2tOdG54MzhibjZoZTNPRnQyRHRTNm9uYUNteFE5T2cwNjFfMWphdXJxdXfSAYoBQVVfeXFMUExlQWQyLWhlaEZMVDczWTZNTGVUbnlPc1BBUzZyWUlKa01ncThSRkZpc3ptT3dDQ1FMMHVlaEVESzFlLVNMN09mbEhuakNDcjhiZnpnempqRWlldllIWFdrTnRueDM4Ym42aGUzT0Z0MkR0UzZvbmFDbXhROU9nMDYxXzFqYXVycXV3?oc=5",
+      "source": "The Avenue Mail",
+      "publishedAt": "2026-12-24T23:15:32.000Z",
+      "latestAt": "2026-12-24T23:15:32.000Z",
+      "firstSeenAt": "2026-12-24T23:24:22.444Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Avenue Mail"
       ],
       "score": 1
     },
@@ -1745,22 +1709,6 @@
       "score": 1
     },
     {
-      "id": "88de173fdb8b",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Track live: Tens of thousands lose power as Christmas Eve storm batters Maine",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkNWdE1NTkVWNlpsUk5LelBvNlQyeWhRZVpGSFRNc2xZaHo1MVRtT21rQnpLVkc0M1BSR2Q5UExKV3lieEFidVBZbEpsZm5iYmd6NUZpa1ItMUJBY1YxR1o0anV0WDZOMy0xcHVzLWg3dWlmSWF6V2FfQ2N4al9aZWUtMkkxSXowa0dsRE15RE5BeXM1ZmZOdERR?oc=5",
-      "source": "WMTW",
-      "publishedAt": "2026-12-25T10:03:00.000Z",
-      "latestAt": "2026-12-25T10:03:00.000Z",
-      "firstSeenAt": "2026-12-25T10:26:08.694Z",
-      "outlets": 1,
-      "outletNames": [
-        "WMTW"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "750c341a4fdb",
       "cat": "hacks",
       "kind": "news",
@@ -1849,22 +1797,6 @@
       "outlets": 1,
       "outletNames": [
         "The INS News"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "79fbd4e09383",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI use suspected in South Korean customs data breach affecting 860,000",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tTWV6U2FycTE5Rmd3Mnd4eDJxUTNnR2FUY0owLTNxWFJxLVVtV0xZUFoyV3NFbDN6cW9WLXYzM1dxZU0wb1FTclpRRUV5RnVXcnZLOXlSLWROYVpSd3FN?oc=5",
-      "source": "Nation Thailand",
-      "publishedAt": "2026-12-25T09:32:00.000Z",
-      "latestAt": "2026-12-25T09:32:00.000Z",
-      "firstSeenAt": "2026-12-25T09:56:09.139Z",
-      "outlets": 1,
-      "outletNames": [
-        "Nation Thailand"
       ],
       "score": 0.99
     },
@@ -1967,6 +1899,54 @@
       "score": 0.91
     },
     {
+      "id": "88de173fdb8b",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Track live: Tens of thousands lose power as Christmas storm batters Maine",
+      "url": "https://www.msn.com/en-us/news/other/track-live-tens-of-thousands-lose-power-as-christmas-storm-batters-maine/ar-AA2ki2cj",
+      "source": "WMTW on MSN",
+      "publishedAt": "2026-12-25T02:21:00.000Z",
+      "latestAt": "2026-12-25T10:03:00.000Z",
+      "firstSeenAt": "2026-12-25T10:26:08.694Z",
+      "outlets": 1,
+      "outletNames": [
+        "WMTW"
+      ],
+      "score": 0.87
+    },
+    {
+      "id": "5e06f108a66b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cashless businesses need to rethink payment model amid AI-enabled cyberattacks, experts say",
+      "url": "https://www.thestar.com/business/cashless-businesses-need-to-rethink-payment-model-amid-ai-enabled-cyberattacks-experts-say/article_39712109-0f02-4c72-ab06-bf4de4fb0260.html",
+      "source": "The Star",
+      "publishedAt": "2026-12-25T02:00:00.000Z",
+      "latestAt": "2026-12-25T02:00:00.000Z",
+      "firstSeenAt": "2026-12-25T10:41:08.491Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Star"
+      ],
+      "score": 0.86
+    },
+    {
+      "id": "79fbd4e09383",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AI use suspected in South Korean customs data breach affecting 860,000",
+      "url": "https://www.nationthailand.com/news/world/40075065",
+      "source": "Nation Thailand",
+      "publishedAt": "2026-12-25T01:31:00.000Z",
+      "latestAt": "2026-12-25T09:32:00.000Z",
+      "firstSeenAt": "2026-12-25T09:56:09.139Z",
+      "outlets": 1,
+      "outletNames": [
+        "Nation Thailand"
+      ],
+      "score": 0.86
+    },
+    {
       "id": "a3bb9e5708e0",
       "cat": "markets",
       "kind": "news",
@@ -1981,6 +1961,22 @@
         "Hunker on MSN"
       ],
       "score": 0.84
+    },
+    {
+      "id": "dfcbd4e891da",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Ex-Google researcher Neel Nanda says AI companies are responsible for hacking incidents, but they can't help it",
+      "url": "https://www.indiatoday.in/technology/news/story/ex-google-researcher-neel-nanda-says-ai-companies-are-responsible-for-hacking-incidents-but-they-cant-help-it-3068596-2026-12-25",
+      "source": "India Today",
+      "publishedAt": "2026-12-24T20:45:00.000Z",
+      "latestAt": "2026-12-24T20:45:00.000Z",
+      "firstSeenAt": "2026-12-25T10:41:08.491Z",
+      "outlets": 1,
+      "outletNames": [
+        "India Today"
+      ],
+      "score": 0.77
     },
     {
       "id": "fcd8d847fd7f",
