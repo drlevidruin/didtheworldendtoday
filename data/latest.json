@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-25T00:09:21.399Z",
+  "buildTime": "2026-12-25T00:24:26.895Z",
   "etDate": "2026-12-24",
-  "etStamp": "2026-12-24 19:09 ET",
+  "etStamp": "2026-12-24 19:24 ET",
   "score": 71,
   "fired": [
     "flights",
@@ -48,8 +48,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1227,
-  "lastSuccessAt": "2026-12-25T00:09:21.399Z",
+  "headlinesRead": 1178,
+  "lastSuccessAt": "2026-12-25T00:24:26.895Z",
   "rollingFallback": false,
   "cats": {
     "flights": 16,
@@ -89,7 +89,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 0,
+      "groundDelays": 1,
       "closures": 3,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -178,20 +178,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 924,
+      "count": 925,
       "error": null,
-      "lastOkAt": "2026-12-25T00:09:21.399Z"
+      "lastOkAt": "2026-12-25T00:24:26.895Z"
     },
     "bing": {
       "ok": true,
-      "count": 268,
-      "error": null,
-      "lastOkAt": "2026-12-25T00:09:21.399Z"
+      "count": 218,
+      "error": "5 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-25T00:24:26.895Z"
     },
     "gdelt": {
       "ok": false,
@@ -203,56 +203,55 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-25T00:09:21.399Z"
+      "lastOkAt": "2026-12-25T00:24:26.895Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T00:09:21.399Z"
+      "lastOkAt": "2026-12-25T00:24:26.895Z"
     },
     "swpc": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-25T00:09:21.399Z"
+      "lastOkAt": "2026-12-25T00:24:26.895Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T00:09:21.399Z"
+      "lastOkAt": "2026-12-25T00:24:26.895Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T00:09:21.399Z"
+      "lastOkAt": "2026-12-25T00:24:26.895Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-25T00:09:21.399Z"
+      "lastOkAt": "2026-12-25T00:24:26.895Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-24T23:09:31.397Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-25T00:24:26.895Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T00:09:21.399Z"
+      "lastOkAt": "2026-12-25T00:24:26.895Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-25T00:09:21.399Z"
+      "lastOkAt": "2026-12-25T00:24:26.895Z"
     }
   },
   "stories": [
@@ -1289,23 +1288,6 @@
       "score": 1.71
     },
     {
-      "id": "94dd8b35e6f8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Supré customers' card details stolen by hackers in six-week mass skimming attack",
-      "url": "https://www.msn.com/en-au/news/other/supr%C3%A9-customers-card-details-stolen-by-hackers-in-six-week-mass-skimming-attack/ar-AA2kfPsa",
-      "source": "ABC (Australian Broadcasting Corporation) on MSN",
-      "publishedAt": "2026-12-24T00:12:00.000Z",
-      "latestAt": "2026-12-24T08:12:00.000Z",
-      "firstSeenAt": "2026-12-24T08:51:50.373Z",
-      "outlets": 2,
-      "outletNames": [
-        "ABC (Australian Broadcasting Corporation) on MSN",
-        "ABC News & Headlines – Australian Broadcasting Corporation"
-      ],
-      "score": 1.71
-    },
-    {
       "id": "24c8fa91b242",
       "cat": "internet",
       "kind": "news",
@@ -1739,22 +1721,6 @@
       "score": 1.24
     },
     {
-      "id": "4a0cce002724",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "All the major organisations hit by cyber attacks as hackers target Fidelity",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWmhhazRBUFZQeEFhSXdPb2VzUVpCcVY5aXIxMEpldGU4T0o3LVVrTEdqNDVSZTZ0bUtLVWtDWENXcjJja2NkZ1c4TTVNeHNlOUJhWXE2M3lHOWdyekk3b2JMN0JZd1ZNcDQ2VDJ0ZzRDcGxJZzZBcFN5ZU9BVzBlb2RVb2FCdDRzdHdBWjdfSDBQM05WMVNRR2Z6RkU0cVFCaDdQMFNxS1ZYTEVlbmttOGpB?oc=5",
-      "source": "The Independent",
-      "publishedAt": "2026-12-24T08:58:00.000Z",
-      "latestAt": "2026-12-24T08:58:00.000Z",
-      "firstSeenAt": "2026-12-24T15:38:09.036Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Independent"
-      ],
-      "score": 1.24
-    },
-    {
       "id": "754b2960fcc2",
       "cat": "flights",
       "kind": "news",
@@ -1953,6 +1919,22 @@
       "score": 1
     },
     {
+      "id": "fa74b932fc4a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Use AI Agents to Steal Millions of Bank Records, Passports and Customer Documents",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52NnVuSVVEZmFac0FwRXE2Z3JjZ3VRWjFIWTVqV2VDUzBiVUJDcWF1bEhGUXhyXzVFSWp3amFNTnBYZjVaTGJmdWR2Y2pqNW5QSVByOUJrbVVDSmpyNFHSAV5BVV95cUxOdjZ1bklVRGZhWnNBcEVxNmdyY2d1UVoxSFk1aldlQ1MwYlVCQ3FhdWxIRlF4cl81RUlqd2phTU5wWGY1WkxiZnVkdmNqajVuUElQcjlCa21VQ0pqcjRR?oc=5",
+      "source": "Cyber Press",
+      "publishedAt": "2026-12-24T07:20:35.000Z",
+      "latestAt": "2026-12-24T07:20:35.000Z",
+      "firstSeenAt": "2026-12-25T00:24:26.895Z",
+      "outlets": 1,
+      "outletNames": [
+        "Cyber Press"
+      ],
+      "score": 1
+    },
+    {
       "id": "20e312fcb8d3",
       "cat": "germs",
       "kind": "news",
@@ -1967,6 +1949,22 @@
         "Samoa Global News"
       ],
       "score": 1
+    },
+    {
+      "id": "b59b1c76e112",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "CSG Forte Works to Restore Payments Platform After Weeklong Cyberattack Outage",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY1lmc0JQZ25ZSGRzdlhnR2JQaTFOdGNNa1J2cUFhNnlXeTZGWjh6OUlTTm43aDF4djJtVjZtdlJGZnc2MFpBWk9kd0RrRFVmQ1RZNkE3ZGRIWjlwQ0ZRa1ZCbVZ5LUNwQUtObDBTa1BmRlpvbFNQLThqR0FTZ29aQ3g4TEQ4QlBlSld3cGt0WHlKLTdvYWpMWnl4VW1qWS1TZmRXUHV1ZEJvSkc2OVN0Y3VhNGFYZ3A4WFE?oc=5",
+      "source": "PYMNTS.com",
+      "publishedAt": "2026-12-24T23:58:52.000Z",
+      "latestAt": "2026-12-24T23:58:52.000Z",
+      "firstSeenAt": "2026-12-25T00:24:26.895Z",
+      "outlets": 1,
+      "outletNames": [
+        "PYMNTS.com"
+      ],
+      "score": 0.99
     },
     {
       "id": "45ecd7a6a53b",
