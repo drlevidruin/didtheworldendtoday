@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-26T22:46:21.316Z",
+  "buildTime": "2026-12-26T23:01:32.823Z",
   "etDate": "2026-12-26",
-  "etStamp": "2026-12-26 17:46 ET",
+  "etStamp": "2026-12-26 18:01 ET",
   "score": 42,
   "fired": [
     "flights",
@@ -34,8 +34,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1010,
-  "lastSuccessAt": "2026-12-26T22:46:21.316Z",
+  "headlinesRead": 265,
+  "lastSuccessAt": "2026-12-26T23:01:32.823Z",
   "rollingFallback": false,
   "cats": {
     "internet": 5,
@@ -74,7 +74,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 4,
+      "groundDelays": 3,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -152,12 +152,11 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 2,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "4 dead, including 3 children, in St. Pete domestic violence stabbing",
         "Israeli attacks on Gaza kill at least 11 Palestinians, including child"
       ]
     },
@@ -166,81 +165,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 746,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-26T22:46:21.316Z"
     },
     "bing": {
       "ok": true,
       "count": 227,
       "error": null,
-      "lastOkAt": "2026-12-26T22:46:21.316Z"
+      "lastOkAt": "2026-12-26T23:01:32.823Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-26T21:46:28.268Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-26T22:46:21.316Z"
+      "lastOkAt": "2026-12-26T23:01:32.823Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T22:46:21.316Z"
+      "lastOkAt": "2026-12-26T23:01:32.823Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T22:46:21.316Z"
+      "lastOkAt": "2026-12-26T23:01:32.823Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T22:46:21.316Z"
+      "lastOkAt": "2026-12-26T23:01:32.823Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T22:46:21.316Z"
+      "lastOkAt": "2026-12-26T23:01:32.823Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T22:46:21.316Z"
+      "lastOkAt": "2026-12-26T23:01:32.823Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T21:46:28.268Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-26T23:01:32.823Z"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-26T22:46:21.316Z"
+      "lastOkAt": "2026-12-26T23:01:32.823Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-26T22:46:21.316Z"
+      "lastOkAt": "2026-12-26T23:01:32.823Z"
     }
   },
   "stories": [
@@ -1317,6 +1315,22 @@
       "score": 1.21
     },
     {
+      "id": "8ecbe6d6c393",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "North Korean Hackers Used American AI In Massive Crypto Theft: Report",
+      "url": "https://www.yahoo.com/news/world/articles/north-korean-hackers-used-american-184938211.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-26T10:49:00.000Z",
+      "latestAt": "2026-12-26T10:49:00.000Z",
+      "firstSeenAt": "2026-12-26T23:01:32.823Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
+      ],
+      "score": 1.12
+    },
+    {
       "id": "6dac3edb27a1",
       "cat": "hacks",
       "kind": "news",
@@ -1845,22 +1859,6 @@
       "outlets": 1,
       "outletNames": [
         "The Straits Times"
-      ],
-      "score": 1
-    },
-    {
-      "id": "b589163441b5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "HelloFresh Joins Growing List of Brands Hit by Hackers",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVjZxdkdwczh4UDBBNmJpcTNnMnZyQnpLUmU5eW5uTjRNRU12X2taUDlzRHhaVzgzaDJJRzBRckVQLUFSNHk4Q05HQ2p5Zm5oVllZMVNlY1E1U1dvYnRTQnVfWm9tdWExTDhCQlRCZnJwZWMwRjRJbXU5SGRDdWYwMHB3?oc=5",
-      "source": "Gold Coast Magazine",
-      "publishedAt": "2026-12-26T04:52:03.000Z",
-      "latestAt": "2026-12-26T04:52:03.000Z",
-      "firstSeenAt": "2026-12-26T04:58:53.144Z",
-      "outlets": 1,
-      "outletNames": [
-        "Gold Coast Magazine"
       ],
       "score": 1
     },
