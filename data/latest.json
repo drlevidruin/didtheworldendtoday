@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-26T22:01:13.005Z",
+  "buildTime": "2026-12-26T22:16:23.249Z",
   "etDate": "2026-12-26",
-  "etStamp": "2026-12-26 17:01 ET",
+  "etStamp": "2026-12-26 17:16 ET",
   "score": 42,
   "fired": [
     "flights",
@@ -34,8 +34,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 382,
-  "lastSuccessAt": "2026-12-26T22:01:13.005Z",
+  "headlinesRead": 994,
+  "lastSuccessAt": "2026-12-26T22:16:23.249Z",
   "rollingFallback": false,
   "cats": {
     "internet": 5,
@@ -72,15 +72,9 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "EGE",
-          "hub": false,
-          "reason": "airport volume"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
-      "groundDelays": 8,
+      "groundDelays": 7,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -146,7 +140,7 @@
   },
   "quiet": {
     "quiet": true,
-    "why": "hold",
+    "why": "auto",
     "note": "",
     "manual": {
       "quiet": false,
@@ -158,17 +152,18 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 2,
+      "matched": 3,
       "tripAt": 3,
-      "tripped": false,
-      "reason": null,
+      "tripped": true,
+      "reason": "3 of the top 30 headlines match mass-casualty terms",
       "matches": [
+        "4 dead, including 3 children, in St. Pete domestic violence stabbing",
         "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
-        "Israeli attacks on Gaza kill at least 11 Palestinians, including child"
+        "Israeli fire kills at least 10 people in Gaza, and other Mideast news"
       ]
     },
-    "holdUntil": "2026-12-27T03:46:28.268Z",
-    "reason": "holding quiet until 2026-12-27T03:46:28.268Z after an automatic trip"
+    "holdUntil": "2026-12-27T04:16:23.249Z",
+    "reason": "3 of the top 30 headlines match mass-casualty terms"
   },
   "x": {
     "enabled": true,
@@ -177,57 +172,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 115,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
-      "lastOkAt": "2026-12-26T22:01:13.005Z"
+      "count": 733,
+      "error": null,
+      "lastOkAt": "2026-12-26T22:16:23.249Z"
     },
     "bing": {
       "ok": true,
-      "count": 229,
+      "count": 223,
       "error": null,
-      "lastOkAt": "2026-12-26T22:01:13.005Z"
+      "lastOkAt": "2026-12-26T22:16:23.249Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-26T21:46:28.268Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-26T22:01:13.005Z"
+      "lastOkAt": "2026-12-26T22:16:23.249Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T22:01:13.005Z"
+      "lastOkAt": "2026-12-26T22:16:23.249Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T22:01:13.005Z"
+      "lastOkAt": "2026-12-26T22:16:23.249Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T22:01:13.005Z"
+      "lastOkAt": "2026-12-26T22:16:23.249Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T22:01:13.005Z"
+      "lastOkAt": "2026-12-26T22:16:23.249Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T22:01:13.005Z"
+      "lastOkAt": "2026-12-26T22:16:23.249Z"
     },
     "x": {
       "ok": true,
@@ -240,13 +235,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-26T22:01:13.005Z"
+      "lastOkAt": "2026-12-26T22:16:23.249Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-26T22:01:13.005Z"
+      "lastOkAt": "2026-12-26T22:16:23.249Z"
     }
   },
   "stories": [
@@ -436,21 +431,22 @@
       "score": 2.43
     },
     {
-      "id": "818ae9d0be2d",
+      "id": "83823e1b505d",
       "cat": "grid",
       "kind": "news",
-      "title": "Dartmouth Mall closed on Friday due to power outage",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmc2aUQwbXdLOS1QbEx2c2pEWHVyeW92S1ZQeWFQelBDU3M4MGYxdTJUMTJEaGs0cEh0SXhJcFl1Z2RkQzRRdUxiYkJyZG5QRXdZbWd4bmFYZHBVT1ZjQ25zVHZRY2tCcWZuX0tBcWFhLV91eUc5RkJuTmJRVXpGSnpDZ3k0c0JPUDRz?oc=5",
-      "source": "WJAR",
-      "publishedAt": "2026-12-26T02:35:02.000Z",
-      "latestAt": "2026-12-26T08:22:13.000Z",
-      "firstSeenAt": "2026-12-26T02:43:25.095Z",
-      "outlets": 2,
+      "title": "Power outage caused families to change Christmas Day plans in a Metro Atlanta town",
+      "url": "https://www.wsbtv.com/news/local/power-outage-caused-families-change-christmas-day-plans-metro-atlanta-town/FR4Q5KXZ6BAJ5AZEQCTUPYCTKQ",
+      "source": "WSB-TV Channel 2",
+      "publishedAt": "2026-12-26T13:28:00.000Z",
+      "latestAt": "2026-12-26T21:28:51.000Z",
+      "firstSeenAt": "2026-12-26T21:46:28.268Z",
+      "outlets": 3,
       "outletNames": [
-        "WJAR",
-        "WLNE-TV (ABC6)"
+        "WSB-TV Channel 2",
+        "WSB-TV",
+        "Yahoo"
       ],
-      "score": 2
+      "score": 2.23
     },
     {
       "id": "c17f022adeb4",
@@ -559,6 +555,23 @@
       "score": 2.44
     },
     {
+      "id": "818ae9d0be2d",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Dartmouth Mall closed on Friday due to power outage",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmc2aUQwbXdLOS1QbEx2c2pEWHVyeW92S1ZQeWFQelBDU3M4MGYxdTJUMTJEaGs0cEh0SXhJcFl1Z2RkQzRRdUxiYkJyZG5QRXdZbWd4bmFYZHBVT1ZjQ25zVHZRY2tCcWZuX0tBcWFhLV91eUc5RkJuTmJRVXpGSnpDZ3k0c0JPUDRz?oc=5",
+      "source": "WJAR",
+      "publishedAt": "2026-12-26T02:35:02.000Z",
+      "latestAt": "2026-12-26T08:22:13.000Z",
+      "firstSeenAt": "2026-12-26T02:43:25.095Z",
+      "outlets": 2,
+      "outletNames": [
+        "WJAR",
+        "WLNE-TV (ABC6)"
+      ],
+      "score": 2
+    },
+    {
       "id": "ca584ad48e3f",
       "cat": "grid",
       "kind": "news",
@@ -591,23 +604,6 @@
         "KXLY.com"
       ],
       "score": 1.89
-    },
-    {
-      "id": "83823e1b505d",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage caused families to change Christmas Day plans in a Metro Atlanta town",
-      "url": "https://www.wsbtv.com/news/local/power-outage-caused-families-change-christmas-day-plans-metro-atlanta-town/FR4Q5KXZ6BAJ5AZEQCTUPYCTKQ",
-      "source": "WSB-TV Channel 2",
-      "publishedAt": "2026-12-26T13:28:00.000Z",
-      "latestAt": "2026-12-26T21:28:51.000Z",
-      "firstSeenAt": "2026-12-26T21:46:28.268Z",
-      "outlets": 2,
-      "outletNames": [
-        "WSB-TV Channel 2",
-        "WSB-TV"
-      ],
-      "score": 1.72
     },
     {
       "id": "29aa6700d145",
@@ -827,6 +823,24 @@
       "score": 2.31
     },
     {
+      "id": "64f8933c437d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Orlando Health says cyberattack contained, prepares for system restoration",
+      "url": "https://www.wesh.com/article/orlando-health-cyberattack-contained-system-restoration/74796422",
+      "source": "WESH",
+      "publishedAt": "2026-12-26T11:20:00.000Z",
+      "latestAt": "2026-12-26T21:54:13.000Z",
+      "firstSeenAt": "2026-12-26T19:30:52.163Z",
+      "outlets": 3,
+      "outletNames": [
+        "WFTV",
+        "WESH",
+        "WKMG"
+      ],
+      "score": 2.23
+    },
+    {
       "id": "ddb44645e4e0",
       "cat": "hacks",
       "kind": "news",
@@ -1014,23 +1028,6 @@
       "score": 1.87
     },
     {
-      "id": "64f8933c437d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Orlando Health says cyberattack contained, prepares for system restoration",
-      "url": "https://www.wesh.com/article/orlando-health-cyberattack-contained-system-restoration/74796422",
-      "source": "WESH",
-      "publishedAt": "2026-12-26T11:20:00.000Z",
-      "latestAt": "2026-12-26T19:38:00.000Z",
-      "firstSeenAt": "2026-12-26T19:30:52.163Z",
-      "outlets": 2,
-      "outletNames": [
-        "WFTV",
-        "WESH"
-      ],
-      "score": 1.73
-    },
-    {
       "id": "4477f12c1ae1",
       "cat": "hacks",
       "kind": "news",
@@ -1065,6 +1062,23 @@
       "score": 1.72
     },
     {
+      "id": "cbaf028f0a3a",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage risk rises as nor’easter nears: Isolated gusts could hit 75 MPH",
+      "url": "https://www.msn.com/en-us/news/other/power-outage-risk-rises-as-nor-easter-nears-isolated-gusts-could-hit-75-mph/ar-AA2kmyyV",
+      "source": "Daily Voice on MSN",
+      "publishedAt": "2026-12-26T13:00:25.000Z",
+      "latestAt": "2026-12-26T13:42:50.000Z",
+      "firstSeenAt": "2026-12-26T22:16:23.249Z",
+      "outlets": 2,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts",
+        "Daily Voice on MSN"
+      ],
+      "score": 1.69
+    },
+    {
       "id": "9ec616af52b1",
       "cat": "hacks",
       "kind": "news",
@@ -1097,24 +1111,6 @@
         "Toronto Star"
       ],
       "score": 1.66
-    },
-    {
-      "id": "52ea9fdea2e4",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Christmas storm still leaves 80,000 in Maine without power by evening",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmZjQ1ZWWERGYkJ2TjNUbXg4WENyMHo5RTJkTnBWMUFsT1l3RHlfV3otOUV2N21qNmVjaXgtcWFOa2E2UF9nVkNKS056NUpYY2ROWnpqai1Uc1NBVl9ab3Fhb1pqR252R1NOT0NXRE93QWZSakFaNDN5dTZQSDBzWEZpTjdNQXB6U2ZZUzV1eFJvVUJzUXExam1TU2FBQWV5R3c?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-25T22:12:00.000Z",
-      "latestAt": "2026-12-26T12:47:34.000Z",
-      "firstSeenAt": "2026-12-26T20:46:04.232Z",
-      "outlets": 3,
-      "outletNames": [
-        "MLQ.ai",
-        "Bangor Daily News",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.61
     },
     {
       "id": "2569bd0b0801",
@@ -1328,22 +1324,6 @@
         "The Times of India"
       ],
       "score": 1.21
-    },
-    {
-      "id": "8ecbe6d6c393",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "North Korean Hackers Used American AI In Massive Crypto Theft: Report",
-      "url": "https://www.yahoo.com/news/world/articles/north-korean-hackers-used-american-184938211.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-26T10:49:00.000Z",
-      "latestAt": "2026-12-26T10:49:00.000Z",
-      "firstSeenAt": "2026-12-26T22:01:13.005Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo"
-      ],
-      "score": 1.14
     },
     {
       "id": "6dac3edb27a1",
@@ -1876,6 +1856,22 @@
       "score": 1
     },
     {
+      "id": "abec118d18ff",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Ransomware threat knocks 121 state government websites offline",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcEduVTdNTjRiYWJCa1FnNDhkOUc0c0pEdlZOWmM3Um82OS1neGkxVDhMN1VOTTF0akVaM3cwMHFHalQtbFBURzJ4UkxBTHR5MG1ySndwR1BmV1hyak9zSW52ZDFvRjhqUURMbDVFcUFfazlXTnFzbVJFRG1PTzlXd1JsNlBjQ0Y3R2RvcW1Bb2F3dW04OFFUcnRNYkFudjVPWHVYNDVWRnR0OEtIOGw5U3RyMWQ3bVBNVzZXcDhwVWZ0YnhBbGFZMUNvNUtMZW5TS0dhcdIB2gFBVV95cUxOUjhwa0RuRThHUVBsLW5VZzhNQm5VVVdQMEJrMUJwUmpIUzdhMGptQUJlNl9sOGhNLWZ3UnU3OTlqUWx5REhHWlVwNXdlaDZWRkpJWlZkcC0tQk8xNGVSQ3A4Tm5JUzctbTBmY1dEbElnNWJfaFJCUHdTaXBDUlRwOTB4dzVYeU1HZll2UUxWN1BaYXhKVjh6YmhkSWpDWmVqamxKaVp3aGN0NTlKY2ZiREkwVTNxVGdxcFZaSGxIN0djVVV2RS01QjhKaUhLX0NFMjJGVDZkY0J0Zw?oc=5",
+      "source": "cfo.economictimes.indiatimes.com",
+      "publishedAt": "2026-12-26T04:46:51.000Z",
+      "latestAt": "2026-12-26T04:46:51.000Z",
+      "firstSeenAt": "2026-12-26T04:58:53.144Z",
+      "outlets": 1,
+      "outletNames": [
+        "cfo.economictimes.indiatimes.com"
+      ],
+      "score": 1
+    },
+    {
       "id": "44717e0ac64d",
       "cat": "germs",
       "kind": "news",
@@ -1931,7 +1927,7 @@
       "url": "https://www.arageek.com/en/orlando-health-confirms-ai-powered-artex-cyberattack-forced-its-systems-offline",
       "source": "AraGeek",
       "publishedAt": "2026-12-26T09:08:00.000Z",
-      "latestAt": "2026-12-26T09:08:00.000Z",
+      "latestAt": "2026-12-26T17:32:25.000Z",
       "firstSeenAt": "2026-12-26T17:45:37.351Z",
       "outlets": 1,
       "outletNames": [
