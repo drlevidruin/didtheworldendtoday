@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-26T12:59:52.384Z",
+  "buildTime": "2026-12-26T13:14:57.350Z",
   "etDate": "2026-12-26",
-  "etStamp": "2026-12-26 07:59 ET",
+  "etStamp": "2026-12-26 08:14 ET",
   "score": 48,
   "fired": [
     "flights",
@@ -35,18 +35,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 595,
-  "lastSuccessAt": "2026-12-26T12:59:52.384Z",
+  "headlinesRead": 996,
+  "lastSuccessAt": "2026-12-26T13:14:57.350Z",
   "rollingFallback": false,
   "cats": {
     "internet": 5,
     "hacks": 58,
-    "grid": 15,
+    "grid": 14,
     "earth": 4,
     "flights": 4,
     "germs": 4,
     "space": 1,
-    "weather": 4,
+    "weather": 5,
     "markets": 1,
     "sun": 4
   },
@@ -76,7 +76,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 0,
+      "groundDelays": 4,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -154,13 +154,11 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
@@ -172,57 +170,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 373,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 11 of 26 queries)",
-      "lastOkAt": "2026-12-26T12:59:52.384Z"
+      "count": 756,
+      "error": null,
+      "lastOkAt": "2026-12-26T13:14:57.350Z"
     },
     "bing": {
       "ok": true,
-      "count": 189,
-      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-26T12:59:52.384Z"
+      "count": 203,
+      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-26T13:14:57.350Z"
     },
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-26T12:59:52.384Z"
     },
     "hn": {
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-26T12:59:52.384Z"
+      "lastOkAt": "2026-12-26T13:14:57.350Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T12:59:52.384Z"
+      "lastOkAt": "2026-12-26T13:14:57.350Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T12:59:52.384Z"
+      "lastOkAt": "2026-12-26T13:14:57.350Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T12:59:52.384Z"
+      "lastOkAt": "2026-12-26T13:14:57.350Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T12:59:52.384Z"
+      "lastOkAt": "2026-12-26T13:14:57.350Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T12:59:52.384Z"
+      "lastOkAt": "2026-12-26T13:14:57.350Z"
     },
     "x": {
       "ok": true,
@@ -233,15 +231,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 27,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-26T12:59:52.384Z"
+      "lastOkAt": "2026-12-26T13:14:57.350Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-26T12:59:52.384Z"
+      "lastOkAt": "2026-12-26T13:14:57.350Z"
     }
   },
   "stories": [
@@ -744,6 +742,40 @@
       "score": 1.33
     },
     {
+      "id": "ff5b0d91f7b8",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Toothpaste, mouthwash products recalled nationwide due to hormone contamination",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbVpMeUFXbHpPd3pVVkh3Tnp3SE94TDFZQ3lHc3RvS1FRQk9VWFk1akJfY19BbkJiUkRSb3NkV09fdHM3THdzRDBOb2FlTW4zZHNzWjdZU3dwdFlLbVVzWTB0REZHaDZ0NnhnTWo3Y0JsMjFTTjV2ajNtU2t2NTdSR0c1THgyZHZlZWI0NmdXSWR0bDhxY1FPdGphZWN6eUlwWHhKUTJuVGJ3WWVnMjZTQnNmc3NjbjdMc0FWekFvOURvNTIyRlNPS1lJTHF5YTA?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-26T01:45:27.000Z",
+      "latestAt": "2026-12-26T01:45:27.000Z",
+      "firstSeenAt": "2026-12-26T13:14:57.350Z",
+      "outlets": 1,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 1.13
+    },
+    {
+      "id": "04beda849a27",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Miami's Christmas Day cold snap surprises tourists expecting tropical weather",
+      "url": "https://www.cbsnews.com/miami/news/miamis-christmas-day-cold-snap-surprises-tourists-expecting-tropical-weather/",
+      "source": "CBS News",
+      "publishedAt": "2026-12-26T13:00:00.000Z",
+      "latestAt": "2026-12-26T13:00:00.000Z",
+      "firstSeenAt": "2026-12-26T13:14:57.350Z",
+      "outlets": 1,
+      "outletNames": [
+        "CBS News"
+      ],
+      "trending": 100,
+      "trendTerm": "fort lauderdale weather",
+      "score": 1
+    },
+    {
       "id": "e20c2f4875f2",
       "cat": "flights",
       "kind": "news",
@@ -772,38 +804,6 @@
       "outlets": 1,
       "outletNames": [
         "Business Upturn"
-      ],
-      "score": 1
-    },
-    {
-      "id": "e834129a10fc",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Heavy snow grounds more than 100 flights in Japan",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOenJrTU96SV9uTVFHX3d1aU1aX29IWjBPTFdldGtPSXZkNzRXa09mNXZIaGhkY1pQU19KMzN4RjFPdGxqa1pNRWhDN3dBeHhFSmozUnlDc2RJdHZ5N3cyQTg5RTRIVW9YWHVScW9GOEFrNWpUU2FuV1ZVM2pQNWhHQW45eXplZW1zUEJDWGlxREphTDdWWkVnNw?oc=5",
-      "source": "The Straits Times",
-      "publishedAt": "2026-12-26T08:04:00.000Z",
-      "latestAt": "2026-12-26T08:04:00.000Z",
-      "firstSeenAt": "2026-12-26T08:14:11.744Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Straits Times"
-      ],
-      "score": 1
-    },
-    {
-      "id": "f80effa7e3ef",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with Escape from Tarkov since 2:05 AM EST.",
-      "url": "https://x.com/downdetector/status/2136722680552259797",
-      "source": "@downdetector on X",
-      "publishedAt": "2026-12-26T07:16:00.000Z",
-      "latestAt": "2026-12-26T07:16:00.000Z",
-      "firstSeenAt": "2026-12-26T07:29:06.583Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
       ],
       "score": 1
     },
@@ -1048,6 +1048,23 @@
       "score": 1.46
     },
     {
+      "id": "c54b146959d2",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Nearly 50K still without power in Maine after Christmas storm",
+      "url": "https://www.bangordailynews.com/2026/12/26/weather/50k-without-power-maine-christmas-storm/",
+      "source": "Bangor Daily News",
+      "publishedAt": "2026-12-25T20:18:00.000Z",
+      "latestAt": "2026-12-25T22:12:00.000Z",
+      "firstSeenAt": "2026-12-26T13:14:57.350Z",
+      "outlets": 2,
+      "outletNames": [
+        "Bangor Daily News",
+        "MLQ.ai"
+      ],
+      "score": 1.44
+    },
+    {
       "id": "43c27152ed93",
       "cat": "hacks",
       "kind": "news",
@@ -1078,6 +1095,22 @@
         "Kashmir News Observer"
       ],
       "score": 1.4
+    },
+    {
+      "id": "c28f79bfab41",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack targets major Austrian energy company",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yOUVvdzAtRFNDdEVycGJuZzE4WE16T2FoT2R0QnVSTzY3aU9uVlpLTHd1emczZFAwX1VUVzlwOUtOa05UYUQtVUQ2SG9RdnRSdW9vczdWZnR0VUk0?oc=5",
+      "source": "Sharjah24",
+      "publishedAt": "2026-12-26T12:51:26.000Z",
+      "latestAt": "2026-12-26T12:51:26.000Z",
+      "firstSeenAt": "2026-12-26T13:14:57.350Z",
+      "outlets": 1,
+      "outletNames": [
+        "Sharjah24"
+      ],
+      "score": 1.39
     },
     {
       "id": "23787b98f6a7",
@@ -1112,22 +1145,6 @@
         "FrenchBreaches"
       ],
       "score": 1.39
-    },
-    {
-      "id": "4088ca7e05c1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI Is Helping Hackers as Cyberattacks Surge Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY2huemV6RzVRSnFxb0xZZFRIT1BGUHlEcjRoTXpxLWdMTVFvN050Z3E2ZXZERUh5WXlvXzFMd1JsRndsSklkRGlwZDRUMWJETkRBdm5Mc1JyTkJhOHk0alVSRExkSS02ci1xdmVlbnpFZ2VSS3hEY2RXOHVKWVZsYg?oc=5",
-      "source": "Reporteri.net",
-      "publishedAt": "2026-12-25T13:01:04.000Z",
-      "latestAt": "2026-12-25T13:01:04.000Z",
-      "firstSeenAt": "2026-12-25T14:26:47.174Z",
-      "outlets": 1,
-      "outletNames": [
-        "Reporteri.net"
-      ],
-      "score": 1.37
     },
     {
       "id": "9173bc255be8",
@@ -1458,7 +1475,7 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc1ZadlNmN21MSV9DTWZQWnVyYllENTAzTkZEejVGWFFjYmxEQTNRc0JvV2pJYVhVUTVsUy1hdzBMR3FTV2Yzc2FueTBMUC1OQlhWd0xqRHBGNFljRU9hcHN4UWpRSWZnVWNDZXdlZEFySE0tUllWdlNVU2pqdmJSXzlBbXBOR0JEZlRjcVYzRGhfTks3UmoxYWZUUmVNQ1lQWW1j?oc=5",
       "source": "The Business Standard",
       "publishedAt": "2026-12-26T08:32:01.000Z",
-      "latestAt": "2026-12-26T08:32:01.000Z",
+      "latestAt": "2026-12-26T13:09:53.000Z",
       "firstSeenAt": "2026-12-26T08:44:20.452Z",
       "outlets": 1,
       "outletNames": [
@@ -1495,6 +1512,22 @@
       "outlets": 1,
       "outletNames": [
         "Caspian Post"
+      ],
+      "score": 1
+    },
+    {
+      "id": "e834129a10fc",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Heavy snow grounds more than 100 flights in Japan",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOenJrTU96SV9uTVFHX3d1aU1aX29IWjBPTFdldGtPSXZkNzRXa09mNXZIaGhkY1pQU19KMzN4RjFPdGxqa1pNRWhDN3dBeHhFSmozUnlDc2RJdHZ5N3cyQTg5RTRIVW9YWHVScW9GOEFrNWpUU2FuV1ZVM2pQNWhHQW45eXplZW1zUEJDWGlxREphTDdWWkVnNw?oc=5",
+      "source": "The Straits Times",
+      "publishedAt": "2026-12-26T08:04:00.000Z",
+      "latestAt": "2026-12-26T08:04:00.000Z",
+      "firstSeenAt": "2026-12-26T08:14:11.744Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Straits Times"
       ],
       "score": 1
     },
@@ -1559,6 +1592,22 @@
       "outlets": 1,
       "outletNames": [
         "Inshorts"
+      ],
+      "score": 1
+    },
+    {
+      "id": "f80effa7e3ef",
+      "cat": "internet",
+      "kind": "x",
+      "title": "User reports indicate problems with Escape from Tarkov since 2:05 AM EST.",
+      "url": "https://x.com/downdetector/status/2136722680552259797",
+      "source": "@downdetector on X",
+      "publishedAt": "2026-12-26T07:16:00.000Z",
+      "latestAt": "2026-12-26T07:16:00.000Z",
+      "firstSeenAt": "2026-12-26T07:29:06.583Z",
+      "outlets": 1,
+      "outletNames": [
+        "@downdetector on X"
       ],
       "score": 1
     },
@@ -1771,38 +1820,6 @@
       "score": 1
     },
     {
-      "id": "818ae9d0be2d",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Dartmouth Mall closed on Friday due to power outage",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmc2aUQwbXdLOS1QbEx2c2pEWHVyeW92S1ZQeWFQelBDU3M4MGYxdTJUMTJEaGs0cEh0SXhJcFl1Z2RkQzRRdUxiYkJyZG5QRXdZbWd4bmFYZHBVT1ZjQ25zVHZRY2tCcWZuX0tBcWFhLV91eUc5RkJuTmJRVXpGSnpDZ3k0c0JPUDRz?oc=5",
-      "source": "WJAR",
-      "publishedAt": "2026-12-26T02:35:02.000Z",
-      "latestAt": "2026-12-26T03:08:15.000Z",
-      "firstSeenAt": "2026-12-26T02:43:25.095Z",
-      "outlets": 1,
-      "outletNames": [
-        "WJAR"
-      ],
-      "score": 1
-    },
-    {
-      "id": "34614f117e2b",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Christmas Night Power Outage Hits Warren’s West Side, JCP&L Crew on Site",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDAzMHR5bVB4dVk5Q0NVV1g3MEE0ejZmeXZNWl9LMWtsQi1UT1NYY1N5NmVPRE9TWWE0MHhQX0h4VkNTQ3ktMWVOemxtRmthLTExTkxLTzBSN2E3U3RZaEVjNUEwSFdrWDlxc2gxSzlubkp4NWhKTWplelExUVV0Mm1ac09JN0ZnZVZNLTdKNTJISXZZRWpSYWxaYWFjM0V6Rzdra1RpbDVYRjJ2TjhiczdBSDl4dUowMktPalRqLV9zTEhjQXlRRVlGdUdPMEgzSlozVFFkQ29TZw?oc=5",
-      "source": "TAPinto",
-      "publishedAt": "2026-12-26T02:02:47.000Z",
-      "latestAt": "2026-12-26T02:02:47.000Z",
-      "firstSeenAt": "2026-12-26T02:13:44.046Z",
-      "outlets": 1,
-      "outletNames": [
-        "TAPinto"
-      ],
-      "score": 1
-    },
-    {
       "id": "39e5f03701d1",
       "cat": "earth",
       "kind": "news",
@@ -1867,22 +1884,6 @@
         "finway.com.ua"
       ],
       "score": 0.93
-    },
-    {
-      "id": "b79d0f668ec1",
-      "cat": "germs",
-      "kind": "news",
-      "title": "27 tons of frozen pizza recalled after consumer complaints about plastic",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUm5kQlpaVmxaZlpBLUJSTmMwbzJRb0VBU2M2S1FVc181MWFURUVTTmRZNm53a1ktUE9ZbXM4NXkxMkc0Wl9VVDBGUnlZblcwclJCSWVwNzZLZnRHSV90aDlFczJBc3EtQ0xzNGN5SEZpbTN4dl9KRUh0SDRLRmpMczFHdEl5aFB0alM2VzJIWG5KcTVzSzB4cTRjdGdJcWkwREk0LS1UdmF2UXVmamJ5X2NtQVVpa3VwSWhhOWJQbTROZFBCeExKV0pSMlBuS1ZGWjZ0em5n?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "publishedAt": "2026-12-26T03:21:03.000Z",
-      "latestAt": "2026-12-26T03:21:03.000Z",
-      "firstSeenAt": "2026-12-26T11:44:41.922Z",
-      "outlets": 1,
-      "outletNames": [
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 0.86
     },
     {
       "id": "2247d1e709da",
