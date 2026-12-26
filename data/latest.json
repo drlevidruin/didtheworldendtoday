@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-26T13:39:57.785Z",
+  "buildTime": "2026-12-26T14:00:11.189Z",
   "etDate": "2026-12-26",
-  "etStamp": "2026-12-26 08:39 ET",
+  "etStamp": "2026-12-26 09:00 ET",
   "score": 48,
   "fired": [
     "flights",
@@ -35,19 +35,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 631,
-  "lastSuccessAt": "2026-12-26T13:39:57.785Z",
+  "headlinesRead": 254,
+  "lastSuccessAt": "2026-12-26T14:00:11.189Z",
   "rollingFallback": false,
   "cats": {
     "internet": 5,
     "hacks": 59,
-    "grid": 15,
+    "grid": 16,
     "earth": 4,
     "flights": 4,
     "germs": 4,
-    "space": 1,
-    "weather": 4,
-    "markets": 1,
+    "weather": 5,
     "sun": 3
   },
   "vital": {
@@ -151,14 +149,16 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Boko Haram kills 56 Chad soldiers near Niger border, army says"
+      ]
     },
     "holdUntil": null,
     "reason": null
@@ -169,58 +169,58 @@
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 368,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 11 of 26 queries)",
+      "ok": false,
+      "count": 0,
+      "error": "4 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-26T13:39:57.785Z"
     },
     "bing": {
       "ok": true,
-      "count": 226,
+      "count": 218,
       "error": null,
-      "lastOkAt": "2026-12-26T13:39:57.785Z"
+      "lastOkAt": "2026-12-26T14:00:11.189Z"
     },
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0,
       "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-26T13:39:57.785Z"
     },
     "hn": {
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-26T13:39:57.785Z"
+      "lastOkAt": "2026-12-26T14:00:11.189Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T13:39:57.785Z"
+      "lastOkAt": "2026-12-26T14:00:11.189Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T13:39:57.785Z"
+      "lastOkAt": "2026-12-26T14:00:11.189Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T13:39:57.785Z"
+      "lastOkAt": "2026-12-26T14:00:11.189Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T13:39:57.785Z"
+      "lastOkAt": "2026-12-26T14:00:11.189Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T13:39:57.785Z"
+      "lastOkAt": "2026-12-26T14:00:11.189Z"
     },
     "x": {
       "ok": true,
@@ -233,13 +233,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-26T13:39:57.785Z"
+      "lastOkAt": "2026-12-26T14:00:11.189Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-26T13:39:57.785Z"
+      "lastOkAt": "2026-12-26T14:00:11.189Z"
     }
   },
   "stories": [
@@ -455,23 +455,6 @@
       "score": 1.72
     },
     {
-      "id": "73e7f908b3e5",
-      "cat": "space",
-      "kind": "news",
-      "title": "Asteroid 2024 JN16 makes a close approach to Earth",
-      "url": "https://www.msn.com/en-us/science/astronomy/asteroid-2024-jn16-makes-a-close-approach-to-earth/vi-AA2kl1XY",
-      "source": "Space on MSN",
-      "publishedAt": "2026-12-25T13:50:00.000Z",
-      "latestAt": "2026-12-25T14:02:14.000Z",
-      "firstSeenAt": "2026-12-25T22:12:53.331Z",
-      "outlets": 2,
-      "outletNames": [
-        "Space on MSN",
-        "Dailymotion on MSN"
-      ],
-      "score": 1.72
-    },
-    {
       "id": "b73869d8f7d9",
       "cat": "germs",
       "kind": "news",
@@ -487,6 +470,22 @@
         "International Business Times, Singapore Edition"
       ],
       "score": 1.53
+    },
+    {
+      "id": "3e71134ba976",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Florida Wakes to Unusually Cold Christmas After Record Heat",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWUp1dXJHREMxM05MX2N2bEY4RGRYcEFnM3N0S0pvY2VMbTc2bFUzRTVOVWcyQ0lrZU40bHBqLTJSS01vSG9BdzhmMlFqaWZVTE5rLWdWYXZHZWZTZmtISENHcjNNakN3RHlwZWEzdzZzV2NjcXNHckhTMDBYd0VIWFFVZVpOeUxaVUJn?oc=5",
+      "source": "Weatherboy",
+      "publishedAt": "2026-12-25T21:48:11.000Z",
+      "latestAt": "2026-12-25T22:00:35.000Z",
+      "firstSeenAt": "2026-12-25T21:58:06.638Z",
+      "outlets": 1,
+      "outletNames": [
+        "Weatherboy"
+      ],
+      "score": 1.4
     },
     {
       "id": "8014bc2e8e43",
@@ -599,22 +598,6 @@
       "score": 1.75
     },
     {
-      "id": "3e71134ba976",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Florida Wakes to Unusually Cold Christmas After Record Heat",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWUp1dXJHREMxM05MX2N2bEY4RGRYcEFnM3N0S0pvY2VMbTc2bFUzRTVOVWcyQ0lrZU40bHBqLTJSS01vSG9BdzhmMlFqaWZVTE5rLWdWYXZHZWZTZmtISENHcjNNakN3RHlwZWEzdzZzV2NjcXNHckhTMDBYd0VIWFFVZVpOeUxaVUJn?oc=5",
-      "source": "Weatherboy",
-      "publishedAt": "2026-12-25T21:48:11.000Z",
-      "latestAt": "2026-12-25T22:00:35.000Z",
-      "firstSeenAt": "2026-12-25T21:58:06.638Z",
-      "outlets": 1,
-      "outletNames": [
-        "Weatherboy"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "29aa6700d145",
       "cat": "weather",
       "kind": "news",
@@ -697,6 +680,22 @@
         "The Irish Sun"
       ],
       "score": 1.33
+    },
+    {
+      "id": "4ce401fa7e8e",
+      "cat": "weather",
+      "kind": "news",
+      "title": "East Coast holiday soaker with high winds, record warmth",
+      "url": "https://www.msn.com/en-ca/weather/extreme-weather-events/east-coast-holiday-soaker-with-high-winds-record-warmth/ar-AA2kkh9s",
+      "source": "The Weather Network on MSN",
+      "publishedAt": "2026-12-26T05:01:06.000Z",
+      "latestAt": "2026-12-26T05:01:06.000Z",
+      "firstSeenAt": "2026-12-26T14:00:11.189Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Weather Network on MSN"
+      ],
+      "score": 1.19
     },
     {
       "id": "ff5b0d91f7b8",
@@ -1807,6 +1806,22 @@
       "score": 1
     },
     {
+      "id": "34614f117e2b",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Christmas Night Power Outage Hits Warren’s West Side, JCP&L Crew on Site",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDAzMHR5bVB4dVk5Q0NVV1g3MEE0ejZmeXZNWl9LMWtsQi1UT1NYY1N5NmVPRE9TWWE0MHhQX0h4VkNTQ3ktMWVOemxtRmthLTExTkxLTzBSN2E3U3RZaEVjNUEwSFdrWDlxc2gxSzlubkp4NWhKTWplelExUVV0Mm1ac09JN0ZnZVZNLTdKNTJISXZZRWpSYWxaYWFjM0V6Rzdra1RpbDVYRjJ2TjhiczdBSDl4dUowMktPalRqLV9zTEhjQXlRRVlGdUdPMEgzSlozVFFkQ29TZw?oc=5",
+      "source": "TAPinto",
+      "publishedAt": "2026-12-26T02:02:47.000Z",
+      "latestAt": "2026-12-26T02:02:47.000Z",
+      "firstSeenAt": "2026-12-26T02:13:44.046Z",
+      "outlets": 1,
+      "outletNames": [
+        "TAPinto"
+      ],
+      "score": 1
+    },
+    {
       "id": "39e5f03701d1",
       "cat": "earth",
       "kind": "news",
@@ -1839,22 +1854,6 @@
         "The Times"
       ],
       "score": 1
-    },
-    {
-      "id": "011c865246a1",
-      "cat": "markets",
-      "kind": "news",
-      "title": "92.9% of Crypto Stocks Plunge in 2026 as Bitcoin Tumbles 48%",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX05SUGFWeXNOT1prNENIWjYweTAzSmZlQVhpOE12Z0lEU1pYYWxRbWhoelZlb1ZORkhRMWNzZU8zVVp6TUhfMjd5S25qMWhfTGNDZXdrRU1nZFJzNGpGOUZoTTBMNTRXeDhILVUxMVYzV3VyUFR2YVE5TFJxbjd6NGNPaFVKb0d5b01zaE5lcElzWmRZdXNDeGItbklSMGtaSnRPeDM5Z3h1Wkt3UmE3MXlUbktNM3NVZjkzOU10c0LSAc4BQVVfeXFMUFZMSlRBRmNVN0RKNEJwbWN3RjJ6bDQyWHUzYUZVcmlyMUp4Sk9SV29hSW8tcnctOWVjSGNwMFZEN1g1NjNIME43RGQ3WEVIckRacEhMdWxrVnI0Ukp0QU5WVjhUb05INHowc0Q0UVJoUjdqYVZjNE1SNGx6WVBfazJCZGJ6M054bjh5VUp2UzN6eXVLX1NvLTAwWld4QUltbWozOFAwT2NBam95ZjN3RWJnRVFGeTBfdDFKNE9xRDZvdk1keExHOFlMdDdhcGc?oc=5",
-      "source": "Analytics Insight",
-      "publishedAt": "2026-12-25T14:00:00.000Z",
-      "latestAt": "2026-12-25T14:00:00.000Z",
-      "firstSeenAt": "2026-12-25T17:42:11.750Z",
-      "outlets": 1,
-      "outletNames": [
-        "Analytics Insight"
-      ],
-      "score": 0.94
     },
     {
       "id": "f8db49916184",
