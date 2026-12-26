@@ -1,22 +1,21 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-26T10:29:36.368Z",
+  "buildTime": "2026-12-26T10:44:35.605Z",
   "etDate": "2026-12-26",
-  "etStamp": "2026-12-26 05:29 ET",
-  "score": 54,
+  "etStamp": "2026-12-26 05:44 ET",
+  "score": 48,
   "fired": [
     "flights",
     "hacks",
     "internet",
     "sun",
     "earth",
-    "markets",
     "grid",
     "germs",
     "weather"
   ],
   "bumps": [],
-  "change": 0,
+  "change": -6,
   "yesterday": {
     "date": "2026-12-25",
     "score": 54,
@@ -36,19 +35,19 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1037,
-  "lastSuccessAt": "2026-12-26T10:29:36.368Z",
+  "headlinesRead": 868,
+  "lastSuccessAt": "2026-12-26T10:44:35.605Z",
   "rollingFallback": false,
   "cats": {
     "internet": 5,
-    "hacks": 51,
+    "hacks": 52,
     "grid": 18,
     "weather": 4,
     "germs": 4,
     "earth": 4,
     "flights": 4,
     "space": 2,
-    "markets": 3,
+    "markets": 2,
     "sun": 4,
     "ai": 1
   },
@@ -167,20 +166,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 771,
-      "error": null,
-      "lastOkAt": "2026-12-26T10:29:36.368Z"
+      "count": 638,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 20 of 26 queries)",
+      "lastOkAt": "2026-12-26T10:44:35.605Z"
     },
     "bing": {
       "ok": true,
-      "count": 227,
-      "error": null,
-      "lastOkAt": "2026-12-26T10:29:36.368Z"
+      "count": 191,
+      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-26T10:44:35.605Z"
     },
     "gdelt": {
       "ok": false,
@@ -192,55 +191,56 @@
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-26T10:29:36.368Z"
+      "lastOkAt": "2026-12-26T10:44:35.605Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T10:29:36.368Z"
+      "lastOkAt": "2026-12-26T10:44:35.605Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T10:29:36.368Z"
+      "lastOkAt": "2026-12-26T10:44:35.605Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T10:29:36.368Z"
+      "lastOkAt": "2026-12-26T10:44:35.605Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T10:29:36.368Z"
+      "lastOkAt": "2026-12-26T10:44:35.605Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T10:29:36.368Z"
+      "lastOkAt": "2026-12-26T10:44:35.605Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T10:29:36.368Z"
+      "lastOkAt": "2026-12-26T10:29:36.368Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-26T10:29:36.368Z"
+      "lastOkAt": "2026-12-26T10:44:35.605Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-26T10:29:36.368Z"
+      "lastOkAt": "2026-12-26T10:44:35.605Z"
     }
   },
   "stories": [
@@ -601,6 +601,24 @@
       "score": 1.72
     },
     {
+      "id": "4b57a2caa81c",
+      "cat": "grid",
+      "kind": "news",
+      "title": "PHOTOS: Lagos communities face blackout after truck collapses two power towers",
+      "url": "https://punchng.com/photos-lagos-communities-face-blackout-after-truck-collapses-two-power-towers/",
+      "source": "The Punch",
+      "publishedAt": "2026-12-25T12:40:00.000Z",
+      "latestAt": "2026-12-26T09:54:00.000Z",
+      "firstSeenAt": "2026-12-26T10:14:31.719Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Punch",
+        "Head Topics",
+        "Punch Newspapers"
+      ],
+      "score": 1.66
+    },
+    {
       "id": "b73869d8f7d9",
       "cat": "germs",
       "kind": "news",
@@ -647,22 +665,6 @@
       "outlets": 1,
       "outletNames": [
         "Weatherboy"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "e775b711869a",
-      "cat": "grid",
-      "kind": "news",
-      "title": "An inch of snowfall exposes PDD, Sopore faces major power outage",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNkxmQ0NJa1dmVi0zSm5IdHRidUUxNW5Ua2wwTWJSSE1DNGduX2pRRU5KWjBWbTRtYXQ4YnFZVXVQY3dpSUJYYUx5OW9pUFhGaFNqLWM5aVhOY05lREdNczZGQW1pdVRPTjE2TVJaTUhJcld6LURjelhheHpDLUhwcDk4N2t6QUNsWTNZT25ybkliRlRRelphM3ZuQWZaVWxKa193UDEza0xEcV9WVVVoMjJfWDRxbFBsS3Q0Y2pnRQ?oc=5",
-      "source": "Kashmir News Observer",
-      "publishedAt": "2026-12-25T16:08:16.000Z",
-      "latestAt": "2026-12-25T16:08:16.000Z",
-      "firstSeenAt": "2026-12-25T16:12:19.090Z",
-      "outlets": 1,
-      "outletNames": [
-        "Kashmir News Observer"
       ],
       "score": 1.4
     },
@@ -902,6 +904,22 @@
       "score": 1.4
     },
     {
+      "id": "e775b711869a",
+      "cat": "grid",
+      "kind": "news",
+      "title": "An inch of snowfall exposes PDD, Sopore faces major power outage",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNkxmQ0NJa1dmVi0zSm5IdHRidUUxNW5Ua2wwTWJSSE1DNGduX2pRRU5KWjBWbTRtYXQ4YnFZVXVQY3dpSUJYYUx5OW9pUFhGaFNqLWM5aVhOY05lREdNczZGQW1pdVRPTjE2TVJaTUhJcld6LURjelhheHpDLUhwcDk4N2t6QUNsWTNZT25ybkliRlRRelphM3ZuQWZaVWxKa193UDEza0xEcV9WVVVoMjJfWDRxbFBsS3Q0Y2pnRQ?oc=5",
+      "source": "Kashmir News Observer",
+      "publishedAt": "2026-12-25T16:08:16.000Z",
+      "latestAt": "2026-12-25T16:08:16.000Z",
+      "firstSeenAt": "2026-12-25T16:12:19.090Z",
+      "outlets": 1,
+      "outletNames": [
+        "Kashmir News Observer"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "4f0e97ecd75c",
       "cat": "hacks",
       "kind": "news",
@@ -1000,23 +1018,6 @@
       "score": 1.34
     },
     {
-      "id": "4b57a2caa81c",
-      "cat": "grid",
-      "kind": "news",
-      "title": "PHOTOS: Lagos communities face blackout after truck collapses two power towers",
-      "url": "https://punchng.com/photos-lagos-communities-face-blackout-after-truck-collapses-two-power-towers/",
-      "source": "The Punch",
-      "publishedAt": "2026-12-25T12:40:00.000Z",
-      "latestAt": "2026-12-26T09:54:00.000Z",
-      "firstSeenAt": "2026-12-26T10:14:31.719Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Punch",
-        "Head Topics"
-      ],
-      "score": 1.28
-    },
-    {
       "id": "bec4d00fdf03",
       "cat": "hacks",
       "kind": "news",
@@ -1031,6 +1032,22 @@
         "Yahoo Sports"
       ],
       "score": 1.18
+    },
+    {
+      "id": "35224952e480",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Gravelines hacked: eight municipal services affected",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLXNpQWJRb1JXVlgyN1RyYmk5a3c2eVJ0ampKdXEtel9GUTU0Yk52WU5zN1dtZnVIS2h4dWtuOWZ2MzhqOGVqVEQ3WnN3QUxJRkxVSGU4SXgtbE9MUWlZV1hUS3Z2bHJ3allwNE1aemY1YndxT2h4MnJfdFp2N1FzNFBZQUx6VjBjYVBXMkZMWWMwRWtac2VnRWhhTEd0TWJaTmh2ZjhvdjZfOFRT?oc=5",
+      "source": "FrenchBreaches",
+      "publishedAt": "2026-12-26T10:38:00.000Z",
+      "latestAt": "2026-12-26T10:38:00.000Z",
+      "firstSeenAt": "2026-12-26T10:44:35.605Z",
+      "outlets": 1,
+      "outletNames": [
+        "FrenchBreaches"
+      ],
+      "score": 1
     },
     {
       "id": "90a5b1b8792b",
@@ -1859,22 +1876,6 @@
       "outlets": 1,
       "outletNames": [
         "Fello AI"
-      ],
-      "score": 0.84
-    },
-    {
-      "id": "d50b00f2c89c",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Bitcoin plunges nearly 14% as AI encryption fears rattle cryptocurrency markets",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNDNSdWMzUmoxLWhvSFpJNFM5SWw3OHp0c2xZbDdmQ1d6TFBTY2ZiTVJ4UTU2NUl4TVlzSEFGS1B6VmRVNWdmNjdydzZvYVZrR1JQR2d5M2JNU3UyMXVHQVd5RDFFM1NVSmdqMnFlTWhMYWRoOWprZ2FudzZiazBIQklCLTdWRUZYNl9GRDFtRnpVajlwQnIwcVZlMGRKakRJVFV4ckhGZ1A5ZlRBOFdYa3lzY1p2TzNfa1Q2dnZBQ1RFVGc?oc=5",
-      "source": "IOL",
-      "publishedAt": "2026-12-25T10:32:57.000Z",
-      "latestAt": "2026-12-25T10:32:57.000Z",
-      "firstSeenAt": "2026-12-25T20:12:36.014Z",
-      "outlets": 1,
-      "outletNames": [
-        "IOL"
       ],
       "score": 0.84
     },
