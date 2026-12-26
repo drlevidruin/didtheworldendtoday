@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-26T20:15:59.949Z",
+  "buildTime": "2026-12-26T20:31:02.607Z",
   "etDate": "2026-12-26",
-  "etStamp": "2026-12-26 15:15 ET",
+  "etStamp": "2026-12-26 15:31 ET",
   "score": 42,
   "fired": [
     "flights",
@@ -34,14 +34,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 277,
-  "lastSuccessAt": "2026-12-26T20:15:59.949Z",
+  "headlinesRead": 740,
+  "lastSuccessAt": "2026-12-26T20:31:02.607Z",
   "rollingFallback": false,
   "cats": {
     "internet": 5,
     "hacks": 63,
-    "grid": 12,
-    "germs": 3,
+    "grid": 11,
+    "germs": 4,
     "earth": 5,
     "weather": 5,
     "flights": 4,
@@ -139,8 +139,8 @@
     }
   },
   "quiet": {
-    "quiet": false,
-    "why": null,
+    "quiet": true,
+    "why": "auto",
     "note": "",
     "manual": {
       "quiet": false,
@@ -152,16 +152,18 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 3,
       "tripAt": 3,
-      "tripped": false,
-      "reason": null,
+      "tripped": true,
+      "reason": "3 of the top 30 headlines match mass-casualty terms",
       "matches": [
-        "Two crowd crushes at Christmas events in Nigeria leave dozens dead"
+        "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
+        "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+        "A Boko Haram raid kills 56 Chadian soldiers"
       ]
     },
-    "holdUntil": null,
-    "reason": null
+    "holdUntil": "2026-12-27T02:31:02.607Z",
+    "reason": "3 of the top 30 headlines match mass-casualty terms"
   },
   "x": {
     "enabled": true,
@@ -170,15 +172,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 18,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
-      "lastOkAt": "2026-12-26T20:15:59.949Z"
+      "count": 479,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 16 of 26 queries)",
+      "lastOkAt": "2026-12-26T20:31:02.607Z"
     },
     "bing": {
       "ok": true,
-      "count": 221,
+      "count": 223,
       "error": null,
-      "lastOkAt": "2026-12-26T20:15:59.949Z"
+      "lastOkAt": "2026-12-26T20:31:02.607Z"
     },
     "gdelt": {
       "ok": false,
@@ -190,37 +192,37 @@
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-26T20:15:59.949Z"
+      "lastOkAt": "2026-12-26T20:31:02.607Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T20:15:59.949Z"
+      "lastOkAt": "2026-12-26T20:31:02.607Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T20:15:59.949Z"
+      "lastOkAt": "2026-12-26T20:31:02.607Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T20:15:59.949Z"
+      "lastOkAt": "2026-12-26T20:31:02.607Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T20:15:59.949Z"
+      "lastOkAt": "2026-12-26T20:31:02.607Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-26T20:15:59.949Z"
+      "lastOkAt": "2026-12-26T20:31:02.607Z"
     },
     "x": {
       "ok": true,
@@ -233,13 +235,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-26T20:15:59.949Z"
+      "lastOkAt": "2026-12-26T20:31:02.607Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-26T20:15:59.949Z"
+      "lastOkAt": "2026-12-26T20:31:02.607Z"
     }
   },
   "stories": [
@@ -582,24 +584,6 @@
       "score": 1.99
     },
     {
-      "id": "c54b146959d2",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Nearly 50K still without power in Maine after Christmas storm",
-      "url": "https://www.bangordailynews.com/2026/12/26/weather/50k-without-power-maine-christmas-storm/",
-      "source": "Bangor Daily News",
-      "publishedAt": "2026-12-25T20:18:00.000Z",
-      "latestAt": "2026-12-26T12:40:51.000Z",
-      "firstSeenAt": "2026-12-26T13:14:57.350Z",
-      "outlets": 3,
-      "outletNames": [
-        "Bangor Daily News",
-        "MLQ.ai",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.85
-    },
-    {
       "id": "923da68b182a",
       "cat": "grid",
       "kind": "news",
@@ -615,6 +599,23 @@
         "Daily Graphic"
       ],
       "score": 1.72
+    },
+    {
+      "id": "2569bd0b0801",
+      "cat": "grid",
+      "kind": "news",
+      "title": "New Jersey Storm Leaves Nearly 47000 Customers Without Power",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XWGQwQVZMY3BvWUFJb3pmZDZoRV83N1g3X1VBckZ2cENvVDc1RnBqME8xY3ZleUhlU1lkVWJmWFFGV09RSlFTNDhnRnF1cEM5aU53X1dwMlR6bGkxbDhiNmF5emYzQ3Na?oc=5",
+      "source": "Limapagi",
+      "publishedAt": "2026-12-25T22:32:00.000Z",
+      "latestAt": "2026-12-25T22:51:00.000Z",
+      "firstSeenAt": "2026-12-26T11:44:41.922Z",
+      "outlets": 2,
+      "outletNames": [
+        "Limapagi",
+        "BeritaJejaring.co.id"
+      ],
+      "score": 1.56
     },
     {
       "id": "29aa6700d145",
@@ -1055,23 +1056,6 @@
         "Yahoo"
       ],
       "score": 1.67
-    },
-    {
-      "id": "2569bd0b0801",
-      "cat": "grid",
-      "kind": "news",
-      "title": "New Jersey Storm Leaves Nearly 47000 Customers Without Power",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XWGQwQVZMY3BvWUFJb3pmZDZoRV83N1g3X1VBckZ2cENvVDc1RnBqME8xY3ZleUhlU1lkVWJmWFFGV09RSlFTNDhnRnF1cEM5aU53X1dwMlR6bGkxbDhiNmF5emYzQ3Na?oc=5",
-      "source": "Limapagi",
-      "publishedAt": "2026-12-25T22:32:00.000Z",
-      "latestAt": "2026-12-25T22:51:00.000Z",
-      "firstSeenAt": "2026-12-26T11:44:41.922Z",
-      "outlets": 2,
-      "outletNames": [
-        "Limapagi",
-        "BeritaJejaring.co.id"
-      ],
-      "score": 1.56
     },
     {
       "id": "8afbf2029175",
@@ -1894,6 +1878,22 @@
         "thekashmirimages.com"
       ],
       "score": 0.99
+    },
+    {
+      "id": "44717e0ac64d",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Home Run Inn Pizza Recall Hits Five States Over Orange Plastic Bits",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXRMR3lSaVdYTWs2MFdWbmh0eWE1MENSLXNzamhPbUZMNlhScmprVUxFb3paNEtzd2pteldGRUVzVkdwVXVjVEQyUHhUcWI0MTdzT0lrb3VMbmdaVnBPb1AtQjV1dzhSelo1ZUNZeHRicVZvM1BxY0l3aUQwY2N6enVEaFlaNUVGRXhzMXVOVVUzVmwyVVF1ZnhKeG40dw?oc=5",
+      "source": "Hoodline",
+      "publishedAt": "2026-12-26T16:23:38.000Z",
+      "latestAt": "2026-12-26T16:23:38.000Z",
+      "firstSeenAt": "2026-12-26T20:31:02.607Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hoodline"
+      ],
+      "score": 0.93
     },
     {
       "id": "f8db49916184",
