@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-27T22:19:42.520Z",
+  "buildTime": "2026-12-27T22:34:39.257Z",
   "etDate": "2026-12-27",
-  "etStamp": "2026-12-27 17:19 ET",
+  "etStamp": "2026-12-27 17:34 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,8 +40,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1053,
-  "lastSuccessAt": "2026-12-27T22:19:42.520Z",
+  "headlinesRead": 1011,
+  "lastSuccessAt": "2026-12-27T22:34:39.257Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 63,
@@ -79,7 +79,13 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "ASE",
+          "hub": false,
+          "reason": "airspace volume"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 6,
       "closures": 2,
@@ -159,94 +165,91 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries"
-      ]
+      "matches": []
     },
     "holdUntil": "2026-12-28T01:19:16.114Z",
     "reason": "holding quiet until 2026-12-28T01:19:16.114Z after an automatic trip"
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 740,
+      "count": 746,
       "error": null,
-      "lastOkAt": "2026-12-27T22:19:42.520Z"
+      "lastOkAt": "2026-12-27T22:34:39.257Z"
     },
     "bing": {
       "ok": true,
-      "count": 228,
+      "count": 232,
       "error": null,
-      "lastOkAt": "2026-12-27T22:19:42.520Z"
+      "lastOkAt": "2026-12-27T22:34:39.257Z"
     },
     "gdelt": {
-      "ok": true,
-      "count": 50,
+      "ok": false,
+      "count": 0,
       "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-27T22:19:42.520Z"
     },
     "hn": {
       "ok": true,
-      "count": 5,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-27T22:19:42.520Z"
+      "lastOkAt": "2026-12-27T22:34:39.257Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T22:19:42.520Z"
+      "lastOkAt": "2026-12-27T22:34:39.257Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T22:19:42.520Z"
+      "lastOkAt": "2026-12-27T22:34:39.257Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T22:19:42.520Z"
+      "lastOkAt": "2026-12-27T22:34:39.257Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-27T22:19:42.520Z"
+      "lastOkAt": "2026-12-27T22:34:39.257Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T22:19:42.520Z"
+      "lastOkAt": "2026-12-27T22:34:39.257Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T21:34:33.766Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-27T22:34:39.257Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T22:19:42.520Z"
+      "lastOkAt": "2026-12-27T22:34:39.257Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T22:19:42.520Z"
+      "lastOkAt": "2026-12-27T22:34:39.257Z"
     }
   },
   "stories": [
@@ -1127,23 +1130,6 @@
       "score": 1.72
     },
     {
-      "id": "282678655876",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Yonsei University suffers another data breach two months after October hack",
-      "url": "https://www.msn.com/en-xl/technology/general/yonsei-university-suffers-another-data-breach-two-months-after-october-hack/ar-AA2kor18",
-      "source": "The Chosun Ilbo on MSN",
-      "publishedAt": "2026-12-26T22:31:51.000Z",
-      "latestAt": "2026-12-27T04:23:00.000Z",
-      "firstSeenAt": "2026-12-27T06:47:29.864Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Chosun Ilbo on MSN",
-        "Chosunbiz"
-      ],
-      "score": 1.72
-    },
-    {
       "id": "77f119bbe5fe",
       "cat": "hacks",
       "kind": "news",
@@ -1450,6 +1436,54 @@
         "South China Morning Post on MSN"
       ],
       "score": 1.19
+    },
+    {
+      "id": "4016f6423332",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Ransomware group WhiteArmor claims attack on chemical giant LyondellBasell, trackers report",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnJQQWVoMXVNVzlJTzJhZjZOckg4anp0Uks1Qk9DV3VfdkwtMmZ5b0JnUUNzMWxWZWJ3bE5mVjVKX05YY291VjZMTkVwUXhQNkJBeThkcVBJMHpOcnFXQkJRaWJSZktHMFhlSEdqZUlnVW1LS3p5SV9NTmRFRE5pREkydU5PY19HX0xvVHdPY3AyVTRMY0ItNWdLS19wOUxOT1BJ?oc=5",
+      "source": "CEO Economy",
+      "publishedAt": "2026-12-27T22:23:35.000Z",
+      "latestAt": "2026-12-27T22:23:35.000Z",
+      "firstSeenAt": "2026-12-27T22:34:39.257Z",
+      "outlets": 1,
+      "outletNames": [
+        "CEO Economy"
+      ],
+      "score": 1
+    },
+    {
+      "id": "057ac74913e5",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack wave hits China, Japan",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRVpFNWNYclN5ZUFTcXQzM1BHbHJOUlFnOVZ4VlpGamo1b1NIdUZkN3A3VEk1VXMxTVdvSEtDSGVlM0hrR25BOVJndldsdW1sQmEtd1oydTVlbkpYeFRRTy1ydkJZZ19rVm04LU0ySGRvclljdUItQkZFQmROcllCUldR?oc=5",
+      "source": "Semafor",
+      "publishedAt": "2026-12-27T22:19:00.000Z",
+      "latestAt": "2026-12-27T22:19:00.000Z",
+      "firstSeenAt": "2026-12-27T22:34:39.257Z",
+      "outlets": 1,
+      "outletNames": [
+        "Semafor"
+      ],
+      "score": 1
+    },
+    {
+      "id": "71fea59391d7",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "MyHome.ie takes down property website after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdnFuVU4zaERnWmpfQk1jMTliQ1c3ZjdHbEphTEZ5R3ZRZzBDWTg1MzBnNzdVMGNsdkQ1MEpHOXA4TGxmaFUzaHNwVjZ3c0UtQ3BGendZZHNZd21qbXVZXzZLVG5kWGdnLVVHWlY3bkY4SlkyeTZFU3BkTm1mRWZqSkxBV2o2V0hFWkk0SExEQmpvN2NzTTFoYmRwV3F0OVN5QjJHZA?oc=5",
+      "source": "The Irish Times",
+      "publishedAt": "2026-12-27T22:18:58.000Z",
+      "latestAt": "2026-12-27T22:18:58.000Z",
+      "firstSeenAt": "2026-12-27T22:34:39.257Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Irish Times"
+      ],
+      "score": 1
     },
     {
       "id": "e1d7ed76774c",
@@ -1848,38 +1882,6 @@
       "outlets": 1,
       "outletNames": [
         "ETV Bharat"
-      ],
-      "score": 1
-    },
-    {
-      "id": "316edbdc3ca0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Update for people in Connecticut waiting for unemployment benefits following CTDOL cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQVRLTmZzdjRVRXRPR1dUeXRMWm90aGRxM2tTREtLOV8wS1J4WjFIQjM1bmlPZ0JEVU96NUs2RHNMbXNoSmo1ODladW5qWjJYOEJPN0oyTXpVcWI5ZXp6VElwLVpnUjJ0RzdaNVZKMkN6QWpkTkJIN2owMWRFTGhpWWN6NW9pMU1wbHg5XzgwbGhBTF9PVlY2STdIWXh5VGVELVJCemR1SEhYRElPejA1akhrWUhiczBCenl5dkVDQ3JiY2QyOUFmVVgxLTNLYUt6TE41UXNiYU9TYlZ4Rml4TjJyYUo3ZUZmNjU0VTlRN0lOOVYwd2JSeHJoSl85VGdrdnQwcXg5eHFjUQ?oc=5",
-      "source": "fox61.com",
-      "publishedAt": "2026-12-27T03:33:00.000Z",
-      "latestAt": "2026-12-27T03:33:00.000Z",
-      "firstSeenAt": "2026-12-27T03:47:14.385Z",
-      "outlets": 1,
-      "outletNames": [
-        "fox61.com"
-      ],
-      "score": 1
-    },
-    {
-      "id": "3e619ee13fb5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Bescom website, solar rooftop server hit by ransomware attack",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmhxQm1qb193WEFEOXlBRHphazRlQ1JrRzBmTTlhMlpQSFpmSDFrZ2w1bk9BRW1ZOGlVc2VZbmxPWDJoMG1lSGk5d2NyQnVPOFFMak1zdmZlQlF1clJlNHFFdjNVX2RjTFV6TUloNXI3MnFtSktYcFQzLVpZb1RsekxuTTlOVER4V0hIT2plUkVmdzVyakktc1pPbW9KRXB4ODgwYTBWVDhMVUZsclFkdnBub3BUNU1HOFlReE45Z9IBzAFBVV95cUxQampvQW5nUjUzblc1dXBMdFlsemZaZ1NxZDN6cXZOeENXSC01WVpsTTJhTTEyYWlpLWpsVlBSRUd2QVlLUUVaRFFlZExaeXNFUFRjYldfXzNfMUhlVHN3RHB6Qmx6Vm8zdUF6SVZrV0U0U29mM01uNlBQMEhRSU5iZG51UDdGY09qbHlCWk5FLTEtLUxSVVhmakcyZzFXS1l6d1RSb19YeHhqU3BDZnNjbnRvN0RDekhnOFdXMHVpVU1ES2NDaW9pTmllMTk?oc=5",
-      "source": "The New Indian Express",
-      "publishedAt": "2026-12-27T02:41:20.000Z",
-      "latestAt": "2026-12-27T02:41:20.000Z",
-      "firstSeenAt": "2026-12-27T02:46:50.735Z",
-      "outlets": 1,
-      "outletNames": [
-        "The New Indian Express"
       ],
       "score": 1
     },
