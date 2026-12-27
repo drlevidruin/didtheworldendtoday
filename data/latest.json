@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-27T12:03:12.162Z",
+  "buildTime": "2026-12-27T12:18:16.216Z",
   "etDate": "2026-12-27",
-  "etStamp": "2026-12-27 07:03 ET",
+  "etStamp": "2026-12-27 07:18 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -41,16 +41,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1008,
-  "lastSuccessAt": "2026-12-27T12:03:12.162Z",
+  "headlinesRead": 1011,
+  "lastSuccessAt": "2026-12-27T12:18:16.216Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
-    "hacks": 61,
-    "grid": 7,
+    "hacks": 63,
+    "grid": 6,
     "germs": 4,
     "weather": 4,
-    "earth": 7,
+    "earth": 6,
     "sun": 2,
     "markets": 4,
     "internet": 4,
@@ -68,7 +68,7 @@
     },
     "kp": {
       "value": 1.33,
-      "time": "2026-12-27T06:00:00.000Z",
+      "time": "2026-12-27T09:00:00.000Z",
       "max24": 2.33
     },
     "asteroid": {
@@ -83,7 +83,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 0,
+      "groundDelays": 3,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -177,57 +177,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 745,
+      "count": 746,
       "error": null,
-      "lastOkAt": "2026-12-27T12:03:12.162Z"
+      "lastOkAt": "2026-12-27T12:18:16.216Z"
     },
     "bing": {
       "ok": true,
-      "count": 224,
+      "count": 226,
       "error": null,
-      "lastOkAt": "2026-12-27T12:03:12.162Z"
+      "lastOkAt": "2026-12-27T12:18:16.216Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-27T10:33:20.256Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-27T12:03:12.162Z"
+      "lastOkAt": "2026-12-27T12:18:16.216Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T12:03:12.162Z"
+      "lastOkAt": "2026-12-27T12:18:16.216Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T12:03:12.162Z"
+      "lastOkAt": "2026-12-27T12:18:16.216Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T12:03:12.162Z"
+      "lastOkAt": "2026-12-27T12:18:16.216Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T12:03:12.162Z"
+      "lastOkAt": "2026-12-27T12:18:16.216Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T12:03:12.162Z"
+      "lastOkAt": "2026-12-27T12:18:16.216Z"
     },
     "x": {
       "ok": true,
@@ -240,13 +240,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T12:03:12.162Z"
+      "lastOkAt": "2026-12-27T12:18:16.216Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T12:03:12.162Z"
+      "lastOkAt": "2026-12-27T12:18:16.216Z"
     }
   },
   "stories": [
@@ -465,6 +465,26 @@
       "score": 2.12
     },
     {
+      "id": "df2f9c4b6415",
+      "cat": "earth",
+      "kind": "news",
+      "title": "No Tsunami Threat To Malaysia After Mindanao Earthquake",
+      "url": "https://www.businesstoday.com.my/2026/12/27/no-tsunami-threat-to-malaysia-after-mindanao-earthquake/",
+      "source": "businesstoday",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "latestAt": "2026-12-27T03:39:29.000Z",
+      "firstSeenAt": "2026-12-27T03:16:58.759Z",
+      "outlets": 3,
+      "outletNames": [
+        "NST Online",
+        "businesstoday",
+        "BusinessToday Malaysia"
+      ],
+      "score": 2.1,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
+    },
+    {
       "id": "c37f90f02d99",
       "cat": "earth",
       "kind": "news",
@@ -498,23 +518,6 @@
         "KXLY.com"
       ],
       "score": 1.89
-    },
-    {
-      "id": "daff343ae8a2",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Snow shock paralyses Kashmir: Highways shut, flights grounded, power, water supply hit",
-      "url": "https://www.deccanherald.com/india/jammu-and-kashmir/snow-shock-paralyses-kashmir-highways-shut-flights-grounded-power-water-supply-hit-4268910",
-      "source": "Deccan Herald",
-      "publishedAt": "2026-12-26T22:41:00.000Z",
-      "latestAt": "2026-12-27T06:42:14.000Z",
-      "firstSeenAt": "2026-12-27T06:47:29.864Z",
-      "outlets": 2,
-      "outletNames": [
-        "Kashmir Observer",
-        "Deccan Herald"
-      ],
-      "score": 1.73
     },
     {
       "id": "644b026ef6ba",
@@ -579,6 +582,23 @@
       "score": 2.77
     },
     {
+      "id": "daff343ae8a2",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Snow shock paralyses Kashmir: Highways shut, flights grounded, power, water supply hit",
+      "url": "https://www.deccanherald.com/india/jammu-and-kashmir/snow-shock-paralyses-kashmir-highways-shut-flights-grounded-power-water-supply-hit-4268910",
+      "source": "Deccan Herald",
+      "publishedAt": "2026-12-26T22:41:00.000Z",
+      "latestAt": "2026-12-27T06:42:14.000Z",
+      "firstSeenAt": "2026-12-27T06:47:29.864Z",
+      "outlets": 2,
+      "outletNames": [
+        "Kashmir Observer",
+        "Deccan Herald"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "d3f2123d2217",
       "cat": "sun",
       "kind": "news",
@@ -628,42 +648,6 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 1.67
-    },
-    {
-      "id": "f70382348046",
-      "cat": "grid",
-      "kind": "news",
-      "title": "More than 40K still without power in Maine after Christmas storm",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWRFNmhrc2xKdE8yNkhlcTBEU1ZUTnNnVGxRLUJtd3l0Wno2c0ttLVkxRncxV1cyV3M0ZnltYjhQOXlrMUJsMkQ0OVFNY2RSVGZUWFRWXzl6dFB3WHlDUml2cHd6akhJYWdvTk1PMS03Y1ZaTWVMeld4WjJEQzIySHBLbFJCWFM0ZHBHOGJtRmxxMWFYNWc?oc=5",
-      "source": "Bangor Daily News",
-      "publishedAt": "2026-12-26T12:18:00.000Z",
-      "latestAt": "2026-12-26T12:40:51.000Z",
-      "firstSeenAt": "2026-12-26T22:20:14.307Z",
-      "outlets": 2,
-      "outletNames": [
-        "Bangor Daily News",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.67
-    },
-    {
-      "id": "df2f9c4b6415",
-      "cat": "earth",
-      "kind": "news",
-      "title": "No Tsunami Threat To Malaysia After Mindanao Earthquake",
-      "url": "https://www.businesstoday.com.my/2026/12/27/no-tsunami-threat-to-malaysia-after-mindanao-earthquake/",
-      "source": "businesstoday",
-      "publishedAt": "2026-12-26T16:00:00.000Z",
-      "latestAt": "2026-12-27T03:02:03.000Z",
-      "firstSeenAt": "2026-12-27T03:16:58.759Z",
-      "outlets": 2,
-      "outletNames": [
-        "NST Online",
-        "businesstoday"
-      ],
-      "score": 1.62,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "d8a86fe6c7c2",
@@ -812,6 +796,22 @@
       "score": 1
     },
     {
+      "id": "61f2898a28fc",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power Outage Near Me: Who to Call in 21 States",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55Q0t5by1PVTctanNrYlBNbVpDejk0T0JBN3Bpel9PWnRDUU9HWXQwQ0Z1NGZSUTJyVTMyT2g1OWQ0aWdYcF9pWUpWcUpzalZ3VmRoaDV2WmRqWjRtelNmRHVXOA?oc=5",
+      "source": "Digital Boom",
+      "publishedAt": "2026-12-27T07:22:37.000Z",
+      "latestAt": "2026-12-27T07:22:37.000Z",
+      "firstSeenAt": "2026-12-27T07:32:35.471Z",
+      "outlets": 1,
+      "outletNames": [
+        "Digital Boom"
+      ],
+      "score": 1
+    },
+    {
       "id": "bda73a67a6c6",
       "cat": "germs",
       "kind": "news",
@@ -899,24 +899,6 @@
         "Waikato Times"
       ],
       "score": 2.51
-    },
-    {
-      "id": "135d38becf5d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Orlando Health contains cyberattack incident from Monday, officials say",
-      "url": "https://www.yahoo.com/news/us/articles/orlando-health-contains-cyberattack-incident-200635211.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-26T12:05:00.000Z",
-      "latestAt": "2026-12-26T20:07:19.000Z",
-      "firstSeenAt": "2026-12-27T00:31:39.154Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "FOX 35 Orlando",
-        "AOL.com"
-      ],
-      "score": 2.05
     },
     {
       "id": "2a3b6d3d2f19",
@@ -1268,6 +1250,22 @@
       "score": 1.34
     },
     {
+      "id": "63610bb791b9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Kansas Declares A State Of Emergency And The ECB Tells Citizens To Keep Money At Home As Massive Cyberattacks Cause Widespread Chaos All Over The World",
+      "url": "https://mycharisma.com/news/kansas-declares-a-state-of-emergency-and-the-ecb-tells-citizens-to-keep-money-at-home-as-massive-cyberattacks-cause-widespread-chaos-all-over-the-world/",
+      "source": "Charisma Magazine Online",
+      "publishedAt": "2026-12-27T04:00:00.000Z",
+      "latestAt": "2026-12-27T04:00:00.000Z",
+      "firstSeenAt": "2026-12-27T12:18:16.216Z",
+      "outlets": 1,
+      "outletNames": [
+        "Charisma Magazine Online"
+      ],
+      "score": 1.21
+    },
+    {
       "id": "b6630e178bc4",
       "cat": "hacks",
       "kind": "news",
@@ -1346,6 +1344,38 @@
         "International Business Times Singapore"
       ],
       "score": 1.07
+    },
+    {
+      "id": "2bda81d7ef99",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "North Korean hackers stole more than 400 million dollars’ worth of cryptocurrency with the help of AI",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeFdVTF9GZFFpbWVmNFp3ME1HMWQyYjdfYWJ5TFFheUV1azh4eUU1aE9FU3U0WTFVRU1CNGsyeEVQckJlS2pMVDdIdUh4d2NfbkZUTUZ3dkI2WEpZcjdfbDd5YXY5UWZXY01tYjFmR0hWZDJEUkhELXp6b2s0NHdCR1pJaVRfcmtYRGZyTGg2a2JGa2xidmc?oc=5",
+      "source": "Informat.ro",
+      "publishedAt": "2026-12-27T12:17:21.000Z",
+      "latestAt": "2026-12-27T12:17:21.000Z",
+      "firstSeenAt": "2026-12-27T12:18:16.216Z",
+      "outlets": 1,
+      "outletNames": [
+        "Informat.ro"
+      ],
+      "score": 1
+    },
+    {
+      "id": "ad6ac208587f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack at Mistral AI: the French artificial intelligence giant alerts its users",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDN2WTBVWDBkS2w4MjZGSTJsZEVmREtlUzBlR3pmTm56OTlXbmY5TmFBM1ExeGJPTk9qYWlZUVA0b2c5c2NqMzRIamN1RzNfa0U5dEh1cTFraW5sUTJxTmNCRUhVWEI5S2FfVjIzTEdNTGJHSTNNMjB3aVZOMFIwMGs3RU5RVXAtYXY1cVE5RHdhN0lDbXpBc0M3TlB4ZUdfd0tTUFM4eGJDWXRZMTBMRC13OUYxUnBQM2c?oc=5",
+      "source": "French Breaches",
+      "publishedAt": "2026-12-27T12:10:52.000Z",
+      "latestAt": "2026-12-27T12:10:52.000Z",
+      "firstSeenAt": "2026-12-27T12:18:16.216Z",
+      "outlets": 1,
+      "outletNames": [
+        "French Breaches"
+      ],
+      "score": 1
     },
     {
       "id": "788282f77822",
@@ -1504,22 +1534,6 @@
       "outlets": 1,
       "outletNames": [
         "Inshorts"
-      ],
-      "score": 1
-    },
-    {
-      "id": "61f2898a28fc",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power Outage Near Me: Who to Call in 21 States",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55Q0t5by1PVTctanNrYlBNbVpDejk0T0JBN3Bpel9PWnRDUU9HWXQwQ0Z1NGZSUTJyVTMyT2g1OWQ0aWdYcF9pWUpWcUpzalZ3VmRoaDV2WmRqWjRtelNmRHVXOA?oc=5",
-      "source": "Digital Boom",
-      "publishedAt": "2026-12-27T07:22:37.000Z",
-      "latestAt": "2026-12-27T07:22:37.000Z",
-      "firstSeenAt": "2026-12-27T07:32:35.471Z",
-      "outlets": 1,
-      "outletNames": [
-        "Digital Boom"
       ],
       "score": 1
     },
@@ -1796,22 +1810,6 @@
       "score": 1,
       "quiet": true,
       "quietReason": "headline mentions evacuated"
-    },
-    {
-      "id": "1306abd2866f",
-      "cat": "earth",
-      "kind": "news",
-      "title": "5.6-magnitude quake hits Banda Sea - GFZ",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LbDNPbVVWX1Q3OEpDSXVUODhTX1F6a0UwSVlyRVZOT0h3R2ZmVmF1Sl9vUTFOWHkxaUlxd09PVXh2R2MwUXpwZmZGc2VidTd5NkRmQnk0T25Yc2tJU0x2cDcyeEdqaFlwMDVxeDVIZFo5T2M2MFE?oc=5",
-      "source": "Apa.az",
-      "publishedAt": "2026-12-26T22:37:00.000Z",
-      "latestAt": "2026-12-26T22:37:00.000Z",
-      "firstSeenAt": "2026-12-26T22:46:21.316Z",
-      "outlets": 1,
-      "outletNames": [
-        "Apa.az"
-      ],
-      "score": 1
     },
     {
       "id": "67e581aafdf1",
