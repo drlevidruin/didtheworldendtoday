@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-27T03:01:57.821Z",
+  "buildTime": "2026-12-27T03:16:58.759Z",
   "etDate": "2026-12-26",
-  "etStamp": "2026-12-26 22:01 ET",
+  "etStamp": "2026-12-26 22:16 ET",
   "score": 48,
   "fired": [
     "flights",
@@ -35,16 +35,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 362,
-  "lastSuccessAt": "2026-12-27T03:01:57.821Z",
+  "headlinesRead": 918,
+  "lastSuccessAt": "2026-12-27T03:16:58.759Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 58,
     "flights": 4,
-    "earth": 9,
+    "hacks": 55,
+    "earth": 10,
     "germs": 4,
-    "grid": 11,
-    "sun": 2,
+    "grid": 12,
+    "sun": 3,
     "weather": 4,
     "internet": 5,
     "ai": 2,
@@ -167,20 +167,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 125,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 7 of 26 queries)",
-      "lastOkAt": "2026-12-27T03:01:57.821Z"
+      "count": 747,
+      "error": null,
+      "lastOkAt": "2026-12-27T03:16:58.759Z"
     },
     "bing": {
       "ok": true,
-      "count": 200,
-      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-27T03:01:57.821Z"
+      "count": 135,
+      "error": "9 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-27T03:16:58.759Z"
     },
     "gdelt": {
       "ok": false,
@@ -192,91 +192,58 @@
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-27T03:01:57.821Z"
+      "lastOkAt": "2026-12-27T03:16:58.759Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T03:01:57.821Z"
+      "lastOkAt": "2026-12-27T03:16:58.759Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T03:01:57.821Z"
+      "lastOkAt": "2026-12-27T03:16:58.759Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T03:01:57.821Z"
+      "lastOkAt": "2026-12-27T03:16:58.759Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T03:01:57.821Z"
+      "lastOkAt": "2026-12-27T03:16:58.759Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T03:01:57.821Z"
+      "lastOkAt": "2026-12-27T03:16:58.759Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T02:16:51.531Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-27T03:16:58.759Z"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-27T03:01:57.821Z"
+      "lastOkAt": "2026-12-27T03:16:58.759Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T03:01:57.821Z"
+      "lastOkAt": "2026-12-27T03:16:58.759Z"
     }
   },
   "stories": [
-    {
-      "id": "4babb06c9d20",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "North Korean Hackers Used American AI In Massive Crypto Theft: Report",
-      "url": "https://www.yahoo.com/news/world/articles/north-korean-hackers-used-american-184938211.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-26T03:08:50.000Z",
-      "latestAt": "2026-12-27T01:26:42.000Z",
-      "firstSeenAt": "2026-12-27T02:16:51.531Z",
-      "outlets": 17,
-      "outletNames": [
-        "Digg",
-        "Crypto Briefing",
-        "CoinGape",
-        "PrimeXBT",
-        "Arageek",
-        "Seoul Economic Daily",
-        "Yahoo",
-        "Buttondown",
-        "The Next Web",
-        "The Nation (Pakistan )",
-        "International Business Times",
-        "MedyaPress",
-        "MLQ.ai",
-        "Around Prague",
-        "KarloBag.eu",
-        "bloomingbit",
-        "Ukrainian National News"
-      ],
-      "score": 4.38
-    },
     {
       "id": "sig:faa-stop:EGE:2026-12-26",
       "cat": "flights",
@@ -343,6 +310,25 @@
         "Yahoo"
       ],
       "score": 3.1
+    },
+    {
+      "id": "3e65ebb86d3f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Nexi says hackers stole card data from 42,000 payments, some with CVVs",
+      "url": "https://thenextweb.com/news/nexi-data-breach-card-details-cvv-42000-transactions",
+      "source": "The Next Web",
+      "publishedAt": "2026-12-26T05:24:29.000Z",
+      "latestAt": "2026-12-26T15:13:27.000Z",
+      "firstSeenAt": "2026-12-26T05:28:56.341Z",
+      "outlets": 4,
+      "outletNames": [
+        "MLQ.ai",
+        "Altcoin Buzz",
+        "The Next Web",
+        "AraGeek"
+      ],
+      "score": 3
     },
     {
       "id": "53d26283c5f5",
@@ -419,6 +405,42 @@
       "score": 2.44
     },
     {
+      "id": "734d98457fe5",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR0szbS1pYVo5N29RMXh0a01BUmk4YzZwSkRHOFBkUUNaVjQ4aExRYmhJV3RBQWhVcllZVW1zU3RZQzJsUHh6WnQ2QmVBcUdNQ0tMQXY5QjRYLU9oZElETDR2dWNWTHJaV0pCUnJPQWszdnRUUmZTUEtQNEJnSEtDX2lHTXdRM2V6UEFLLXBHOXZpaEUzTHV5ZTFZUGhkeUdPNVlJdFhKM1pYdw?oc=5",
+      "source": "CTV News",
+      "publishedAt": "2026-12-26T17:58:14.000Z",
+      "latestAt": "2026-12-26T23:59:46.000Z",
+      "firstSeenAt": "2026-12-27T03:16:58.759Z",
+      "outlets": 3,
+      "outletNames": [
+        "CTV News",
+        "Castanet",
+        "CFJC Today Kamloops"
+      ],
+      "score": 2.18
+    },
+    {
+      "id": "2e40d46e22b2",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.7 magnitude earthquake hits West Tennessee",
+      "url": "https://www.msn.com/en-us/news/other/3-7-magnitude-earthquake-hits-west-tennessee/vi-AA2kol5i",
+      "source": "WATN Memphis on MSN",
+      "publishedAt": "2026-12-26T15:58:00.000Z",
+      "latestAt": "2026-12-27T01:57:00.000Z",
+      "firstSeenAt": "2026-12-27T02:46:50.735Z",
+      "outlets": 3,
+      "outletNames": [
+        "West Kentucky Star",
+        "Yahoo",
+        "WATN Memphis on MSN"
+      ],
+      "score": 2.12
+    },
+    {
       "id": "c17f022adeb4",
       "cat": "earth",
       "kind": "news",
@@ -432,23 +454,6 @@
       "outletNames": [
         "The Peninsula Qatar",
         "Fana News -"
-      ],
-      "score": 1.99
-    },
-    {
-      "id": "ca584ad48e3f",
-      "cat": "grid",
-      "kind": "news",
-      "title": "80 homes lose power in Christmas Day bushfire",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQZ3dMT1prbUVNSkN0RjJqdk5NNGZSTzBCLXFjaTctazVTdnpqMHRMQW1KNTNmb2dxTmZLejRVYkNzbW1Oc2QyelpuVjVzU1VySld5OWpNMDNYbVNkNzlpeDRGQnVRWldVRHlPbzNqby0wajl3OWJNZGxMN01kZW4talRoUEtNLURxaXFkMGtHYzZmOS02SjJxcl8weGktTlM3emVvdTlNbmZKYlpJZUpxR3NjNjFJZVJzNlVyOXYyVTQtcTlWXzdrbmVnTWJSNWhxRGJuSUhhamZia1R5emhqQUd3bjZsT0duS0FBZ3pMQ0paQ0I0TEk2T09seGVCUnYzbDBmQmJ6QThCZGpMS1RDN19SMnB2RGc0Yzk5LU1B?oc=5",
-      "source": "Townsville Bulletin",
-      "publishedAt": "2026-12-26T04:12:00.000Z",
-      "latestAt": "2026-12-26T04:19:01.000Z",
-      "firstSeenAt": "2026-12-26T04:28:44.026Z",
-      "outlets": 2,
-      "outletNames": [
-        "Townsville Bulletin",
-        "Toowoomba Chronicle"
       ],
       "score": 1.99
     },
@@ -470,23 +475,6 @@
       "score": 1.72
     },
     {
-      "id": "622ffbfe38d5",
-      "cat": "earth",
-      "kind": "news",
-      "title": "3.7 magnitude earthquake hits Lake County, Tenn.",
-      "url": "https://www.yahoo.com/news/weather-news/articles/3-7-magnitude-earthquake-hits-173109319.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-26T09:30:00.000Z",
-      "latestAt": "2026-12-26T17:31:09.000Z",
-      "firstSeenAt": "2026-12-26T18:27:50.964Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "localmemphis.com"
-      ],
-      "score": 1.7
-    },
-    {
       "id": "b73869d8f7d9",
       "cat": "germs",
       "kind": "news",
@@ -502,25 +490,6 @@
         "International Business Times, Singapore Edition"
       ],
       "score": 1.65
-    },
-    {
-      "id": "3e65ebb86d3f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nexi says hackers stole card data from 42,000 payments, some with CVVs",
-      "url": "https://thenextweb.com/news/nexi-data-breach-card-details-cvv-42000-transactions",
-      "source": "The Next Web",
-      "publishedAt": "2026-12-26T05:24:29.000Z",
-      "latestAt": "2026-12-26T15:13:27.000Z",
-      "firstSeenAt": "2026-12-26T05:28:56.341Z",
-      "outlets": 4,
-      "outletNames": [
-        "MLQ.ai",
-        "Altcoin Buzz",
-        "The Next Web",
-        "AraGeek"
-      ],
-      "score": 3
     },
     {
       "id": "0da646af4fb6",
@@ -559,6 +528,43 @@
       "score": 2.77
     },
     {
+      "id": "8318e0576d84",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Rogers warns customer data may have been accessed in cyberattack",
+      "url": "https://www.msn.com/en-ca/news/other/rogers-warns-customer-data-may-have-been-accessed-in-cyberattack/vi-AA2ko8nE",
+      "source": "CBC.ca on MSN",
+      "publishedAt": "2026-12-26T14:44:14.000Z",
+      "latestAt": "2026-12-27T00:30:39.000Z",
+      "firstSeenAt": "2026-12-27T01:16:43.607Z",
+      "outlets": 5,
+      "outletNames": [
+        "Global News",
+        "TradingView",
+        "CBC",
+        "The Independent",
+        "Yahoo News Canada"
+      ],
+      "score": 2.74
+    },
+    {
+      "id": "ca584ad48e3f",
+      "cat": "grid",
+      "kind": "news",
+      "title": "80 homes lose power in Christmas Day bushfire",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQZ3dMT1prbUVNSkN0RjJqdk5NNGZSTzBCLXFjaTctazVTdnpqMHRMQW1KNTNmb2dxTmZLejRVYkNzbW1Oc2QyelpuVjVzU1VySld5OWpNMDNYbVNkNzlpeDRGQnVRWldVRHlPbzNqby0wajl3OWJNZGxMN01kZW4talRoUEtNLURxaXFkMGtHYzZmOS02SjJxcl8weGktTlM3emVvdTlNbmZKYlpJZUpxR3NjNjFJZVJzNlVyOXYyVTQtcTlWXzdrbmVnTWJSNWhxRGJuSUhhamZia1R5emhqQUd3bjZsT0duS0FBZ3pMQ0paQ0I0TEk2T09seGVCUnYzbDBmQmJ6QThCZGpMS1RDN19SMnB2RGc0Yzk5LU1B?oc=5",
+      "source": "Townsville Bulletin",
+      "publishedAt": "2026-12-26T04:12:00.000Z",
+      "latestAt": "2026-12-26T04:19:01.000Z",
+      "firstSeenAt": "2026-12-26T04:28:44.026Z",
+      "outlets": 2,
+      "outletNames": [
+        "Townsville Bulletin",
+        "Toowoomba Chronicle"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "69186ca69af9",
       "cat": "grid",
       "kind": "news",
@@ -594,39 +600,21 @@
       "score": 1.89
     },
     {
-      "id": "cbaf028f0a3a",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage risk rises as nor’easter nears: Isolated gusts could hit 75 MPH",
-      "url": "https://www.msn.com/en-us/news/other/power-outage-risk-rises-as-nor-easter-nears-isolated-gusts-could-hit-75-mph/ar-AA2kmyyV",
-      "source": "Daily Voice on MSN",
-      "publishedAt": "2026-12-26T04:55:00.000Z",
-      "latestAt": "2026-12-26T13:42:50.000Z",
-      "firstSeenAt": "2026-12-26T22:16:23.249Z",
-      "outlets": 3,
-      "outletNames": [
-        "NewsBreak: Local News & Alerts",
-        "Daily Voice on MSN",
-        "AOL"
-      ],
-      "score": 1.84
-    },
-    {
-      "id": "2e40d46e22b2",
+      "id": "622ffbfe38d5",
       "cat": "earth",
       "kind": "news",
-      "title": "3.7 magnitude earthquake recorded Saturday morning in west Tennessee",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjhySG5IbzdmSXJGUnpacXFDWEEyd19FRUhybVhFZGtLa2d5b3dESGxkZjdKMGpmUkdxQ3pkZzVIM2VqZXRPcURkU3ZETTNTQnlXRmZxenRnTGc2aHllNmcwdDNaTU1CQmpvMnVPbnVsRXdleUh3V0NrSkw2Y0Z2OXgyUVpmZWNTalNxOWNqTS1GSWZuVkRiVkdFbW13d1pt?oc=5",
-      "source": "West Kentucky Star",
-      "publishedAt": "2026-12-26T15:58:00.000Z",
-      "latestAt": "2026-12-27T01:57:00.000Z",
-      "firstSeenAt": "2026-12-27T02:46:50.735Z",
+      "title": "3.7 magnitude earthquake hits Lake County, Tenn.",
+      "url": "https://www.yahoo.com/news/weather-news/articles/3-7-magnitude-earthquake-hits-173109319.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-26T09:30:00.000Z",
+      "latestAt": "2026-12-26T17:31:09.000Z",
+      "firstSeenAt": "2026-12-26T18:27:50.964Z",
       "outlets": 2,
       "outletNames": [
-        "West Kentucky Star",
-        "Yahoo"
+        "Yahoo",
+        "localmemphis.com"
       ],
-      "score": 1.64
+      "score": 1.7
     },
     {
       "id": "2d5223a2ed3f",
@@ -810,26 +798,6 @@
       "score": 1.16
     },
     {
-      "id": "8318e0576d84",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Rogers warns customer data may have been accessed in cyberattack",
-      "url": "https://www.msn.com/en-ca/news/other/rogers-warns-customer-data-may-have-been-accessed-in-cyberattack/vi-AA2ko8nE",
-      "source": "CBC.ca on MSN",
-      "publishedAt": "2026-12-26T14:44:14.000Z",
-      "latestAt": "2026-12-27T00:30:39.000Z",
-      "firstSeenAt": "2026-12-27T01:16:43.607Z",
-      "outlets": 5,
-      "outletNames": [
-        "Global News",
-        "TradingView",
-        "CBC",
-        "The Independent",
-        "Yahoo News Canada"
-      ],
-      "score": 2.74
-    },
-    {
       "id": "abaf76f615b2",
       "cat": "hacks",
       "kind": "news",
@@ -988,6 +956,23 @@
       "score": 1.99
     },
     {
+      "id": "58a0798fc789",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers 'retrieve information' in attack on police system",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSnlwTTVPTFk2RDg5R2NxbktZekRUNG9hR3JyaDl2cDNaRjBJY2xDMlFwODVEQjhDb3FhUjJRdFhaRHVTZnZaY2dzX3huMGhlSWswc21SRDY2dnlqazhJazhLSEkzak5TaVhFYTNwczdiTmZNalJaSlpkcDdwYUN3Z0J4NEpVM1BXT0RCeE00VnlTMzRETDZmUF85a0lVV1U5ckZEZjNlcDZIcWNr?oc=5",
+      "source": "RNZ",
+      "publishedAt": "2026-12-27T02:32:01.000Z",
+      "latestAt": "2026-12-27T03:05:28.000Z",
+      "firstSeenAt": "2026-12-27T03:16:58.759Z",
+      "outlets": 2,
+      "outletNames": [
+        "RNZ",
+        "The Press"
+      ],
+      "score": 1.98
+    },
+    {
       "id": "358e6423e7e3",
       "cat": "hacks",
       "kind": "news",
@@ -1037,6 +1022,24 @@
         "The Chosun Ilbo on MSN"
       ],
       "score": 1.87
+    },
+    {
+      "id": "cbaf028f0a3a",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage risk rises as nor’easter nears: Isolated gusts could hit 75 MPH",
+      "url": "https://www.msn.com/en-us/news/other/power-outage-risk-rises-as-nor-easter-nears-isolated-gusts-could-hit-75-mph/ar-AA2kmyyV",
+      "source": "Daily Voice on MSN",
+      "publishedAt": "2026-12-26T04:55:00.000Z",
+      "latestAt": "2026-12-26T13:42:50.000Z",
+      "firstSeenAt": "2026-12-26T22:16:23.249Z",
+      "outlets": 3,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts",
+        "Daily Voice on MSN",
+        "AOL"
+      ],
+      "score": 1.84
     },
     {
       "id": "4477f12c1ae1",
@@ -1156,23 +1159,6 @@
         "Reuters"
       ],
       "score": 1.5
-    },
-    {
-      "id": "3bac252a9833",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "French Interior Ministry Information System Hit By Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPYVd0X3NrUUJZZUFkcmQ1QTg4dDJJLVA3bVh5c3NublBBRUJDU2d3eDNjMDk1cXZaVzRpTmJReElvdzhSNGc5Z3dpY3NiY0dhYjVLVm5tTDJyd1pWeUdyUUlOYWxSWHQtbVlFdUhORUw4U3loTGJLWFZkVGNhYkNTWUtnYmdlWU1IWldnZWQzY3ZldTJRUXhQcDFuc2VjS0hNaDBvM0c2S21QTEg0bnhYYnRZWG1SejdYMVFmVkVzNWNCbFBrV19ZUlI2UExMMXBFd0FWY0E2WHUwMFlDa1pXTG1sZUVwUHVIX0lWLXZLZ1Nuc3FQVHpWUk5jV1R3SHVWWFB2ZzB4dG9femNuaEJJYlE5WG1hQUk0aTRQQ3ljcjZESW9kYURPTFNUQVVScGdIMlB4cjlLQ1k?oc=5",
-      "source": "BusinessToday Malaysia",
-      "publishedAt": "2026-12-26T03:02:53.000Z",
-      "latestAt": "2026-12-26T06:30:12.000Z",
-      "firstSeenAt": "2026-12-26T19:15:50.130Z",
-      "outlets": 2,
-      "outletNames": [
-        "BusinessToday Malaysia",
-        "China.org.cn"
-      ],
-      "score": 1.46
     },
     {
       "id": "8bab7b2eea23",
@@ -1350,6 +1336,24 @@
         "The Irish Sun"
       ],
       "score": 1.08
+    },
+    {
+      "id": "df2f9c4b6415",
+      "cat": "earth",
+      "kind": "news",
+      "title": "No tsunami threat to Malaysia after 5.5-magnitude Banda Sea earthquake",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRGpVc3huQlFVX3dwZ0NaeEtoZlNjUnJ1T0xoXzd2R25TWm9Ca01aVXgyMm9kdURNYUY5b1ZXWW5GUGRhNWh1SzZmOFBpWUVMcW1uSS1wbFE3OXpNVEotdVA0RFlKd3lHMEZlbUo0QVZGaEFOVUhpVEllSjVoSEtqWmUxN1RZZUFqS1dJSUIzS1ZTczh4eXZiakdXTzlXVndVX3hPc0pFYURQTzF6WElUSzZKSnU2dWtQ?oc=5",
+      "source": "NST Online",
+      "publishedAt": "2026-12-27T03:02:03.000Z",
+      "latestAt": "2026-12-27T03:02:03.000Z",
+      "firstSeenAt": "2026-12-27T03:16:58.759Z",
+      "outlets": 1,
+      "outletNames": [
+        "NST Online"
+      ],
+      "score": 1,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "3e619ee13fb5",
@@ -1836,38 +1840,6 @@
       "score": 1
     },
     {
-      "id": "b589163441b5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "HelloFresh Joins Growing List of Brands Hit by Hackers",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVjZxdkdwczh4UDBBNmJpcTNnMnZyQnpLUmU5eW5uTjRNRU12X2taUDlzRHhaVzgzaDJJRzBRckVQLUFSNHk4Q05HQ2p5Zm5oVllZMVNlY1E1U1dvYnRTQnVfWm9tdWExTDhCQlRCZnJwZWMwRjRJbXU5SGRDdWYwMHB3?oc=5",
-      "source": "Gold Coast Magazine",
-      "publishedAt": "2026-12-26T04:52:03.000Z",
-      "latestAt": "2026-12-26T04:52:03.000Z",
-      "firstSeenAt": "2026-12-26T04:58:53.144Z",
-      "outlets": 1,
-      "outletNames": [
-        "Gold Coast Magazine"
-      ],
-      "score": 1
-    },
-    {
-      "id": "abec118d18ff",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Ransomware threat knocks 121 state government websites offline",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcEduVTdNTjRiYWJCa1FnNDhkOUc0c0pEdlZOWmM3Um82OS1neGkxVDhMN1VOTTF0akVaM3cwMHFHalQtbFBURzJ4UkxBTHR5MG1ySndwR1BmV1hyak9zSW52ZDFvRjhqUURMbDVFcUFfazlXTnFzbVJFRG1PTzlXd1JsNlBjQ0Y3R2RvcW1Bb2F3dW04OFFUcnRNYkFudjVPWHVYNDVWRnR0OEtIOGw5U3RyMWQ3bVBNVzZXcDhwVWZ0YnhBbGFZMUNvNUtMZW5TS0dhcdIB2gFBVV95cUxOUjhwa0RuRThHUVBsLW5VZzhNQm5VVVdQMEJrMUJwUmpIUzdhMGptQUJlNl9sOGhNLWZ3UnU3OTlqUWx5REhHWlVwNXdlaDZWRkpJWlZkcC0tQk8xNGVSQ3A4Tm5JUzctbTBmY1dEbElnNWJfaFJCUHdTaXBDUlRwOTB4dzVYeU1HZll2UUxWN1BaYXhKVjh6YmhkSWpDWmVqamxKaVp3aGN0NTlKY2ZiREkwVTNxVGdxcFZaSGxIN0djVVV2RS01QjhKaUhLX0NFMjJGVDZkY0J0Zw?oc=5",
-      "source": "cfo.economictimes.indiatimes.com",
-      "publishedAt": "2026-12-26T04:46:51.000Z",
-      "latestAt": "2026-12-26T04:46:51.000Z",
-      "firstSeenAt": "2026-12-26T04:58:53.144Z",
-      "outlets": 1,
-      "outletNames": [
-        "cfo.economictimes.indiatimes.com"
-      ],
-      "score": 1
-    },
-    {
       "id": "f8db49916184",
       "cat": "sun",
       "kind": "news",
@@ -1930,6 +1902,22 @@
         "Hoodline"
       ],
       "score": 0.84
+    },
+    {
+      "id": "caf1db58c84d",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Solar flare seen by EUI and STIX",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GT2ZLbUwyc0RfdlREQ1Q4dXNTVTk3akJBZXZIOVlNQ2dac3AtM2FISHc0VWs3bW5VQ0psSVo4cFZZdGtHZHoxelFFcDV6WmxrdXNtTEU4dVFXTExIYWlLa3ByVG16S0kzR2h6dkFn?oc=5",
+      "source": "ESA",
+      "publishedAt": "2026-12-26T16:58:23.000Z",
+      "latestAt": "2026-12-26T16:58:23.000Z",
+      "firstSeenAt": "2026-12-27T03:16:58.759Z",
+      "outlets": 1,
+      "outletNames": [
+        "ESA"
+      ],
+      "score": 0.83
     },
     {
       "id": "b3048d5ae96c",
