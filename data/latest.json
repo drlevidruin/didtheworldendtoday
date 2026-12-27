@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-27T23:20:07.102Z",
+  "buildTime": "2026-12-27T23:35:06.517Z",
   "etDate": "2026-12-27",
-  "etStamp": "2026-12-27 18:20 ET",
+  "etStamp": "2026-12-27 18:35 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,8 +40,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1025,
-  "lastSuccessAt": "2026-12-27T23:20:07.102Z",
+  "headlinesRead": 273,
+  "lastSuccessAt": "2026-12-27T23:35:06.517Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 63,
@@ -79,13 +79,7 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "ASE",
-          "hub": false,
-          "reason": "airspace volume"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
       "groundDelays": 4,
       "closures": 2,
@@ -162,15 +156,16 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 2,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions"
+        "El Niño-linked heatwave in Bolivia kills 13, president says",
+        "More than 20 killed in crush at Cameroon stadium before Tiakola concert"
       ]
     },
     "holdUntil": "2026-12-28T01:19:16.114Z",
@@ -178,20 +173,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 753,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "4 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-27T23:20:07.102Z"
     },
     "bing": {
       "ok": true,
-      "count": 239,
+      "count": 240,
       "error": null,
-      "lastOkAt": "2026-12-27T23:20:07.102Z"
+      "lastOkAt": "2026-12-27T23:35:06.517Z"
     },
     "gdelt": {
       "ok": false,
@@ -203,56 +198,55 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-27T23:20:07.102Z"
+      "lastOkAt": "2026-12-27T23:35:06.517Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T23:20:07.102Z"
+      "lastOkAt": "2026-12-27T23:35:06.517Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T23:20:07.102Z"
+      "lastOkAt": "2026-12-27T23:35:06.517Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T23:20:07.102Z"
+      "lastOkAt": "2026-12-27T23:35:06.517Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T23:20:07.102Z"
+      "lastOkAt": "2026-12-27T23:35:06.517Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T23:20:07.102Z"
+      "lastOkAt": "2026-12-27T23:35:06.517Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T22:34:39.257Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-27T23:35:06.517Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T23:20:07.102Z"
+      "lastOkAt": "2026-12-27T23:35:06.517Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T23:20:07.102Z"
+      "lastOkAt": "2026-12-27T23:35:06.517Z"
     }
   },
   "stories": [
@@ -991,6 +985,23 @@
       "score": 2.26
     },
     {
+      "id": "728ae43d6a6f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "UK's biggest cellphone company Vodafone says digital business hit by a cyberattack",
+      "url": "https://www.kcra.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+      "source": "KCRA Channel 3",
+      "publishedAt": "2026-12-27T08:20:00.000Z",
+      "latestAt": "2026-12-27T08:44:00.000Z",
+      "firstSeenAt": "2026-12-27T23:35:06.517Z",
+      "outlets": 2,
+      "outletNames": [
+        "KCRA Channel 3",
+        "Associated Press News"
+      ],
+      "score": 2.09
+    },
+    {
       "id": "019d8a622025",
       "cat": "hacks",
       "kind": "news",
@@ -1270,23 +1281,6 @@
         "The Business Standard"
       ],
       "score": 1.38
-    },
-    {
-      "id": "88971574fc49",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack targets Europe's largest hacker association ahead of annual conference",
-      "url": "https://www.aa.com.tr/en/europe/cyberattack-targets-europes-largest-hacker-association-ahead-of-annual-conference/4172674",
-      "source": "Anadolu Agency",
-      "publishedAt": "2026-12-26T23:29:00.000Z",
-      "latestAt": "2026-12-27T18:29:24.000Z",
-      "firstSeenAt": "2026-12-27T18:34:09.709Z",
-      "outlets": 2,
-      "outletNames": [
-        "Anadolu Ajansı",
-        "Anadolu Agency"
-      ],
-      "score": 1.36
     },
     {
       "id": "a5f87f0791bb",
