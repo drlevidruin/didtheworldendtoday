@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-27T19:04:16.693Z",
+  "buildTime": "2026-12-27T19:19:16.114Z",
   "etDate": "2026-12-27",
-  "etStamp": "2026-12-27 14:04 ET",
+  "etStamp": "2026-12-27 14:19 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,12 +40,12 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1019,
-  "lastSuccessAt": "2026-12-27T19:04:16.693Z",
+  "headlinesRead": 1014,
+  "lastSuccessAt": "2026-12-27T19:19:16.114Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 68,
-    "flights": 4,
+    "hacks": 67,
+    "flights": 5,
     "germs": 4,
     "internet": 4,
     "earth": 4,
@@ -79,7 +79,13 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "ASE",
+          "hub": false,
+          "reason": "airspace volume"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 11,
       "closures": 2,
@@ -147,7 +153,7 @@
   },
   "quiet": {
     "quiet": true,
-    "why": "hold",
+    "why": "auto",
     "note": "",
     "manual": {
       "quiet": false,
@@ -159,95 +165,95 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 2,
+      "matched": 3,
       "tripAt": 3,
-      "tripped": false,
-      "reason": null,
+      "tripped": true,
+      "reason": "3 of the top 30 headlines match mass-casualty terms",
       "matches": [
-        "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+        "3 children, 1 adult killed in Florida stabbing called \"one of the most horrific incidents\"",
+        "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
         "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon, authorities say"
       ]
     },
-    "holdUntil": "2026-12-28T00:34:09.709Z",
-    "reason": "holding quiet until 2026-12-28T00:34:09.709Z after an automatic trip"
+    "holdUntil": "2026-12-28T01:19:16.114Z",
+    "reason": "3 of the top 30 headlines match mass-casualty terms"
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 748,
+      "count": 755,
       "error": null,
-      "lastOkAt": "2026-12-27T19:04:16.693Z"
+      "lastOkAt": "2026-12-27T19:19:16.114Z"
     },
     "bing": {
       "ok": true,
-      "count": 236,
-      "error": null,
-      "lastOkAt": "2026-12-27T19:04:16.693Z"
+      "count": 225,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-27T19:19:16.114Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-27T16:33:51.347Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-27T19:04:16.693Z"
+      "lastOkAt": "2026-12-27T19:19:16.114Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T19:04:16.693Z"
+      "lastOkAt": "2026-12-27T19:19:16.114Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T19:04:16.693Z"
+      "lastOkAt": "2026-12-27T19:19:16.114Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T19:04:16.693Z"
+      "lastOkAt": "2026-12-27T19:19:16.114Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-27T19:04:16.693Z"
+      "lastOkAt": "2026-12-27T19:19:16.114Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T19:04:16.693Z"
+      "lastOkAt": "2026-12-27T19:19:16.114Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-27T18:19:15.736Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-27T19:19:16.114Z"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-27T19:04:16.693Z"
+      "lastOkAt": "2026-12-27T19:19:16.114Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T19:04:16.693Z"
+      "lastOkAt": "2026-12-27T19:19:16.114Z"
     }
   },
   "stories": [
@@ -364,6 +370,29 @@
       "score": 3.92
     },
     {
+      "id": "sig:faa-stop:ASE:2026-12-27",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at ASE (airspace volume)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-27T19:19:16.114Z",
+      "latestAt": "2026-12-27T19:19:16.114Z",
+      "firstSeenAt": "2026-12-27T19:19:16.114Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "ASE",
+        "hub": false,
+        "nationwide": false,
+        "reason": "airspace volume"
+      }
+    },
+    {
       "id": "sig:faa-stop:EGE:2026-12-26",
       "cat": "flights",
       "kind": "signal",
@@ -439,23 +468,6 @@
         "The Post NZ"
       ],
       "score": 1.99
-    },
-    {
-      "id": "daff343ae8a2",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Snow shock paralyses Kashmir: Highways shut, flights grounded, power, water supply hit",
-      "url": "https://www.deccanherald.com/india/jammu-and-kashmir/snow-shock-paralyses-kashmir-highways-shut-flights-grounded-power-water-supply-hit-4268910",
-      "source": "Deccan Herald",
-      "publishedAt": "2026-12-26T22:41:00.000Z",
-      "latestAt": "2026-12-27T06:42:14.000Z",
-      "firstSeenAt": "2026-12-27T06:47:29.864Z",
-      "outlets": 2,
-      "outletNames": [
-        "Kashmir Observer",
-        "Deccan Herald"
-      ],
-      "score": 1.73
     },
     {
       "id": "88b3c054920c",
@@ -594,6 +606,23 @@
       "score": 2.86
     },
     {
+      "id": "daff343ae8a2",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Snow shock paralyses Kashmir: Highways shut, flights grounded, power, water supply hit",
+      "url": "https://www.deccanherald.com/india/jammu-and-kashmir/snow-shock-paralyses-kashmir-highways-shut-flights-grounded-power-water-supply-hit-4268910",
+      "source": "Deccan Herald",
+      "publishedAt": "2026-12-26T22:41:00.000Z",
+      "latestAt": "2026-12-27T06:42:14.000Z",
+      "firstSeenAt": "2026-12-27T06:47:29.864Z",
+      "outlets": 2,
+      "outletNames": [
+        "Kashmir Observer",
+        "Deccan Herald"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "0598f5096587",
       "cat": "weather",
       "kind": "news",
@@ -706,6 +735,22 @@
       "score": 1.21
     },
     {
+      "id": "85206a8900ca",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Additional H5 Bird Flu Detections Identified In Los Angeles County",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUmFTaWtGNDVqNmFETERFZm1hSnZrQnA0bGptZ1Q3SjdES2wzR1pZTjBWX2xBcTA4R1FsNDJxbXpWdXBvSmZhV1NaT2xGN0xIaG1VekJSa1dZYkl5VmVkdmhQLWFqR2NhXzhBN0h1ajVsLUl4QmplVkxXbHBRV3FYNUVjVVN2M3JGZHpPdjNOcmw4UURiYl9KeG5UbGdXYlMzaV9wc3M2OW5LV1RMLUpuVHZ0MkNtdVJDUmRrMDdPM1VmRzhLTHh6emhXQkJzaTlFWHNJRkdRQQ?oc=5",
+      "source": "KHTS Radio",
+      "publishedAt": "2026-12-27T19:08:51.000Z",
+      "latestAt": "2026-12-27T19:08:51.000Z",
+      "firstSeenAt": "2026-12-27T19:19:16.114Z",
+      "outlets": 1,
+      "outletNames": [
+        "KHTS Radio"
+      ],
+      "score": 1
+    },
+    {
       "id": "85fffd80e511",
       "cat": "grid",
       "kind": "news",
@@ -800,40 +845,6 @@
         "Samoa Observer"
       ],
       "score": 1
-    },
-    {
-      "id": "99463fdc9205",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Long Beach Health Officer issues order to reduce H5 Bird Flu Exposures",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblBkZ1NkTUlvdWJSSWNmeFhWOEdwMUNTTU9YZmFvdmdLQm9UaXlWcnQ5ek5SSTFUdElEZnlhRDVrSElFT3RnaFZjd1lWdXdvbXBIclE1LWVZQWRIRHNyYnFPSGFNU2RNVndySWk4Yl9kUVBYUDZVR0hYRDZlSGl5bGVTaWIwdTN3c0cwc3I5Mng5Mm1Ca1E?oc=5",
-      "source": "Signal Tribune",
-      "publishedAt": "2026-12-27T00:09:18.000Z",
-      "latestAt": "2026-12-27T00:37:03.000Z",
-      "firstSeenAt": "2026-12-27T00:16:29.060Z",
-      "outlets": 1,
-      "outletNames": [
-        "Signal Tribune"
-      ],
-      "score": 1
-    },
-    {
-      "id": "125d252efe66",
-      "cat": "earth",
-      "kind": "news",
-      "title": "More than 3,600 residents of Canlaon City, Negros Oriental, have evacuated their homes amid the continuing threat of a possible eruption of Kanlaon Volcano. Link to the full story in comment section.",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTzVqWFREbk5Od0pZVHVqdVNJS05PT2o1Nmc3ZlpIWmtEMHFHNnRjbm9Pd3EyV21UUE14ZmxvS2p2WW8xcWxRbUk0RkhxaHJ1bkF6LS05VE5fejFIRVBmQ2UxR3I4UW9CSGN2UjJ4MmV4VTB3MFY5VWZDRDVCVXl3OEhDWjNWT3VfcnB6VFNFTE5HdUgxN2U0M0VBNzJDc1huRE53el9LMVQwSE5GNThDVlV5T3ZRbDA2Mnd4d2t5MDF1TENYWFI0VDRlMWZrZE9OR1hoX1FoRTdQY1BNQ0Uw?oc=5",
-      "source": "Facebook",
-      "publishedAt": "2026-12-26T23:01:02.000Z",
-      "latestAt": "2026-12-27T10:37:14.000Z",
-      "firstSeenAt": "2026-12-26T23:16:34.456Z",
-      "outlets": 1,
-      "outletNames": [
-        "Facebook"
-      ],
-      "score": 1,
-      "quiet": true,
-      "quietReason": "headline mentions evacuated"
     },
     {
       "id": "6849c3ecf899",
@@ -1016,27 +1027,6 @@
       "score": 2.19
     },
     {
-      "id": "645a7ddd6478",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "North Korean hackers exploit AI in $400 million crypto theft",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTFwcktsUHk3VlBSTXJkc29MZzRaUlV5WU5wb0VsTFdmWG1WdlhqeWVrOGRzZW1XOFdUWS00RWZLczNTZzFWR0RKS3otcEpmTHU0ZmRaVWdHS0didTZNY1lBdWFuajZlQklXUmZGcktzLXZZVHZnaU5Va0UtaWVZdFZIdDNZek1OamRZ?oc=5",
-      "source": "MedyaPress",
-      "publishedAt": "2026-12-26T19:19:05.000Z",
-      "latestAt": "2026-12-27T08:30:40.000Z",
-      "firstSeenAt": "2026-12-27T19:04:16.693Z",
-      "outlets": 6,
-      "outletNames": [
-        "MedyaPress",
-        "Around Prague",
-        "International Business Times",
-        "The Jerusalem Post",
-        "Türkiye Today",
-        "Seoul Economic Daily"
-      ],
-      "score": 2.17
-    },
-    {
       "id": "351a625f5b56",
       "cat": "hacks",
       "kind": "news",
@@ -1053,6 +1043,24 @@
         "Yahoo News UK"
       ],
       "score": 2.13
+    },
+    {
+      "id": "644b026ef6ba",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+      "url": "https://www.channelnewsasia.com/business/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-6738151",
+      "source": "CNA",
+      "publishedAt": "2026-12-27T07:10:00.000Z",
+      "latestAt": "2026-12-27T14:27:51.000Z",
+      "firstSeenAt": "2026-12-27T19:19:16.114Z",
+      "outlets": 3,
+      "outletNames": [
+        "CNA",
+        "shattered.io",
+        "Reuters"
+      ],
+      "score": 2.06
     },
     {
       "id": "019d8a622025",
@@ -1102,23 +1110,6 @@
       "outletNames": [
         "Toledo Blade",
         "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.99
-    },
-    {
-      "id": "b27af9452baf",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Andover Cyberattack Affected 7,745, Ranks Among State’s Largest Municipal Breaches",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc0ZTMHZOMzRuM28tbXBPVHI3cTUweUVPbHJmVVVhQmdQYl90THZXR1Z1UWFfNWxtZmhEbVN6cE5USWMtOHVBOXVvNGVsUmxiT3JneXNzSS04SmV1R0NLeFlpa3JUQTZHSllSQW51Vm5iMUIzVjlVVFgzZWsxTXhPSUpWMHZ3aTZVNHBjNmplOE1uSkJ1M3NVeUtPSlV0MkJZY01ZT0F4MHB5UQ?oc=5",
-      "source": "andovermanews.com",
-      "publishedAt": "2026-12-26T19:15:13.000Z",
-      "latestAt": "2026-12-26T19:15:13.000Z",
-      "firstSeenAt": "2026-12-26T19:30:52.163Z",
-      "outlets": 2,
-      "outletNames": [
-        "andovermanews.com",
-        "Andover News"
       ],
       "score": 1.99
     },
@@ -1320,6 +1311,22 @@
       "score": 1.36
     },
     {
+      "id": "a5f87f0791bb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Blackboard shuts down global learning platform over cybersecurity incident",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RWmVlNEl1bHF6SHZtQ0RLOUV2RUJMQUstb0thMGEtamhSY01aZE1NV0VXX3JGV1dVdFJpejhZTnl5WjU2SUtGamVvM0FlTzlZdGlwcjdpOThQU0NYMThONUZXeFpXc3g3dENhN2hObkhuU1E?oc=5",
+      "source": "DysruptionHub",
+      "publishedAt": "2026-12-27T17:22:52.000Z",
+      "latestAt": "2026-12-27T17:22:52.000Z",
+      "firstSeenAt": "2026-12-27T19:19:16.114Z",
+      "outlets": 1,
+      "outletNames": [
+        "DysruptionHub"
+      ],
+      "score": 1.35
+    },
+    {
       "id": "51ff4898f90f",
       "cat": "hacks",
       "kind": "news",
@@ -1462,6 +1469,22 @@
         "South China Morning Post on MSN"
       ],
       "score": 1.19
+    },
+    {
+      "id": "9c42a216b249",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Paris Law Firm Hit by Cyberattack, Hackers Claim Theft of Nearly 1 Terabyte of Data",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON1BMVm54VHRPU1NtTy1HeVB0NzZaeVFpeDFpOFJYd0ZxX1dKUTZmVjhnN1Zhd2VCUHJZWTJpQngzcXM4V3UtaThuVk9UMHBGRlBOVVNaQ29qVE1PSkxNVzJOeVlNempBam9BQzYzdUtDdXhrcnJUNVp2dFVWRFJWNFBJcU5lcDZBU1VrdEpSakc2d2t0elBOemNGZUt6THdEb2hHaXdxN3FwbWhXY3Rwdk1aakxqS0ZZNE5EZU5aV0tLZ19pdGNhc1RKRQ?oc=5",
+      "source": "Morocco World News",
+      "publishedAt": "2026-12-27T19:14:09.000Z",
+      "latestAt": "2026-12-27T19:14:09.000Z",
+      "firstSeenAt": "2026-12-27T19:19:16.114Z",
+      "outlets": 1,
+      "outletNames": [
+        "Morocco World News"
+      ],
+      "score": 1
     },
     {
       "id": "8dfc336dac23",
@@ -1832,36 +1855,22 @@
       "score": 1
     },
     {
-      "id": "ad6ac208587f",
-      "cat": "hacks",
+      "id": "125d252efe66",
+      "cat": "earth",
       "kind": "news",
-      "title": "Cyberattack at Mistral AI: the French artificial intelligence giant alerts its users",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDN2WTBVWDBkS2w4MjZGSTJsZEVmREtlUzBlR3pmTm56OTlXbmY5TmFBM1ExeGJPTk9qYWlZUVA0b2c5c2NqMzRIamN1RzNfa0U5dEh1cTFraW5sUTJxTmNCRUhVWEI5S2FfVjIzTEdNTGJHSTNNMjB3aVZOMFIwMGs3RU5RVXAtYXY1cVE5RHdhN0lDbXpBc0M3TlB4ZUdfd0tTUFM4eGJDWXRZMTBMRC13OUYxUnBQM2c?oc=5",
-      "source": "French Breaches",
-      "publishedAt": "2026-12-27T12:10:52.000Z",
-      "latestAt": "2026-12-27T12:10:52.000Z",
-      "firstSeenAt": "2026-12-27T12:18:16.216Z",
+      "title": "More than 3,600 residents of Canlaon City, Negros Oriental, have evacuated their homes amid the continuing threat of a possible eruption of Kanlaon Volcano. Link to the full story in comment section.",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTzVqWFREbk5Od0pZVHVqdVNJS05PT2o1Nmc3ZlpIWmtEMHFHNnRjbm9Pd3EyV21UUE14ZmxvS2p2WW8xcWxRbUk0RkhxaHJ1bkF6LS05VE5fejFIRVBmQ2UxR3I4UW9CSGN2UjJ4MmV4VTB3MFY5VWZDRDVCVXl3OEhDWjNWT3VfcnB6VFNFTE5HdUgxN2U0M0VBNzJDc1huRE53el9LMVQwSE5GNThDVlV5T3ZRbDA2Mnd4d2t5MDF1TENYWFI0VDRlMWZrZE9OR1hoX1FoRTdQY1BNQ0Uw?oc=5",
+      "source": "Facebook",
+      "publishedAt": "2026-12-26T23:01:02.000Z",
+      "latestAt": "2026-12-27T10:37:14.000Z",
+      "firstSeenAt": "2026-12-26T23:16:34.456Z",
       "outlets": 1,
       "outletNames": [
-        "French Breaches"
+        "Facebook"
       ],
-      "score": 1
-    },
-    {
-      "id": "788282f77822",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Iberia Passengers Warned After Christmas Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkZaanJFS1d0MEpvMnlmOEpCZ0JfWjdNelNVRWxVN1BPMEJOaFNEOVdxclZFS3F6UnVSVmREX2V1RHlkTloyY3VqSEZzSkVFZ0RHNXV3MHNYSE9ZRFVwWlRZUkVVaGt6U2Y0VHRxV2NyQmRWeUI5SzVoZmY5YW5fV1g5czY5S2dyLXJGVGZHWXAyb2VaOWdTXzZn?oc=5",
-      "source": "FTN news",
-      "publishedAt": "2026-12-27T11:46:57.000Z",
-      "latestAt": "2026-12-27T11:46:57.000Z",
-      "firstSeenAt": "2026-12-27T12:03:12.162Z",
-      "outlets": 1,
-      "outletNames": [
-        "FTN news"
-      ],
-      "score": 1
+      "score": 1,
+      "quiet": true,
+      "quietReason": "headline mentions evacuated"
     },
     {
       "id": "dbd45ae17552",
