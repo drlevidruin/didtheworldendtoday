@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-27T00:31:39.154Z",
+  "buildTime": "2026-12-27T00:46:35.679Z",
   "etDate": "2026-12-26",
-  "etStamp": "2026-12-26 19:31 ET",
+  "etStamp": "2026-12-26 19:46 ET",
   "score": 48,
   "fired": [
     "flights",
@@ -35,18 +35,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 556,
-  "lastSuccessAt": "2026-12-27T00:31:39.154Z",
+  "headlinesRead": 1002,
+  "lastSuccessAt": "2026-12-27T00:46:35.679Z",
   "rollingFallback": false,
   "cats": {
-    "internet": 5,
+    "grid": 15,
     "flights": 4,
-    "grid": 14,
-    "hacks": 57,
+    "hacks": 56,
     "germs": 4,
-    "earth": 7,
+    "earth": 8,
     "sun": 2,
     "weather": 5,
+    "internet": 4,
     "ai": 2
   },
   "vital": {
@@ -75,7 +75,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 2,
+      "groundDelays": 1,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -141,7 +141,7 @@
   },
   "quiet": {
     "quiet": true,
-    "why": "auto",
+    "why": "hold",
     "note": "",
     "manual": {
       "quiet": false,
@@ -153,18 +153,17 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 3,
+      "matched": 2,
       "tripAt": 3,
-      "tripped": true,
-      "reason": "3 of the top 30 headlines match mass-casualty terms",
+      "tripped": false,
+      "reason": null,
       "matches": [
-        "Three children are among 4 killed in a stabbing at an apartment in Florida",
         "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
         "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed"
       ]
     },
     "holdUntil": "2026-12-27T06:31:39.154Z",
-    "reason": "3 of the top 30 headlines match mass-casualty terms"
+    "reason": "holding quiet until 2026-12-27T06:31:39.154Z after an automatic trip"
   },
   "x": {
     "enabled": true,
@@ -173,57 +172,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 292,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 13 of 26 queries)",
-      "lastOkAt": "2026-12-27T00:31:39.154Z"
+      "count": 739,
+      "error": null,
+      "lastOkAt": "2026-12-27T00:46:35.679Z"
     },
     "bing": {
       "ok": true,
-      "count": 226,
+      "count": 225,
       "error": null,
-      "lastOkAt": "2026-12-27T00:31:39.154Z"
+      "lastOkAt": "2026-12-27T00:46:35.679Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-26T21:46:28.268Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-27T00:31:39.154Z"
+      "lastOkAt": "2026-12-27T00:46:35.679Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T00:31:39.154Z"
+      "lastOkAt": "2026-12-27T00:46:35.679Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T00:31:39.154Z"
+      "lastOkAt": "2026-12-27T00:46:35.679Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T00:31:39.154Z"
+      "lastOkAt": "2026-12-27T00:46:35.679Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T00:31:39.154Z"
+      "lastOkAt": "2026-12-27T00:46:35.679Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T00:31:39.154Z"
+      "lastOkAt": "2026-12-27T00:46:35.679Z"
     },
     "x": {
       "ok": true,
@@ -236,42 +235,36 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T00:31:39.154Z"
+      "lastOkAt": "2026-12-27T00:46:35.679Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T00:31:39.154Z"
+      "lastOkAt": "2026-12-27T00:46:35.679Z"
     }
   },
   "stories": [
     {
-      "id": "ee73dc0f7eae",
-      "cat": "internet",
+      "id": "734d98457fe5",
+      "cat": "grid",
       "kind": "news",
-      "title": "Status Is Down goes global with 40 languages and outage alerts across 140 countries",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSzNtTkdrOFpZVzUzQThtU01qQUNyb3FQYkZwcVJ6S0RVYkZZWVRRWmdlTXFOYVNXQ0lXOGtpRnF1Y1BIaVV0SDF0UlVidmNDMUN5M0tzR1dFYTdCcHNLa1VhSVdQcy1IaDNIVUNyUDZqTUx1X09aLU5LTXJkaHZqZlVUVjl2aE55RGF6MjBVTmRMczRwLWdqRFd5R1QyaTBzdWZLbWFxNDFkSk5pX0wzVWlGMmFfaTBicFRvYnE0dzMzUjVTc1B6TUxnVFB1dw?oc=5",
-      "source": "The Journal News | lohud.com",
-      "publishedAt": "2026-12-26T00:45:03.000Z",
-      "latestAt": "2026-12-26T06:12:28.000Z",
-      "firstSeenAt": "2026-12-26T00:58:11.369Z",
-      "outlets": 12,
+      "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTFhQZ0pvSGRTNEFOTWRxb3ZVLW5CeDNaRVhQM252ZENuakcxR3NkZjhHckNaQ25ISXhGYl9oLWRmdzFkOHdzd0U4MWlyRmxWQVgtVkxVN1FON2UyZFRXM1JMUlBDV0ZWSjJsMmNTaGhYeU12RWNuQlpUaURaRl9ZOU0yenp1Y0NSbXo5OTA0dWVPRmZjSjdkOVBVb3NhY1pwVkhnNlhvRQ?oc=5",
+      "source": "NanaimoNewsNOW",
+      "publishedAt": "2026-12-26T17:55:01.000Z",
+      "latestAt": "2026-12-26T23:59:46.000Z",
+      "firstSeenAt": "2026-12-26T18:00:37.196Z",
+      "outlets": 6,
       "outletNames": [
-        "The Journal News | lohud.com",
-        "The Tennessean",
-        "The Des Moines Register",
-        "Tallahassee Democrat",
-        "The Columbus Dispatch",
-        "The Detroit News",
-        "Milwaukee Journal Sentinel",
-        "El Paso Times",
-        "Democrat and Chronicle",
-        "Kitsap Sun",
-        "Oshkosh Northwestern",
-        "The National Law Review"
+        "NanaimoNewsNOW",
+        "CFJC Today Kamloops",
+        "Castanet",
+        "CTV News",
+        "The Globe and Mail",
+        "CKPG Today"
       ],
-      "score": 6.4
+      "score": 3.58
     },
     {
       "id": "sig:faa-stop:EGE:2026-12-26",
@@ -295,26 +288,6 @@
         "nationwide": false,
         "reason": "airport volume"
       }
-    },
-    {
-      "id": "734d98457fe5",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTFhQZ0pvSGRTNEFOTWRxb3ZVLW5CeDNaRVhQM252ZENuakcxR3NkZjhHckNaQ25ISXhGYl9oLWRmdzFkOHdzd0U4MWlyRmxWQVgtVkxVN1FON2UyZFRXM1JMUlBDV0ZWSjJsMmNTaGhYeU12RWNuQlpUaURaRl9ZOU0yenp1Y0NSbXo5OTA0dWVPRmZjSjdkOVBVb3NhY1pwVkhnNlhvRQ?oc=5",
-      "source": "NanaimoNewsNOW",
-      "publishedAt": "2026-12-26T17:55:01.000Z",
-      "latestAt": "2026-12-26T23:59:46.000Z",
-      "firstSeenAt": "2026-12-26T18:00:37.196Z",
-      "outlets": 5,
-      "outletNames": [
-        "NanaimoNewsNOW",
-        "CFJC Today Kamloops",
-        "Castanet",
-        "CTV News",
-        "The Globe and Mail"
-      ],
-      "score": 3.32
     },
     {
       "id": "3e65ebb86d3f",
@@ -463,6 +436,23 @@
       "score": 1.99
     },
     {
+      "id": "2d5223a2ed3f",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Western Kentucky residents feel 3.7 magnitude earthquake that hit Tennessee on Saturday",
+      "url": "https://www.lex18.com/news/covering-kentucky/3-7-magnitude-tennessee-earthquake-rattles-4-states-dec-26-2026",
+      "source": "LEX 18",
+      "publishedAt": "2026-12-26T16:25:00.000Z",
+      "latestAt": "2026-12-26T23:59:25.000Z",
+      "firstSeenAt": "2026-12-27T00:46:35.679Z",
+      "outlets": 2,
+      "outletNames": [
+        "LEX 18",
+        "LEX 18 News"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "d3f2123d2217",
       "cat": "sun",
       "kind": "news",
@@ -480,21 +470,21 @@
       "score": 1.72
     },
     {
-      "id": "622ffbfe38d5",
-      "cat": "earth",
+      "id": "b73869d8f7d9",
+      "cat": "germs",
       "kind": "news",
-      "title": "3.7 magnitude earthquake hits Lake County, Tenn.",
-      "url": "https://www.yahoo.com/news/weather-news/articles/3-7-magnitude-earthquake-hits-173109319.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-26T09:30:00.000Z",
-      "latestAt": "2026-12-26T17:31:09.000Z",
-      "firstSeenAt": "2026-12-26T18:27:50.964Z",
+      "title": "Check Your Freezer: Home Run Inn Recalls 55,103 Pounds of Pizza Over Plastic Contamination",
+      "url": "https://www.ibtimes.sg/check-your-freezer-home-run-inn-recalls-55103-pounds-pizza-over-plastic-contamination-98084",
+      "source": "International Business Times Singapore",
+      "publishedAt": "2026-12-26T07:38:00.000Z",
+      "latestAt": "2026-12-26T07:38:40.000Z",
+      "firstSeenAt": "2026-12-26T18:00:37.196Z",
       "outlets": 2,
       "outletNames": [
-        "Yahoo",
-        "localmemphis.com"
+        "International Business Times Singapore",
+        "International Business Times, Singapore Edition"
       ],
-      "score": 1.7
+      "score": 1.65
     },
     {
       "id": "220f9b1172b9",
@@ -605,21 +595,21 @@
       "score": 1.89
     },
     {
-      "id": "b73869d8f7d9",
-      "cat": "germs",
+      "id": "622ffbfe38d5",
+      "cat": "earth",
       "kind": "news",
-      "title": "Check Your Freezer: Home Run Inn Recalls 55,103 Pounds of Pizza Over Plastic Contamination",
-      "url": "https://www.ibtimes.sg/check-your-freezer-home-run-inn-recalls-55103-pounds-pizza-over-plastic-contamination-98084",
-      "source": "International Business Times Singapore",
-      "publishedAt": "2026-12-26T07:38:00.000Z",
-      "latestAt": "2026-12-26T07:38:40.000Z",
-      "firstSeenAt": "2026-12-26T18:00:37.196Z",
+      "title": "3.7 magnitude earthquake hits Lake County, Tenn.",
+      "url": "https://www.yahoo.com/news/weather-news/articles/3-7-magnitude-earthquake-hits-173109319.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-26T09:30:00.000Z",
+      "latestAt": "2026-12-26T17:31:09.000Z",
+      "firstSeenAt": "2026-12-26T18:27:50.964Z",
       "outlets": 2,
       "outletNames": [
-        "International Business Times Singapore",
-        "International Business Times, Singapore Edition"
+        "Yahoo",
+        "localmemphis.com"
       ],
-      "score": 1.65
+      "score": 1.7
     },
     {
       "id": "29aa6700d145",
@@ -827,7 +817,7 @@
       "url": "https://www.azcentral.com/story/news/education/college/2026/12/26/university-arizona-cybersecurity-incident-email-outage/93383104007/",
       "source": "azcentral.com",
       "publishedAt": "2026-12-26T06:47:00.000Z",
-      "latestAt": "2026-12-26T21:29:00.000Z",
+      "latestAt": "2026-12-26T21:47:00.000Z",
       "firstSeenAt": "2026-12-26T22:46:21.316Z",
       "outlets": 4,
       "outletNames": [
@@ -1051,7 +1041,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWRFNmhrc2xKdE8yNkhlcTBEU1ZUTnNnVGxRLUJtd3l0Wno2c0ttLVkxRncxV1cyV3M0ZnltYjhQOXlrMUJsMkQ0OVFNY2RSVGZUWFRWXzl6dFB3WHlDUml2cHd6akhJYWdvTk1PMS03Y1ZaTWVMeld4WjJEQzIySHBLbFJCWFM0ZHBHOGJtRmxxMWFYNWc?oc=5",
       "source": "Bangor Daily News",
       "publishedAt": "2026-12-26T12:18:00.000Z",
-      "latestAt": "2026-12-26T12:30:47.000Z",
+      "latestAt": "2026-12-26T12:40:51.000Z",
       "firstSeenAt": "2026-12-26T22:20:14.307Z",
       "outlets": 2,
       "outletNames": [
@@ -1127,6 +1117,23 @@
         "TechRadar"
       ],
       "score": 1.58
+    },
+    {
+      "id": "69186ca69af9",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Powerful winds cause new outages in Seattle area; thousands still without power",
+      "url": "https://www.yahoo.com/news/weather-news/articles/wa-power-outages-surge-52k-182415399.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-26T10:24:00.000Z",
+      "latestAt": "2026-12-26T19:19:52.000Z",
+      "firstSeenAt": "2026-12-27T00:46:35.679Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 1.52
     },
     {
       "id": "8afbf2029175",
@@ -1340,6 +1347,22 @@
         "The Times of India"
       ],
       "score": 1.21
+    },
+    {
+      "id": "ea4b3a02ecbf",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "‘Everybody’s on vacation’: Why the holidays can make Canadians more vulnerable to cyberattacks",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb3VNamxjSXBMTFg4NV85SDhsTl8yQjlPVTdrYy1yYm0wbnlZbFdtdllBekwzOW44QkMxcFNwc1NmY3dzUl9iQzVGN2dyZHZuaUl4OWtSQmZjUHUySnd3SkdDcGlYd0JVTWwxZUpCNU93a1MxM0VkSmNpZkhxRnFSQnd5Z3ZNTlZ0RFVrS2FIRTNZYnZJN2N4RGEzcURVcVF0RXRvTy1KVGRxMW1pTmYwdDYtbnpIX211UjBpeUpkSjk0UzVsRzlJbUV3dk05SnpZ?oc=5",
+      "source": "CP24",
+      "publishedAt": "2026-12-27T00:32:00.000Z",
+      "latestAt": "2026-12-27T00:32:00.000Z",
+      "firstSeenAt": "2026-12-27T00:46:35.679Z",
+      "outlets": 1,
+      "outletNames": [
+        "CP24"
+      ],
+      "score": 1
     },
     {
       "id": "f74073f077b5",
@@ -1821,38 +1844,6 @@
       "publishedAt": "2026-12-26T12:00:00.000Z",
       "latestAt": "2026-12-26T12:00:00.000Z",
       "firstSeenAt": "2026-12-26T12:14:53.427Z",
-      "outlets": 1,
-      "outletNames": [
-        "FrenchBreaches"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2ecacdb385c5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack on Greek digital bank Snappi may affect over 20,700 customers",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM001V0hWWHdUSUtKckVMSE8xUXVWSGdmZDk4ZjJxcHhjNmxQb3pvSnZ0Nl9hdmZIejVjYV9DY3JhRnktbUY1S2hWRTBhbTA1TWZrd2JvWi1qNk56U1d1OEd5QVl3MGQxZy1pcEtGUUVxYlVDTmNaZXVsbldDUjA4WGtQcnlZQjFSVmxtU3JMU2RDVmk5aTRtR0hWcnZpVGtxd3NzT3lTS3Z4Y0Rldmc?oc=5",
-      "source": "Anadolu Ajansı",
-      "publishedAt": "2026-12-26T11:35:31.000Z",
-      "latestAt": "2026-12-26T11:36:39.000Z",
-      "firstSeenAt": "2026-12-26T11:44:41.922Z",
-      "outlets": 1,
-      "outletNames": [
-        "Anadolu Ajansı"
-      ],
-      "score": 1
-    },
-    {
-      "id": "3263e68ee1c9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hôtel Grand Tétras: data breach and compromised bookings",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONkNCUXl6bWRmNmRQZlZXWm5kOUtXdGR6RXpGWURDdXA2cFFOMnk0NE1Za0drWUt0NHBWWGFyU2NPTy1WNVdndWZYTFZlRWRWNWdPVXpPOUtwRmFOT1NYSk9wemdqbTBnZnVJeXR2WU1WWjdsdFd3X2tkRmlHSmh6dWZnQVhqUTRJNm9tbnc5Um9PRG5mdUZDck1uNGJ0d2k4VEJuTEJUcDcwcTVJZUE?oc=5",
-      "source": "FrenchBreaches",
-      "publishedAt": "2026-12-26T11:35:00.000Z",
-      "latestAt": "2026-12-26T11:35:00.000Z",
-      "firstSeenAt": "2026-12-26T11:44:41.922Z",
       "outlets": 1,
       "outletNames": [
         "FrenchBreaches"
