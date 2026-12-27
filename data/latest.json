@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-27T05:17:16.341Z",
+  "buildTime": "2026-12-27T05:32:20.615Z",
   "etDate": "2026-12-27",
-  "etStamp": "2026-12-27 00:17 ET",
+  "etStamp": "2026-12-27 00:32 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,12 +40,12 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1014,
-  "lastSuccessAt": "2026-12-27T05:17:16.341Z",
+  "headlinesRead": 419,
+  "lastSuccessAt": "2026-12-27T05:32:20.615Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 56,
-    "flights": 5,
+    "hacks": 55,
+    "flights": 6,
     "earth": 11,
     "grid": 9,
     "germs": 4,
@@ -180,20 +180,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 746,
-      "error": null,
-      "lastOkAt": "2026-12-27T05:17:16.341Z"
+      "count": 150,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 6 of 26 queries)",
+      "lastOkAt": "2026-12-27T05:32:20.615Z"
     },
     "bing": {
       "ok": true,
-      "count": 232,
+      "count": 233,
       "error": null,
-      "lastOkAt": "2026-12-27T05:17:16.341Z"
+      "lastOkAt": "2026-12-27T05:32:20.615Z"
     },
     "gdelt": {
       "ok": false,
@@ -205,55 +205,56 @@
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-27T05:17:16.341Z"
+      "lastOkAt": "2026-12-27T05:32:20.615Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T05:17:16.341Z"
+      "lastOkAt": "2026-12-27T05:32:20.615Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T05:17:16.341Z"
+      "lastOkAt": "2026-12-27T05:32:20.615Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T05:17:16.341Z"
+      "lastOkAt": "2026-12-27T05:32:20.615Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-27T05:17:16.341Z"
+      "lastOkAt": "2026-12-27T05:32:20.615Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T05:17:16.341Z"
+      "lastOkAt": "2026-12-27T05:32:20.615Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T05:17:16.341Z"
+      "lastOkAt": "2026-12-27T05:17:16.341Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-27T05:17:16.341Z"
+      "lastOkAt": "2026-12-27T05:32:20.615Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T05:17:16.341Z"
+      "lastOkAt": "2026-12-27T05:32:20.615Z"
     }
   },
   "stories": [
@@ -555,25 +556,6 @@
       "score": 3.28
     },
     {
-      "id": "3e65ebb86d3f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Nexi says hackers stole card data from 42,000 payments, some with CVVs",
-      "url": "https://thenextweb.com/news/nexi-data-breach-card-details-cvv-42000-transactions",
-      "source": "The Next Web",
-      "publishedAt": "2026-12-26T05:24:29.000Z",
-      "latestAt": "2026-12-26T15:13:27.000Z",
-      "firstSeenAt": "2026-12-26T05:28:56.341Z",
-      "outlets": 4,
-      "outletNames": [
-        "MLQ.ai",
-        "Altcoin Buzz",
-        "The Next Web",
-        "AraGeek"
-      ],
-      "score": 3
-    },
-    {
       "id": "4f0e97ecd75c",
       "cat": "hacks",
       "kind": "news",
@@ -589,6 +571,23 @@
         "Newswav"
       ],
       "score": 2.77
+    },
+    {
+      "id": "3879d9cb4975",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Rogers says no banking info was accessed during massive cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDY2Y09KVkFpelpoNnhYMmU0Y3hjQjdmWjQxc0NwQWNscjVpazE4enpzUEFZcTV6dUJjeWREWWpxbDg2dzBIQ2ZYWk1za3JCMHh4b011VzFTdUlJQjIwYkktc2VsMC05bUlaYVExYXBRd3JXWlRQSmNUSFc1QjRURnRpQWNCUXlhZUYycHNXcU1ZRGFkZzJObjdhbTlSdVFyMm5Tc3pOeE83T3Zj?oc=5",
+      "source": "CTV News",
+      "publishedAt": "2026-12-27T03:17:00.000Z",
+      "latestAt": "2026-12-27T04:04:41.000Z",
+      "firstSeenAt": "2026-12-27T04:02:08.378Z",
+      "outlets": 2,
+      "outletNames": [
+        "CTV News",
+        "BNN Bloomberg"
+      ],
+      "score": 2.76
     },
     {
       "id": "69186ca69af9",
@@ -702,7 +701,7 @@
       "title": "Preparing for the next big earthquake: learn the keys to being quake-ready",
       "url": "https://www.msn.com/en-us/news/other/preparing-for-the-next-big-earthquake-learn-the-keys-to-being-quake-ready/ar-AA2konmU",
       "source": "KIRO 7 News Seattle on MSN",
-      "publishedAt": "2026-12-26T15:24:03.000Z",
+      "publishedAt": "2026-12-26T15:24:00.000Z",
       "latestAt": "2026-12-26T23:14:26.000Z",
       "firstSeenAt": "2026-12-27T04:02:08.378Z",
       "outlets": 2,
@@ -841,23 +840,6 @@
         "Signal Tribune"
       ],
       "score": 1
-    },
-    {
-      "id": "3879d9cb4975",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Rogers says no banking info was accessed during massive cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDY2Y09KVkFpelpoNnhYMmU0Y3hjQjdmWjQxc0NwQWNscjVpazE4enpzUEFZcTV6dUJjeWREWWpxbDg2dzBIQ2ZYWk1za3JCMHh4b011VzFTdUlJQjIwYkktc2VsMC05bUlaYVExYXBRd3JXWlRQSmNUSFc1QjRURnRpQWNCUXlhZUYycHNXcU1ZRGFkZzJObjdhbTlSdVFyMm5Tc3pOeE83T3Zj?oc=5",
-      "source": "CTV News",
-      "publishedAt": "2026-12-27T03:17:00.000Z",
-      "latestAt": "2026-12-27T04:04:41.000Z",
-      "firstSeenAt": "2026-12-27T04:02:08.378Z",
-      "outlets": 2,
-      "outletNames": [
-        "CTV News",
-        "BNN Bloomberg"
-      ],
-      "score": 2.76
     },
     {
       "id": "8318e0576d84",
@@ -1820,6 +1802,22 @@
       "score": 1
     },
     {
+      "id": "67e581aafdf1",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
+      "source": "DD News",
+      "publishedAt": "2026-12-27T03:57:04.000Z",
+      "latestAt": "2026-12-27T03:57:04.000Z",
+      "firstSeenAt": "2026-12-27T04:47:14.925Z",
+      "outlets": 1,
+      "outletNames": [
+        "DD News"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "4efb8294afb7",
       "cat": "space",
       "kind": "news",
@@ -1852,18 +1850,18 @@
       "score": 0.93
     },
     {
-      "id": "49d414e652ab",
-      "cat": "internet",
+      "id": "daff343ae8a2",
+      "cat": "flights",
       "kind": "news",
-      "title": "PlayStation Network down: Worldwide outage stops users from signing in and playing online",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjlOYnpHQ29sX0ZlT0NibFc2RkpnUjJ6aWpaSWpPTk94YXEzTi1Qd3ZqWDRsZTdFNEpIWXJzTTltVXVDdmExRC04WE9xQlU5ZWo3YjJsQ2NLckxGa1FFRXJsTDFlRWREWFdqb2lNRTFReFNLMnphS3AwUms2RnFMaEx6MURtSDhaU0xqOGI2OWEtQTBxdVFaWA?oc=5",
-      "source": "The Irish Sun",
-      "publishedAt": "2026-12-26T07:52:13.000Z",
-      "latestAt": "2026-12-26T07:52:13.000Z",
-      "firstSeenAt": "2026-12-27T05:02:16.775Z",
+      "title": "Kashmir Highways Shut, 40 Flights Grounded in Srinagar",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR0lYMG1VVEI3dzVtdjA5OFBEc1lQLVJxQ3FPM3ZkS214N3lPaXNpbzVXcTNRdlVtcE5PV00xZm84a0pQX0pEdi1SbFdyWUlndDhyNlhNZjkxZnFBcmE0RTJfSm91LW9OUXpmTGNNS3lVeVhQbS1TUGlYUEVkdnpSdFVTR3VlamIyUUVkaXV5eU8yY19YMzVudQ?oc=5",
+      "source": "Kashmir Observer",
+      "publishedAt": "2026-12-27T00:07:21.000Z",
+      "latestAt": "2026-12-27T00:07:21.000Z",
+      "firstSeenAt": "2026-12-27T05:32:20.615Z",
       "outlets": 1,
       "outletNames": [
-        "The Irish Sun"
+        "Kashmir Observer"
       ],
       "score": 0.91
     },
