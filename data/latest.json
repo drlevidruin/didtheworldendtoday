@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-27T05:02:16.775Z",
+  "buildTime": "2026-12-27T05:17:16.341Z",
   "etDate": "2026-12-27",
-  "etStamp": "2026-12-27 00:02 ET",
-  "score": 48,
+  "etStamp": "2026-12-27 00:17 ET",
+  "score": 54,
   "fired": [
     "flights",
     "hacks",
@@ -14,8 +14,14 @@
     "germs",
     "weather"
   ],
-  "bumps": [],
-  "change": 0,
+  "bumps": [
+    {
+      "key": "faa",
+      "label": "Ground stop at a major hub",
+      "points": 6
+    }
+  ],
+  "change": 6,
   "yesterday": {
     "date": "2026-12-26",
     "score": 48,
@@ -34,12 +40,12 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1010,
-  "lastSuccessAt": "2026-12-27T05:02:16.775Z",
+  "headlinesRead": 1014,
+  "lastSuccessAt": "2026-12-27T05:17:16.341Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 57,
-    "flights": 4,
+    "hacks": 56,
+    "flights": 5,
     "earth": 11,
     "grid": 9,
     "germs": 4,
@@ -74,7 +80,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "LAS",
+          "hub": true,
+          "reason": "STAFFING"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -154,12 +166,13 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 2,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "Israeli fire kills at least 4 people in Gaza, and other Mideast news"
+        "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+        "20 women killed in second Nigeria stampede during Christmas food distribution"
       ]
     },
     "holdUntil": "2026-12-27T07:31:59.130Z",
@@ -167,81 +180,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 742,
+      "count": 746,
       "error": null,
-      "lastOkAt": "2026-12-27T05:02:16.775Z"
+      "lastOkAt": "2026-12-27T05:17:16.341Z"
     },
     "bing": {
       "ok": true,
       "count": 232,
       "error": null,
-      "lastOkAt": "2026-12-27T05:02:16.775Z"
+      "lastOkAt": "2026-12-27T05:17:16.341Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-27T04:47:14.925Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-27T05:02:16.775Z"
+      "lastOkAt": "2026-12-27T05:17:16.341Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T05:02:16.775Z"
+      "lastOkAt": "2026-12-27T05:17:16.341Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T05:02:16.775Z"
+      "lastOkAt": "2026-12-27T05:17:16.341Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T05:02:16.775Z"
+      "lastOkAt": "2026-12-27T05:17:16.341Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-27T05:02:16.775Z"
+      "lastOkAt": "2026-12-27T05:17:16.341Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T05:02:16.775Z"
+      "lastOkAt": "2026-12-27T05:17:16.341Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T04:17:09.072Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-27T05:17:16.341Z"
     },
     "trends": {
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-27T05:02:16.775Z"
+      "lastOkAt": "2026-12-27T05:17:16.341Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T05:02:16.775Z"
+      "lastOkAt": "2026-12-27T05:17:16.341Z"
     }
   },
   "stories": [
@@ -278,6 +290,29 @@
         "UA.NEWS"
       ],
       "score": 4.67
+    },
+    {
+      "id": "sig:faa-stop:LAS:2026-12-27",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at LAS (STAFFING)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-27T05:17:16.341Z",
+      "latestAt": "2026-12-27T05:17:16.341Z",
+      "firstSeenAt": "2026-12-27T05:17:16.341Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "LAS",
+        "hub": true,
+        "nationwide": false,
+        "reason": "STAFFING"
+      }
     },
     {
       "id": "220f9b1172b9",
@@ -500,23 +535,6 @@
       "score": 1.72
     },
     {
-      "id": "b73869d8f7d9",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Check Your Freezer: Home Run Inn Recalls 55,103 Pounds of Pizza Over Plastic Contamination",
-      "url": "https://www.ibtimes.sg/check-your-freezer-home-run-inn-recalls-55103-pounds-pizza-over-plastic-contamination-98084",
-      "source": "International Business Times Singapore",
-      "publishedAt": "2026-12-26T07:38:00.000Z",
-      "latestAt": "2026-12-26T07:38:40.000Z",
-      "firstSeenAt": "2026-12-26T18:00:37.196Z",
-      "outlets": 2,
-      "outletNames": [
-        "International Business Times Singapore",
-        "International Business Times, Singapore Edition"
-      ],
-      "score": 1.65
-    },
-    {
       "id": "0da646af4fb6",
       "cat": "hacks",
       "kind": "news",
@@ -640,6 +658,23 @@
         "localmemphis.com"
       ],
       "score": 1.7
+    },
+    {
+      "id": "b73869d8f7d9",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Check Your Freezer: Home Run Inn Recalls 55,103 Pounds of Pizza Over Plastic Contamination",
+      "url": "https://www.ibtimes.sg/check-your-freezer-home-run-inn-recalls-55103-pounds-pizza-over-plastic-contamination-98084",
+      "source": "International Business Times Singapore",
+      "publishedAt": "2026-12-26T07:38:00.000Z",
+      "latestAt": "2026-12-26T07:38:40.000Z",
+      "firstSeenAt": "2026-12-26T18:00:37.196Z",
+      "outlets": 2,
+      "outletNames": [
+        "International Business Times Singapore",
+        "International Business Times, Singapore Edition"
+      ],
+      "score": 1.65
     },
     {
       "id": "df2f9c4b6415",
@@ -799,27 +834,11 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblBkZ1NkTUlvdWJSSWNmeFhWOEdwMUNTTU9YZmFvdmdLQm9UaXlWcnQ5ek5SSTFUdElEZnlhRDVrSElFT3RnaFZjd1lWdXdvbXBIclE1LWVZQWRIRHNyYnFPSGFNU2RNVndySWk4Yl9kUVBYUDZVR0hYRDZlSGl5bGVTaWIwdTN3c0cwc3I5Mng5Mm1Ca1E?oc=5",
       "source": "Signal Tribune",
       "publishedAt": "2026-12-27T00:09:18.000Z",
-      "latestAt": "2026-12-27T00:09:18.000Z",
+      "latestAt": "2026-12-27T00:37:03.000Z",
       "firstSeenAt": "2026-12-27T00:16:29.060Z",
       "outlets": 1,
       "outletNames": [
         "Signal Tribune"
-      ],
-      "score": 1
-    },
-    {
-      "id": "792376548195",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Snow grounds flights, shuts highway, but Vande Bharat train keeps Kashmir connected",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNekU4dklSd2Y5WVVVdGJEU1lLcUVjU1duMWUxREVwRjBvNXYxdzFONGRzUlRFNVl2b0JjbmlBWUoxY0dwcVlFbHNEdE5iN2oyWS1LdUl3ejlvbzNmemdQMEZhR2FJdi1JVVN6LVBGRkNLelFYeFVNRGhtTE03XzM0X25iYjRlU0NnTXpUOHpCSnEydllCUXZIekpNVV96Q2ZGcnc?oc=5",
-      "source": "Early Times",
-      "publishedAt": "2026-12-26T18:30:16.000Z",
-      "latestAt": "2026-12-26T18:30:16.000Z",
-      "firstSeenAt": "2026-12-26T18:45:45.497Z",
-      "outlets": 1,
-      "outletNames": [
-        "Early Times"
       ],
       "score": 1
     },
@@ -950,23 +969,6 @@
         "AOL.com"
       ],
       "score": 2.05
-    },
-    {
-      "id": "76ba0ec11959",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion: WSJ",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRVFUQ0lhaTgySzQzX2lva3ZrcFhsWTJMV0d5SWstQnNsejdwOGt6eVE3TXZ6aXY4eUt1aXNlR2NRSjVidXlhN052Q2VKVGxtS085THZ0OWowazV1eFdXbGZHTHZiamlqY2lUWk5VLUlxbUE1VDVKbEhJZldHRmZISk1JaTlzQ2V1RXVJd1NJVEliT0JsSDJOd1BaSTdKS1UzRGhEZ3RLVDJaTUdTeGI1d0R2WHRCVDJVMU02Y1NxbzFadnpzX2NOd2dvamV4dFdfWkFYd2RDa2UwX05FVlY2M0tlWlhZZ3J2dGpDajd2dlFnTlk3c0RZ?oc=5",
-      "source": "The Block",
-      "publishedAt": "2026-12-26T19:09:56.000Z",
-      "latestAt": "2026-12-26T20:02:12.000Z",
-      "firstSeenAt": "2026-12-26T19:15:50.130Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Block",
-        "PrimeXBT"
-      ],
-      "score": 2
     },
     {
       "id": "2a3b6d3d2f19",
@@ -1352,6 +1354,22 @@
       "score": 1.2
     },
     {
+      "id": "a42842faa4a4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Police say hackers took information from intelligence system",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdElYTDQxU3FycFRUcUdBYUwwYVhHM3dvZGRwVlBSZXQyX2FnMDEzZ3VweWhzN0tpbkFFWS1uUEd0d1BsdFZZajRHN05PM2RvcVVFRkJhTW51ZHNZcEdoZkoyaG1JeFBPUUFOaGpoaTUyQ1lyOHBSSWxMMVp1bld6TG1sYkRoV0ttLXNFNHc5YkpJMEhNbUpGVU9EYmlQUzd4QkZFRjR6R0RUcTlPNW95ckNnQQ?oc=5",
+      "source": "NZ Herald",
+      "publishedAt": "2026-12-27T05:10:58.000Z",
+      "latestAt": "2026-12-27T05:10:58.000Z",
+      "firstSeenAt": "2026-12-27T05:17:16.341Z",
+      "outlets": 1,
+      "outletNames": [
+        "NZ Herald"
+      ],
+      "score": 1
+    },
+    {
       "id": "5e94f53fb725",
       "cat": "hacks",
       "kind": "news",
@@ -1610,6 +1628,22 @@
       "score": 1
     },
     {
+      "id": "792376548195",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Snow grounds flights, shuts highway, but Vande Bharat train keeps Kashmir connected",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNekU4dklSd2Y5WVVVdGJEU1lLcUVjU1duMWUxREVwRjBvNXYxdzFONGRzUlRFNVl2b0JjbmlBWUoxY0dwcVlFbHNEdE5iN2oyWS1LdUl3ejlvbzNmemdQMEZhR2FJdi1JVVN6LVBGRkNLelFYeFVNRGhtTE03XzM0X25iYjRlU0NnTXpUOHpCSnEydllCUXZIekpNVV96Q2ZGcnc?oc=5",
+      "source": "Early Times",
+      "publishedAt": "2026-12-26T18:30:16.000Z",
+      "latestAt": "2026-12-26T18:30:16.000Z",
+      "firstSeenAt": "2026-12-26T18:45:45.497Z",
+      "outlets": 1,
+      "outletNames": [
+        "Early Times"
+      ],
+      "score": 1
+    },
+    {
       "id": "5adc459d6e0c",
       "cat": "hacks",
       "kind": "news",
@@ -1784,22 +1818,6 @@
         "TRAICY Global"
       ],
       "score": 1
-    },
-    {
-      "id": "3d0b205a7f07",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "'Investigation is ongoing': HelloFresh confirms cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdTB4UHFOY05zWHNkQW5KSzdyODl2OUFqenpMTEJvdHplYmZyM3lHTkhtSjdvclZ2ei1EQjI4Vl9lWUZYYWJvM2s3R2V5TU5GbkV1VHU4YTlIRlJfcHNwVVJ6cVNtazJDaWhua3RYOTZNTE50Z0NlTjA3ZHduSWd1eUdQRWhycHoydkpRR1lGT2tWOFlGSWg0QVRxY0pOSzY1RlE?oc=5",
-      "source": "RNZ",
-      "publishedAt": "2026-12-27T04:11:07.000Z",
-      "latestAt": "2026-12-27T04:11:07.000Z",
-      "firstSeenAt": "2026-12-27T05:02:16.775Z",
-      "outlets": 1,
-      "outletNames": [
-        "RNZ"
-      ],
-      "score": 0.99
     },
     {
       "id": "4efb8294afb7",
