@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-27T00:46:35.679Z",
+  "buildTime": "2026-12-27T01:01:38.280Z",
   "etDate": "2026-12-26",
-  "etStamp": "2026-12-26 19:46 ET",
+  "etStamp": "2026-12-26 20:01 ET",
   "score": 48,
   "fired": [
     "flights",
@@ -35,8 +35,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1002,
-  "lastSuccessAt": "2026-12-27T00:46:35.679Z",
+  "headlinesRead": 617,
+  "lastSuccessAt": "2026-12-27T01:01:38.280Z",
   "rollingFallback": false,
   "cats": {
     "grid": 15,
@@ -150,16 +150,15 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 2,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-        "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed"
+        "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
       ]
     },
     "holdUntil": "2026-12-27T06:31:39.154Z",
@@ -172,57 +171,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 739,
-      "error": null,
-      "lastOkAt": "2026-12-27T00:46:35.679Z"
+      "count": 351,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 11 of 26 queries)",
+      "lastOkAt": "2026-12-27T01:01:38.280Z"
     },
     "bing": {
       "ok": true,
-      "count": 225,
+      "count": 231,
       "error": null,
-      "lastOkAt": "2026-12-27T00:46:35.679Z"
+      "lastOkAt": "2026-12-27T01:01:38.280Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-26T21:46:28.268Z"
     },
     "hn": {
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-27T00:46:35.679Z"
+      "lastOkAt": "2026-12-27T01:01:38.280Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T00:46:35.679Z"
+      "lastOkAt": "2026-12-27T01:01:38.280Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T00:46:35.679Z"
+      "lastOkAt": "2026-12-27T01:01:38.280Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T00:46:35.679Z"
+      "lastOkAt": "2026-12-27T01:01:38.280Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T00:46:35.679Z"
+      "lastOkAt": "2026-12-27T01:01:38.280Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T00:46:35.679Z"
+      "lastOkAt": "2026-12-27T01:01:38.280Z"
     },
     "x": {
       "ok": true,
@@ -233,15 +232,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-27T00:46:35.679Z"
+      "lastOkAt": "2026-12-27T01:01:38.280Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T00:46:35.679Z"
+      "lastOkAt": "2026-12-27T01:01:38.280Z"
     }
   },
   "stories": [
@@ -1349,6 +1348,22 @@
       "score": 1.21
     },
     {
+      "id": "8ecbe6d6c393",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "North Korean Hackers Used American AI In Massive Crypto Theft: Report",
+      "url": "https://www.yahoo.com/news/world/articles/north-korean-hackers-used-american-184938211.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-26T10:49:00.000Z",
+      "latestAt": "2026-12-26T10:49:00.000Z",
+      "firstSeenAt": "2026-12-27T01:01:38.280Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
+      ],
+      "score": 1.07
+    },
+    {
       "id": "ea4b3a02ecbf",
       "cat": "hacks",
       "kind": "news",
@@ -1831,22 +1846,6 @@
       "outlets": 1,
       "outletNames": [
         "NewsBytes"
-      ],
-      "score": 1
-    },
-    {
-      "id": "80c99639a47a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Dayuse hacked: data theft and WhatsApp scams",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUzR1azN1RHdVcEpUN194RldoRE9KNS1jbkNPU2Jwd2NSMERPQ2pkb3Nra2pOVUFYQ0FPMnVTZXVWdUEwZWJ5cUVTMm0tV3dXVWVUZHM5bzM1R1VxVm85OUVaMkM1THJjbFR4alRfcW53N3p2SkpGZTV0T1l1dWUtYkdjTXh4bDYwOW9jbDVpN0JwNGV4RzdZR2lMY3RWZUhIU1E?oc=5",
-      "source": "FrenchBreaches",
-      "publishedAt": "2026-12-26T12:00:00.000Z",
-      "latestAt": "2026-12-26T12:00:00.000Z",
-      "firstSeenAt": "2026-12-26T12:14:53.427Z",
-      "outlets": 1,
-      "outletNames": [
-        "FrenchBreaches"
       ],
       "score": 1
     },
