@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-27T03:32:03.468Z",
+  "buildTime": "2026-12-27T03:47:14.385Z",
   "etDate": "2026-12-26",
-  "etStamp": "2026-12-26 22:32 ET",
+  "etStamp": "2026-12-26 22:47 ET",
   "score": 48,
   "fired": [
     "flights",
@@ -35,11 +35,11 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 475,
-  "lastSuccessAt": "2026-12-27T03:32:03.468Z",
+  "headlinesRead": 1001,
+  "lastSuccessAt": "2026-12-27T03:47:14.385Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 56,
+    "hacks": 55,
     "flights": 4,
     "earth": 10,
     "germs": 4,
@@ -47,6 +47,7 @@
     "sun": 3,
     "weather": 4,
     "internet": 4,
+    "space": 1,
     "ai": 2,
     "markets": 1
   },
@@ -151,14 +152,16 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Israeli attacks on Gaza kill at least 11 Palestinians, including child"
+      ]
     },
     "holdUntil": "2026-12-27T07:31:59.130Z",
     "reason": "holding quiet until 2026-12-27T07:31:59.130Z after an automatic trip"
@@ -170,57 +173,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 214,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 5 of 26 queries)",
-      "lastOkAt": "2026-12-27T03:32:03.468Z"
+      "count": 736,
+      "error": null,
+      "lastOkAt": "2026-12-27T03:47:14.385Z"
     },
     "bing": {
       "ok": true,
-      "count": 225,
+      "count": 228,
       "error": null,
-      "lastOkAt": "2026-12-27T03:32:03.468Z"
+      "lastOkAt": "2026-12-27T03:47:14.385Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-26T21:46:28.268Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-27T03:32:03.468Z"
+      "lastOkAt": "2026-12-27T03:47:14.385Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T03:32:03.468Z"
+      "lastOkAt": "2026-12-27T03:47:14.385Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T03:32:03.468Z"
+      "lastOkAt": "2026-12-27T03:47:14.385Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T03:32:03.468Z"
+      "lastOkAt": "2026-12-27T03:47:14.385Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T03:32:03.468Z"
+      "lastOkAt": "2026-12-27T03:47:14.385Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T03:32:03.468Z"
+      "lastOkAt": "2026-12-27T03:47:14.385Z"
     },
     "x": {
       "ok": true,
@@ -231,15 +234,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T03:32:03.468Z"
+      "lastOkAt": "2026-12-27T03:47:14.385Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T03:32:03.468Z"
+      "lastOkAt": "2026-12-27T03:47:14.385Z"
     }
   },
   "stories": [
@@ -307,7 +310,7 @@
       "publishedAt": "2026-12-26T10:23:00.000Z",
       "latestAt": "2026-12-27T01:45:13.000Z",
       "firstSeenAt": "2026-12-26T23:46:28.129Z",
-      "outlets": 8,
+      "outlets": 9,
       "outletNames": [
         "Reuters on MSN",
         "The Lufkin Daily News",
@@ -316,9 +319,10 @@
         "Sacramento Bee",
         "The Straits Times",
         "AOL",
-        "NST Online"
+        "NST Online",
+        "TradingView"
       ],
-      "score": 3.11
+      "score": 3.24
     },
     {
       "id": "64f8933c437d",
@@ -398,6 +402,25 @@
       "score": 2.58
     },
     {
+      "id": "734d98457fe5",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR0szbS1pYVo5N29RMXh0a01BUmk4YzZwSkRHOFBkUUNaVjQ4aExRYmhJV3RBQWhVcllZVW1zU3RZQzJsUHh6WnQ2QmVBcUdNQ0tMQXY5QjRYLU9oZElETDR2dWNWTHJaV0pCUnJPQWszdnRUUmZTUEtQNEJnSEtDX2lHTXdRM2V6UEFLLXBHOXZpaEUzTHV5ZTFZUGhkeUdPNVlJdFhKM1pYdw?oc=5",
+      "source": "CTV News",
+      "publishedAt": "2026-12-26T17:58:14.000Z",
+      "latestAt": "2026-12-26T23:59:46.000Z",
+      "firstSeenAt": "2026-12-27T03:16:58.759Z",
+      "outlets": 4,
+      "outletNames": [
+        "CTV News",
+        "Castanet",
+        "CFJC Today Kamloops",
+        "The Globe and Mail"
+      ],
+      "score": 2.53
+    },
+    {
       "id": "4b57a2caa81c",
       "cat": "grid",
       "kind": "news",
@@ -414,24 +437,6 @@
         "Nigerian Voice"
       ],
       "score": 2.44
-    },
-    {
-      "id": "734d98457fe5",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR0szbS1pYVo5N29RMXh0a01BUmk4YzZwSkRHOFBkUUNaVjQ4aExRYmhJV3RBQWhVcllZVW1zU3RZQzJsUHh6WnQ2QmVBcUdNQ0tMQXY5QjRYLU9oZElETDR2dWNWTHJaV0pCUnJPQWszdnRUUmZTUEtQNEJnSEtDX2lHTXdRM2V6UEFLLXBHOXZpaEUzTHV5ZTFZUGhkeUdPNVlJdFhKM1pYdw?oc=5",
-      "source": "CTV News",
-      "publishedAt": "2026-12-26T17:58:14.000Z",
-      "latestAt": "2026-12-26T23:59:46.000Z",
-      "firstSeenAt": "2026-12-27T03:16:58.759Z",
-      "outlets": 3,
-      "outletNames": [
-        "CTV News",
-        "Castanet",
-        "CFJC Today Kamloops"
-      ],
-      "score": 2.18
     },
     {
       "id": "2e40d46e22b2",
@@ -600,7 +605,7 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGtJSkZmaWVJVjAtRU9QUUhXT1Btbk94WlRGTWNYMnVBQUIwZW5DUWRJMG1mQjlPUzNEV3YzQ0ZkbE9UNG05dHhKQWR1SFdJcnpIME4xb3VTWFVJd05OTzczZmlQbEtvWWl1MWdBWXFYcnl5Xy1zRUdUazZKZ0p3N0R5MkJ3R0k3RG83a0hkZ2IwZGYwNHE3U3Bsa1VBRk90RkNZRUt0dk1KTnoxLTFkVV91MV9DR1dvNFJ6b0lKV29UMUZBdmFVb0toaw?oc=5",
       "source": "NonStop Local KHQ",
       "publishedAt": "2026-12-26T18:36:00.000Z",
-      "latestAt": "2026-12-26T20:55:00.000Z",
+      "latestAt": "2026-12-26T21:18:11.000Z",
       "firstSeenAt": "2026-12-26T21:46:28.268Z",
       "outlets": 2,
       "outletNames": [
@@ -642,22 +647,6 @@
         "LEX 18 News"
       ],
       "score": 1.45
-    },
-    {
-      "id": "29aa6700d145",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Cold Front Sends Florida Temperatures Tumbling After Record Heat: 11 outlets compared",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNWI3aFJ3Y25LdzdvUHAyclVNWG5GR21fdmNoczl3dHhqM1pNR3IxcFhKNGhYTFJHa3d4QVhzTG1VY1J1dnY2UWZNLVJEYkI3emhfWFR3ZUJXU1c0eVBUb055cmc0bkxCZnc0RzR0QjN3TlhyWjdTM3VEVUVhYnJtT1V6S2RUeHkzVDBIbmlrN1B4bkwwOWZWMG1keGtTcGFBMzh6UUVkWHNNbkpuNElMOUJEb3FCSHp1S3hVWVpXbVMwWVBmSzRBNHpGYVc5VlFYV2sxVw?oc=5",
-      "source": "NewsCord",
-      "publishedAt": "2026-12-26T03:37:29.000Z",
-      "latestAt": "2026-12-26T03:37:29.000Z",
-      "firstSeenAt": "2026-12-26T03:58:39.733Z",
-      "outlets": 1,
-      "outletNames": [
-        "NewsCord"
-      ],
-      "score": 1.39
     },
     {
       "id": "9a2448edcc3e",
@@ -792,20 +781,36 @@
       "score": 1.16
     },
     {
-      "id": "49d414e652ab",
-      "cat": "internet",
+      "id": "99463fdc9205",
+      "cat": "germs",
       "kind": "news",
-      "title": "PlayStation Network down: Worldwide outage stops users from signing in and playing online",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2dFQldBQ19tOFBrZjhtNUVkVUpPVnR5bnE0M1hReXR1Vm95N3dpbGtoMS1mbF9KVnVlMTVLVzZTcnhpeHFRZVlUb09IQU5UdTZQbkpOTXFJUngzcWRPNThqdmprMkVmdkNEYWlEOGNOVGM5M0N4dk1TVFk4NUNQa3J1dGlhNVp2Q2IyNVQ0WG5uX1NmaHlmVQ?oc=5",
-      "source": "The Irish Sun",
-      "publishedAt": "2026-12-26T12:58:16.000Z",
-      "latestAt": "2026-12-26T12:58:16.000Z",
-      "firstSeenAt": "2026-12-27T02:46:50.735Z",
+      "title": "Long Beach Health Officer issues order to reduce H5 Bird Flu Exposures",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblBkZ1NkTUlvdWJSSWNmeFhWOEdwMUNTTU9YZmFvdmdLQm9UaXlWcnQ5ek5SSTFUdElEZnlhRDVrSElFT3RnaFZjd1lWdXdvbXBIclE1LWVZQWRIRHNyYnFPSGFNU2RNVndySWk4Yl9kUVBYUDZVR0hYRDZlSGl5bGVTaWIwdTN3c0cwc3I5Mng5Mm1Ca1E?oc=5",
+      "source": "Signal Tribune",
+      "publishedAt": "2026-12-27T00:09:18.000Z",
+      "latestAt": "2026-12-27T00:09:18.000Z",
+      "firstSeenAt": "2026-12-27T00:16:29.060Z",
       "outlets": 1,
       "outletNames": [
-        "The Irish Sun"
+        "Signal Tribune"
       ],
-      "score": 1.08
+      "score": 1
+    },
+    {
+      "id": "792376548195",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Snow grounds flights, shuts highway, but Vande Bharat train keeps Kashmir connected",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNekU4dklSd2Y5WVVVdGJEU1lLcUVjU1duMWUxREVwRjBvNXYxdzFONGRzUlRFNVl2b0JjbmlBWUoxY0dwcVlFbHNEdE5iN2oyWS1LdUl3ejlvbzNmemdQMEZhR2FJdi1JVVN6LVBGRkNLelFYeFVNRGhtTE03XzM0X25iYjRlU0NnTXpUOHpCSnEydllCUXZIekpNVV96Q2ZGcnc?oc=5",
+      "source": "Early Times",
+      "publishedAt": "2026-12-26T18:30:16.000Z",
+      "latestAt": "2026-12-26T18:30:16.000Z",
+      "firstSeenAt": "2026-12-26T18:45:45.497Z",
+      "outlets": 1,
+      "outletNames": [
+        "Early Times"
+      ],
+      "score": 1
     },
     {
       "id": "8318e0576d84",
@@ -1338,6 +1343,22 @@
       "score": 1.24
     },
     {
+      "id": "316edbdc3ca0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Update for people in Connecticut waiting for unemployment benefits following CTDOL cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQVRLTmZzdjRVRXRPR1dUeXRMWm90aGRxM2tTREtLOV8wS1J4WjFIQjM1bmlPZ0JEVU96NUs2RHNMbXNoSmo1ODladW5qWjJYOEJPN0oyTXpVcWI5ZXp6VElwLVpnUjJ0RzdaNVZKMkN6QWpkTkJIN2owMWRFTGhpWWN6NW9pMU1wbHg5XzgwbGhBTF9PVlY2STdIWXh5VGVELVJCemR1SEhYRElPejA1akhrWUhiczBCenl5dkVDQ3JiY2QyOUFmVVgxLTNLYUt6TE41UXNiYU9TYlZ4Rml4TjJyYUo3ZUZmNjU0VTlRN0lOOVYwd2JSeHJoSl85VGdrdnQwcXg5eHFjUQ?oc=5",
+      "source": "fox61.com",
+      "publishedAt": "2026-12-27T03:33:00.000Z",
+      "latestAt": "2026-12-27T03:33:00.000Z",
+      "firstSeenAt": "2026-12-27T03:47:14.385Z",
+      "outlets": 1,
+      "outletNames": [
+        "fox61.com"
+      ],
+      "score": 1
+    },
+    {
       "id": "df2f9c4b6415",
       "cat": "earth",
       "kind": "news",
@@ -1400,22 +1421,6 @@
       "outlets": 1,
       "outletNames": [
         "CP24"
-      ],
-      "score": 1
-    },
-    {
-      "id": "99463fdc9205",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Long Beach Health Officer issues order to reduce H5 Bird Flu Exposures",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblBkZ1NkTUlvdWJSSWNmeFhWOEdwMUNTTU9YZmFvdmdLQm9UaXlWcnQ5ek5SSTFUdElEZnlhRDVrSElFT3RnaFZjd1lWdXdvbXBIclE1LWVZQWRIRHNyYnFPSGFNU2RNVndySWk4Yl9kUVBYUDZVR0hYRDZlSGl5bGVTaWIwdTN3c0cwc3I5Mng5Mm1Ca1E?oc=5",
-      "source": "Signal Tribune",
-      "publishedAt": "2026-12-27T00:09:18.000Z",
-      "latestAt": "2026-12-27T00:09:18.000Z",
-      "firstSeenAt": "2026-12-27T00:16:29.060Z",
-      "outlets": 1,
-      "outletNames": [
-        "Signal Tribune"
       ],
       "score": 1
     },
@@ -1578,22 +1583,6 @@
       "outlets": 1,
       "outletNames": [
         "Startup Fortune"
-      ],
-      "score": 1
-    },
-    {
-      "id": "792376548195",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Snow grounds flights, shuts highway, but Vande Bharat train keeps Kashmir connected",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNekU4dklSd2Y5WVVVdGJEU1lLcUVjU1duMWUxREVwRjBvNXYxdzFONGRzUlRFNVl2b0JjbmlBWUoxY0dwcVlFbHNEdE5iN2oyWS1LdUl3ejlvbzNmemdQMEZhR2FJdi1JVVN6LVBGRkNLelFYeFVNRGhtTE03XzM0X25iYjRlU0NnTXpUOHpCSnEydllCUXZIekpNVV96Q2ZGcnc?oc=5",
-      "source": "Early Times",
-      "publishedAt": "2026-12-26T18:30:16.000Z",
-      "latestAt": "2026-12-26T18:30:16.000Z",
-      "firstSeenAt": "2026-12-26T18:45:45.497Z",
-      "outlets": 1,
-      "outletNames": [
-        "Early Times"
       ],
       "score": 1
     },
@@ -1808,22 +1797,6 @@
       "score": 1
     },
     {
-      "id": "1a3e1a9dce16",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Japan cyberattack puts 300,000 records at risk",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1hHdlFDdFc0N3FxcVVyRGR6dzJpTlV6VkpyR1lXTk83MUE5QVYyNGNIcGFkWkxvSXpGVzNVQWtPX3pmdURUZzlzWk5jNTlRMW5rd3MzeEhHVG9Xd3ozdUhydUFhTFNMVEVucnNERENzYnRWVzlRZFcwSTR5dlNJVktXZ1UtWEh5dW1rZVBR?oc=5",
-      "source": "Crisis Monitor",
-      "publishedAt": "2026-12-26T13:19:56.000Z",
-      "latestAt": "2026-12-26T13:19:56.000Z",
-      "firstSeenAt": "2026-12-26T13:29:59.289Z",
-      "outlets": 1,
-      "outletNames": [
-        "Crisis Monitor"
-      ],
-      "score": 1
-    },
-    {
       "id": "e20c2f4875f2",
       "cat": "flights",
       "kind": "news",
@@ -1840,20 +1813,36 @@
       "score": 1
     },
     {
-      "id": "b589163441b5",
-      "cat": "hacks",
+      "id": "49d414e652ab",
+      "cat": "internet",
       "kind": "news",
-      "title": "HelloFresh Joins Growing List of Brands Hit by Hackers",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVjZxdkdwczh4UDBBNmJpcTNnMnZyQnpLUmU5eW5uTjRNRU12X2taUDlzRHhaVzgzaDJJRzBRckVQLUFSNHk4Q05HQ2p5Zm5oVllZMVNlY1E1U1dvYnRTQnVfWm9tdWExTDhCQlRCZnJwZWMwRjRJbXU5SGRDdWYwMHB3?oc=5",
-      "source": "Gold Coast Magazine",
-      "publishedAt": "2026-12-26T04:52:03.000Z",
-      "latestAt": "2026-12-26T04:52:03.000Z",
-      "firstSeenAt": "2026-12-26T04:58:53.144Z",
+      "title": "PlayStation Network down: Worldwide outage stops users from signing in and playing online",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2dFQldBQ19tOFBrZjhtNUVkVUpPVnR5bnE0M1hReXR1Vm95N3dpbGtoMS1mbF9KVnVlMTVLVzZTcnhpeHFRZVlUb09IQU5UdTZQbkpOTXFJUngzcWRPNThqdmprMkVmdkNEYWlEOGNOVGM5M0N4dk1TVFk4NUNQa3J1dGlhNVp2Q2IyNVQ0WG5uX1NmaHlmVQ?oc=5",
+      "source": "The Irish Sun",
+      "publishedAt": "2026-12-26T07:52:13.000Z",
+      "latestAt": "2026-12-26T12:58:16.000Z",
+      "firstSeenAt": "2026-12-27T02:46:50.735Z",
       "outlets": 1,
       "outletNames": [
-        "Gold Coast Magazine"
+        "The Irish Sun"
       ],
-      "score": 1
+      "score": 0.96
+    },
+    {
+      "id": "4efb8294afb7",
+      "cat": "space",
+      "kind": "news",
+      "title": "Two large asteroids safely pass Earth just 42 hours apart",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOelBGamlFa19yRkx4NnI5aDZwYzNOSmVMOW11Tk0ybmptY3ZaRWczQTZZV2xyTW9EdWx3dkZXUkkzY20xWUQ3WVktMWd4Y2w2OG9SQTlBUWZxcnp2MDU0S0dPTzlGMmFJMVJUeXZvUUplczdKYVRXRDNwbjVTcEdZa2FRdGhoVmJjLWRpZ01sQW5oVzQ?oc=5",
+      "source": "ESA",
+      "publishedAt": "2026-12-27T00:07:05.000Z",
+      "latestAt": "2026-12-27T00:07:05.000Z",
+      "firstSeenAt": "2026-12-27T03:47:14.385Z",
+      "outlets": 1,
+      "outletNames": [
+        "ESA"
+      ],
+      "score": 0.94
     },
     {
       "id": "f8db49916184",
@@ -1950,6 +1939,22 @@
         "Stocktwits"
       ],
       "score": 0.83
+    },
+    {
+      "id": "2efe5a202328",
+      "cat": "weather",
+      "kind": "news",
+      "title": "El último derecho",
+      "url": "https://www.elmundo.es/opinion/columnistas/2026/12/26/6b2a5401e4d4d829158b459d.html",
+      "source": "EL MUNDO",
+      "publishedAt": "2026-12-26T14:40:00.000Z",
+      "latestAt": "2026-12-26T14:40:00.000Z",
+      "firstSeenAt": "2026-12-27T03:47:14.385Z",
+      "outlets": 1,
+      "outletNames": [
+        "EL MUNDO"
+      ],
+      "score": 0.78
     }
   ]
 }
