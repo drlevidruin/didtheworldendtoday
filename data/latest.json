@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-27T06:02:24.280Z",
+  "buildTime": "2026-12-27T06:17:22.940Z",
   "etDate": "2026-12-27",
-  "etStamp": "2026-12-27 01:02 ET",
+  "etStamp": "2026-12-27 01:17 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,13 +40,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1007,
-  "lastSuccessAt": "2026-12-27T06:02:24.280Z",
+  "headlinesRead": 1003,
+  "lastSuccessAt": "2026-12-27T06:17:22.940Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
     "hacks": 57,
-    "grid": 9,
+    "grid": 8,
     "germs": 4,
     "earth": 10,
     "sun": 3,
@@ -54,7 +54,7 @@
     "internet": 4,
     "space": 1,
     "ai": 2,
-    "markets": 1
+    "markets": 2
   },
   "vital": {
     "quake": {
@@ -80,13 +80,7 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "LAS",
-          "hub": true,
-          "reason": "STAFFING"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -163,95 +157,97 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 2,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+        "20 women killed in second Nigeria stampede during Christmas food distribution"
+      ]
     },
     "holdUntil": "2026-12-27T07:31:59.130Z",
     "reason": "holding quiet until 2026-12-27T07:31:59.130Z after an automatic trip"
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 741,
+      "count": 759,
       "error": null,
-      "lastOkAt": "2026-12-27T06:02:24.280Z"
+      "lastOkAt": "2026-12-27T06:17:22.940Z"
     },
     "bing": {
       "ok": true,
-      "count": 229,
-      "error": null,
-      "lastOkAt": "2026-12-27T06:02:24.280Z"
+      "count": 207,
+      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-27T06:17:22.940Z"
     },
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0,
       "error": "network error: UND_ERR_CONNECT_TIMEOUT",
-      "lastOkAt": "2026-12-27T04:47:14.925Z"
+      "lastOkAt": "2026-12-27T06:17:22.940Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-27T06:02:24.280Z"
+      "lastOkAt": "2026-12-27T06:17:22.940Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T06:02:24.280Z"
+      "lastOkAt": "2026-12-27T06:17:22.940Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T06:02:24.280Z"
+      "lastOkAt": "2026-12-27T06:17:22.940Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T06:02:24.280Z"
+      "lastOkAt": "2026-12-27T06:17:22.940Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T06:02:24.280Z"
+      "lastOkAt": "2026-12-27T06:17:22.940Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T06:02:24.280Z"
+      "lastOkAt": "2026-12-27T06:17:22.940Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T05:17:16.341Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-27T06:17:22.940Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T06:02:24.280Z"
+      "lastOkAt": "2026-12-27T06:17:22.940Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T06:02:24.280Z"
+      "lastOkAt": "2026-12-27T06:17:22.940Z"
     }
   },
   "stories": [
@@ -331,6 +327,29 @@
       }
     },
     {
+      "id": "734d98457fe5",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR0szbS1pYVo5N29RMXh0a01BUmk4YzZwSkRHOFBkUUNaVjQ4aExRYmhJV3RBQWhVcllZVW1zU3RZQzJsUHh6WnQ2QmVBcUdNQ0tMQXY5QjRYLU9oZElETDR2dWNWTHJaV0pCUnJPQWszdnRUUmZTUEtQNEJnSEtDX2lHTXdRM2V6UEFLLXBHOXZpaEUzTHV5ZTFZUGhkeUdPNVlJdFhKM1pYdw?oc=5",
+      "source": "CTV News",
+      "publishedAt": "2026-12-26T17:51:22.000Z",
+      "latestAt": "2026-12-27T05:58:07.000Z",
+      "firstSeenAt": "2026-12-27T03:16:58.759Z",
+      "outlets": 8,
+      "outletNames": [
+        "CTV News",
+        "Castanet",
+        "CFJC Today Kamloops",
+        "The Globe and Mail",
+        "iNFOnews.ca",
+        "NanaimoNewsNOW",
+        "CP24",
+        "CKPG Today"
+      ],
+      "score": 3.37
+    },
+    {
       "id": "64f8933c437d",
       "cat": "hacks",
       "kind": "news",
@@ -371,27 +390,6 @@
         "BusinessLine"
       ],
       "score": 3.28
-    },
-    {
-      "id": "734d98457fe5",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR0szbS1pYVo5N29RMXh0a01BUmk4YzZwSkRHOFBkUUNaVjQ4aExRYmhJV3RBQWhVcllZVW1zU3RZQzJsUHh6WnQ2QmVBcUdNQ0tMQXY5QjRYLU9oZElETDR2dWNWTHJaV0pCUnJPQWszdnRUUmZTUEtQNEJnSEtDX2lHTXdRM2V6UEFLLXBHOXZpaEUzTHV5ZTFZUGhkeUdPNVlJdFhKM1pYdw?oc=5",
-      "source": "CTV News",
-      "publishedAt": "2026-12-26T17:51:22.000Z",
-      "latestAt": "2026-12-27T05:47:18.000Z",
-      "firstSeenAt": "2026-12-27T03:16:58.759Z",
-      "outlets": 6,
-      "outletNames": [
-        "CTV News",
-        "Castanet",
-        "CFJC Today Kamloops",
-        "The Globe and Mail",
-        "iNFOnews.ca",
-        "NanaimoNewsNOW"
-      ],
-      "score": 3.02
     },
     {
       "id": "64d3dc0722a6",
@@ -1018,6 +1016,23 @@
       "score": 1.73
     },
     {
+      "id": "4cd1b82dd131",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "url": "https://www.msn.com/en-us/technology/tech-companies/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports/ar-AA2koJfb",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-26T21:33:13.000Z",
+      "latestAt": "2026-12-27T06:14:05.000Z",
+      "firstSeenAt": "2026-12-27T06:17:22.940Z",
+      "outlets": 2,
+      "outletNames": [
+        "Reuters on MSN",
+        "ET Enterprise AI"
+      ],
+      "score": 1.71
+    },
+    {
       "id": "6849c3ecf899",
       "cat": "hacks",
       "kind": "news",
@@ -1315,13 +1330,45 @@
       "score": 1.07
     },
     {
+      "id": "6270f12feccb",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Rogers Data Breach: What Customers in Ontario, New Brunswick and Newfoundland Should Know",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPREN5NHhoSVpJcWJkdWdDZVA4ZlJESFo1TFpZLUxmVHIzTTFxVmdSVzRrZWlSLXRPRHlpM0xGaFNxaWlNMml5TTZMUjBNUUFpbGlIYlVPUnpPVjk4RnJOc3VUYTlkQnFlbHg2ckFHNXk0Y2JGS1lOV3RDUGNfWUlwOEFXWnBmeTZReERiLV9IX3p3ejRhQVBMajRsYjVJb3h4QWtLNG03TFZpTHRva19mZGFaZ0VWMEFTM1E?oc=5",
+      "source": "Around Prague",
+      "publishedAt": "2026-12-27T06:02:47.000Z",
+      "latestAt": "2026-12-27T06:02:47.000Z",
+      "firstSeenAt": "2026-12-27T06:17:22.940Z",
+      "outlets": 1,
+      "outletNames": [
+        "Around Prague"
+      ],
+      "score": 1
+    },
+    {
+      "id": "c4961bec888a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "My Number Data Breach: Incident Reflects Govt’s Failure to Sufficiently Address Public Anxiety",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeUc4a2ZJQzhrUjB5N3VkYl80aG96TzVOX09tVER1VFJQcHNwbnJiWThVVVBpbXlDZFBzUFg3N2J2T2JjQ1Z2RHota1VxUGRjVkNwWllBU1pOZGZFLXIxSlJLb3hUN1FFdURWTWJvSVdNWFhCOUxzb1RjdExjT0wzOXZR?oc=5",
+      "source": "The Japan News",
+      "publishedAt": "2026-12-27T06:00:00.000Z",
+      "latestAt": "2026-12-27T06:00:00.000Z",
+      "firstSeenAt": "2026-12-27T06:17:22.940Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Japan News"
+      ],
+      "score": 1
+    },
+    {
       "id": "9e2a6ae9042e",
       "cat": "hacks",
       "kind": "news",
       "title": "Ransomware Recovery for Small Offices: The First Day, the Ransom Question and Backups That Work",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV0xjalNpM1lZOUViSmx4cV9kWnZnVUJXb2MtTUNJYXRpS3E4bzJOTTdiQWVaTEhtZ0xrODZuLWpvZzYxd2ZQdGtQOHhMN0l6aF9OdUVZYjRlSVJOTGl0d0M4LU5aWEdsNmNscnpZWGdIbzVkbjRpc2Jva1phbkFoVVJaY1poZEE?oc=5",
       "source": "Computer Crime Research Center",
-      "publishedAt": "2026-12-27T05:47:15.000Z",
+      "publishedAt": "2026-12-27T05:47:09.000Z",
       "latestAt": "2026-12-27T05:47:15.000Z",
       "firstSeenAt": "2026-12-27T05:47:24.352Z",
       "outlets": 1,
@@ -1733,86 +1780,6 @@
       "score": 1
     },
     {
-      "id": "461c113e3c1a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers overwhelm emergency cyber-squads",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRk8wMFBNXzJvR0ROX05iUDY4LUtwZTVIUHYxckZzWW1KSE8yc0x4VlNQSlVvQnBXRERRRzlMVjc0Q3hEalBoRDhDSnQ3SDlwSXpYYk00NExxVmVENEQwM3d2YkRXcF9jdTBCenE3QmhtZ0pZWlBKQUZMUjBjdEN3UWlVVzRkVWt4RE9DZGVZcVNoSlRfWHRyaTBqTlp4UEhZS19RanRn?oc=5",
-      "source": "The Times",
-      "publishedAt": "2026-12-26T14:55:00.000Z",
-      "latestAt": "2026-12-26T14:55:00.000Z",
-      "firstSeenAt": "2026-12-26T15:00:11.724Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Times"
-      ],
-      "score": 1
-    },
-    {
-      "id": "16d8bf1844aa",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Newport News Power Outage Hits 2,388 People Dec. 26",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcDh2bmJvTXV1Tm5mTzJtMGhNTndNUzN0dE5IZ1FlUjdKamRrNjRmbDJzRnVlYTd3MGhKM0ROT0hRTjBwSkJZWi1UVTRZdWhJeGREdURvZ1YyTi1xZDJxRVZyd203RW5DYkdYUk5wS2wydmpMNkFEeXF5ckVTUEFyX0NCUWw3eVFNMk84LUFDdXFxR21lcDBXTHpENnlRQzM0YVE0VWlB?oc=5",
-      "source": "Hoodline",
-      "publishedAt": "2026-12-26T14:51:24.000Z",
-      "latestAt": "2026-12-26T14:51:24.000Z",
-      "firstSeenAt": "2026-12-26T15:00:11.724Z",
-      "outlets": 1,
-      "outletNames": [
-        "Hoodline"
-      ],
-      "score": 1
-    },
-    {
-      "id": "a8c2a7456cfc",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack targets dozens of Polish parish websites on Christmas Eve",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEVVR2ctYmdpN2xvNlBMdlJOT1ZXS2dvSUZhUEl1QUU2OThUNlpla2VxNm1qdkFpSjZvSmJHRl9CWHdmRGNQTEhZdmJXSmdfcWZGS2NNR0U5UVFXdXRPNnZXcUItb3NhUWdaWDFxdW9BS0FEUHNXV0Q4eWJ5Y0hoM0lQS3JZdXNicjZKVEFTdnB4VVRBQVRnVTZ3T1A5RUxZY1ljZ3ZPanZrYzJZbXc?oc=5",
-      "source": "Anadolu Ajansı",
-      "publishedAt": "2026-12-26T14:49:43.000Z",
-      "latestAt": "2026-12-26T14:49:43.000Z",
-      "firstSeenAt": "2026-12-26T15:00:11.724Z",
-      "outlets": 1,
-      "outletNames": [
-        "Anadolu Ajansı"
-      ],
-      "score": 1
-    },
-    {
-      "id": "0650f45a8e5b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "USAEL Announces Potential Data Breach Affecting TRIPHOO Travel Booking System",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJSk5nV0VITHlTdkhLb0F0OG8tdkVfUXp1OXNCNTV3cHI4XzVpTkd0OFBtZWhDYl80ZFBoenlFV2UwQnpjcENodUsxTG1RbFFSeXFqVA?oc=5",
-      "source": "TRAICY Global",
-      "publishedAt": "2026-12-26T14:44:47.000Z",
-      "latestAt": "2026-12-26T15:17:22.000Z",
-      "firstSeenAt": "2026-12-26T14:45:10.654Z",
-      "outlets": 1,
-      "outletNames": [
-        "TRAICY Global"
-      ],
-      "score": 1
-    },
-    {
-      "id": "67e581aafdf1",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
-      "source": "DD News",
-      "publishedAt": "2026-12-27T03:57:04.000Z",
-      "latestAt": "2026-12-27T03:57:04.000Z",
-      "firstSeenAt": "2026-12-27T04:47:14.925Z",
-      "outlets": 1,
-      "outletNames": [
-        "DD News"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "4efb8294afb7",
       "cat": "space",
       "kind": "news",
@@ -1893,6 +1860,22 @@
       "score": 0.86
     },
     {
+      "id": "67e581aafdf1",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
+      "source": "DD News",
+      "publishedAt": "2026-12-26T19:03:45.000Z",
+      "latestAt": "2026-12-27T03:57:04.000Z",
+      "firstSeenAt": "2026-12-27T04:47:14.925Z",
+      "outlets": 1,
+      "outletNames": [
+        "DD News"
+      ],
+      "score": 0.84
+    },
+    {
       "id": "caf1db58c84d",
       "cat": "sun",
       "kind": "news",
@@ -1939,6 +1922,22 @@
         "EL MUNDO"
       ],
       "score": 0.78
+    },
+    {
+      "id": "e8944cb726fb",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Goshen IN Circuit Breaker & Panel Emergency Repair: Electrical Service Announced",
+      "url": "https://markets.chroniclejournal.com/chroniclejournal/article/marketersmedia-2026-12-27-goshen-in-circuit-breaker-and-panel-emergency-repair-electrical-service-announced",
+      "source": "markets.chroniclejournal",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "latestAt": "2026-12-26T16:00:00.000Z",
+      "firstSeenAt": "2026-12-27T06:17:22.940Z",
+      "outlets": 1,
+      "outletNames": [
+        "markets.chroniclejournal"
+      ],
+      "score": 0.76
     },
     {
       "id": "4ccb5c1aaf83",
