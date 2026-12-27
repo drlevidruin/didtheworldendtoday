@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-27T23:35:06.517Z",
+  "buildTime": "2026-12-27T23:49:56.541Z",
   "etDate": "2026-12-27",
-  "etStamp": "2026-12-27 18:35 ET",
+  "etStamp": "2026-12-27 18:49 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,12 +40,12 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 273,
-  "lastSuccessAt": "2026-12-27T23:35:06.517Z",
+  "headlinesRead": 468,
+  "lastSuccessAt": "2026-12-27T23:49:56.541Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 63,
-    "flights": 5,
+    "hacks": 64,
+    "flights": 4,
     "germs": 4,
     "internet": 4,
     "grid": 9,
@@ -81,7 +81,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 4,
+      "groundDelays": 2,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -156,16 +156,15 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 2,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "El Niño-linked heatwave in Bolivia kills 13, president says",
-        "More than 20 killed in crush at Cameroon stadium before Tiakola concert"
+        "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions"
       ]
     },
     "holdUntil": "2026-12-28T01:19:16.114Z",
@@ -173,80 +172,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "4 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
-      "lastOkAt": "2026-12-27T23:20:07.102Z"
+      "ok": true,
+      "count": 200,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
+      "lastOkAt": "2026-12-27T23:49:56.541Z"
     },
     "bing": {
       "ok": true,
-      "count": 240,
+      "count": 237,
       "error": null,
-      "lastOkAt": "2026-12-27T23:35:06.517Z"
+      "lastOkAt": "2026-12-27T23:49:56.541Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-27T22:19:42.520Z"
     },
     "hn": {
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-27T23:35:06.517Z"
+      "lastOkAt": "2026-12-27T23:49:56.541Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T23:35:06.517Z"
+      "lastOkAt": "2026-12-27T23:49:56.541Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T23:35:06.517Z"
+      "lastOkAt": "2026-12-27T23:49:56.541Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T23:35:06.517Z"
+      "lastOkAt": "2026-12-27T23:49:56.541Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T23:35:06.517Z"
+      "lastOkAt": "2026-12-27T23:49:56.541Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T23:35:06.517Z"
+      "lastOkAt": "2026-12-27T23:49:56.541Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-27T23:35:06.517Z"
+      "lastOkAt": "2026-12-27T23:35:06.517Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-27T23:35:06.517Z"
+      "lastOkAt": "2026-12-27T23:49:56.541Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-27T23:35:06.517Z"
+      "lastOkAt": "2026-12-27T23:49:56.541Z"
     }
   },
   "stories": [
@@ -366,32 +366,27 @@
       "score": 4.34
     },
     {
-      "id": "3518033e0399",
+      "id": "728ae43d6a6f",
       "cat": "hacks",
       "kind": "news",
-      "title": "Vodafone UK confirms data breach of some customer details UPDATE",
-      "url": "https://www.ispreview.co.uk/index.php/2026/12/vodafone-uk-confirms-data-breach-of-some-customer-details.html",
-      "source": "ISPreview UK",
-      "publishedAt": "2026-12-27T04:31:00.000Z",
-      "latestAt": "2026-12-27T18:13:07.000Z",
-      "firstSeenAt": "2026-12-27T14:48:38.661Z",
-      "outlets": 13,
+      "title": "UK's biggest cellphone company Vodafone says digital business hit by a cyberattack",
+      "url": "https://www.kcra.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+      "source": "KCRA Channel 3",
+      "publishedAt": "2026-12-27T07:21:00.000Z",
+      "latestAt": "2026-12-27T17:21:51.000Z",
+      "firstSeenAt": "2026-12-27T23:35:06.517Z",
+      "outlets": 8,
       "outletNames": [
-        "ISPreview UK",
-        "Breakingthenews.net",
-        "Pasquale Pillitteri",
-        "MLQ.ai",
-        "Firstpost",
-        "The Pioneer",
-        "NDTV Profit",
-        "London Evening Standard",
-        "Yahoo News UK",
-        "Independent Journal Review",
-        "TVC News",
-        "NDTV",
-        "Goa Chronicle"
+        "KCRA Channel 3",
+        "Associated Press News",
+        "AOL",
+        "Idaho State Journal",
+        "Washington Times",
+        "Toronto Star",
+        "Oskaloosa Herald",
+        "The Washington Post"
       ],
-      "score": 3.89
+      "score": 4.08
     },
     {
       "id": "sig:faa-stop:ASE:2026-12-27",
@@ -540,6 +535,34 @@
       "score": 1.69
     },
     {
+      "id": "3518033e0399",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Vodafone UK confirms data breach of some customer details UPDATE",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/vodafone-uk-confirms-data-breach-of-some-customer-details.html",
+      "source": "ISPreview UK",
+      "publishedAt": "2026-12-27T04:31:00.000Z",
+      "latestAt": "2026-12-27T18:13:07.000Z",
+      "firstSeenAt": "2026-12-27T14:48:38.661Z",
+      "outlets": 13,
+      "outletNames": [
+        "ISPreview UK",
+        "Breakingthenews.net",
+        "Pasquale Pillitteri",
+        "MLQ.ai",
+        "Firstpost",
+        "The Pioneer",
+        "NDTV Profit",
+        "London Evening Standard",
+        "Yahoo News UK",
+        "Independent Journal Review",
+        "TVC News",
+        "NDTV",
+        "Goa Chronicle"
+      ],
+      "score": 3.89
+    },
+    {
       "id": "519ce7c0c434",
       "cat": "hacks",
       "kind": "news",
@@ -563,59 +586,30 @@
       "score": 3.44
     },
     {
-      "id": "b2c9d97b38ba",
+      "id": "76e6dec4addd",
       "cat": "hacks",
       "kind": "news",
-      "title": "Bank of Cyprus suspends services after suspected cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYTREMENtUVllQktfOF9nU3JSZGpMaHNKTnBfTGxRbGU2eHNBQWVpY2ZSVmxZb29LOU1EQUd6OGRBcUJpM25CNGx1TFFERTRyVFNCWkRLdklCRHMwVnRhMHdkaGxQREZPZXdTMWhILUFDOEZKSUtFemRnbXFHMEwxUXl0RzlkUjIzOXNBOHlaX2swVjdkVlBadlFUZw?oc=5",
-      "source": "Cyprus Mail",
-      "publishedAt": "2026-12-27T09:18:00.000Z",
-      "latestAt": "2026-12-27T20:43:49.000Z",
-      "firstSeenAt": "2026-12-27T14:03:30.969Z",
-      "outlets": 6,
+      "title": "Vodafone says it was hit by cyberattack before Christmas",
+      "url": "https://www.aol.com/articles/vodafone-hit-cyberattack-christmas-times-153830000.html",
+      "source": "AOL",
+      "publishedAt": "2026-12-27T08:13:00.000Z",
+      "latestAt": "2026-12-27T22:44:11.000Z",
+      "firstSeenAt": "2026-12-27T23:20:07.102Z",
+      "outlets": 11,
       "outletNames": [
-        "Cyprus Mail",
-        "Philenews",
-        "Crypto Briefing",
-        "GreekReporter.com",
-        "MLQ.ai",
-        "Cryptonews.net"
+        "BetaNews",
+        "EU Today",
+        "AOL",
+        "marketscreener.com",
+        "Reuters",
+        "Informat.ro",
+        "The Times",
+        "ClashReport",
+        "The Globe and Mail",
+        "Security Affairs",
+        "Euro Weekly News"
       ],
-      "score": 3.3
-    },
-    {
-      "id": "b7f53d0cbc50",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack disrupts access to Springer Nature publications worldwide",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGVqRXlXeG5ac1pNWU5kQWtrTW5DMGQxU0FnaEpVN2Y2UTkycXJfN0ZxeVJlaEJLWTVnUVNZT0lneW83TV9rUlY5cnh5by05em1rcEp3OWc0Yk94YUkyMjlZLThNZ2NjbDNkU3pLTExVa3NJRmF0TmsyeVJrMlJ5VUpJTnBnQkJfYlNvQjB0OUNkM2ot?oc=5",
-      "source": "Latest news from Azerbaijan",
-      "publishedAt": "2026-12-27T11:51:06.000Z",
-      "latestAt": "2026-12-27T18:49:49.000Z",
-      "firstSeenAt": "2026-12-27T12:03:12.162Z",
-      "outlets": 2,
-      "outletNames": [
-        "Latest news from Azerbaijan",
-        "TRT World"
-      ],
-      "score": 2.79
-    },
-    {
-      "id": "4346a33a929d",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Folks in eastern Kentucky felt 3.7 magnitude Tennessee earthquake",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNzZNRUctaDdIT2xuQnc2MXNvWXdwamJiNFhJRHh1ejJVbWVQTDFZTU9kdlgwU2VyUF9VdjIxR1BFUEtyRWVfZ1dka0NrT0FxYnRWcl9US1FjeFVjcWQyV1BNMXVkT2NJd0JuaGRUZlVqMnFSVC0xSUFJWWdlQzJlQ2RVM21YSExMNk1vM19RNkxNR3U0MUVhV3pvUEJRVlNwTU15ckhPcjM4eUpCQW1IQWE5OVJsaFYz?oc=5",
-      "source": "LEX 18 News",
-      "publishedAt": "2026-12-26T23:39:45.000Z",
-      "latestAt": "2026-12-26T23:39:45.000Z",
-      "firstSeenAt": "2026-12-27T09:32:52.992Z",
-      "outlets": 2,
-      "outletNames": [
-        "LEX 18 News",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.67
+      "score": 3.34
     },
     {
       "id": "ce6fb1307c2c",
@@ -843,6 +837,80 @@
       "score": 1
     },
     {
+      "id": "bda73a67a6c6",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Sesame seeds recalled over possible metal contamination",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oTHp0cTFRLVpHMGxwZFR2cVlyZzRBYjY5NTZhRm5DOGVSdWlhRzFzSzM5bFhDT2dQNWF4Wm1rbXJVeXBMNU9XUXd1dW84QVJjWExnUHRXT1FTUmJrUVNB?oc=5",
+      "source": "Samoa Observer",
+      "publishedAt": "2026-12-27T05:32:15.000Z",
+      "latestAt": "2026-12-27T05:32:15.000Z",
+      "firstSeenAt": "2026-12-27T05:47:24.352Z",
+      "outlets": 1,
+      "outletNames": [
+        "Samoa Observer"
+      ],
+      "score": 1
+    },
+    {
+      "id": "b2c9d97b38ba",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Bank of Cyprus suspends services after suspected cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYTREMENtUVllQktfOF9nU3JSZGpMaHNKTnBfTGxRbGU2eHNBQWVpY2ZSVmxZb29LOU1EQUd6OGRBcUJpM25CNGx1TFFERTRyVFNCWkRLdklCRHMwVnRhMHdkaGxQREZPZXdTMWhILUFDOEZKSUtFemRnbXFHMEwxUXl0RzlkUjIzOXNBOHlaX2swVjdkVlBadlFUZw?oc=5",
+      "source": "Cyprus Mail",
+      "publishedAt": "2026-12-27T09:18:00.000Z",
+      "latestAt": "2026-12-27T20:43:49.000Z",
+      "firstSeenAt": "2026-12-27T14:03:30.969Z",
+      "outlets": 6,
+      "outletNames": [
+        "Cyprus Mail",
+        "Philenews",
+        "Crypto Briefing",
+        "GreekReporter.com",
+        "MLQ.ai",
+        "Cryptonews.net"
+      ],
+      "score": 3.3
+    },
+    {
+      "id": "e9680b257110",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "AI-powered hack hits over 50 Chinese payment firms: Report",
+      "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096",
+      "source": "CNA",
+      "publishedAt": "2026-12-27T07:14:25.000Z",
+      "latestAt": "2026-12-27T15:36:39.000Z",
+      "firstSeenAt": "2026-12-27T16:18:50.204Z",
+      "outlets": 5,
+      "outletNames": [
+        "Latest news from Azerbaijan",
+        "ET Enterprise AI",
+        "The Uttam Hindu",
+        "CNA",
+        "VnExpress International on MSN"
+      ],
+      "score": 2.82
+    },
+    {
+      "id": "b7f53d0cbc50",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack disrupts access to Springer Nature publications worldwide",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGVqRXlXeG5ac1pNWU5kQWtrTW5DMGQxU0FnaEpVN2Y2UTkycXJfN0ZxeVJlaEJLWTVnUVNZT0lneW83TV9rUlY5cnh5by05em1rcEp3OWc0Yk94YUkyMjlZLThNZ2NjbDNkU3pLTExVa3NJRmF0TmsyeVJrMlJ5VUpJTnBnQkJfYlNvQjB0OUNkM2ot?oc=5",
+      "source": "Latest news from Azerbaijan",
+      "publishedAt": "2026-12-27T11:51:06.000Z",
+      "latestAt": "2026-12-27T18:49:49.000Z",
+      "firstSeenAt": "2026-12-27T12:03:12.162Z",
+      "outlets": 2,
+      "outletNames": [
+        "Latest news from Azerbaijan",
+        "TRT World"
+      ],
+      "score": 2.79
+    },
+    {
       "id": "9bcead85334e",
       "cat": "hacks",
       "kind": "news",
@@ -875,25 +943,6 @@
         "BNN Bloomberg"
       ],
       "score": 2.76
-    },
-    {
-      "id": "e9680b257110",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI-powered hack hits over 50 Chinese payment firms: Report",
-      "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096",
-      "source": "CNA",
-      "publishedAt": "2026-12-27T07:14:25.000Z",
-      "latestAt": "2026-12-27T12:08:20.000Z",
-      "firstSeenAt": "2026-12-27T16:18:50.204Z",
-      "outlets": 4,
-      "outletNames": [
-        "Latest news from Azerbaijan",
-        "ET Enterprise AI",
-        "The Uttam Hindu",
-        "CNA"
-      ],
-      "score": 2.55
     },
     {
       "id": "ca856ff01d7d",
@@ -985,23 +1034,6 @@
       "score": 2.26
     },
     {
-      "id": "728ae43d6a6f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "UK's biggest cellphone company Vodafone says digital business hit by a cyberattack",
-      "url": "https://www.kcra.com/article/uk-vodafone-digital-business-cyberattack/74798359",
-      "source": "KCRA Channel 3",
-      "publishedAt": "2026-12-27T08:20:00.000Z",
-      "latestAt": "2026-12-27T08:44:00.000Z",
-      "firstSeenAt": "2026-12-27T23:35:06.517Z",
-      "outlets": 2,
-      "outletNames": [
-        "KCRA Channel 3",
-        "Associated Press News"
-      ],
-      "score": 2.09
-    },
-    {
       "id": "019d8a622025",
       "cat": "hacks",
       "kind": "news",
@@ -1036,21 +1068,22 @@
       "score": 1.99
     },
     {
-      "id": "76e6dec4addd",
+      "id": "60c2ab3980f6",
       "cat": "hacks",
       "kind": "news",
-      "title": "Vodafone confirms cyberattack exposed thousands of customers’ details",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT05FZ2czTU4tc1NhUjhjdWx4NGZwY2d2bHlZN1RRU3I4TjBFTExWMzFER25jem9PYjV3UGMzMTZBa2F2ZGNzZlZaRFZMUFZCQzdBTjRFeGpUbmlsRm95UHpmUU0yX2xkOHNPLTV4cnItTmFETURlUW1hM2gyS20zdER4MWlMOTEzQXQ5SWt3?oc=5",
-      "source": "BetaNews",
-      "publishedAt": "2026-12-27T18:29:48.000Z",
-      "latestAt": "2026-12-27T20:14:36.000Z",
-      "firstSeenAt": "2026-12-27T23:20:07.102Z",
-      "outlets": 2,
+      "title": "Asian markets face new cyber attacks as hackers expand targets",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/asian-markets-face-new-cyber-attacks-as-hackers-expand-targets/articleshow/137093496.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-27T09:02:20.000Z",
+      "latestAt": "2026-12-27T15:19:00.000Z",
+      "firstSeenAt": "2026-12-27T23:49:56.541Z",
+      "outlets": 3,
       "outletNames": [
-        "BetaNews",
-        "EU Today"
+        "Bloomberg.com",
+        "The Business Times",
+        "The Times of India"
       ],
-      "score": 1.84
+      "score": 1.95
     },
     {
       "id": "be22182f8a2b",
@@ -1121,6 +1154,23 @@
       "score": 1.71
     },
     {
+      "id": "88971574fc49",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack targets Europe's largest hacker association ahead of annual conference",
+      "url": "https://www.aa.com.tr/en/europe/cyberattack-targets-europes-largest-hacker-association-ahead-of-annual-conference/4172674",
+      "source": "Anadolu Agency",
+      "publishedAt": "2026-12-27T13:29:00.000Z",
+      "latestAt": "2026-12-27T18:29:24.000Z",
+      "firstSeenAt": "2026-12-27T23:49:56.541Z",
+      "outlets": 2,
+      "outletNames": [
+        "Anadolu Agency",
+        "Anadolu Ajansı"
+      ],
+      "score": 1.66
+    },
+    {
       "id": "846581cf3432",
       "cat": "hacks",
       "kind": "news",
@@ -1167,22 +1217,6 @@
       "outlets": 1,
       "outletNames": [
         "Tom's Guide"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "8bab7b2eea23",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Suspected cyberattack: global education platform giant Blackboard taken offline",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTk9uWTJNaWNybktoa3hRSTFWeW13Ym9uUnJfRm1EY2M5WjBXbFVqeTloYkRMWU1XZzZUbExOT3h6ZEFBeXlNRzJTQXdSSGU5OTNHNXNRQ0J0WVJaYlJIQUVFMl8teFo3T01UbDJ3dTdXbmVWaXhDZnF6X1RWY3V4aWN2X3hiWXlmaUo5aGhRSkJHdWNJWF84dXVvblVaQQ?oc=5",
-      "source": "French Breaches",
-      "publishedAt": "2026-12-26T23:36:00.000Z",
-      "latestAt": "2026-12-26T23:36:00.000Z",
-      "firstSeenAt": "2026-12-26T23:46:28.129Z",
-      "outlets": 1,
-      "outletNames": [
-        "French Breaches"
       ],
       "score": 1.4
     },
@@ -1393,6 +1427,54 @@
         "South China Morning Post on MSN"
       ],
       "score": 1.19
+    },
+    {
+      "id": "8e117647406f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Coinbase hacked: over $80 million allegedly stolen from the crypto giant",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZnFFQ3k1bzFxcDFSRGtkUVBVc2hEQlhWVndVRXhuV2EwYXNfR0NOcjlMejhCRnNZTGl0cDZWRGtkVXZHWGZZVkxxaUppMjFieTEtTGdNTWIwV3RHaGFHNnRtd2EwZF9Ld2lxZ1pLbmRyQW5jMUtNU3N4X1ZibjZVbjNIcXB2Q3pPMFZZa0N3?oc=5",
+      "source": "French Breaches",
+      "publishedAt": "2026-12-27T23:35:00.000Z",
+      "latestAt": "2026-12-27T23:35:00.000Z",
+      "firstSeenAt": "2026-12-27T23:49:56.541Z",
+      "outlets": 1,
+      "outletNames": [
+        "French Breaches"
+      ],
+      "score": 1
+    },
+    {
+      "id": "6682f3c4d183",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Linktree Warns Users of Data Breach After Unauthorised Access To Intercom Customer Information",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2txOG0wOWhPbW9pSDJkaENDQ28zRFNmb0xvaUNXOXNjYnVHbjJTazhtYVM1bERIbG53SEprV1VIYUFjVGJFZXBHTzRjaDloQ1NRU0tTNGIxNi02NU92dEZkVXY1bFU3LUNQUkl0eDIyVnhtNV9XUEdNdFZGcUo5NmdBZll5anUtVDRRa0JZc0hpQQ?oc=5",
+      "source": "LinkedIn",
+      "publishedAt": "2026-12-27T23:34:43.000Z",
+      "latestAt": "2026-12-27T23:34:43.000Z",
+      "firstSeenAt": "2026-12-27T23:49:56.541Z",
+      "outlets": 1,
+      "outletNames": [
+        "LinkedIn"
+      ],
+      "score": 1
+    },
+    {
+      "id": "e4fbbe68d3d8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Newsletter giant with 400,000 customers hacked: personal data compromised",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVU4anpwQ0RTQWllLVNIb0dDWUNRQmlXZ0tLYWtFWlhGdGhqbDFKVUxwSUx1NU1fMUhfOTV4VWJxZXAtUy05OWk0M1FGdGxmeW8xRThlUnZ5NWEtMVVMTUROczAyYU1GQldLUVJkRzk2UUt0eElYUXlsa2pvUTduWDlBUDZ4d3hsSF8yN2VKRjc?oc=5",
+      "source": "French Breaches",
+      "publishedAt": "2026-12-27T23:32:00.000Z",
+      "latestAt": "2026-12-27T23:32:00.000Z",
+      "firstSeenAt": "2026-12-27T23:49:56.541Z",
+      "outlets": 1,
+      "outletNames": [
+        "French Breaches"
+      ],
+      "score": 1
     },
     {
       "id": "bfb8595c7acb",
@@ -1779,86 +1861,6 @@
       "score": 1
     },
     {
-      "id": "bda73a67a6c6",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Sesame seeds recalled over possible metal contamination",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oTHp0cTFRLVpHMGxwZFR2cVlyZzRBYjY5NTZhRm5DOGVSdWlhRzFzSzM5bFhDT2dQNWF4Wm1rbXJVeXBMNU9XUXd1dW84QVJjWExnUHRXT1FTUmJrUVNB?oc=5",
-      "source": "Samoa Observer",
-      "publishedAt": "2026-12-27T05:32:15.000Z",
-      "latestAt": "2026-12-27T05:32:15.000Z",
-      "firstSeenAt": "2026-12-27T05:47:24.352Z",
-      "outlets": 1,
-      "outletNames": [
-        "Samoa Observer"
-      ],
-      "score": 1
-    },
-    {
-      "id": "5e94f53fb725",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Brian Yamsuan: Train law enforcers to outsmart scammers, hackers, other online criminals",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFJKblBXb3c3ZEVjbnJUdVU1Zjd5ajBpa2hUUFZKcnpBWXB4em5JQ1g1VmEtb3pLc1ZaZm5SamNoMTRNZWdOX3ZPR05YNFlpVTdKV3ktZUdjTWk0OGpfUzhfdjZHYUZ2bG8wUXRrelpjSDdKR29jOTgtcW1aejhFalhBUndDaFhHMFFKb1lVR3pmRHEtcGxvT1FMdUVWNEIyTzVKX3JPSTBBY1F6S1Zz?oc=5",
-      "source": "Politiko.com.ph",
-      "publishedAt": "2026-12-27T04:36:24.000Z",
-      "latestAt": "2026-12-27T04:36:24.000Z",
-      "firstSeenAt": "2026-12-27T04:47:14.925Z",
-      "outlets": 1,
-      "outletNames": [
-        "Politiko.com.ph"
-      ],
-      "score": 1
-    },
-    {
-      "id": "dfac865d18ca",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "ServiceNow Zero-Day Gave Agencies 3 Days to Patch",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDNyd2E4ZzEtbWNYOXVHQV9GbXA3ajJIZHZYLTlGY3lJQUZBMFNQWVZrWEVRYzB4OFhCMkJDem5DTjdQM0RlWTJmVy1LelRVclA2NzNqR2RYMXByblhuNTdXUkh6cTRfM3lZMHFiN3Zza21FRXFSSFBLd2tqQS1lT1h4ODh4cUhKZmNVbVBPaVEzZUtx?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-12-27T04:02:13.000Z",
-      "latestAt": "2026-12-27T04:08:44.000Z",
-      "firstSeenAt": "2026-12-27T04:17:09.072Z",
-      "outlets": 1,
-      "outletNames": [
-        "shattered.io"
-      ],
-      "score": 1
-    },
-    {
-      "id": "e6dbf59c3b0b",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Fresh Snow Blankets Kashmir: Valley Clad In White As Chillai Kalan Shuts Highways, Grounds Flights",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOWswb1p6YTlWME1ISElrNGNQWTY5Rmx1WGlrUG42clRVNU04T2xoRko2STF4aFRkVTZZcU1ROS1FV0VVc3RhdHZjMGJIdUw0MGNGMGlzUVd0dm9kSnpZOFNwQXY1MEJCVmUtQW9jNmpGdzM1QWh0SXgwRTZzVlZCRWcyNExLR2FiUFdEMmxQa1FJQ0lEOUFTbVprZnVteERpeVhyRlNhcWNrRG5fSWdsT3g5QkNOcFk2eTlObGNTQUNxN18tTDF1bEdzbXZoV3BEbUNDM3FrOU52eFctUXlRd1JTMkZkQ3dPSHdENVFCSktxclQ4UmhHSNIB_gFBVV95cUxQekJDc0pLb3R2QzIyZXBxUlpHYmM4bUpvYTNncW0zbWluNW9RbU5DNDhBSHJUeUxKQ0RZQmgxWWtCOXg1cEpVcllxZDdZVnNWMXZWNGpjT2VTTjFlS1dhU2FkWDhKdFdMSmppcEVwTjJXMXNOdDhtTnhSR2ZqWllBeFNjalYzUWlNNG44VmJJdHE3TjFFaXZVTW1hTDZMLXpkVWRnMmVGSzc3cjRXWWpnNWNXYllXdWhnYklQUUN6Q0ttRnVLZjVyLURINHMtRG5ZMGRSQUdvZlNfOS1BS0Vkc0h2RjQ1LXlBM0p1cXVtejJQUms2RVdsdy15WUZHdw?oc=5",
-      "source": "ETV Bharat",
-      "publishedAt": "2026-12-27T04:00:38.000Z",
-      "latestAt": "2026-12-27T04:00:38.000Z",
-      "firstSeenAt": "2026-12-27T04:17:09.072Z",
-      "outlets": 1,
-      "outletNames": [
-        "ETV Bharat"
-      ],
-      "score": 1
-    },
-    {
-      "id": "316edbdc3ca0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Update for people in Connecticut waiting for unemployment benefits following CTDOL cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQVRLTmZzdjRVRXRPR1dUeXRMWm90aGRxM2tTREtLOV8wS1J4WjFIQjM1bmlPZ0JEVU96NUs2RHNMbXNoSmo1ODladW5qWjJYOEJPN0oyTXpVcWI5ZXp6VElwLVpnUjJ0RzdaNVZKMkN6QWpkTkJIN2owMWRFTGhpWWN6NW9pMU1wbHg5XzgwbGhBTF9PVlY2STdIWXh5VGVELVJCemR1SEhYRElPejA1akhrWUhiczBCenl5dkVDQ3JiY2QyOUFmVVgxLTNLYUt6TE41UXNiYU9TYlZ4Rml4TjJyYUo3ZUZmNjU0VTlRN0lOOVYwd2JSeHJoSl85VGdrdnQwcXg5eHFjUQ?oc=5",
-      "source": "fox61.com",
-      "publishedAt": "2026-12-27T03:33:00.000Z",
-      "latestAt": "2026-12-27T03:33:00.000Z",
-      "firstSeenAt": "2026-12-27T03:47:14.385Z",
-      "outlets": 1,
-      "outletNames": [
-        "fox61.com"
-      ],
-      "score": 1
-    },
-    {
       "id": "dbd45ae17552",
       "cat": "markets",
       "kind": "news",
@@ -1973,6 +1975,22 @@
         "The Motley Fool"
       ],
       "score": 0.86
+    },
+    {
+      "id": "c37f90f02d99",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Indonesia's Mount Semeru erupts four times; ash columns reach one kilometre",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/indonesia039s-mount-semeru-erupts-four-times-ash-columns-reach-one-kilometre",
+      "source": "The Star",
+      "publishedAt": "2026-12-27T08:51:00.000Z",
+      "latestAt": "2026-12-27T08:51:00.000Z",
+      "firstSeenAt": "2026-12-27T23:49:56.541Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Star"
+      ],
+      "score": 0.75
     }
   ]
 }
