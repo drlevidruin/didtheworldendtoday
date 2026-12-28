@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-28T03:50:31.252Z",
+  "buildTime": "2026-12-28T04:05:33.704Z",
   "etDate": "2026-12-27",
-  "etStamp": "2026-12-27 22:50 ET",
+  "etStamp": "2026-12-27 23:05 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,16 +40,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1053,
-  "lastSuccessAt": "2026-12-28T03:50:31.252Z",
+  "headlinesRead": 1056,
+  "lastSuccessAt": "2026-12-28T04:05:33.704Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
-    "hacks": 63,
+    "hacks": 64,
     "germs": 4,
     "internet": 4,
     "earth": 4,
-    "grid": 10,
+    "grid": 9,
     "weather": 4,
     "markets": 4,
     "animals": 1,
@@ -81,7 +81,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 1,
+      "groundDelays": 0,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -173,80 +173,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 772,
+      "count": 770,
       "error": null,
-      "lastOkAt": "2026-12-28T03:50:31.252Z"
+      "lastOkAt": "2026-12-28T04:05:33.704Z"
     },
     "bing": {
       "ok": true,
-      "count": 247,
+      "count": 253,
       "error": null,
-      "lastOkAt": "2026-12-28T03:50:31.252Z"
+      "lastOkAt": "2026-12-28T04:05:33.704Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-27T22:19:42.520Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-28T03:50:31.252Z"
+      "lastOkAt": "2026-12-28T04:05:33.704Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T03:50:31.252Z"
+      "lastOkAt": "2026-12-28T04:05:33.704Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T03:50:31.252Z"
+      "lastOkAt": "2026-12-28T04:05:33.704Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T03:50:31.252Z"
+      "lastOkAt": "2026-12-28T04:05:33.704Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T03:50:31.252Z"
+      "lastOkAt": "2026-12-28T04:05:33.704Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T03:50:31.252Z"
+      "lastOkAt": "2026-12-28T04:05:33.704Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T03:50:31.252Z"
+      "lastOkAt": "2026-12-28T03:50:31.252Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2026-12-28T03:50:31.252Z"
+      "lastOkAt": "2026-12-28T04:05:33.704Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-28T03:50:31.252Z"
+      "lastOkAt": "2026-12-28T04:05:33.704Z"
     }
   },
   "stories": [
@@ -640,23 +641,6 @@
       "score": 1.57
     },
     {
-      "id": "ce6fb1307c2c",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Large power outage leaves parts of Orillia dark Sunday",
-      "url": "https://www.orilliamatters.com/local-news/large-power-outage-leaves-parts-of-orillia-dark-sunday-13173419",
-      "source": "OrilliaMatters",
-      "publishedAt": "2026-12-27T04:05:00.000Z",
-      "latestAt": "2026-12-27T20:03:04.000Z",
-      "firstSeenAt": "2026-12-27T20:04:22.794Z",
-      "outlets": 2,
-      "outletNames": [
-        "OrilliaMatters",
-        "cedarnews.net"
-      ],
-      "score": 1.47
-    },
-    {
       "id": "f8b015497888",
       "cat": "grid",
       "kind": "news",
@@ -686,6 +670,22 @@
       "outlets": 1,
       "outletNames": [
         "Irish Independent"
+      ],
+      "score": 1.4
+    },
+    {
+      "id": "698e025669ec",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Kashmir reels under massive power outage; 957 of 1,325 feeders affected, north worst hit",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWNCMFEzeFdycWZtSElxZ182czRreXJZSVZaRk9jWXpiZUtDSmhiRXBaRHZrRDd1Q0NmS0pJTlNVcmJ3cEpONzhXTmhWQ2hIRE1iQ2lwWXBfUVFLVVIyaWZad1VkUmQ2b1B6d0tkbFluVFo3V3piQlA5ZktQZUlDWmU1NGU1dzktblJxS3pYSVoyS29JTkVnZWpkaktqOTdTQTVMNUpGcldpSlA3ak8zOHBqM3dvQ05lMllJZm1mYw?oc=5",
+      "source": "Kashmir Dot Com",
+      "publishedAt": "2026-12-27T06:20:39.000Z",
+      "latestAt": "2026-12-27T06:20:39.000Z",
+      "firstSeenAt": "2026-12-27T06:32:26.280Z",
+      "outlets": 1,
+      "outletNames": [
+        "Kashmir Dot Com"
       ],
       "score": 1.4
     },
@@ -834,6 +834,26 @@
       "score": 1
     },
     {
+      "id": "2619a1783826",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack",
+      "url": "https://www.msn.com/en-us/news/other/malaysias-maybank-restricts-web-banking-in-singapore-after-cyberattack/ar-AA2kqXHg",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-27T18:46:05.000Z",
+      "latestAt": "2026-12-28T02:52:26.000Z",
+      "firstSeenAt": "2026-12-28T02:50:25.620Z",
+      "outlets": 5,
+      "outletNames": [
+        "marketscreener.com",
+        "StreetInsider",
+        "Reuters on MSN",
+        "The Economic Times",
+        "Yahoo"
+      ],
+      "score": 2.87
+    },
+    {
       "id": "b7f53d0cbc50",
       "cat": "hacks",
       "kind": "news",
@@ -885,25 +905,6 @@
         "CyberSecurityNews"
       ],
       "score": 2.66
-    },
-    {
-      "id": "2619a1783826",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack",
-      "url": "https://www.msn.com/en-us/news/other/malaysias-maybank-restricts-web-banking-in-singapore-after-cyberattack/ar-AA2kqXHg",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-27T18:46:05.000Z",
-      "latestAt": "2026-12-28T02:52:26.000Z",
-      "firstSeenAt": "2026-12-28T02:50:25.620Z",
-      "outlets": 4,
-      "outletNames": [
-        "marketscreener.com",
-        "StreetInsider",
-        "Reuters on MSN",
-        "The Economic Times"
-      ],
-      "score": 2.6
     },
     {
       "id": "84e39d4bf36d",
@@ -1257,22 +1258,6 @@
       "score": 1.4
     },
     {
-      "id": "698e025669ec",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Kashmir reels under massive power outage; 957 of 1,325 feeders affected, north worst hit",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWNCMFEzeFdycWZtSElxZ182czRreXJZSVZaRk9jWXpiZUtDSmhiRXBaRHZrRDd1Q0NmS0pJTlNVcmJ3cEpONzhXTmhWQ2hIRE1iQ2lwWXBfUVFLVVIyaWZad1VkUmQ2b1B6d0tkbFluVFo3V3piQlA5ZktQZUlDWmU1NGU1dzktblJxS3pYSVoyS29JTkVnZWpkaktqOTdTQTVMNUpGcldpSlA3ak8zOHBqM3dvQ05lMllJZm1mYw?oc=5",
-      "source": "Kashmir Dot Com",
-      "publishedAt": "2026-12-27T06:20:39.000Z",
-      "latestAt": "2026-12-27T06:20:39.000Z",
-      "firstSeenAt": "2026-12-27T06:32:26.280Z",
-      "outlets": 1,
-      "outletNames": [
-        "Kashmir Dot Com"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "54bec52a50d5",
       "cat": "hacks",
       "kind": "news",
@@ -1433,22 +1418,6 @@
       "score": 1.21
     },
     {
-      "id": "63610bb791b9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Kansas Declares A State Of Emergency And The ECB Tells Citizens To Keep Money At Home As Massive Cyberattacks Cause Widespread Chaos All Over The World",
-      "url": "https://mycharisma.com/news/kansas-declares-a-state-of-emergency-and-the-ecb-tells-citizens-to-keep-money-at-home-as-massive-cyberattacks-cause-widespread-chaos-all-over-the-world/",
-      "source": "Charisma Magazine Online",
-      "publishedAt": "2026-12-27T04:00:00.000Z",
-      "latestAt": "2026-12-27T04:00:00.000Z",
-      "firstSeenAt": "2026-12-27T12:18:16.216Z",
-      "outlets": 1,
-      "outletNames": [
-        "Charisma Magazine Online"
-      ],
-      "score": 1.21
-    },
-    {
       "id": "c24eb9298bd1",
       "cat": "hacks",
       "kind": "news",
@@ -1456,7 +1425,7 @@
       "url": "https://www.digit.in/news/general/axis-bank-to-vodafone-and-samsung-electronics-major-cybersecurity-incidents-reported-over-weekend.html",
       "source": "Digit",
       "publishedAt": "2026-12-27T16:00:00.000Z",
-      "latestAt": "2026-12-27T16:00:00.000Z",
+      "latestAt": "2026-12-27T19:35:00.000Z",
       "firstSeenAt": "2026-12-28T03:50:31.252Z",
       "outlets": 1,
       "outletNames": [
@@ -1479,6 +1448,54 @@
         "Moneycontrol.com"
       ],
       "score": 1.02
+    },
+    {
+      "id": "b0e19099d17a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Rogers Data Breach: 6 Days From Detection to Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYTNDYS1nTHNPejBrRlo2a1Q0bjk3UDFMQ2VtNUtmMUkyZ2w2bnRKM1dxbU1Fa2phSVpWME5rMGxQRFIzQ1lYMnNjWHZfcmpsaFROMEpJQTdrSHZyckozQkNwajFaXzdiek44MFV2RXhma215Um1uX1U3QmRnWEpja0d3VXFaNnVaQ0FNVHltRnRGM1ZkbkhHTEx0N1hUbjcxUkdmSUZheHE?oc=5",
+      "source": "shattered.io",
+      "publishedAt": "2026-12-28T03:58:53.000Z",
+      "latestAt": "2026-12-28T03:58:53.000Z",
+      "firstSeenAt": "2026-12-28T04:05:33.704Z",
+      "outlets": 1,
+      "outletNames": [
+        "shattered.io"
+      ],
+      "score": 1
+    },
+    {
+      "id": "a04866f09ffd",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Samsung Electronics Security Breach: Hackers Infiltrate Vendor, Leak Employee Information",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTFV4YWlCZk95ckNjR1VUNkg1OHdhbFRna2VXQ09wR2JvN19SSEVtcmYxWUk5c0VnLUE5d2tFd0VQbm1IWHVGbkFLdDVhRzJSXzkzRUhmUWFoRnJEeVQ0T1NxRUlGMXJsYkJPc3ZqdDRtREoycTJ2VlNVWG51bUpicmFBVkRfd2NXZko1b3R3Zy1IeUpoMklWanJFTEZITzBweHdnVHBCUnRjSW1VQU9oQzY4cUlzUHpyQzlNSjd2M0VhLTJhZHBpXzI3d0PSAdQBQVVfeXFMUDBGdGhHVUFReXZJMkEtbkM4Y2lSN2J3Y3FjNGFWTEd3cmM3OUdZT0x2b185ck1MeVpSTGhYLWY4cHBGczBDdHNYNmtteTBjX1FNVXlkWnV2WEpFckx0d2dUc1pyWWxtVGdjLV8wVXlBYVBWTS1wODhIY243UTNnOUVQeFNWekloZWhUTTNXd3NtMGwwSVdZZ2NxNEV3Y2dkbUV6OWM4TzJNMENVbE9jaVZ0YWxGblQ5d2xnSF9Dd2YzblpwOW5MQ3E3VE95YXY2dk0teGY?oc=5",
+      "source": "NDTV Profit",
+      "publishedAt": "2026-12-28T03:57:19.000Z",
+      "latestAt": "2026-12-28T03:57:19.000Z",
+      "firstSeenAt": "2026-12-28T04:05:33.704Z",
+      "outlets": 1,
+      "outletNames": [
+        "NDTV Profit"
+      ],
+      "score": 1
+    },
+    {
+      "id": "5c1dede8553c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack at Mistral: Users Informed Only After 50 Days",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11MjZQLUkyYWtEeEpKS2hsZkFhX2p3d3dCZkI2S0Vnbk96QWFma0xCaVdQQ1d0Mm1TYnVWQ3VzU0FRUUpRM2VUalFqSDQwSE1VY0dnbHptS2ZSaEpNOERjLVlFNmlFNGVBWXBLLUVvS1BDTG1ES1IwNA?oc=5",
+      "source": "www.trendingtopics.eu",
+      "publishedAt": "2026-12-28T03:50:57.000Z",
+      "latestAt": "2026-12-28T03:50:57.000Z",
+      "firstSeenAt": "2026-12-28T04:05:33.704Z",
+      "outlets": 1,
+      "outletNames": [
+        "www.trendingtopics.eu"
+      ],
+      "score": 1
     },
     {
       "id": "27d4daacb127",
@@ -1831,22 +1848,6 @@
       "outlets": 1,
       "outletNames": [
         "AZ Family"
-      ],
-      "score": 1
-    },
-    {
-      "id": "e1d7ed76774c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack: ENGIE Belgium warns its customers about the risks of fake invoices",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTXR6V2huSjR3WW5XZ09rMHRYX2lJdVR1YXNheG9ZUVBsbk1kSUlLN2hOSy1QdzVVM1RtMXZjN1RGa21XQmIyaW9aWVV0YW9YR21Gb3N2Rktkd3hQTFVMRlBQdk9CNE1YMmtwclVHS0hibVI2aWJyNWQ0NXFlTTZhVDQyNXhGWEZlWEItRHZSNkNWajBROUVxVXV2cw?oc=5",
-      "source": "French Breaches",
-      "publishedAt": "2026-12-27T19:50:00.000Z",
-      "latestAt": "2026-12-27T19:50:00.000Z",
-      "firstSeenAt": "2026-12-27T20:04:22.794Z",
-      "outlets": 1,
-      "outletNames": [
-        "French Breaches"
       ],
       "score": 1
     },
