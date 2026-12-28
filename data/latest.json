@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-28T20:22:09.300Z",
+  "buildTime": "2026-12-28T20:37:14.113Z",
   "etDate": "2026-12-28",
-  "etStamp": "2026-12-28 15:22 ET",
+  "etStamp": "2026-12-28 15:37 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,15 +40,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1243,
-  "lastSuccessAt": "2026-12-28T20:22:09.300Z",
+  "headlinesRead": 1218,
+  "lastSuccessAt": "2026-12-28T20:37:14.113Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 45,
-    "flights": 6,
+    "hacks": 49,
+    "flights": 4,
+    "grid": 13,
     "markets": 4,
     "earth": 4,
-    "grid": 15,
     "weather": 8,
     "ai": 1,
     "germs": 9,
@@ -173,80 +173,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 924,
+      "count": 929,
       "error": null,
-      "lastOkAt": "2026-12-28T20:22:09.300Z"
+      "lastOkAt": "2026-12-28T20:37:14.113Z"
     },
     "bing": {
       "ok": true,
-      "count": 278,
-      "error": null,
-      "lastOkAt": "2026-12-28T20:22:09.300Z"
+      "count": 250,
+      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-28T20:37:14.113Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-28T19:37:01.738Z"
     },
     "hn": {
       "ok": true,
       "count": 12,
       "error": null,
-      "lastOkAt": "2026-12-28T20:22:09.300Z"
+      "lastOkAt": "2026-12-28T20:37:14.113Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T20:22:09.300Z"
+      "lastOkAt": "2026-12-28T20:37:14.113Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T20:22:09.300Z"
+      "lastOkAt": "2026-12-28T20:37:14.113Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T20:22:09.300Z"
+      "lastOkAt": "2026-12-28T20:37:14.113Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T20:22:09.300Z"
+      "lastOkAt": "2026-12-28T20:37:14.113Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T20:22:09.300Z"
+      "lastOkAt": "2026-12-28T20:37:14.113Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T20:22:09.300Z"
+      "lastOkAt": "2026-12-28T20:22:09.300Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 27,
       "error": null,
-      "lastOkAt": "2026-12-28T20:22:09.300Z"
+      "lastOkAt": "2026-12-28T20:37:14.113Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-28T20:22:09.300Z"
+      "lastOkAt": "2026-12-28T20:37:14.113Z"
     }
   },
   "stories": [
@@ -331,27 +332,31 @@
       }
     },
     {
-      "id": "sig:faa-stop:FLL:2026-12-27",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at FLL (bird strike)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-27T20:34:23.740Z",
-      "latestAt": "2026-12-27T20:34:23.740Z",
-      "firstSeenAt": "2026-12-27T20:34:23.740Z",
-      "outlets": 1,
+      "id": "6953cd84b2cc",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Approximately 144,000 Appalachian Power customers without power after winter storm",
+      "url": "https://www.msn.com/en-us/news/other/approximately-144000-appalachian-power-customers-without-power-after-winter-storm/ar-AA2kuCvy",
+      "source": "WDBJ on MSN",
+      "publishedAt": "2026-12-28T08:49:17.000Z",
+      "latestAt": "2026-12-28T20:30:00.000Z",
+      "firstSeenAt": "2026-12-28T11:06:37.927Z",
+      "outlets": 12,
       "outletNames": [
-        "FAA"
+        "FOX Carolina News",
+        "WTVG",
+        "WSMV",
+        "KBTX News 3",
+        "Hawaii News Now",
+        "WVVA",
+        "WSET",
+        "WDBJ on MSN",
+        "WDBJ7",
+        "San Francisco Chronicle",
+        "WVNS-TV on MSN",
+        "Skook News"
       ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "FLL",
-        "hub": true,
-        "nationwide": false,
-        "reason": "bird strike"
-      }
+      "score": 4.41
     },
     {
       "id": "1b61a7b2a710",
@@ -423,25 +428,27 @@
       "quietReason": "headline mentions hurricane"
     },
     {
-      "id": "6953cd84b2cc",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Over 7K customers without power in Buncombe County",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmM5R09vM1NfbXByNmpFVFB5Z3JQQnlXSlEwQS1xMFRHZXI2NmlCUExpalNpUHI2eDZKa2w3anhta2oweklDSVlqcWdPNmlReTFPV3pXc3ctb2d3LTR2MzkwSnJvelRmSW9nVWpkQ1dzN29jS3E3SEtpcjBmNC1fS2xSWUlzMGoySWEwRjk1b2Y?oc=5",
-      "source": "FOX Carolina News",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "latestAt": "2026-12-28T15:41:00.000Z",
-      "firstSeenAt": "2026-12-28T11:06:37.927Z",
-      "outlets": 6,
+      "id": "sig:faa-stop:APF:2026-12-28",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at APF (airport volume)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-28T15:22:23.058Z",
+      "latestAt": "2026-12-28T15:22:23.058Z",
+      "firstSeenAt": "2026-12-28T15:22:23.058Z",
+      "outlets": 1,
       "outletNames": [
-        "FOX Carolina News",
-        "WTVG",
-        "WSMV",
-        "KBTX News 3",
-        "Hawaii News Now",
-        "WVVA"
+        "FAA"
       ],
-      "score": 3.58
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "APF",
+        "hub": false,
+        "nationwide": false,
+        "reason": "airport volume"
+      }
     },
     {
       "id": "306670cef8a5",
@@ -466,6 +473,33 @@
       "score": 3.4
     },
     {
+      "id": "8c84aada03c2",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Standard Chartered Singapore restores mobile and online banking services after outage",
+      "url": "https://www.asiaone.com/singapore/standard-chartered-singapore-mobile-online-banking-outage",
+      "source": "AsiaOne",
+      "publishedAt": "2026-12-27T23:53:00.000Z",
+      "latestAt": "2026-12-28T19:19:32.000Z",
+      "firstSeenAt": "2026-12-28T20:37:14.113Z",
+      "outlets": 12,
+      "outletNames": [
+        "AsiaOne",
+        "Reuters on MSN",
+        "PYMNTS.com",
+        "The Times of India",
+        "The Economic Times",
+        "Business Recorder",
+        "Investify",
+        "Around Prague",
+        "TradingView",
+        "NewsCord",
+        "Briefs Finance",
+        "Gulf News"
+      ],
+      "score": 3
+    },
+    {
       "id": "c6084c7b50f0",
       "cat": "weather",
       "kind": "news",
@@ -481,6 +515,42 @@
         "BreakingNews.ie"
       ],
       "score": 2.79
+    },
+    {
+      "id": "d09316022cf1",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Wyoming Declares Cyberattack Emergency, Activates National Guard",
+      "url": "https://www.yahoo.com/news/us/articles/wyoming-declares-cyberattack-emergency-activates-185714227.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-28T10:57:00.000Z",
+      "latestAt": "2026-12-28T20:11:43.000Z",
+      "firstSeenAt": "2026-12-28T19:21:57.866Z",
+      "outlets": 4,
+      "outletNames": [
+        "Yahoo",
+        "Gadget Review",
+        "Cowboy State Daily",
+        "ProtoThema English"
+      ],
+      "score": 2.58
+    },
+    {
+      "id": "04aa5efdeeb0",
+      "cat": "ai",
+      "kind": "news",
+      "title": "Rogue AI, an Alleged Spy, and a $6.3 Billion Heist: The 8 Biggest Breaches of 2026",
+      "url": "https://uk.pcmag.com/security/169187/rogue-ai-an-alleged-spy-and-a-63-billion-heist-the-8-biggest-breaches-of-2026",
+      "source": "PCMag UK",
+      "publishedAt": "2026-12-28T02:59:00.000Z",
+      "latestAt": "2026-12-28T02:59:00.000Z",
+      "firstSeenAt": "2026-12-28T11:06:37.927Z",
+      "outlets": 2,
+      "outletNames": [
+        "PCMag UK",
+        "PCMag"
+      ],
+      "score": 2.42
     },
     {
       "id": "9767334b3208",
@@ -521,46 +591,6 @@
       "score": 2.48
     },
     {
-      "id": "04aa5efdeeb0",
-      "cat": "ai",
-      "kind": "news",
-      "title": "Rogue AI, an Alleged Spy, and a $6.3 Billion Heist: The 8 Biggest Breaches of 2026",
-      "url": "https://uk.pcmag.com/security/169187/rogue-ai-an-alleged-spy-and-a-63-billion-heist-the-8-biggest-breaches-of-2026",
-      "source": "PCMag UK",
-      "publishedAt": "2026-12-28T02:59:00.000Z",
-      "latestAt": "2026-12-28T02:59:00.000Z",
-      "firstSeenAt": "2026-12-28T11:06:37.927Z",
-      "outlets": 2,
-      "outletNames": [
-        "PCMag UK",
-        "PCMag"
-      ],
-      "score": 2.42
-    },
-    {
-      "id": "sig:faa-stop:APF:2026-12-28",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at APF (airport volume)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-28T15:22:23.058Z",
-      "latestAt": "2026-12-28T15:22:23.058Z",
-      "firstSeenAt": "2026-12-28T15:22:23.058Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "APF",
-        "hub": false,
-        "nationwide": false,
-        "reason": "airport volume"
-      }
-    },
-    {
       "id": "e890b9d9f9ed",
       "cat": "hacks",
       "kind": "news",
@@ -576,63 +606,6 @@
         "Root-Nation.com"
       ],
       "score": 2.41
-    },
-    {
-      "id": "6054ee2aaea5",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "HDFC Bank Outage: Merchant App, Soundbox Services Hit By Technical Glitch, UPI Payments Continue",
-      "url": "https://news.abplive.com/business/hdfc-bank-services-disrupted-merchant-app-soundbox-technical-glitch-1882024",
-      "source": "ABP News",
-      "publishedAt": "2026-12-28T00:16:00.000Z",
-      "latestAt": "2026-12-28T09:56:57.000Z",
-      "firstSeenAt": "2026-12-28T18:22:48.048Z",
-      "outlets": 5,
-      "outletNames": [
-        "ABP Live English",
-        "India Today",
-        "Mashable India",
-        "Udayavani",
-        "ABP News"
-      ],
-      "score": 2.32
-    },
-    {
-      "id": "1ba5a0e9774d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "North Korean hackers use U.S. AI tools to steal $400 million in cryptocurrency",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWlE2WVc3SEZKVWxmazlLdHY1aFU3YU4xYm41Wkg1dFZrc0FLNjZTX01mbXVyd0l4WUczZW9jeDhBWGM3ZmZGQkNia2lJUldnZ0JQWXdZTmZxandPMjFHQ1BVdE43Y0hhNGs0X3pLbEhwWXgtM1VSU01qZFdoU3BZM2pGQkNoVXdhdmhhUGIxZWxGUndCNUJzWnYzX0xCVHpTMEdBNzBqNkgyaWZ6SXpPVmFmOG1mZEFaWWEwZlVvVVkybWc?oc=5",
-      "source": "Korea JoongAng Daily",
-      "publishedAt": "2026-12-28T05:52:06.000Z",
-      "latestAt": "2026-12-28T11:29:39.000Z",
-      "firstSeenAt": "2026-12-28T20:07:05.873Z",
-      "outlets": 4,
-      "outletNames": [
-        "Korea JoongAng Daily",
-        "Pasquale Pillitteri",
-        "Incrypted",
-        "The Week"
-      ],
-      "score": 2.29
-    },
-    {
-      "id": "8aedb5c47db4",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Approximately 144,000 Appalachian Power customers without power after winter storm",
-      "url": "https://www.msn.com/en-us/news/other/approximately-144000-appalachian-power-customers-without-power-after-winter-storm/ar-AA2kuCvy",
-      "source": "WDBJ on MSN",
-      "publishedAt": "2026-12-28T08:49:17.000Z",
-      "latestAt": "2026-12-28T16:49:00.000Z",
-      "firstSeenAt": "2026-12-28T15:52:24.282Z",
-      "outlets": 3,
-      "outletNames": [
-        "WSET",
-        "WDBJ on MSN",
-        "WDBJ7"
-      ],
-      "score": 2.28
     },
     {
       "id": "d44fbfed99dc",
@@ -687,6 +660,24 @@
         "Yahoo"
       ],
       "score": 2.21
+    },
+    {
+      "id": "b2e5d4972eac",
+      "cat": "grid",
+      "kind": "news",
+      "title": "NJ live power outage tracker: Thousands in the dark as nor’easter slams state",
+      "url": "https://www.msn.com/en-us/news/other/nj-live-power-outage-tracker-thousands-in-the-dark-as-nor-easter-slams-state/ar-AA2ktPhZ",
+      "source": "NJ.com on MSN",
+      "publishedAt": "2026-12-28T05:54:00.000Z",
+      "latestAt": "2026-12-28T14:23:19.000Z",
+      "firstSeenAt": "2026-12-28T14:52:11.621Z",
+      "outlets": 3,
+      "outletNames": [
+        "NJ.com on MSN",
+        "NewsBreak: Local News & Alerts",
+        "Yahoo"
+      ],
+      "score": 2.2
     },
     {
       "id": "a67e9eab8670",
@@ -859,6 +850,63 @@
       "score": 1.4
     },
     {
+      "id": "95b7d3a5fe5d",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Halifax weather in 2026.. snowstorms, record heat, and wildfires during a turbulent year",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR1daMlhiZlpRS3hHRzRRdERldmxLb1NZZzFGLWw0TTNRSlpBTW11eVFoUnRVTW1JMHdIYjAwYTlzNVpWQ3B5WFRHWE52Qm8yc282SnJZYnVfRVB4ak5scHVUeEtVMWRFVVRlNU5pR3BQVXhwMnZDYVlyQXI3QmZPRUJkT1pyNGNuajl3cEk3WU80X2lkd2UwTm5tcm9JMG9oazVHYlZ4ZVlOQ0VKNmVfQXVENFRXczAtMjJybERB?oc=5",
+      "source": "arabcanadanews.ca",
+      "publishedAt": "2026-12-28T16:10:54.000Z",
+      "latestAt": "2026-12-28T16:10:54.000Z",
+      "firstSeenAt": "2026-12-28T16:16:20.917Z",
+      "outlets": 1,
+      "outletNames": [
+        "arabcanadanews.ca"
+      ],
+      "score": 1.4,
+      "quiet": true,
+      "quietReason": "headline mentions wildfires"
+    },
+    {
+      "id": "6054ee2aaea5",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "HDFC Bank Outage: Merchant App, Soundbox Services Hit By Technical Glitch, UPI Payments Continue",
+      "url": "https://news.abplive.com/business/hdfc-bank-services-disrupted-merchant-app-soundbox-technical-glitch-1882024",
+      "source": "ABP News",
+      "publishedAt": "2026-12-28T00:16:00.000Z",
+      "latestAt": "2026-12-28T09:56:57.000Z",
+      "firstSeenAt": "2026-12-28T18:22:48.048Z",
+      "outlets": 5,
+      "outletNames": [
+        "ABP Live English",
+        "India Today",
+        "Mashable India",
+        "Udayavani",
+        "ABP News"
+      ],
+      "score": 2.32
+    },
+    {
+      "id": "1ba5a0e9774d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "North Korean hackers use U.S. AI tools to steal $400 million in cryptocurrency",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWlE2WVc3SEZKVWxmazlLdHY1aFU3YU4xYm41Wkg1dFZrc0FLNjZTX01mbXVyd0l4WUczZW9jeDhBWGM3ZmZGQkNia2lJUldnZ0JQWXdZTmZxandPMjFHQ1BVdE43Y0hhNGs0X3pLbEhwWXgtM1VSU01qZFdoU3BZM2pGQkNoVXdhdmhhUGIxZWxGUndCNUJzWnYzX0xCVHpTMEdBNzBqNkgyaWZ6SXpPVmFmOG1mZEFaWWEwZlVvVVkybWc?oc=5",
+      "source": "Korea JoongAng Daily",
+      "publishedAt": "2026-12-28T05:52:06.000Z",
+      "latestAt": "2026-12-28T11:29:39.000Z",
+      "firstSeenAt": "2026-12-28T20:07:05.873Z",
+      "outlets": 4,
+      "outletNames": [
+        "Korea JoongAng Daily",
+        "Pasquale Pillitteri",
+        "Incrypted",
+        "The Week"
+      ],
+      "score": 2.29
+    },
+    {
       "id": "7cb19e9753f9",
       "cat": "hacks",
       "kind": "news",
@@ -875,24 +923,6 @@
         "Rhode Island Lawyers Weekly"
       ],
       "score": 2.21
-    },
-    {
-      "id": "b2e5d4972eac",
-      "cat": "grid",
-      "kind": "news",
-      "title": "NJ live power outage tracker: Thousands in the dark as nor’easter slams state",
-      "url": "https://www.msn.com/en-us/news/other/nj-live-power-outage-tracker-thousands-in-the-dark-as-nor-easter-slams-state/ar-AA2ktPhZ",
-      "source": "NJ.com on MSN",
-      "publishedAt": "2026-12-28T05:54:00.000Z",
-      "latestAt": "2026-12-28T14:23:19.000Z",
-      "firstSeenAt": "2026-12-28T14:52:11.621Z",
-      "outlets": 3,
-      "outletNames": [
-        "NJ.com on MSN",
-        "NewsBreak: Local News & Alerts",
-        "Yahoo"
-      ],
-      "score": 2.2
     },
     {
       "id": "ec948b911ddf",
@@ -1033,6 +1063,23 @@
       "score": 1.9
     },
     {
+      "id": "cb35ab7fbda2",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "University of Arizona shuts down email, delays winter classes after Christmas Eve cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT2tVRnpWMlJCc09mRVZTN1FzNWdfSnVCbG1EamswejZoZU1aTVRGVU9uZkIzWjg1NGRTMzJuUWxFMld4UUxBNEtCekktNTZVV3V5X19wb0pneGQ1OUFaZ1dxal9yQmcwV01XdlpWaWNla0R3RkR5R0tDalYtcWVSN0g0WDJmZHBkX29Hdk93elcteGx2c1dWTEJxZFdZSWxwZ0hROGtnSENHMkZLUFVPLXYwSmxRZnBZVHU1YjU1YVc3eFJ0SU45X1FsSG1CaEE?oc=5",
+      "source": "KJZZ",
+      "publishedAt": "2026-12-28T17:22:00.000Z",
+      "latestAt": "2026-12-28T19:26:34.000Z",
+      "firstSeenAt": "2026-12-28T20:37:14.113Z",
+      "outlets": 2,
+      "outletNames": [
+        "KJZZ",
+        "The Record from Recorded Future News"
+      ],
+      "score": 1.89
+    },
+    {
       "id": "710500ce1739",
       "cat": "grid",
       "kind": "news",
@@ -1142,7 +1189,7 @@
       "url": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06",
       "source": "The Wall Street Journal",
       "publishedAt": "2026-12-28T09:31:00.000Z",
-      "latestAt": "2026-12-28T17:31:00.000Z",
+      "latestAt": "2026-12-28T17:33:50.000Z",
       "firstSeenAt": "2026-12-28T17:37:42.953Z",
       "outlets": 2,
       "outletNames": [
@@ -1199,23 +1246,6 @@
       "outletNames": [
         "Android Headlines on MSN",
         "IDNFinancials"
-      ],
-      "score": 1.72
-    },
-    {
-      "id": "d09316022cf1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Wyoming Declares Cyberattack Emergency, Activates National Guard",
-      "url": "https://www.yahoo.com/news/us/articles/wyoming-declares-cyberattack-emergency-activates-185714227.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-28T10:57:00.000Z",
-      "latestAt": "2026-12-28T18:57:14.000Z",
-      "firstSeenAt": "2026-12-28T19:21:57.866Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "Gadget Review"
       ],
       "score": 1.72
     },
@@ -1373,6 +1403,23 @@
       "score": 1.48
     },
     {
+      "id": "052b4650b5ea",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Maine restarts unemployment payments after cyberattack",
+      "url": "https://www.bangordailynews.com/2026/12/28/politics/state-politics/maine-restarts-unemployment-payments-after-cyberattack/",
+      "source": "Bangor Daily News",
+      "publishedAt": "2026-12-28T04:08:00.000Z",
+      "latestAt": "2026-12-28T20:34:09.000Z",
+      "firstSeenAt": "2026-12-28T20:37:14.113Z",
+      "outlets": 2,
+      "outletNames": [
+        "Bangor Daily News",
+        "The Portland Press Herald"
+      ],
+      "score": 1.45
+    },
+    {
       "id": "e69898615cb6",
       "cat": "hacks",
       "kind": "news",
@@ -1387,24 +1434,6 @@
         "Bloom Pakistan"
       ],
       "score": 1.4
-    },
-    {
-      "id": "95b7d3a5fe5d",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Halifax weather in 2026.. snowstorms, record heat, and wildfires during a turbulent year",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR1daMlhiZlpRS3hHRzRRdERldmxLb1NZZzFGLWw0TTNRSlpBTW11eVFoUnRVTW1JMHdIYjAwYTlzNVpWQ3B5WFRHWE52Qm8yc282SnJZYnVfRVB4ak5scHVUeEtVMWRFVVRlNU5pR3BQVXhwMnZDYVlyQXI3QmZPRUJkT1pyNGNuajl3cEk3WU80X2lkd2UwTm5tcm9JMG9oazVHYlZ4ZVlOQ0VKNmVfQXVENFRXczAtMjJybERB?oc=5",
-      "source": "arabcanadanews.ca",
-      "publishedAt": "2026-12-28T16:10:54.000Z",
-      "latestAt": "2026-12-28T16:10:54.000Z",
-      "firstSeenAt": "2026-12-28T16:16:20.917Z",
-      "outlets": 1,
-      "outletNames": [
-        "arabcanadanews.ca"
-      ],
-      "score": 1.4,
-      "quiet": true,
-      "quietReason": "headline mentions wildfires"
     },
     {
       "id": "4111abfbdc20",
@@ -1468,7 +1497,7 @@
       "outletNames": [
         "Daily Hive"
       ],
-      "trending": 200,
+      "trending": 500,
       "trendTerm": "vancouver international airport",
       "score": 1.39
     },
@@ -1551,22 +1580,6 @@
       "outlets": 1,
       "outletNames": [
         "bloomingbit"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "65a1bae437f3",
-      "cat": "flights",
-      "kind": "news",
-      "title": "All flights grounded at Sgr airport",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEE1N0huaDFiOVk1RlExUHJJaERFMHVsS3p0TGhLVGg3ME52WEI5cXR4T210eTNfOWRQNlRqajJVSFN3cWNrSnlHbGJlLU1ud2dmUnYxOENqejlYT3V2Rzk3Qm14aTFLeGRfX1V1Yi1XSlhWbXJLYlBrbjJRSHhRaEJtTEV0OGtYRXMtS3F1V2o5c09RTzNwYUlMNzdiWHlOcWY4?oc=5",
-      "source": "Rising Kashmir",
-      "publishedAt": "2026-12-27T20:33:39.000Z",
-      "latestAt": "2026-12-27T20:33:39.000Z",
-      "firstSeenAt": "2026-12-27T21:04:30.639Z",
-      "outlets": 1,
-      "outletNames": [
-        "Rising Kashmir"
       ],
       "score": 1.39
     },
@@ -1827,6 +1840,22 @@
       "score": 1.02
     },
     {
+      "id": "e63b4ae5eeb5",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "City of Shawnee investigating ransomware attack",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2ZsLU1abmxCV18tNlBuQm9oSHk2ZS0xT0s2cmJXekRmaEpmRzdNLTgyblQwbHUxNkRLclFVaTZKZEwtSDVPM1Zxdm5ZMGdRa2cwb2pIRDFIQUMtVVVfMkVpY2ZTX2lfWHpQZWVuZXlFV0s1cElSbVdna2VJQTU1aDFFUQ?oc=5",
+      "source": "KOKH",
+      "publishedAt": "2026-12-28T20:30:45.000Z",
+      "latestAt": "2026-12-28T20:30:45.000Z",
+      "firstSeenAt": "2026-12-28T20:37:14.113Z",
+      "outlets": 1,
+      "outletNames": [
+        "KOKH"
+      ],
+      "score": 1
+    },
+    {
       "id": "ea66e168b486",
       "cat": "earth",
       "kind": "news",
@@ -1839,22 +1868,6 @@
       "outlets": 1,
       "outletNames": [
         "İlke Haber Ajansı"
-      ],
-      "score": 1
-    },
-    {
-      "id": "e3bcfeba040d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Surfside Beach wants to avoid court in wake of cyberattack. Mediation has begun.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWUpMdFZRZm5wS0pQZmZLR2hjcXlWc1N3UkpsWk5Ma3ZZTFRQbUFLc2hNVVY5YVhkVkxyazNlMU00akd1NUVSSVNNTG1ISWR3eGhqbXk1R2E2azBfcS04VEpTUUpMX3RiZWZabzQ2eWhDRGVhS3FxaXFIRWsybnNzNk9OQ3U2ZFBiWlVRWVFjTTl3MVRjQXVFMTF6eDBrWnV5YjBaSG9KSTF3VldMamxPal9VcTUxM250NEJiQlFRR19haE5oVTdyMzJoSDQyY3FNTWZJZVl3?oc=5",
-      "source": "Post and Courier",
-      "publishedAt": "2026-12-28T20:15:00.000Z",
-      "latestAt": "2026-12-28T20:15:00.000Z",
-      "firstSeenAt": "2026-12-28T20:22:09.300Z",
-      "outlets": 1,
-      "outletNames": [
-        "Post and Courier"
       ],
       "score": 1
     },
@@ -1891,22 +1904,6 @@
       "score": 1
     },
     {
-      "id": "96aa0144f802",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Oakland outage leaves thousands of PG&E customers without power",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEpqYUJ2a21uVWZ6bmhmbExVcUhjV2J0OEo3MUdlRUl1MVg1TXdiQlRseDlFRmQ0eTEyMkZGLS1DSm9IeWZnV21GZFFtZWQ3WE1sYUtSQUxlQm0weHpjRlZIa2haNEhDNG9YM29NeEpjWlB1SHYtcXNLZnprX2ZxVkt0eHltcFQ5VTdxeEZGZmxYZ0FpRHlGSGJreTM5Q2c?oc=5",
-      "source": "San Francisco Chronicle",
-      "publishedAt": "2026-12-28T20:07:24.000Z",
-      "latestAt": "2026-12-28T20:07:24.000Z",
-      "firstSeenAt": "2026-12-28T20:22:09.300Z",
-      "outlets": 1,
-      "outletNames": [
-        "San Francisco Chronicle"
-      ],
-      "score": 1
-    },
-    {
       "id": "8e6890c808bc",
       "cat": "markets",
       "kind": "news",
@@ -1919,6 +1916,22 @@
       "outlets": 1,
       "outletNames": [
         "StreetInsider"
+      ],
+      "score": 1
+    },
+    {
+      "id": "ec94fd047f2f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers breach Samsung through third-party supplier, steal employee data",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTGNqZnV1VVRzMVJNaGZNaHh4Vmh5RlY4SS11a21vdHRMM015UkVzamZCSkRzTkltTVg5VFVtUVN4eVhLaHN6SU5xSlh5alVfM3lFcEhIVEhyVld2ck44TUpEVGdYQ1NlUlQwQ2ZNY0VrRktmbllzdDhPc19wcVR0RmVrUkZCaHlRVXVrTUg4TW1MX1Z3ekRVT1RqSQ?oc=5",
+      "source": "Bilyonaryo Business",
+      "publishedAt": "2026-12-28T04:40:08.000Z",
+      "latestAt": "2026-12-28T04:40:08.000Z",
+      "firstSeenAt": "2026-12-28T04:50:37.347Z",
+      "outlets": 1,
+      "outletNames": [
+        "Bilyonaryo Business"
       ],
       "score": 1
     },
@@ -1939,20 +1952,20 @@
       "score": 1
     },
     {
-      "id": "ae5c1eb8d996",
+      "id": "7db0bd559b8f",
       "cat": "markets",
       "kind": "news",
-      "title": "COIN, MSTR, and MARA Crypto Stocks Plunge as Bitcoin Weakness Weighs on Sentiment",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDg5MF9sMjBraXFUbkdnNmxIYzFQSGxFRVV5bXVsbS1kaF80dU1WZF9vZFRHUGR5SVpZMTBJWjloSFI2SC0xckZPNF80dkM3X2lhLWhCdWRLT1Zaajd2NDFQTGpXNjZ3bVN1RG5rZl9vaEU2bUxqOHpvbmRzdURLRlZGRW4yc1BFdWc1LTFEcmZza0FjVmIxeEUxbFdMNW1uNndJ?oc=5",
-      "source": "CoinGape",
-      "publishedAt": "2026-12-28T19:00:01.000Z",
-      "latestAt": "2026-12-28T19:00:01.000Z",
-      "firstSeenAt": "2026-12-28T20:07:05.873Z",
+      "title": "Target and Dollar Tree Stocks Rise. Retailers Buck the Market Selloff.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGJDdDh6QTI4UWVWNGViazlEazlTenpWbXF1N2ZiN0FCY2EzSzFoZTdvbjkyaE94cUNCand2emVkY2l5N18zY1FCbEJlZHZpSUxBMkpNYmdadWxkbHB5RkFGX3Q1VnJ3NXJBSjBRWmhlOU9HNFhtdUkxZ091WjlQNEpUeEZ4YlJPYm80?oc=5",
+      "source": "Barron's",
+      "publishedAt": "2026-12-28T19:44:00.000Z",
+      "latestAt": "2026-12-28T19:44:00.000Z",
+      "firstSeenAt": "2026-12-28T20:37:14.113Z",
       "outlets": 1,
       "outletNames": [
-        "CoinGape"
+        "Barron's"
       ],
-      "score": 0.98
+      "score": 0.99
     },
     {
       "id": "01c085c3fb9d",
