@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-28T04:50:37.347Z",
-  "etDate": "2026-12-27",
-  "etStamp": "2026-12-27 23:50 ET",
+  "buildTime": "2026-12-28T05:06:07.354Z",
+  "etDate": "2026-12-28",
+  "etStamp": "2026-12-28 00:06 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -21,16 +21,16 @@
       "points": 6
     }
   ],
-  "change": 6,
+  "change": 0,
   "yesterday": {
-    "date": "2026-12-26",
-    "score": 48,
+    "date": "2026-12-27",
+    "score": 54,
     "fired": [
       "flights",
       "hacks",
       "internet",
-      "sun",
       "earth",
+      "markets",
       "grid",
       "germs",
       "weather"
@@ -40,8 +40,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 988,
-  "lastSuccessAt": "2026-12-28T04:50:37.347Z",
+  "headlinesRead": 440,
+  "lastSuccessAt": "2026-12-28T05:06:07.354Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
@@ -156,7 +156,7 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
       "matched": 1,
@@ -164,7 +164,7 @@
       "tripped": false,
       "reason": null,
       "matches": [
-        "Russian attacks kill at least 13 across Ukraine"
+        "More than 20 killed in crush at Cameroon stadium before Tiakola concert"
       ]
     },
     "holdUntil": null,
@@ -172,80 +172,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 763,
-      "error": null,
-      "lastOkAt": "2026-12-28T04:50:37.347Z"
+      "count": 159,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 8 of 26 queries)",
+      "lastOkAt": "2026-12-28T05:06:07.354Z"
     },
     "bing": {
       "ok": true,
-      "count": 190,
-      "error": "6 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-28T04:50:37.347Z"
+      "count": 246,
+      "error": null,
+      "lastOkAt": "2026-12-28T05:06:07.354Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-27T22:19:42.520Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-28T04:50:37.347Z"
+      "lastOkAt": "2026-12-28T05:06:07.354Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T04:50:37.347Z"
+      "lastOkAt": "2026-12-28T05:06:07.354Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T04:50:37.347Z"
+      "lastOkAt": "2026-12-28T05:06:07.354Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T04:50:37.347Z"
+      "lastOkAt": "2026-12-28T05:06:07.354Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T04:50:37.347Z"
+      "lastOkAt": "2026-12-28T05:06:07.354Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T04:50:37.347Z"
+      "lastOkAt": "2026-12-28T05:06:07.354Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-28T04:50:37.347Z"
+      "lastOkAt": "2026-12-28T04:50:37.347Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-28T04:50:37.347Z"
+      "lastOkAt": "2026-12-28T05:06:07.354Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-28T04:50:37.347Z"
+      "lastOkAt": "2026-12-28T05:06:07.354Z"
     }
   },
   "stories": [
@@ -294,6 +295,30 @@
         "nationwide": false,
         "reason": "STAFFING"
       }
+    },
+    {
+      "id": "519ce7c0c434",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Vodafone UK Hit By Cyberattack But Says \"Limited\" Customer Data Was Accessed",
+      "url": "https://www.ndtv.com/world-news/vodafone-uk-hit-by-cyberattack-but-says-limited-customer-data-was-accessed-12519069",
+      "source": "NDTV",
+      "publishedAt": "2026-12-27T10:14:00.000Z",
+      "latestAt": "2026-12-27T20:48:00.000Z",
+      "firstSeenAt": "2026-12-27T18:34:09.709Z",
+      "outlets": 9,
+      "outletNames": [
+        "NDTV",
+        "Firstpost",
+        "The Pioneer",
+        "TVC News",
+        "Goa Chronicle",
+        "7NEWS Australia on MSN",
+        "People Daily",
+        "7NEWS",
+        "Business Standard"
+      ],
+      "score": 3.59
     },
     {
       "id": "76e6dec4addd",
@@ -345,29 +370,6 @@
         "nationwide": false,
         "reason": "airspace volume"
       }
-    },
-    {
-      "id": "519ce7c0c434",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Vodafone UK Hit By Cyberattack But Says \"Limited\" Customer Data Was Accessed",
-      "url": "https://www.ndtv.com/world-news/vodafone-uk-hit-by-cyberattack-but-says-limited-customer-data-was-accessed-12519069",
-      "source": "NDTV",
-      "publishedAt": "2026-12-27T10:14:00.000Z",
-      "latestAt": "2026-12-27T20:32:00.000Z",
-      "firstSeenAt": "2026-12-27T18:34:09.709Z",
-      "outlets": 8,
-      "outletNames": [
-        "NDTV",
-        "Firstpost",
-        "The Pioneer",
-        "TVC News",
-        "Goa Chronicle",
-        "7NEWS Australia on MSN",
-        "People Daily",
-        "7NEWS"
-      ],
-      "score": 3.44
     },
     {
       "id": "e13791770088",
