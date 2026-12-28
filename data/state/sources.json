@@ -1,38 +1,38 @@
 {
   "google": {
     "ok": true,
-    "count": 899,
-    "error": null,
-    "lastTryAt": "2026-12-28T18:22:48.048Z",
-    "lastOkAt": "2026-12-28T18:22:48.048Z"
+    "count": 664,
+    "error": "1 of 26 queries failed: HTTP 429 (blocked after 18 of 26 queries)",
+    "lastTryAt": "2026-12-28T19:21:57.866Z",
+    "lastOkAt": "2026-12-28T19:21:57.866Z"
   },
   "bing": {
     "ok": true,
-    "count": 286,
+    "count": 284,
     "error": null,
-    "lastTryAt": "2026-12-28T18:22:48.048Z",
-    "lastOkAt": "2026-12-28T18:22:48.048Z"
+    "lastTryAt": "2026-12-28T19:21:57.866Z",
+    "lastOkAt": "2026-12-28T19:21:57.866Z"
   },
   "gdelt": {
     "ok": false,
     "count": 0,
-    "error": "rate limited (HTTP 429)",
-    "lastTryAt": "2026-12-28T18:22:48.048Z",
+    "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+    "lastTryAt": "2026-12-28T19:21:57.866Z",
     "lastOkAt": "2026-12-27T22:19:42.520Z"
   },
   "hn": {
     "ok": true,
-    "count": 10,
+    "count": 11,
     "error": null,
-    "lastTryAt": "2026-12-28T18:22:48.048Z",
-    "lastOkAt": "2026-12-28T18:22:48.048Z"
+    "lastTryAt": "2026-12-28T19:21:57.866Z",
+    "lastOkAt": "2026-12-28T19:21:57.866Z"
   },
   "usgs": {
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-28T18:22:48.048Z",
-    "lastOkAt": "2026-12-28T18:22:48.048Z",
+    "lastTryAt": "2026-12-28T19:21:57.866Z",
+    "lastOkAt": "2026-12-28T19:21:57.866Z",
     "vital": {
       "quake": {
         "mag": 5.8,
@@ -48,8 +48,8 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-28T18:22:48.048Z",
-    "lastOkAt": "2026-12-28T18:22:48.048Z",
+    "lastTryAt": "2026-12-28T19:21:57.866Z",
+    "lastOkAt": "2026-12-28T19:21:57.866Z",
     "vital": {
       "kp": {
         "value": 2.67,
@@ -62,8 +62,8 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-28T18:22:48.048Z",
-    "lastOkAt": "2026-12-28T18:22:48.048Z",
+    "lastTryAt": "2026-12-28T19:21:57.866Z",
+    "lastOkAt": "2026-12-28T19:21:57.866Z",
     "vital": {
       "asteroid": {
         "des": "2026 YP2",
@@ -78,15 +78,26 @@
   },
   "faa": {
     "ok": true,
-    "count": 0,
+    "count": 2,
     "error": null,
-    "lastTryAt": "2026-12-28T18:22:48.048Z",
-    "lastOkAt": "2026-12-28T18:22:48.048Z",
+    "lastTryAt": "2026-12-28T19:21:57.866Z",
+    "lastOkAt": "2026-12-28T19:21:57.866Z",
     "vital": {
       "faa": {
-        "groundStops": [],
+        "groundStops": [
+          {
+            "airport": "EWR",
+            "hub": true,
+            "reason": "wind"
+          },
+          {
+            "airport": "SFO",
+            "hub": true,
+            "reason": "wind"
+          }
+        ],
         "nationwide": false,
-        "groundDelays": 5,
+        "groundDelays": 4,
         "closures": 2,
         "url": "https://nasstatus.faa.gov/"
       }
@@ -96,8 +107,8 @@
     "ok": true,
     "count": 0,
     "error": null,
-    "lastTryAt": "2026-12-28T18:22:48.048Z",
-    "lastOkAt": "2026-12-28T18:22:48.048Z",
+    "lastTryAt": "2026-12-28T19:21:57.866Z",
+    "lastOkAt": "2026-12-28T19:21:57.866Z",
     "vital": {
       "status": {
         "worst": "minor",
@@ -157,23 +168,23 @@
   },
   "x": {
     "ok": true,
-    "count": 0,
+    "count": 2,
     "error": null,
-    "lastTryAt": "2026-12-28T18:22:48.048Z",
-    "lastOkAt": "2026-12-28T17:52:39.125Z"
+    "lastTryAt": "2026-12-28T19:21:57.866Z",
+    "lastOkAt": "2026-12-28T19:21:57.866Z"
   },
   "trends": {
     "ok": true,
-    "count": 27,
+    "count": 28,
     "error": null,
-    "lastTryAt": "2026-12-28T18:22:48.048Z",
-    "lastOkAt": "2026-12-28T18:22:48.048Z"
+    "lastTryAt": "2026-12-28T19:21:57.866Z",
+    "lastOkAt": "2026-12-28T19:21:57.866Z"
   },
   "topstories": {
     "ok": true,
     "count": 30,
     "error": null,
-    "lastTryAt": "2026-12-28T18:22:48.048Z",
-    "lastOkAt": "2026-12-28T18:22:48.048Z"
+    "lastTryAt": "2026-12-28T19:21:57.866Z",
+    "lastOkAt": "2026-12-28T19:21:57.866Z"
   }
 }
