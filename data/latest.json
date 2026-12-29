@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-29T15:25:37.109Z",
+  "buildTime": "2026-12-29T15:40:15.752Z",
   "etDate": "2026-12-29",
-  "etStamp": "2026-12-29 10:25 ET",
+  "etStamp": "2026-12-29 10:40 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -42,18 +42,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 862,
-  "lastSuccessAt": "2026-12-29T15:25:37.109Z",
+  "headlinesRead": 1239,
+  "lastSuccessAt": "2026-12-29T15:40:15.752Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 5,
     "earth": 4,
-    "grid": 17,
+    "flights": 6,
+    "grid": 18,
+    "hacks": 46,
     "weather": 6,
-    "hacks": 49,
     "space": 3,
     "germs": 4,
-    "markets": 3,
+    "markets": 4,
     "internet": 6,
     "sun": 2,
     "animals": 1
@@ -175,20 +175,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 549,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 17 of 26 queries)",
-      "lastOkAt": "2026-12-29T15:25:37.109Z"
+      "count": 930,
+      "error": null,
+      "lastOkAt": "2026-12-29T15:40:15.752Z"
     },
     "bing": {
       "ok": true,
-      "count": 275,
-      "error": null,
-      "lastOkAt": "2026-12-29T15:25:37.109Z"
+      "count": 270,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-29T15:40:15.752Z"
     },
     "gdelt": {
       "ok": false,
@@ -198,60 +198,82 @@
     },
     "hn": {
       "ok": true,
-      "count": 8,
+      "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-29T15:25:37.109Z"
+      "lastOkAt": "2026-12-29T15:40:15.752Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T15:25:37.109Z"
+      "lastOkAt": "2026-12-29T15:40:15.752Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T15:25:37.109Z"
+      "lastOkAt": "2026-12-29T15:40:15.752Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T15:25:37.109Z"
+      "lastOkAt": "2026-12-29T15:40:15.752Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T15:25:37.109Z"
+      "lastOkAt": "2026-12-29T15:40:15.752Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T15:25:37.109Z"
+      "lastOkAt": "2026-12-29T15:40:15.752Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T15:25:37.109Z"
+      "lastOkAt": "2026-12-29T15:25:37.109Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T15:25:37.109Z"
+      "lastOkAt": "2026-12-29T15:40:15.752Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T15:25:37.109Z"
+      "lastOkAt": "2026-12-29T15:40:15.752Z"
     }
   },
   "stories": [
+    {
+      "id": "7b4a719b5ee0",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Kilauea Volcano Episode 59 Erupts with Record Lava Output on Big Island of Hawaii",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0hlTWdiQXpxNkdwMUNsblFRSzBlNHNOdmpHaFFkN09jVUdYcHlnSDllOUpJbGpNWHJCNzhRR0Q2UnprRl9ZbVpqQjAzTnhDMGJ4dWdzRE5PWDFYemhDYWZUb3M5ZkltTjZGcHRLSlVrQlBvWWZfMjJnNGdQMG52REpxZ203WFlXV0R4T0lIU0draHJOb0RKQ2Y3a1dib21iUGw4SHpLd0g?oc=5",
+      "source": "Weatherboy",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "latestAt": "2026-12-29T14:20:00.000Z",
+      "firstSeenAt": "2026-12-28T19:21:57.866Z",
+      "outlets": 6,
+      "outletNames": [
+        "Weatherboy",
+        "7NEWS",
+        "KIRO 7 News Seattle",
+        "UkrMedia News",
+        "Balkanweb.com",
+        "Modern Ghana"
+      ],
+      "score": 4.74
+    },
     {
       "id": "sig:faa-stop:MIA:2026-12-28",
       "cat": "flights",
@@ -331,7 +353,7 @@
       "publishedAt": "2026-12-28T20:38:00.000Z",
       "latestAt": "2026-12-29T09:36:35.000Z",
       "firstSeenAt": "2026-12-29T02:23:07.610Z",
-      "outlets": 9,
+      "outlets": 10,
       "outletNames": [
         "The Bengaluru Live",
         "Press Trust of India on MSN",
@@ -341,9 +363,10 @@
         "Deccan Chronicle",
         "Newspoint on MSN",
         "The Siasat Daily",
-        "Mangalore Today"
+        "Mangalore Today",
+        "Outlook India"
       ],
-      "score": 3.77,
+      "score": 3.91,
       "quiet": true,
       "quietReason": "headline mentions tsunami"
     },
@@ -367,6 +390,27 @@
         "pentictonherald.ca"
       ],
       "score": 3.58
+    },
+    {
+      "id": "5875aa238d0c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Google says attacker stole code of two Gemini AI models in data breach",
+      "url": "https://www.msn.com/en-ca/news/other/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach/ar-AA2kx3an",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-29T06:46:02.000Z",
+      "latestAt": "2026-12-29T15:26:44.000Z",
+      "firstSeenAt": "2026-12-29T14:55:19.428Z",
+      "outlets": 6,
+      "outletNames": [
+        "www.marketscreener.com",
+        "Reuters on MSN",
+        "HuffPost",
+        "The Globe and Mail",
+        "Hindustan Times",
+        "CNBC"
+      ],
+      "score": 3.1
     },
     {
       "id": "3d8bd0ab2652",
@@ -403,25 +447,6 @@
         "BreakingNews.ie"
       ],
       "score": 2.79
-    },
-    {
-      "id": "5875aa238d0c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Google says attacker stole code of two Gemini AI models in data breach",
-      "url": "https://www.msn.com/en-ca/news/other/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach/ar-AA2kx3an",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-29T06:46:02.000Z",
-      "latestAt": "2026-12-29T15:11:38.000Z",
-      "firstSeenAt": "2026-12-29T14:55:19.428Z",
-      "outlets": 4,
-      "outletNames": [
-        "www.marketscreener.com",
-        "Reuters on MSN",
-        "HuffPost",
-        "The Globe and Mail"
-      ],
-      "score": 2.59
     },
     {
       "id": "25ca43ec051c",
@@ -494,23 +519,6 @@
         "Dailyhunt"
       ],
       "score": 2.42
-    },
-    {
-      "id": "d5a9d2404c17",
-      "cat": "weather",
-      "kind": "news",
-      "title": "El Nino drives extreme weather worldwide and could bring record heat in 2027",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUUcwMmJfSTJ2VDBneTNGT0xXMFhCLTZZMFhULXItWHl4bVNaemk5MExJUU1Sa3oxNG1lMVJ4bHdSUzQwYmhROGtFRWRpUVJVVzBKU2U0UEVxU2p3SFhZYXhtY0FmbHk5VUtKY182LVZ1SmtVQlJaRk5TRjBrbUVPUllJQmN6enBFeHJZM005cW5nUWszREpSazIxOA?oc=5",
-      "source": "RFI",
-      "publishedAt": "2026-12-29T01:20:24.000Z",
-      "latestAt": "2026-12-29T11:06:00.000Z",
-      "firstSeenAt": "2026-12-29T10:39:25.021Z",
-      "outlets": 2,
-      "outletNames": [
-        "RFI",
-        "Modern Ghana"
-      ],
-      "score": 2.37
     },
     {
       "id": "05cdc7a4dade",
@@ -643,6 +651,23 @@
       "score": 2.41
     },
     {
+      "id": "d5a9d2404c17",
+      "cat": "weather",
+      "kind": "news",
+      "title": "El Nino drives extreme weather worldwide and could bring record heat in 2027",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUUcwMmJfSTJ2VDBneTNGT0xXMFhCLTZZMFhULXItWHl4bVNaemk5MExJUU1Sa3oxNG1lMVJ4bHdSUzQwYmhROGtFRWRpUVJVVzBKU2U0UEVxU2p3SFhZYXhtY0FmbHk5VUtKY182LVZ1SmtVQlJaRk5TRjBrbUVPUllJQmN6enBFeHJZM005cW5nUWszREpSazIxOA?oc=5",
+      "source": "RFI",
+      "publishedAt": "2026-12-29T01:20:24.000Z",
+      "latestAt": "2026-12-29T11:06:00.000Z",
+      "firstSeenAt": "2026-12-29T10:39:25.021Z",
+      "outlets": 2,
+      "outletNames": [
+        "RFI",
+        "Modern Ghana"
+      ],
+      "score": 2.37
+    },
+    {
       "id": "0a206588fd43",
       "cat": "grid",
       "kind": "news",
@@ -765,6 +790,23 @@
       "score": 1.82
     },
     {
+      "id": "c998d81d7834",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Three extensions, no take-off: SpiceJet flights grounded till 21 January",
+      "url": "https://www.livemint.com/companies/news/three-extensions-no-take-off-spicejet-flights-grounded-till-21-january-11798555998688.html",
+      "source": "Mint",
+      "publishedAt": "2026-12-29T07:34:00.000Z",
+      "latestAt": "2026-12-29T15:35:36.000Z",
+      "firstSeenAt": "2026-12-29T15:40:15.752Z",
+      "outlets": 2,
+      "outletNames": [
+        "Mint",
+        "Livemint"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "51d1478f19b4",
       "cat": "internet",
       "kind": "news",
@@ -811,38 +853,6 @@
       "outlets": 1,
       "outletNames": [
         "Horticulture Week"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "7b4a719b5ee0",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Kilauea Volcano Episode 59 Erupts with Record Lava Output on Big Island of Hawaii",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0hlTWdiQXpxNkdwMUNsblFRSzBlNHNOdmpHaFFkN09jVUdYcHlnSDllOUpJbGpNWHJCNzhRR0Q2UnprRl9ZbVpqQjAzTnhDMGJ4dWdzRE5PWDFYemhDYWZUb3M5ZkltTjZGcHRLSlVrQlBvWWZfMjJnNGdQMG52REpxZ203WFlXV0R4T0lIU0draHJOb0RKQ2Y3a1dib21iUGw4SHpLd0g?oc=5",
-      "source": "Weatherboy",
-      "publishedAt": "2026-12-28T19:13:17.000Z",
-      "latestAt": "2026-12-28T19:21:07.000Z",
-      "firstSeenAt": "2026-12-28T19:21:57.866Z",
-      "outlets": 1,
-      "outletNames": [
-        "Weatherboy"
-      ],
-      "score": 1.4
-    },
-    {
-      "id": "225f956af470",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Cursor suffers major outage across 6 IDE and Grok Build services",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPREF5T2JSZG9FZ2xON3NtazFHQktweHBqVkFxNEFDX0NwVG9DY1VUNkRISnFxRGhqYV9VTWIxTVJBcmg2OEVmUWFUVzlfelZ3VkQyNWJBblV5emdXYjVIYXJlRlNHMmw1SDh3elFWZVFQTkxnV3NFMEwxb0Z2X3p6d24wSWZBOWdhcjdONFVB?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-28T17:25:36.000Z",
-      "latestAt": "2026-12-28T17:25:36.000Z",
-      "firstSeenAt": "2026-12-28T17:37:42.953Z",
-      "outlets": 1,
-      "outletNames": [
-        "MLQ.ai"
       ],
       "score": 1.4
     },
@@ -965,6 +975,23 @@
         "The Hacker News"
       ],
       "score": 1.86
+    },
+    {
+      "id": "3c2d38f52c0d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Google discloses cyberattack targeting Gemini model testing environment",
+      "url": "https://finance.yahoo.com/technology/ai/articles/google-discloses-cyberattack-targeting-gemini-152618619.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-29T07:26:00.000Z",
+      "latestAt": "2026-12-29T15:00:00.000Z",
+      "firstSeenAt": "2026-12-29T15:25:37.109Z",
+      "outlets": 2,
+      "outletNames": [
+        "Investing.com",
+        "Yahoo Finance"
+      ],
+      "score": 1.73
     },
     {
       "id": "e5e4cf34c0ea",
@@ -1323,6 +1350,22 @@
       "score": 1.4
     },
     {
+      "id": "225f956af470",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Cursor suffers major outage across 6 IDE and Grok Build services",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPREF5T2JSZG9FZ2xON3NtazFHQktweHBqVkFxNEFDX0NwVG9DY1VUNkRISnFxRGhqYV9VTWIxTVJBcmg2OEVmUWFUVzlfelZ3VkQyNWJBblV5emdXYjVIYXJlRlNHMmw1SDh3elFWZVFQTkxnV3NFMEwxb0Z2X3p6d24wSWZBOWdhcjdONFVB?oc=5",
+      "source": "MLQ.ai",
+      "publishedAt": "2026-12-28T17:25:36.000Z",
+      "latestAt": "2026-12-28T17:25:36.000Z",
+      "firstSeenAt": "2026-12-28T17:37:42.953Z",
+      "outlets": 1,
+      "outletNames": [
+        "MLQ.ai"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "e69898615cb6",
       "cat": "hacks",
       "kind": "news",
@@ -1471,23 +1514,6 @@
       "score": 1.35
     },
     {
-      "id": "916c8ce1d079",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Personal data compromised in recent cyberattacks on Wyoming’s state servers",
-      "url": "https://apnews.com/article/cyberattacks-wyoming-data-governor-emergency-7a1e7cd2ff6b18f20095cc119ec9a1e4",
-      "source": "Associated Press News",
-      "publishedAt": "2026-12-28T15:39:00.000Z",
-      "latestAt": "2026-12-28T18:26:10.000Z",
-      "firstSeenAt": "2026-12-29T14:10:03.317Z",
-      "outlets": 2,
-      "outletNames": [
-        "Associated Press News",
-        "WyoFile"
-      ],
-      "score": 1.25
-    },
-    {
       "id": "501006d73905",
       "cat": "hacks",
       "kind": "news",
@@ -1566,6 +1592,86 @@
         "CNET"
       ],
       "score": 1.19
+    },
+    {
+      "id": "485d8c937dce",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers attack HaloPSA 12 hours after exploit code goes online",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FbFo0Ri00Q3VKUVZFcDQ4MFUtVTM5UTBJMExsVjJnM0NpT09nc2hqc0pWNE92MkFWOV83cWM4RWtRSS1NalIwTUdPcURXVEpSOVBuWHpwNzZYVllnWnRiVjQ4ZG5vbjY5aVYtX0JYQTMzRmF4S00yT3M1YjVsM1k?oc=5",
+      "source": "The Next Web",
+      "publishedAt": "2026-12-29T15:36:04.000Z",
+      "latestAt": "2026-12-29T15:36:04.000Z",
+      "firstSeenAt": "2026-12-29T15:40:15.752Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Next Web"
+      ],
+      "score": 1
+    },
+    {
+      "id": "2fbfeecf95d0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-29T15:31:25.000Z",
+      "latestAt": "2026-12-29T15:31:25.000Z",
+      "firstSeenAt": "2026-12-29T15:40:15.752Z",
+      "outlets": 1,
+      "outletNames": [
+        "WSJ"
+      ],
+      "score": 1
+    },
+    {
+      "id": "71f0f77645a0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Czechia extends key residence application deadlines following cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHNWM3FLRlVoT1dkX2pYcENuOVpsNnRDdDhVUGNVZmY5VkZVOHhRY29QTzBHTk9HY0hXclBuNEtDcFFfM1JOWlNkSXBhbXN3cFZlVlZxS1QzaTVMYThadDI2OWpnbkV6ZzZQYWhOUjFURDJXcEhxeUxEYVFNUjg0VDA4TVNqTTJFT1drSU9JSUszd2FJV3ZXeUo2aUxYNGxhMklSZkhfYnVFNHFTYUI1RVZtT1Y?oc=5",
+      "source": "Expats.cz",
+      "publishedAt": "2026-12-29T15:30:00.000Z",
+      "latestAt": "2026-12-29T15:30:00.000Z",
+      "firstSeenAt": "2026-12-29T15:40:15.752Z",
+      "outlets": 1,
+      "outletNames": [
+        "Expats.cz"
+      ],
+      "score": 1
+    },
+    {
+      "id": "e3491cfde80b",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Storms Leave 35,000 Atlantic Canada Customers Without Power",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15RG44WVZ4WVRYWU94TEUxcEZLaWo4N3kyWEFoQzFjVkI5YXlPdWUwTk5WVWh2WFdhajRuckRoQWs0bTZiN0Z1d3A2RWFvaDlHM3JjRWhIM2paRTlTaDRmMFhSekxfVGtSMFE?oc=5",
+      "source": "cwibc.co.id",
+      "publishedAt": "2026-12-29T15:23:09.000Z",
+      "latestAt": "2026-12-29T15:23:09.000Z",
+      "firstSeenAt": "2026-12-29T15:40:15.752Z",
+      "outlets": 1,
+      "outletNames": [
+        "cwibc.co.id"
+      ],
+      "score": 1
+    },
+    {
+      "id": "4dff9056b027",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Point32Health Data Breach Exposed SSNs",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2ZUsza0FSYkViSHpZNTk4NEZPcmJUOXNhM3huanp1eTZqc3VfQ0dFOGxnZ0VpTFR1NkMwSWVYOG01RGhjbU0wMmNmdEl1bWhNTW5PM01fVnZOSU8yMUVOVUtsd2lOeXlfZXJhaw?oc=5",
+      "source": "Claim Depot",
+      "publishedAt": "2026-12-29T15:22:46.000Z",
+      "latestAt": "2026-12-29T15:22:46.000Z",
+      "firstSeenAt": "2026-12-29T15:40:15.752Z",
+      "outlets": 1,
+      "outletNames": [
+        "Claim Depot"
+      ],
+      "score": 1
     },
     {
       "id": "6b8222f1229a",
@@ -1744,86 +1850,6 @@
       "score": 1
     },
     {
-      "id": "1fa4bbddd777",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Bandago Provides Notice of Data Breach",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEVNaDlQMTBVdjNQRGpfUnJnNFpIbEJrRlRfX3NGa2JaMW1iM3B6VmdPUzhoeWdYSkIwQW5iSkNLdTFhLURPLXNOSllCOXN3cVRaaWt5aXZYOEcwYnBPSjJrbk5fOFpTZHAwcUdqRmpCNjNaNDhvemtiVS00WmZrdlNJNGI4Sk1IR2pSeDBYLXd0SEJnVWNtYQ?oc=5",
-      "source": "StreetInsider",
-      "publishedAt": "2026-12-29T13:47:57.000Z",
-      "latestAt": "2026-12-29T13:47:57.000Z",
-      "firstSeenAt": "2026-12-29T13:54:56.021Z",
-      "outlets": 1,
-      "outletNames": [
-        "StreetInsider"
-      ],
-      "score": 1
-    },
-    {
-      "id": "8d5f42056ffd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattacks in Czechia: hackers are moving faster with AI",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRWlPWGl6NkpQLVViWU03Z0x4VkY1c08xeW0tWF8xVFFpN0dzRUxJN2hZWTNXWW52T2tnNHNscUxVaVpvOHlLZDhPWG14dG4wOVhUZlg3bVVSTG1jQzRuRHFScUdTcktmVG1oUkxZVFVkT2p5TEJ2QUJ0LWlmcFFNR2hONHJ5ZmpuSG9oSW5rank0VE4zV2JGUDV0VGluN2ZqNTN5OGY1dXVGdExJXzNMSTVGNVNfUVE?oc=5",
-      "source": "Around Prague",
-      "publishedAt": "2026-12-29T13:47:40.000Z",
-      "latestAt": "2026-12-29T13:47:40.000Z",
-      "firstSeenAt": "2026-12-29T13:54:56.021Z",
-      "outlets": 1,
-      "outletNames": [
-        "Around Prague"
-      ],
-      "score": 1
-    },
-    {
-      "id": "a20cc2334846",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Endowus Data Breach Exposes Client Information",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcUVrUTBPZ3NXLTZlZVdaVzh3T0xSYWNseENXTGZxTGlKYk9Id0hiZU92Zm9XZUN2eUw2TWwyNkpxX1ZYYUx1Umlvbnp5VkVBUVp0NDk0UkJ4ZXdOdjBQMnZoMzNkOTBfY2UxZnVwU0pfQVNPbHNrOXFaZTJkUmZORzJn?oc=5",
-      "source": "remio",
-      "publishedAt": "2026-12-29T13:43:11.000Z",
-      "latestAt": "2026-12-29T13:43:11.000Z",
-      "firstSeenAt": "2026-12-29T13:54:56.021Z",
-      "outlets": 1,
-      "outletNames": [
-        "remio"
-      ],
-      "score": 1
-    },
-    {
-      "id": "fb81f5225d9c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "37 Lodge: data breach at a hotel near Paris",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc045RU5UVEI5cFgyRG54UC1rSURpMFFpaDZXbWNwUUpVWGR4OUgyRnJxSG9qd094QU01R041ektBemphNkhpMWdLQURkNklqMzBoRF80VFJpM1I5STFDcUNkVkdrakNLTnJiZUlGbFh5NUJRMjFVXzluZ2xRc0tFeDkzLXp6eGFJT3gwSnp1NXI3RjBKM08yMFZKV1BnUWNfdUtfS2sxZ2xoZkg1OXdj?oc=5",
-      "source": "French Breaches",
-      "publishedAt": "2026-12-29T13:42:00.000Z",
-      "latestAt": "2026-12-29T13:42:00.000Z",
-      "firstSeenAt": "2026-12-29T13:54:56.021Z",
-      "outlets": 1,
-      "outletNames": [
-        "French Breaches"
-      ],
-      "score": 1
-    },
-    {
-      "id": "47b3a60057d8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Minnesota Revenue Investigating Potential Data Breach",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHBrZXJ3XzdKYmkzeUhiYmEzYlg0bEJBelJ2U2JUVHNwMzVoR1lIOXRpcV9VWkZKT2UyNVcwSXl4VXU4cUtHX1hEWnBfa1c1TTJhUXN0bkFTRDk5LWpRandVaFVJcXNuc0JYY2Z6QUwwd3NrN2NibEsxV2tGR0NLN2ZwRk5zdkdKUHRJWkpwTG8?oc=5",
-      "source": "Fergus Now",
-      "publishedAt": "2026-12-29T13:41:15.000Z",
-      "latestAt": "2026-12-29T13:41:15.000Z",
-      "firstSeenAt": "2026-12-29T13:54:56.021Z",
-      "outlets": 1,
-      "outletNames": [
-        "Fergus Now"
-      ],
-      "score": 1
-    },
-    {
       "id": "5d6230845746",
       "cat": "markets",
       "kind": "news",
@@ -1888,38 +1914,6 @@
       "score": 1
     },
     {
-      "id": "3c2d38f52c0d",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Google discloses cyberattack targeting Gemini model testing environment",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTRWUVVCdUZYUDFLd095M1VUTEQzaS1kNk1TZFlDSlF1dmtJTXM5UzhFbWFUWmVXbmwwWHV3MXhJSFl5emZkVlVzUmtjeVBPY3pCaDhSTlprV1BQNVowMWsyUlJLU0NTaE1nQTEtb1dRT0tfQkNDb1Z1WjhGbk1XRkEtNEZCY2FTSmZMLWNuenJZYUlHNFJBQUJXMGV5MW9wV3RaSWs1aFZ6cVpjYkNob2JNTVRnX1h5bUJtQnZlYTBJQ1lQRTVj?oc=5",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "latestAt": "2026-12-29T15:00:00.000Z",
-      "firstSeenAt": "2026-12-29T15:25:37.109Z",
-      "outlets": 1,
-      "outletNames": [
-        "Investing.com"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "234dfc136a6a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers hide website text to trick AI assistants",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wYTFqR2M5SUpMMmFHaC1uTWdLY201Nk54b2JKUzFvU1dYVHNMZmM2OTB6TGhISWh3S1BLaG9mUm56RkdJWHR5Mk5XclVqdDY1dTVZU2RFRXEzS2kxcmJMRmpMZFhaTzNqZWNwSjVzUkYtbm1YR0dfSWhmc0F3S2PSAYQBQVVfeXFMTmp0NWM1cjA4dXRlLXJMa05rWEh4OFFZWVFLRGY3WUtDM1BoNEI2NXp5MXhXSHBHX1NfZ0xvRUFjUHRYOVBvVUc0TDdXTWo5aVJ6cFU0OENHWl9GcjJRM1ZfZE5XVFFEenVKQ09XOHdVMjlueks4WWhuSS03cWRaVVhEX09j?oc=5",
-      "source": "Fox News",
-      "publishedAt": "2026-12-29T14:42:31.000Z",
-      "latestAt": "2026-12-29T14:42:31.000Z",
-      "firstSeenAt": "2026-12-29T15:25:37.109Z",
-      "outlets": 1,
-      "outletNames": [
-        "Fox News"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "4ee4e22b5039",
       "cat": "sun",
       "kind": "news",
@@ -1968,20 +1962,38 @@
       "score": 0.85
     },
     {
-      "id": "ad61d80c2a0c",
+      "id": "32bd3f020a92",
       "cat": "germs",
       "kind": "news",
-      "title": "Home Run Inn Recalls 55,103 Pounds of Frozen Pizza Over Orange Plastic Contamination Risk",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORnI4QkdqS09HVUNWbVJMMFhOTDJpbEdyU3JodUFjSjFVQ1ZJSE9MRnltU2ZvUzdSSk56U1N5ZlAtOUw4WUxtTXJsd1BvbWFfanQ5RnZiaUNETC01Zk80dV9kbHVjaG5vNEt2dm1xVFdsVDNEd28xU3BGTC1NcHhoRXl2VEVxRENMUl9TMFRoNlBYQjN5RXRKZ05RRGJ0UTF5Vk9Lb0xUNjM4Z3Jqbk1JZGkwLW01QQ?oc=5",
-      "source": "SSBCrack",
-      "publishedAt": "2026-12-28T18:50:13.000Z",
-      "latestAt": "2026-12-28T18:50:13.000Z",
-      "firstSeenAt": "2026-12-29T15:25:37.109Z",
+      "title": "December Tornado Outbreak Breakdown | Beyond the Forecast",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkxtMGRTWDRlVU9MTE84cXRxMFdHTUdFQ0VKZmdtNkJSMGZvQkFhQTB3T1FzeUg5a2hybTlVSTdYT3JXVXRFN0l4Zkg3NjdzSy0yWGVmTUx4MHNkcUFZUGFzOFB5bzk0blRZSGlqSll0cXZsNUpSaTNNYW5jMGlMUXVvckFiVk5ZdTIxZkNKQ3lUN2stUGs0d2tYOXRlR0M3WGFteW9FOA?oc=5",
+      "source": "News 9",
+      "publishedAt": "2026-12-28T21:00:00.000Z",
+      "latestAt": "2026-12-28T21:00:00.000Z",
+      "firstSeenAt": "2026-12-29T15:40:15.752Z",
       "outlets": 1,
       "outletNames": [
-        "SSBCrack"
+        "News 9"
       ],
-      "score": 0.66
+      "score": 0.69,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
+    },
+    {
+      "id": "7db0bd559b8f",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Target and Dollar Tree Stocks Rise. Retailers Buck the Market Selloff.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGJDdDh6QTI4UWVWNGViazlEazlTenpWbXF1N2ZiN0FCY2EzSzFoZTdvbjkyaE94cUNCand2emVkY2l5N18zY1FCbEJlZHZpSUxBMkpNYmdadWxkbHB5RkFGX3Q1VnJ3NXJBSjBRWmhlOU9HNFhtdUkxZ091WjlQNEpUeEZ4YlJPYm80?oc=5",
+      "source": "Barron's",
+      "publishedAt": "2026-12-28T19:44:00.000Z",
+      "latestAt": "2026-12-28T19:44:00.000Z",
+      "firstSeenAt": "2026-12-29T15:40:15.752Z",
+      "outlets": 1,
+      "outletNames": [
+        "Barron's"
+      ],
+      "score": 0.67
     }
   ]
 }
