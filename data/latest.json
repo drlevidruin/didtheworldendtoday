@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-29T20:56:29.729Z",
+  "buildTime": "2026-12-29T21:11:18.188Z",
   "etDate": "2026-12-29",
-  "etStamp": "2026-12-29 15:56 ET",
+  "etStamp": "2026-12-29 16:11 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -41,8 +41,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1212,
-  "lastSuccessAt": "2026-12-29T20:56:29.729Z",
+  "headlinesRead": 311,
+  "lastSuccessAt": "2026-12-29T21:11:18.188Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
@@ -69,7 +69,7 @@
     },
     "kp": {
       "value": 3,
-      "time": "2026-12-29T15:00:00.000Z",
+      "time": "2026-12-29T18:00:00.000Z",
       "max24": 4
     },
     "asteroid": {
@@ -173,20 +173,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 901,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-29T20:56:29.729Z"
     },
     "bing": {
       "ok": true,
-      "count": 273,
+      "count": 276,
       "error": null,
-      "lastOkAt": "2026-12-29T20:56:29.729Z"
+      "lastOkAt": "2026-12-29T21:11:18.188Z"
     },
     "gdelt": {
       "ok": false,
@@ -198,55 +198,56 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-29T20:56:29.729Z"
+      "lastOkAt": "2026-12-29T21:11:18.188Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:56:29.729Z"
+      "lastOkAt": "2026-12-29T21:11:18.188Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:56:29.729Z"
+      "lastOkAt": "2026-12-29T21:11:18.188Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:56:29.729Z"
+      "lastOkAt": "2026-12-29T21:11:18.188Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:56:29.729Z"
+      "lastOkAt": "2026-12-29T21:11:18.188Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:56:29.729Z"
+      "lastOkAt": "2026-12-29T21:11:18.188Z"
     },
     "x": {
       "ok": true,
-      "count": 3,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:56:29.729Z"
+      "lastOkAt": "2026-12-29T20:56:29.729Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T20:56:29.729Z"
+      "lastOkAt": "2026-12-29T21:11:18.188Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T20:56:29.729Z"
+      "lastOkAt": "2026-12-29T21:11:18.188Z"
     }
   },
   "stories": [
@@ -551,6 +552,23 @@
       "score": 2.87
     },
     {
+      "id": "80287757b771",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "HKMA overnight lending to banks hits record after lender outage",
+      "url": "https://www.businesstimes.com.sg/international/hkma-overnight-lending-banks-hits-record-after-lender-outage",
+      "source": "The Business Times",
+      "publishedAt": "2026-12-29T08:18:00.000Z",
+      "latestAt": "2026-12-29T11:05:25.000Z",
+      "firstSeenAt": "2026-12-29T11:54:36.092Z",
+      "outlets": 2,
+      "outletNames": [
+        "Bloomberg",
+        "The Business Times"
+      ],
+      "score": 2.63
+    },
+    {
       "id": "3077e07b6bfd",
       "cat": "hacks",
       "kind": "news",
@@ -567,30 +585,6 @@
         "https://internationalfinance.com/"
       ],
       "score": 2.53
-    },
-    {
-      "id": "163f1e1cfa7f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "source": "Bleeping Computer",
-      "publishedAt": "2026-12-29T03:01:00.000Z",
-      "latestAt": "2026-12-29T19:04:43.000Z",
-      "firstSeenAt": "2026-12-29T18:55:47.465Z",
-      "outlets": 5,
-      "outletNames": [
-        "Bleeping Computer",
-        "The Washington Post",
-        "ABC News",
-        "Yahoo",
-        "ABC News - Breaking News, Latest News and Videos"
-      ],
-      "trending": 500,
-      "trendTerm": "state emergencies following cyber attacks",
-      "score": 2.44,
-      "quiet": true,
-      "quietReason": "headline mentions flood"
     },
     {
       "id": "90e9299188e7",
@@ -842,6 +836,30 @@
         "PetaPixel"
       ],
       "score": 1.2
+    },
+    {
+      "id": "163f1e1cfa7f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source": "Bleeping Computer",
+      "publishedAt": "2026-12-29T03:01:00.000Z",
+      "latestAt": "2026-12-29T19:04:43.000Z",
+      "firstSeenAt": "2026-12-29T18:55:47.465Z",
+      "outlets": 5,
+      "outletNames": [
+        "Bleeping Computer",
+        "The Washington Post",
+        "ABC News",
+        "Yahoo",
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      "trending": 500,
+      "trendTerm": "state emergencies following cyber attacks",
+      "score": 2.44,
+      "quiet": true,
+      "quietReason": "headline mentions flood"
     },
     {
       "id": "8b198978cf75",
@@ -1186,6 +1204,23 @@
       "quietReason": "headline mentions flooding"
     },
     {
+      "id": "42d61afa2503",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Google Finds ‘No Signs Of Model Tampering’ After Hacker Copies Code From 2 Gemini Models, Calls For ‘Collective Defense’",
+      "url": "https://stocktwits.com/news-articles/markets/equity/google-finds-no-signs-of-model-tampering-after-hacker-copies-code-from-2-gemini-models-calls-for-collective-defense/cNdwzReRafb",
+      "source": "Stocktwits",
+      "publishedAt": "2026-12-29T08:44:00.000Z",
+      "latestAt": "2026-12-29T11:51:00.000Z",
+      "firstSeenAt": "2026-12-29T21:11:18.188Z",
+      "outlets": 2,
+      "outletNames": [
+        "Stocktwits",
+        "PCMag"
+      ],
+      "score": 1.58
+    },
+    {
       "id": "590a6e547c26",
       "cat": "grid",
       "kind": "news",
@@ -1361,22 +1396,6 @@
       "outlets": 1,
       "outletNames": [
         "finance.biggo.com"
-      ],
-      "score": 1.38
-    },
-    {
-      "id": "80287757b771",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "HKMA Overnight Lending to Banks Hits Record After Lender Outage",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjhweDFyQVRTc0FmaElld1UxOFl2U09SVWdVVzNiTkc3bGtSaEZ2dEpPZVpFQ2JSOWF5OEJybEZlSjFodXl3YUIySGdCYjE0bTZjaWFiUWJiVHhaZVR4alZhV1ZVU0tDbl95M2VvZzAxZTVvTDdiSW5fRDd1SDFMOF9jNHBLOGhBXzIzNm5oNjhvcV9JNnBRekNDamFYLXplSGJILWkyTnhBb3VnWmVGQ0Uzc2o?oc=5",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-29T11:05:25.000Z",
-      "latestAt": "2026-12-29T11:05:25.000Z",
-      "firstSeenAt": "2026-12-29T11:54:36.092Z",
-      "outlets": 1,
-      "outletNames": [
-        "Bloomberg"
       ],
       "score": 1.38
     },
@@ -1781,22 +1800,6 @@
       "outlets": 1,
       "outletNames": [
         "Claim Depot"
-      ],
-      "score": 1
-    },
-    {
-      "id": "a6fc0de06c40",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "FWC reports security breach involving Florida fishing, hunting license platform",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPakR6QjdLMXVwTUpERXN6bk1oVXY5bkdHeW9vdk1HbWV6eVNNUkJLVXJPYkVHZTlqZmRLZ3JJREd2M1ktQWxoeGtJbk5iR192Wmh6TnhLTUpQZjBuRHpQZGpwSldqdEQtRHA4RjB5UlI2MWpab2wwZEdNbXo5OVNncHA1RUJLd2FQbnNFcXpvQ2pKc29DVG1SenRic3FydXNIMHExWGwtV3ZxcGJjcENB?oc=5",
-      "source": "WPTV",
-      "publishedAt": "2026-12-29T18:24:17.000Z",
-      "latestAt": "2026-12-29T18:24:17.000Z",
-      "firstSeenAt": "2026-12-29T18:40:49.203Z",
-      "outlets": 1,
-      "outletNames": [
-        "WPTV"
       ],
       "score": 1
     },
