@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-29T05:08:30.070Z",
+  "buildTime": "2026-12-29T05:23:37.539Z",
   "etDate": "2026-12-29",
-  "etStamp": "2026-12-29 00:08 ET",
+  "etStamp": "2026-12-29 00:23 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -42,12 +42,12 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1274,
-  "lastSuccessAt": "2026-12-29T05:08:30.070Z",
+  "headlinesRead": 852,
+  "lastSuccessAt": "2026-12-29T05:23:37.539Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 42,
-    "grid": 18,
+    "hacks": 43,
+    "grid": 17,
     "flights": 9,
     "markets": 4,
     "weather": 5,
@@ -179,57 +179,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 968,
-      "error": null,
-      "lastOkAt": "2026-12-29T05:08:30.070Z"
+      "count": 561,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 19 of 26 queries)",
+      "lastOkAt": "2026-12-29T05:23:37.539Z"
     },
     "bing": {
       "ok": true,
-      "count": 270,
-      "error": null,
-      "lastOkAt": "2026-12-29T05:08:30.070Z"
+      "count": 256,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-29T05:23:37.539Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-29T04:23:37.894Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-29T05:08:30.070Z"
+      "lastOkAt": "2026-12-29T05:23:37.539Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T05:08:30.070Z"
+      "lastOkAt": "2026-12-29T05:23:37.539Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T05:08:30.070Z"
+      "lastOkAt": "2026-12-29T05:23:37.539Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T05:08:30.070Z"
+      "lastOkAt": "2026-12-29T05:23:37.539Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T05:08:30.070Z"
+      "lastOkAt": "2026-12-29T05:23:37.539Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T05:08:30.070Z"
+      "lastOkAt": "2026-12-29T05:23:37.539Z"
     },
     "x": {
       "ok": true,
@@ -240,15 +240,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-29T05:08:30.070Z"
+      "lastOkAt": "2026-12-29T05:23:37.539Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T05:08:30.070Z"
+      "lastOkAt": "2026-12-29T05:23:37.539Z"
     }
   },
   "stories": [
@@ -717,25 +717,6 @@
       "score": 2.59
     },
     {
-      "id": "a4a6fa821751",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Nor'easter brings power outage risk across Massachusetts today",
-      "url": "https://www.yahoo.com/news/weather-news/articles/noreaster-brings-power-outage-risk-131351340.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-28T05:12:00.000Z",
-      "latestAt": "2026-12-28T13:13:00.000Z",
-      "firstSeenAt": "2026-12-28T14:07:11.649Z",
-      "outlets": 4,
-      "outletNames": [
-        "Yahoo",
-        "Wicked Local",
-        "Enterprise News",
-        "Fall River Herald News"
-      ],
-      "score": 2.55
-    },
-    {
       "id": "c99f99213832",
       "cat": "space",
       "kind": "news",
@@ -844,6 +825,24 @@
         "Yahoo"
       ],
       "score": 2.21
+    },
+    {
+      "id": "7070f015c28d",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Winter storm leaves thousands without power across Shenandoah Valley",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUjAyS2JDV3pJS25OYUtqdjJCWkdXZWZzdVBuREU1U2tsd3BIRHhiaGxyWTVGd2o3bE94bUhNb2k5cDdjZ0JiWE51aGpVYlVOeS1HZ0drUFZ5RUJmRnVkMHVmSFlpaXlOZXBDUzJSUXZiZ0toNW9VY0VBUkxFUnVlQ3pfdW5XcEpOc1BFNEZHUmFzei14N0EwSVQ2T2F3bnAteXhtU1Zma1JaU2ZiandHa290OW9kNVNsTzVLeFJn?oc=5",
+      "source": "The News Leader | Staunton, VA",
+      "publishedAt": "2026-12-28T16:03:00.000Z",
+      "latestAt": "2026-12-28T21:44:00.000Z",
+      "firstSeenAt": "2026-12-29T02:23:07.610Z",
+      "outlets": 3,
+      "outletNames": [
+        "The News Leader | Staunton, VA",
+        "WFXRtv",
+        "LehighValleyLive.com"
+      ],
+      "score": 2.14
     },
     {
       "id": "ef91a248f5f3",
@@ -1025,24 +1024,6 @@
         "Rhode Island Lawyers Weekly"
       ],
       "score": 2.21
-    },
-    {
-      "id": "7070f015c28d",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Winter storm leaves thousands without power across Shenandoah Valley",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUjAyS2JDV3pJS25OYUtqdjJCWkdXZWZzdVBuREU1U2tsd3BIRHhiaGxyWTVGd2o3bE94bUhNb2k5cDdjZ0JiWE51aGpVYlVOeS1HZ0drUFZ5RUJmRnVkMHVmSFlpaXlOZXBDUzJSUXZiZ0toNW9VY0VBUkxFUnVlQ3pfdW5XcEpOc1BFNEZHUmFzei14N0EwSVQ2T2F3bnAteXhtU1Zma1JaU2ZiandHa290OW9kNVNsTzVLeFJn?oc=5",
-      "source": "The News Leader | Staunton, VA",
-      "publishedAt": "2026-12-28T16:03:00.000Z",
-      "latestAt": "2026-12-28T21:44:00.000Z",
-      "firstSeenAt": "2026-12-29T02:23:07.610Z",
-      "outlets": 3,
-      "outletNames": [
-        "The News Leader | Staunton, VA",
-        "WFXRtv",
-        "LehighValleyLive.com"
-      ],
-      "score": 2.14
     },
     {
       "id": "e4a50be08a21",
@@ -1335,23 +1316,6 @@
         "WJLA"
       ],
       "score": 1.82
-    },
-    {
-      "id": "ae49aa54e23b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Researchers Uncover HYFLOCK Ransomware Tools Targeting Mexico’s Energy Infrastructure",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTMm9HdFFDcWUxRWliblotaHN3WXVPc0pTYkt5LVg1ZG9kbGZERXFrY3hRNENldHdTTzMwOUQzUnFmVG5TcEgxQjlkRHVmT0VvNHZDUUlB0gFbQVVfeXFMTTN4U0c0VXBBR1lDTVdybVVkZzhleXVXeWI4NXRmZHhnSHpiZ0wyVVg3dDg0SkM1c3BQdWtLcnJjYlJBQVZjSWVQczFQc1p3YXpCOFBMOEYtSjVDYw?oc=5",
-      "source": "GBHackers News",
-      "publishedAt": "2026-12-28T05:15:34.000Z",
-      "latestAt": "2026-12-28T06:47:16.000Z",
-      "firstSeenAt": "2026-12-28T11:06:37.927Z",
-      "outlets": 2,
-      "outletNames": [
-        "GBHackers News",
-        "Cyber Press"
-      ],
-      "score": 1.8
     },
     {
       "id": "616ae94d3758",
@@ -1960,6 +1924,22 @@
       "score": 1.39
     },
     {
+      "id": "569735651181",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Alleged cyberattack on IBM: the global IT giant in the crosshairs of hackers",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EM3JDRFpLSy1CelRhWDd6QmZfblRydUltejQtX2NmalN5LTF0emFWeHhUQzg1a3h1NUx0d2hpTUFQd2EteGxIZTZLMTlXY3VvMW5ZUy1qdktiOHR0VFM1STlvY3FudERaWlRkUFo5X3N0Ri01WVE?oc=5",
+      "source": "French Breaches",
+      "publishedAt": "2026-12-28T21:18:00.000Z",
+      "latestAt": "2026-12-28T21:39:00.000Z",
+      "firstSeenAt": "2026-12-28T21:37:23.646Z",
+      "outlets": 1,
+      "outletNames": [
+        "French Breaches"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "ab2f99c6d01f",
       "cat": "internet",
       "kind": "news",
@@ -1975,6 +1955,22 @@
       ],
       "trending": 500,
       "trendTerm": "vancouver international airport",
+      "score": 1.39
+    },
+    {
+      "id": "e8af9fc7cbd0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "China’s biggest banks brace for AI hackers without OpenAI or Anthropic tools",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13NFlMZ2pRaUJaSDMxZi1iNzdKMVpJT1NxUFBOamNMVjBSRVMyTkVRSWF4THpmeVZVMFA0VGIxTVdHQW9xMmNGQjNpY1dmbkhfam1ISTFEbTlSM2V0ZWVFS1VqbE9lcjR5N1hNdW9tLUhXMUJRUGZUUVFHRQ?oc=5",
+      "source": "Cryptopolitan",
+      "publishedAt": "2026-12-28T14:45:01.000Z",
+      "latestAt": "2026-12-28T14:45:01.000Z",
+      "firstSeenAt": "2026-12-28T15:07:15.711Z",
+      "outlets": 1,
+      "outletNames": [
+        "Cryptopolitan"
+      ],
       "score": 1.39
     },
     {
@@ -2074,20 +2070,20 @@
       "score": 0.95
     },
     {
-      "id": "ea66e168b486",
+      "id": "d160bd973bd3",
       "cat": "earth",
       "kind": "news",
-      "title": "4.8-magnitude earthquake strikes the Aegean Sea",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVc4STdkWUktc2NvZi1icUtNRUMydS1fRzhPSWJXNlBfUWdUbnd5T3hoQVdfaWhXZGp1Nkk1VVhaUGxoWVhNQnZKc1d0YVRDV0p4eHRxa1ZXMVpDaUl3TWowVFFxZDBWU3NHTkNQVFlKVWh2SUt6UVhoSUlOSWV3dGNhVFVqal9xY2ctRjJkZw?oc=5",
-      "source": "İlke Haber Ajansı",
-      "publishedAt": "2026-12-28T20:18:15.000Z",
-      "latestAt": "2026-12-28T20:18:15.000Z",
-      "firstSeenAt": "2026-12-29T05:08:30.070Z",
+      "title": "Kīlauea volcano erupts with a 650-foot lava fountain",
+      "url": "https://www.msn.com/en-us/news/other/k%C4%ABlauea-volcano-erupts-with-a-650-foot-lava-fountain/vi-AA2kwj2i",
+      "source": "afarTV on MSN",
+      "publishedAt": "2026-12-28T21:04:04.000Z",
+      "latestAt": "2026-12-28T21:04:04.000Z",
+      "firstSeenAt": "2026-12-29T05:23:37.539Z",
       "outlets": 1,
       "outletNames": [
-        "İlke Haber Ajansı"
+        "afarTV on MSN"
       ],
-      "score": 0.85
+      "score": 0.86
     },
     {
       "id": "3d19d318ef8f",
