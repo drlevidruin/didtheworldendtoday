@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-29T19:56:09.050Z",
+  "buildTime": "2026-12-29T20:11:11.461Z",
   "etDate": "2026-12-29",
-  "etStamp": "2026-12-29 14:56 ET",
+  "etStamp": "2026-12-29 15:11 ET",
   "score": 48,
   "fired": [
     "flights",
@@ -40,8 +40,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1207,
-  "lastSuccessAt": "2026-12-29T19:56:09.050Z",
+  "headlinesRead": 310,
+  "lastSuccessAt": "2026-12-29T20:11:11.461Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
@@ -49,8 +49,8 @@
     "earth": 6,
     "grid": 18,
     "weather": 6,
-    "germs": 5,
-    "internet": 4,
+    "germs": 4,
+    "internet": 5,
     "markets": 2,
     "space": 2,
     "sun": 2,
@@ -176,57 +176,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 902,
-      "error": null,
-      "lastOkAt": "2026-12-29T19:56:09.050Z"
+      "count": 16,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
+      "lastOkAt": "2026-12-29T20:11:11.461Z"
     },
     "bing": {
       "ok": true,
-      "count": 273,
-      "error": null,
-      "lastOkAt": "2026-12-29T19:56:09.050Z"
+      "count": 259,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-29T20:11:11.461Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-29T16:55:30.859Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-29T19:56:09.050Z"
+      "lastOkAt": "2026-12-29T20:11:11.461Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T19:56:09.050Z"
+      "lastOkAt": "2026-12-29T20:11:11.461Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T19:56:09.050Z"
+      "lastOkAt": "2026-12-29T20:11:11.461Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T19:56:09.050Z"
+      "lastOkAt": "2026-12-29T20:11:11.461Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T19:56:09.050Z"
+      "lastOkAt": "2026-12-29T20:11:11.461Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T19:56:09.050Z"
+      "lastOkAt": "2026-12-29T20:11:11.461Z"
     },
     "x": {
       "ok": true,
@@ -237,15 +237,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 27,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T19:56:09.050Z"
+      "lastOkAt": "2026-12-29T20:11:11.461Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T19:56:09.050Z"
+      "lastOkAt": "2026-12-29T20:11:11.461Z"
     }
   },
   "stories": [
@@ -392,26 +392,6 @@
       }
     },
     {
-      "id": "3d8bd0ab2652",
-      "cat": "grid",
-      "kind": "news",
-      "title": "TCN announces two-day power outage in Abuja, Nasarawa communities",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5DdUc0U21hdXZaVnJvUkRhckRGYVNTcy1nQWFIS0xWYjc4enRDcm45V1VEdzZGcW9rWmphcC0zbUNyUEpi?oc=5",
-      "source": "Punch Newspapers",
-      "publishedAt": "2026-12-28T20:01:54.000Z",
-      "latestAt": "2026-12-29T16:20:37.000Z",
-      "firstSeenAt": "2026-12-28T22:37:30.017Z",
-      "outlets": 5,
-      "outletNames": [
-        "Punch Newspapers",
-        "Naija News",
-        "The Trumpet Newspaper",
-        "Abuja City Journal",
-        "The Whistler Newspaper"
-      ],
-      "score": 3.18
-    },
-    {
       "id": "25ff8bb0819b",
       "cat": "hacks",
       "kind": "news",
@@ -502,6 +482,24 @@
         "Modern Ghana"
       ],
       "score": 2.37
+    },
+    {
+      "id": "7ba819828cd9",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage prompts bottled water deliveries in Bedfordshire",
+      "url": "https://www.bedfordtoday.co.uk/news/power-outage-prompts-bottled-water-deliveries-in-bedfordshire-9531171",
+      "source": "Bedford Today",
+      "publishedAt": "2026-12-29T09:41:00.000Z",
+      "latestAt": "2026-12-29T17:42:00.000Z",
+      "firstSeenAt": "2026-12-29T17:55:38.158Z",
+      "outlets": 3,
+      "outletNames": [
+        "Bedford Today",
+        "Luton Today",
+        "Biggleswade Today"
+      ],
+      "score": 2.23
     },
     {
       "id": "f854800d4f8e",
@@ -598,24 +596,6 @@
       "score": 2.42
     },
     {
-      "id": "7ba819828cd9",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage prompts bottled water deliveries in Bedfordshire",
-      "url": "https://www.bedfordtoday.co.uk/news/power-outage-prompts-bottled-water-deliveries-in-bedfordshire-9531171",
-      "source": "Bedford Today",
-      "publishedAt": "2026-12-29T09:41:00.000Z",
-      "latestAt": "2026-12-29T17:42:00.000Z",
-      "firstSeenAt": "2026-12-29T17:55:38.158Z",
-      "outlets": 3,
-      "outletNames": [
-        "Bedford Today",
-        "Luton Today",
-        "Biggleswade Today"
-      ],
-      "score": 2.23
-    },
-    {
       "id": "0a206588fd43",
       "cat": "grid",
       "kind": "news",
@@ -650,6 +630,23 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 2.01
+    },
+    {
+      "id": "144b5b9bfe7c",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Loudoun County courthouses closed Tuesday due to power outage",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb05qUnhDTUJRYXBMV0hvVFJRblNiUnJ3VTZUWlJfXzY0RXRueDZPSzhfemd3Ui1YcmlxRk42MU9ZajBUNWxrdFRZdklYN3JzSVN2VkZuRkJORVZQY3NCajJXOU1FLW9sMzBXQlo2S04xWTg4VDRJZ2lFSkh4QTBvZFpFUDR0djZYbndoVkJJQVo3OGwzRUZwYzZpQUZINnE0M2Z6MzA5bEI5NklrMGpoOW9GamRkRVdUdU1JcHhB?oc=5",
+      "source": "WJLA",
+      "publishedAt": "2026-12-29T17:10:54.000Z",
+      "latestAt": "2026-12-29T17:18:16.000Z",
+      "firstSeenAt": "2026-12-29T17:25:53.482Z",
+      "outlets": 2,
+      "outletNames": [
+        "WJLA",
+        "cedarnews.net"
+      ],
+      "score": 1.99
     },
     {
       "id": "a14f6d4379ca",
@@ -756,23 +753,6 @@
       "quietReason": "headline mentions flooded"
     },
     {
-      "id": "264091de7c4d",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Guy Ritchie Faces Second Bird Flu Rules Investigation",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPZmxnTjJMSzFLbGUxMWlTbUlzX2NHaWNISFRHc0JiTnFtbFhKYjVab1UyVkNnWG4wdzNDMkthVXlUYWFlQkM4Zkc0WXpyUGJaTGFteDk5TjVDZ3RtMnFNb0JUM3NreUZk?oc=5",
-      "source": "cwibc.co.id",
-      "publishedAt": "2026-12-28T20:10:00.000Z",
-      "latestAt": "2026-12-29T13:51:11.000Z",
-      "firstSeenAt": "2026-12-29T13:54:56.021Z",
-      "outlets": 2,
-      "outletNames": [
-        "cwibc.co.id",
-        "BBC"
-      ],
-      "score": 1.41
-    },
-    {
       "id": "4f5ae16f2ab4",
       "cat": "weather",
       "kind": "news",
@@ -853,6 +833,40 @@
       "score": 1.25
     },
     {
+      "id": "5def3b23b678",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Hawaii’s Kilauea volcano shoots lava 650 feet into the sky, setting new eruption record",
+      "url": "https://www.msn.com/en-us/science/earth-science/hawaii-s-kilauea-volcano-shoots-lava-650-feet-into-the-sky-setting-new-eruption-record/ar-AA2kyI7m",
+      "source": "Minneapolis Bulletin on MSN",
+      "publishedAt": "2026-12-29T09:44:18.000Z",
+      "latestAt": "2026-12-29T09:44:18.000Z",
+      "firstSeenAt": "2026-12-29T18:11:07.084Z",
+      "outlets": 1,
+      "outletNames": [
+        "Minneapolis Bulletin on MSN"
+      ],
+      "score": 1.2
+    },
+    {
+      "id": "197afe961fe6",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Slovak government office hit by cyberattack, basic services unaffected",
+      "url": "https://www.msn.com/en-us/news/other/slovak-government-office-hit-by-cyberattack-basic-services-unaffected/ar-AA2kz7CA",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-29T11:44:24.000Z",
+      "latestAt": "2026-12-29T19:45:38.000Z",
+      "firstSeenAt": "2026-12-29T19:56:09.050Z",
+      "outlets": 3,
+      "outletNames": [
+        "www.marketscreener.com",
+        "StreetInsider",
+        "Reuters on MSN"
+      ],
+      "score": 2.23
+    },
+    {
       "id": "76ef36b02f4e",
       "cat": "hacks",
       "kind": "news",
@@ -868,40 +882,6 @@
         "SecurityBrief UK"
       ],
       "score": 2
-    },
-    {
-      "id": "197afe961fe6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Slovak government office hit by cyberattack, basic services unaffected",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYUtLdng1d3ZibHNVWS1CZ2lnQ2xfbHB0OGVrS0ZiYVBOQzdhc3A2OElweWhINVlLczdoczNDdFZ0OTI0cUdLYUprOTc0NmFPRHZlbkNMc25BbVdGak1uVEw1dkVkTGI3ZFBuRHpNZ0RIYmJsRW9idFpnYVNXdjZHLXpJbnBoV1Jlc0JFX3V5SktQSGQwWkZYYklrc1pLSTNvWlRVYnlEZ0h5M3F0ZXk1WHR0V2xfNVpqeWNGREU0aw?oc=5",
-      "source": "www.marketscreener.com",
-      "publishedAt": "2026-12-29T19:44:51.000Z",
-      "latestAt": "2026-12-29T19:45:38.000Z",
-      "firstSeenAt": "2026-12-29T19:56:09.050Z",
-      "outlets": 2,
-      "outletNames": [
-        "www.marketscreener.com",
-        "StreetInsider"
-      ],
-      "score": 1.99
-    },
-    {
-      "id": "144b5b9bfe7c",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Loudoun County courthouses closed Tuesday due to power outage",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb05qUnhDTUJRYXBMV0hvVFJRblNiUnJ3VTZUWlJfXzY0RXRueDZPSzhfemd3Ui1YcmlxRk42MU9ZajBUNWxrdFRZdklYN3JzSVN2VkZuRkJORVZQY3NCajJXOU1FLW9sMzBXQlo2S04xWTg4VDRJZ2lFSkh4QTBvZFpFUDR0djZYbndoVkJJQVo3OGwzRUZwYzZpQUZINnE0M2Z6MzA5bEI5NklrMGpoOW9GamRkRVdUdU1JcHhB?oc=5",
-      "source": "WJLA",
-      "publishedAt": "2026-12-29T17:10:54.000Z",
-      "latestAt": "2026-12-29T17:18:16.000Z",
-      "firstSeenAt": "2026-12-29T17:25:53.482Z",
-      "outlets": 2,
-      "outletNames": [
-        "WJLA",
-        "cedarnews.net"
-      ],
-      "score": 1.99
     },
     {
       "id": "7277ac3b1977",
@@ -1036,23 +1016,6 @@
       "outletNames": [
         "TMJ4 News WTMJ-TV",
         "TMJ4 News"
-      ],
-      "score": 1.72
-    },
-    {
-      "id": "052b4650b5ea",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Maine restarts unemployment payments after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXo4S2oxdFh6c2tfaE9tWUdVTlZueFlyVC1zVjVGdUc5VEtMVFM5MGVnaF91d3d4dlphVm1XenFGWGdpNWRrbU1GaTFZVE1iUHZQMHVxdWpjYzB0M29sV1JMQVdjRzNiMGJYYUdmQ2xmdjQ4SzZfX1I1NlJGeHdFdGZKSmV0aXRGb0liS1FhVXBSNnl4cC1CUnZyYWZJME5EalVhaHV5ZTVrdDlDcmI1NThuVHRVWXhOcjB4TUhUdw?oc=5",
-      "source": "Bangor Daily News",
-      "publishedAt": "2026-12-28T20:08:00.000Z",
-      "latestAt": "2026-12-29T05:28:58.000Z",
-      "firstSeenAt": "2026-12-29T04:23:37.894Z",
-      "outlets": 2,
-      "outletNames": [
-        "Bangor Daily News",
-        "WGME"
       ],
       "score": 1.72
     },
@@ -1422,22 +1385,6 @@
         "Reuters on MSN"
       ],
       "score": 1.21
-    },
-    {
-      "id": "5def3b23b678",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Hawaii’s Kilauea volcano shoots lava 650 feet into the sky, setting new eruption record",
-      "url": "https://www.msn.com/en-us/science/earth-science/hawaii-s-kilauea-volcano-shoots-lava-650-feet-into-the-sky-setting-new-eruption-record/ar-AA2kyI7m",
-      "source": "Minneapolis Bulletin on MSN",
-      "publishedAt": "2026-12-29T09:44:18.000Z",
-      "latestAt": "2026-12-29T09:44:18.000Z",
-      "firstSeenAt": "2026-12-29T18:11:07.084Z",
-      "outlets": 1,
-      "outletNames": [
-        "Minneapolis Bulletin on MSN"
-      ],
-      "score": 1.2
     },
     {
       "id": "20af10e38a4f",
@@ -1952,6 +1899,54 @@
         "notre-planete.info"
       ],
       "score": 0.97
+    },
+    {
+      "id": "14dabbd534b0",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Standard Chartered restores services after widespread disruption",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUdIcGNiY21LUUZoc0w3X2JXMzRMazN4aWtwdWYyVlAwcnVRN1hpNGZUeDdQMUtvNDg3b3lHNThzYVpzdG94YUdrVnVvczNBTUVMU2VMcWJQZFFUQVNDNkozS3k3cDN0dDdlYk9lQ0s4SEd6U1lkd2NWNmhuY3g2Ml9jRzJIdmVhS1F6c2hIS2dheklMd2NpRWR5b1NMZmwyTG5vWmYwOEY?oc=5",
+      "source": "Newswav",
+      "publishedAt": "2026-12-29T01:28:23.000Z",
+      "latestAt": "2026-12-29T01:28:23.000Z",
+      "firstSeenAt": "2026-12-29T04:38:39.720Z",
+      "outlets": 1,
+      "outletNames": [
+        "Newswav"
+      ],
+      "score": 0.95
+    },
+    {
+      "id": "4c36e17ab2ec",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Thousands of Massachusetts customers without power after winter nor'easter",
+      "url": "https://www.msn.com/en-us/news/other/thousands-of-massachusetts-customers-without-power-after-winter-noreaster/ar-AA2kxTwK",
+      "source": "CBS News on MSN",
+      "publishedAt": "2026-12-29T11:47:42.000Z",
+      "latestAt": "2026-12-29T11:47:42.000Z",
+      "firstSeenAt": "2026-12-29T20:11:11.461Z",
+      "outlets": 1,
+      "outletNames": [
+        "CBS News on MSN"
+      ],
+      "score": 0.86
+    },
+    {
+      "id": "1ec083455490",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "FBI in Action After Hackers Steal Google’s Best AI Model Data",
+      "url": "https://propakistani.pk/2026/12/30/fbi-in-action-after-hackers-steal-googles-best-ai-model-data/",
+      "source": "ProPakistani",
+      "publishedAt": "2026-12-29T11:40:00.000Z",
+      "latestAt": "2026-12-29T11:40:00.000Z",
+      "firstSeenAt": "2026-12-29T20:11:11.461Z",
+      "outlets": 1,
+      "outletNames": [
+        "ProPakistani"
+      ],
+      "score": 0.86
     },
     {
       "id": "d6cf7b7e41d1",
