@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-29T21:41:24.483Z",
+  "buildTime": "2026-12-29T21:56:40.517Z",
   "etDate": "2026-12-29",
-  "etStamp": "2026-12-29 16:41 ET",
+  "etStamp": "2026-12-29 16:56 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -41,13 +41,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1202,
-  "lastSuccessAt": "2026-12-29T21:41:24.483Z",
+  "headlinesRead": 310,
+  "lastSuccessAt": "2026-12-29T21:56:40.517Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
-    "earth": 7,
-    "hacks": 48,
+    "earth": 8,
+    "hacks": 47,
     "grid": 16,
     "weather": 7,
     "germs": 4,
@@ -159,36 +159,34 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "Northern California Sikh temple shooting leaves 1 dead, 5 injured"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 889,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "4 of 26 queries failed: HTTP 503 (gave up after 4 failures in a row)",
       "lastOkAt": "2026-12-29T21:41:24.483Z"
     },
     "bing": {
       "ok": true,
-      "count": 277,
+      "count": 273,
       "error": null,
-      "lastOkAt": "2026-12-29T21:41:24.483Z"
+      "lastOkAt": "2026-12-29T21:56:40.517Z"
     },
     "gdelt": {
       "ok": false,
@@ -200,56 +198,55 @@
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-29T21:41:24.483Z"
+      "lastOkAt": "2026-12-29T21:56:40.517Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T21:41:24.483Z"
+      "lastOkAt": "2026-12-29T21:56:40.517Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T21:41:24.483Z"
+      "lastOkAt": "2026-12-29T21:56:40.517Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T21:41:24.483Z"
+      "lastOkAt": "2026-12-29T21:56:40.517Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T21:41:24.483Z"
+      "lastOkAt": "2026-12-29T21:56:40.517Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T21:41:24.483Z"
+      "lastOkAt": "2026-12-29T21:56:40.517Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:56:29.729Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-29T21:56:40.517Z"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T21:41:24.483Z"
+      "lastOkAt": "2026-12-29T21:56:40.517Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T21:41:24.483Z"
+      "lastOkAt": "2026-12-29T21:56:40.517Z"
     }
   },
   "stories": [
@@ -836,6 +833,27 @@
       "score": 2.42
     },
     {
+      "id": "ab23d3b0e7d9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Google Says Hacker Stole Code Of Two Gemini AI Models In Data Breach",
+      "url": "https://www.huffpost.com/entry/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach_n_6b33c964e4b01dd576d7e305",
+      "source": "HuffPost",
+      "publishedAt": "2026-12-29T06:58:00.000Z",
+      "latestAt": "2026-12-29T21:40:00.000Z",
+      "firstSeenAt": "2026-12-29T21:56:40.517Z",
+      "outlets": 4,
+      "outletNames": [
+        "HuffPost",
+        "CNBC",
+        "The Wall Street Journal",
+        "Reuters"
+      ],
+      "trending": 200,
+      "trendTerm": "google gemini ai",
+      "score": 2.25
+    },
+    {
       "id": "76ef36b02f4e",
       "cat": "hacks",
       "kind": "news",
@@ -1161,6 +1179,23 @@
       "quietReason": "headline mentions flooding"
     },
     {
+      "id": "42d61afa2503",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Google Finds ‘No Signs Of Model Tampering’ After Hacker Copies Code From 2 Gemini Models, Calls For ‘Collective Defense’",
+      "url": "https://stocktwits.com/news-articles/markets/equity/google-finds-no-signs-of-model-tampering-after-hacker-copies-code-from-2-gemini-models-calls-for-collective-defense/cNdwzReRafb",
+      "source": "Stocktwits",
+      "publishedAt": "2026-12-29T08:44:00.000Z",
+      "latestAt": "2026-12-29T11:51:00.000Z",
+      "firstSeenAt": "2026-12-29T21:56:40.517Z",
+      "outlets": 2,
+      "outletNames": [
+        "Stocktwits",
+        "PCMag"
+      ],
+      "score": 1.56
+    },
+    {
       "id": "590a6e547c26",
       "cat": "grid",
       "kind": "news",
@@ -1322,6 +1357,22 @@
         "NDTV"
       ],
       "score": 1.37
+    },
+    {
+      "id": "d1a21c2096b5",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Hawaii's Kilauea volcano eruption sees record-breaking lava fountaining episode",
+      "url": "https://www.msn.com/en-us/science/earth-science/hawaii-s-kilauea-volcano-eruption-sees-record-breaking-lava-fountaining-episode/ar-AA2kyTgK",
+      "source": "ABC News on MSN",
+      "publishedAt": "2026-12-29T13:40:23.000Z",
+      "latestAt": "2026-12-29T13:40:23.000Z",
+      "firstSeenAt": "2026-12-29T21:56:40.517Z",
+      "outlets": 1,
+      "outletNames": [
+        "ABC News on MSN"
+      ],
+      "score": 1.21
     },
     {
       "id": "501006d73905",
@@ -1738,56 +1789,6 @@
       "outlets": 1,
       "outletNames": [
         "WGBH"
-      ],
-      "score": 1
-    },
-    {
-      "id": "9d7108ca489a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "State Confirms Data Breach, Public and Employees Affected",
-      "url": "https://www.sweetwaternow.com/state-confirms-data-breach-public-and-employees-affected/",
-      "source": "SweetwaterNOW",
-      "publishedAt": "2026-12-29T18:40:00.000Z",
-      "latestAt": "2026-12-29T18:40:00.000Z",
-      "firstSeenAt": "2026-12-29T18:55:47.465Z",
-      "outlets": 1,
-      "outletNames": [
-        "SweetwaterNOW"
-      ],
-      "trending": 500,
-      "trendTerm": "state emergencies following cyber attacks",
-      "score": 1
-    },
-    {
-      "id": "95efca8df36c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack disrupts Springer Nature, cutting off access to thousands of scientific journals",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1N4ZW5DSmVmLXV4aTJraFA3YWZJNi1sbDVFVWdCUWIwTEpZRXFSU2hKRDUtMERMT0ZZa25wa3A4Tl9JRlpqQTh3bmh5X3dGbHZvUHMxUWVqVENwRWw3ZVVldW5lS2cxWTVqdjRKTmZhcFc3NnZRd1B4ZUtFaVU1ZlczTkl0bGpGQjcxOGVjd2NBWGVXZ0c0eG9kdDdYX3lPem1SU0h3d1luVk5tbHh5bGN3R2U0cFFkQ184MVVxWm1jZ3k2RnpOMEZmWFV3ekFWNmZuaHM1bTc2aUk?oc=5",
-      "source": "Escudo Digital",
-      "publishedAt": "2026-12-29T18:37:59.000Z",
-      "latestAt": "2026-12-29T18:37:59.000Z",
-      "firstSeenAt": "2026-12-29T18:40:49.203Z",
-      "outlets": 1,
-      "outletNames": [
-        "Escudo Digital"
-      ],
-      "score": 1
-    },
-    {
-      "id": "d43d27676691",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "European supermarkets face cyber threats as hackers take control of intelligent freezers, leading to food spoilage",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUnRFc3RsQkhlbUptS0xNc2tOTy1KbHg1alFiQkNyVW9wSWFvdzVlX3F0V0EzaDFGZ0lTZUFiQzJSejczUGhUZjhBS3VMc2k1Qm9CZ0VhbWJ2RDAyWFJwQ0xDaFFBWWtmb01KeC1uUWtJbEJnR0IteHJiQ2xpeDQ0MDhxbml4eVRCVC0zZDVla3JUa3lqQW9XMXpSSV9Kc1dVdXBKcUlLVjJHV0x3eXA0Q1dCdnNXeVJBTldEeGZxcjlfT1FwWUJ2ZFVIQWhFemVHVjIwZXh0akE1TExPNndqbnUwUE5IN3YyZ3c0MkR4ZjVxQQ?oc=5",
-      "source": "Cape Times",
-      "publishedAt": "2026-12-29T18:32:13.000Z",
-      "latestAt": "2026-12-29T18:32:13.000Z",
-      "firstSeenAt": "2026-12-29T18:40:49.203Z",
-      "outlets": 1,
-      "outletNames": [
-        "Cape Times"
       ],
       "score": 1
     },
