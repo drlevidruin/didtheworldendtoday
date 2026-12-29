@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-29T22:41:34.357Z",
+  "buildTime": "2026-12-29T22:56:34.888Z",
   "etDate": "2026-12-29",
-  "etStamp": "2026-12-29 17:41 ET",
+  "etStamp": "2026-12-29 17:56 ET",
   "score": 48,
   "fired": [
     "flights",
@@ -35,17 +35,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 985,
-  "lastSuccessAt": "2026-12-29T22:41:34.357Z",
+  "headlinesRead": 1190,
+  "lastSuccessAt": "2026-12-29T22:56:34.888Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 47,
+    "hacks": 50,
     "earth": 8,
-    "grid": 17,
-    "weather": 8,
+    "grid": 16,
+    "weather": 7,
+    "flights": 4,
     "germs": 4,
     "internet": 4,
-    "flights": 5,
     "space": 2,
     "ai": 1,
     "markets": 1,
@@ -172,57 +172,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 898,
+      "count": 884,
       "error": null,
-      "lastOkAt": "2026-12-29T22:41:34.357Z"
+      "lastOkAt": "2026-12-29T22:56:34.888Z"
     },
     "bing": {
-      "ok": false,
-      "count": 0,
-      "error": "4 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
-      "lastOkAt": "2026-12-29T22:26:31.223Z"
+      "ok": true,
+      "count": 269,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-29T22:56:34.888Z"
     },
     "gdelt": {
-      "ok": true,
-      "count": 50,
-      "error": "rate limited (HTTP 429)",
+      "ok": false,
+      "count": 0,
+      "error": "timeout",
       "lastOkAt": "2026-12-29T22:41:34.357Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-29T22:41:34.357Z"
+      "lastOkAt": "2026-12-29T22:56:34.888Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T22:41:34.357Z"
+      "lastOkAt": "2026-12-29T22:56:34.888Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T22:41:34.357Z"
+      "lastOkAt": "2026-12-29T22:56:34.888Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T22:41:34.357Z"
+      "lastOkAt": "2026-12-29T22:56:34.888Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T22:41:34.357Z"
+      "lastOkAt": "2026-12-29T22:56:34.888Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T22:41:34.357Z"
+      "lastOkAt": "2026-12-29T22:56:34.888Z"
     },
     "x": {
       "ok": true,
@@ -235,13 +235,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T22:41:34.357Z"
+      "lastOkAt": "2026-12-29T22:56:34.888Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T22:41:34.357Z"
+      "lastOkAt": "2026-12-29T22:56:34.888Z"
     }
   },
   "stories": [
@@ -470,6 +470,24 @@
       "score": 2.23
     },
     {
+      "id": "fe3d260408f3",
+      "cat": "flights",
+      "kind": "news",
+      "title": "US grounds flights carrying IRGC members and associates in Thailand, Bessent says",
+      "url": "https://www.iranintl.com/en/202612294338",
+      "source": "Iran International",
+      "publishedAt": "2026-12-29T14:01:00.000Z",
+      "latestAt": "2026-12-29T22:50:00.000Z",
+      "firstSeenAt": "2026-12-29T22:41:34.357Z",
+      "outlets": 3,
+      "outletNames": [
+        "JFeed",
+        "Iran International",
+        "Breakingthenews.net"
+      ],
+      "score": 2.21
+    },
+    {
       "id": "f854800d4f8e",
       "cat": "weather",
       "kind": "news",
@@ -505,23 +523,6 @@
       "score": 1.86
     },
     {
-      "id": "da4922cd4283",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Power back after Lubbock County experiences widespread outage",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3lLdG9YUGJUV1dBRE5OeFpzUkl4WEJQVVZSbzlleHNFeWN6WVZxVWY0c3JxS0lKRHlQZ2l5THhaS2JDWG9Za0Q2M21ValNGNG1mWFdEbXZqcExvZHNBMnJYYXBDWVpNWGN2RmNmLVJqNU91NE5iVkYtTXZndWlWVFVfTXVWQlJqd18xZWJULXpFMjVCZlNLeDRDbDlBOG5ZQzFfMNIBqgFBVV95cUxPSXRSTUhmbUVqMHBjLTl6bEwxeV9FY2pJUzlCcS1RRV9XNmhqNVlsR0dXOGlhc1BPVE5VMzVmVFdPMVM1OUJOaEJic1BuYW1teVg0aXQxWkhiU1NaXzcxSHY1Y1lNS0dld1VXV3Jsb3gxZmlBeXJ2U3JvMlptUVp3Qzl2MVFsR0dyV1UwOV9vMHRRSFhNOTZmbEt0OWRjSUpyeV9SbFpIaDZaZw?oc=5",
-      "source": "KLBK",
-      "publishedAt": "2026-12-29T02:12:02.000Z",
-      "latestAt": "2026-12-29T02:12:02.000Z",
-      "firstSeenAt": "2026-12-29T07:43:37.314Z",
-      "outlets": 2,
-      "outletNames": [
-        "KLBK",
-        "KLBK | KAMC | EverythingLubbock.com"
-      ],
-      "score": 1.82
-    },
-    {
       "id": "60d23fd6924f",
       "cat": "hacks",
       "kind": "news",
@@ -540,50 +541,46 @@
       "score": 3.12
     },
     {
-      "id": "e6066322f0c6",
+      "id": "80287757b771",
       "cat": "hacks",
       "kind": "news",
-      "title": "Standard Chartered Restores Online Banking, Says Outage Was Not a Cybersecurity Issue",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTFJEWmNTVmwzdEFzcllwbTVYWlA2ODBRaXY3QUIycUdVaFNRVHdhVUhCSk5RRUJ4cmYwZkpMYXJUNEJYYU91Q01nYlZqMDFQY0YxQmNHQlpPYThDU1lIUmhYQUhCbGU4MzlsSlRwU0M1ZUtOMVp0RUlsa2tPZzByci1FRlBNbjZDVWxuWTBTZmxOcU40YzFicUpxZDFOV2Ftek1ETGJlXzNfaXRYcnY3Nzc1RktXZkZxQ2U0Smo1QVdGTlI4dlE1d01MMWtUS29lWlcxOHhtRHRKYS0wSGpweg?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-28T23:51:11.000Z",
-      "latestAt": "2026-12-29T20:01:40.000Z",
-      "firstSeenAt": "2026-12-29T22:41:34.357Z",
-      "outlets": 14,
-      "outletNames": [
-        "TradingView",
-        "Finimize",
-        "The Star",
-        "The Edge Singapore",
-        "Investing.com",
-        "Livemint",
-        "Times Now",
-        "MLQ.ai",
-        "The Online Citizen",
-        "AskTraders.com",
-        "Profit by Pakistan Today",
-        "Reuters",
-        "https://internationalfinance.com/",
-        "BW Businessworld"
-      ],
-      "score": 2.98
-    },
-    {
-      "id": "117eb509243e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Data of millions of France property-owners stolen in cyberattack: specialized site",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYW96VVVKc0xaNTJmMEZzSlNYLTdxVkdKY2FtMlM0N3UxOHEtWFBqeDZyRUJQeDY0Q3J3T01RSGdMZ1AzVFBSNzhLSzdCc2o5amttcmhwakx1X1RubS1CdWNfSzRsRDJ0bk4wUS1scXVGVXZIWUJBSlF5XzhUYzZWSWhPcmtWZFRPSzdmMGkxVkN5UUsyWFFlSzRySnRFeWNaZjR5bDRPekhOVkV3WGRUTklNaUxsWTZUVkNMaA?oc=5",
-      "source": "Arab News",
-      "publishedAt": "2026-12-29T20:48:15.000Z",
-      "latestAt": "2026-12-29T21:45:00.000Z",
-      "firstSeenAt": "2026-12-29T20:56:29.729Z",
+      "title": "HKMA overnight lending to banks hits record after lender outage",
+      "url": "https://www.businesstimes.com.sg/international/hkma-overnight-lending-banks-hits-record-after-lender-outage",
+      "source": "The Business Times",
+      "publishedAt": "2026-12-29T08:18:00.000Z",
+      "latestAt": "2026-12-29T11:05:25.000Z",
+      "firstSeenAt": "2026-12-29T11:54:36.092Z",
       "outlets": 2,
       "outletNames": [
-        "Arab News",
-        "The Straits Times"
+        "Bloomberg",
+        "The Business Times"
       ],
-      "score": 2.79
+      "score": 2.63
+    },
+    {
+      "id": "163f1e1cfa7f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source": "Bleeping Computer",
+      "publishedAt": "2026-12-29T03:01:00.000Z",
+      "latestAt": "2026-12-29T19:04:43.000Z",
+      "firstSeenAt": "2026-12-29T18:55:47.465Z",
+      "outlets": 6,
+      "outletNames": [
+        "Bleeping Computer",
+        "The Washington Post",
+        "ABC News",
+        "Yahoo",
+        "ABC News - Breaking News, Latest News and Videos",
+        "Hindustan Times"
+      ],
+      "trending": 500,
+      "trendTerm": "state emergencies following cyber attacks",
+      "score": 2.63,
+      "quiet": true,
+      "quietReason": "headline mentions flood"
     },
     {
       "id": "0a206588fd43",
@@ -655,6 +652,23 @@
         "NewsBytes"
       ],
       "score": 1.99
+    },
+    {
+      "id": "da4922cd4283",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Power back after Lubbock County experiences widespread outage",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3lLdG9YUGJUV1dBRE5OeFpzUkl4WEJQVVZSbzlleHNFeWN6WVZxVWY0c3JxS0lKRHlQZ2l5THhaS2JDWG9Za0Q2M21ValNGNG1mWFdEbXZqcExvZHNBMnJYYXBDWVpNWGN2RmNmLVJqNU91NE5iVkYtTXZndWlWVFVfTXVWQlJqd18xZWJULXpFMjVCZlNLeDRDbDlBOG5ZQzFfMNIBqgFBVV95cUxPSXRSTUhmbUVqMHBjLTl6bEwxeV9FY2pJUzlCcS1RRV9XNmhqNVlsR0dXOGlhc1BPVE5VMzVmVFdPMVM1OUJOaEJic1BuYW1teVg0aXQxWkhiU1NaXzcxSHY1Y1lNS0dld1VXV3Jsb3gxZmlBeXJ2U3JvMlptUVp3Qzl2MVFsR0dyV1UwOV9vMHRRSFhNOTZmbEt0OWRjSUpyeV9SbFpIaDZaZw?oc=5",
+      "source": "KLBK",
+      "publishedAt": "2026-12-29T02:12:02.000Z",
+      "latestAt": "2026-12-29T02:12:02.000Z",
+      "firstSeenAt": "2026-12-29T07:43:37.314Z",
+      "outlets": 2,
+      "outletNames": [
+        "KLBK",
+        "KLBK | KAMC | EverythingLubbock.com"
+      ],
+      "score": 1.82
     },
     {
       "id": "c6121fe54655",
@@ -826,65 +840,6 @@
       "score": 1.35
     },
     {
-      "id": "552697489dd6",
-      "cat": "flights",
-      "kind": "news",
-      "title": "International Airport grounds flights after US attack on Cuba",
-      "url": "https://www.express.co.uk/news/world/2277587/international-airport-grounds-flights-us",
-      "source": "express.co.uk",
-      "publishedAt": "2026-12-29T00:33:00.000Z",
-      "latestAt": "2026-12-29T03:15:00.000Z",
-      "firstSeenAt": "2026-12-29T22:41:34.357Z",
-      "outlets": 2,
-      "outletNames": [
-        "Daily Express",
-        "express.co.uk"
-      ],
-      "score": 1.26
-    },
-    {
-      "id": "80287757b771",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "HKMA overnight lending to banks hits record after lender outage",
-      "url": "https://www.businesstimes.com.sg/international/hkma-overnight-lending-banks-hits-record-after-lender-outage",
-      "source": "The Business Times",
-      "publishedAt": "2026-12-29T08:18:00.000Z",
-      "latestAt": "2026-12-29T11:05:25.000Z",
-      "firstSeenAt": "2026-12-29T11:54:36.092Z",
-      "outlets": 2,
-      "outletNames": [
-        "Bloomberg",
-        "The Business Times"
-      ],
-      "score": 2.63
-    },
-    {
-      "id": "163f1e1cfa7f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "source": "Bleeping Computer",
-      "publishedAt": "2026-12-29T03:01:00.000Z",
-      "latestAt": "2026-12-29T19:04:43.000Z",
-      "firstSeenAt": "2026-12-29T18:55:47.465Z",
-      "outlets": 6,
-      "outletNames": [
-        "Bleeping Computer",
-        "The Washington Post",
-        "ABC News",
-        "Yahoo",
-        "ABC News - Breaking News, Latest News and Videos",
-        "Hindustan Times"
-      ],
-      "trending": 500,
-      "trendTerm": "state emergencies following cyber attacks",
-      "score": 2.63,
-      "quiet": true,
-      "quietReason": "headline mentions flood"
-    },
-    {
       "id": "3077e07b6bfd",
       "cat": "hacks",
       "kind": "news",
@@ -901,6 +856,24 @@
         "https://internationalfinance.com/"
       ],
       "score": 2.53
+    },
+    {
+      "id": "70435ca83e6b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "RI court calendars suspended through Monday after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOHNOdzQ2b1pxYTFIdU4zQlRWNjMzblRQR2VJWXVnckE1TGt0UEZteUNicXZKSEdDcDBVbS1ITUFiR2ZHcS0yc3RqWmc5N2txMVo2eWZ2bkg0X1BObGhUaWVMcmxFY0x6SFpPWUp5Z0ZCVjJLWGFRdlVMT1BrcDBNT0JPSlMwLVdWQjU2VXFsUmUtcnliaTlpMlZmeEVWOHNabXNPbjRJa21PWC00MDM00gG0AUFVX3lxTE1TTWNrZEItTHIzZkZnQncxQUVhVkZyN01paTRfVkhfVWZzbXZtU3p1bDlXVTVlSElCUVJ2dmRRZFJHVTVDVnh1bGNYR29lNlBRSUx4WHNrUzBndTZYTU5wYmk1V1pBYjhLbHpvTEVCbVVCM3FNU2JZalR2NG0yemdCV2VxYW9LT0t2NUNIblJLRHloZlNxLXF4NnNPZExXVFlKemh0TzZQMjFHN2pvanFNSVRpZg?oc=5",
+      "source": "WPRI.com",
+      "publishedAt": "2026-12-29T20:10:17.000Z",
+      "latestAt": "2026-12-29T21:17:33.000Z",
+      "firstSeenAt": "2026-12-29T22:07:36.731Z",
+      "outlets": 3,
+      "outletNames": [
+        "WPRI.com",
+        "Yahoo",
+        "AOL.com"
+      ],
+      "score": 2.5
     },
     {
       "id": "8b198978cf75",
@@ -920,6 +893,23 @@
       "score": 2.42
     },
     {
+      "id": "117eb509243e",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Data of millions of France property-owners stolen in cyberattack: Monitor",
+      "url": "https://www.straitstimes.com/world/europe/data-of-millions-of-france-property-owners-stolen-in-cyberattack-monitor",
+      "source": "The Straits Times",
+      "publishedAt": "2026-12-29T07:45:00.000Z",
+      "latestAt": "2026-12-29T21:45:00.000Z",
+      "firstSeenAt": "2026-12-29T20:56:29.729Z",
+      "outlets": 2,
+      "outletNames": [
+        "Arab News",
+        "The Straits Times"
+      ],
+      "score": 2.18
+    },
+    {
       "id": "76ef36b02f4e",
       "cat": "hacks",
       "kind": "news",
@@ -935,6 +925,23 @@
         "SecurityBrief UK"
       ],
       "score": 2
+    },
+    {
+      "id": "ae3fc7867289",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Connecticut unemployment cyberattack raises concerns about data security as system remains offline",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPMEdqWktFa2dOdU9WS2YzdmNpaERNVkNQZ1V6RXVHSFN1TGh3ZWNrTGI0cWRpcTZfbXNpNGFoV0hzZzY2MzB1cVY1NEpBdndMa3lPVVBKNUNGSzFIMU9ReEowTy15N25FR3VKcDFtamY0NjBXU2E0S29ZRk83QWphSGtJcFpsM0RfaUppdngtNjNPUkJoMjY4ekx1My1hMnJqTnJtX1g1eDFJSF9NMVlfczFlMVB0ckJNNmF5ell2WkFuYzRia3RuUmRuV1dMSnlqd05aMzg4WUxFNlVFNU5vOW1uYm9lWEMxbGkxNnN1ZWh4TEdHQ0lBUlVYU3hNb2R4blVFV0h3dnE0bDJUdVZRd1pMNkZkNW5zLXZ4VEp6NUVsekNh?oc=5",
+      "source": "fox61.com",
+      "publishedAt": "2026-12-29T21:24:00.000Z",
+      "latestAt": "2026-12-29T21:24:35.000Z",
+      "firstSeenAt": "2026-12-29T21:41:24.483Z",
+      "outlets": 2,
+      "outletNames": [
+        "fox61.com",
+        "Yahoo"
+      ],
+      "score": 1.99
     },
     {
       "id": "d8c30729df7e",
@@ -1005,23 +1012,6 @@
       "score": 1.98
     },
     {
-      "id": "70435ca83e6b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "RI court calendars suspended through Monday after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOHNOdzQ2b1pxYTFIdU4zQlRWNjMzblRQR2VJWXVnckE1TGt0UEZteUNicXZKSEdDcDBVbS1ITUFiR2ZHcS0yc3RqWmc5N2txMVo2eWZ2bkg0X1BObGhUaWVMcmxFY0x6SFpPWUp5Z0ZCVjJLWGFRdlVMT1BrcDBNT0JPSlMwLVdWQjU2VXFsUmUtcnliaTlpMlZmeEVWOHNabXNPbjRJa21PWC00MDM00gG0AUFVX3lxTE1TTWNrZEItTHIzZkZnQncxQUVhVkZyN01paTRfVkhfVWZzbXZtU3p1bDlXVTVlSElCUVJ2dmRRZFJHVTVDVnh1bGNYR29lNlBRSUx4WHNrUzBndTZYTU5wYmk1V1pBYjhLbHpvTEVCbVVCM3FNU2JZalR2NG0yemdCV2VxYW9LT0t2NUNIblJLRHloZlNxLXF4NnNPZExXVFlKemh0TzZQMjFHN2pvanFNSVRpZg?oc=5",
-      "source": "WPRI.com",
-      "publishedAt": "2026-12-29T20:10:17.000Z",
-      "latestAt": "2026-12-29T21:17:33.000Z",
-      "firstSeenAt": "2026-12-29T22:07:36.731Z",
-      "outlets": 2,
-      "outletNames": [
-        "WPRI.com",
-        "Yahoo"
-      ],
-      "score": 1.93
-    },
-    {
       "id": "8b7e0a0b52ff",
       "cat": "hacks",
       "kind": "news",
@@ -1039,6 +1029,23 @@
       "score": 1.86
     },
     {
+      "id": "a9291e59ad9a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "MN Department of Revenue: Data breach could impact 20,000 taxpayers",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWl9CWHFIU1UwaU9lRkw0alpYMDYxUjdvdkEyQ1p0blNicjhhbktuaDBlUVE5M3hUN19wTGNldlJhSXB1cHlGS3MwUXUxS1VqMVViMld2YUV2VXZsS1V2NW9teHZUTHJscDdYbE5HR19WanEwV3Z4TXJjSUdsVDBUNkhHMjg?oc=5",
+      "source": "Pioneer Press",
+      "publishedAt": "2026-12-29T18:25:47.000Z",
+      "latestAt": "2026-12-29T20:25:17.000Z",
+      "firstSeenAt": "2026-12-29T22:56:34.888Z",
+      "outlets": 2,
+      "outletNames": [
+        "Pioneer Press",
+        "Brainerd Dispatch"
+      ],
+      "score": 1.85
+    },
+    {
       "id": "04f95c154992",
       "cat": "grid",
       "kind": "news",
@@ -1054,23 +1061,6 @@
         "CP24"
       ],
       "score": 1.85
-    },
-    {
-      "id": "1bdc222515a1",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Central Maryland noreaster leaves 14 , 000 without power",
-      "url": "https://www.wbaltv.com/article/central-maryland-dec-28-noreaster-power-outages-bge/74805427",
-      "source": "wbaltv.com",
-      "publishedAt": "2026-12-28T23:30:00.000Z",
-      "latestAt": "2026-12-29T03:54:13.000Z",
-      "firstSeenAt": "2026-12-29T04:23:37.894Z",
-      "outlets": 2,
-      "outletNames": [
-        "wbaltv.com",
-        "Baltimore Sun"
-      ],
-      "score": 1.84
     },
     {
       "id": "3c2d38f52c0d",
@@ -1190,6 +1180,23 @@
         "Facebook"
       ],
       "score": 1.7
+    },
+    {
+      "id": "96f170066ad0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyber attacks are a question of 'when, not if', expert warns",
+      "url": "https://www.yahoo.com/news/world/articles/cyber-attacks-not-expert-warns-213905954.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-29T13:39:00.000Z",
+      "latestAt": "2026-12-29T21:39:00.000Z",
+      "firstSeenAt": "2026-12-29T22:56:34.888Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "BBC"
+      ],
+      "score": 1.69
     },
     {
       "id": "903dd2507724",
@@ -1605,18 +1612,18 @@
       "score": 1.19
     },
     {
-      "id": "fe3d260408f3",
-      "cat": "flights",
+      "id": "5edf7cfea9af",
+      "cat": "hacks",
       "kind": "news",
-      "title": "Bessent: IRGC Members Stranded in Phuket After Flights Grounded",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa0NUNGdfQ3pTRThVQmhTajJQd3VEbTB5M1Q1R1BUMjNUdUFZbldWVjZZUUhHb1lqX05qbThrWlRzcm9OVm83ZHlSZWZDSmgxbjVQem9CQWVNOFJabFZEVGdURWw3aVlpVFRhZU5UYmZHMGsxaUgyTGRoWENSN0NVdTVISXFNcG9HNk5vX05fUjU0S0pvX1VsMktKWHE0dFVnWkluSA?oc=5",
-      "source": "JFeed",
-      "publishedAt": "2026-12-29T22:34:37.000Z",
-      "latestAt": "2026-12-29T22:34:37.000Z",
-      "firstSeenAt": "2026-12-29T22:41:34.357Z",
+      "title": "Ridgewood reveals 'cyberattack' by 'threat actors' caused shutdown",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObXN6QUpjaEFVWE1Wem9MNlV4WVNpZE85cDViRXBDVlpEakpkQVB3ZXU5NGY2cEU2TkhDTllpZmJWRG9BTlVzMzZ0c3NOdnRNbWpyLTg4VExxU01FaUtRTjJWLWpCRVdBNVhOakt1elY4U09oaVBOZ3Q4ckhjS0xBZ3pOWHM0UUlYZlpzNVhSTF8tYTBZUWd0UldCaDZwSDNIcWptcGZ4QTd0M2JUN1RaWHRlU3JqRlVLRXFxSDRXZUVsUzlTM2JKNTBpQmtDcFNTdGJCVFhKMko?oc=5",
+      "source": "Bergen Record",
+      "publishedAt": "2026-12-29T22:39:00.000Z",
+      "latestAt": "2026-12-29T22:39:00.000Z",
+      "firstSeenAt": "2026-12-29T22:56:34.888Z",
       "outlets": 1,
       "outletNames": [
-        "JFeed"
+        "Bergen Record"
       ],
       "score": 1
     },
@@ -1633,22 +1640,6 @@
       "outlets": 1,
       "outletNames": [
         "kare11.com"
-      ],
-      "score": 1
-    },
-    {
-      "id": "06f7e99aeda0",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Inside the 2026 derecho: Lake County, Indiana's recovery from weeks-long outages",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwUjYzOVZEUUhGU3MxN0pIQlgxNk14dTRiUUhHaWF0eTRaSzdSR0lXbHA5M2R5eFl3NFdGQTdUTHNGVk5iMzU1QzlCcGdtVjJBQ096cnZRZzVSUnZSZjYzRWFuQlVKZ9IBa0FVX3lxTE1HYVAxVmF6cEk4TTk4U0RBZ3N5QTNib0dKeUZ2VnJTSWFvQTRpZEh5XzR0VVV6NlA4aDlXV3BRVy1uT2NIYXlWRlNHLVRpMnVPMm05MHVPQjkwUVVwNW5Ja1FVQkF5aVhuZG5R?oc=5",
-      "source": "FOX 32 Chicago",
-      "publishedAt": "2026-12-29T22:13:19.000Z",
-      "latestAt": "2026-12-29T22:13:19.000Z",
-      "firstSeenAt": "2026-12-29T22:26:31.223Z",
-      "outlets": 1,
-      "outletNames": [
-        "FOX 32 Chicago"
       ],
       "score": 1
     },
@@ -1713,22 +1704,6 @@
       "outlets": 1,
       "outletNames": [
         "TAPinto"
-      ],
-      "score": 1
-    },
-    {
-      "id": "ae3fc7867289",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Connecticut unemployment cyberattack raises concerns about data security as system remains offline",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPMEdqWktFa2dOdU9WS2YzdmNpaERNVkNQZ1V6RXVHSFN1TGh3ZWNrTGI0cWRpcTZfbXNpNGFoV0hzZzY2MzB1cVY1NEpBdndMa3lPVVBKNUNGSzFIMU9ReEowTy15N25FR3VKcDFtamY0NjBXU2E0S29ZRk83QWphSGtJcFpsM0RfaUppdngtNjNPUkJoMjY4ekx1My1hMnJqTnJtX1g1eDFJSF9NMVlfczFlMVB0ckJNNmF5ell2WkFuYzRia3RuUmRuV1dMSnlqd05aMzg4WUxFNlVFNU5vOW1uYm9lWEMxbGkxNnN1ZWh4TEdHQ0lBUlVYU3hNb2R4blVFV0h3dnE0bDJUdVZRd1pMNkZkNW5zLXZ4VEp6NUVsekNh?oc=5",
-      "source": "fox61.com",
-      "publishedAt": "2026-12-29T21:24:00.000Z",
-      "latestAt": "2026-12-29T21:24:00.000Z",
-      "firstSeenAt": "2026-12-29T21:41:24.483Z",
-      "outlets": 1,
-      "outletNames": [
-        "fox61.com"
       ],
       "score": 1
     },
@@ -1941,6 +1916,22 @@
         "SSBCrack"
       ],
       "score": 1
+    },
+    {
+      "id": "7b431087a9c3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Residents wait for CTDOL filing system to come back online following cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakZnN2czZkpoSmkyeGhHNDluUFI0Qm9GRkg4SE9QMkxCLVFKcDhhUW5teldvYnRiVjZHSWU3eFg3NnpsaWd3RTJSLVh1WnBJTllBY1Fhd01Pay1NdlBYWUNTMHZBOTNxanZzSVhOelF1V1dYTjBrU3VZeDV0aHEyZU5TUFJjSnpSQ1hCQ2w5bVB6cXZCWnU3VC1rNmxNS2JJemZvVy0tM3dTWkE4WXQxbFQ0c0haem9sbGJJ0gHAAUFVX3lxTE5yZU02SnlqeWZmbXhVRDBMdTNvMmlOdXhUWFMzbUFrN0ZGenJSQ1FZdEowTFBDS2ZZR2tEQloxVTFRa3Bmd0JlTG1ObGlXY0haLWl0Z2V6TmFvd095dlNZYkdpeXgxcElDRjhZMVBXcGp0SkZGc1plSXYtaUdKaXFiekZjMnpUM180THVGdVVXWUdLaTRiMy01ay1waVMwWjNKOHFob0VFRjE5ak1FdVpyN2VUSThCVE9wWGhwWXlLeQ?oc=5",
+      "source": "WTNH.com",
+      "publishedAt": "2026-12-29T22:38:19.000Z",
+      "latestAt": "2026-12-29T22:38:19.000Z",
+      "firstSeenAt": "2026-12-29T22:56:34.888Z",
+      "outlets": 1,
+      "outletNames": [
+        "WTNH.com"
+      ],
+      "score": 0.99
     },
     {
       "id": "4ee4e22b5039",
