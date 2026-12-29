@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-29T20:26:12.881Z",
+  "buildTime": "2026-12-29T20:41:12.071Z",
   "etDate": "2026-12-29",
-  "etStamp": "2026-12-29 15:26 ET",
+  "etStamp": "2026-12-29 15:41 ET",
   "score": 48,
   "fired": [
     "flights",
@@ -40,14 +40,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1125,
-  "lastSuccessAt": "2026-12-29T20:26:12.881Z",
+  "headlinesRead": 505,
+  "lastSuccessAt": "2026-12-29T20:41:12.071Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
-    "hacks": 49,
-    "earth": 8,
+    "hacks": 51,
     "grid": 17,
+    "earth": 6,
     "weather": 6,
     "germs": 4,
     "internet": 4,
@@ -176,57 +176,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 837,
-      "error": null,
-      "lastOkAt": "2026-12-29T20:26:12.881Z"
+      "count": 210,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 3 of 26 queries)",
+      "lastOkAt": "2026-12-29T20:41:12.071Z"
     },
     "bing": {
       "ok": true,
-      "count": 253,
-      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-29T20:26:12.881Z"
+      "count": 260,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-29T20:41:12.071Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-29T16:55:30.859Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-29T20:26:12.881Z"
+      "lastOkAt": "2026-12-29T20:41:12.071Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:26:12.881Z"
+      "lastOkAt": "2026-12-29T20:41:12.071Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:26:12.881Z"
+      "lastOkAt": "2026-12-29T20:41:12.071Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:26:12.881Z"
+      "lastOkAt": "2026-12-29T20:41:12.071Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:26:12.881Z"
+      "lastOkAt": "2026-12-29T20:41:12.071Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:26:12.881Z"
+      "lastOkAt": "2026-12-29T20:41:12.071Z"
     },
     "x": {
       "ok": true,
@@ -239,13 +239,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T20:26:12.881Z"
+      "lastOkAt": "2026-12-29T20:41:12.071Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T20:26:12.881Z"
+      "lastOkAt": "2026-12-29T20:41:12.071Z"
     }
   },
   "stories": [
@@ -319,33 +319,6 @@
       ],
       "xUrl": "https://x.com/Reuters/status/2137969442566840817",
       "score": 4.26
-    },
-    {
-      "id": "7d7d9443d84f",
-      "cat": "earth",
-      "kind": "news",
-      "title": "3.7 magnitude earthquake hits Arabian Sea off Karwar coast, no tsunami threat: KSNDMC",
-      "url": "https://www.msn.com/en-in/news/other/37-magnitude-earthquake-hits-arabian-sea-off-karwar-coast-no-tsunami-threat-ksndmc/ar-AA2kvMDr",
-      "source": "Press Trust of India on MSN",
-      "publishedAt": "2026-12-28T20:38:00.000Z",
-      "latestAt": "2026-12-29T09:36:35.000Z",
-      "firstSeenAt": "2026-12-29T02:23:07.610Z",
-      "outlets": 10,
-      "outletNames": [
-        "The Bengaluru Live",
-        "Press Trust of India on MSN",
-        "Vartha Bharati",
-        "Udayavani",
-        "BusinessLine",
-        "Deccan Chronicle",
-        "Newspoint on MSN",
-        "The Siasat Daily",
-        "Mangalore Today",
-        "Outlook India"
-      ],
-      "score": 3.91,
-      "quiet": true,
-      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "6ff00bc3d700",
@@ -537,23 +510,41 @@
       "score": 1.99
     },
     {
+      "id": "a14f6d4379ca",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Home Run Inn Sausage and Pepperoni Pizza Recalled For Plastic",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd2w5NmhnWmRya1kxUjNLcVpyQ3dOZ0ZWWjFpdWNwcHZkaVQ3NmlwMW5ZVHc2SmZYZHlaZmhIWXp3QkRpRFJocFZadjZxaTdfUzV0eWp2QUJYN2NWSEJuOE1iQUFGM3NHRk02eFlrOFVocTd5Yk1JVUJKdHM5OHhlSTNndmxXSm5wTW9qUE1Hc3hPLS0xMHoyY1RfTENnRG04bE5F?oc=5",
+      "source": "Food Poisoning Bulletin",
+      "publishedAt": "2026-12-29T14:04:26.000Z",
+      "latestAt": "2026-12-29T15:23:00.000Z",
+      "firstSeenAt": "2026-12-29T18:11:07.084Z",
+      "outlets": 2,
+      "outletNames": [
+        "Food Poisoning Bulletin",
+        "WAND"
+      ],
+      "score": 1.86
+    },
+    {
       "id": "197afe961fe6",
       "cat": "hacks",
       "kind": "news",
       "title": "Slovak government office hit by cyberattack, basic services unaffected",
       "url": "https://www.msn.com/en-us/news/other/slovak-government-office-hit-by-cyberattack-basic-services-unaffected/ar-AA2kz7CA",
       "source": "Reuters on MSN",
-      "publishedAt": "2026-12-29T11:44:24.000Z",
+      "publishedAt": "2026-12-29T11:44:00.000Z",
       "latestAt": "2026-12-29T20:16:13.000Z",
       "firstSeenAt": "2026-12-29T19:56:09.050Z",
-      "outlets": 4,
+      "outlets": 5,
       "outletNames": [
         "www.marketscreener.com",
         "StreetInsider",
         "Reuters on MSN",
-        "The Mighty 790 KFGO"
+        "The Mighty 790 KFGO",
+        "AOL"
       ],
-      "score": 2.59
+      "score": 2.87
     },
     {
       "id": "3077e07b6bfd",
@@ -649,23 +640,6 @@
         "cedarnews.net"
       ],
       "score": 1.99
-    },
-    {
-      "id": "a14f6d4379ca",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Home Run Inn Sausage and Pepperoni Pizza Recalled For Plastic",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd2w5NmhnWmRya1kxUjNLcVpyQ3dOZ0ZWWjFpdWNwcHZkaVQ3NmlwMW5ZVHc2SmZYZHlaZmhIWXp3QkRpRFJocFZadjZxaTdfUzV0eWp2QUJYN2NWSEJuOE1iQUFGM3NHRk02eFlrOFVocTd5Yk1JVUJKdHM5OHhlSTNndmxXSm5wTW9qUE1Hc3hPLS0xMHoyY1RfTENnRG04bE5F?oc=5",
-      "source": "Food Poisoning Bulletin",
-      "publishedAt": "2026-12-29T14:04:26.000Z",
-      "latestAt": "2026-12-29T15:23:00.000Z",
-      "firstSeenAt": "2026-12-29T18:11:07.084Z",
-      "outlets": 2,
-      "outletNames": [
-        "Food Poisoning Bulletin",
-        "WAND"
-      ],
-      "score": 1.86
     },
     {
       "id": "da4922cd4283",
@@ -851,6 +825,22 @@
       "score": 1.2
     },
     {
+      "id": "20af10e38a4f",
+      "cat": "earth",
+      "kind": "news",
+      "title": "USGS Cameras Captured Record-Setting Kīlauea Volcanic Eruption",
+      "url": "https://petapixel.com/2026/12/29/usgs-cameras-captured-record-setting-kilauea-volcanic-eruption/",
+      "source": "PetaPixel",
+      "publishedAt": "2026-12-29T09:30:00.000Z",
+      "latestAt": "2026-12-29T09:30:00.000Z",
+      "firstSeenAt": "2026-12-29T18:11:07.084Z",
+      "outlets": 1,
+      "outletNames": [
+        "PetaPixel"
+      ],
+      "score": 1.2
+    },
+    {
       "id": "8b198978cf75",
       "cat": "hacks",
       "kind": "news",
@@ -883,6 +873,23 @@
         "SecurityBrief UK"
       ],
       "score": 2
+    },
+    {
+      "id": "d8c30729df7e",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Enbridge Gas Ohio Data Breach Exposed Social Security Numbers",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQb2xiX0FaRXJjSnVEQU1XdWkweFl1WGc3dm05dmJtM0MyMW4wUFUtOHg4LTFZcDZrQU1CdVlmaFlQQkNyazhaR1B1REV6NHJVZTg2VUZkRm5GR3VIX2ZaTXJFUzNwM3JRSjlMYktYTVFzdw?oc=5",
+      "source": "Claim Depot",
+      "publishedAt": "2026-12-29T18:24:13.000Z",
+      "latestAt": "2026-12-29T20:29:02.000Z",
+      "firstSeenAt": "2026-12-29T18:40:49.203Z",
+      "outlets": 2,
+      "outletNames": [
+        "Claim Depot",
+        "Washington Examiner"
+      ],
+      "score": 1.99
     },
     {
       "id": "7277ac3b1977",
@@ -1404,22 +1411,6 @@
       "score": 1.21
     },
     {
-      "id": "20af10e38a4f",
-      "cat": "earth",
-      "kind": "news",
-      "title": "USGS Cameras Captured Record-Setting Kīlauea Volcanic Eruption",
-      "url": "https://petapixel.com/2026/12/29/usgs-cameras-captured-record-setting-kilauea-volcanic-eruption/",
-      "source": "PetaPixel",
-      "publishedAt": "2026-12-29T09:30:00.000Z",
-      "latestAt": "2026-12-29T09:30:00.000Z",
-      "firstSeenAt": "2026-12-29T18:11:07.084Z",
-      "outlets": 1,
-      "outletNames": [
-        "PetaPixel"
-      ],
-      "score": 1.2
-    },
-    {
       "id": "d297f5d72beb",
       "cat": "earth",
       "kind": "news",
@@ -1482,6 +1473,54 @@
         "CNET"
       ],
       "score": 1.19
+    },
+    {
+      "id": "2d47c412f405",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYWpfS2ZWQ0tqSHdydXpWQ2N0cm9XTUtzdmV6SDNvRWQwT2tPVS1oODQ5Z3dTRmxfZkRZaVBTRTJ3MXJBd3g3OUI1MXpZSWF6cmRiYjJ2QUlXbDl0Z0toQlJMVHlRRFo2ZGV2TDZPYmJzNExlVmo1aUhJQVY3UE5vTG9fa2plbXd2TlFFMDgzcUZwVmNQT3dFdkR4cm92ZFZPZlgxQVRKbkJlUQ?oc=5",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T20:36:45.000Z",
+      "latestAt": "2026-12-29T20:36:45.000Z",
+      "firstSeenAt": "2026-12-29T20:41:12.071Z",
+      "outlets": 1,
+      "outletNames": [
+        "BleepingComputer"
+      ],
+      "score": 1
+    },
+    {
+      "id": "70ca3bad2fd9",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "U of A hit by 'sophisticated cyberattack,' will take months to fully resolve, dean was told",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZW5ydmYtY1RLQUt1M1lSSFdhLVl1MkgxbGk0cmh2dVZaSFRGY204UjJxVDV0UkpyNklYSjhzWlNLZ1RDbzRWZEVxSjBhWFJwQmdwbmJFUlZOSFBNRnJ3R3ljSl8tLXZMVGFCR25mSGlyOVd0QU8wQ25jNGpFclpWWGZVSlFHNDgwUml6MEZaVkJwQUN3RnhldUQwbkJRQQ?oc=5",
+      "source": "Arizona Daily Star",
+      "publishedAt": "2026-12-29T20:30:00.000Z",
+      "latestAt": "2026-12-29T20:30:00.000Z",
+      "firstSeenAt": "2026-12-29T20:41:12.071Z",
+      "outlets": 1,
+      "outletNames": [
+        "Arizona Daily Star"
+      ],
+      "score": 1
+    },
+    {
+      "id": "02d649833122",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Thousands in Connecticut still waiting on unemployment checks after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVozV1RnNTd1cV8xZU9nbXlqblBPaEY5OWhmMldyaURGMGYzc2h3aFY5NmZFM2V1YTR5aTVZU0RBOGc1VjA0eEJpMURCVjlkbi05Vjg3TFJycHZlQlZpVTNzUjJsTlJKcllMQWhZQUlybk95blhYNmEzc0k4YUxpRFlscTZqOXluX1dEV01BTUJ5Z3VQUkcwNThUNmZsRmZwd01qZHJWUExldw?oc=5",
+      "source": "WFSB",
+      "publishedAt": "2026-12-29T20:27:00.000Z",
+      "latestAt": "2026-12-29T20:27:00.000Z",
+      "firstSeenAt": "2026-12-29T20:41:12.071Z",
+      "outlets": 1,
+      "outletNames": [
+        "WFSB"
+      ],
+      "score": 1
     },
     {
       "id": "955ce15323c7",
@@ -1744,22 +1783,6 @@
       "score": 1
     },
     {
-      "id": "d8c30729df7e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Enbridge Gas Ohio Data Breach Exposed Social Security Numbers",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQb2xiX0FaRXJjSnVEQU1XdWkweFl1WGc3dm05dmJtM0MyMW4wUFUtOHg4LTFZcDZrQU1CdVlmaFlQQkNyazhaR1B1REV6NHJVZTg2VUZkRm5GR3VIX2ZaTXJFUzNwM3JRSjlMYktYTVFzdw?oc=5",
-      "source": "Claim Depot",
-      "publishedAt": "2026-12-29T18:24:13.000Z",
-      "latestAt": "2026-12-29T18:24:13.000Z",
-      "firstSeenAt": "2026-12-29T18:40:49.203Z",
-      "outlets": 1,
-      "outletNames": [
-        "Claim Depot"
-      ],
-      "score": 1
-    },
-    {
       "id": "4ddb296a52f8",
       "cat": "germs",
       "kind": "news",
@@ -1902,38 +1925,6 @@
         "CircleID"
       ],
       "score": 1
-    },
-    {
-      "id": "3355b33d79fd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Banner Health portal down amid denial it's related to UA cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV25hLUVvZ041bnRRSnB3TjVlejk5SlM4YUpJRUNBZTg5TFFPOUZ4YURibW9jVVNqcGZTYU1wNFFhTHZEcTk3TTZra2J5SUdvNmZWMEZMd2NiQmJLTlJEX2VzeWdpcVN3alJHMEN2WlBVTmQtcWZjRy1MUjE4WXdJZVVjR0JDQU82Umt0eWZjSFBSa2s4UUNlVEFNODUtelYxX29MVzhn?oc=5",
-      "source": "Arizona Daily Star",
-      "publishedAt": "2026-12-29T20:05:22.000Z",
-      "latestAt": "2026-12-29T20:05:22.000Z",
-      "firstSeenAt": "2026-12-29T20:26:12.881Z",
-      "outlets": 1,
-      "outletNames": [
-        "Arizona Daily Star"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "59943cb3a908",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Kilauea Erupts With 200-Meter Lava Fountains in Hawaii",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fU1VxaDNWdHNuWi1fd3RMckFIU0kzWTVDSkdmRGQ1UnA2UlYwaVA5cEhUUmNiTURJaWhwck5rOVNkOFdiUEpQZ3ZpX1A4TkJ1aTNnVHpCZ0VKOXRBS3dkRXl5UkptQUJoY05DSGl6eEpWdw?oc=5",
-      "source": "JFeed",
-      "publishedAt": "2026-12-29T19:56:00.000Z",
-      "latestAt": "2026-12-29T19:56:00.000Z",
-      "firstSeenAt": "2026-12-29T20:26:12.881Z",
-      "outlets": 1,
-      "outletNames": [
-        "JFeed"
-      ],
-      "score": 0.99
     },
     {
       "id": "4ee4e22b5039",
