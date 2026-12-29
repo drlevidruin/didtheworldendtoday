@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-29T18:11:07.084Z",
+  "buildTime": "2026-12-29T18:25:43.883Z",
   "etDate": "2026-12-29",
-  "etStamp": "2026-12-29 13:11 ET",
+  "etStamp": "2026-12-29 13:25 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -41,18 +41,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1213,
-  "lastSuccessAt": "2026-12-29T18:11:07.084Z",
+  "headlinesRead": 795,
+  "lastSuccessAt": "2026-12-29T18:25:43.883Z",
   "rollingFallback": false,
   "cats": {
     "earth": 7,
-    "hacks": 41,
+    "hacks": 40,
     "flights": 7,
     "grid": 20,
     "weather": 6,
     "markets": 4,
     "germs": 6,
-    "internet": 4,
+    "internet": 5,
     "space": 2,
     "sun": 2,
     "animals": 1
@@ -161,11 +161,13 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Northern California Sikh temple shooting leaves 1 dead, 5 injured"
+      ]
     },
     "holdUntil": null,
     "reason": null
@@ -177,57 +179,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 906,
-      "error": null,
-      "lastOkAt": "2026-12-29T18:11:07.084Z"
+      "count": 488,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 19 of 26 queries)",
+      "lastOkAt": "2026-12-29T18:25:43.883Z"
     },
     "bing": {
       "ok": true,
       "count": 271,
       "error": null,
-      "lastOkAt": "2026-12-29T18:11:07.084Z"
+      "lastOkAt": "2026-12-29T18:25:43.883Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-29T16:55:30.859Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2026-12-29T18:11:07.084Z"
+      "lastOkAt": "2026-12-29T18:25:43.883Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T18:11:07.084Z"
+      "lastOkAt": "2026-12-29T18:25:43.883Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T18:11:07.084Z"
+      "lastOkAt": "2026-12-29T18:25:43.883Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T18:11:07.084Z"
+      "lastOkAt": "2026-12-29T18:25:43.883Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T18:11:07.084Z"
+      "lastOkAt": "2026-12-29T18:25:43.883Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T18:11:07.084Z"
+      "lastOkAt": "2026-12-29T18:25:43.883Z"
     },
     "x": {
       "ok": true,
@@ -240,13 +242,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T18:11:07.084Z"
+      "lastOkAt": "2026-12-29T18:25:43.883Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T18:11:07.084Z"
+      "lastOkAt": "2026-12-29T18:25:43.883Z"
     }
   },
   "stories": [
@@ -278,7 +280,7 @@
       "url": "https://www.msn.com/en-ca/news/other/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach/ar-AA2kx3an",
       "source": "Reuters on MSN",
       "publishedAt": "2026-12-29T00:21:00.000Z",
-      "latestAt": "2026-12-29T17:44:10.000Z",
+      "latestAt": "2026-12-29T18:11:00.000Z",
       "firstSeenAt": "2026-12-29T14:55:19.428Z",
       "outlets": 32,
       "outletNames": [
@@ -482,14 +484,15 @@
       "publishedAt": "2026-12-29T07:45:00.000Z",
       "latestAt": "2026-12-29T15:46:00.000Z",
       "firstSeenAt": "2026-12-29T15:59:01.550Z",
-      "outlets": 4,
+      "outlets": 5,
       "outletNames": [
         "KIMT",
         "KWWL News 7",
         "WJRT ABC12",
-        "WKOW"
+        "WKOW",
+        "KEZI"
       ],
-      "score": 2.59
+      "score": 2.87
     },
     {
       "id": "25ca43ec051c",
@@ -1632,6 +1635,22 @@
       "score": 1.19
     },
     {
+      "id": "59668476f441",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Spotify sees users reporting issues, offers fix",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pWWxCQ0h3QmZBRVlqVXNzMkphYk5KdHNjRXN1c2E0OFU0VGZMcVo2MFJENzVMUzhKSnBMV2lDTlM1UFM4Rng2RjNHeXR6TmJBN0JGaFg1QUpFc3hERW43X20zSjRfQQ?oc=5",
+      "source": "Mashable",
+      "publishedAt": "2026-12-29T18:12:06.000Z",
+      "latestAt": "2026-12-29T18:12:06.000Z",
+      "firstSeenAt": "2026-12-29T18:25:43.883Z",
+      "outlets": 1,
+      "outletNames": [
+        "Mashable"
+      ],
+      "score": 1
+    },
+    {
       "id": "3915a5d27cde",
       "cat": "hacks",
       "kind": "news",
@@ -1852,22 +1871,6 @@
       "outlets": 1,
       "outletNames": [
         "The Next Web"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2fbfeecf95d0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5",
-      "source": "WSJ",
-      "publishedAt": "2026-12-29T15:31:25.000Z",
-      "latestAt": "2026-12-29T15:31:25.000Z",
-      "firstSeenAt": "2026-12-29T15:40:15.752Z",
-      "outlets": 1,
-      "outletNames": [
-        "WSJ"
       ],
       "score": 1
     },
