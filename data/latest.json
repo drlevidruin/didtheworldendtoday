@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-29T23:11:38.240Z",
+  "buildTime": "2026-12-29T23:26:42.049Z",
   "etDate": "2026-12-29",
-  "etStamp": "2026-12-29 18:11 ET",
+  "etStamp": "2026-12-29 18:26 ET",
   "score": 48,
   "fired": [
     "flights",
@@ -35,13 +35,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1199,
-  "lastSuccessAt": "2026-12-29T23:11:38.240Z",
+  "headlinesRead": 969,
+  "lastSuccessAt": "2026-12-29T23:26:42.049Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 50,
+    "hacks": 52,
     "earth": 8,
-    "grid": 16,
+    "grid": 14,
     "weather": 7,
     "flights": 4,
     "germs": 4,
@@ -167,80 +167,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 885,
-      "error": null,
-      "lastOkAt": "2026-12-29T23:11:38.240Z"
+      "count": 656,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 23 of 26 queries)",
+      "lastOkAt": "2026-12-29T23:26:42.049Z"
     },
     "bing": {
       "ok": true,
-      "count": 275,
+      "count": 276,
       "error": null,
-      "lastOkAt": "2026-12-29T23:11:38.240Z"
+      "lastOkAt": "2026-12-29T23:26:42.049Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-29T22:41:34.357Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2026-12-29T23:11:38.240Z"
+      "lastOkAt": "2026-12-29T23:26:42.049Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T23:11:38.240Z"
+      "lastOkAt": "2026-12-29T23:26:42.049Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T23:11:38.240Z"
+      "lastOkAt": "2026-12-29T23:26:42.049Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T23:11:38.240Z"
+      "lastOkAt": "2026-12-29T23:26:42.049Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T23:11:38.240Z"
+      "lastOkAt": "2026-12-29T23:26:42.049Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T23:11:38.240Z"
+      "lastOkAt": "2026-12-29T23:26:42.049Z"
     },
     "x": {
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T23:11:38.240Z"
+      "lastOkAt": "2026-12-29T23:11:38.240Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T23:11:38.240Z"
+      "lastOkAt": "2026-12-29T23:26:42.049Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T23:11:38.240Z"
+      "lastOkAt": "2026-12-29T23:26:42.049Z"
     }
   },
   "stories": [
@@ -404,7 +405,7 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb05qUnhDTUJRYXBMV0hvVFJRblNiUnJ3VTZUWlJfXzY0RXRueDZPSzhfemd3Ui1YcmlxRk42MU9ZajBUNWxrdFRZdklYN3JzSVN2VkZuRkJORVZQY3NCajJXOU1FLW9sMzBXQlo2S04xWTg4VDRJZ2lFSkh4QTBvZFpFUDR0djZYbndoVkJJQVo3OGwzRUZwYzZpQUZINnE0M2Z6MzA5bEI5NklrMGpoOW9GamRkRVdUdU1JcHhB?oc=5",
       "source": "WJLA",
       "publishedAt": "2026-12-29T17:10:54.000Z",
-      "latestAt": "2026-12-29T17:18:16.000Z",
+      "latestAt": "2026-12-29T22:50:21.000Z",
       "firstSeenAt": "2026-12-29T17:25:53.482Z",
       "outlets": 3,
       "outletNames": [
@@ -621,24 +622,6 @@
       "score": 2.16
     },
     {
-      "id": "90e9299188e7",
-      "cat": "grid",
-      "kind": "news",
-      "title": "N.J. live power outage tracker: Thousands still without power after nor’easter",
-      "url": "https://www.nj.com/weather/2026/12/nj-live-power-outage-tracker-thousands-still-without-power-after-noreaster.html",
-      "source": "NJ.com",
-      "publishedAt": "2026-12-28T23:23:00.000Z",
-      "latestAt": "2026-12-29T12:58:33.000Z",
-      "firstSeenAt": "2026-12-29T12:39:40.650Z",
-      "outlets": 3,
-      "outletNames": [
-        "NJ.com",
-        "Yahoo",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 2.01
-    },
-    {
       "id": "c45eb1465088",
       "cat": "earth",
       "kind": "news",
@@ -654,6 +637,23 @@
         "NewsBytes"
       ],
       "score": 1.99
+    },
+    {
+      "id": "04f95c154992",
+      "cat": "grid",
+      "kind": "news",
+      "title": "More than 100,000 Quebec households without power during winter storm",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZlF0M3N3a0t3V0xTblVxdU9OLUdnU2ZNNy0xQkZOZF9nd2Z0ZURuNlZfS2JjTWJHTHhiLXp0a196TnpjbjhDcW13Nzc5MS1UMUZNNS1YZzNZZ281VDRrWThVd0JYeXBFYlRwclZjenZkWkdJREUyRDdGbTFHVS1ldDFvNHZyQkJwRTM2d292eDNsUmdtcjBsR2JTN1ROWnlGOWtBQTBUN1lBa0tpanJEN1hTZk93VVB0TmRWaDJtUQ?oc=5",
+      "source": "CTV News",
+      "publishedAt": "2026-12-29T11:20:29.000Z",
+      "latestAt": "2026-12-29T13:57:58.000Z",
+      "firstSeenAt": "2026-12-29T15:55:17.571Z",
+      "outlets": 2,
+      "outletNames": [
+        "CTV News",
+        "CP24"
+      ],
+      "score": 1.85
     },
     {
       "id": "da4922cd4283",
@@ -1032,23 +1032,6 @@
       "score": 1.86
     },
     {
-      "id": "04f95c154992",
-      "cat": "grid",
-      "kind": "news",
-      "title": "More than 100,000 Quebec households without power during winter storm",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZlF0M3N3a0t3V0xTblVxdU9OLUdnU2ZNNy0xQkZOZF9nd2Z0ZURuNlZfS2JjTWJHTHhiLXp0a196TnpjbjhDcW13Nzc5MS1UMUZNNS1YZzNZZ281VDRrWThVd0JYeXBFYlRwclZjenZkWkdJREUyRDdGbTFHVS1ldDFvNHZyQkJwRTM2d292eDNsUmdtcjBsR2JTN1ROWnlGOWtBQTBUN1lBa0tpanJEN1hTZk93VVB0TmRWaDJtUQ?oc=5",
-      "source": "CTV News",
-      "publishedAt": "2026-12-29T11:20:29.000Z",
-      "latestAt": "2026-12-29T13:57:58.000Z",
-      "firstSeenAt": "2026-12-29T15:55:17.571Z",
-      "outlets": 2,
-      "outletNames": [
-        "CTV News",
-        "CP24"
-      ],
-      "score": 1.85
-    },
-    {
       "id": "3c2d38f52c0d",
       "cat": "hacks",
       "kind": "news",
@@ -1081,6 +1064,23 @@
         "Adigitalboom.com"
       ],
       "score": 1.73
+    },
+    {
+      "id": "d895cc82e483",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-most-225325657.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-29T14:53:00.000Z",
+      "latestAt": "2026-12-29T22:44:30.000Z",
+      "firstSeenAt": "2026-12-29T23:11:38.240Z",
+      "outlets": 2,
+      "outletNames": [
+        "Stocktwits",
+        "Yahoo Finance"
+      ],
+      "score": 1.72
     },
     {
       "id": "ae3fc7867289",
@@ -1209,7 +1209,7 @@
       "url": "https://www.msn.com/en-us/news/other/thousands-without-power-as-another-storm-hits-maine/ar-AA2khY4J",
       "source": "WABI-TV on MSN",
       "publishedAt": "2026-12-29T08:11:03.000Z",
-      "latestAt": "2026-12-29T09:02:07.000Z",
+      "latestAt": "2026-12-29T15:23:00.000Z",
       "firstSeenAt": "2026-12-29T17:25:53.482Z",
       "outlets": 2,
       "outletNames": [
@@ -1340,23 +1340,6 @@
       "score": 1.51
     },
     {
-      "id": "8ae3e89902bd",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Over 100K without power in Mass. as nor’easter moves out, snow moves in",
-      "url": "https://www.masslive.com/weather/2026/12/over-100k-without-power-in-mass-as-noreaster-moves-out-snow-moves-in.html",
-      "source": "MassLive",
-      "publishedAt": "2026-12-28T23:26:00.000Z",
-      "latestAt": "2026-12-29T12:26:00.000Z",
-      "firstSeenAt": "2026-12-29T14:25:07.190Z",
-      "outlets": 2,
-      "outletNames": [
-        "MassLive",
-        "Yahoo"
-      ],
-      "score": 1.5
-    },
-    {
       "id": "d07d91ccb2b1",
       "cat": "hacks",
       "kind": "news",
@@ -1468,6 +1451,22 @@
         "ET CIO"
       ],
       "score": 1.33
+    },
+    {
+      "id": "3848527fe4d0",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Data Breach Affects Millions of Telegram Users",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMMFoxbGowTUVsVTk3MTZvREVXOFhzZDU0WTNWTUpEdmhYNEhpbUtURW5Jb1c3Zl9oZmVZSGhVSGZUbEFLbUgwSl9JUWdHV04xcjNj0gFTQVVfeXFMUEwwWjFsajBNRWxVOTcxNm9ERVc4WHNkNTRZM1ZNSkR2aFg0SGltS1RFbklvVzdmX2hmZVlIaFVIZlRsQUttSDBKX0lRZ0dXTjFyM2M?oc=5",
+      "source": "CISO Mag",
+      "publishedAt": "2026-12-29T19:37:46.000Z",
+      "latestAt": "2026-12-29T19:37:46.000Z",
+      "firstSeenAt": "2026-12-29T23:26:42.049Z",
+      "outlets": 1,
+      "outletNames": [
+        "CISO Mag"
+      ],
+      "score": 1.31
     },
     {
       "id": "06057e1a2876",
@@ -1615,6 +1614,22 @@
       "score": 1.19
     },
     {
+      "id": "ec4423883958",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Woodstock utility customers' information accessed in cyberattack on city's software provider, online payments down",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbnp1WS00ZjJlQVE2OTVTUUNNS2x5eEJrY0NlZDU4MFU3cjFZUW5TVU55WTVReDI2TjhCUmpDTVpSclphellyLU5HeEdUVkl0LWgzZjRDZVhuZGYxTXNCMUh1dHNfOThOQnMxQnh2Vi14RFpEZG1rNE5JeFhVWEd1OHhuT1k3NkNKZUhYazZnQUZUYzlRbnFWUWtBQS0zaG9rNVRTbVBLbHdVU3FUVktpQkliMWNwQ2xhNWJoVVpYN0gyN0w1MUhXSXMwR1F6cDFwZ0RGNTBoVE0tQzZ4S29MN25BUEFlZWlOOHVpSmhnQQ?oc=5",
+      "source": "Lake and McHenry County Scanner",
+      "publishedAt": "2026-12-29T23:15:08.000Z",
+      "latestAt": "2026-12-29T23:15:08.000Z",
+      "firstSeenAt": "2026-12-29T23:26:42.049Z",
+      "outlets": 1,
+      "outletNames": [
+        "Lake and McHenry County Scanner"
+      ],
+      "score": 1
+    },
+    {
       "id": "5edf7cfea9af",
       "cat": "hacks",
       "kind": "news",
@@ -1659,22 +1674,6 @@
       "outlets": 1,
       "outletNames": [
         "Arizona Daily Star"
-      ],
-      "score": 1
-    },
-    {
-      "id": "9ac1c2824d43",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Tennessee Aquarium confirms attempted cyberattack, online hacker group takes credit",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT3ZLa0g0UVBKZjJqZmVlcElXcUFqaWNjOGl4R2JTR3JmSDB4Q0xWTWNqWXo5S015Z2VSMjV5LTUyemhJQnU1eG9Xc3JFYUZYU2NtSk5JbjhScnNBUDg0RkVYRDY1YkcyakxpQjUyeC13Sk0ybHVtUlBlZkpPMUo3VG1oakFXdzlvR0M2c3h4QTNyaGt1ZTVpaDlFZU9qbkJnNXk5SFByS1NXbktVdmcxTjNNUUxoOGZwdTJvNQ?oc=5",
-      "source": "Chattanooga Times Free Press",
-      "publishedAt": "2026-12-29T21:55:22.000Z",
-      "latestAt": "2026-12-29T21:55:22.000Z",
-      "firstSeenAt": "2026-12-29T22:07:36.731Z",
-      "outlets": 1,
-      "outletNames": [
-        "Chattanooga Times Free Press"
       ],
       "score": 1
     },
@@ -1921,18 +1920,18 @@
       "score": 1
     },
     {
-      "id": "d895cc82e483",
+      "id": "7b431087a9c3",
       "cat": "hacks",
       "kind": "news",
-      "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSDhqYll0NWQ0YTRvbGN1UVV5S2M1Z29UME9leXBZekNaTUdGSDhlUGlUSTBKSTU4bnB2WmQxaTgwR3Z1LWRzV2tiZGdzZmpHY3QxZWhNVDZQY2FsVldQV1lhVjc2Rmh0cUpJcU14aVIxaFRzWjR1SmxDcEwyTUJzbzhqZ2ZBbGhJTmlIZnR5SUdUNVVUWW5HVmgxdWk4cmh5Uk1NazhvVUEyUUhYV2dWYmxXYnJqdFR6RE5HWWdqRVZVYU5lZHFYNzhBTVp5enJWY1pJS2NjSFhES2ZlSWRNSzYtR1RjWWVIUU9uY2tCd1I1bHJHVXNfN1gzVXF3QndJcGIxblEycWhtZw?oc=5",
-      "source": "Stocktwits",
-      "publishedAt": "2026-12-29T22:44:30.000Z",
-      "latestAt": "2026-12-29T22:44:30.000Z",
-      "firstSeenAt": "2026-12-29T23:11:38.240Z",
+      "title": "Residents wait for CTDOL filing system to come back online following cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakZnN2czZkpoSmkyeGhHNDluUFI0Qm9GRkg4SE9QMkxCLVFKcDhhUW5teldvYnRiVjZHSWU3eFg3NnpsaWd3RTJSLVh1WnBJTllBY1Fhd01Pay1NdlBYWUNTMHZBOTNxanZzSVhOelF1V1dYTjBrU3VZeDV0aHEyZU5TUFJjSnpSQ1hCQ2w5bVB6cXZCWnU3VC1rNmxNS2JJemZvVy0tM3dTWkE4WXQxbFQ0c0haem9sbGJJ0gHAAUFVX3lxTE5yZU02SnlqeWZmbXhVRDBMdTNvMmlOdXhUWFMzbUFrN0ZGenJSQ1FZdEowTFBDS2ZZR2tEQloxVTFRa3Bmd0JlTG1ObGlXY0haLWl0Z2V6TmFvd095dlNZYkdpeXgxcElDRjhZMVBXcGp0SkZGc1plSXYtaUdKaXFiekZjMnpUM180THVGdVVXWUdLaTRiMy01ay1waVMwWjNKOHFob0VFRjE5ak1FdVpyN2VUSThCVE9wWGhwWXlLeQ?oc=5",
+      "source": "WTNH.com",
+      "publishedAt": "2026-12-29T22:38:19.000Z",
+      "latestAt": "2026-12-29T22:38:19.000Z",
+      "firstSeenAt": "2026-12-29T23:26:42.049Z",
       "outlets": 1,
       "outletNames": [
-        "Stocktwits"
+        "WTNH.com"
       ],
       "score": 0.99
     },
