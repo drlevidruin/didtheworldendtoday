@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-29T20:41:12.071Z",
+  "buildTime": "2026-12-29T20:56:29.729Z",
   "etDate": "2026-12-29",
-  "etStamp": "2026-12-29 15:41 ET",
-  "score": 48,
+  "etStamp": "2026-12-29 15:56 ET",
+  "score": 54,
   "fired": [
     "flights",
     "hacks",
     "internet",
+    "space",
     "earth",
     "grid",
     "germs",
@@ -20,7 +21,7 @@
       "points": 6
     }
   ],
-  "change": -12,
+  "change": -6,
   "yesterday": {
     "date": "2026-12-28",
     "score": 60,
@@ -40,19 +41,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 505,
-  "lastSuccessAt": "2026-12-29T20:41:12.071Z",
+  "headlinesRead": 1212,
+  "lastSuccessAt": "2026-12-29T20:56:29.729Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
-    "hacks": 51,
-    "grid": 17,
-    "earth": 6,
+    "hacks": 49,
+    "earth": 7,
+    "grid": 16,
     "weather": 6,
     "germs": 4,
     "internet": 4,
+    "ai": 1,
     "markets": 2,
-    "space": 2,
+    "space": 3,
     "sun": 2,
     "animals": 1
   },
@@ -171,81 +173,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 210,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 3 of 26 queries)",
-      "lastOkAt": "2026-12-29T20:41:12.071Z"
+      "count": 901,
+      "error": null,
+      "lastOkAt": "2026-12-29T20:56:29.729Z"
     },
     "bing": {
       "ok": true,
-      "count": 260,
-      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-29T20:41:12.071Z"
+      "count": 273,
+      "error": null,
+      "lastOkAt": "2026-12-29T20:56:29.729Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-29T16:55:30.859Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-29T20:41:12.071Z"
+      "lastOkAt": "2026-12-29T20:56:29.729Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:41:12.071Z"
+      "lastOkAt": "2026-12-29T20:56:29.729Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:41:12.071Z"
+      "lastOkAt": "2026-12-29T20:56:29.729Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:41:12.071Z"
+      "lastOkAt": "2026-12-29T20:56:29.729Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:41:12.071Z"
+      "lastOkAt": "2026-12-29T20:56:29.729Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-29T20:41:12.071Z"
+      "lastOkAt": "2026-12-29T20:56:29.729Z"
     },
     "x": {
       "ok": true,
-      "count": 0,
+      "count": 3,
       "error": null,
-      "lastOkAt": "2026-12-29T19:41:18.123Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-29T20:56:29.729Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T20:41:12.071Z"
+      "lastOkAt": "2026-12-29T20:56:29.729Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-29T20:41:12.071Z"
+      "lastOkAt": "2026-12-29T20:56:29.729Z"
     }
   },
   "stories": [
@@ -280,7 +281,7 @@
       "url": "https://www.msn.com/en-ca/news/other/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach/ar-AA2kx3an",
       "source": "Reuters on MSN",
       "publishedAt": "2026-12-28T21:31:00.000Z",
-      "latestAt": "2026-12-29T19:30:26.000Z",
+      "latestAt": "2026-12-29T20:13:35.000Z",
       "firstSeenAt": "2026-12-29T14:55:19.428Z",
       "outlets": 32,
       "outletNames": [
@@ -321,25 +322,27 @@
       "score": 4.26
     },
     {
-      "id": "6ff00bc3d700",
-      "cat": "grid",
+      "id": "7d7d9443d84f",
+      "cat": "earth",
       "kind": "news",
-      "title": "Thousands without power on Vancouver Island and in Metro Vancouver",
-      "url": "https://www.pentictonherald.ca/news/national_news/article_2fa4284d-f79a-5b36-9e2b-b57379ca5b1d.html",
-      "source": "pentictonherald.ca",
-      "publishedAt": "2026-12-28T20:48:45.000Z",
-      "latestAt": "2026-12-28T22:15:00.000Z",
-      "firstSeenAt": "2026-12-28T20:52:14.522Z",
+      "title": "3.7 Magnitude Earthquake In Arabian Sea Off Karwar, No Tsunami Threat: KSNDMC",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWUtcGxMNVk3Um1pOWVkQURRV0lLZWM2anNBY3pGRHZrWl9XWXZ2d0pON3B6LU1qcGQ2MnNxNF9QOUp0c1hpUl9YNFFXc2hEZThDdEEyRVZSNUs4OVFBYnNrTE9PTGVWZUFoVWY1S0NFTGdCUFlTZXFkeEZOUDVPeW44OGctNU40akxmRFN2b2xYbjdYR0tXWVBRRQ?oc=5",
+      "source": "The Bengaluru Live",
+      "publishedAt": "2026-12-29T02:09:15.000Z",
+      "latestAt": "2026-12-29T09:36:35.000Z",
+      "firstSeenAt": "2026-12-29T02:23:07.610Z",
       "outlets": 6,
       "outletNames": [
-        "The Lethbridge Herald",
-        "Medicine Hat News",
-        "Yahoo News Canada",
-        "CTV News",
-        "thecanadianpressnews.ca",
-        "pentictonherald.ca"
+        "The Bengaluru Live",
+        "Vartha Bharati",
+        "BusinessLine",
+        "Outlook India",
+        "Mangalore Today",
+        "Udayavani"
       ],
-      "score": 3.58
+      "score": 3.57,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "sig:faa-stop:YUL:2026-12-28",
@@ -475,6 +478,24 @@
       "score": 2.23
     },
     {
+      "id": "0a206588fd43",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Thousands waking up without power in Massachusetts. See maps",
+      "url": "https://www.wickedlocal.com/story/weather/2026/12/29/massachusetts-power-outages-maps-thousands-without-power-today/93407632007/",
+      "source": "Wicked Local",
+      "publishedAt": "2026-12-29T04:23:00.000Z",
+      "latestAt": "2026-12-29T12:23:00.000Z",
+      "firstSeenAt": "2026-12-29T12:39:40.650Z",
+      "outlets": 3,
+      "outletNames": [
+        "Milford Daily News",
+        "Wicked Local",
+        "Yahoo"
+      ],
+      "score": 2.23
+    },
+    {
       "id": "f854800d4f8e",
       "cat": "weather",
       "kind": "news",
@@ -508,23 +529,6 @@
         "NewsBytes"
       ],
       "score": 1.99
-    },
-    {
-      "id": "a14f6d4379ca",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Home Run Inn Sausage and Pepperoni Pizza Recalled For Plastic",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd2w5NmhnWmRya1kxUjNLcVpyQ3dOZ0ZWWjFpdWNwcHZkaVQ3NmlwMW5ZVHc2SmZYZHlaZmhIWXp3QkRpRFJocFZadjZxaTdfUzV0eWp2QUJYN2NWSEJuOE1iQUFGM3NHRk02eFlrOFVocTd5Yk1JVUJKdHM5OHhlSTNndmxXSm5wTW9qUE1Hc3hPLS0xMHoyY1RfTENnRG04bE5F?oc=5",
-      "source": "Food Poisoning Bulletin",
-      "publishedAt": "2026-12-29T14:04:26.000Z",
-      "latestAt": "2026-12-29T15:23:00.000Z",
-      "firstSeenAt": "2026-12-29T18:11:07.084Z",
-      "outlets": 2,
-      "outletNames": [
-        "Food Poisoning Bulletin",
-        "WAND"
-      ],
-      "score": 1.86
     },
     {
       "id": "197afe961fe6",
@@ -589,24 +593,6 @@
       "quietReason": "headline mentions flood"
     },
     {
-      "id": "0a206588fd43",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Thousands waking up without power in Massachusetts. See maps",
-      "url": "https://www.wickedlocal.com/story/weather/2026/12/29/massachusetts-power-outages-maps-thousands-without-power-today/93407632007/",
-      "source": "Wicked Local",
-      "publishedAt": "2026-12-29T04:23:00.000Z",
-      "latestAt": "2026-12-29T12:23:00.000Z",
-      "firstSeenAt": "2026-12-29T12:39:40.650Z",
-      "outlets": 3,
-      "outletNames": [
-        "Milford Daily News",
-        "Wicked Local",
-        "Yahoo"
-      ],
-      "score": 2.23
-    },
-    {
       "id": "90e9299188e7",
       "cat": "grid",
       "kind": "news",
@@ -640,6 +626,40 @@
         "cedarnews.net"
       ],
       "score": 1.99
+    },
+    {
+      "id": "a14f6d4379ca",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Home Run Inn Sausage and Pepperoni Pizza Recalled For Plastic",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd2w5NmhnWmRya1kxUjNLcVpyQ3dOZ0ZWWjFpdWNwcHZkaVQ3NmlwMW5ZVHc2SmZYZHlaZmhIWXp3QkRpRFJocFZadjZxaTdfUzV0eWp2QUJYN2NWSEJuOE1iQUFGM3NHRk02eFlrOFVocTd5Yk1JVUJKdHM5OHhlSTNndmxXSm5wTW9qUE1Hc3hPLS0xMHoyY1RfTENnRG04bE5F?oc=5",
+      "source": "Food Poisoning Bulletin",
+      "publishedAt": "2026-12-29T14:04:26.000Z",
+      "latestAt": "2026-12-29T15:23:00.000Z",
+      "firstSeenAt": "2026-12-29T18:11:07.084Z",
+      "outlets": 2,
+      "outletNames": [
+        "Food Poisoning Bulletin",
+        "WAND"
+      ],
+      "score": 1.86
+    },
+    {
+      "id": "04f95c154992",
+      "cat": "grid",
+      "kind": "news",
+      "title": "More than 100,000 Quebec households without power during winter storm",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZlF0M3N3a0t3V0xTblVxdU9OLUdnU2ZNNy0xQkZOZF9nd2Z0ZURuNlZfS2JjTWJHTHhiLXp0a196TnpjbjhDcW13Nzc5MS1UMUZNNS1YZzNZZ281VDRrWThVd0JYeXBFYlRwclZjenZkWkdJREUyRDdGbTFHVS1ldDFvNHZyQkJwRTM2d292eDNsUmdtcjBsR2JTN1ROWnlGOWtBQTBUN1lBa0tpanJEN1hTZk93VVB0TmRWaDJtUQ?oc=5",
+      "source": "CTV News",
+      "publishedAt": "2026-12-29T11:20:29.000Z",
+      "latestAt": "2026-12-29T13:57:58.000Z",
+      "firstSeenAt": "2026-12-29T15:55:17.571Z",
+      "outlets": 2,
+      "outletNames": [
+        "CTV News",
+        "CP24"
+      ],
+      "score": 1.85
     },
     {
       "id": "da4922cd4283",
@@ -691,23 +711,6 @@
         "Livemint"
       ],
       "score": 1.73
-    },
-    {
-      "id": "8880c3b8090f",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Frozen Pizzas Recalled In MN Due To 'Possible Foreign Contamination'",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3lFQXYwRHo3d0hzXzRtbmk5cDVMTUx3bmUwcTRqdlphbmZhWlJtMEJ2NWM5TEQwTVlsQnJkS1ViSkFJRjBPcnJTbXR0eXVjWUsyVC1DV3I5WjdYUFdfUVFfMHFyQXNEYkJBYjlZcXRfVjJUd21MSmFPdk4yOEVqbWh3X05lUU1CSkdkVGE0akNVaklyQ2h4Rk5ySUFWZG_SAbgBQVVfeXFMTjdSMk5rR0Rxbzl4dFdpaFE0Ykp6MExHblBGdTMzUUN3UzVCTDF5ZkVGTTBRNTFQWTRQVVNrNnRnSjA2eDZTYTUyVEV0cnF0MDBVblB0WEJJUDlDcmc4blNOZjNrSGd5X3FVSUpMNUo1QmpQMTFCdXFoY1JFejhvTkJNcE9LTVRFS25KMzgxbjktdUdTWWdoZ3RMV3h3ZW13UkRsLU9XZVdRb25TdU5LWnV5YVEzclVRcg?oc=5",
-      "source": "Patch",
-      "publishedAt": "2026-12-28T20:48:09.000Z",
-      "latestAt": "2026-12-29T04:49:45.000Z",
-      "firstSeenAt": "2026-12-29T05:08:30.070Z",
-      "outlets": 2,
-      "outletNames": [
-        "Patch",
-        "cedarnews.net"
-      ],
-      "score": 1.72
     },
     {
       "id": "6173a8d25171",
@@ -941,23 +944,6 @@
         "The Hacker News"
       ],
       "score": 1.86
-    },
-    {
-      "id": "04f95c154992",
-      "cat": "grid",
-      "kind": "news",
-      "title": "More than 100,000 Quebec households without power during winter storm",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZlF0M3N3a0t3V0xTblVxdU9OLUdnU2ZNNy0xQkZOZF9nd2Z0ZURuNlZfS2JjTWJHTHhiLXp0a196TnpjbjhDcW13Nzc5MS1UMUZNNS1YZzNZZ281VDRrWThVd0JYeXBFYlRwclZjenZkWkdJREUyRDdGbTFHVS1ldDFvNHZyQkJwRTM2d292eDNsUmdtcjBsR2JTN1ROWnlGOWtBQTBUN1lBa0tpanJEN1hTZk93VVB0TmRWaDJtUQ?oc=5",
-      "source": "CTV News",
-      "publishedAt": "2026-12-29T11:20:29.000Z",
-      "latestAt": "2026-12-29T13:57:58.000Z",
-      "firstSeenAt": "2026-12-29T15:55:17.571Z",
-      "outlets": 2,
-      "outletNames": [
-        "CTV News",
-        "CP24"
-      ],
-      "score": 1.85
     },
     {
       "id": "3c2d38f52c0d",
@@ -1251,6 +1237,22 @@
       "score": 1.5
     },
     {
+      "id": "117eb509243e",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Data of millions of France property-owners stolen in cyberattack: specialized site",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYW96VVVKc0xaNTJmMEZzSlNYLTdxVkdKY2FtMlM0N3UxOHEtWFBqeDZyRUJQeDY0Q3J3T01RSGdMZ1AzVFBSNzhLSzdCc2o5amttcmhwakx1X1RubS1CdWNfSzRsRDJ0bk4wUS1scXVGVXZIWUJBSlF5XzhUYzZWSWhPcmtWZFRPSzdmMGkxVkN5UUsyWFFlSzRySnRFeWNaZjR5bDRPekhOVkV3WGRUTklNaUxsWTZUVkNMaA?oc=5",
+      "source": "Arab News",
+      "publishedAt": "2026-12-29T20:48:15.000Z",
+      "latestAt": "2026-12-29T20:48:15.000Z",
+      "firstSeenAt": "2026-12-29T20:56:29.729Z",
+      "outlets": 1,
+      "outletNames": [
+        "Arab News"
+      ],
+      "score": 1.4
+    },
+    {
       "id": "d07d91ccb2b1",
       "cat": "hacks",
       "kind": "news",
@@ -1475,6 +1477,38 @@
       "score": 1.19
     },
     {
+      "id": "f34ae08621e7",
+      "cat": "ai",
+      "kind": "x",
+      "title": "Anthropic, $ANT, is down 2.2% today at $150.81. Options traders have turned bearish on it. Net put premium is now +$5.9M while net call premium has dropped to -$32M, and put volume has led since abou…",
+      "url": "https://x.com/unusual_whales/status/2138015643043860640",
+      "source": "@unusual_whales on X",
+      "publishedAt": "2026-12-29T20:53:46.000Z",
+      "latestAt": "2026-12-29T20:53:46.000Z",
+      "firstSeenAt": "2026-12-29T20:56:29.729Z",
+      "outlets": 1,
+      "outletNames": [
+        "@unusual_whales on X"
+      ],
+      "score": 1
+    },
+    {
+      "id": "d517088a4c05",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "RI courts suspend calendars amid cyberattack fallout",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPREVidXExSDIxRkp0Zy0wWWRPV3ozRVpxX0VUZEVpeUM3bzh0MTh1RVV3aTk2ZTVfQ1ZHVXd6MFZ1by0xQzVGblZwMGlIT240UTY3T0dYYnhiZmU2NmxCZV9CZDhsS3FCck0wVXVpN1JVMXdacEJpZFhSSlJMRGFGWFVuX1NPbzNHeUdxaEJWNG1rTHU2TUFOVW9tZXFCYnlWSTNpRlNPa0hNNVRsdE05Nm04NXg2ZHptdVZyNFB1NzU2S0MxTVg3b3B0VHpsQQ?oc=5",
+      "source": "The Providence Journal",
+      "publishedAt": "2026-12-29T20:45:00.000Z",
+      "latestAt": "2026-12-29T20:45:00.000Z",
+      "firstSeenAt": "2026-12-29T20:56:29.729Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Providence Journal"
+      ],
+      "score": 1
+    },
+    {
       "id": "2d47c412f405",
       "cat": "hacks",
       "kind": "news",
@@ -1503,22 +1537,6 @@
       "outlets": 1,
       "outletNames": [
         "Arizona Daily Star"
-      ],
-      "score": 1
-    },
-    {
-      "id": "02d649833122",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Thousands in Connecticut still waiting on unemployment checks after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVozV1RnNTd1cV8xZU9nbXlqblBPaEY5OWhmMldyaURGMGYzc2h3aFY5NmZFM2V1YTR5aTVZU0RBOGc1VjA0eEJpMURCVjlkbi05Vjg3TFJycHZlQlZpVTNzUjJsTlJKcllMQWhZQUlybk95blhYNmEzc0k4YUxpRFlscTZqOXluX1dEV01BTUJ5Z3VQUkcwNThUNmZsRmZwd01qZHJWUExldw?oc=5",
-      "source": "WFSB",
-      "publishedAt": "2026-12-29T20:27:00.000Z",
-      "latestAt": "2026-12-29T20:27:00.000Z",
-      "firstSeenAt": "2026-12-29T20:41:12.071Z",
-      "outlets": 1,
-      "outletNames": [
-        "WFSB"
       ],
       "score": 1
     },
@@ -1815,54 +1833,6 @@
       "score": 1
     },
     {
-      "id": "3915a5d27cde",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Dunnes Stores Data Breach: Customers Warned Card Details May Be Stolen",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYWM1Z083MWVZcnVPQm1GYWZ6bmM3YVhwQW9KVjc3N29oem9Jci1pLUdSd29EcmhDZmllYkc0S2hUMlNHdkZBOG15S0ZkV3JVeTA5Zl9BM2N1bW5OeVRyZDVBTnVEQjlUcnJTMEpsY05tcG03cXhWSGhGeFpNaUIxTlJpSE9DcG9RcDFWZHcxTXdrMGo0SFFDcnM5TDJVMFN3VUZxeHFXWWhEWHc?oc=5",
-      "source": "Around Prague",
-      "publishedAt": "2026-12-29T18:04:49.000Z",
-      "latestAt": "2026-12-29T18:04:49.000Z",
-      "firstSeenAt": "2026-12-29T18:11:07.084Z",
-      "outlets": 1,
-      "outletNames": [
-        "Around Prague"
-      ],
-      "score": 1
-    },
-    {
-      "id": "abcfe7ff0294",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Comcast, Dish billing vendor suffers AI-powered cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81SXRIOGVHSlVMV2VUZ3lyRHd5ajZodHM1endqQWg0SU41UjA3ZGNjODlabzczRnR0S3V0cU9aQzQ5N1g5OXFGa29jeUdUU2hlVS1YRWZhUEVHV2JsZkFFWmZsN0s5Q2xUdVhVVnFNT1lPdjhNQmk4?oc=5",
-      "source": "TheDesk.net",
-      "publishedAt": "2026-12-29T18:01:59.000Z",
-      "latestAt": "2026-12-29T18:01:59.000Z",
-      "firstSeenAt": "2026-12-29T18:11:07.084Z",
-      "outlets": 1,
-      "outletNames": [
-        "TheDesk.net"
-      ],
-      "score": 1
-    },
-    {
-      "id": "eea983586246",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI-assisted cyberattack sparks regional conversations around cybersecurity",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWDI4OWxZMWZ5U0NIaU81WFI1UVg1eXBKaFlIN0VBTk8xZmJFQS1MY094dG5aVkc0aU9VckxsZmdDTFh5SllCQ1E5UmNTeWVhWlNlZmFqbnRFdENycHFGUHRfNnVMNVhIbEZxUUt3eXVYR1Vjcno4S1hiWG1IVTdEejVWU05LTE5qa21FZTk5WDdVMWRNUTkzbm80cm5jallVazlFS1NJRm9OaU5sa1NOeWV4MmU?oc=5",
-      "source": "The Bradford Era",
-      "publishedAt": "2026-12-29T17:48:45.000Z",
-      "latestAt": "2026-12-29T17:48:45.000Z",
-      "firstSeenAt": "2026-12-29T17:55:38.158Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Bradford Era"
-      ],
-      "score": 1
-    },
-    {
       "id": "5d6230845746",
       "cat": "markets",
       "kind": "news",
@@ -1927,6 +1897,22 @@
       "score": 1
     },
     {
+      "id": "d80beaa2e1b9",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Iowa detects 9th H5N1 case of 2026",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EOVRNanlsN2IzQ2VrLWoyN3lQWjdMeWhMTklsVHkzREVUMm1hc0NRWE1fUVlnVkxTTmk2ODlqRTBZTVdKUzZGTWotbUtqQ1pqZXJrSGtZRGl5T3UtNzN6dUdBeDFLaWIxSEFHNkp3SQ?oc=5",
+      "source": "High Plains Journal",
+      "publishedAt": "2026-12-29T20:32:24.000Z",
+      "latestAt": "2026-12-29T20:32:24.000Z",
+      "firstSeenAt": "2026-12-29T20:56:29.729Z",
+      "outlets": 1,
+      "outletNames": [
+        "High Plains Journal"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "4ee4e22b5039",
       "cat": "sun",
       "kind": "news",
@@ -1957,6 +1943,22 @@
         "Dailymotion on MSN"
       ],
       "score": 0.86
+    },
+    {
+      "id": "73e7f908b3e5",
+      "cat": "space",
+      "kind": "news",
+      "title": "Asteroid 2024 JN16 makes a close approach to Earth",
+      "url": "https://www.msn.com/en-us/science/astronomy/asteroid-2024-jn16-makes-a-close-approach-to-earth/vi-AA2kzmB5",
+      "source": "Space on MSN",
+      "publishedAt": "2026-12-29T12:10:00.000Z",
+      "latestAt": "2026-12-29T12:10:00.000Z",
+      "firstSeenAt": "2026-12-29T20:56:29.729Z",
+      "outlets": 1,
+      "outletNames": [
+        "Space on MSN"
+      ],
+      "score": 0.85
     },
     {
       "id": "01c085c3fb9d",
