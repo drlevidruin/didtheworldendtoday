@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-30T12:28:59.365Z",
+  "buildTime": "2026-12-30T12:43:53.263Z",
   "etDate": "2026-12-30",
-  "etStamp": "2026-12-30 07:28 ET",
+  "etStamp": "2026-12-30 07:43 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -41,8 +41,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1165,
-  "lastSuccessAt": "2026-12-30T12:28:59.365Z",
+  "headlinesRead": 536,
+  "lastSuccessAt": "2026-12-30T12:43:53.263Z",
   "rollingFallback": false,
   "cats": {
     "flights": 4,
@@ -174,20 +174,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 861,
-      "error": null,
-      "lastOkAt": "2026-12-30T12:28:59.365Z"
+      "count": 232,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 13 of 26 queries)",
+      "lastOkAt": "2026-12-30T12:43:53.263Z"
     },
     "bing": {
       "ok": true,
-      "count": 265,
+      "count": 266,
       "error": null,
-      "lastOkAt": "2026-12-30T12:28:59.365Z"
+      "lastOkAt": "2026-12-30T12:43:53.263Z"
     },
     "gdelt": {
       "ok": false,
@@ -199,55 +199,56 @@
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2026-12-30T12:28:59.365Z"
+      "lastOkAt": "2026-12-30T12:43:53.263Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T12:28:59.365Z"
+      "lastOkAt": "2026-12-30T12:43:53.263Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T12:28:59.365Z"
+      "lastOkAt": "2026-12-30T12:43:53.263Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T12:28:59.365Z"
+      "lastOkAt": "2026-12-30T12:43:53.263Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T12:28:59.365Z"
+      "lastOkAt": "2026-12-30T12:43:53.263Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T12:28:59.365Z"
+      "lastOkAt": "2026-12-30T12:43:53.263Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T12:28:59.365Z"
+      "lastOkAt": "2026-12-30T12:28:59.365Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-30T12:28:59.365Z"
+      "lastOkAt": "2026-12-30T12:43:53.263Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-30T12:28:59.365Z"
+      "lastOkAt": "2026-12-30T12:43:53.263Z"
     }
   },
   "stories": [
@@ -501,26 +502,6 @@
       "score": 2.09
     },
     {
-      "id": "a9291e59ad9a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Minnesota Department of Revenue: Data breach could impact 20,000 taxpayers",
-      "url": "https://www.grandforksherald.com/news/minnesota/minnesota-department-of-revenue-data-breach-could-impact-20-000-taxpayers",
-      "source": "Grand Forks Herald",
-      "publishedAt": "2026-12-29T12:40:00.000Z",
-      "latestAt": "2026-12-30T07:51:55.000Z",
-      "firstSeenAt": "2026-12-29T22:56:34.888Z",
-      "outlets": 5,
-      "outletNames": [
-        "Pioneer Press",
-        "Brainerd Dispatch",
-        "Grand Forks Herald",
-        "InForum",
-        "Red Lake Nation News"
-      ],
-      "score": 2.75
-    },
-    {
       "id": "ebcbff70b7e6",
       "cat": "hacks",
       "kind": "news",
@@ -559,6 +540,24 @@
         "Central Oregon Daily"
       ],
       "score": 2.73
+    },
+    {
+      "id": "1b42d53fa587",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "France Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQajNzZVlLOG9MNHRXWW5Pc3d5WmNaM0xlV1dzT3FxTHhKVi04RHpmM01oVEN6ZTliOVVMVzhQdzFzNUZ1YlozSjlIc2RVTmFNVUx3Zmc0QVBhS0dlSTFkQVhkN0stMUt3VUQtN3dVcUZ4U05WMkpGX0szRmU0ZU1EZ2dZOW9vQnkweXdtbGU1YjJjUU1Ub0pCNWM4Q2cydUpCdkpsYXRB?oc=5",
+      "source": "The Herald Journal",
+      "publishedAt": "2026-12-30T08:46:10.000Z",
+      "latestAt": "2026-12-30T08:46:30.000Z",
+      "firstSeenAt": "2026-12-30T09:13:21.365Z",
+      "outlets": 3,
+      "outletNames": [
+        "The Herald Journal",
+        "The Batesville Daily Guard",
+        "Goshen News"
+      ],
+      "score": 2.57
     },
     {
       "id": "49d414e652ab",
@@ -807,24 +806,6 @@
         "Avi-Go"
       ],
       "score": 1.11
-    },
-    {
-      "id": "1b42d53fa587",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "France Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQajNzZVlLOG9MNHRXWW5Pc3d5WmNaM0xlV1dzT3FxTHhKVi04RHpmM01oVEN6ZTliOVVMVzhQdzFzNUZ1YlozSjlIc2RVTmFNVUx3Zmc0QVBhS0dlSTFkQVhkN0stMUt3VUQtN3dVcUZ4U05WMkpGX0szRmU0ZU1EZ2dZOW9vQnkweXdtbGU1YjJjUU1Ub0pCNWM4Q2cydUpCdkpsYXRB?oc=5",
-      "source": "The Herald Journal",
-      "publishedAt": "2026-12-30T08:46:10.000Z",
-      "latestAt": "2026-12-30T08:46:30.000Z",
-      "firstSeenAt": "2026-12-30T09:13:21.365Z",
-      "outlets": 3,
-      "outletNames": [
-        "The Herald Journal",
-        "The Batesville Daily Guard",
-        "Goshen News"
-      ],
-      "score": 2.57
     },
     {
       "id": "fc973b8cf6d3",
@@ -1754,6 +1735,22 @@
       "outlets": 1,
       "outletNames": [
         "BusinessLine"
+      ],
+      "score": 1
+    },
+    {
+      "id": "d7b757f5c71c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Singapore Pools discloses data breach affecting 494,000 people",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1V0F3VU0wUXByZXVRUHdCZUFFeHNrdG9qU1RqT055QVEzcFNMZjlIRG5fZWhIQnBrVXc1WFM5NG5JM1d4MjVBS2VJZ3l3YkZjUXo1bVhGR2hZT09LTGl0OTJDaGk2WmlUd2NXNlVqdzZ1REpjZUpydXJmQQ?oc=5",
+      "source": "PRESS Insider",
+      "publishedAt": "2026-12-30T04:20:00.000Z",
+      "latestAt": "2026-12-30T04:20:00.000Z",
+      "firstSeenAt": "2026-12-30T04:27:28.359Z",
+      "outlets": 1,
+      "outletNames": [
+        "PRESS Insider"
       ],
       "score": 1
     },
