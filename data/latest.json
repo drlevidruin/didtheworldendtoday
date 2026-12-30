@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-30T09:13:21.365Z",
+  "buildTime": "2026-12-30T09:28:12.708Z",
   "etDate": "2026-12-30",
-  "etStamp": "2026-12-30 04:13 ET",
+  "etStamp": "2026-12-30 04:28 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -42,15 +42,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1158,
-  "lastSuccessAt": "2026-12-30T09:13:21.365Z",
+  "headlinesRead": 686,
+  "lastSuccessAt": "2026-12-30T09:28:12.708Z",
   "rollingFallback": false,
   "cats": {
     "flights": 4,
-    "hacks": 47,
+    "hacks": 46,
     "weather": 9,
     "internet": 7,
-    "grid": 13,
+    "grid": 14,
     "germs": 4,
     "space": 3,
     "earth": 4,
@@ -173,20 +173,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 859,
-      "error": null,
-      "lastOkAt": "2026-12-30T09:13:21.365Z"
+      "count": 385,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 9 of 26 queries)",
+      "lastOkAt": "2026-12-30T09:28:12.708Z"
     },
     "bing": {
       "ok": true,
-      "count": 260,
+      "count": 262,
       "error": null,
-      "lastOkAt": "2026-12-30T09:13:21.365Z"
+      "lastOkAt": "2026-12-30T09:28:12.708Z"
     },
     "gdelt": {
       "ok": false,
@@ -198,55 +198,56 @@
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-30T09:13:21.365Z"
+      "lastOkAt": "2026-12-30T09:28:12.708Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T09:13:21.365Z"
+      "lastOkAt": "2026-12-30T09:28:12.708Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T09:13:21.365Z"
+      "lastOkAt": "2026-12-30T09:28:12.708Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T09:13:21.365Z"
+      "lastOkAt": "2026-12-30T09:28:12.708Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T09:13:21.365Z"
+      "lastOkAt": "2026-12-30T09:28:12.708Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T09:13:21.365Z"
+      "lastOkAt": "2026-12-30T09:28:12.708Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T09:13:21.365Z"
+      "lastOkAt": "2026-12-30T09:13:21.365Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-30T09:13:21.365Z"
+      "lastOkAt": "2026-12-30T09:28:12.708Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-30T09:13:21.365Z"
+      "lastOkAt": "2026-12-30T09:28:12.708Z"
     }
   },
   "stories": [
@@ -909,6 +910,23 @@
       "score": 1.85
     },
     {
+      "id": "58f2987385fa",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Dallas County Power Outages — 74 Without Power",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TR1VlQ2VZWUowU2h5bVM1T2xydlo1b2E5a1Z4Y1RlaWxHMDBjcVdLNmJVQWRrNXI2QWhUMWJXejg1VGZYbi1yNTM3WjRjNVpoV0NNY21qR2RiLUdBOW84X3MtU1dod3hpU2dr?oc=5",
+      "source": "Electric Choice",
+      "publishedAt": "2026-12-30T02:20:38.000Z",
+      "latestAt": "2026-12-30T08:33:39.000Z",
+      "firstSeenAt": "2026-12-30T09:28:12.708Z",
+      "outlets": 2,
+      "outletNames": [
+        "Electric Choice",
+        "Southern Maryland News Net"
+      ],
+      "score": 1.76
+    },
+    {
       "id": "3bc58919baff",
       "cat": "hacks",
       "kind": "news",
@@ -1198,6 +1216,22 @@
         "Milwaukee Journal Sentinel"
       ],
       "score": 1.41
+    },
+    {
+      "id": "f429d86252cf",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "FTSE 100 Rises Towards Record High as Reckitt Gains, RS Group Falls 6% on Cyberattack Warning",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQajdnb0ZEaTdkYUxvb1RDSlhjbjZxMVJ1b3FoSHJWX2VUMzlKeE42TjVvZlZPbWdCQUhtMHNVWWdiTWExX0VkRUhWMzd4Mi0tVm10S2p6TVplTWNQUXNnYkxHTDVuVHNEWGlHQ0U1aVdnbmdGZ2xsSDlIOVFHa0xOWjhVSGxMMG8wRlQ3QzhaanQ1cUs3TkRxTTIyeWxzT2RJQnh4RTdHTGtFLVJQVG9Lc2VUNFVZMUtmRUZv?oc=5",
+      "source": "Share Talk",
+      "publishedAt": "2026-12-30T09:17:29.000Z",
+      "latestAt": "2026-12-30T09:17:29.000Z",
+      "firstSeenAt": "2026-12-30T09:28:12.708Z",
+      "outlets": 1,
+      "outletNames": [
+        "Share Talk"
+      ],
+      "score": 1.4
     },
     {
       "id": "0e8587324375",
@@ -1679,38 +1713,6 @@
       "outlets": 1,
       "outletNames": [
         "CamboJA News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "4971da224408",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "French National Assembly website hit by overnight cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRTVlNE1DSnpmT2xLaDRjMjdjSk1fUEFJRmdfWUU3N0d1RzF4RjVaUFdsLW56SW94b2tmbnB4OFRzTHltaGhnQzByWXFVZG00TW1jY0ptZVh0UnF0QVBSMkt2THJaN0VjU0RQcGZSQ1NPQ3RHdjN5WmlZLVNKR2dlUFJWaXE3V21Oa0xQRGFyOXRIZWxTZFhscTRINlkyWERLTTJHYlJ3dkVJMUJP?oc=5",
-      "source": "Riviera Radio",
-      "publishedAt": "2026-12-30T07:28:56.000Z",
-      "latestAt": "2026-12-30T07:28:56.000Z",
-      "firstSeenAt": "2026-12-30T07:43:10.567Z",
-      "outlets": 1,
-      "outletNames": [
-        "Riviera Radio"
-      ],
-      "score": 1
-    },
-    {
-      "id": "ea12e19a420f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Employees advised not to use U of A-owned desktops, laptops due to cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX0g4WG11NUl4U3E5cjg1d0FqQ0E2RFh2NkJ4empGU1ZYTElrRkt6cm9YY2NOSGhsRWRWSXRrQ2x4ZVdmdlVfemtkN0NfeXNhRFhqMnd4eTRoTm83SkRkNUJkZWdLUGNRb0kyMFl5Ny1aZjVkNGxrM2VvMFhKRjJSeTdlV2dVMzJ6SVl4ck00ekd6UE9SZ0xmX2Y2eHlEdw?oc=5",
-      "source": "Arizona Daily Star",
-      "publishedAt": "2026-12-30T07:28:56.000Z",
-      "latestAt": "2026-12-30T07:28:56.000Z",
-      "firstSeenAt": "2026-12-30T07:43:10.567Z",
-      "outlets": 1,
-      "outletNames": [
-        "Arizona Daily Star"
       ],
       "score": 1
     },
