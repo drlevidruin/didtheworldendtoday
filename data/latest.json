@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-30T07:43:10.567Z",
+  "buildTime": "2026-12-30T07:57:54.448Z",
   "etDate": "2026-12-30",
-  "etStamp": "2026-12-30 02:43 ET",
+  "etStamp": "2026-12-30 02:57 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -42,21 +42,21 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1229,
-  "lastSuccessAt": "2026-12-30T07:43:10.567Z",
+  "headlinesRead": 1172,
+  "lastSuccessAt": "2026-12-30T07:57:54.448Z",
   "rollingFallback": false,
   "cats": {
     "flights": 5,
-    "hacks": 48,
     "weather": 9,
-    "internet": 5,
-    "grid": 13,
+    "hacks": 46,
+    "internet": 6,
+    "grid": 14,
     "germs": 4,
     "earth": 5,
     "space": 3,
-    "sun": 4,
     "ai": 1,
-    "markets": 3
+    "markets": 3,
+    "sun": 4
   },
   "vital": {
     "quake": {
@@ -178,57 +178,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 872,
-      "error": null,
-      "lastOkAt": "2026-12-30T07:43:10.567Z"
+      "count": 865,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 24 of 26 queries)",
+      "lastOkAt": "2026-12-30T07:57:54.448Z"
     },
     "bing": {
       "ok": true,
-      "count": 269,
+      "count": 268,
       "error": null,
-      "lastOkAt": "2026-12-30T07:43:10.567Z"
+      "lastOkAt": "2026-12-30T07:57:54.448Z"
     },
     "gdelt": {
-      "ok": true,
-      "count": 50,
-      "error": "rate limited (HTTP 429)",
+      "ok": false,
+      "count": 0,
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-30T07:43:10.567Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2026-12-30T07:43:10.567Z"
+      "lastOkAt": "2026-12-30T07:57:54.448Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T07:43:10.567Z"
+      "lastOkAt": "2026-12-30T07:57:54.448Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T07:43:10.567Z"
+      "lastOkAt": "2026-12-30T07:57:54.448Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T07:43:10.567Z"
+      "lastOkAt": "2026-12-30T07:57:54.448Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T07:43:10.567Z"
+      "lastOkAt": "2026-12-30T07:57:54.448Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T07:43:10.567Z"
+      "lastOkAt": "2026-12-30T07:57:54.448Z"
     },
     "x": {
       "ok": true,
@@ -239,15 +239,15 @@
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-30T07:43:10.567Z"
+      "lastOkAt": "2026-12-30T07:57:54.448Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-30T07:43:10.567Z"
+      "lastOkAt": "2026-12-30T07:57:54.448Z"
     }
   },
   "stories": [
@@ -273,25 +273,6 @@
         "nationwide": false,
         "reason": "wind"
       }
-    },
-    {
-      "id": "117eb509243e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Data of millions of France property-owners stolen in cyberattack: Monitor",
-      "url": "https://www.straitstimes.com/world/europe/data-of-millions-of-france-property-owners-stolen-in-cyberattack-monitor",
-      "source": "The Straits Times",
-      "publishedAt": "2026-12-29T07:45:00.000Z",
-      "latestAt": "2026-12-30T01:27:02.000Z",
-      "firstSeenAt": "2026-12-29T20:56:29.729Z",
-      "outlets": 4,
-      "outletNames": [
-        "Arab News",
-        "The Straits Times",
-        "NDTV",
-        "Arab News PK"
-      ],
-      "score": 3.28
     },
     {
       "id": "13348d6728b9",
@@ -320,7 +301,7 @@
       "url": "https://www.grandforksherald.com/news/minnesota/minnesota-department-of-revenue-data-breach-could-impact-20-000-taxpayers",
       "source": "Grand Forks Herald",
       "publishedAt": "2026-12-29T12:40:00.000Z",
-      "latestAt": "2026-12-30T04:49:58.000Z",
+      "latestAt": "2026-12-30T07:51:55.000Z",
       "firstSeenAt": "2026-12-29T22:56:34.888Z",
       "outlets": 5,
       "outletNames": [
@@ -350,6 +331,23 @@
         "Central Oregon Daily"
       ],
       "score": 2.73
+    },
+    {
+      "id": "80287757b771",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "HKMA overnight lending to banks hits record after lender outage",
+      "url": "https://www.businesstimes.com.sg/international/hkma-overnight-lending-banks-hits-record-after-lender-outage",
+      "source": "The Business Times",
+      "publishedAt": "2026-12-29T08:18:00.000Z",
+      "latestAt": "2026-12-29T11:05:25.000Z",
+      "firstSeenAt": "2026-12-29T11:54:36.092Z",
+      "outlets": 2,
+      "outletNames": [
+        "Bloomberg",
+        "The Business Times"
+      ],
+      "score": 2.63
     },
     {
       "id": "91c7b86315eb",
@@ -499,23 +497,6 @@
       "score": 2.23
     },
     {
-      "id": "80287757b771",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "HKMA overnight lending to banks hits record after lender outage",
-      "url": "https://www.businesstimes.com.sg/international/hkma-overnight-lending-banks-hits-record-after-lender-outage",
-      "source": "The Business Times",
-      "publishedAt": "2026-12-29T08:18:00.000Z",
-      "latestAt": "2026-12-29T11:05:25.000Z",
-      "firstSeenAt": "2026-12-29T11:54:36.092Z",
-      "outlets": 2,
-      "outletNames": [
-        "Bloomberg",
-        "The Business Times"
-      ],
-      "score": 2.63
-    },
-    {
       "id": "70435ca83e6b",
       "cat": "hacks",
       "kind": "news",
@@ -533,6 +514,25 @@
         "WPRI 12 News on MSN"
       ],
       "score": 2.5
+    },
+    {
+      "id": "725414c94474",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Exclusive-India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+      "url": "https://www.charlotteobserver.com/news/business/article318789678.html",
+      "source": "Charlotte Observer",
+      "publishedAt": "2026-12-29T18:01:00.000Z",
+      "latestAt": "2026-12-29T23:09:12.000Z",
+      "firstSeenAt": "2026-12-30T07:12:49.852Z",
+      "outlets": 4,
+      "outletNames": [
+        "Charlotte Observer",
+        "Reuters on MSN",
+        "The Economic Times on MSN",
+        "Miami Herald"
+      ],
+      "score": 2.34
     },
     {
       "id": "6173a8d25171",
@@ -744,6 +744,22 @@
       "score": 1.4
     },
     {
+      "id": "294471600840",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Standard Chartered Hit by Second Major Outage in December",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTMzUXUyY3F6NjdJTE5kYl9Oemp3WVNfcnBHUjNJMmFFc252Z3pfS0g5TWJmbmZzLWoxeloxUkhWUE1FNF85Z1N2TE5FQi1sV2pKaUFLeFRNRXNjV1lvOGFHcl9UczZMNERUVU5obXJZdVhHR1o1ZjdGMW9tNEVKelhsRzN3T1pXbk13MFpBQkdZSHlsenJzdkhuYmhNclhrSTVndDU1bmk4MzRFbFUtVEt3?oc=5",
+      "source": "Caixin Global",
+      "publishedAt": "2026-12-30T07:42:00.000Z",
+      "latestAt": "2026-12-30T07:42:00.000Z",
+      "firstSeenAt": "2026-12-30T07:57:54.448Z",
+      "outlets": 1,
+      "outletNames": [
+        "Caixin Global"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "dcdf9dadd415",
       "cat": "earth",
       "kind": "news",
@@ -792,40 +808,6 @@
         "www.ctif.org"
       ],
       "score": 1.36
-    },
-    {
-      "id": "312584f7a9b9",
-      "cat": "weather",
-      "kind": "news",
-      "title": "California Record-Breaking March ‘Heat Dome’ To Hit West Coast Soon — These Cities Will Face The Worst of It",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeGUwbXM0S3N1R2dtLUFFVkxkVEZfaUJpS05kMWxvODA0d1FlSEs2OEVpNUJkSHFnb1RYYVRQd0V2RlgtVjBVVlU3NDh0dWxOaWMyUGVuOEhjNlRKNUl5RkVwZTVfQWU0UWwyamlIUmRpYkJYMHk4dDc1V1F1ZjZfOFI0TnJLbXYwM2RTd1Z6bWplNWFoMDNGUEY3LXYtM04xSlEybk9oUUdoaTJQSEdMNGxkTGlKYjAtcFhjS2dKanRXbTBSQnAwWmV5Q01sV3ZWS1VMUWk2X1NMZjdQdkI4dDVfWjNLTmxZcHI1QlRCcnB4RWNaNEE?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "publishedAt": "2026-12-29T22:19:42.000Z",
-      "latestAt": "2026-12-29T22:19:42.000Z",
-      "firstSeenAt": "2026-12-30T03:27:36.559Z",
-      "outlets": 1,
-      "outletNames": [
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.28
-    },
-    {
-      "id": "725414c94474",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Exclusive-India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-      "url": "https://www.charlotteobserver.com/news/business/article318789678.html",
-      "source": "Charlotte Observer",
-      "publishedAt": "2026-12-29T18:01:00.000Z",
-      "latestAt": "2026-12-29T23:09:12.000Z",
-      "firstSeenAt": "2026-12-30T07:12:49.852Z",
-      "outlets": 3,
-      "outletNames": [
-        "Charlotte Observer",
-        "Reuters on MSN",
-        "The Economic Times on MSN"
-      ],
-      "score": 2.02
     },
     {
       "id": "76ef36b02f4e",
@@ -945,23 +927,6 @@
         "News12 | Long Island"
       ],
       "score": 1.98
-    },
-    {
-      "id": "8b7e0a0b52ff",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers exploit CVSS 10.0 ByteDance UI-TARS flaw unpatched on npm",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONl9henoyODBmMENDLXlxbE81LVBUcE1LSlhDWDR1RkF6b0lOY3NSNUpPQVVoWXVDdTBYN1ZkZmVfR3kwVHd2SFppTnFjWXUycG1nYUhZdFdnalF2cTg5QWdZQ3h2eVFHMnZoT0xoWVZFYk8wQmlJc1ZzUHV5M2JpWld0SjRpR1FLczdLWWdB?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-29T07:50:00.000Z",
-      "latestAt": "2026-12-29T12:50:47.000Z",
-      "firstSeenAt": "2026-12-29T12:09:36.651Z",
-      "outlets": 2,
-      "outletNames": [
-        "MLQ.ai",
-        "The Hacker News"
-      ],
-      "score": 1.86
     },
     {
       "id": "2d47c412f405",
@@ -1175,13 +1140,15 @@
       "url": "https://www.kcra.com/article/sacramento-county-power-outage-smud-storm/74814344",
       "source": "KCRA Channel 3",
       "publishedAt": "2026-12-29T19:22:00.000Z",
-      "latestAt": "2026-12-30T05:52:00.000Z",
+      "latestAt": "2026-12-30T06:50:00.000Z",
       "firstSeenAt": "2026-12-30T05:27:36.354Z",
       "outlets": 2,
       "outletNames": [
         "KCRA Channel 3",
         "KCRA"
       ],
+      "trending": 200,
+      "trendTerm": "smud power outage",
       "score": 1.66
     },
     {
@@ -1302,6 +1269,23 @@
         "Capital Gazette"
       ],
       "score": 1.44
+    },
+    {
+      "id": "0523ba04b64b",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Seacoast faces nor'easter cleanup with power outages, fallen trees",
+      "url": "https://jetswire.usatoday.com/story/news/local/2026/12/29/seacoast-faces-noreaster-cleanup-with-power-outages-fallen-trees--live/93407836007/",
+      "source": "Jets Wire",
+      "publishedAt": "2026-12-29T10:36:00.000Z",
+      "latestAt": "2026-12-29T10:36:00.000Z",
+      "firstSeenAt": "2026-12-30T04:12:19.451Z",
+      "outlets": 2,
+      "outletNames": [
+        "Jets Wire",
+        "Milwaukee Journal Sentinel"
+      ],
+      "score": 1.41
     },
     {
       "id": "940a23a7ef65",
@@ -1449,6 +1433,22 @@
       "score": 1.31
     },
     {
+      "id": "312584f7a9b9",
+      "cat": "weather",
+      "kind": "news",
+      "title": "California Record-Breaking March ‘Heat Dome’ To Hit West Coast Soon — These Cities Will Face The Worst of It",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeGUwbXM0S3N1R2dtLUFFVkxkVEZfaUJpS05kMWxvODA0d1FlSEs2OEVpNUJkSHFnb1RYYVRQd0V2RlgtVjBVVlU3NDh0dWxOaWMyUGVuOEhjNlRKNUl5RkVwZTVfQWU0UWwyamlIUmRpYkJYMHk4dDc1V1F1ZjZfOFI0TnJLbXYwM2RTd1Z6bWplNWFoMDNGUEY3LXYtM04xSlEybk9oUUdoaTJQSEdMNGxkTGlKYjAtcFhjS2dKanRXbTBSQnAwWmV5Q01sV3ZWS1VMUWk2X1NMZjdQdkI4dDVfWjNLTmxZcHI1QlRCcnB4RWNaNEE?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-29T22:19:42.000Z",
+      "latestAt": "2026-12-29T22:19:42.000Z",
+      "firstSeenAt": "2026-12-30T03:27:36.559Z",
+      "outlets": 1,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 1.28
+    },
+    {
       "id": "e0aaae16c90f",
       "cat": "hacks",
       "kind": "news",
@@ -1589,22 +1589,6 @@
       "outlets": 1,
       "outletNames": [
         "CamboJA News"
-      ],
-      "score": 1
-    },
-    {
-      "id": "b463283249c7",
-      "cat": "sun",
-      "kind": "news",
-      "title": "NASA tracks solar eruption approaching Earth for New Year's Day",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUtVdkZMMThnWnkxME1BYmRUSEdEdloxbENmR3FoNzRRX2VCN1lBQnhVMGJtdXMxSUpkUm83SWJ5Zzk1cjJtTUlMNEF6aDREc3VHbDF6VFRYWmdBY0lDSmF4b0ZRbGhOZnIwSi1Jczd3TkFvVHJOS2lfVTlBZVl3d2xCWlNpa3NuRmU5akJheEtUd1l1eWhqYXFseThFbWVQbjk5VGVZVXljWEROMEE?oc=5",
-      "source": "NewsBytes",
-      "publishedAt": "2026-12-30T07:33:26.000Z",
-      "latestAt": "2026-12-30T07:33:26.000Z",
-      "firstSeenAt": "2026-12-30T07:43:10.567Z",
-      "outlets": 1,
-      "outletNames": [
-        "NewsBytes"
       ],
       "score": 1
     },
@@ -1945,6 +1929,22 @@
         "TipRanks"
       ],
       "score": 0.75
+    },
+    {
+      "id": "b463283249c7",
+      "cat": "sun",
+      "kind": "news",
+      "title": "NASA tracks solar eruption approaching Earth for New Year's Day",
+      "url": "https://www.newsbytesapp.com/news/science/nasa-tracks-solar-eruption-approaching-earth-for-new-years-day/tldr",
+      "source": "NewsBytes",
+      "publishedAt": "2026-12-29T15:02:00.000Z",
+      "latestAt": "2026-12-30T07:33:26.000Z",
+      "firstSeenAt": "2026-12-30T07:43:10.567Z",
+      "outlets": 1,
+      "outletNames": [
+        "NewsBytes"
+      ],
+      "score": 0.72
     }
   ]
 }
