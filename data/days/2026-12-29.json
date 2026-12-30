@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "score": 48,
+  "score": 54,
   "fired": [
     "flights",
     "hacks",
@@ -11,9 +11,38 @@
     "germs",
     "weather"
   ],
-  "bumps": [],
-  "change": -12,
+  "bumps": [
+    {
+      "key": "faa",
+      "label": "Ground stop at a major hub",
+      "points": 6
+    }
+  ],
+  "change": -6,
   "stories": [
+    {
+      "id": "sig:faa-stop:SFO:2026-12-29",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SFO (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-30T03:42:17.442Z",
+      "latestAt": "2026-12-30T03:42:17.442Z",
+      "firstSeenAt": "2026-12-30T03:42:17.442Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SFO",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
     {
       "id": "42d61afa2503",
       "cat": "hacks",
@@ -203,6 +232,25 @@
       "score": 2.59
     },
     {
+      "id": "fe3d260408f3",
+      "cat": "flights",
+      "kind": "news",
+      "title": "US grounds flights carrying IRGC members and associates in Thailand, Bessent says",
+      "url": "https://www.iranintl.com/en/202612294338",
+      "source": "Iran International",
+      "publishedAt": "2026-12-29T14:01:00.000Z",
+      "latestAt": "2026-12-30T03:07:55.000Z",
+      "firstSeenAt": "2026-12-29T22:41:34.357Z",
+      "outlets": 4,
+      "outletNames": [
+        "JFeed",
+        "Iran International",
+        "Breakingthenews.net",
+        "Hindustan Times"
+      ],
+      "score": 2.57
+    },
+    {
       "id": "25ca43ec051c",
       "cat": "grid",
       "kind": "news",
@@ -256,42 +304,6 @@
       "score": 2.41
     },
     {
-      "id": "fe3d260408f3",
-      "cat": "flights",
-      "kind": "news",
-      "title": "US grounds flights carrying IRGC members and associates in Thailand, Bessent says",
-      "url": "https://www.iranintl.com/en/202612294338",
-      "source": "Iran International",
-      "publishedAt": "2026-12-29T14:01:00.000Z",
-      "latestAt": "2026-12-29T22:50:00.000Z",
-      "firstSeenAt": "2026-12-29T22:41:34.357Z",
-      "outlets": 3,
-      "outletNames": [
-        "JFeed",
-        "Iran International",
-        "Breakingthenews.net"
-      ],
-      "score": 2.21
-    },
-    {
-      "id": "f854800d4f8e",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Nearly one year since January's ice storm",
-      "url": "https://www.msn.com/en-us/news/other/nearly-one-year-since-january-s-ice-storm/vi-AA2kwXBV",
-      "source": "WKRN Nashville on MSN",
-      "publishedAt": "2026-12-29T03:48:41.000Z",
-      "latestAt": "2026-12-29T11:48:41.000Z",
-      "firstSeenAt": "2026-12-29T13:54:56.021Z",
-      "outlets": 3,
-      "outletNames": [
-        "WKRN Nashville on MSN",
-        "WKRN News 2",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 2.15
-    },
-    {
       "id": "80287757b771",
       "cat": "hacks",
       "kind": "news",
@@ -307,24 +319,6 @@
         "The Business Times"
       ],
       "score": 2.63
-    },
-    {
-      "id": "3077e07b6bfd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Endowus hit by data breach after security incident involving third-party vendor",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aRmlMeTZYU3QxUmJ3VGRsTDF0WFpkcTJ3T3NORTdEQ1VrMjFyVHpfajkzUG83VWViUXNQYXctWXVtNWR6dWtFVnh4MEljbUZ1UWRMckZma05QWXV6ZS13SXBKd09iLU95UkZrQ0hFZFhHSHBVWWtiRHlUSXhZZw?oc=5",
-      "source": "Yahoo News Singapore",
-      "publishedAt": "2026-12-29T03:34:00.000Z",
-      "latestAt": "2026-12-29T13:23:02.000Z",
-      "firstSeenAt": "2026-12-29T04:53:24.978Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo News Singapore",
-        "The Straits Times",
-        "https://internationalfinance.com/"
-      ],
-      "score": 2.53
     },
     {
       "id": "70435ca83e6b",
@@ -343,6 +337,25 @@
         "AOL.com"
       ],
       "score": 2.5
+    },
+    {
+      "id": "a9291e59ad9a",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Minnesota Department of Revenue: Data breach could impact 20,000 taxpayers",
+      "url": "https://www.grandforksherald.com/news/minnesota/minnesota-department-of-revenue-data-breach-could-impact-20-000-taxpayers",
+      "source": "Grand Forks Herald",
+      "publishedAt": "2026-12-29T12:40:00.000Z",
+      "latestAt": "2026-12-29T20:25:17.000Z",
+      "firstSeenAt": "2026-12-29T22:56:34.888Z",
+      "outlets": 4,
+      "outletNames": [
+        "Pioneer Press",
+        "Brainerd Dispatch",
+        "Grand Forks Herald",
+        "InForum"
+      ],
+      "score": 2.49
     },
     {
       "id": "0a206588fd43",
@@ -381,22 +394,40 @@
       "score": 2.16
     },
     {
-      "id": "590a6e547c26",
-      "cat": "grid",
+      "id": "f854800d4f8e",
+      "cat": "weather",
       "kind": "news",
-      "title": "Rising river, power outage at sewer plant prompts 'urgent' alert in Berkeley Heights",
-      "url": "https://newjersey.news12.com/2026/12/29/rising-river-power-outage-at-sewer-plant-prompts-urgent-alert-in-berkeley-heights/2rK4xc4tD0MoEAPUbU7DJQ",
-      "source": "News 12 New Jersey",
-      "publishedAt": "2026-12-29T03:32:00.000Z",
-      "latestAt": "2026-12-29T19:04:12.000Z",
-      "firstSeenAt": "2026-12-29T16:40:22.845Z",
+      "title": "Nearly one year since January's ice storm",
+      "url": "https://www.msn.com/en-us/news/other/nearly-one-year-since-january-s-ice-storm/vi-AA2kwXBV",
+      "source": "WKRN Nashville on MSN",
+      "publishedAt": "2026-12-29T03:48:41.000Z",
+      "latestAt": "2026-12-29T11:48:41.000Z",
+      "firstSeenAt": "2026-12-29T13:54:56.021Z",
       "outlets": 3,
       "outletNames": [
-        "News12 | New Jersey",
-        "cedarnews.net",
-        "Hoodline"
+        "WKRN Nashville on MSN",
+        "WKRN News 2",
+        "NewsBreak: Local News & Alerts"
       ],
-      "score": 2.02
+      "score": 2.15
+    },
+    {
+      "id": "144b5b9bfe7c",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Loudoun County courthouses closed Tuesday due to power outage",
+      "url": "https://wjla.com/news/local/loudoun-county-courthouses-closed-tuesday-due-to-power-outage-court-cases-moved-to-later-date",
+      "source": "WJLA",
+      "publishedAt": "2026-12-29T04:08:00.000Z",
+      "latestAt": "2026-12-29T22:50:21.000Z",
+      "firstSeenAt": "2026-12-29T17:25:53.482Z",
+      "outlets": 3,
+      "outletNames": [
+        "WJLA",
+        "cedarnews.net",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 2.01
     },
     {
       "id": "c45eb1465088",
@@ -586,41 +617,6 @@
       "score": 1.38
     },
     {
-      "id": "e12a20183a4e",
-      "cat": "weather",
-      "kind": "news",
-      "title": "2026: A year of record heat and climate disasters – Exceptional El Niño raises fears of an even hotter 2027",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUi1DMHZKZGdTdUM4U3EzdFlfbnZ2TWV3QkczTmNFV3k3N2czY2RtYXE1UWdIVlI0bm5hUEdmaWkyVUJfNnRTWnBGcDdBM3hoeVRoRno3clV2bGVDdnZTbTk0VzJfZm5VM2JSTHJXLWlLRTM2QjNzZjhLRzF5aVo2SWlKQUVjamNFTUhFZDRrSDN0ekVVRTFpWmNKUUJsVnZJTWlaY05lR2tWSDRVa3BHckNHYUJpMUZZRlFj?oc=5",
-      "source": "www.ctif.org",
-      "publishedAt": "2026-12-29T20:03:02.000Z",
-      "latestAt": "2026-12-29T20:03:02.000Z",
-      "firstSeenAt": "2026-12-29T21:41:24.483Z",
-      "outlets": 1,
-      "outletNames": [
-        "www.ctif.org"
-      ],
-      "score": 1.36
-    },
-    {
-      "id": "a9291e59ad9a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Minnesota Department of Revenue: Data breach could impact 20,000 taxpayers",
-      "url": "https://www.grandforksherald.com/news/minnesota/minnesota-department-of-revenue-data-breach-could-impact-20-000-taxpayers",
-      "source": "Grand Forks Herald",
-      "publishedAt": "2026-12-29T12:40:00.000Z",
-      "latestAt": "2026-12-29T20:25:17.000Z",
-      "firstSeenAt": "2026-12-29T22:56:34.888Z",
-      "outlets": 4,
-      "outletNames": [
-        "Pioneer Press",
-        "Brainerd Dispatch",
-        "Grand Forks Herald",
-        "InForum"
-      ],
-      "score": 2.49
-    },
-    {
       "id": "8b198978cf75",
       "cat": "hacks",
       "kind": "news",
@@ -657,24 +653,6 @@
       "score": 2.13
     },
     {
-      "id": "144b5b9bfe7c",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Loudoun County courthouses closed Tuesday due to power outage",
-      "url": "https://wjla.com/news/local/loudoun-county-courthouses-closed-tuesday-due-to-power-outage-court-cases-moved-to-later-date",
-      "source": "WJLA",
-      "publishedAt": "2026-12-29T04:08:00.000Z",
-      "latestAt": "2026-12-29T22:50:21.000Z",
-      "firstSeenAt": "2026-12-29T17:25:53.482Z",
-      "outlets": 3,
-      "outletNames": [
-        "WJLA",
-        "cedarnews.net",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 2.01
-    },
-    {
       "id": "76ef36b02f4e",
       "cat": "hacks",
       "kind": "news",
@@ -699,7 +677,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUTBuTzAzX3U4Q3NHbHZxWklJMXRfRGJKQjFDazdZX1Q5Nkx5QmNfTm5ybHZzUEVsZTUtX202Sm54NWZLUnd1aDJXX3FVanBnYVcwLUQxMDBlbkFZYW1BUWhZQ3lNcE5JOWpxUHpxM014RExsWU8zcWNkSC1JdngxZnVTaGxjU2lReHpKZG80YWotVkNlZUZNMmFkV0t2RUZaU2lUcUdIY2ZMRXVxY2RoVjNpMndSVlJFR2F1S2pJQk0xb1pkVHlsa3dvMVBkeHdqb01JeG9IcmRkNnk0U1EwLXg5OGdjeTBXWk5DRklqRUJaWlc3M24taVprMklwaktxbHFvb1B3bVQ1X3c?oc=5",
       "source": "newscentermaine.com",
       "publishedAt": "2026-12-30T02:25:00.000Z",
-      "latestAt": "2026-12-30T02:25:27.000Z",
+      "latestAt": "2026-12-30T02:35:59.000Z",
       "firstSeenAt": "2026-12-30T02:42:10.101Z",
       "outlets": 2,
       "outletNames": [
@@ -1249,6 +1227,39 @@
       "score": 1.37
     },
     {
+      "id": "e12a20183a4e",
+      "cat": "weather",
+      "kind": "news",
+      "title": "2026: A year of record heat and climate disasters – Exceptional El Niño raises fears of an even hotter 2027",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUi1DMHZKZGdTdUM4U3EzdFlfbnZ2TWV3QkczTmNFV3k3N2czY2RtYXE1UWdIVlI0bm5hUEdmaWkyVUJfNnRTWnBGcDdBM3hoeVRoRno3clV2bGVDdnZTbTk0VzJfZm5VM2JSTHJXLWlLRTM2QjNzZjhLRzF5aVo2SWlKQUVjamNFTUhFZDRrSDN0ekVVRTFpWmNKUUJsVnZJTWlaY05lR2tWSDRVa3BHckNHYUJpMUZZRlFj?oc=5",
+      "source": "www.ctif.org",
+      "publishedAt": "2026-12-29T20:03:02.000Z",
+      "latestAt": "2026-12-29T20:03:02.000Z",
+      "firstSeenAt": "2026-12-29T21:41:24.483Z",
+      "outlets": 1,
+      "outletNames": [
+        "www.ctif.org"
+      ],
+      "score": 1.36
+    },
+    {
+      "id": "06e394d5a010",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "University of Arizona says it was part of widespread cyberattack",
+      "url": "https://www.azcentral.com/story/news/crime-public-safety/arizona/2026/12/29/banner-health-patient-portal-has-issues/93414876007/",
+      "source": "azcentral.com",
+      "publishedAt": "2026-12-29T08:05:00.000Z",
+      "latestAt": "2026-12-30T03:33:18.000Z",
+      "firstSeenAt": "2026-12-30T03:42:17.442Z",
+      "outlets": 2,
+      "outletNames": [
+        "azcentral.com",
+        "azcentral.com and The Arizona Republic"
+      ],
+      "score": 1.35
+    },
+    {
       "id": "49d414e652ab",
       "cat": "internet",
       "kind": "news",
@@ -1377,25 +1388,6 @@
       "score": 1.2
     },
     {
-      "id": "163f1e1cfa7f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "source": "Bleeping Computer",
-      "publishedAt": "2026-12-29T03:32:00.000Z",
-      "latestAt": "2026-12-29T19:04:43.000Z",
-      "firstSeenAt": "2026-12-30T03:27:36.559Z",
-      "outlets": 2,
-      "outletNames": [
-        "Bleeping Computer",
-        "ABC News - Breaking News, Latest News and Videos"
-      ],
-      "score": 1.2,
-      "quiet": true,
-      "quietReason": "headline mentions flood"
-    },
-    {
       "id": "d5a9d2404c17",
       "cat": "weather",
       "kind": "news",
@@ -1410,6 +1402,38 @@
         "Modern Ghana"
       ],
       "score": 1.06
+    },
+    {
+      "id": "8ae599f9f7da",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Govt Moves to Address Cyber Fears as Banking Apps Go Offline",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMW5FS3RBUHh6aXFrWXNlVklaSkQ3dXl1Y21UYk5LNzlpY2o3VEU2MVM2a0NzSTctNkFqM3M2bGR2a0FieExJRWRMRGNFRUFVZ2hHX0JVUjRscFh4QzVsanNYeHRWTjNqYjhYdWRBMHBkXzRSbGZudVZ4NHNGTXpZdDFpWFZzRkpJaTNVUW9oZw?oc=5",
+      "source": "TechJuice",
+      "publishedAt": "2026-12-30T03:38:55.000Z",
+      "latestAt": "2026-12-30T03:38:55.000Z",
+      "firstSeenAt": "2026-12-30T03:42:17.442Z",
+      "outlets": 1,
+      "outletNames": [
+        "TechJuice"
+      ],
+      "score": 1
+    },
+    {
+      "id": "cf035c486093",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Village Of Ridgewood Confirms Cyberattack Hit In December",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSGxNMGpRMzM3UmhPaEM1MjhqY3JCOVBoMXg2RG0xYVo2REdDOGFENFRydHdEOERXc0pxZjdFM3JLeWxsMFlPOW8tRzE3M2gxc3FFYkhPSThkQURVYWpkbWV2Z3pRTDNjbFA0UmptZVo2dFpDbE9PTk1pTnJGaS1IWDEwOHJmeDlnZ3M5WUhHckFVeWxSVzJQdDFLWU8weW1sc2d2QU0tSlJGVHdERk15LXB3UmcwUURrYzJDMw?oc=5",
+      "source": "News12 | New Jersey",
+      "publishedAt": "2026-12-30T03:26:36.000Z",
+      "latestAt": "2026-12-30T03:26:36.000Z",
+      "firstSeenAt": "2026-12-30T03:42:17.442Z",
+      "outlets": 1,
+      "outletNames": [
+        "News12 | New Jersey"
+      ],
+      "score": 1
     },
     {
       "id": "7a267b53d7a6",
@@ -1620,22 +1644,6 @@
       "score": 1
     },
     {
-      "id": "5edf7cfea9af",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Ridgewood reveals 'cyberattack' by 'threat actors' caused shutdown",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObXN6QUpjaEFVWE1Wem9MNlV4WVNpZE85cDViRXBDVlpEakpkQVB3ZXU5NGY2cEU2TkhDTllpZmJWRG9BTlVzMzZ0c3NOdnRNbWpyLTg4VExxU01FaUtRTjJWLWpCRVdBNVhOakt1elY4U09oaVBOZ3Q4ckhjS0xBZ3pOWHM0UUlYZlpzNVhSTF8tYTBZUWd0UldCaDZwSDNIcWptcGZ4QTd0M2JUN1RaWHRlU3JqRlVLRXFxSDRXZUVsUzlTM2JKNTBpQmtDcFNTdGJCVFhKMko?oc=5",
-      "source": "Bergen Record",
-      "publishedAt": "2026-12-29T22:39:00.000Z",
-      "latestAt": "2026-12-29T22:39:00.000Z",
-      "firstSeenAt": "2026-12-29T22:56:34.888Z",
-      "outlets": 1,
-      "outletNames": [
-        "Bergen Record"
-      ],
-      "score": 1
-    },
-    {
       "id": "f34ae08621e7",
       "cat": "ai",
       "kind": "x",
@@ -1748,5 +1756,5 @@
       "score": 0.76
     }
   ],
-  "updatedAt": "2026-12-30T03:27:36.559Z"
+  "updatedAt": "2026-12-30T03:42:17.442Z"
 }
