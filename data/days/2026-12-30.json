@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "score": 60,
+  "score": 65,
   "fired": [
     "flights",
     "hacks",
@@ -14,13 +14,41 @@
   ],
   "bumps": [
     {
+      "key": "quake",
+      "label": "Quake M6 or more",
+      "points": 5
+    },
+    {
       "key": "faa",
       "label": "Ground stop at a major hub",
       "points": 6
     }
   ],
-  "change": 6,
+  "change": 11,
   "stories": [
+    {
+      "id": "sig:faa-stop:EWR:2026-12-30",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at EWR (disabled aircraft on the runway)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-30T13:28:49.956Z",
+      "latestAt": "2026-12-30T13:28:49.956Z",
+      "firstSeenAt": "2026-12-30T13:28:49.956Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "EWR",
+        "hub": true,
+        "nationwide": false,
+        "reason": "disabled aircraft on the runway"
+      }
+    },
     {
       "id": "sig:faa-stop:SFO:2026-12-29",
       "cat": "flights",
@@ -42,6 +70,29 @@
         "hub": true,
         "nationwide": false,
         "reason": "wind"
+      }
+    },
+    {
+      "id": "sig:quake:us7000u9d2",
+      "cat": "earth",
+      "kind": "signal",
+      "title": "M 6.0 - 50 km WNW of San Antonio de los Cobres, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
+      "source": "USGS",
+      "publishedAt": "2026-12-30T13:08:41.538Z",
+      "latestAt": "2026-12-30T13:08:41.538Z",
+      "firstSeenAt": "2026-12-30T13:28:49.956Z",
+      "outlets": 1,
+      "outletNames": [
+        "USGS"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "quake",
+        "mag": 6,
+        "place": "50 km WNW of San Antonio de los Cobres, Argentina",
+        "pager": null,
+        "tsunami": false
       }
     },
     {
@@ -235,42 +286,6 @@
       "score": 2.41
     },
     {
-      "id": "f8905d4b060c",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Milwaukee residents brace for overnight power outage at Walker's Point apartment building",
-      "url": "https://www.msn.com/en-us/news/other/milwaukee-residents-brace-for-overnight-power-outage-at-walker-s-point-apartment-building/vi-AA2kAieM",
-      "source": "WISN 12 News on MSN",
-      "publishedAt": "2026-12-29T20:08:03.000Z",
-      "latestAt": "2026-12-30T04:45:00.000Z",
-      "firstSeenAt": "2026-12-30T04:27:28.359Z",
-      "outlets": 3,
-      "outletNames": [
-        "WISN",
-        "cedarnews.net",
-        "WISN 12 News on MSN"
-      ],
-      "score": 2.23
-    },
-    {
-      "id": "590a6e547c26",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Rising River Power Outage At Sewer Plant Prompts Urgent Alert In Berkeley Heights",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVldQWlowazlRcFVYb0U4UUoxMEJocWdnQ0ducDBubHNLZUprQkpvVDBfbDBVcFhLMW5ETllzOEs3UGN5eE1xOEROY2lWMkhlMU1kNDl6ekR0MjZXTGd5QjJhTDMwaFVpeXE5WjRIdHRRMHN4ZWxXTG1EVEZid3VVS1ExSWF5RnpWZmRvUGxiTnlOWEpFTy00NHNIdUhzamdyZjBDZTV0RkhLMmpxWVQ4WkdmVk02MUg4eEVGQ0ozemhFRG9hWjBqV2FxN0txZE15UHVPeWZ3WW9tdkVt?oc=5",
-      "source": "News12 | New Jersey",
-      "publishedAt": "2026-12-29T16:34:48.000Z",
-      "latestAt": "2026-12-29T19:04:12.000Z",
-      "firstSeenAt": "2026-12-30T03:57:19.357Z",
-      "outlets": 3,
-      "outletNames": [
-        "News12 | New Jersey",
-        "cedarnews.net",
-        "Hoodline"
-      ],
-      "score": 2.09
-    },
-    {
       "id": "ebcbff70b7e6",
       "cat": "hacks",
       "kind": "news",
@@ -327,6 +342,42 @@
         "Goshen News"
       ],
       "score": 2.57
+    },
+    {
+      "id": "f8905d4b060c",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Milwaukee residents brace for overnight power outage at Walker's Point apartment building",
+      "url": "https://www.msn.com/en-us/news/other/milwaukee-residents-brace-for-overnight-power-outage-at-walker-s-point-apartment-building/vi-AA2kAieM",
+      "source": "WISN 12 News on MSN",
+      "publishedAt": "2026-12-29T20:08:03.000Z",
+      "latestAt": "2026-12-30T04:45:00.000Z",
+      "firstSeenAt": "2026-12-30T04:27:28.359Z",
+      "outlets": 3,
+      "outletNames": [
+        "WISN",
+        "cedarnews.net",
+        "WISN 12 News on MSN"
+      ],
+      "score": 2.23
+    },
+    {
+      "id": "590a6e547c26",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Rising River Power Outage At Sewer Plant Prompts Urgent Alert In Berkeley Heights",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVldQWlowazlRcFVYb0U4UUoxMEJocWdnQ0ducDBubHNLZUprQkpvVDBfbDBVcFhLMW5ETllzOEs3UGN5eE1xOEROY2lWMkhlMU1kNDl6ekR0MjZXTGd5QjJhTDMwaFVpeXE5WjRIdHRRMHN4ZWxXTG1EVEZid3VVS1ExSWF5RnpWZmRvUGxiTnlOWEpFTy00NHNIdUhzamdyZjBDZTV0RkhLMmpxWVQ4WkdmVk02MUg4eEVGQ0ozemhFRG9hWjBqV2FxN0txZE15UHVPeWZ3WW9tdkVt?oc=5",
+      "source": "News12 | New Jersey",
+      "publishedAt": "2026-12-29T16:34:48.000Z",
+      "latestAt": "2026-12-29T19:04:12.000Z",
+      "firstSeenAt": "2026-12-30T03:57:19.357Z",
+      "outlets": 3,
+      "outletNames": [
+        "News12 | New Jersey",
+        "cedarnews.net",
+        "Hoodline"
+      ],
+      "score": 2.09
     },
     {
       "id": "4e999bce1b52",
@@ -542,38 +593,6 @@
         "The Irish Sun"
       ],
       "score": 1.2
-    },
-    {
-      "id": "691d83e71ab5",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA Nationwide Ground Stop Prompts Canada to Suspend All Flights To and From the U.S.",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fVDY1dGhXVC1PdHM2X01OTkVfVHBTOGxLSGZ6SExBemVTcEFyN0ZPVlU1b1BOdE5hTVY1a0dNNFluUWxzS2NuYVlyQXlpS0hPc3VMRGd4LWZyRUJPZkFHWngwdVlhaUNIVlQyNzFqWDRKblU?oc=5",
-      "source": "Avi-Go",
-      "publishedAt": "2026-12-29T16:34:33.000Z",
-      "latestAt": "2026-12-29T16:34:33.000Z",
-      "firstSeenAt": "2026-12-30T05:12:32.586Z",
-      "outlets": 1,
-      "outletNames": [
-        "Avi-Go"
-      ],
-      "score": 1.11
-    },
-    {
-      "id": "49d414e652ab",
-      "cat": "internet",
-      "kind": "news",
-      "title": "PlayStation Network down: Worldwide outage stops users from signing in and playing online",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTVNWQVhkWkMwLTVzMUxXWE1RaW96LTZ5MTZyZFpnTW1WOUNzb0F1eVZQTjI4ZWFORHMxallOdXo2dnh1U3hGT25sbFM0NF8xUWhjWERheE5DV1JjRmgzUWZqRG5vUm9OQ1g4WlNMNTFXbFFmRHRRc0VKcUUxNTF2SDlCemRMbTc2aGFsbFhZUU9xYTcyU2NVaVJn?oc=5",
-      "source": "The Irish Sun",
-      "publishedAt": "2026-12-29T15:11:25.000Z",
-      "latestAt": "2026-12-30T06:28:35.000Z",
-      "firstSeenAt": "2026-12-30T04:12:19.451Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Irish Sun"
-      ],
-      "score": 1.1
     },
     {
       "id": "b8f94e1c50c3",
@@ -832,23 +851,6 @@
       "outletNames": [
         "Stocktwits",
         "Yahoo Finance"
-      ],
-      "score": 1.72
-    },
-    {
-      "id": "ae3fc7867289",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Connecticut unemployment cyberattack raises concerns about data security as system remains offline",
-      "url": "https://www.yahoo.com/news/us/articles/connecticut-unemployment-cyberattack-raises-concerns-212435762.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-29T13:24:00.000Z",
-      "latestAt": "2026-12-29T21:24:35.000Z",
-      "firstSeenAt": "2026-12-29T21:41:24.483Z",
-      "outlets": 2,
-      "outletNames": [
-        "fox61.com",
-        "Yahoo"
       ],
       "score": 1.72
     },
@@ -1415,6 +1417,38 @@
       "score": 1.2
     },
     {
+      "id": "691d83e71ab5",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA Nationwide Ground Stop Prompts Canada to Suspend All Flights To and From the U.S.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fVDY1dGhXVC1PdHM2X01OTkVfVHBTOGxLSGZ6SExBemVTcEFyN0ZPVlU1b1BOdE5hTVY1a0dNNFluUWxzS2NuYVlyQXlpS0hPc3VMRGd4LWZyRUJPZkFHWngwdVlhaUNIVlQyNzFqWDRKblU?oc=5",
+      "source": "Avi-Go",
+      "publishedAt": "2026-12-29T16:34:33.000Z",
+      "latestAt": "2026-12-29T16:34:33.000Z",
+      "firstSeenAt": "2026-12-30T05:12:32.586Z",
+      "outlets": 1,
+      "outletNames": [
+        "Avi-Go"
+      ],
+      "score": 1.11
+    },
+    {
+      "id": "49d414e652ab",
+      "cat": "internet",
+      "kind": "news",
+      "title": "PlayStation Network down: Worldwide outage stops users from signing in and playing online",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTVNWQVhkWkMwLTVzMUxXWE1RaW96LTZ5MTZyZFpnTW1WOUNzb0F1eVZQTjI4ZWFORHMxallOdXo2dnh1U3hGT25sbFM0NF8xUWhjWERheE5DV1JjRmgzUWZqRG5vUm9OQ1g4WlNMNTFXbFFmRHRRc0VKcUUxNTF2SDlCemRMbTc2aGFsbFhZUU9xYTcyU2NVaVJn?oc=5",
+      "source": "The Irish Sun",
+      "publishedAt": "2026-12-29T15:11:25.000Z",
+      "latestAt": "2026-12-30T06:28:35.000Z",
+      "firstSeenAt": "2026-12-30T04:12:19.451Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Irish Sun"
+      ],
+      "score": 1.1
+    },
+    {
       "id": "294471600840",
       "cat": "internet",
       "kind": "news",
@@ -1566,7 +1600,7 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYmZBdnpQNlFCSkwxcmVYSUw1UzY5Q0JMMDNhQ1FlbDhWOVdLcDNlT1Axa3NrOTFib2FhaDR5ZTBtVFZodm5JdjRRMEg4cDQyOFl3RzRLZFFxVTgxTTNfN3VuLUd4LU5EQ2ZpeUxwTlZfS1BZU29vazNKa0F6UHFCd0Jlazc5QzRnclRJbEZjLVR6ZWJqaVhWcmJ2VktkZ2x0RmQ1Mw?oc=5",
       "source": "The Sun",
       "publishedAt": "2026-12-30T09:49:00.000Z",
-      "latestAt": "2026-12-30T10:35:24.000Z",
+      "latestAt": "2026-12-30T12:01:00.000Z",
       "firstSeenAt": "2026-12-30T11:58:32.448Z",
       "outlets": 1,
       "outletNames": [
@@ -1607,22 +1641,6 @@
         "ESA"
       ],
       "score": 0.95
-    },
-    {
-      "id": "468a01b1b4e0",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Hawaii's Kilauea volcano sets new records in powerful eruption",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGhXQ0JtSFllMVhZVGU1bEdwS1YwT3hqMTBxVVZ3ajN1OU5jdHZHemg0UmJoQUFNT2JtUHFlU0RjTU5PdU1MY3Bsd2VCS3NMRTNEN0xmS0J3Qk55UFN0QkkyNVdYR3BkU0dKbmlPN1JLdzVnRlFxR3E1ZG9LcC1ORmZNWlprY1dWeUwtaDJNZ1haN29hTGpINlJSUTJhSVdPWVRONkI0VjFtZEIzMkE?oc=5",
-      "source": "TengriNews",
-      "publishedAt": "2026-12-30T08:07:59.000Z",
-      "latestAt": "2026-12-30T08:07:59.000Z",
-      "firstSeenAt": "2026-12-30T11:58:32.448Z",
-      "outlets": 1,
-      "outletNames": [
-        "TengriNews"
-      ],
-      "score": 0.94
     },
     {
       "id": "fc220af6ed07",
@@ -1721,5 +1739,5 @@
       "score": 0.66
     }
   ],
-  "updatedAt": "2026-12-30T13:13:46.472Z"
+  "updatedAt": "2026-12-30T13:28:49.956Z"
 }
