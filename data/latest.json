@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-30T18:29:39.347Z",
+  "buildTime": "2026-12-30T18:45:06.405Z",
   "etDate": "2026-12-30",
-  "etStamp": "2026-12-30 13:29 ET",
+  "etStamp": "2026-12-30 13:45 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -46,13 +46,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 611,
-  "lastSuccessAt": "2026-12-30T18:29:39.347Z",
+  "headlinesRead": 1187,
+  "lastSuccessAt": "2026-12-30T18:45:06.405Z",
   "rollingFallback": false,
   "cats": {
+    "weather": 7,
     "flights": 4,
-    "hacks": 54,
-    "weather": 8,
+    "hacks": 55,
     "earth": 4,
     "grid": 8,
     "internet": 5,
@@ -87,7 +87,13 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "JAC",
+          "hub": false,
+          "reason": "snow or ice"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 2,
       "closures": 2,
@@ -183,57 +189,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 330,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 15 of 26 queries)",
-      "lastOkAt": "2026-12-30T18:29:39.347Z"
+      "count": 881,
+      "error": null,
+      "lastOkAt": "2026-12-30T18:45:06.405Z"
     },
     "bing": {
       "ok": true,
-      "count": 246,
-      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-30T18:29:39.347Z"
+      "count": 271,
+      "error": null,
+      "lastOkAt": "2026-12-30T18:45:06.405Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-30T16:59:20.477Z"
     },
     "hn": {
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2026-12-30T18:29:39.347Z"
+      "lastOkAt": "2026-12-30T18:45:06.405Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-30T18:29:39.347Z"
+      "lastOkAt": "2026-12-30T18:45:06.405Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T18:29:39.347Z"
+      "lastOkAt": "2026-12-30T18:45:06.405Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T18:29:39.347Z"
+      "lastOkAt": "2026-12-30T18:45:06.405Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-30T18:29:39.347Z"
+      "lastOkAt": "2026-12-30T18:45:06.405Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-30T18:29:39.347Z"
+      "lastOkAt": "2026-12-30T18:45:06.405Z"
     },
     "x": {
       "ok": true,
@@ -246,16 +252,36 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-30T18:29:39.347Z"
+      "lastOkAt": "2026-12-30T18:45:06.405Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-30T18:29:39.347Z"
+      "lastOkAt": "2026-12-30T18:45:06.405Z"
     }
   },
   "stories": [
+    {
+      "id": "65c6f0b6c3f1",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Nebraska’s record heat in much of 2026 led to higher utility, agricultural costs",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVHQ2NjVXS1VjRFJZTmd6d3ZtVVI2N2luVk1UeVhWa0xDXzI1bFNHdlp5S2wwdVVCeGM0NFFKS3E2SzlsSGlKU2JydTlQb211SkVHa1gzV1VDVUF4X0lOS2tmT2dqRy15RHpuWE5sUDBleE1EVTBEZ3BQVi1vMzMzWmkzdm15a2FLUFBia05wN2lpN1hiV1Y3LVQ3RER2QVo2TFE?oc=5",
+      "source": "Kearney Hub",
+      "publishedAt": "2026-12-30T15:00:00.000Z",
+      "latestAt": "2026-12-30T15:45:00.000Z",
+      "firstSeenAt": "2026-12-30T15:14:28.123Z",
+      "outlets": 5,
+      "outletNames": [
+        "Kearney Hub",
+        "JournalStar.com",
+        "Omaha World-Herald",
+        "Wahoo Newspaper",
+        "The Beatrice Daily Sun"
+      ],
+      "score": 4.63
+    },
     {
       "id": "sig:faa-stop:EWR:2026-12-30",
       "cat": "flights",
@@ -322,25 +348,6 @@
       "score": 4.19
     },
     {
-      "id": "65c6f0b6c3f1",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Nebraska’s record heat in much of 2026 led to higher utility, agricultural costs",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVHQ2NjVXS1VjRFJZTmd6d3ZtVVI2N2luVk1UeVhWa0xDXzI1bFNHdlp5S2wwdVVCeGM0NFFKS3E2SzlsSGlKU2JydTlQb211SkVHa1gzV1VDVUF4X0lOS2tmT2dqRy15RHpuWE5sUDBleE1EVTBEZ3BQVi1vMzMzWmkzdm15a2FLUFBia05wN2lpN1hiV1Y3LVQ3RER2QVo2TFE?oc=5",
-      "source": "Kearney Hub",
-      "publishedAt": "2026-12-30T15:00:00.000Z",
-      "latestAt": "2026-12-30T15:45:00.000Z",
-      "firstSeenAt": "2026-12-30T15:14:28.123Z",
-      "outlets": 4,
-      "outletNames": [
-        "Kearney Hub",
-        "JournalStar.com",
-        "Omaha World-Herald",
-        "Wahoo Newspaper"
-      ],
-      "score": 4.18
-    },
-    {
       "id": "52597849cdec",
       "cat": "hacks",
       "kind": "news",
@@ -367,15 +374,15 @@
       "score": 3.64
     },
     {
-      "id": "sig:faa-stop:APF:2026-12-30",
+      "id": "sig:faa-stop:JAC:2026-12-30",
       "cat": "flights",
       "kind": "signal",
-      "title": "FAA ground stop at APF (airport volume)",
+      "title": "FAA ground stop at JAC (snow or ice)",
       "url": "https://nasstatus.faa.gov/",
       "source": "FAA",
-      "publishedAt": "2026-12-30T16:44:22.509Z",
-      "latestAt": "2026-12-30T16:44:22.509Z",
-      "firstSeenAt": "2026-12-30T16:44:22.509Z",
+      "publishedAt": "2026-12-30T18:45:06.405Z",
+      "latestAt": "2026-12-30T18:45:06.405Z",
+      "firstSeenAt": "2026-12-30T18:45:06.405Z",
       "outlets": 1,
       "outletNames": [
         "FAA"
@@ -383,10 +390,10 @@
       "score": 3.5,
       "signal": {
         "type": "faa-ground-stop",
-        "airport": "APF",
+        "airport": "JAC",
         "hub": false,
         "nationwide": false,
-        "reason": "airport volume"
+        "reason": "snow or ice"
       }
     },
     {
@@ -413,28 +420,6 @@
       }
     },
     {
-      "id": "ebcbff70b7e6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-      "url": "https://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/",
-      "source": "Reuters",
-      "publishedAt": "2026-12-29T18:45:00.000Z",
-      "latestAt": "2026-12-30T09:54:05.000Z",
-      "firstSeenAt": "2026-12-30T08:58:06.228Z",
-      "outlets": 7,
-      "outletNames": [
-        "Reuters",
-        "KELO-AM",
-        "The Straits Times",
-        "WTVB",
-        "WHTC",
-        "WDEZ",
-        "AsiaOne"
-      ],
-      "score": 2.91
-    },
-    {
       "id": "13348d6728b9",
       "cat": "weather",
       "kind": "news",
@@ -452,6 +437,23 @@
       "score": 2.8,
       "quiet": true,
       "quietReason": "headline mentions hurricanes"
+    },
+    {
+      "id": "6a0d76624e96",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Major UK bank hit by widespread outage as customers struggle to access wages",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOejNUbWhvUHdYYnZ4RGUzbWk0WVk2ZjkzUk82M2FXMElpa0JBQzBXVW5oRWZoYWdFeWgwQVo4dzFHclViRmhlWkFuSFBhV1BacEEwY3BjeUxPSXZuSDRCYnlSSHdrRmRGR1FROE13bEV0NkY0dy0xVndUSkR5V3MwSHh3YU54WkZFaERtVEl1Q2ZiZkdpMUtocnpzSGZtMjFJa21jdWpnVWFFZm9KZ3c?oc=5",
+      "source": "Glasgow Times",
+      "publishedAt": "2026-12-30T13:02:40.000Z",
+      "latestAt": "2026-12-30T13:02:40.000Z",
+      "firstSeenAt": "2026-12-30T13:13:46.472Z",
+      "outlets": 2,
+      "outletNames": [
+        "Glasgow Times",
+        "Yahoo News UK"
+      ],
+      "score": 2.79
     },
     {
       "id": "9fac0f418034",
@@ -524,21 +526,27 @@
       "score": 2
     },
     {
-      "id": "6a0d76624e96",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Major UK bank hit by widespread outage as customers struggle to access wages",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOejNUbWhvUHdYYnZ4RGUzbWk0WVk2ZjkzUk82M2FXMElpa0JBQzBXVW5oRWZoYWdFeWgwQVo4dzFHclViRmhlWkFuSFBhV1BacEEwY3BjeUxPSXZuSDRCYnlSSHdrRmRGR1FROE13bEV0NkY0dy0xVndUSkR5V3MwSHh3YU54WkZFaERtVEl1Q2ZiZkdpMUtocnpzSGZtMjFJa21jdWpnVWFFZm9KZ3c?oc=5",
-      "source": "Glasgow Times",
-      "publishedAt": "2026-12-30T13:02:40.000Z",
-      "latestAt": "2026-12-30T13:02:40.000Z",
-      "firstSeenAt": "2026-12-30T13:13:46.472Z",
-      "outlets": 2,
+      "id": "sig:faa-stop:APF:2026-12-30",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at APF (airport volume)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-30T16:44:22.509Z",
+      "latestAt": "2026-12-30T16:44:22.509Z",
+      "firstSeenAt": "2026-12-30T16:44:22.509Z",
+      "outlets": 1,
       "outletNames": [
-        "Glasgow Times",
-        "Yahoo News UK"
+        "FAA"
       ],
-      "score": 2.79
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "APF",
+        "hub": false,
+        "nationwide": false,
+        "reason": "airport volume"
+      }
     },
     {
       "id": "060d47846c9b",
@@ -576,6 +584,23 @@
         "Goshen News"
       ],
       "score": 2.57
+    },
+    {
+      "id": "b8f94e1c50c3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Banks worldwide tighten cybersecurity as hackers target payment systems",
+      "url": "https://www.msn.com/en-us/news/other/banks-worldwide-tighten-cybersecurity-as-hackers-target-payment-systems/ar-AA2kBQvQ",
+      "source": "Seeking Alpha on MSN",
+      "publishedAt": "2026-12-30T03:51:19.000Z",
+      "latestAt": "2026-12-30T11:51:19.000Z",
+      "firstSeenAt": "2026-12-30T11:58:32.448Z",
+      "outlets": 2,
+      "outletNames": [
+        "Seeking Alpha on MSN",
+        "TradingView"
+      ],
+      "score": 2.42
     },
     {
       "id": "4e999bce1b52",
@@ -663,6 +688,23 @@
         "Southern Maryland News Net"
       ],
       "score": 1.76
+    },
+    {
+      "id": "5602fde81cf1",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Tradwife influencer’s farm brand hit with recall over contamination",
+      "url": "https://www.msn.com/en-gb/money/general/tradwife-influencer-s-farm-brand-hit-with-recall-over-contamination/ar-AA2kDeed",
+      "source": "The Independent on MSN",
+      "publishedAt": "2026-12-30T10:28:04.000Z",
+      "latestAt": "2026-12-30T18:28:04.000Z",
+      "firstSeenAt": "2026-12-30T18:45:06.405Z",
+      "outlets": 2,
+      "outletNames": [
+        "The Independent on MSN",
+        "Yahoo"
+      ],
+      "score": 1.72
     },
     {
       "id": "b744f449b16c",
@@ -803,55 +845,6 @@
       "score": 1.38
     },
     {
-      "id": "65fa191b18e2",
-      "cat": "internet",
-      "kind": "news",
-      "title": "IndiGo check-in systems restored after global Microsoft Azure outage",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkZxb2dpRURnMFN2VzJ4aGVKUkRCX3NzZHNnMF9oNTRqajdoc0lkaHBXY0dSYlpuT2Y4akN1OEZZQ2RHcWtGN0dDVVU5aS1RZzFWcDctUWQzU295MDFjOVEzSHJaU2hTVmZnSjNIVk45bUdra1lfRFZ3YmxIZ1pidmZYRWFKVERlRWpmWHB5d0lISGZQVTlhbmhiMU9pVHc?oc=5",
-      "source": "Meghalaya Monitor",
-      "publishedAt": "2026-12-30T14:13:39.000Z",
-      "latestAt": "2026-12-30T14:13:39.000Z",
-      "firstSeenAt": "2026-12-30T15:44:29.599Z",
-      "outlets": 1,
-      "outletNames": [
-        "Meghalaya Monitor"
-      ],
-      "score": 1.36
-    },
-    {
-      "id": "122186776c32",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Islands to Get Major Internet Connectivity Boost Through Odisha Route: New Undersea Cable Project Expected Within Two Years – ANDAMAN SHEEKHA",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjbXdSVmc2Q2lLMFJPZ055UXFlaVB6QjNVMkRBcEJkWmxsbzlHeEVyR1dsT2dkc1Fqcm1Wd2JPUmktNnRoNEM1clhB?oc=5",
-      "source": "ANDAMAN SHEEKHA",
-      "publishedAt": "2026-12-30T04:03:36.000Z",
-      "latestAt": "2026-12-30T04:03:36.000Z",
-      "firstSeenAt": "2026-12-30T05:42:39.579Z",
-      "outlets": 1,
-      "outletNames": [
-        "ANDAMAN SHEEKHA"
-      ],
-      "score": 1.36
-    },
-    {
-      "id": "b8f94e1c50c3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Banks worldwide tighten cybersecurity as hackers target payment systems",
-      "url": "https://www.msn.com/en-us/news/other/banks-worldwide-tighten-cybersecurity-as-hackers-target-payment-systems/ar-AA2kBQvQ",
-      "source": "Seeking Alpha on MSN",
-      "publishedAt": "2026-12-30T03:51:19.000Z",
-      "latestAt": "2026-12-30T11:51:19.000Z",
-      "firstSeenAt": "2026-12-30T11:58:32.448Z",
-      "outlets": 2,
-      "outletNames": [
-        "Seeking Alpha on MSN",
-        "TradingView"
-      ],
-      "score": 2.42
-    },
-    {
       "id": "fc973b8cf6d3",
       "cat": "hacks",
       "kind": "news",
@@ -876,7 +869,7 @@
       "url": "https://www.reuters.com/legal/government/maybank-singapore-cyberattack-caused-by-authentication-flaws-central-bank-says-2026-12-30/",
       "source": "Reuters",
       "publishedAt": "2026-12-30T07:59:00.000Z",
-      "latestAt": "2026-12-30T17:11:00.000Z",
+      "latestAt": "2026-12-30T17:13:28.000Z",
       "firstSeenAt": "2026-12-30T17:14:25.689Z",
       "outlets": 3,
       "outletNames": [
@@ -1109,6 +1102,23 @@
       "score": 1.78
     },
     {
+      "id": "9d18369f423f",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Poland's Krakow restores services after Christmas cyberattack, data exposure remains unclear",
+      "url": "https://www.msn.com/en-us/news/other/poland-s-krakow-restores-services-after-christmas-cyberattack-data-exposure-remains-unclear/ar-AA2kDtDB",
+      "source": "bne IntelliNews on MSN",
+      "publishedAt": "2026-12-30T10:21:15.000Z",
+      "latestAt": "2026-12-30T18:21:15.000Z",
+      "firstSeenAt": "2026-12-30T18:45:06.405Z",
+      "outlets": 2,
+      "outletNames": [
+        "bne IntelliNews on MSN",
+        "Yahoo"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "5f3344f1ae35",
       "cat": "hacks",
       "kind": "news",
@@ -1124,6 +1134,23 @@
         "Claim Depot"
       ],
       "score": 1.72
+    },
+    {
+      "id": "93e9d0b77af6",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+      "url": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/",
+      "source": "Reuters",
+      "publishedAt": "2026-12-30T10:09:00.000Z",
+      "latestAt": "2026-12-30T18:27:59.000Z",
+      "firstSeenAt": "2026-12-30T18:45:06.405Z",
+      "outlets": 2,
+      "outletNames": [
+        "Reuters",
+        "The Lufkin Daily News"
+      ],
+      "score": 1.71
     },
     {
       "id": "05e9a026134b",
@@ -1433,7 +1460,7 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5eHNUMW1xQTZRZ2FzOW9kNTdFMDlXbGRkQVoyeXhxMDc0MzZ4Ym9xMTFhWkROeGN0WE5uQk9USkxYT2NsNm1ZUmFDSEVDUmEzOElOT0toTm1JT3o4TGtDZ1FmNGdMN254c0VfZzczMXJNQ0U?oc=5",
       "source": "GB News",
       "publishedAt": "2026-12-30T09:21:30.000Z",
-      "latestAt": "2026-12-30T10:26:55.000Z",
+      "latestAt": "2026-12-30T10:29:39.000Z",
       "firstSeenAt": "2026-12-30T09:43:12.550Z",
       "outlets": 1,
       "outletNames": [
@@ -1540,6 +1567,22 @@
       "score": 1.37
     },
     {
+      "id": "65fa191b18e2",
+      "cat": "internet",
+      "kind": "news",
+      "title": "IndiGo check-in systems restored after global Microsoft Azure outage",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkZxb2dpRURnMFN2VzJ4aGVKUkRCX3NzZHNnMF9oNTRqajdoc0lkaHBXY0dSYlpuT2Y4akN1OEZZQ2RHcWtGN0dDVVU5aS1RZzFWcDctUWQzU295MDFjOVEzSHJaU2hTVmZnSjNIVk45bUdra1lfRFZ3YmxIZ1pidmZYRWFKVERlRWpmWHB5d0lISGZQVTlhbmhiMU9pVHc?oc=5",
+      "source": "Meghalaya Monitor",
+      "publishedAt": "2026-12-30T14:13:39.000Z",
+      "latestAt": "2026-12-30T14:13:39.000Z",
+      "firstSeenAt": "2026-12-30T15:44:29.599Z",
+      "outlets": 1,
+      "outletNames": [
+        "Meghalaya Monitor"
+      ],
+      "score": 1.36
+    },
+    {
       "id": "4b9f77d93d68",
       "cat": "hacks",
       "kind": "news",
@@ -1552,6 +1595,22 @@
       "outlets": 1,
       "outletNames": [
         "TradingView"
+      ],
+      "score": 1.36
+    },
+    {
+      "id": "122186776c32",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Islands to Get Major Internet Connectivity Boost Through Odisha Route: New Undersea Cable Project Expected Within Two Years – ANDAMAN SHEEKHA",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjbXdSVmc2Q2lLMFJPZ055UXFlaVB6QjNVMkRBcEJkWmxsbzlHeEVyR1dsT2dkc1Fqcm1Wd2JPUmktNnRoNEM1clhB?oc=5",
+      "source": "ANDAMAN SHEEKHA",
+      "publishedAt": "2026-12-30T04:03:36.000Z",
+      "latestAt": "2026-12-30T04:03:36.000Z",
+      "firstSeenAt": "2026-12-30T05:42:39.579Z",
+      "outlets": 1,
+      "outletNames": [
+        "ANDAMAN SHEEKHA"
       ],
       "score": 1.36
     },
@@ -1701,20 +1760,20 @@
       "score": 1.2
     },
     {
-      "id": "3ef0ef0ff0d7",
-      "cat": "weather",
+      "id": "e515d60eb06d",
+      "cat": "germs",
       "kind": "news",
-      "title": "From historic storms to record extremes, 10 weather events that defined 2026",
-      "url": "https://www.foxweather.com/weather-news/look-back-significant-weather-events-during-2026",
-      "source": "FOX Weather",
-      "publishedAt": "2026-12-30T08:29:00.000Z",
-      "latestAt": "2026-12-30T08:29:00.000Z",
-      "firstSeenAt": "2026-12-30T18:29:39.347Z",
+      "title": "Madurai corporation warns against bird flu",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT0ZtSUE3MDNIa095OG9hMW5xWWhDUkF2dXlpbDRaclBNUU9yeEEybGxkNVhURjZjN2ttbUtqTG5QWEs4ekpjVlVrNjk5ZXhoN0FDWExjREt3azQwT0w4QjBCTjlOSEl1amdoV0ZlZXVrdUcwakZUQ1hMQnpXN29CaDhnOGRiS0hSTGJhRHl1OGFJMk12NW1rWjRqNlFlWnFBZGpjTV9sTVh6ejVKSjZMZHl4M2FxbWxm0gG-AUFVX3lxTE5RYjVCZC1QNEhmS3hxdkxwZ2VtdDlQRHFKd2pydzc1cU1vTXBRVTB2ZDBoY0owcUhyT2hxdHBPc25vWC1UdkRyOGZuZTY4dGFtQmdvZmpvV0RGN181ZWJ4WTA5UVdKUXp5cjN0WlRBd19sVjh0Wm0ta1BjYmNvLWFaQWo4dl9LTFJRWG83QkFMR1pxQjJxT25nQ2FTNlpaY3h0aDVrWVpmczRnTHNJbS1qNEJpeGFadHpsSlA1ZlE?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-30T18:31:00.000Z",
+      "latestAt": "2026-12-30T18:31:00.000Z",
+      "firstSeenAt": "2026-12-30T18:45:06.405Z",
       "outlets": 1,
       "outletNames": [
-        "FOX Weather"
+        "The Times of India"
       ],
-      "score": 1.17
+      "score": 1
     },
     {
       "id": "273236cfdb1d",
@@ -1729,38 +1788,6 @@
       "outlets": 1,
       "outletNames": [
         "Breakingthenews.net"
-      ],
-      "score": 1
-    },
-    {
-      "id": "8b7a547fe215",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Fall 2026 bird flu breakdown",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kX2phdjRzZ25aTzJHdVl6TUlaZXJHZ3hKbTRUUm45bERoVmZNWi10RjM0Z3hpMnRLd1VfT0RXbEY5djBTUEdqMzZQUW1aeGpHeU9WSzVTZlAwbkxobG5mMllTM3lQSDFnUGhYcGZ4bUM?oc=5",
-      "source": "Feedstuffs",
-      "publishedAt": "2026-12-30T17:12:25.000Z",
-      "latestAt": "2026-12-30T17:12:46.000Z",
-      "firstSeenAt": "2026-12-30T17:14:25.689Z",
-      "outlets": 1,
-      "outletNames": [
-        "Feedstuffs"
-      ],
-      "score": 1
-    },
-    {
-      "id": "1c86db7286f1",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird flu confirmed in Kochi crows, poultry safe",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRU9YM2V2aHZYUGFSSS1ObUZlMlBJc01hdl9pdXFSX0N4WUJueWhERG1VT2h1MGR5bllTRm1rUERWUXd4cHZyU3gyLUtBNGNiYjVMTUdBbHFaRU9Zb0x2cy1uRWtaeFcxaGhNbkpxLTFON0NOdnBuVDVFNC1ZckJYdHhQaklkUEo4Ml9MUUQ5cThwYVBEdUxHakhUd2llSnB4YmROOTVqSWxxT1JweFZSaEVPRWdNQS1fVE44UjJtaE14NTRxRThOUm1R?oc=5",
-      "source": "Rediff.com",
-      "publishedAt": "2026-12-30T11:29:04.000Z",
-      "latestAt": "2026-12-30T11:29:04.000Z",
-      "firstSeenAt": "2026-12-30T11:43:32.861Z",
-      "outlets": 1,
-      "outletNames": [
-        "Rediff.com"
       ],
       "score": 1
     },
@@ -1875,22 +1902,6 @@
         "ESA"
       ],
       "score": 0.95
-    },
-    {
-      "id": "be076b8f14dd",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Closed Airspace: Three Parties Share the Decision on Where Airliners Fly",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nM0duN0xQT3B6c1lMVVhLNDhpZFdqNHZUd0Q4SjUzLVRIMmxaTjVXbE9nYlRtWk8temQ2MEw0R1BHV1R0N3VlMnAxTHFLUkUxbDd0bG9HenJMdWtQS2xQSHJkSHdSUHFDSEY0QmdaMm5VMTQ?oc=5",
-      "source": "Avi-Go",
-      "publishedAt": "2026-12-30T10:56:06.000Z",
-      "latestAt": "2026-12-30T10:56:06.000Z",
-      "firstSeenAt": "2026-12-30T17:59:31.943Z",
-      "outlets": 1,
-      "outletNames": [
-        "Avi-Go"
-      ],
-      "score": 0.88
     },
     {
       "id": "d493c00e7c2e",
