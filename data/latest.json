@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-31T09:17:12.493Z",
+  "buildTime": "2026-12-31T09:32:15.931Z",
   "etDate": "2026-12-31",
-  "etStamp": "2026-12-31 04:17 ET",
+  "etStamp": "2026-12-31 04:32 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -47,19 +47,19 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 782,
-  "lastSuccessAt": "2026-12-31T09:17:12.493Z",
+  "headlinesRead": 1196,
+  "lastSuccessAt": "2026-12-31T09:32:15.931Z",
   "rollingFallback": false,
   "cats": {
-    "weather": 9,
+    "weather": 10,
     "flights": 4,
-    "hacks": 51,
+    "hacks": 49,
     "earth": 4,
     "grid": 12,
     "markets": 4,
     "germs": 4,
+    "internet": 5,
     "sun": 4,
-    "internet": 4,
     "ai": 2,
     "space": 1,
     "animals": 1
@@ -171,80 +171,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 476,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 15 of 26 queries)",
-      "lastOkAt": "2026-12-31T09:17:12.493Z"
+      "count": 908,
+      "error": null,
+      "lastOkAt": "2026-12-31T09:32:15.931Z"
     },
     "bing": {
       "ok": true,
-      "count": 275,
-      "error": null,
-      "lastOkAt": "2026-12-31T09:17:12.493Z"
+      "count": 256,
+      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-31T09:32:15.931Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-30T16:59:20.477Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-31T09:17:12.493Z"
+      "lastOkAt": "2026-12-31T09:32:15.931Z"
     },
     "usgs": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-31T09:17:12.493Z"
+      "lastOkAt": "2026-12-31T09:32:15.931Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T09:17:12.493Z"
+      "lastOkAt": "2026-12-31T09:32:15.931Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T09:17:12.493Z"
+      "lastOkAt": "2026-12-31T09:32:15.931Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T09:17:12.493Z"
+      "lastOkAt": "2026-12-31T09:32:15.931Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T09:17:12.493Z"
+      "lastOkAt": "2026-12-31T09:32:15.931Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T09:17:12.493Z"
+      "lastOkAt": "2026-12-31T09:17:12.493Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 27,
+      "count": 28,
       "error": null,
-      "lastOkAt": "2026-12-31T09:17:12.493Z"
+      "lastOkAt": "2026-12-31T09:32:15.931Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T09:17:12.493Z"
+      "lastOkAt": "2026-12-31T09:32:15.931Z"
     }
   },
   "stories": [
@@ -327,15 +328,16 @@
       "publishedAt": "2026-12-30T16:00:00.000Z",
       "latestAt": "2026-12-31T03:22:57.000Z",
       "firstSeenAt": "2026-12-31T03:31:20.182Z",
-      "outlets": 5,
+      "outlets": 6,
       "outletNames": [
         "Agence France-Presse on MSN",
         "Barron's",
         "Yahoo Finance",
         "Yahoo",
-        "KMVU FOX 26 Medford"
+        "KMVU FOX 26 Medford",
+        "The Hindu"
       ],
-      "score": 3.76
+      "score": 4.06
     },
     {
       "id": "170c8d577486",
@@ -550,6 +552,25 @@
       "score": 2.88
     },
     {
+      "id": "2996fb396069",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Anthropic Said To Have Stopped Hackers Amid Gemini Code Theft",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORkhLeVk5U3pXd3c1Mk5RRlpRWDZVaTJMdFBOdlJJVm9KSEtUS2oyb1lNeWRmd190Y2xaUGFzZUdlWTlvWTFsNFQweWFOZC0yTzJQVXZsbTlJeFNVSV9JM2tHc1hlZ292Y2JoOFNxNmdxNlM0NDQzaWxrek5JV0poNDczWERmQTZNWnJYVnlpakdaZ2IxRlVfWXNjVHc4aXpuWnlIWGdfSzUybHlPZS1CT2E0T090ZTJCZVV4RXYxandHTUkwVnVIaUxySUk?oc=5",
+      "source": "Forbes Middle East",
+      "publishedAt": "2026-12-30T19:54:24.000Z",
+      "latestAt": "2026-12-31T09:12:33.000Z",
+      "firstSeenAt": "2026-12-31T04:16:21.860Z",
+      "outlets": 4,
+      "outletNames": [
+        "Forbes Middle East",
+        "Benzinga",
+        "TradingView",
+        "CyberSecurityNews"
+      ],
+      "score": 2.58
+    },
+    {
       "id": "9e93ec560f35",
       "cat": "hacks",
       "kind": "news",
@@ -566,24 +587,6 @@
         "News12 | Long Island"
       ],
       "score": 2.55
-    },
-    {
-      "id": "042228eaa092",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Monroe Township police notify residents about data breach",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEV4VTUxOVdXZFFEZUV1bEhwbC04TVFTenhlXzhXMHhhSzVQRmJlajYxWnZYRmJZaFdQdDhET3E4TWpCbHZ0aHNqMlNHNXI4NFp4dlZzSnloMFl0TnI0LWNnZU1Qd3lXbEktanlHaUpKVFhvTkhIck5BdnJsajUzZmtGbzVDNHF0WEtZUU9TbVpfNVkzQlF3R0d1MUFpTl9OVzl0VW5wTGR3Q3E4UURYM2Fkbw?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "publishedAt": "2026-12-30T22:16:44.000Z",
-      "latestAt": "2026-12-31T00:41:36.000Z",
-      "firstSeenAt": "2026-12-30T23:15:43.973Z",
-      "outlets": 3,
-      "outletNames": [
-        "NewsBreak: Local News & Alerts",
-        "News12 | New Jersey",
-        "News12 | Long Island"
-      ],
-      "score": 2.54
     },
     {
       "id": "4cfad4efc06b",
@@ -654,6 +657,23 @@
         "San Luis Obispo Tribune"
       ],
       "score": 1.88
+    },
+    {
+      "id": "107bdaf52605",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Power restored across Odesa region after widespread outage",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMUdOaXpLWUVxb0VCUmM3Q0dPR2NrZ2QyR2h4NmstZU5PRG5MWGdhSTJzc3owTTRmSzNkNUFSYmhqVXlNWmZCamRlSVRLYzl2aGxWamJnVTByaE10dEFlQm5YUVVUYk5PVTBMOUJLYmZHMjhLNm1LX1BrY2h5ejFPa3Ixd3pkQmRpU2J1WU1qNkZuVTREd0w2NngtVjV1MU9HWkkwNlpScGkzZkVwS0h2Y29B0gG3AUFVX3lxTFBoRWdqYkc2bUxoRXpMOHpOQ3MySHVUdk42Um9DZDJlTkVWS1JUVk10eHlkZWZ0b0xneUlJblVad0pUN2JRaHAtc0ktNGotYVpmZ0U0MUFwTjJ6VGhtTm5yMDRYWDFoeEhXSnRXTmhsTms0NHpfQ25aT0VabHppd3lxZlZyZUwyYXRIMHJwUXQwZXNPM1NDZXYzYXZQcmd2NUhQd3l3T3RfYXREaWpKbnY3Z1h6cUZvOA?oc=5",
+      "source": "Ukrinform",
+      "publishedAt": "2026-12-30T14:27:00.000Z",
+      "latestAt": "2026-12-30T15:04:31.000Z",
+      "firstSeenAt": "2026-12-30T19:45:06.403Z",
+      "outlets": 2,
+      "outletNames": [
+        "Ukrinform",
+        "MenaFN"
+      ],
+      "score": 1.82
     },
     {
       "id": "46ddc1478073",
@@ -775,6 +795,24 @@
       "score": 1.67
     },
     {
+      "id": "65417679a3da",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Floods, fires and record heat mark a year of extremes from Africa to Europe",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcC1GajNBOXFIOVpkOWJGbG9ldXZZX0Y2dGhoTXYtd2NNc3E2Q3BfaTJGdGliTjktd2pwUzNWU18zSzhkdFR1eUtZdVcyNjhfbDR2cGdPLTFzWlZCT1ZZUEZxcHpWQ05JZm9pdTA0b3hqVUVZbXRqRnBoN2lTU054WnJkTmk2Z3pFS0ZrOVRkZVNfa0dnVmQzQks4SHpxYU03S1l3NXJnVlpPTENUMmVKTkFFai1uREpsZnFiUVRR?oc=5",
+      "source": "RFI",
+      "publishedAt": "2026-12-31T09:19:39.000Z",
+      "latestAt": "2026-12-31T09:19:39.000Z",
+      "firstSeenAt": "2026-12-31T09:32:15.931Z",
+      "outlets": 1,
+      "outletNames": [
+        "RFI"
+      ],
+      "score": 1.4,
+      "quiet": true,
+      "quietReason": "headline mentions floods"
+    },
+    {
       "id": "336892dfba04",
       "cat": "weather",
       "kind": "news",
@@ -809,36 +847,22 @@
       "score": 1.39
     },
     {
-      "id": "8f07ac065e7d",
-      "cat": "internet",
+      "id": "042228eaa092",
+      "cat": "hacks",
       "kind": "news",
-      "title": "2026 year-ender: Major internet outages and shutdowns that disrupted the world",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeG5fcy1DRWRPZTJZbTZfR09EX0s3UVNrRGEwcThYNmdsU1RsNHdRX3NoVnpFZXdSenkxSkxTMU94RjlsV1FEM09iN1hreW9VYzhsbmFmNmRBQW9remhFSzJGdlpYN3k1V0ZWREwzbDBtYnZwTHUzNkFjenVoR3lXZzR3WGlLcmppMGJYSXdMSl9qMXJzdnY0Y1h1VXYtSHNta3Vpd24xeWlxbTQ4c2o3eDdQamdlUm9fMlNhWGdzUkU?oc=5",
-      "source": "Udayavani",
-      "publishedAt": "2026-12-31T08:03:05.000Z",
-      "latestAt": "2026-12-31T08:03:05.000Z",
-      "firstSeenAt": "2026-12-31T08:16:57.958Z",
-      "outlets": 1,
+      "title": "Monroe Township police notify residents about data breach",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEV4VTUxOVdXZFFEZUV1bEhwbC04TVFTenhlXzhXMHhhSzVQRmJlajYxWnZYRmJZaFdQdDhET3E4TWpCbHZ0aHNqMlNHNXI4NFp4dlZzSnloMFl0TnI0LWNnZU1Qd3lXbEktanlHaUpKVFhvTkhIck5BdnJsajUzZmtGbzVDNHF0WEtZUU9TbVpfNVkzQlF3R0d1MUFpTl9OVzl0VW5wTGR3Q3E4UURYM2Fkbw?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-30T22:16:44.000Z",
+      "latestAt": "2026-12-31T00:41:36.000Z",
+      "firstSeenAt": "2026-12-30T23:15:43.973Z",
+      "outlets": 3,
       "outletNames": [
-        "Udayavani"
+        "NewsBreak: Local News & Alerts",
+        "News12 | New Jersey",
+        "News12 | Long Island"
       ],
-      "score": 1.39
-    },
-    {
-      "id": "833e9ce9a45f",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Eastern Iowa s 2026 weather brought March record heat and a stormy, wet finish",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmZPcjZ1cnQ1ZVQ0WWNPeXhHY3RnSXBxb1J1Z0FzM1hONHNtYTlXQ0xhUUNaZVZYTDBueExTb0J1V04xZEZPdDFzUVNuQ3gyUnhVY0VueWh3bzZ3TDJkNTVPSmhQcm9FSDJENFJBQzUwR0luOV9DU1BFQzVzaXpmRnd5RzNray1RMEhfV0thU3cxcEtSWm9JVjNxQWdoMm5zNzRYZFJHRUpIVGJDeGh0OWN2M3ltZE0?oc=5",
-      "source": "KGAN",
-      "publishedAt": "2026-12-31T04:57:58.000Z",
-      "latestAt": "2026-12-31T07:32:58.000Z",
-      "firstSeenAt": "2026-12-31T05:16:35.866Z",
-      "outlets": 1,
-      "outletNames": [
-        "KGAN"
-      ],
-      "score": 1.39
+      "score": 2.54
     },
     {
       "id": "43bb5c59f924",
@@ -965,24 +989,6 @@
       "score": 2.23
     },
     {
-      "id": "2996fb396069",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Anthropic Said To Have Stopped Hackers Amid Gemini Code Theft",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORkhLeVk5U3pXd3c1Mk5RRlpRWDZVaTJMdFBOdlJJVm9KSEtUS2oyb1lNeWRmd190Y2xaUGFzZUdlWTlvWTFsNFQweWFOZC0yTzJQVXZsbTlJeFNVSV9JM2tHc1hlZ292Y2JoOFNxNmdxNlM0NDQzaWxrek5JV0poNDczWERmQTZNWnJYVnlpakdaZ2IxRlVfWXNjVHc4aXpuWnlIWGdfSzUybHlPZS1CT2E0T090ZTJCZVV4RXYxandHTUkwVnVIaUxySUk?oc=5",
-      "source": "Forbes Middle East",
-      "publishedAt": "2026-12-30T19:54:24.000Z",
-      "latestAt": "2026-12-31T03:27:04.000Z",
-      "firstSeenAt": "2026-12-31T04:16:21.860Z",
-      "outlets": 3,
-      "outletNames": [
-        "Forbes Middle East",
-        "Benzinga",
-        "TradingView"
-      ],
-      "score": 2.22
-    },
-    {
       "id": "52040b2921d7",
       "cat": "hacks",
       "kind": "news",
@@ -1033,6 +1039,24 @@
         "MLQ.ai"
       ],
       "score": 1.99
+    },
+    {
+      "id": "9b08cfe1fe14",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Italy's Brunello Cucinelli receives payment demand after cyberattack",
+      "url": "https://www.reuters.com/legal/government/italys-brunello-cucinelli-receives-payment-demand-after-cyberattack-2026-12-31/",
+      "source": "Reuters",
+      "publishedAt": "2026-12-30T18:41:00.000Z",
+      "latestAt": "2026-12-31T09:19:34.000Z",
+      "firstSeenAt": "2026-12-31T08:47:00.136Z",
+      "outlets": 3,
+      "outletNames": [
+        "StreetInsider",
+        "Reuters",
+        "CNA"
+      ],
+      "score": 1.98
     },
     {
       "id": "2bb2b72c8bb6",
@@ -1151,23 +1175,6 @@
       "outletNames": [
         "9to5Mac",
         "Pasquale Pillitteri"
-      ],
-      "score": 1.73
-    },
-    {
-      "id": "9b08cfe1fe14",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Italy's Brunello Cucinelli receives payment demand after cyberattack",
-      "url": "https://www.reuters.com/legal/government/italys-brunello-cucinelli-receives-payment-demand-after-cyberattack-2026-12-31/",
-      "source": "Reuters",
-      "publishedAt": "2026-12-31T00:42:00.000Z",
-      "latestAt": "2026-12-31T08:44:14.000Z",
-      "firstSeenAt": "2026-12-31T08:47:00.136Z",
-      "outlets": 2,
-      "outletNames": [
-        "StreetInsider",
-        "Reuters"
       ],
       "score": 1.73
     },
@@ -1408,20 +1415,36 @@
       "score": 1.4
     },
     {
-      "id": "f429d86252cf",
+      "id": "674672bd711a",
       "cat": "hacks",
       "kind": "news",
-      "title": "FTSE 100 Rises Towards Record High as Reckitt Gains, RS Group Falls 6% on Cyberattack Warning",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQajdnb0ZEaTdkYUxvb1RDSlhjbjZxMVJ1b3FoSHJWX2VUMzlKeE42TjVvZlZPbWdCQUhtMHNVWWdiTWExX0VkRUhWMzd4Mi0tVm10S2p6TVplTWNQUXNnYkxHTDVuVHNEWGlHQ0U1aVdnbmdGZ2xsSDlIOVFHa0xOWjhVSGxMMG8wRlQ3QzhaanQ1cUs3TkRxTTIyeWxzT2RJQnh4RTdHTGtFLVJQVG9Lc2VUNFVZMUtmRUZv?oc=5",
-      "source": "Share Talk",
-      "publishedAt": "2026-12-30T09:17:29.000Z",
-      "latestAt": "2026-12-30T09:52:01.000Z",
-      "firstSeenAt": "2026-12-30T09:28:12.708Z",
+      "title": "UK cyberattacks hit record high in 2026 – FT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2hpazlTblFaakZNc3dIYm8td21kTDFsMDRWWGpyTVltSG5tUkFxUXg5MEUtcXdUUVFZdlk4WDdpM0FpTUx1LUszWEtYR3NYODlldFhEZm04LUY4N1VOT3JWakpWc3l0WnExSUc1QnFQdjJyUlYxY1FOOEdQZ1RZb2hEVTdvR2xMTTkxekltTQ?oc=5",
+      "source": "Finextra Research",
+      "publishedAt": "2026-12-31T09:00:00.000Z",
+      "latestAt": "2026-12-31T09:00:00.000Z",
+      "firstSeenAt": "2026-12-31T09:32:15.931Z",
       "outlets": 1,
       "outletNames": [
-        "Share Talk"
+        "Finextra Research"
       ],
-      "score": 1.4
+      "score": 1.39
+    },
+    {
+      "id": "8f07ac065e7d",
+      "cat": "internet",
+      "kind": "news",
+      "title": "2026 year-ender: Major internet outages and shutdowns that disrupted the world",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeG5fcy1DRWRPZTJZbTZfR09EX0s3UVNrRGEwcThYNmdsU1RsNHdRX3NoVnpFZXdSenkxSkxTMU94RjlsV1FEM09iN1hreW9VYzhsbmFmNmRBQW9remhFSzJGdlpYN3k1V0ZWREwzbDBtYnZwTHUzNkFjenVoR3lXZzR3WGlLcmppMGJYSXdMSl9qMXJzdnY0Y1h1VXYtSHNta3Vpd24xeWlxbTQ4c2o3eDdQamdlUm9fMlNhWGdzUkU?oc=5",
+      "source": "Udayavani",
+      "publishedAt": "2026-12-31T08:03:05.000Z",
+      "latestAt": "2026-12-31T08:03:05.000Z",
+      "firstSeenAt": "2026-12-31T08:16:57.958Z",
+      "outlets": 1,
+      "outletNames": [
+        "Udayavani"
+      ],
+      "score": 1.39
     },
     {
       "id": "e390f25f283e",
@@ -1436,6 +1459,22 @@
       "outlets": 1,
       "outletNames": [
         "Newser"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "833e9ce9a45f",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Eastern Iowa s 2026 weather brought March record heat and a stormy, wet finish",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmZPcjZ1cnQ1ZVQ0WWNPeXhHY3RnSXBxb1J1Z0FzM1hONHNtYTlXQ0xhUUNaZVZYTDBueExTb0J1V04xZEZPdDFzUVNuQ3gyUnhVY0VueWh3bzZ3TDJkNTVPSmhQcm9FSDJENFJBQzUwR0luOV9DU1BFQzVzaXpmRnd5RzNray1RMEhfV0thU3cxcEtSWm9JVjNxQWdoMm5zNzRYZFJHRUpIVGJDeGh0OWN2M3ltZE0?oc=5",
+      "source": "KGAN",
+      "publishedAt": "2026-12-31T04:57:58.000Z",
+      "latestAt": "2026-12-31T07:32:58.000Z",
+      "firstSeenAt": "2026-12-31T05:16:35.866Z",
+      "outlets": 1,
+      "outletNames": [
+        "KGAN"
       ],
       "score": 1.39
     },
@@ -1748,6 +1787,38 @@
       "score": 1.08
     },
     {
+      "id": "7796d1b2ddf1",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack Costs Australian Supermarket Giant A$1 Billion in Sales",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQkN1MmRIVkE0UzR5WW9mNjVrcmdUdXRtM29RLUtvNTMtMlZIVnNLTDNaMG5WWkxhQ0pRUUZ2cVVjUEFOVktpMEVzVnJlNHFjMW85T0hHSWVUR0tYUkNyZW82cGJqaE5oQjJ1Yms3ZkVfMHJDNVdsemRqNktIaG9aY0NOdnpjYW8yaFBZLXNZeWhmSmxfejdQMjNfcEl0TEZ4dUVkX2sxbExiRDFaUVJ2REdlVEl2NmVTY194adIBwgFBVV95cUxPaXc3WmFMd0VxdDdLeHZfa0w5Nk9OdEhVZHQ5U0FaZUM2aWw5QVBpOEh2eWdjS25rVHh0VUFpMnd5enZlUkFkYVMyeUNPX3NXbG9uQm1CY3VfNzJsWThDamE4cmNLeG9rMnBoZV9ZamNsRVZiTk5NVENBWE9PdU1COUFydlV6QnY0SjIxbUFCc19laHNlakg5eGhYTFJUVHNCM0lUQUs5QU0wMWhScjRaWFVsMjBDenZJZWllOG55MmtPQQ?oc=5",
+      "source": "Tasnim",
+      "publishedAt": "2026-12-31T09:28:38.000Z",
+      "latestAt": "2026-12-31T09:28:38.000Z",
+      "firstSeenAt": "2026-12-31T09:32:15.931Z",
+      "outlets": 1,
+      "outletNames": [
+        "Tasnim"
+      ],
+      "score": 1
+    },
+    {
+      "id": "e5d98861a915",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australia’s largest supermarket chain loses more than £500m in sales to cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTUktS1lOTDRSOVRXVmxZU1FBZ1R4U0RxMFpnMklvS2JiVDhQaE5DTGt4Z3B1N1NTNEMxdnVOUGQtS080Yzd4RDZrWWZRN2tDRWtuYnRBT1lXTnNjZ2hTVjVjYkJPQzNvVkFkNnB3SDh1cWZqTkxpSm41bWRPdDczZkl0Y1RZNnZyZ1llNUFBbFRzUlU1QmlZYjV2aHZyTFNjeWxGWnlaVXpOSnc3RmJUeE4zTnpUVk5heC1RaE5B?oc=5",
+      "source": "The Independent",
+      "publishedAt": "2026-12-31T09:27:00.000Z",
+      "latestAt": "2026-12-31T09:27:00.000Z",
+      "firstSeenAt": "2026-12-31T09:32:15.931Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Independent"
+      ],
+      "score": 1
+    },
+    {
       "id": "5257ec51658b",
       "cat": "hacks",
       "kind": "news",
@@ -1776,54 +1847,6 @@
       "outlets": 1,
       "outletNames": [
         "Retail Insight Network"
-      ],
-      "score": 1
-    },
-    {
-      "id": "353603501c39",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Fram Skandinavien AB (publ) (FRAM_B) Reports EveHR Data Breach; Financial Impact Unquantified",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcVFLWHdnQ1VNZTdCN3VReVF5alMxR2RERDQ1Z2otbVlXUFczY2VDQ3h0Vlg2RHM5engzazZlMUN2cDVwbmFORXlnbENsUGVmb1Vja2x6WmwtQ0p6Ni12WEpDcVlBUGNiT3puSTFUdndDMWFhMkZicWVKYlIxdkdIRU5KOWJ2VFNjWjY4cXdTMEowSEc2RWhmd0ZtMlJzLW0zb2tHbWt1X2lOR0M4bWI2cVU5WDl0WTNFT1NDMHZjWkdRN24yUWJGWkNzQ2R5VkE2OHF4MFE2TkhTeW5GX2RtZ0UyS0o?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-31T08:00:00.000Z",
-      "latestAt": "2026-12-31T08:00:00.000Z",
-      "firstSeenAt": "2026-12-31T08:16:57.958Z",
-      "outlets": 1,
-      "outletNames": [
-        "TradingView"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2c17b776a1f8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "ICICI Bank Service Outage Flagged by Users on Downdetector",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaDRScTkydmhMcEs2MnlRQXJ3ZnIwT2NYVVJuZk5VeFMtZzJGaDJSd0VtT1VUNF82aHlNMGN5UmcwakgtdkhTMURHdnJac3Bmd2pLWVdhUGNtZHAwM0hLazlrUVhlUXd1U1RaZ3hOUzVaam9xbmtfcnEzbkNBSHh3ZzlJYklQMHZRSk01ag?oc=5",
-      "source": "Sahi",
-      "publishedAt": "2026-12-31T07:58:38.000Z",
-      "latestAt": "2026-12-31T07:58:38.000Z",
-      "firstSeenAt": "2026-12-31T08:02:04.548Z",
-      "outlets": 1,
-      "outletNames": [
-        "Sahi"
-      ],
-      "score": 1
-    },
-    {
-      "id": "0d49614fc96f",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "ASLOCA hit by cyberattack, members' data stolen in German- and French-speaking Switzerland",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSV9lTDJEYUQ4RDItRWs3eVJDTl9pZkFuclE4QVoxZjFhRzM3OFdIakpnd3lCRGNKOTRNaGtfaDVySm82cWVsU1ZZaTA5aTVRV3Iyc05ZcTF4YUFRTm9sM2xoejRSOUtpYUpBSks5RG4tS0N5MTR0dy16NWd1aV8xYWh5WkJIMHc2QzMxcXFYQ253ZVJMUXhNa1V6OW9DSnB5ZmRsWUU4bjRxbzR5UV9heGdwc1lsZjF6TXVF?oc=5",
-      "source": "Le Temps",
-      "publishedAt": "2026-12-31T07:50:38.000Z",
-      "latestAt": "2026-12-31T07:50:38.000Z",
-      "firstSeenAt": "2026-12-31T08:02:04.548Z",
-      "outlets": 1,
-      "outletNames": [
-        "Le Temps"
       ],
       "score": 1
     },
@@ -1858,22 +1881,6 @@
         "Breakingthenews.net"
       ],
       "score": 1
-    },
-    {
-      "id": "ce002c34a393",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "SBI Services Down? Users Report Issue With App, Funds Transfer And Online Banking On Downdetector",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYkVTb19oS0hnQUJocnV0LTBjaEgxTUthTnFUMHNBOXFMaE1tSmJ4eG9FYm5YUmtNWjZHaTJQNUZUeUppN2xVWkt2RUVzX1F4UjMwTFoxSWJZb05LUm5nWENDYk9ncUhQc2RvazV2OWlyZ1NFVmxHY3NNS3dZdERNeE5UNjdndnhRbk9DYVV5TE90ZkdzejNiczNCbVg3YWdWd0hWWkEwdGFLWW9pbUhvemg1MzRNZ2NMdG1XVmc4b1RFSmVCU0xfVVVkZnVCVGdGZmdJN0dhZ9IB3wFBVV95cUxONU40S1J3VUMwdWN1OTQzZTlNd2g1aXpKTWIzUkFFTXFqcmRYdTQ1bzJWZ1JJSmxsSElrdW40MG8xWXNXdThhZlRUaHIxNkxVWl9HbEI3Wk85eVVURnFnYmpkVmpOcnN6aFpJUU5STEVuajJtNjBXT2E1Ql9OVm0yZTBtWmpHbjdTMFd0OWtocUJjbnotSi04YXJ3NTFXeGwwT1c0UUpoekgwNnVhdDlKaVYxQlJsVTEyODRjMXp3SEhEb1QwbHRCTUFBMW5HNDBBMVdNSVYyYXcyZ3dVMi1F?oc=5",
-      "source": "NDTV Profit",
-      "publishedAt": "2026-12-31T08:50:57.000Z",
-      "latestAt": "2026-12-31T08:50:57.000Z",
-      "firstSeenAt": "2026-12-31T09:17:12.493Z",
-      "outlets": 1,
-      "outletNames": [
-        "NDTV Profit"
-      ],
-      "score": 0.99
     },
     {
       "id": "99c33f882ef4",
