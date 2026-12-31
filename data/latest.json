@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-31T03:31:20.182Z",
+  "buildTime": "2026-12-31T03:35:44.726Z",
   "etDate": "2026-12-30",
-  "etStamp": "2026-12-30 22:31 ET",
+  "etStamp": "2026-12-30 22:35 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -46,8 +46,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 580,
-  "lastSuccessAt": "2026-12-31T03:31:20.182Z",
+  "headlinesRead": 743,
+  "lastSuccessAt": "2026-12-31T03:35:44.726Z",
   "rollingFallback": false,
   "cats": {
     "weather": 8,
@@ -183,57 +183,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 322,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 9 of 26 queries)",
-      "lastOkAt": "2026-12-31T03:31:20.182Z"
+      "count": 441,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 13 of 26 queries)",
+      "lastOkAt": "2026-12-31T03:35:44.726Z"
     },
     "bing": {
       "ok": true,
-      "count": 224,
-      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-31T03:31:20.182Z"
+      "count": 268,
+      "error": null,
+      "lastOkAt": "2026-12-31T03:35:44.726Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-30T16:59:20.477Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-31T03:31:20.182Z"
+      "lastOkAt": "2026-12-31T03:35:44.726Z"
     },
     "usgs": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-31T03:31:20.182Z"
+      "lastOkAt": "2026-12-31T03:35:44.726Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:31:20.182Z"
+      "lastOkAt": "2026-12-31T03:35:44.726Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:31:20.182Z"
+      "lastOkAt": "2026-12-31T03:35:44.726Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:31:20.182Z"
+      "lastOkAt": "2026-12-31T03:35:44.726Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:31:20.182Z"
+      "lastOkAt": "2026-12-31T03:35:44.726Z"
     },
     "x": {
       "ok": true,
@@ -246,13 +246,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T03:31:20.182Z"
+      "lastOkAt": "2026-12-31T03:35:44.726Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T03:31:20.182Z"
+      "lastOkAt": "2026-12-31T03:35:44.726Z"
     }
   },
   "stories": [
@@ -495,6 +495,33 @@
       "score": 2.79
     },
     {
+      "id": "7a8fb2d0da1e",
+      "cat": "earth",
+      "kind": "news",
+      "title": "6.8-magnitude earthquake hits off Indonesia's East Java, no tsunami threat",
+      "url": "https://english.news.cn/20261231/2f7c7389aec0425d875321e201e515e1/c.html",
+      "source": "Xinhua",
+      "publishedAt": "2026-12-30T05:50:00.000Z",
+      "latestAt": "2026-12-31T03:24:18.000Z",
+      "firstSeenAt": "2026-12-31T03:16:18.259Z",
+      "outlets": 10,
+      "outletNames": [
+        "Reuters",
+        "BNO News",
+        "The Star",
+        "afarTV on MSN",
+        "Xinhua",
+        "NST Online",
+        "Around Prague",
+        "Sinar Daily on MSN",
+        "Bangladesh Sangbad Sangstha (BSS)",
+        "Business Recorder"
+      ],
+      "score": 2.78,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "253797395ace",
       "cat": "weather",
       "kind": "news",
@@ -512,23 +539,6 @@
         "KSNB Local4"
       ],
       "score": 2.54
-    },
-    {
-      "id": "ccf0eb53ccc3",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Massive 100km Undersea Cable Arrives In Malta Ahead Of Second Interconnector Installation",
-      "url": "https://www.europesays.com/3478722/",
-      "source": "europesays",
-      "publishedAt": "2026-12-30T09:10:00.000Z",
-      "latestAt": "2026-12-30T15:28:47.000Z",
-      "firstSeenAt": "2026-12-30T15:44:29.599Z",
-      "outlets": 2,
-      "outletNames": [
-        "Lovin Malta",
-        "europesays"
-      ],
-      "score": 2.49
     },
     {
       "id": "sig:faa-stop:APF:2026-12-30",
@@ -611,6 +621,23 @@
       "score": 2.55
     },
     {
+      "id": "ccf0eb53ccc3",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Massive 100km Undersea Cable Arrives In Malta Ahead Of Second Interconnector Installation",
+      "url": "https://www.europesays.com/3478722/",
+      "source": "europesays",
+      "publishedAt": "2026-12-30T09:10:00.000Z",
+      "latestAt": "2026-12-30T15:28:47.000Z",
+      "firstSeenAt": "2026-12-30T15:44:29.599Z",
+      "outlets": 2,
+      "outletNames": [
+        "Lovin Malta",
+        "europesays"
+      ],
+      "score": 2.49
+    },
+    {
       "id": "a48d5bb8e359",
       "cat": "grid",
       "kind": "news",
@@ -630,25 +657,6 @@
       "score": 2.36
     },
     {
-      "id": "7a8fb2d0da1e",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Earthquake of magnitude 6.1 strikes south of Indonesia's Java, GFZ says",
-      "url": "https://www.reuters.com/business/environment/earthquake-magnitude-61-strikes-south-indonesias-java-gfz-says-2026-12-31/",
-      "source": "Reuters",
-      "publishedAt": "2026-12-30T13:19:00.000Z",
-      "latestAt": "2026-12-31T02:50:28.000Z",
-      "firstSeenAt": "2026-12-31T03:16:18.259Z",
-      "outlets": 4,
-      "outletNames": [
-        "Reuters",
-        "BNO News",
-        "The Star",
-        "afarTV on MSN"
-      ],
-      "score": 2.3
-    },
-    {
       "id": "b744f449b16c",
       "cat": "earth",
       "kind": "news",
@@ -665,6 +673,26 @@
         "UPI"
       ],
       "score": 2.18
+    },
+    {
+      "id": "b888bddcd09b",
+      "cat": "earth",
+      "kind": "news",
+      "title": "No tsunami threat to Sri Lanka following 6.8 magnitude earthquake off Indonesia",
+      "url": "https://www.newswire.lk/2026/12/31/no-tsunami-threat-to-sri-lanka-following-6-8-magnitude-earthquake-off-indonesia/",
+      "source": "Newswire",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "latestAt": "2026-12-31T03:30:00.000Z",
+      "firstSeenAt": "2026-12-31T03:35:44.726Z",
+      "outlets": 3,
+      "outletNames": [
+        "Newswire",
+        "Ada Derana",
+        "Gossip Lanka News"
+      ],
+      "score": 2.09,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "4cfad4efc06b",
@@ -837,23 +865,6 @@
         "Yahoo"
       ],
       "score": 1.72
-    },
-    {
-      "id": "83ee8857bc7d",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Texas State Aquarium suspends bird activities, rescue intake over bird flu concerns",
-      "url": "https://www.yahoo.com/news/science/articles/texas-state-aquarium-suspends-bird-212323381.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-30T13:23:00.000Z",
-      "latestAt": "2026-12-30T21:24:17.000Z",
-      "firstSeenAt": "2026-12-30T22:15:34.900Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "kiiitv.com"
-      ],
-      "score": 1.7
     },
     {
       "id": "042228eaa092",
@@ -1311,6 +1322,23 @@
       "score": 1.71
     },
     {
+      "id": "83ee8857bc7d",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Texas State Aquarium suspends bird activities, rescue intake over bird flu concerns",
+      "url": "https://www.yahoo.com/news/science/articles/texas-state-aquarium-suspends-bird-212323381.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-30T13:23:00.000Z",
+      "latestAt": "2026-12-30T21:24:17.000Z",
+      "firstSeenAt": "2026-12-30T22:15:34.900Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "kiiitv.com"
+      ],
+      "score": 1.7
+    },
+    {
       "id": "33c31e08a8fb",
       "cat": "grid",
       "kind": "news",
@@ -1530,25 +1558,6 @@
         "The Business Standard"
       ],
       "score": 1.57
-    },
-    {
-      "id": "baac66fe8146",
-      "cat": "earth",
-      "kind": "news",
-      "title": "6.8-magnitude earthquake hits off Indonesia's East Java, no tsunami threat",
-      "url": "https://english.news.cn/20261231/2f7c7389aec0425d875321e201e515e1/c.html",
-      "source": "Xinhua",
-      "publishedAt": "2026-12-30T12:50:00.000Z",
-      "latestAt": "2026-12-31T03:10:29.000Z",
-      "firstSeenAt": "2026-12-31T03:16:18.259Z",
-      "outlets": 2,
-      "outletNames": [
-        "Xinhua",
-        "NST Online"
-      ],
-      "score": 1.52,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "cddab1d91e5b",
