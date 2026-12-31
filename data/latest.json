@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-31T18:03:32.022Z",
+  "buildTime": "2026-12-31T18:18:31.603Z",
   "etDate": "2026-12-31",
-  "etStamp": "2026-12-31 13:03 ET",
-  "score": 65,
+  "etStamp": "2026-12-31 13:18 ET",
+  "score": 71,
   "fired": [
     "flights",
     "hacks",
@@ -21,9 +21,14 @@
       "key": "quake",
       "label": "Quake M6 or more",
       "points": 5
+    },
+    {
+      "key": "faa",
+      "label": "Ground stop at a major hub",
+      "points": 6
     }
   ],
-  "change": 0,
+  "change": 6,
   "yesterday": {
     "date": "2026-12-30",
     "score": 65,
@@ -43,19 +48,19 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1153,
-  "lastSuccessAt": "2026-12-31T18:03:32.022Z",
+  "headlinesRead": 1220,
+  "lastSuccessAt": "2026-12-31T18:18:31.603Z",
   "rollingFallback": false,
   "cats": {
-    "hacks": 52,
-    "flights": 4,
+    "hacks": 51,
+    "flights": 5,
     "earth": 4,
     "markets": 4,
     "weather": 12,
     "germs": 4,
+    "sun": 4,
     "grid": 8,
     "ai": 4,
-    "sun": 4,
     "internet": 4
   },
   "vital": {
@@ -74,7 +79,13 @@
     },
     "asteroid": null,
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "SAN",
+          "hub": true,
+          "reason": "wind"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -167,81 +178,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
       "count": 911,
       "error": null,
-      "lastOkAt": "2026-12-31T18:03:32.022Z"
+      "lastOkAt": "2026-12-31T18:18:31.603Z"
     },
     "bing": {
       "ok": true,
-      "count": 209,
-      "error": "6 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-31T18:03:32.022Z"
+      "count": 275,
+      "error": null,
+      "lastOkAt": "2026-12-31T18:18:31.603Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2026-12-31T11:39:18.724Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-31T18:03:32.022Z"
+      "lastOkAt": "2026-12-31T18:18:31.603Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-31T18:03:32.022Z"
+      "lastOkAt": "2026-12-31T18:18:31.603Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T18:03:32.022Z"
+      "lastOkAt": "2026-12-31T18:18:31.603Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T18:03:32.022Z"
+      "lastOkAt": "2026-12-31T18:18:31.603Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-31T18:03:32.022Z"
+      "lastOkAt": "2026-12-31T18:18:31.603Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T18:03:32.022Z"
+      "lastOkAt": "2026-12-31T18:18:31.603Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T17:18:31.504Z",
-      "skipped": "interval"
+      "lastOkAt": "2026-12-31T18:18:31.603Z"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T18:03:32.022Z"
+      "lastOkAt": "2026-12-31T18:18:31.603Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T18:03:32.022Z"
+      "lastOkAt": "2026-12-31T18:18:31.603Z"
     }
   },
   "stories": [
@@ -303,37 +313,27 @@
       "score": 4.54
     },
     {
-      "id": "b0d21ae3abfe",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "ICICI Bank Outage Today, December 31: What Happened? iMobile App and Net Banking Face Disruption on New Year's Eve, Cyberattack Suspected",
-      "url": "https://www.jagranjosh.com/general-knowledge/icici-bank-outage-today-december-31-what-happened-imobile-app-and-net-banking-face-disruption-on-new-years-eve-cyberattack-suspected-1820015432-1",
-      "source": "Jagran Josh",
-      "publishedAt": "2026-12-31T02:23:00.000Z",
-      "latestAt": "2026-12-31T17:06:30.000Z",
-      "firstSeenAt": "2026-12-31T18:03:32.022Z",
-      "outlets": 18,
+      "id": "sig:faa-stop:SAN:2026-12-31",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SAN (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-31T18:18:31.603Z",
+      "latestAt": "2026-12-31T18:18:31.603Z",
+      "firstSeenAt": "2026-12-31T18:18:31.603Z",
+      "outlets": 1,
       "outletNames": [
-        "Jagran Josh",
-        "Storyboard18",
-        "Mint",
-        "The Sunday Guardian",
-        "NewsBytes",
-        "Sportskeeda Tech",
-        "startuppedia",
-        "Mid-Day",
-        "News Mobile",
-        "Livemint",
-        "DeshGujarat",
-        "cfo.economictimes.indiatimes.com",
-        "The Federal",
-        "Dailyhunt",
-        "cedarnews.net",
-        "Fortune India",
-        "alivenews.co.in",
-        "Udayavani"
+        "FAA"
       ],
-      "score": 3.82
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SAN",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
     },
     {
       "id": "sig:faa-stop:AUS:2026-12-31",
@@ -405,6 +405,31 @@
       }
     },
     {
+      "id": "6b2441ab0bf4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "url": "https://www.msn.com/en-us/technology/software/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities-researchers-say/ar-AA2kGmFI",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-31T01:28:00.000Z",
+      "latestAt": "2026-12-31T15:35:00.000Z",
+      "firstSeenAt": "2026-12-31T15:18:14.678Z",
+      "outlets": 10,
+      "outletNames": [
+        "Reuters on MSN",
+        "www.marketscreener.com",
+        "The Economic Times",
+        "Free Malaysia Today",
+        "Charlotte Observer",
+        "The Lufkin Daily News",
+        "Miami Herald",
+        "The Straits Times",
+        "AOL",
+        "CNA"
+      ],
+      "score": 3.33
+    },
+    {
       "id": "152f54f14d82",
       "cat": "markets",
       "kind": "news",
@@ -439,24 +464,6 @@
       "score": 2.78
     },
     {
-      "id": "95ee317c6b12",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Bessent says US grounded flights to leave IRGC-linked travelers stranded after vacation and more top headlines",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaFA5T3VEelVpZlNuU1A0Tm45OTFxckN4ajk4anhhWFplWXoxTzNYNDBnWjRwTjN4bk96WlNtajQ1UkpSUXUxTUZFRzBpdER3S2UzejZLT3luSjdFTHhqcjF3U2l1RmwtdGI2cU95S0tJaGRFQ3hweXZxcjBHNFFJYnpGb3FockRpZDJTcjJwbThXV0JoTEpLU1l6ckh0QkJQVUdCcHNqaDhDbGcyNnp3ejVyb3hzWUxwOHN0RTBSbzVuN2Y2WHpLRmZ3?oc=5",
-      "source": "Fox News",
-      "publishedAt": "2026-12-31T12:04:02.000Z",
-      "latestAt": "2026-12-31T12:32:47.000Z",
-      "firstSeenAt": "2026-12-31T12:17:38.962Z",
-      "outlets": 3,
-      "outletNames": [
-        "Fox News",
-        "WRGA Rome's Newstalk",
-        "wrganews.com"
-      ],
-      "score": 2.58
-    },
-    {
       "id": "a1ef67740561",
       "cat": "germs",
       "kind": "news",
@@ -473,6 +480,24 @@
         "The Arkansas Leader"
       ],
       "score": 2.23
+    },
+    {
+      "id": "fa0ed9153fe9",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Solar Eruption at 2,560,000 mph Forecast to Graze Earth on New Year’s Day, Short of Storm Level",
+      "url": "https://www.techtimes.com/articles/333181/20261230/solar-eruption-2560000-mph-forecast-graze-earth-new-years-day-short-storm-level.htm",
+      "source": "Tech Times",
+      "publishedAt": "2026-12-30T19:36:00.000Z",
+      "latestAt": "2026-12-31T13:33:52.000Z",
+      "firstSeenAt": "2026-12-31T04:01:25.518Z",
+      "outlets": 3,
+      "outletNames": [
+        "Tech Times",
+        "Newsweek",
+        "Yahoo Tech"
+      ],
+      "score": 2.22
     },
     {
       "id": "eed3347eaabb",
@@ -512,47 +537,26 @@
       "quietReason": "headline mentions flooding"
     },
     {
-      "id": "a8fe9421e3ca",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Costco meatballs sold in 12 states recalled over contamination worries",
-      "url": "https://www.yahoo.com/news/us/articles/costco-meatballs-sold-12-states-153202115.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31T02:31:00.000Z",
-      "latestAt": "2026-12-31T15:32:00.000Z",
-      "firstSeenAt": "2026-12-31T16:03:12.693Z",
-      "outlets": 3,
-      "outletNames": [
-        "Yahoo",
-        "Cincinnati Enquirer",
-        "The Columbus Dispatch"
-      ],
-      "score": 2
-    },
-    {
-      "id": "6b2441ab0bf4",
+      "id": "f9d114b1dc5a",
       "cat": "hacks",
       "kind": "news",
-      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-      "url": "https://www.msn.com/en-us/technology/software/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities-researchers-say/ar-AA2kGmFI",
+      "title": "Hackers breached Datadog system and accessed partner data, The Information reports",
+      "url": "https://www.msn.com/en-us/money/general/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports/ar-AA2kGWsk",
       "source": "Reuters on MSN",
-      "publishedAt": "2026-12-31T01:28:00.000Z",
-      "latestAt": "2026-12-31T15:35:00.000Z",
-      "firstSeenAt": "2026-12-31T15:18:14.678Z",
-      "outlets": 10,
+      "publishedAt": "2026-12-31T09:57:13.000Z",
+      "latestAt": "2026-12-31T18:02:35.000Z",
+      "firstSeenAt": "2026-12-31T17:48:27.954Z",
+      "outlets": 7,
       "outletNames": [
-        "Reuters on MSN",
+        "The Information",
+        "Crypto Briefing",
         "www.marketscreener.com",
-        "The Economic Times",
-        "Free Malaysia Today",
-        "Charlotte Observer",
+        "StreetInsider",
+        "Reuters on MSN",
         "The Lufkin Daily News",
-        "Miami Herald",
-        "The Straits Times",
-        "AOL",
-        "CNA"
+        "Investing.com"
       ],
-      "score": 3.33
+      "score": 3.31
     },
     {
       "id": "9b08cfe1fe14",
@@ -587,7 +591,7 @@
       "url": "https://www.msn.com/en-us/news/other/frances-id-agency-suspends-services-after-data-breach/ar-AA2kGVkw",
       "source": "Reuters on MSN",
       "publishedAt": "2026-12-31T07:15:00.000Z",
-      "latestAt": "2026-12-31T17:10:39.000Z",
+      "latestAt": "2026-12-31T17:14:34.000Z",
       "firstSeenAt": "2026-12-31T16:18:15.261Z",
       "outlets": 7,
       "outletNames": [
@@ -600,6 +604,42 @@
         "StreetInsider"
       ],
       "score": 3.23
+    },
+    {
+      "id": "95ee317c6b12",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Bessent says US grounded flights to leave IRGC-linked travelers stranded after vacation and more top headlines",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaFA5T3VEelVpZlNuU1A0Tm45OTFxckN4ajk4anhhWFplWXoxTzNYNDBnWjRwTjN4bk96WlNtajQ1UkpSUXUxTUZFRzBpdER3S2UzejZLT3luSjdFTHhqcjF3U2l1RmwtdGI2cU95S0tJaGRFQ3hweXZxcjBHNFFJYnpGb3FockRpZDJTcjJwbThXV0JoTEpLU1l6ckh0QkJQVUdCcHNqaDhDbGcyNnp3ejVyb3hzWUxwOHN0RTBSbzVuN2Y2WHpLRmZ3?oc=5",
+      "source": "Fox News",
+      "publishedAt": "2026-12-31T12:04:02.000Z",
+      "latestAt": "2026-12-31T12:32:47.000Z",
+      "firstSeenAt": "2026-12-31T12:17:38.962Z",
+      "outlets": 3,
+      "outletNames": [
+        "Fox News",
+        "WRGA Rome's Newstalk",
+        "wrganews.com"
+      ],
+      "score": 2.58
+    },
+    {
+      "id": "a8fe9421e3ca",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Costco meatballs sold in 12 states recalled over contamination worries",
+      "url": "https://www.yahoo.com/news/us/articles/costco-meatballs-sold-12-states-153202115.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-31T02:31:00.000Z",
+      "latestAt": "2026-12-31T15:32:00.000Z",
+      "firstSeenAt": "2026-12-31T16:03:12.693Z",
+      "outlets": 3,
+      "outletNames": [
+        "Yahoo",
+        "Cincinnati Enquirer",
+        "The Columbus Dispatch"
+      ],
+      "score": 2
     },
     {
       "id": "80c0a1c73f92",
@@ -626,7 +666,7 @@
       "url": "https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194",
       "source": "CBC.ca",
       "publishedAt": "2026-12-31T09:26:00.000Z",
-      "latestAt": "2026-12-31T17:27:43.000Z",
+      "latestAt": "2026-12-31T17:30:37.000Z",
       "firstSeenAt": "2026-12-31T17:33:27.757Z",
       "outlets": 2,
       "outletNames": [
@@ -666,23 +706,6 @@
       "outletNames": [
         "WBAL-TV on MSN",
         "Hoodline"
-      ],
-      "score": 1.72
-    },
-    {
-      "id": "fa0ed9153fe9",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Solar Eruption at 2,560,000 mph Forecast to Graze Earth on New Year’s Day, Short of Storm Level",
-      "url": "https://www.techtimes.com/articles/333181/20261230/solar-eruption-2560000-mph-forecast-graze-earth-new-years-day-short-storm-level.htm",
-      "source": "Tech Times",
-      "publishedAt": "2026-12-30T19:36:00.000Z",
-      "latestAt": "2026-12-31T13:33:00.000Z",
-      "firstSeenAt": "2026-12-31T04:01:25.518Z",
-      "outlets": 2,
-      "outletNames": [
-        "Tech Times",
-        "Newsweek"
       ],
       "score": 1.72
     },
@@ -840,22 +863,6 @@
       "score": 1.39
     },
     {
-      "id": "8f07ac065e7d",
-      "cat": "internet",
-      "kind": "news",
-      "title": "2026 year-ender: Major internet outages and shutdowns that disrupted the world",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeG5fcy1DRWRPZTJZbTZfR09EX0s3UVNrRGEwcThYNmdsU1RsNHdRX3NoVnpFZXdSenkxSkxTMU94RjlsV1FEM09iN1hreW9VYzhsbmFmNmRBQW9remhFSzJGdlpYN3k1V0ZWREwzbDBtYnZwTHUzNkFjenVoR3lXZzR3WGlLcmppMGJYSXdMSl9qMXJzdnY0Y1h1VXYtSHNta3Vpd24xeWlxbTQ4c2o3eDdQamdlUm9fMlNhWGdzUkU?oc=5",
-      "source": "Udayavani",
-      "publishedAt": "2026-12-31T08:03:05.000Z",
-      "latestAt": "2026-12-31T13:24:00.000Z",
-      "firstSeenAt": "2026-12-31T08:16:57.958Z",
-      "outlets": 1,
-      "outletNames": [
-        "Udayavani"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "eb317432494b",
       "cat": "hacks",
       "kind": "news",
@@ -875,25 +882,6 @@
         "The Daily Jagran"
       ],
       "score": 3.11
-    },
-    {
-      "id": "f9d114b1dc5a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Exclusive: Hackers Breached Datadog System, Accessed Partner Data",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWW9neUlUOFVzQnVkSkVpU2xmX3p1c21tX0RIZXd2M1EwdnBnNHhnaUxVc0lYcmlMVzc1czl0LXhQOTl4TTZOVUZCdEVTWHdobVlUOVQ0czRnTC1iMEdGXzdTZXNpODhTdWZ1TkR5dGxHcmd6ZUR6Mm5Fd0Q0VllUTGU1TXJVb2xkejI2QVlBNFRoOTJ5dU5MaS1tZG45ZzR2Q0J5c19YUQ?oc=5",
-      "source": "The Information",
-      "publishedAt": "2026-12-31T17:30:00.000Z",
-      "latestAt": "2026-12-31T17:58:14.000Z",
-      "firstSeenAt": "2026-12-31T17:48:27.954Z",
-      "outlets": 4,
-      "outletNames": [
-        "The Information",
-        "Crypto Briefing",
-        "www.marketscreener.com",
-        "StreetInsider"
-      ],
-      "score": 2.98
     },
     {
       "id": "2996fb396069",
@@ -1337,23 +1325,6 @@
       "score": 1.47
     },
     {
-      "id": "35f779d866e4",
-      "cat": "grid",
-      "kind": "news",
-      "title": "TCN Announces 7-Hour Power Outage In Akwanga, Nasarawa On Thursday -",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3VtQjBFTnY2QXF5VFlJQXhiWFNKQWN0dXZyWS10cVYtX2FzUk10dDlzMzRkUmE4emFxQTM3clRIZTJZaUlDOExXX09IQWxhaEdfWnRXSnNCY2NBQVVRMTZBbC1ZRTU5VjZTVE9lbmNvQXFURi1LWVhKVUltM0FHZURhSGdEQUp2cnk0N0t1bHdyWEE?oc=5",
-      "source": "TVC News",
-      "publishedAt": "2026-12-30T18:07:00.000Z",
-      "latestAt": "2026-12-31T10:18:36.000Z",
-      "firstSeenAt": "2026-12-31T10:17:27.209Z",
-      "outlets": 2,
-      "outletNames": [
-        "TVC News",
-        "PM News Nigeria"
-      ],
-      "score": 1.46
-    },
-    {
       "id": "fb2e31d95d00",
       "cat": "hacks",
       "kind": "news",
@@ -1451,6 +1422,22 @@
       "score": 1.4
     },
     {
+      "id": "24bc4672613d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Major Northern Arizona University systems down amid cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPblVXcjA1WFYta2xkUTJYSGxOQXNRUi1UZEZCb0U2Vm1JLUZpRUZFOXI3VXkzZHkxYUVUblhlUk9iZ1hVOS1veHp6ZWZkN2RaX1BCTHB1SUMzUzRsT210UGd3aEJ3VkFpZzNSdmVpQ0JWeFo1MklPV0tnMGI1SW1lWkw2RlpoLVJtYTdYYUNSWDNMZVQzMFNwemNsU1ZLc21va3hkdUliZzlINnZ5QkNBamdxSFJMaV85TFZqSnBpcm1CdWs3cDJqVnFYWnNNbVZOSUZSM0VMY2NzeGRi?oc=5",
+      "source": "azcentral.com and The Arizona Republic",
+      "publishedAt": "2026-12-31T18:03:00.000Z",
+      "latestAt": "2026-12-31T18:03:00.000Z",
+      "firstSeenAt": "2026-12-31T18:18:31.603Z",
+      "outlets": 1,
+      "outletNames": [
+        "azcentral.com and The Arizona Republic"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "c507633636e7",
       "cat": "hacks",
       "kind": "news",
@@ -1529,6 +1516,22 @@
       "outlets": 1,
       "outletNames": [
         "Finextra Research"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "8f07ac065e7d",
+      "cat": "internet",
+      "kind": "news",
+      "title": "2026 year-ender: Major internet outages and shutdowns that disrupted the world",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeG5fcy1DRWRPZTJZbTZfR09EX0s3UVNrRGEwcThYNmdsU1RsNHdRX3NoVnpFZXdSenkxSkxTMU94RjlsV1FEM09iN1hreW9VYzhsbmFmNmRBQW9remhFSzJGdlpYN3k1V0ZWREwzbDBtYnZwTHUzNkFjenVoR3lXZzR3WGlLcmppMGJYSXdMSl9qMXJzdnY0Y1h1VXYtSHNta3Vpd24xeWlxbTQ4c2o3eDdQamdlUm9fMlNhWGdzUkU?oc=5",
+      "source": "Udayavani",
+      "publishedAt": "2026-12-31T08:03:05.000Z",
+      "latestAt": "2026-12-31T13:24:00.000Z",
+      "firstSeenAt": "2026-12-31T08:16:57.958Z",
+      "outlets": 1,
+      "outletNames": [
+        "Udayavani"
       ],
       "score": 1.39
     },
@@ -1748,6 +1751,23 @@
       "score": 1.35
     },
     {
+      "id": "2125e47dc628",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Fewer than 37,000 Appalachian Power customers remain without power after winter storm",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLS1icXlwWUhyVkluTnVfWFMzUkY3LXpmTFBkLXFZOFZESVA2dEdIckJJd0VaWTJHYmJXUnlHTEdSUm5rNjlpN0dyLTlYaGNjamZjTm03OWd2azlDdnlWclY1bV9kVnM5WXpiVVI4NF9jTEFoMWRFdUViZEVtU1F6WmNpeHhKa3FydFhBRTNlbDl4WkRodndIdzVzbmZkX1plMDE5UDRiWFlYNkFTNVVHamRrQzNtUmJrRHlN0gHAAUFVX3lxTFAxSkZEOG44UmN0WENUVFlBbFRaZzYxU2xOQW9vbGNMa3htdk85VnJtSXhuenZIb1pjQVJWbHVFNUZMWDhTREZfTmNlaHVjZjhKRWViby1xWld5Mkt2NzRrUlIzamJQcGVTNFl6TDUxT0lZb0w0V0lQV29UeWR0ZXBUb0QycEd1aGdkMGotbGtGbjhsb2lTWjVxUDZnUjV4S2pqQlBTdTFTZmFOWkhoRXZteDhXejhJMV91eW50RTJqdg?oc=5",
+      "source": "WVNS",
+      "publishedAt": "2026-12-30T22:22:48.000Z",
+      "latestAt": "2026-12-31T12:46:25.000Z",
+      "firstSeenAt": "2026-12-31T18:18:31.603Z",
+      "outlets": 2,
+      "outletNames": [
+        "WVNS",
+        "WV News"
+      ],
+      "score": 1.34
+    },
+    {
       "id": "4e089bc4e282",
       "cat": "hacks",
       "kind": "news",
@@ -1811,22 +1831,6 @@
         "Mashable SEA"
       ],
       "score": 1.26
-    },
-    {
-      "id": "679c8f3660d3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Microsoft CEO sounds the alarm after AI agents stole millions of records",
-      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQTzZIM0pQbGJzVzZ0N29IN3lpdVQxTFl4MFdYcmVxRlI0VkQ0X0xOM0VUZFZSNWE1M3BrYVl0aDdqcS1qMEQzVVRWbU1OVkFVb3Iwamg4ellJS0t1UHg5cFBiOVA3VjB0MG03NGwxRS1rcXZiNmNWQzFHQl9waktGWWZGOGJJb2tRNDliLUNmbGY5dG5OajEyT3g3SElUdk1VRXVscUxJN2VVZHdwQ2dXa1BrOGtWS1BsU2lPc0x3Q3poeXpCY1dDY3B0SXFRcFdWcnlubE1GUGltWWlQM1RZZ1VJdVBsN2hqN1VFUFNWQllGZlVjV2ZMN3o1TW55S3k4SHNCekZaY051X0JzNVM3ek1yUlVxSkQ1VzVOZDJfdGwtaE4ySHhRSl9VaVZ2LVBXbWx3S1NDbEU2eUhZNjJkUlBtMHNEU1E2S2JNcE1hdWdhTTNJdW9SVDNRdlEtNjdVV0dwcjd6ZmZKMkkybUFkWUdhRlpMOF90bVFyLVZNeUFZMUdrRktsRWVqTGNyUQ?oc=5",
-      "source": "TechRadar",
-      "publishedAt": "2026-12-31T00:20:00.000Z",
-      "latestAt": "2026-12-31T00:21:57.000Z",
-      "firstSeenAt": "2026-12-31T07:16:50.925Z",
-      "outlets": 1,
-      "outletNames": [
-        "TechRadar"
-      ],
-      "score": 1.24
     },
     {
       "id": "3ac6a7c95c35",
