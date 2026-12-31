@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-31T08:16:57.958Z",
+  "buildTime": "2026-12-31T08:32:06.782Z",
   "etDate": "2026-12-31",
-  "etStamp": "2026-12-31 03:16 ET",
+  "etStamp": "2026-12-31 03:32 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -47,17 +47,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1189,
-  "lastSuccessAt": "2026-12-31T08:16:57.958Z",
+  "headlinesRead": 196,
+  "lastSuccessAt": "2026-12-31T08:32:06.782Z",
   "rollingFallback": false,
   "cats": {
     "weather": 9,
     "flights": 4,
-    "hacks": 49,
+    "hacks": 48,
     "earth": 4,
     "grid": 13,
     "markets": 4,
-    "internet": 6,
+    "internet": 7,
     "germs": 4,
     "ai": 2,
     "space": 1,
@@ -179,80 +179,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 899,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2026-12-31T08:16:57.958Z"
     },
     "bing": {
       "ok": true,
-      "count": 256,
-      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2026-12-31T08:16:57.958Z"
+      "count": 166,
+      "error": "10 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-31T08:32:06.782Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-30T16:59:20.477Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-31T08:16:57.958Z"
+      "lastOkAt": "2026-12-31T08:32:06.782Z"
     },
     "usgs": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-31T08:16:57.958Z"
+      "lastOkAt": "2026-12-31T08:32:06.782Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T08:16:57.958Z"
+      "lastOkAt": "2026-12-31T08:32:06.782Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T08:16:57.958Z"
+      "lastOkAt": "2026-12-31T08:32:06.782Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T08:16:57.958Z"
+      "lastOkAt": "2026-12-31T08:32:06.782Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T08:16:57.958Z"
+      "lastOkAt": "2026-12-31T08:32:06.782Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T08:16:57.958Z"
+      "lastOkAt": "2026-12-31T08:16:57.958Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 29,
+      "count": 26,
       "error": null,
-      "lastOkAt": "2026-12-31T08:16:57.958Z"
+      "lastOkAt": "2026-12-31T08:32:06.782Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T08:16:57.958Z"
+      "lastOkAt": "2026-12-31T08:32:06.782Z"
     }
   },
   "stories": [
@@ -831,19 +832,21 @@
       "score": 1.4
     },
     {
-      "id": "8f07ac065e7d",
+      "id": "fd22de795377",
       "cat": "internet",
       "kind": "news",
-      "title": "2026 year-ender: Major internet outages and shutdowns that disrupted the world",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeG5fcy1DRWRPZTJZbTZfR09EX0s3UVNrRGEwcThYNmdsU1RsNHdRX3NoVnpFZXdSenkxSkxTMU94RjlsV1FEM09iN1hreW9VYzhsbmFmNmRBQW9remhFSzJGdlpYN3k1V0ZWREwzbDBtYnZwTHUzNkFjenVoR3lXZzR3WGlLcmppMGJYSXdMSl9qMXJzdnY0Y1h1VXYtSHNta3Vpd24xeWlxbTQ4c2o3eDdQamdlUm9fMlNhWGdzUkU?oc=5",
-      "source": "Udayavani",
-      "publishedAt": "2026-12-31T08:03:05.000Z",
-      "latestAt": "2026-12-31T08:03:05.000Z",
-      "firstSeenAt": "2026-12-31T08:16:57.958Z",
+      "title": "The coming AI global disruption",
+      "url": "https://thehill.com/opinion/technology/6292105-the-coming-ai-global-disruption/",
+      "source": "The Hill",
+      "publishedAt": "2026-12-31T08:10:00.000Z",
+      "latestAt": "2026-12-31T08:10:00.000Z",
+      "firstSeenAt": "2026-12-31T08:32:06.782Z",
       "outlets": 1,
       "outletNames": [
-        "Udayavani"
+        "The Hill"
       ],
+      "trending": 100,
+      "trendTerm": "the middle",
       "score": 1.39
     },
     {
@@ -1397,6 +1400,22 @@
       "score": 1.4
     },
     {
+      "id": "8f07ac065e7d",
+      "cat": "internet",
+      "kind": "news",
+      "title": "2026 year-ender: Major internet outages and shutdowns that disrupted the world",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeG5fcy1DRWRPZTJZbTZfR09EX0s3UVNrRGEwcThYNmdsU1RsNHdRX3NoVnpFZXdSenkxSkxTMU94RjlsV1FEM09iN1hreW9VYzhsbmFmNmRBQW9remhFSzJGdlpYN3k1V0ZWREwzbDBtYnZwTHUzNkFjenVoR3lXZzR3WGlLcmppMGJYSXdMSl9qMXJzdnY0Y1h1VXYtSHNta3Vpd24xeWlxbTQ4c2o3eDdQamdlUm9fMlNhWGdzUkU?oc=5",
+      "source": "Udayavani",
+      "publishedAt": "2026-12-31T08:03:05.000Z",
+      "latestAt": "2026-12-31T08:03:05.000Z",
+      "firstSeenAt": "2026-12-31T08:16:57.958Z",
+      "outlets": 1,
+      "outletNames": [
+        "Udayavani"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "e390f25f283e",
       "cat": "hacks",
       "kind": "news",
@@ -1864,22 +1883,6 @@
         "Breakingthenews.net"
       ],
       "score": 1
-    },
-    {
-      "id": "68496183e9d1",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "TUI Airways says passport and bank details may have been accessed in cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGJKTVRCMWRNZElpZUxZSEE2WGV0cVpPVENndmx2SGRzeTg2ZGVnUEg4SldsVHNlYVV1MElZT0pwY3k2U2ZFSDdOUDRGQU9lUWNTaHNaNFpSWUZzYmViTm1jUU9xYmhVNWpzSUZpYzkyWEoyUGdBdnRoeHZEaVFycGUzTF9MZTlKZUZnMjJfUQ?oc=5",
-      "source": "The Independent",
-      "publishedAt": "2026-12-31T07:37:00.000Z",
-      "latestAt": "2026-12-31T07:37:00.000Z",
-      "firstSeenAt": "2026-12-31T08:02:04.548Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Independent"
-      ],
-      "score": 0.99
     },
     {
       "id": "99c33f882ef4",
