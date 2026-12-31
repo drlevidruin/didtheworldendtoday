@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-31T01:31:04.057Z",
+  "buildTime": "2026-12-31T01:46:27.047Z",
   "etDate": "2026-12-30",
-  "etStamp": "2026-12-30 20:31 ET",
+  "etStamp": "2026-12-30 20:46 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -46,13 +46,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 356,
-  "lastSuccessAt": "2026-12-31T01:31:04.057Z",
+  "headlinesRead": 1180,
+  "lastSuccessAt": "2026-12-31T01:46:27.047Z",
   "rollingFallback": false,
   "cats": {
-    "weather": 8,
+    "weather": 7,
     "flights": 4,
-    "hacks": 50,
+    "hacks": 51,
     "earth": 4,
     "grid": 12,
     "markets": 4,
@@ -182,57 +182,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 51,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 4 of 26 queries)",
-      "lastOkAt": "2026-12-31T01:31:04.057Z"
+      "count": 880,
+      "error": null,
+      "lastOkAt": "2026-12-31T01:46:27.047Z"
     },
     "bing": {
       "ok": true,
-      "count": 271,
+      "count": 266,
       "error": null,
-      "lastOkAt": "2026-12-31T01:31:04.057Z"
+      "lastOkAt": "2026-12-31T01:46:27.047Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-30T16:59:20.477Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-31T01:31:04.057Z"
+      "lastOkAt": "2026-12-31T01:46:27.047Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-31T01:31:04.057Z"
+      "lastOkAt": "2026-12-31T01:46:27.047Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T01:31:04.057Z"
+      "lastOkAt": "2026-12-31T01:46:27.047Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T01:31:04.057Z"
+      "lastOkAt": "2026-12-31T01:46:27.047Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T01:31:04.057Z"
+      "lastOkAt": "2026-12-31T01:46:27.047Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T01:31:04.057Z"
+      "lastOkAt": "2026-12-31T01:46:27.047Z"
     },
     "x": {
       "ok": true,
@@ -245,13 +245,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T01:31:04.057Z"
+      "lastOkAt": "2026-12-31T01:46:27.047Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T01:31:04.057Z"
+      "lastOkAt": "2026-12-31T01:46:27.047Z"
     }
   },
   "stories": [
@@ -395,9 +395,9 @@
       "url": "https://www.cbsnews.com/texas/news/baylor-scott-white-data-breach-12-30-2026/",
       "source": "CBS News",
       "publishedAt": "2026-12-30T11:20:00.000Z",
-      "latestAt": "2026-12-30T23:52:46.000Z",
+      "latestAt": "2026-12-31T01:27:59.000Z",
       "firstSeenAt": "2026-12-30T22:15:34.900Z",
-      "outlets": 8,
+      "outlets": 9,
       "outletNames": [
         "CBS News",
         "WFAA on MSN",
@@ -406,9 +406,10 @@
         "Claim Depot",
         "KWTX",
         "Dallas News",
-        "KVUE"
+        "KVUE",
+        "KXXV"
       ],
-      "score": 3.27
+      "score": 3.41
     },
     {
       "id": "e47288593c14",
@@ -486,6 +487,25 @@
       "score": 2.49
     },
     {
+      "id": "a48d5bb8e359",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Bradley airport operations return to normal after morning power outage",
+      "url": "https://www.yahoo.com/news/us/articles/bradley-airport-operations-return-normal-165530923.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-30T06:55:00.000Z",
+      "latestAt": "2026-12-30T20:03:45.000Z",
+      "firstSeenAt": "2026-12-30T19:45:06.403Z",
+      "outlets": 4,
+      "outletNames": [
+        "Greenwich Time",
+        "Norwalk Hour",
+        "Yahoo",
+        "News-Times"
+      ],
+      "score": 2.36
+    },
+    {
       "id": "253797395ace",
       "cat": "weather",
       "kind": "news",
@@ -502,24 +522,6 @@
         "KOLN on MSN"
       ],
       "score": 2.19
-    },
-    {
-      "id": "b744f449b16c",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Magnitude 6.0 earthquake strikes deep beneath the Argentine Andes",
-      "url": "https://www.accuweather.com/en/weather-news/magnitude-6-0-earthquake-strikes-deep-beneath-the-argentine-andes/1982317",
-      "source": "AccuWeather",
-      "publishedAt": "2026-12-30T06:00:00.000Z",
-      "latestAt": "2026-12-30T19:29:27.000Z",
-      "firstSeenAt": "2026-12-30T15:29:18.812Z",
-      "outlets": 3,
-      "outletNames": [
-        "AccuWeather",
-        "Yahoo",
-        "UPI"
-      ],
-      "score": 2.18
     },
     {
       "id": "sig:faa-stop:APF:2026-12-30",
@@ -584,42 +586,40 @@
       "score": 2.57
     },
     {
-      "id": "296e7d42bf5c",
+      "id": "9e93ec560f35",
       "cat": "hacks",
       "kind": "news",
-      "title": "Maybank Singapore cyberattack caused by authentication flaws, central bank says",
-      "url": "https://www.reuters.com/legal/government/maybank-singapore-cyberattack-caused-by-authentication-flaws-central-bank-says-2026-12-30/",
-      "source": "Reuters",
-      "publishedAt": "2026-12-30T07:59:00.000Z",
-      "latestAt": "2026-12-31T00:45:05.000Z",
-      "firstSeenAt": "2026-12-30T17:14:25.689Z",
-      "outlets": 4,
-      "outletNames": [
-        "Reuters",
-        "1470 & 100.3 WMBD",
-        "WDEZ",
-        "@Reuters on X"
-      ],
-      "xUrl": "https://x.com/Reuters/status/2138374624425529847",
-      "score": 2.54
-    },
-    {
-      "id": "a48d5bb8e359",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Bradley airport operations return to normal after morning power outage",
-      "url": "https://www.yahoo.com/news/us/articles/bradley-airport-operations-return-normal-165530923.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-30T06:55:00.000Z",
-      "latestAt": "2026-12-30T19:29:56.000Z",
-      "firstSeenAt": "2026-12-30T19:45:06.403Z",
+      "title": "Cyberattack forces Ridgewood to shut down municipal computer network",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLWhFSDVxeVBtV2lnYVNXQUFjSXR6eHBSZG94ck5lTHYxamxGYlZiRWNvSmJvSUphVFcyVjBZYm9HbEx2MHIxRjNGNml5ZkJyOGJ1SE5jT1p1WWx1VWVOU0w4MUZ1WWtreHg0ZWtrLVEya1Z6T0RnU1czLVUxV3dmWWVzODk1UU5LWkJQQnMydU43bnVpbklockxsNG1wY3VaME1IRG9yNThoRTZCbFRxbUJkODhGSFR1dkdsUTAtckt5UQ?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-30T17:24:01.000Z",
+      "latestAt": "2026-12-30T22:52:00.000Z",
+      "firstSeenAt": "2026-12-30T18:14:40.853Z",
       "outlets": 3,
       "outletNames": [
-        "Greenwich Time",
-        "Norwalk Hour",
-        "Yahoo"
+        "NewsBreak: Local News & Alerts",
+        "News12 | New Jersey",
+        "News12 | Long Island"
       ],
-      "score": 2.03
+      "score": 2.55
+    },
+    {
+      "id": "b744f449b16c",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Magnitude 6.0 earthquake strikes deep beneath the Argentine Andes",
+      "url": "https://www.accuweather.com/en/weather-news/magnitude-6-0-earthquake-strikes-deep-beneath-the-argentine-andes/1982317",
+      "source": "AccuWeather",
+      "publishedAt": "2026-12-30T06:00:00.000Z",
+      "latestAt": "2026-12-30T19:29:27.000Z",
+      "firstSeenAt": "2026-12-30T15:29:18.812Z",
+      "outlets": 3,
+      "outletNames": [
+        "AccuWeather",
+        "Yahoo",
+        "UPI"
+      ],
+      "score": 2.18
     },
     {
       "id": "4cfad4efc06b",
@@ -845,6 +845,26 @@
       "score": 1.7
     },
     {
+      "id": "296e7d42bf5c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Maybank Singapore cyberattack caused by authentication flaws, central bank says",
+      "url": "https://www.reuters.com/legal/government/maybank-singapore-cyberattack-caused-by-authentication-flaws-central-bank-says-2026-12-30/",
+      "source": "Reuters",
+      "publishedAt": "2026-12-30T07:59:00.000Z",
+      "latestAt": "2026-12-31T00:45:05.000Z",
+      "firstSeenAt": "2026-12-30T17:14:25.689Z",
+      "outlets": 4,
+      "outletNames": [
+        "Reuters",
+        "1470 & 100.3 WMBD",
+        "WDEZ",
+        "@Reuters on X"
+      ],
+      "xUrl": "https://x.com/Reuters/status/2138374624425529847",
+      "score": 2.54
+    },
+    {
       "id": "b8f94e1c50c3",
       "cat": "hacks",
       "kind": "news",
@@ -976,23 +996,6 @@
       "publishedAt": "2026-12-30T22:16:44.000Z",
       "latestAt": "2026-12-30T22:18:22.000Z",
       "firstSeenAt": "2026-12-30T23:15:43.973Z",
-      "outlets": 2,
-      "outletNames": [
-        "NewsBreak: Local News & Alerts",
-        "News12 | New Jersey"
-      ],
-      "score": 1.97
-    },
-    {
-      "id": "9e93ec560f35",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack forces Ridgewood to shut down municipal computer network",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLWhFSDVxeVBtV2lnYVNXQUFjSXR6eHBSZG94ck5lTHYxamxGYlZiRWNvSmJvSUphVFcyVjBZYm9HbEx2MHIxRjNGNml5ZkJyOGJ1SE5jT1p1WWx1VWVOU0w4MUZ1WWtreHg0ZWtrLVEya1Z6T0RnU1czLVUxV3dmWWVzODk1UU5LWkJQQnMydU43bnVpbklockxsNG1wY3VaME1IRG9yNThoRTZCbFRxbUJkODhGSFR1dkdsUTAtckt5UQ?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "publishedAt": "2026-12-30T17:24:01.000Z",
-      "latestAt": "2026-12-30T22:52:00.000Z",
-      "firstSeenAt": "2026-12-30T18:14:40.853Z",
       "outlets": 2,
       "outletNames": [
         "NewsBreak: Local News & Alerts",
@@ -1360,6 +1363,23 @@
       "score": 1.69
     },
     {
+      "id": "307829aa9d74",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack threats expected to intensify in 2027, expert warns",
+      "url": "https://www.yahoo.com/news/us/articles/cyberattack-threats-expected-intensify-2027-005937039.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "latestAt": "2026-12-31T01:01:45.000Z",
+      "firstSeenAt": "2026-12-31T01:46:27.047Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "ABC7 Chicago"
+      ],
+      "score": 1.67
+    },
+    {
       "id": "b852cf4535d0",
       "cat": "grid",
       "kind": "news",
@@ -1435,7 +1455,7 @@
       "url": "https://cyberguy.com/security/hackers-hide-website-text-trick-ai-assistants/",
       "source": "CyberGuy",
       "publishedAt": "2026-12-30T08:01:00.000Z",
-      "latestAt": "2026-12-30T12:44:15.000Z",
+      "latestAt": "2026-12-30T21:02:53.000Z",
       "firstSeenAt": "2026-12-30T20:15:18.277Z",
       "outlets": 2,
       "outletNames": [
@@ -1521,7 +1541,7 @@
       "title": "Google warned AI model, now raided by hackers, could cause 'harm at severe scale'",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1kxYjYxWmlqak42LW1ld2FKNHlQTHNLdkN4VjB5Z3RwUG9hYmVQNGRZT2hxTzdXT2tFRHo3dWdtMUtnUGFMZmNzZm1QYU9wc1BKaWoySDI5bTRxZklsazEzZFRTY19wU21wbGhNTnhjdnFzN2dPV0lQSHYxU2VsRVN1WkdKTVpTdE14OVgtQkRzdUtqcm1xM0VQcDVDQVdDbTB4NQ?oc=5",
       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "publishedAt": "2026-12-30T07:13:58.000Z",
+      "publishedAt": "2026-12-30T07:10:05.000Z",
       "latestAt": "2026-12-31T00:07:44.000Z",
       "firstSeenAt": "2026-12-31T00:30:58.395Z",
       "outlets": 2,
@@ -1823,22 +1843,6 @@
       "score": 1.2
     },
     {
-      "id": "8bcb15a59f68",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Arizona by the numbers in 2026: Population slowdown, data center boom and record heat",
-      "url": "https://www.abc15.com/news/local-news/arizona-by-the-numbers-in-2026-population-slowdown-data-center-boom-and-record-heat",
-      "source": "ABC15 Arizona",
-      "publishedAt": "2026-12-30T14:59:00.000Z",
-      "latestAt": "2026-12-30T14:59:00.000Z",
-      "firstSeenAt": "2026-12-31T01:16:14.363Z",
-      "outlets": 1,
-      "outletNames": [
-        "ABC15 Arizona"
-      ],
-      "score": 1.16
-    },
-    {
       "id": "9c6d006faf07",
       "cat": "markets",
       "kind": "news",
@@ -1990,7 +1994,7 @@
       "url": "https://www.newsbytesapp.com/news/science/solar-eruption-could-trigger-auroras-on-new-year-s-day/story",
       "source": "NewsBytes",
       "publishedAt": "2026-12-30T06:57:00.000Z",
-      "latestAt": "2026-12-30T06:57:00.000Z",
+      "latestAt": "2026-12-30T09:27:28.000Z",
       "firstSeenAt": "2026-12-31T01:31:04.057Z",
       "outlets": 1,
       "outletNames": [
