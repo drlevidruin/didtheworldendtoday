@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-31T03:16:18.259Z",
+  "buildTime": "2026-12-31T03:31:20.182Z",
   "etDate": "2026-12-30",
-  "etStamp": "2026-12-30 22:16 ET",
+  "etStamp": "2026-12-30 22:31 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -46,8 +46,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1192,
-  "lastSuccessAt": "2026-12-31T03:16:18.259Z",
+  "headlinesRead": 580,
+  "lastSuccessAt": "2026-12-31T03:31:20.182Z",
   "rollingFallback": false,
   "cats": {
     "weather": 8,
@@ -178,20 +178,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 888,
-      "error": null,
-      "lastOkAt": "2026-12-31T03:16:18.259Z"
+      "count": 322,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 9 of 26 queries)",
+      "lastOkAt": "2026-12-31T03:31:20.182Z"
     },
     "bing": {
       "ok": true,
-      "count": 271,
-      "error": null,
-      "lastOkAt": "2026-12-31T03:16:18.259Z"
+      "count": 224,
+      "error": "4 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-31T03:31:20.182Z"
     },
     "gdelt": {
       "ok": false,
@@ -201,57 +201,58 @@
     },
     "hn": {
       "ok": true,
-      "count": 1,
+      "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-31T03:16:18.259Z"
+      "lastOkAt": "2026-12-31T03:31:20.182Z"
     },
     "usgs": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-31T03:16:18.259Z"
+      "lastOkAt": "2026-12-31T03:31:20.182Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:16:18.259Z"
+      "lastOkAt": "2026-12-31T03:31:20.182Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:16:18.259Z"
+      "lastOkAt": "2026-12-31T03:31:20.182Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:16:18.259Z"
+      "lastOkAt": "2026-12-31T03:31:20.182Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:16:18.259Z"
+      "lastOkAt": "2026-12-31T03:31:20.182Z"
     },
     "x": {
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:16:18.259Z"
+      "lastOkAt": "2026-12-31T03:16:18.259Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T03:16:18.259Z"
+      "lastOkAt": "2026-12-31T03:31:20.182Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T03:16:18.259Z"
+      "lastOkAt": "2026-12-31T03:31:20.182Z"
     }
   },
   "stories": [
@@ -629,6 +630,25 @@
       "score": 2.36
     },
     {
+      "id": "7a8fb2d0da1e",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Earthquake of magnitude 6.1 strikes south of Indonesia's Java, GFZ says",
+      "url": "https://www.reuters.com/business/environment/earthquake-magnitude-61-strikes-south-indonesias-java-gfz-says-2026-12-31/",
+      "source": "Reuters",
+      "publishedAt": "2026-12-30T13:19:00.000Z",
+      "latestAt": "2026-12-31T02:50:28.000Z",
+      "firstSeenAt": "2026-12-31T03:16:18.259Z",
+      "outlets": 4,
+      "outletNames": [
+        "Reuters",
+        "BNO News",
+        "The Star",
+        "afarTV on MSN"
+      ],
+      "score": 2.3
+    },
+    {
       "id": "b744f449b16c",
       "cat": "earth",
       "kind": "news",
@@ -836,23 +856,6 @@
       "score": 1.7
     },
     {
-      "id": "33c31e08a8fb",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Substation issue causes ‘townwide’ power outage in Harwinton",
-      "url": "https://www.yahoo.com/news/articles/substation-issue-causes-townwide-power-204810034.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-30T12:47:00.000Z",
-      "latestAt": "2026-12-30T20:48:10.000Z",
-      "firstSeenAt": "2026-12-30T21:45:35.993Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "WTNH.com"
-      ],
-      "score": 1.7
-    },
-    {
       "id": "042228eaa092",
       "cat": "hacks",
       "kind": "news",
@@ -889,6 +892,23 @@
       ],
       "xUrl": "https://x.com/Reuters/status/2138374624425529847",
       "score": 2.54
+    },
+    {
+      "id": "6ebfacb8d281",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australia's Woolworths reveals massive sales hit after cyberattack",
+      "url": "https://www.msn.com/en-us/news/other/australias-woolworths-reveals-massive-sales-hit-after-cyberattack/ar-AA2kEijz",
+      "source": "Agence France-Presse on MSN",
+      "publishedAt": "2026-12-30T19:22:57.000Z",
+      "latestAt": "2026-12-31T03:22:00.000Z",
+      "firstSeenAt": "2026-12-31T03:31:20.182Z",
+      "outlets": 2,
+      "outletNames": [
+        "Agence France-Presse on MSN",
+        "Barron's"
+      ],
+      "score": 2.42
     },
     {
       "id": "b8f94e1c50c3",
@@ -1052,23 +1072,6 @@
       "score": 2.02
     },
     {
-      "id": "cf035c486093",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Village Of Ridgewood Confirms Cyberattack Hit In December",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSGxNMGpRMzM3UmhPaEM1MjhqY3JCOVBoMXg2RG0xYVo2REdDOGFENFRydHdEOERXc0pxZjdFM3JLeWxsMFlPOW8tRzE3M2gxc3FFYkhPSThkQURVYWpkbWV2Z3pRTDNjbFA0UmptZVo2dFpDbE9PTk1pTnJGaS1IWDEwOHJmeDlnZ3M5WUhHckFVeWxSVzJQdDFLWU8weW1sc2d2QU0tSlJGVHdERk15LXB3UmcwUURrYzJDMw?oc=5",
-      "source": "News12 | New Jersey",
-      "publishedAt": "2026-12-30T03:26:36.000Z",
-      "latestAt": "2026-12-30T04:10:58.000Z",
-      "firstSeenAt": "2026-12-30T03:42:17.442Z",
-      "outlets": 2,
-      "outletNames": [
-        "News12 | New Jersey",
-        "News12 | Long Island"
-      ],
-      "score": 1.99
-    },
-    {
       "id": "0e1209fbf5d3",
       "cat": "hacks",
       "kind": "x",
@@ -1206,6 +1209,23 @@
       "score": 1.78
     },
     {
+      "id": "039b510a46dd",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Zoho data breach: Hackers access customer records through two compromised employee accounts",
+      "url": "https://www.zeebiz.com/india/news-zoho-data-breach-hackers-access-customer-records-employee-accounts-407914",
+      "source": "Zee Business",
+      "publishedAt": "2026-12-30T19:24:00.000Z",
+      "latestAt": "2026-12-31T02:20:16.000Z",
+      "firstSeenAt": "2026-12-31T03:31:20.182Z",
+      "outlets": 2,
+      "outletNames": [
+        "Zee Business",
+        "CNBC TV18"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "8f5a894ce227",
       "cat": "hacks",
       "kind": "news",
@@ -1289,6 +1309,23 @@
         "CyberSecurityNews"
       ],
       "score": 1.71
+    },
+    {
+      "id": "33c31e08a8fb",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Substation issue causes ‘townwide’ power outage in Harwinton",
+      "url": "https://www.yahoo.com/news/articles/substation-issue-causes-townwide-power-204810034.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-30T12:47:00.000Z",
+      "latestAt": "2026-12-30T20:48:10.000Z",
+      "firstSeenAt": "2026-12-30T21:45:35.993Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "WTNH.com"
+      ],
+      "score": 1.7
     },
     {
       "id": "3d648672e899",
@@ -1427,23 +1464,6 @@
       "score": 1.66
     },
     {
-      "id": "7a8fb2d0da1e",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Earthquake of magnitude 6.1 strikes south of Indonesia's Java, GFZ says",
-      "url": "https://www.reuters.com/business/environment/earthquake-magnitude-61-strikes-south-indonesias-java-gfz-says-2026-12-31/",
-      "source": "Reuters",
-      "publishedAt": "2026-12-30T16:00:00.000Z",
-      "latestAt": "2026-12-31T02:50:28.000Z",
-      "firstSeenAt": "2026-12-31T03:16:18.259Z",
-      "outlets": 2,
-      "outletNames": [
-        "Reuters",
-        "BNO News"
-      ],
-      "score": 1.62
-    },
-    {
       "id": "c52e953070b9",
       "cat": "grid",
       "kind": "news",
@@ -1580,6 +1600,22 @@
         "RNZ"
       ],
       "score": 1.42
+    },
+    {
+      "id": "fc4b45c9259b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjazNUTU9VaDFfMTN6ZzFNejZMNkxNQmdhRy1aQVJTREw3R1AycHlBLW1ma3Vpb3g4TlJDZXhidV9zZlVFUHJ1MFRBV2R6RFJRaEprdDMxRDl0MEU5VU9vWHpKZWxVc1hVSndrMNIBckFVX3lxTFB4V0gxdUU2UjNxWVFib3o1NXNSQml2N0xVZXRYTDFkWER6QWVHRTB3eGxVaC0yYVd1MEJkYjFPOGxPZl9PNjRacjJXVVltLUlnOTNoY0VWdHdkME9KV3AwaEpmNjVpNHRqaGhxV0F3U0ZIZw?oc=5",
+      "source": "CNBC",
+      "publishedAt": "2026-12-31T03:22:00.000Z",
+      "latestAt": "2026-12-31T03:22:00.000Z",
+      "firstSeenAt": "2026-12-31T03:31:20.182Z",
+      "outlets": 1,
+      "outletNames": [
+        "CNBC"
+      ],
+      "score": 1.4
     },
     {
       "id": "74560c650ce2",
@@ -1774,38 +1810,6 @@
       "outlets": 1,
       "outletNames": [
         "Business Day"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "d89686afbaf3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Travel agents association flags potential millions in losses from cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11MzB4Zy1QN2ZGbklyLUNiSjJMSEVTS3hxdzNmQTBSMlFRd09SSS1ySE56MFdNOEJrNlgxSzZNNS14cVd0ZC1oQXhwOWJJTGRS?oc=5",
-      "source": "The Edge Malaysia",
-      "publishedAt": "2026-12-30T10:05:58.000Z",
-      "latestAt": "2026-12-30T10:05:58.000Z",
-      "firstSeenAt": "2026-12-30T10:28:21.653Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Edge Malaysia"
-      ],
-      "score": 1.39
-    },
-    {
-      "id": "aa480862e733",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "TSB Bank: Major UK banking app CRASHES as millions of Britons unable to access their cash",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5eHNUMW1xQTZRZ2FzOW9kNTdFMDlXbGRkQVoyeXhxMDc0MzZ4Ym9xMTFhWkROeGN0WE5uQk9USkxYT2NsNm1ZUmFDSEVDUmEzOElOT0toTm1JT3o4TGtDZ1FmNGdMN254c0VfZzczMXJNQ0U?oc=5",
-      "source": "GB News",
-      "publishedAt": "2026-12-30T09:21:30.000Z",
-      "latestAt": "2026-12-30T10:32:28.000Z",
-      "firstSeenAt": "2026-12-30T09:43:12.550Z",
-      "outlets": 1,
-      "outletNames": [
-        "GB News"
       ],
       "score": 1.39
     },
