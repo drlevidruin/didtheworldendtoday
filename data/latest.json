@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-31T06:16:46.195Z",
+  "buildTime": "2026-12-31T06:31:44.852Z",
   "etDate": "2026-12-31",
-  "etStamp": "2026-12-31 01:16 ET",
+  "etStamp": "2026-12-31 01:31 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -47,18 +47,18 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1202,
-  "lastSuccessAt": "2026-12-31T06:16:46.195Z",
+  "headlinesRead": 599,
+  "lastSuccessAt": "2026-12-31T06:31:44.852Z",
   "rollingFallback": false,
   "cats": {
     "weather": 7,
     "flights": 4,
-    "hacks": 47,
+    "hacks": 48,
     "earth": 6,
     "grid": 13,
     "markets": 4,
     "internet": 4,
-    "germs": 5,
+    "germs": 4,
     "ai": 2,
     "space": 2,
     "animals": 2,
@@ -179,20 +179,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 903,
-      "error": null,
-      "lastOkAt": "2026-12-31T06:16:46.195Z"
+      "count": 300,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 9 of 26 queries)",
+      "lastOkAt": "2026-12-31T06:31:44.852Z"
     },
     "bing": {
       "ok": true,
       "count": 265,
       "error": null,
-      "lastOkAt": "2026-12-31T06:16:46.195Z"
+      "lastOkAt": "2026-12-31T06:31:44.852Z"
     },
     "gdelt": {
       "ok": false,
@@ -204,55 +204,56 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-31T06:16:46.195Z"
+      "lastOkAt": "2026-12-31T06:31:44.852Z"
     },
     "usgs": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-31T06:16:46.195Z"
+      "lastOkAt": "2026-12-31T06:31:44.852Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T06:16:46.195Z"
+      "lastOkAt": "2026-12-31T06:31:44.852Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T06:16:46.195Z"
+      "lastOkAt": "2026-12-31T06:31:44.852Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T06:16:46.195Z"
+      "lastOkAt": "2026-12-31T06:31:44.852Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T06:16:46.195Z"
+      "lastOkAt": "2026-12-31T06:31:44.852Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T06:16:46.195Z"
+      "lastOkAt": "2026-12-31T06:16:46.195Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T06:16:46.195Z"
+      "lastOkAt": "2026-12-31T06:31:44.852Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T06:16:46.195Z"
+      "lastOkAt": "2026-12-31T06:31:44.852Z"
     }
   },
   "stories": [
@@ -682,23 +683,6 @@
       "score": 1.88
     },
     {
-      "id": "56a524bb35a6",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird flu detected in crows at Kochi; no infection in poultry, public advised caution",
-      "url": "https://www.msn.com/en-in/news/other/bird-flu-detected-in-crows-at-kochi-no-infection-in-poultry-public-advised-caution/ar-AA2kBl66",
-      "source": "Press Trust of India on MSN",
-      "publishedAt": "2026-12-30T06:20:00.000Z",
-      "latestAt": "2026-12-30T09:44:08.000Z",
-      "firstSeenAt": "2026-12-30T09:57:28.560Z",
-      "outlets": 2,
-      "outletNames": [
-        "BusinessLine",
-        "Press Trust of India on MSN"
-      ],
-      "score": 1.88
-    },
-    {
       "id": "107bdaf52605",
       "cat": "internet",
       "kind": "news",
@@ -854,6 +838,23 @@
       "quietReason": "quake M6.5 or more"
     },
     {
+      "id": "cddab1d91e5b",
+      "cat": "internet",
+      "kind": "news",
+      "title": "‘Every second counts’: Alabama AG calls for audit of Montgomery 911 after outage",
+      "url": "https://www.al.com/news/2026/12/every-second-counts-alabama-ag-calls-for-audit-of-montgomery-911-after-outage.html",
+      "source": "al.com",
+      "publishedAt": "2026-12-30T08:34:00.000Z",
+      "latestAt": "2026-12-30T16:34:00.000Z",
+      "firstSeenAt": "2026-12-31T00:15:51.114Z",
+      "outlets": 2,
+      "outletNames": [
+        "al.com",
+        "Yahoo"
+      ],
+      "score": 1.48
+    },
+    {
       "id": "5f3344f1ae35",
       "cat": "hacks",
       "kind": "news",
@@ -963,6 +964,24 @@
         "remio"
       ],
       "score": 2.46
+    },
+    {
+      "id": "0e1209fbf5d3",
+      "cat": "hacks",
+      "kind": "x",
+      "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+      "url": "https://x.com/Reuters/status/2138404840275390868",
+      "source": "@Reuters on X",
+      "publishedAt": "2026-12-30T18:21:00.000Z",
+      "latestAt": "2026-12-31T03:00:15.000Z",
+      "firstSeenAt": "2026-12-30T23:15:43.973Z",
+      "outlets": 3,
+      "outletNames": [
+        "Reuters",
+        "@Reuters on X",
+        "CNA"
+      ],
+      "score": 2.37
     },
     {
       "id": "fc4b45c9259b",
@@ -1143,23 +1162,6 @@
       "score": 1.99
     },
     {
-      "id": "0e1209fbf5d3",
-      "cat": "hacks",
-      "kind": "x",
-      "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
-      "url": "https://x.com/Reuters/status/2138404840275390868",
-      "source": "@Reuters on X",
-      "publishedAt": "2026-12-30T22:08:45.000Z",
-      "latestAt": "2026-12-31T03:00:15.000Z",
-      "firstSeenAt": "2026-12-30T23:15:43.973Z",
-      "outlets": 2,
-      "outletNames": [
-        "Reuters",
-        "@Reuters on X"
-      ],
-      "score": 1.96
-    },
-    {
       "id": "2bb2b72c8bb6",
       "cat": "hacks",
       "kind": "news",
@@ -1175,6 +1177,23 @@
         "Business Insurance"
       ],
       "score": 1.96
+    },
+    {
+      "id": "b8f94e1c50c3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Banks worldwide tighten cybersecurity as hackers target payment systems",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU29oLWdEaEEwZU5zb2hWeC1mTmszcm9PS2ZLS0R5WXdUYWF0bHhJTDlTcnVhY0ZlNUFGWjJxbW1GOXo4ZGV1X2VidGZrNmwxSVEzVksxaFhQT2hSTHZYdnE0X2VxV0xSOEV6Y0hiZFNPVnhSQklCdVhObzQtb2NxcEpOOWZYMWNrZVVRdEZqcXl5OGc3bzMwRUQ3U182VjBMLTlYWTNfaER0NFliN1E?oc=5",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-30T11:51:19.000Z",
+      "latestAt": "2026-12-30T11:51:19.000Z",
+      "firstSeenAt": "2026-12-31T06:31:44.852Z",
+      "outlets": 2,
+      "outletNames": [
+        "Seeking Alpha",
+        "TradingView"
+      ],
+      "score": 1.93
     },
     {
       "id": "a3967ef0daa8",
@@ -1532,23 +1551,6 @@
         "Daily Monitor"
       ],
       "score": 1.54
-    },
-    {
-      "id": "cddab1d91e5b",
-      "cat": "internet",
-      "kind": "news",
-      "title": "‘Every second counts’: Alabama AG calls for audit of Montgomery 911 after outage",
-      "url": "https://www.al.com/news/2026/12/every-second-counts-alabama-ag-calls-for-audit-of-montgomery-911-after-outage.html",
-      "source": "al.com",
-      "publishedAt": "2026-12-30T08:34:00.000Z",
-      "latestAt": "2026-12-30T16:34:00.000Z",
-      "firstSeenAt": "2026-12-31T00:15:51.114Z",
-      "outlets": 2,
-      "outletNames": [
-        "al.com",
-        "Yahoo"
-      ],
-      "score": 1.48
     },
     {
       "id": "882619794b92",
@@ -1947,7 +1949,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzNDS19GblpSY3VJXzdaVl94N3hHYno4YzJNaE1pbm5zZm81RUduVmFCUXRNSTA0OTVpSmVhVUJEanRRdmliRVh4T3RDbFBNbFptaU83NzgwOE8wNVR3bzNNTUZXSnpqUmZnWjFKYW5yNGtENTBKRVE1VEN2UUFTSUdVQmhnYTNLTF9ONWozaVM0UDV4bnFiZmJHbnFrbF9TdkxlVjdUOVdXZ1J1Wjhr?oc=5",
       "source": "ESA",
       "publishedAt": "2026-12-30T13:15:29.000Z",
-      "latestAt": "2026-12-30T13:15:29.000Z",
+      "latestAt": "2026-12-30T20:52:41.000Z",
       "firstSeenAt": "2026-12-30T19:45:06.403Z",
       "outlets": 1,
       "outletNames": [
