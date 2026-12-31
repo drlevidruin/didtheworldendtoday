@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-31T03:35:44.726Z",
+  "buildTime": "2026-12-31T04:01:25.518Z",
   "etDate": "2026-12-30",
-  "etStamp": "2026-12-30 22:35 ET",
+  "etStamp": "2026-12-30 23:01 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -46,15 +46,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 743,
-  "lastSuccessAt": "2026-12-31T03:35:44.726Z",
+  "headlinesRead": 586,
+  "lastSuccessAt": "2026-12-31T04:01:25.518Z",
   "rollingFallback": false,
   "cats": {
-    "weather": 8,
+    "weather": 7,
     "flights": 4,
-    "hacks": 49,
+    "hacks": 47,
     "earth": 7,
-    "grid": 10,
+    "grid": 13,
     "markets": 4,
     "internet": 4,
     "germs": 5,
@@ -89,7 +89,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 2,
+      "groundDelays": 1,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -183,57 +183,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 441,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 13 of 26 queries)",
-      "lastOkAt": "2026-12-31T03:35:44.726Z"
+      "count": 286,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 4 of 26 queries)",
+      "lastOkAt": "2026-12-31T04:01:25.518Z"
     },
     "bing": {
       "ok": true,
-      "count": 268,
+      "count": 266,
       "error": null,
-      "lastOkAt": "2026-12-31T03:35:44.726Z"
+      "lastOkAt": "2026-12-31T04:01:25.518Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-30T16:59:20.477Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-31T03:35:44.726Z"
+      "lastOkAt": "2026-12-31T04:01:25.518Z"
     },
     "usgs": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-31T03:35:44.726Z"
+      "lastOkAt": "2026-12-31T04:01:25.518Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:35:44.726Z"
+      "lastOkAt": "2026-12-31T04:01:25.518Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:35:44.726Z"
+      "lastOkAt": "2026-12-31T04:01:25.518Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:35:44.726Z"
+      "lastOkAt": "2026-12-31T04:01:25.518Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T03:35:44.726Z"
+      "lastOkAt": "2026-12-31T04:01:25.518Z"
     },
     "x": {
       "ok": true,
@@ -246,13 +246,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T03:35:44.726Z"
+      "lastOkAt": "2026-12-31T04:01:25.518Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T03:35:44.726Z"
+      "lastOkAt": "2026-12-31T04:01:25.518Z"
     }
   },
   "stories": [
@@ -298,29 +298,6 @@
         "hub": true,
         "nationwide": false,
         "reason": "disabled aircraft on the runway"
-      }
-    },
-    {
-      "id": "sig:faa-stop:SFO:2026-12-29",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SFO (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-30T03:42:17.442Z",
-      "latestAt": "2026-12-30T03:42:17.442Z",
-      "firstSeenAt": "2026-12-30T03:42:17.442Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SFO",
-        "hub": true,
-        "nationwide": false,
-        "reason": "wind"
       }
     },
     {
@@ -414,6 +391,29 @@
       }
     },
     {
+      "id": "sig:faa-stop:APF:2026-12-30",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at APF (airport volume)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-30T16:44:22.509Z",
+      "latestAt": "2026-12-30T16:44:22.509Z",
+      "firstSeenAt": "2026-12-30T16:44:22.509Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "APF",
+        "hub": false,
+        "nationwide": false,
+        "reason": "airport volume"
+      }
+    },
+    {
       "id": "sig:quake:us7000u9d2",
       "cat": "earth",
       "kind": "signal",
@@ -478,6 +478,34 @@
       "score": 2.93
     },
     {
+      "id": "7a8fb2d0da1e",
+      "cat": "earth",
+      "kind": "news",
+      "title": "6.8-magnitude earthquake hits off Indonesia's East Java, no tsunami threat",
+      "url": "https://english.news.cn/20261231/2f7c7389aec0425d875321e201e515e1/c.html",
+      "source": "Xinhua",
+      "publishedAt": "2026-12-30T05:50:00.000Z",
+      "latestAt": "2026-12-31T03:24:18.000Z",
+      "firstSeenAt": "2026-12-31T03:16:18.259Z",
+      "outlets": 11,
+      "outletNames": [
+        "Reuters",
+        "BNO News",
+        "The Star",
+        "afarTV on MSN",
+        "Xinhua",
+        "NST Online",
+        "Around Prague",
+        "Sinar Daily on MSN",
+        "Bangladesh Sangbad Sangstha (BSS)",
+        "Business Recorder",
+        "U.S. News & World Report"
+      ],
+      "score": 2.87,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
+    },
+    {
       "id": "152f54f14d82",
       "cat": "markets",
       "kind": "news",
@@ -493,33 +521,6 @@
         "TradingView"
       ],
       "score": 2.79
-    },
-    {
-      "id": "7a8fb2d0da1e",
-      "cat": "earth",
-      "kind": "news",
-      "title": "6.8-magnitude earthquake hits off Indonesia's East Java, no tsunami threat",
-      "url": "https://english.news.cn/20261231/2f7c7389aec0425d875321e201e515e1/c.html",
-      "source": "Xinhua",
-      "publishedAt": "2026-12-30T05:50:00.000Z",
-      "latestAt": "2026-12-31T03:24:18.000Z",
-      "firstSeenAt": "2026-12-31T03:16:18.259Z",
-      "outlets": 10,
-      "outletNames": [
-        "Reuters",
-        "BNO News",
-        "The Star",
-        "afarTV on MSN",
-        "Xinhua",
-        "NST Online",
-        "Around Prague",
-        "Sinar Daily on MSN",
-        "Bangladesh Sangbad Sangstha (BSS)",
-        "Business Recorder"
-      ],
-      "score": 2.78,
-      "quiet": true,
-      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "253797395ace",
@@ -541,27 +542,22 @@
       "score": 2.54
     },
     {
-      "id": "sig:faa-stop:APF:2026-12-30",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at APF (airport volume)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-30T16:44:22.509Z",
-      "latestAt": "2026-12-30T16:44:22.509Z",
-      "firstSeenAt": "2026-12-30T16:44:22.509Z",
-      "outlets": 1,
+      "id": "6ebfacb8d281",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Australia's Woolworths reveals massive sales hit after cyberattack",
+      "url": "https://www.msn.com/en-us/news/other/australias-woolworths-reveals-massive-sales-hit-after-cyberattack/ar-AA2kEijz",
+      "source": "Agence France-Presse on MSN",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "latestAt": "2026-12-31T03:22:00.000Z",
+      "firstSeenAt": "2026-12-31T03:31:20.182Z",
+      "outlets": 3,
       "outletNames": [
-        "FAA"
+        "Agence France-Presse on MSN",
+        "Barron's",
+        "Yahoo Finance"
       ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "APF",
-        "hub": false,
-        "nationwide": false,
-        "reason": "airport volume"
-      }
+      "score": 2.92
     },
     {
       "id": "31e500348686",
@@ -601,24 +597,6 @@
         "Goshen News"
       ],
       "score": 2.57
-    },
-    {
-      "id": "9e93ec560f35",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack forces Ridgewood to shut down municipal computer network",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLWhFSDVxeVBtV2lnYVNXQUFjSXR6eHBSZG94ck5lTHYxamxGYlZiRWNvSmJvSUphVFcyVjBZYm9HbEx2MHIxRjNGNml5ZkJyOGJ1SE5jT1p1WWx1VWVOU0w4MUZ1WWtreHg0ZWtrLVEya1Z6T0RnU1czLVUxV3dmWWVzODk1UU5LWkJQQnMydU43bnVpbklockxsNG1wY3VaME1IRG9yNThoRTZCbFRxbUJkODhGSFR1dkdsUTAtckt5UQ?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "publishedAt": "2026-12-30T17:24:01.000Z",
-      "latestAt": "2026-12-30T22:52:00.000Z",
-      "firstSeenAt": "2026-12-30T18:14:40.853Z",
-      "outlets": 3,
-      "outletNames": [
-        "NewsBreak: Local News & Alerts",
-        "News12 | New Jersey",
-        "News12 | Long Island"
-      ],
-      "score": 2.55
     },
     {
       "id": "ccf0eb53ccc3",
@@ -681,16 +659,17 @@
       "title": "No tsunami threat to Sri Lanka following 6.8 magnitude earthquake off Indonesia",
       "url": "https://www.newswire.lk/2026/12/31/no-tsunami-threat-to-sri-lanka-following-6-8-magnitude-earthquake-off-indonesia/",
       "source": "Newswire",
-      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "publishedAt": "2026-12-30T08:08:00.000Z",
       "latestAt": "2026-12-31T03:30:00.000Z",
       "firstSeenAt": "2026-12-31T03:35:44.726Z",
-      "outlets": 3,
+      "outlets": 4,
       "outletNames": [
         "Newswire",
         "Ada Derana",
-        "Gossip Lanka News"
+        "Gossip Lanka News",
+        "themorning"
       ],
-      "score": 2.09,
+      "score": 2.03,
       "quiet": true,
       "quietReason": "quake M6.5 or more"
     },
@@ -727,23 +706,6 @@
         "cedarnews.net"
       ],
       "score": 1.99
-    },
-    {
-      "id": "681b9c46ad01",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Torrential Downpour and Damaging Hail Inundates Cordoba",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLVFydV92dUt4MkNUc3AyNlFna0E3LVBGUW1abjl5WXYxZkgxVUJoTTVSUE5PUFIyX095N2tjV00tOGpEN1VfVDJqeUdiUmdMQVNXZG96Yl9IRVEwM1A1Nnl2eFJfWGRVVGlnOTU0OXlfSm5paUg3UDQwdzVPMjdxTFJGalZkWnVBdzZqNnRvTC0wcmUyemhTT0tPbXF2TU82TWdSMUhBaC1VVG1UQl94YnlDRmVrRDUwbVBTZi1nZnotM2l0ZHRYeEczYWFhcmluaGV4V2hvQQ?oc=5",
-      "source": "Toowoomba Chronicle",
-      "publishedAt": "2026-12-30T03:47:52.000Z",
-      "latestAt": "2026-12-30T03:47:52.000Z",
-      "firstSeenAt": "2026-12-30T05:42:39.579Z",
-      "outlets": 2,
-      "outletNames": [
-        "Toowoomba Chronicle",
-        "News.com.au"
-      ],
-      "score": 1.94
     },
     {
       "id": "8b200f7e74ac",
@@ -833,6 +795,23 @@
       "score": 1.82
     },
     {
+      "id": "4dffc3f0ac53",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Cherry Hill residents without power for a second day as city shelter opens",
+      "url": "https://www.msn.com/en-us/news/other/cherry-hill-residents-without-power-for-a-second-day-as-city-shelter-opens/ar-AA2kD7Pe",
+      "source": "WBAL-TV on MSN",
+      "publishedAt": "2026-12-30T19:41:00.000Z",
+      "latestAt": "2026-12-31T01:52:30.000Z",
+      "firstSeenAt": "2026-12-31T04:01:25.518Z",
+      "outlets": 2,
+      "outletNames": [
+        "WBAL-TV on MSN",
+        "Hoodline"
+      ],
+      "score": 1.72
+    },
+    {
       "id": "dc82ff20651e",
       "cat": "grid",
       "kind": "news",
@@ -857,7 +836,7 @@
       "url": "https://www.msn.com/en-gb/money/general/tradwife-influencer-s-farm-brand-hit-with-recall-over-contamination/ar-AA2kDeed",
       "source": "The Independent on MSN",
       "publishedAt": "2026-12-30T10:28:00.000Z",
-      "latestAt": "2026-12-30T18:53:00.000Z",
+      "latestAt": "2026-12-30T19:35:35.000Z",
       "firstSeenAt": "2026-12-30T18:45:06.405Z",
       "outlets": 2,
       "outletNames": [
@@ -865,6 +844,41 @@
         "Yahoo"
       ],
       "score": 1.72
+    },
+    {
+      "id": "83ee8857bc7d",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Texas State Aquarium suspends bird activities, rescue intake over bird flu concerns",
+      "url": "https://www.yahoo.com/news/science/articles/texas-state-aquarium-suspends-bird-212323381.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-30T13:23:00.000Z",
+      "latestAt": "2026-12-30T21:24:17.000Z",
+      "firstSeenAt": "2026-12-30T22:15:34.900Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "kiiitv.com"
+      ],
+      "score": 1.7
+    },
+    {
+      "id": "9e93ec560f35",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack forces Ridgewood to shut down municipal computer network",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLWhFSDVxeVBtV2lnYVNXQUFjSXR6eHBSZG94ck5lTHYxamxGYlZiRWNvSmJvSUphVFcyVjBZYm9HbEx2MHIxRjNGNml5ZkJyOGJ1SE5jT1p1WWx1VWVOU0w4MUZ1WWtreHg0ZWtrLVEya1Z6T0RnU1czLVUxV3dmWWVzODk1UU5LWkJQQnMydU43bnVpbklockxsNG1wY3VaME1IRG9yNThoRTZCbFRxbUJkODhGSFR1dkdsUTAtckt5UQ?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-30T17:24:01.000Z",
+      "latestAt": "2026-12-30T22:52:00.000Z",
+      "firstSeenAt": "2026-12-30T18:14:40.853Z",
+      "outlets": 3,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts",
+        "News12 | New Jersey",
+        "News12 | Long Island"
+      ],
+      "score": 2.55
     },
     {
       "id": "042228eaa092",
@@ -903,40 +917,6 @@
       ],
       "xUrl": "https://x.com/Reuters/status/2138374624425529847",
       "score": 2.54
-    },
-    {
-      "id": "6ebfacb8d281",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australia's Woolworths reveals massive sales hit after cyberattack",
-      "url": "https://www.msn.com/en-us/news/other/australias-woolworths-reveals-massive-sales-hit-after-cyberattack/ar-AA2kEijz",
-      "source": "Agence France-Presse on MSN",
-      "publishedAt": "2026-12-30T19:22:57.000Z",
-      "latestAt": "2026-12-31T03:22:00.000Z",
-      "firstSeenAt": "2026-12-31T03:31:20.182Z",
-      "outlets": 2,
-      "outletNames": [
-        "Agence France-Presse on MSN",
-        "Barron's"
-      ],
-      "score": 2.42
-    },
-    {
-      "id": "b8f94e1c50c3",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Banks worldwide tighten cybersecurity as hackers target payment systems",
-      "url": "https://www.msn.com/en-us/news/other/banks-worldwide-tighten-cybersecurity-as-hackers-target-payment-systems/ar-AA2kBQvQ",
-      "source": "Seeking Alpha on MSN",
-      "publishedAt": "2026-12-30T03:51:19.000Z",
-      "latestAt": "2026-12-30T11:51:19.000Z",
-      "firstSeenAt": "2026-12-30T11:58:32.448Z",
-      "outlets": 2,
-      "outletNames": [
-        "Seeking Alpha on MSN",
-        "TradingView"
-      ],
-      "score": 2.42
     },
     {
       "id": "238dbf77ab42",
@@ -1322,23 +1302,6 @@
       "score": 1.71
     },
     {
-      "id": "83ee8857bc7d",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Texas State Aquarium suspends bird activities, rescue intake over bird flu concerns",
-      "url": "https://www.yahoo.com/news/science/articles/texas-state-aquarium-suspends-bird-212323381.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-30T13:23:00.000Z",
-      "latestAt": "2026-12-30T21:24:17.000Z",
-      "firstSeenAt": "2026-12-30T22:15:34.900Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "kiiitv.com"
-      ],
-      "score": 1.7
-    },
-    {
       "id": "33c31e08a8fb",
       "cat": "grid",
       "kind": "news",
@@ -1611,22 +1574,6 @@
       "score": 1.42
     },
     {
-      "id": "fc4b45c9259b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjazNUTU9VaDFfMTN6ZzFNejZMNkxNQmdhRy1aQVJTREw3R1AycHlBLW1ma3Vpb3g4TlJDZXhidV9zZlVFUHJ1MFRBV2R6RFJRaEprdDMxRDl0MEU5VU9vWHpKZWxVc1hVSndrMNIBckFVX3lxTFB4V0gxdUU2UjNxWVFib3o1NXNSQml2N0xVZXRYTDFkWER6QWVHRTB3eGxVaC0yYVd1MEJkYjFPOGxPZl9PNjRacjJXVVltLUlnOTNoY0VWdHdkME9KV3AwaEpmNjVpNHRqaGhxV0F3U0ZIZw?oc=5",
-      "source": "CNBC",
-      "publishedAt": "2026-12-31T03:22:00.000Z",
-      "latestAt": "2026-12-31T03:22:00.000Z",
-      "firstSeenAt": "2026-12-31T03:31:20.182Z",
-      "outlets": 1,
-      "outletNames": [
-        "CNBC"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "74560c650ce2",
       "cat": "hacks",
       "kind": "news",
@@ -1823,6 +1770,39 @@
       "score": 1.39
     },
     {
+      "id": "e03864bf09aa",
+      "cat": "grid",
+      "kind": "news",
+      "title": "UPDATE: More Than 800 SMECO Customers Without Power Early Wednesday Morning; St. Mary’s County Accounts for Most Remaining Outages",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPR2QtUkpCRVFodGxUV0hwOWktTmxobXIwSERQMVoxeW4wWFhhYjRlUGpkNmhORDlzRUwyT3R3LWlfazNva250QmluV2FzZFZDdXlsclNTeTlrSnA0WTJPT2Y1X3JKSkFPNnJwRDIwNkVFOHVZQVdxNUFLemk2ZGVKSVJITGRGRThxQVpiV2VwRHNYNEFVUUg5S0txRnk2ZUtfY1hNd1Y4Y3Q1R0RFZVBqZzJTQVM4Yy16T0ZkNFRWRUJlNTdsMUJRcnM1eHBvcWpmZV91NnJVdTlOWEFyNmlSY25ORE9JRUFTSWtNc1ZKcndhVm9TUms5NA?oc=5",
+      "source": "Southern Maryland News Net",
+      "publishedAt": "2026-12-30T08:33:39.000Z",
+      "latestAt": "2026-12-30T22:44:44.000Z",
+      "firstSeenAt": "2026-12-31T04:01:25.518Z",
+      "outlets": 2,
+      "outletNames": [
+        "Southern Maryland News Net",
+        "Electric Choice"
+      ],
+      "score": 1.35
+    },
+    {
+      "id": "a502712e2cef",
+      "cat": "grid",
+      "kind": "news",
+      "title": "First major snowstorm of season for N.B. brings messy roads, power outages",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmltM3FiWkdCWFZ5WVVOS0VZUEV4YmYxbWsxOHVsc0FHdVl1ejJtYlZYRGRhSXpjcER6c194cXAyVkwzc0NtZVFIdnFiRGZkTDhQMGY2UGRkT3czYkpyZG83bXlBdmdSYzdBV1hWNDZtT2hRTWc3MnRjVDNDQ3pMRUFBRlJqczJQaU9jRE9ZWldRWXQw?oc=5",
+      "source": "CBC",
+      "publishedAt": "2026-12-30T23:45:31.000Z",
+      "latestAt": "2026-12-30T23:45:31.000Z",
+      "firstSeenAt": "2026-12-31T04:01:25.518Z",
+      "outlets": 1,
+      "outletNames": [
+        "CBC"
+      ],
+      "score": 1.3
+    },
+    {
       "id": "3ac6a7c95c35",
       "cat": "ai",
       "kind": "news",
@@ -1983,6 +1963,22 @@
       "score": 0.89
     },
     {
+      "id": "fa0ed9153fe9",
+      "cat": "sun",
+      "kind": "news",
+      "title": "Solar Eruption at 2,560,000 mph Forecast to Graze Earth on New Year’s Day, Short of Storm Level",
+      "url": "https://www.techtimes.com/articles/333181/20261230/solar-eruption-2560000-mph-forecast-graze-earth-new-years-day-short-storm-level.htm",
+      "source": "Tech Times",
+      "publishedAt": "2026-12-30T19:36:00.000Z",
+      "latestAt": "2026-12-30T19:36:00.000Z",
+      "firstSeenAt": "2026-12-31T04:01:25.518Z",
+      "outlets": 1,
+      "outletNames": [
+        "Tech Times"
+      ],
+      "score": 0.86
+    },
+    {
       "id": "d493c00e7c2e",
       "cat": "space",
       "kind": "news",
@@ -2015,20 +2011,20 @@
       "score": 0.86
     },
     {
-      "id": "99d8e81b62d8",
-      "cat": "sun",
+      "id": "c0e2742da9f3",
+      "cat": "flights",
       "kind": "news",
-      "title": "Solar eruption could trigger auroras on New Year's Day",
-      "url": "https://www.newsbytesapp.com/news/science/solar-eruption-could-trigger-auroras-on-new-year-s-day/story",
-      "source": "NewsBytes",
-      "publishedAt": "2026-12-30T06:57:00.000Z",
-      "latestAt": "2026-12-30T09:27:28.000Z",
-      "firstSeenAt": "2026-12-31T01:31:04.057Z",
+      "title": "San Francisco Airport Hit by FAA Ground Stop as 40 MPH Gales Push Inbound Delays to 658 Minutes",
+      "url": "https://www.nomadlawyer.org/san-francisco-sfo-faa-ground-stop-wind-storm-delays-2026",
+      "source": "nomadlawyer.org",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "latestAt": "2026-12-30T16:00:00.000Z",
+      "firstSeenAt": "2026-12-31T04:01:25.518Z",
       "outlets": 1,
       "outletNames": [
-        "NewsBytes"
+        "nomadlawyer.org"
       ],
-      "score": 0.69
+      "score": 0.8
     }
   ]
 }
