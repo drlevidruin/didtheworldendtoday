@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-31T20:18:51.969Z",
+  "buildTime": "2026-12-31T20:34:00.876Z",
   "etDate": "2026-12-31",
-  "etStamp": "2026-12-31 15:18 ET",
+  "etStamp": "2026-12-31 15:34 ET",
   "score": 92,
   "fired": [
     "flights",
@@ -54,8 +54,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1225,
-  "lastSuccessAt": "2026-12-31T20:18:51.969Z",
+  "headlinesRead": 1212,
+  "lastSuccessAt": "2026-12-31T20:34:00.876Z",
   "rollingFallback": false,
   "cats": {
     "hacks": 50,
@@ -65,8 +65,8 @@
     "weather": 12,
     "germs": 4,
     "grid": 8,
-    "ai": 3,
-    "sun": 4,
+    "ai": 4,
+    "sun": 3,
     "internet": 4,
     "markets": 4
   },
@@ -185,80 +185,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 912,
+      "count": 909,
       "error": null,
-      "lastOkAt": "2026-12-31T20:18:51.969Z"
+      "lastOkAt": "2026-12-31T20:34:00.876Z"
     },
     "bing": {
       "ok": true,
-      "count": 278,
-      "error": null,
-      "lastOkAt": "2026-12-31T20:18:51.969Z"
+      "count": 269,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-31T20:34:00.876Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-31T11:39:18.724Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-31T20:18:51.969Z"
+      "lastOkAt": "2026-12-31T20:34:00.876Z"
     },
     "usgs": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-31T20:18:51.969Z"
+      "lastOkAt": "2026-12-31T20:34:00.876Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T20:18:51.969Z"
+      "lastOkAt": "2026-12-31T20:34:00.876Z"
     },
     "jpl": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2026-12-31T20:18:51.969Z"
+      "lastOkAt": "2026-12-31T20:34:00.876Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T20:18:51.969Z"
+      "lastOkAt": "2026-12-31T20:34:00.876Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T20:18:51.969Z"
+      "lastOkAt": "2026-12-31T20:34:00.876Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T20:18:51.969Z"
+      "lastOkAt": "2026-12-31T20:18:51.969Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T20:18:51.969Z"
+      "lastOkAt": "2026-12-31T20:34:00.876Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T20:18:51.969Z"
+      "lastOkAt": "2026-12-31T20:34:00.876Z"
     }
   },
   "stories": [
@@ -636,6 +637,24 @@
       "score": 3.13
     },
     {
+      "id": "ed702cf27678",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Weather prompts Ground Stop for flights headed to San Diego: FAA",
+      "url": "https://fox5sandiego.com/news/faa-ground-stop-san-wind/",
+      "source": "FOX 5 San Diego",
+      "publishedAt": "2026-12-31T11:41:00.000Z",
+      "latestAt": "2026-12-31T19:41:08.000Z",
+      "firstSeenAt": "2026-12-31T19:48:48.693Z",
+      "outlets": 3,
+      "outletNames": [
+        "FOX 5 San Diego",
+        "FOX 5 San Diego & KUSI News",
+        "Yahoo"
+      ],
+      "score": 2.23
+    },
+    {
       "id": "9a16afc73a09",
       "cat": "grid",
       "kind": "news",
@@ -706,23 +725,6 @@
         "Head Topics"
       ],
       "score": 1.89
-    },
-    {
-      "id": "ed702cf27678",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Weather prompts Ground Stop for flights headed to San Diego: FAA",
-      "url": "https://fox5sandiego.com/news/faa-ground-stop-san-wind/",
-      "source": "FOX 5 San Diego",
-      "publishedAt": "2026-12-31T11:41:00.000Z",
-      "latestAt": "2026-12-31T19:41:08.000Z",
-      "firstSeenAt": "2026-12-31T19:48:48.693Z",
-      "outlets": 2,
-      "outletNames": [
-        "FOX 5 San Diego",
-        "FOX 5 San Diego & KUSI News"
-      ],
-      "score": 1.73
     },
     {
       "id": "d6e943ca7bea",
@@ -1644,22 +1646,6 @@
       "score": 1.39
     },
     {
-      "id": "30b86a2de0ba",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack: Wi-Fi router maker with millions of devices sold confirms hack",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGNmTHB4RXNhdHc3dVVqMmFpbldYOTlQSFF4czV4RjdwMVRqcW5Ha3FDVGNxQU95OGRjak5yYUMyVkZMSGRfYTFDb2dSR21WNFBXaDg3SlJXdXdBQzVaT0g4YVo2MndzYXNKNlVrbVBUM1dzcFFpLVh5YUNCbkk2RTdJRnZNazlqckFKTmsybHpUYmJzMFR0dW1SYXZoeUlzM2JyTl84bTk4OE5HdkE?oc=5",
-      "source": "FrenchBreaches",
-      "publishedAt": "2026-12-30T20:27:06.000Z",
-      "latestAt": "2026-12-30T20:27:06.000Z",
-      "firstSeenAt": "2026-12-30T21:00:23.439Z",
-      "outlets": 1,
-      "outletNames": [
-        "FrenchBreaches"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "7409abff9c42",
       "cat": "hacks",
       "kind": "news",
@@ -1774,6 +1760,22 @@
       "score": 1.35
     },
     {
+      "id": "d2f8057054fd",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3kzNzBSNmtNODlsLVVOdTFmOVNCMk1HM2g5TjVDVGNMQ1RBYUo2RGRKUzhzeF9SSWMtcFl0RWdnN3dnOUF3c2pfTFJRVUN5VWVaN1RoRkhVcWttUmlCakYyV2pzZzhteWd0MWV2NDNaam9TeVVLUDRORG12QjlzRUFaMmNDYURHX0sxSi1DMGwxWG5zSHNZQUFtMlg3M3FlSnJGWTNncEZYSHot?oc=5",
+      "source": "New York Post",
+      "publishedAt": "2026-12-31T18:00:00.000Z",
+      "latestAt": "2026-12-31T18:00:00.000Z",
+      "firstSeenAt": "2026-12-31T20:34:00.876Z",
+      "outlets": 1,
+      "outletNames": [
+        "New York Post"
+      ],
+      "score": 1.34
+    },
+    {
       "id": "2125e47dc628",
       "cat": "grid",
       "kind": "news",
@@ -1872,6 +1874,22 @@
       "score": 1.07
     },
     {
+      "id": "5fab02e1bfb2",
+      "cat": "ai",
+      "kind": "news",
+      "title": "Users report ChatGPT outage across OpenAI services",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0hLeUhtS0dlcmV2OHppSkRjYWZHSm9FTGJQTnJpY3BUTWc4R1BBbmtBbXNya0dBZVR1TEpOQmpiUVctczZCemRxenR1SU9LZ1F0dkwyendHSjBVV1paNzdGcTVtT1NNRDEzdkc0bVRBYlVITk9QdmhQbFJTV1dLaXp0ZktrUjUzcE51M2tjVU51UmdkcVlnMlJlTnFRUjU2X3U1dQ?oc=5",
+      "source": "Anadolu Ajansı",
+      "publishedAt": "2026-12-31T20:31:06.000Z",
+      "latestAt": "2026-12-31T20:31:06.000Z",
+      "firstSeenAt": "2026-12-31T20:34:00.876Z",
+      "outlets": 1,
+      "outletNames": [
+        "Anadolu Ajansı"
+      ],
+      "score": 1
+    },
+    {
       "id": "5610bf7ae54f",
       "cat": "sun",
       "kind": "news",
@@ -1961,7 +1979,7 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnh3c0phRzNiOFRhWUpFQTJVNGRqMDlhMDgxZVZJUTR0ZXk3a1ZPel9xRFpwczM2THhRR19pWnZKdE9nV0dOVzQ0UUs3UXRZd3lqbEJoRGNBeE13TnpOVmN3NEZHbWJ2dDRETUVxSDVPcWxiOXhsLXQxY3QydTRab3paQVpER2hVNE5fTU1wdlYyX0NBY0lsdWc2ajAxNGh3MTVpRQ?oc=5",
       "source": "The Sun",
       "publishedAt": "2026-12-31T12:26:00.000Z",
-      "latestAt": "2026-12-31T17:37:56.000Z",
+      "latestAt": "2026-12-31T19:02:00.000Z",
       "firstSeenAt": "2026-12-31T14:17:59.624Z",
       "outlets": 1,
       "outletNames": [
@@ -1970,22 +1988,6 @@
       "score": 0.97,
       "quiet": true,
       "quietReason": "headline mentions tsunami"
-    },
-    {
-      "id": "2247d1e709da",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Beach Weather Unveil New Single “Solar Flare” and Announce 2027 US Headline Tour",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlNtc1VSNmt2RlpwUVdHV19UdXNDaXYzamVfeWNMZVhJd3UyQUVleUxWc1oycDBxWDVfTFdMek9INVpHLTItMWdJVTRKbWZPWkJvdjZSb0Nid0N4dkU0SXZEWVZzWFR0MnNqaGN3UXF1Tm13Qk1zVjM0OUlJVk1NQkRaVW5rVUx4SUlfamhFOXRXWmtvc1E?oc=5",
-      "source": "The Hype Magazine",
-      "publishedAt": "2026-12-30T20:25:08.000Z",
-      "latestAt": "2026-12-30T20:25:08.000Z",
-      "firstSeenAt": "2026-12-30T22:15:34.900Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Hype Magazine"
-      ],
-      "score": 0.97
     },
     {
       "id": "7cd319e35b26",
