@@ -1,10 +1,11 @@
 {
   "date": "2026-12-31",
-  "score": 71,
+  "score": 92,
   "fired": [
     "flights",
     "hacks",
     "internet",
+    "space",
     "sun",
     "earth",
     "markets",
@@ -20,12 +21,17 @@
       "points": 5
     },
     {
+      "key": "asteroid",
+      "label": "Asteroid inside 0.5 lunar distance",
+      "points": 15
+    },
+    {
       "key": "faa",
       "label": "Ground stop at a major hub",
       "points": 6
     }
   ],
-  "change": 6,
+  "change": 27,
   "stories": [
     {
       "id": "ea0ce97d51ef",
@@ -87,6 +93,30 @@
       }
     },
     {
+      "id": "sig:asteroid:2026-YR3:2026-12-30",
+      "cat": "space",
+      "kind": "signal",
+      "title": "Asteroid 2026 YR3 passes at 0.46 lunar distances, about the size of a house",
+      "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YR3",
+      "source": "NASA/JPL",
+      "publishedAt": "2026-12-30T23:59:00.000Z",
+      "latestAt": "2026-12-30T23:59:00.000Z",
+      "firstSeenAt": "2026-12-31T19:48:48.693Z",
+      "outlets": 1,
+      "outletNames": [
+        "NASA/JPL"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "asteroid",
+        "des": "2026 YR3",
+        "ld": 0.458,
+        "sizeM": 14.1,
+        "size": "a house",
+        "at": "2026-12-30T23:59:00.000Z"
+      }
+    },
+    {
       "id": "6b2441ab0bf4",
       "cat": "hacks",
       "kind": "news",
@@ -125,7 +155,7 @@
       "publishedAt": "2026-12-31T04:55:00.000Z",
       "latestAt": "2026-12-31T18:56:15.000Z",
       "firstSeenAt": "2026-12-31T17:48:27.954Z",
-      "outlets": 12,
+      "outlets": 13,
       "outletNames": [
         "The Information",
         "Crypto Briefing",
@@ -138,9 +168,10 @@
         "Miami Herald",
         "Centre Daily Times",
         "U.S. News Money",
-        "WHTC"
+        "WHTC",
+        "TradingView"
       ],
-      "score": 3.6
+      "score": 3.69
     },
     {
       "id": "sig:faa-stop:AUS:2026-12-31",
@@ -208,23 +239,6 @@
       "quietReason": "headline mentions floods"
     },
     {
-      "id": "152f54f14d82",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV3UtRnN6TlFtcUJ4Z2E1NFZkVlRRcVRxdXM4UW5yUkJYMTFWTGJtUHdRWFlEQlJJRzU3N1NsSndPSnh6OEpJUWxIbVVQS1ZBZVFFVldkb1JoM2poRlpNRDA2T0FLUUcwQS0wREQ3cjEwbzhBRjJlWHR5R0ZJSldiNnpjamZJS3BMQ2U3NS1KYmVBZ0N2UVV0cWdpei10MG5OM2YzTTdMQUtPbFZWZlB5cDloQ1pGRW82Q2VtT19DeENjNVBoN1B4dkxVUGZNbUtxWENUN3FyQXRIdw?oc=5",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-30T19:34:30.000Z",
-      "latestAt": "2026-12-30T19:34:30.000Z",
-      "firstSeenAt": "2026-12-30T19:45:06.403Z",
-      "outlets": 2,
-      "outletNames": [
-        "Benzinga",
-        "TradingView"
-      ],
-      "score": 2.79
-    },
-    {
       "id": "5cb3eb8a2529",
       "cat": "weather",
       "kind": "news",
@@ -279,24 +293,6 @@
       "score": 2.58
     },
     {
-      "id": "fa0ed9153fe9",
-      "cat": "sun",
-      "kind": "news",
-      "title": "Solar Eruption at 2,560,000 mph Forecast to Graze Earth on New Year’s Day, Short of Storm Level",
-      "url": "https://www.techtimes.com/articles/333181/20261230/solar-eruption-2560000-mph-forecast-graze-earth-new-years-day-short-storm-level.htm",
-      "source": "Tech Times",
-      "publishedAt": "2026-12-30T19:36:00.000Z",
-      "latestAt": "2026-12-31T13:33:52.000Z",
-      "firstSeenAt": "2026-12-31T04:01:25.518Z",
-      "outlets": 3,
-      "outletNames": [
-        "Tech Times",
-        "Newsweek",
-        "Yahoo Tech"
-      ],
-      "score": 2.22
-    },
-    {
       "id": "eed3347eaabb",
       "cat": "germs",
       "kind": "news",
@@ -313,6 +309,24 @@
         "AOL.com"
       ],
       "score": 2.19
+    },
+    {
+      "id": "9a16afc73a09",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Chernobyl Hit by Power Outage as Nuclear Watchdog Sounds Alarm",
+      "url": "https://www.newsweek.com/chernobyl-hit-by-power-outage-as-nuclear-watchdog-sounds-alarm-12904014",
+      "source": "Newsweek",
+      "publishedAt": "2026-12-31T07:00:00.000Z",
+      "latestAt": "2026-12-31T15:30:20.000Z",
+      "firstSeenAt": "2026-12-31T18:03:32.022Z",
+      "outlets": 3,
+      "outletNames": [
+        "Newsweek",
+        "AOL.co.uk",
+        "Yahoo"
+      ],
+      "score": 2.11
     },
     {
       "id": "40811f77a3ce",
@@ -377,24 +391,6 @@
       "score": 2.97
     },
     {
-      "id": "9a16afc73a09",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Chernobyl Hit by Power Outage as Nuclear Watchdog Sounds Alarm",
-      "url": "https://www.newsweek.com/chernobyl-hit-by-power-outage-as-nuclear-watchdog-sounds-alarm-12904014",
-      "source": "Newsweek",
-      "publishedAt": "2026-12-31T07:00:00.000Z",
-      "latestAt": "2026-12-31T15:30:20.000Z",
-      "firstSeenAt": "2026-12-31T18:03:32.022Z",
-      "outlets": 3,
-      "outletNames": [
-        "Newsweek",
-        "AOL.co.uk",
-        "Yahoo"
-      ],
-      "score": 2.11
-    },
-    {
       "id": "398152c4fb90",
       "cat": "weather",
       "kind": "news",
@@ -449,6 +445,23 @@
       "score": 1.89
     },
     {
+      "id": "ed702cf27678",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Weather prompts Ground Stop for flights headed to San Diego: FAA",
+      "url": "https://fox5sandiego.com/news/faa-ground-stop-san-wind/",
+      "source": "FOX 5 San Diego",
+      "publishedAt": "2026-12-31T11:41:00.000Z",
+      "latestAt": "2026-12-31T19:41:08.000Z",
+      "firstSeenAt": "2026-12-31T19:48:48.693Z",
+      "outlets": 2,
+      "outletNames": [
+        "FOX 5 San Diego",
+        "FOX 5 San Diego & KUSI News"
+      ],
+      "score": 1.73
+    },
+    {
       "id": "d6e943ca7bea",
       "cat": "ai",
       "kind": "news",
@@ -481,23 +494,6 @@
         "Yahoo News Canada"
       ],
       "score": 1.73
-    },
-    {
-      "id": "4dffc3f0ac53",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Cherry Hill residents without power for a second day as city shelter opens",
-      "url": "https://www.msn.com/en-us/news/other/cherry-hill-residents-without-power-for-a-second-day-as-city-shelter-opens/ar-AA2kD7Pe",
-      "source": "WBAL-TV on MSN",
-      "publishedAt": "2026-12-30T19:41:00.000Z",
-      "latestAt": "2026-12-31T01:58:52.000Z",
-      "firstSeenAt": "2026-12-31T04:01:25.518Z",
-      "outlets": 2,
-      "outletNames": [
-        "WBAL-TV on MSN",
-        "Hoodline"
-      ],
-      "score": 1.72
     },
     {
       "id": "968183c30da7",
@@ -566,6 +562,22 @@
         "Yahoo"
       ],
       "score": 1.63
+    },
+    {
+      "id": "4d74af9e7442",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Major power outage hits Sligo Town",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAycHNXVkt5cElCcndQMm55M0hwT2RGUUVvLV9EMUpvSm5hUkNMa2hDODVhaXc1aEF4SUlYeVNKOHJKZ0p2NG9CRXVZTDYtbWR0eEc2RkNacEktcTZHSWUyaVgxUlVyWEhBVEFwWUZzcEZVZmZ2M3lKcVB3?oc=5",
+      "source": "Ocean FM",
+      "publishedAt": "2026-12-31T14:24:00.000Z",
+      "latestAt": "2026-12-31T14:24:00.000Z",
+      "firstSeenAt": "2026-12-31T14:32:52.342Z",
+      "outlets": 1,
+      "outletNames": [
+        "Ocean FM"
+      ],
+      "score": 1.4
     },
     {
       "id": "3024093ab240",
@@ -710,25 +722,22 @@
       "score": 2.58
     },
     {
-      "id": "7a3db08d42fc",
+      "id": "c26b1ce7e6f0",
       "cat": "hacks",
       "kind": "news",
-      "title": "ICICI Bank faces digital banking outage amid spate of cyber incidents at Indian lenders",
-      "url": "https://www.msn.com/en-in/news/other/icici-bank-faces-digital-banking-outage-amid-spate-of-cyber-incidents-at-indian-lenders/ar-AA2kG8rs",
-      "source": "Press Trust of India on MSN",
-      "publishedAt": "2026-12-30T19:45:00.000Z",
-      "latestAt": "2026-12-31T15:07:32.000Z",
-      "firstSeenAt": "2026-12-31T12:47:45.784Z",
-      "outlets": 6,
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yMWVvZ1BYODBhWHNOMFRsSUNkbTlGYk80RFBMNEw0WjgtNDAybHNXNWFiem1pbHFPLUNzaEZEendnX0tTbTkzWDNFaHVhLTJJSk1NRXNZNGNWVWw0UlR0ZU9vTllMSmVHN1AyeEZsMVdfR3Z3M2pMdi04bXFxckU?oc=5",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-31T15:17:00.000Z",
+      "latestAt": "2026-12-31T19:39:22.000Z",
+      "firstSeenAt": "2026-12-31T16:03:12.693Z",
+      "outlets": 3,
       "outletNames": [
-        "Press Trust of India on MSN",
-        "Rediff Money",
-        "Rediff MoneyWiz",
-        "Amar Ujala English on MSN",
-        "DT Next",
-        "Mathrubhumi English"
+        "The Hacker News",
+        "Crypto Briefing",
+        "Cryptonews.net"
       ],
-      "score": 2.57
+      "score": 2.55
     },
     {
       "id": "042228eaa092",
@@ -818,23 +827,6 @@
         "MLQ.ai"
       ],
       "score": 1.99
-    },
-    {
-      "id": "c26b1ce7e6f0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yMWVvZ1BYODBhWHNOMFRsSUNkbTlGYk80RFBMNEw0WjgtNDAybHNXNWFiem1pbHFPLUNzaEZEendnX0tTbTkzWDNFaHVhLTJJSk1NRXNZNGNWVWw0UlR0ZU9vTllMSmVHN1AyeEZsMVdfR3Z3M2pMdi04bXFxckU?oc=5",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-31T15:17:00.000Z",
-      "latestAt": "2026-12-31T15:59:43.000Z",
-      "firstSeenAt": "2026-12-31T16:03:12.693Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Hacker News",
-        "Crypto Briefing"
-      ],
-      "score": 1.97
     },
     {
       "id": "5324972a93a5",
@@ -1175,22 +1167,6 @@
       "score": 1.4
     },
     {
-      "id": "4d74af9e7442",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Major power outage hits Sligo Town",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAycHNXVkt5cElCcndQMm55M0hwT2RGUUVvLV9EMUpvSm5hUkNMa2hDODVhaXc1aEF4SUlYeVNKOHJKZ0p2NG9CRXVZTDYtbWR0eEc2RkNacEktcTZHSWUyaVgxUlVyWEhBVEFwWUZzcEZVZmZ2M3lKcVB3?oc=5",
-      "source": "Ocean FM",
-      "publishedAt": "2026-12-31T14:24:00.000Z",
-      "latestAt": "2026-12-31T14:24:00.000Z",
-      "firstSeenAt": "2026-12-31T14:32:52.342Z",
-      "outlets": 1,
-      "outletNames": [
-        "Ocean FM"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "a7dec65c296b",
       "cat": "hacks",
       "kind": "news",
@@ -1503,22 +1479,6 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
-      "id": "d2f8057054fd",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3kzNzBSNmtNODlsLVVOdTFmOVNCMk1HM2g5TjVDVGNMQ1RBYUo2RGRKUzhzeF9SSWMtcFl0RWdnN3dnOUF3c2pfTFJRVUN5VWVaN1RoRkhVcWttUmlCakYyV2pzZzhteWd0MWV2NDNaam9TeVVLUDRORG12QjlzRUFaMmNDYURHX0sxSi1DMGwxWG5zSHNZQUFtMlg3M3FlSnJGWTNncEZYSHot?oc=5",
-      "source": "New York Post",
-      "publishedAt": "2026-12-31T18:00:00.000Z",
-      "latestAt": "2026-12-31T18:00:00.000Z",
-      "firstSeenAt": "2026-12-31T19:33:45.563Z",
-      "outlets": 1,
-      "outletNames": [
-        "New York Post"
-      ],
-      "score": 1.36
-    },
-    {
       "id": "44c8f54e03d4",
       "cat": "hacks",
       "kind": "news",
@@ -1531,23 +1491,6 @@
       "outlets": 1,
       "outletNames": [
         "UkrMedia News"
-      ],
-      "score": 1.36
-    },
-    {
-      "id": "ebe4d6b8ad40",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack-related data breaches more than double in Netherlands in 2026",
-      "url": "https://www.aa.com.tr/en/world/cyberattack-related-data-breaches-more-than-double-in-netherlands-in-2026/4177196",
-      "source": "Anadolu Agency",
-      "publishedAt": "2026-12-30T19:38:00.000Z",
-      "latestAt": "2026-12-31T14:39:40.000Z",
-      "firstSeenAt": "2026-12-31T14:47:55.166Z",
-      "outlets": 2,
-      "outletNames": [
-        "Anadolu Agency",
-        "Anadolu Ajansı"
       ],
       "score": 1.36
     },
@@ -1617,6 +1560,23 @@
       "score": 1.33
     },
     {
+      "id": "8164395c684a",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage closes Whiteface Mountain despite fresh snow",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVE1xVnNaWk5fMUlFNVBMamVrZl9NQnBiZlpIU0ZVNm51WDI0Y09wNE1EUEg4TjJuR0t1YVJBc0ZMQVFibFdXOVY5UEdPaE9vMkdjdkpNajBJZkN0TmI2Q0V1UzVfRGdXalFwMWhKNHdYdlBIMkNoVzk2Ym1rUHFVQnRNcXJWX2M0TVlpTkVodmdkb1ZDY1NnLVpRN3l4NUxmcl9wRnRKOG9jU1NDNHRv?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-30T23:28:50.000Z",
+      "latestAt": "2026-12-30T23:31:00.000Z",
+      "firstSeenAt": "2026-12-31T19:48:48.693Z",
+      "outlets": 2,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts",
+        "WCAX"
+      ],
+      "score": 1.32
+    },
+    {
       "id": "a10898814014",
       "cat": "internet",
       "kind": "news",
@@ -1631,6 +1591,22 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 1.2
+    },
+    {
+      "id": "d2f8057054fd",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin",
+      "url": "https://nypost.com/2026/12/31/business/crypto-hackers-stole-record-10b-in-2026-as-ai-fears-weigh-on-bitcoin/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-31T09:59:00.000Z",
+      "latestAt": "2026-12-31T18:00:00.000Z",
+      "firstSeenAt": "2026-12-31T19:33:45.563Z",
+      "outlets": 1,
+      "outletNames": [
+        "New York Post"
+      ],
+      "score": 1.18
     },
     {
       "id": "381603b3cd66",
@@ -1695,6 +1671,22 @@
         "FlipItMoney"
       ],
       "score": 1
+    },
+    {
+      "id": "d6a84c606ba3",
+      "cat": "space",
+      "kind": "news",
+      "title": "DARPA Seeks Ideas to Make Rocket Propellant From Near-Earth Asteroids",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWgwQWIzd3plTE5NYlo5OHJBNEs0OWJaQ01faW1FNTNyR2V2Y1BQMDBVQVo5TXYzQktCdnVTVFpTWXZGam5HdEpSTXpCUFRTLTYydmlQODh0bGxSUUs5bFJWTWZRNkEySmhCYXRHUGo1SG0wRHBfMXRIbktXTW91ZkpDV0xTRm5BVEN3NHRyRTltZG5ROHp0M19EZkU?oc=5",
+      "source": "SSBCrack",
+      "publishedAt": "2026-12-31T19:30:15.000Z",
+      "latestAt": "2026-12-31T19:30:15.000Z",
+      "firstSeenAt": "2026-12-31T19:48:48.693Z",
+      "outlets": 1,
+      "outletNames": [
+        "SSBCrack"
+      ],
+      "score": 0.99
     },
     {
       "id": "99c33f882ef4",
@@ -1765,6 +1757,22 @@
       "score": 0.97
     },
     {
+      "id": "7c39ccbe3b0a",
+      "cat": "markets",
+      "kind": "news",
+      "title": "BLUME.E Trading Suspended as Circuit Breaker Order Collection Begins",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHM1TVl3cEJfVUdpalJid1VLVFhjU2pXakhKaGFUUU1LOTZsSkJwMmdLU0M1emxZLXNWNWtVaWZqZklrNUFmSjMwSkltUTYycjhMUTFVYTdHdWlWSV9xb05aQnNlTmlFS180R09PSU15NVdRbnJEWVNMTHhJS19ISEROdVhPcW94bVZQbklyTjZ2ZzRETlZpOC1rTWlWeHBCZk0zeERQdzJWcW1MMEM3SkFOTFhuVUNELU5ycA?oc=5",
+      "source": "TipRanks",
+      "publishedAt": "2026-12-31T15:14:55.000Z",
+      "latestAt": "2026-12-31T15:18:51.000Z",
+      "firstSeenAt": "2026-12-31T19:48:48.693Z",
+      "outlets": 1,
+      "outletNames": [
+        "TipRanks"
+      ],
+      "score": 0.92
+    },
+    {
       "id": "36e2b33b976d",
       "cat": "ai",
       "kind": "news",
@@ -1797,5 +1805,5 @@
       "score": 0.85
     }
   ],
-  "updatedAt": "2026-12-31T19:33:45.563Z"
+  "updatedAt": "2026-12-31T19:48:48.693Z"
 }
