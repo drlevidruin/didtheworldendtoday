@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-31T06:46:47.558Z",
+  "buildTime": "2026-12-31T07:01:47.307Z",
   "etDate": "2026-12-31",
-  "etStamp": "2026-12-31 01:46 ET",
+  "etStamp": "2026-12-31 02:01 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -47,15 +47,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1193,
-  "lastSuccessAt": "2026-12-31T06:46:47.558Z",
+  "headlinesRead": 384,
+  "lastSuccessAt": "2026-12-31T07:01:47.307Z",
   "rollingFallback": false,
   "cats": {
     "weather": 7,
     "flights": 4,
-    "hacks": 47,
-    "earth": 7,
-    "grid": 13,
+    "hacks": 46,
+    "earth": 9,
+    "grid": 12,
     "markets": 4,
     "internet": 4,
     "germs": 4,
@@ -90,7 +90,7 @@
     "faa": {
       "groundStops": [],
       "nationwide": false,
-      "groundDelays": 1,
+      "groundDelays": 0,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -184,57 +184,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 890,
-      "error": null,
-      "lastOkAt": "2026-12-31T06:46:47.558Z"
+      "count": 100,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
+      "lastOkAt": "2026-12-31T07:01:47.307Z"
     },
     "bing": {
       "ok": true,
-      "count": 269,
-      "error": null,
-      "lastOkAt": "2026-12-31T06:46:47.558Z"
+      "count": 250,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2026-12-31T07:01:47.307Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-30T16:59:20.477Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-31T06:46:47.558Z"
+      "lastOkAt": "2026-12-31T07:01:47.307Z"
     },
     "usgs": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-31T06:46:47.558Z"
+      "lastOkAt": "2026-12-31T07:01:47.307Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T06:46:47.558Z"
+      "lastOkAt": "2026-12-31T07:01:47.307Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T06:46:47.558Z"
+      "lastOkAt": "2026-12-31T07:01:47.307Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T06:46:47.558Z"
+      "lastOkAt": "2026-12-31T07:01:47.307Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T06:46:47.558Z"
+      "lastOkAt": "2026-12-31T07:01:47.307Z"
     },
     "x": {
       "ok": true,
@@ -247,13 +247,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T06:46:47.558Z"
+      "lastOkAt": "2026-12-31T07:01:47.307Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T06:46:47.558Z"
+      "lastOkAt": "2026-12-31T07:01:47.307Z"
     }
   },
   "stories": [
@@ -591,25 +591,6 @@
       "score": 2.58
     },
     {
-      "id": "a48d5bb8e359",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Bradley airport operations return to normal after morning power outage",
-      "url": "https://www.yahoo.com/news/us/articles/bradley-airport-operations-return-normal-165530923.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-30T06:55:00.000Z",
-      "latestAt": "2026-12-30T22:24:12.000Z",
-      "firstSeenAt": "2026-12-30T19:45:06.403Z",
-      "outlets": 4,
-      "outletNames": [
-        "Greenwich Time",
-        "Norwalk Hour",
-        "Yahoo",
-        "News-Times"
-      ],
-      "score": 2.36
-    },
-    {
       "id": "4cfad4efc06b",
       "cat": "germs",
       "kind": "news",
@@ -833,6 +814,23 @@
       "score": 1.69
     },
     {
+      "id": "b852cf4535d0",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Early morning power outage at Bradley disrupts 22 departures",
+      "url": "https://www.yahoo.com/news/us/articles/early-morning-power-outage-bradley-190215177.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-30T11:02:00.000Z",
+      "latestAt": "2026-12-30T19:02:15.000Z",
+      "firstSeenAt": "2026-12-30T21:00:23.439Z",
+      "outlets": 2,
+      "outletNames": [
+        "Yahoo",
+        "WTNH.com"
+      ],
+      "score": 1.67
+    },
+    {
       "id": "3446c8a450d4",
       "cat": "earth",
       "kind": "news",
@@ -884,27 +882,6 @@
         "NewsBreak: Local News & Alerts",
         "News12 | New Jersey",
         "News12 | Long Island"
-      ],
-      "score": 2.55
-    },
-    {
-      "id": "238dbf77ab42",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "How opening a second bank account can help in a cyber attack",
-      "url": "https://www.dailyecho.co.uk/news/national/uk-today/26855334.opening-second-bank-account-can-help-cyber-attack/",
-      "source": "Southern Daily Echo",
-      "publishedAt": "2026-12-30T06:57:00.000Z",
-      "latestAt": "2026-12-30T22:24:00.000Z",
-      "firstSeenAt": "2026-12-31T00:15:51.114Z",
-      "outlets": 6,
-      "outletNames": [
-        "Southern Daily Echo",
-        "Maldon and Burnham Standard",
-        "Bradford Telegraph & Argus",
-        "Somerset County Gazette",
-        "Richmond and Twickenham Times",
-        "The Echo"
       ],
       "score": 2.55
     },
@@ -1379,23 +1356,6 @@
       "score": 1.67
     },
     {
-      "id": "b852cf4535d0",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Early morning power outage at Bradley disrupts 22 departures",
-      "url": "https://www.yahoo.com/news/us/articles/early-morning-power-outage-bradley-190215177.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-30T11:02:00.000Z",
-      "latestAt": "2026-12-30T19:02:15.000Z",
-      "firstSeenAt": "2026-12-30T21:00:23.439Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "WTNH.com"
-      ],
-      "score": 1.67
-    },
-    {
       "id": "63032acfff35",
       "cat": "grid",
       "kind": "news",
@@ -1530,6 +1490,44 @@
         "Daily Monitor"
       ],
       "score": 1.54
+    },
+    {
+      "id": "c5ff69649109",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Magnitude 6.0 earthquake rattles Argentina, along the seismically active Pacific Ring of Fire",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0hfb1hQLXVqaHdkNjltbXZUdENLVlJ2Zmx6U2NZa1ltR1NBRzZUMjZ4Mlp0cV9tR25FVG5BNWpRZDk5Y3A3VDU2TDJ4U2FXY1lNa1EwV2d5UVpYM2VSXzkyS0otaGU4WVZfcThveF9GQWg3VzlGQkZIc0FyOTlvQndlN2lNd0llUUdDcFhWTGtWTGMxWGNSdmJJODhmVzjSAaQBQVVfeXFMUHFjdERvT2gzSU80ME0ya25SU0VEUmMwRXJSRVJRRU5yekdtYzdqSFdVZ3phU3lHX0ZNYTdJb1d5RDIyYXQ3TUc3bGhUSTBVcU9PY3JncXo2RUtGM3o2OWcwTk5ndURCOC16ZlkzM19IdjN6VWY1bFZzMjRjeGU0Sk5DTzR0c1E0Qzg1QUc4eHlUZGpIbmU3ei15cXNfY3RUdUM4aVI?oc=5",
+      "source": "FOX Weather",
+      "publishedAt": "2026-12-30T14:03:00.000Z",
+      "latestAt": "2026-12-30T14:03:47.000Z",
+      "firstSeenAt": "2026-12-31T04:46:29.483Z",
+      "outlets": 2,
+      "outletNames": [
+        "FOX Weather",
+        "AOL.co.uk"
+      ],
+      "score": 1.51,
+      "quiet": true,
+      "quietReason": "headline mentions fire"
+    },
+    {
+      "id": "b888bddcd09b",
+      "cat": "earth",
+      "kind": "news",
+      "title": "No tsunami threat to Sri Lanka following 6.8 magnitude earthquake off Indonesia",
+      "url": "https://www.newswire.lk/2026/12/31/no-tsunami-threat-to-sri-lanka-following-6-8-magnitude-earthquake-off-indonesia/",
+      "source": "Newswire",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "latestAt": "2026-12-30T22:08:00.000Z",
+      "firstSeenAt": "2026-12-31T07:01:47.307Z",
+      "outlets": 2,
+      "outletNames": [
+        "Newswire",
+        "themorning"
+      ],
+      "score": 1.5,
+      "quiet": true,
+      "quietReason": "quake M6.5 or more"
     },
     {
       "id": "cddab1d91e5b",
