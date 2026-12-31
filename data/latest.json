@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2026-12-31T07:31:56.248Z",
+  "buildTime": "2026-12-31T07:46:55.533Z",
   "etDate": "2026-12-31",
-  "etStamp": "2026-12-31 02:31 ET",
+  "etStamp": "2026-12-31 02:46 ET",
   "score": 65,
   "fired": [
     "flights",
@@ -47,15 +47,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 310,
-  "lastSuccessAt": "2026-12-31T07:31:56.248Z",
+  "headlinesRead": 497,
+  "lastSuccessAt": "2026-12-31T07:46:55.533Z",
   "rollingFallback": false,
   "cats": {
-    "weather": 9,
+    "weather": 8,
     "flights": 4,
-    "hacks": 46,
-    "earth": 6,
-    "grid": 13,
+    "hacks": 47,
+    "earth": 7,
+    "grid": 12,
     "markets": 4,
     "internet": 5,
     "germs": 4,
@@ -184,57 +184,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 6,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 1 of 26 queries)",
-      "lastOkAt": "2026-12-31T07:31:56.248Z"
+      "count": 312,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 9 of 26 queries)",
+      "lastOkAt": "2026-12-31T07:46:55.533Z"
     },
     "bing": {
       "ok": true,
-      "count": 270,
-      "error": null,
-      "lastOkAt": "2026-12-31T07:31:56.248Z"
+      "count": 151,
+      "error": "8 of 26 queries failed: feed has no channel (not an RSS response) (gave up after 4 failures in a row)",
+      "lastOkAt": "2026-12-31T07:46:55.533Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-30T16:59:20.477Z"
     },
     "hn": {
       "ok": true,
       "count": 4,
       "error": null,
-      "lastOkAt": "2026-12-31T07:31:56.248Z"
+      "lastOkAt": "2026-12-31T07:46:55.533Z"
     },
     "usgs": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2026-12-31T07:31:56.248Z"
+      "lastOkAt": "2026-12-31T07:46:55.533Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T07:31:56.248Z"
+      "lastOkAt": "2026-12-31T07:46:55.533Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T07:31:56.248Z"
+      "lastOkAt": "2026-12-31T07:46:55.533Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T07:31:56.248Z"
+      "lastOkAt": "2026-12-31T07:46:55.533Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2026-12-31T07:31:56.248Z"
+      "lastOkAt": "2026-12-31T07:46:55.533Z"
     },
     "x": {
       "ok": true,
@@ -247,13 +247,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T07:31:56.248Z"
+      "lastOkAt": "2026-12-31T07:46:55.533Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2026-12-31T07:31:56.248Z"
+      "lastOkAt": "2026-12-31T07:46:55.533Z"
     }
   },
   "stories": [
@@ -538,18 +538,19 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1JJUE5XV1RCLWtVVHlOVDRBVkNrY3JTTmd6VHlIeHBlVnp1dzF0dDF5eGd1OHk5Sk5PYURPcWYzcHdmQ0lQQ3pwcElqUjFLLVlyX2sxLVRuT212R191UkhlQUlWR2xXS3NmUHEzWEFDUkZzdDVpdWhPWUgyMXd3NA?oc=5",
       "source": "The Hacker News",
       "publishedAt": "2026-12-31T01:18:00.000Z",
-      "latestAt": "2026-12-31T06:38:53.000Z",
+      "latestAt": "2026-12-31T07:26:29.000Z",
       "firstSeenAt": "2026-12-31T04:46:29.483Z",
-      "outlets": 6,
+      "outlets": 7,
       "outletNames": [
         "The Hacker News",
         "CyberSecurityNews",
         "APAC Media",
         "India Today",
         "Inc42",
-        "Telegraph India"
+        "Telegraph India",
+        "LinkedIn"
       ],
-      "score": 3.38
+      "score": 3.59
     },
     {
       "id": "31e500348686",
@@ -833,21 +834,23 @@
       "quietReason": "quake M6.5 or more"
     },
     {
-      "id": "cddab1d91e5b",
-      "cat": "internet",
+      "id": "c5ff69649109",
+      "cat": "earth",
       "kind": "news",
-      "title": "‘Every second counts’: Alabama AG calls for audit of Montgomery 911 after outage",
-      "url": "https://www.al.com/news/2026/12/every-second-counts-alabama-ag-calls-for-audit-of-montgomery-911-after-outage.html",
-      "source": "al.com",
-      "publishedAt": "2026-12-30T08:34:00.000Z",
-      "latestAt": "2026-12-30T16:34:00.000Z",
-      "firstSeenAt": "2026-12-31T00:15:51.114Z",
+      "title": "Magnitude 6.0 earthquake rattles Argentina, along the seismically active Pacific Ring of Fire",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0hfb1hQLXVqaHdkNjltbXZUdENLVlJ2Zmx6U2NZa1ltR1NBRzZUMjZ4Mlp0cV9tR25FVG5BNWpRZDk5Y3A3VDU2TDJ4U2FXY1lNa1EwV2d5UVpYM2VSXzkyS0otaGU4WVZfcThveF9GQWg3VzlGQkZIc0FyOTlvQndlN2lNd0llUUdDcFhWTGtWTGMxWGNSdmJJODhmVzjSAaQBQVVfeXFMUHFjdERvT2gzSU80ME0ya25SU0VEUmMwRXJSRVJRRU5yekdtYzdqSFdVZ3phU3lHX0ZNYTdJb1d5RDIyYXQ3TUc3bGhUSTBVcU9PY3JncXo2RUtGM3o2OWcwTk5ndURCOC16ZlkzM19IdjN6VWY1bFZzMjRjeGU0Sk5DTzR0c1E0Qzg1QUc4eHlUZGpIbmU3ei15cXNfY3RUdUM4aVI?oc=5",
+      "source": "FOX Weather",
+      "publishedAt": "2026-12-30T14:03:00.000Z",
+      "latestAt": "2026-12-30T14:03:47.000Z",
+      "firstSeenAt": "2026-12-31T04:46:29.483Z",
       "outlets": 2,
       "outletNames": [
-        "al.com",
-        "Yahoo"
+        "FOX Weather",
+        "AOL.co.uk"
       ],
-      "score": 1.48
+      "score": 1.51,
+      "quiet": true,
+      "quietReason": "headline mentions fire"
     },
     {
       "id": "9e93ec560f35",
@@ -1320,23 +1323,6 @@
       "score": 1.66
     },
     {
-      "id": "c52e953070b9",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage reported in Oak Park due to storm",
-      "url": "https://www.yahoo.com/news/videos/power-outage-reported-oak-park-153444815.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-30T07:34:00.000Z",
-      "latestAt": "2026-12-30T15:34:44.000Z",
-      "firstSeenAt": "2026-12-30T18:59:52.973Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "ABC10"
-      ],
-      "score": 1.62
-    },
-    {
       "id": "38d399a40d38",
       "cat": "grid",
       "kind": "news",
@@ -1361,29 +1347,12 @@
       "url": "https://cyberguy.com/security/hackers-hide-website-text-trick-ai-assistants/",
       "source": "CyberGuy",
       "publishedAt": "2026-12-30T08:01:00.000Z",
-      "latestAt": "2026-12-30T21:02:53.000Z",
+      "latestAt": "2026-12-31T05:44:22.000Z",
       "firstSeenAt": "2026-12-30T20:15:18.277Z",
       "outlets": 2,
       "outletNames": [
         "CyberGuy",
         "Kurt the CyberGuy"
-      ],
-      "score": 1.59
-    },
-    {
-      "id": "3c263ceb2268",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-      "url": "https://www.channelnewsasia.com/business/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-6742736",
-      "source": "CNA",
-      "publishedAt": "2026-12-30T07:36:00.000Z",
-      "latestAt": "2026-12-30T15:17:48.000Z",
-      "firstSeenAt": "2026-12-30T19:45:06.403Z",
-      "outlets": 2,
-      "outletNames": [
-        "CNA",
-        "Global News"
       ],
       "score": 1.59
     },
@@ -1420,6 +1389,23 @@
         "Daily Monitor"
       ],
       "score": 1.54
+    },
+    {
+      "id": "cddab1d91e5b",
+      "cat": "internet",
+      "kind": "news",
+      "title": "‘Every second counts’: Alabama AG calls for audit of Montgomery 911 after outage",
+      "url": "https://www.al.com/news/2026/12/every-second-counts-alabama-ag-calls-for-audit-of-montgomery-911-after-outage.html",
+      "source": "al.com",
+      "publishedAt": "2026-12-30T08:34:00.000Z",
+      "latestAt": "2026-12-30T16:34:00.000Z",
+      "firstSeenAt": "2026-12-31T00:15:51.114Z",
+      "outlets": 2,
+      "outletNames": [
+        "al.com",
+        "Yahoo"
+      ],
+      "score": 1.48
     },
     {
       "id": "882619794b92",
@@ -1684,6 +1670,22 @@
       "score": 1.39
     },
     {
+      "id": "577be7398109",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Driver licenses accessed in cyberattack impacting major investing platform",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOd0lCbHhfUlZYZ0Q2eG95UkZ5YUo2WG5aVy1vMW5pQzgxZzlSZDdJZWtTN21zQnJyYUFSX2tVelpVbXQ2eE13T1YtMWhJX3dOR1dXekdTalZROEhkdTNPckM4QUd0Z3RFYUlVeklfTl9WdHZpSXBlcFFNX0Y2elNpeVlaajcwN3ZRRkJyZ3pHYUgxYlN3VnlJRDVXdjJxM2FBNUhFaTdUd0Z3cXppbVV2TWdzUHF6aVA2OU16b2duQ1ZVSkJEdjE1dHRaZ2h1dV9aeWVqeHZhUTZVVjlQZ1Z4WmhNaGM4Q2ZyRGR1SmIwQnZ3b1JxcjlIR1ROZF9XOVBzS2hsSkg5X1JpNWJpMXdSYVZzLXRLUUNGY2NoWEUtbHfSAaYCQVVfeXFMUG9jdDZnMkJjd3REYXN2aWljYWs2M1lHbEtiZHZaY3o2MTdFNGlhTjZnYU1MaklBb0RwbDRNWk5Bb004V1FKNTQyYVVkeVF4Q3Y4emc4bmd6bEZrSjRIRWx1Z3kxOGROT3A4NGFFWGozU3hFX05ubWJ5aE95S0w2ZkgtYWtadllJTzdFNUVwT0JOaUJkLVZLYjRKTWZVNUJlRG9lVGZtR1hGVlpfY0k0NWRxd3lkRW9QWEtES18yRHh4MWJfQW1jeFhPUnJTYTdXQngxcWhfd21nUXpIdzdsVVZBbTh0RzlIQmFBNnhpWUZONWVOcm1DWW13cTFZTHlNdzBJbnNXTXlndFIxZWdWb2hobFl0NkgyU1g2SHNoZndVM3Jvb0JR?oc=5",
+      "source": "News24",
+      "publishedAt": "2026-12-31T03:43:09.000Z",
+      "latestAt": "2026-12-31T03:43:09.000Z",
+      "firstSeenAt": "2026-12-31T07:46:55.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "News24"
+      ],
+      "score": 1.31
+    },
+    {
       "id": "679c8f3660d3",
       "cat": "hacks",
       "kind": "news",
@@ -1715,6 +1717,22 @@
         "Electric Choice"
       ],
       "score": 1.24
+    },
+    {
+      "id": "b2f3bedf28e3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Binance Hack Drove About 70% of Record 2026 Crypto Hack Losses; Million-Dollar Hacks Nearly Doubled",
+      "url": "https://www.techtimes.com/articles/333214/20261231/binance-hack-drove-about-70-record-2026-crypto-hack-losses-million-dollar-hacks-nearly-doubled.htm",
+      "source": "Tech Times",
+      "publishedAt": "2026-12-30T23:31:00.000Z",
+      "latestAt": "2026-12-31T07:31:00.000Z",
+      "firstSeenAt": "2026-12-31T07:46:55.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "Tech Times"
+      ],
+      "score": 1.21
     },
     {
       "id": "3ac6a7c95c35",
@@ -1781,6 +1799,38 @@
       "score": 1.11
     },
     {
+      "id": "b2c253e1f21c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "$36 Million Bittensor Hack Caps Record Year for Crypto Losses",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORXlVdWhwdFNlMDB2MWJSOHdDZk84bDRXbG5yZTRUT19sRGViakdGZnc4ZzhzWXVaWVFXUWktQkRtME5TQTBNRHlaRzR0Sk9oNTRUcHVuVXVOZXFGMDRSNFNDTl9qUk5mOTZNd2dsR25VcXQ2OEltbmJiOFRZVHNKU0pVMTE3SHhBdWRzMnBvMXpkQ21qMTVRMk1aM3JKQUx1QkNLOEZ6X1k5ZEJ6eHEtajMzTnRPSVk?oc=5",
+      "source": "PYMNTS.com",
+      "publishedAt": "2026-12-30T18:09:52.000Z",
+      "latestAt": "2026-12-30T18:09:52.000Z",
+      "firstSeenAt": "2026-12-31T07:46:55.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "PYMNTS.com"
+      ],
+      "score": 1.08
+    },
+    {
+      "id": "5f3c10ecd071",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Malta's biggest bank partially resumes services after suspected cyber attack",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmc5LS1HejRWeUxTbkF5VXdtMnNUVHJCOFRKbXJseFM3N01JQmVzN2kxTGFKd0lHQUh6U19GcTBsc2F4YmFRWFVMUE9rZHhaUDRNc0lHaHNlUXZMcm11Tmplb1ZhMGxkVE9odDM5NUR4bEFpMERhQ1hHdXM2M0tQaWplc01Xa1hOQ0cwMFVyX1M5TGcyeERMSUdDOWRkNWE1YnNVY1dwS1dLZEZCTURiU2tqNk5ZVGRxRGFldV9kZHdyZ3M?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-30T18:01:43.000Z",
+      "latestAt": "2026-12-30T18:01:43.000Z",
+      "firstSeenAt": "2026-12-31T07:46:55.533Z",
+      "outlets": 1,
+      "outletNames": [
+        "Reuters"
+      ],
+      "score": 1.08
+    },
+    {
       "id": "9c6d006faf07",
       "cat": "markets",
       "kind": "news",
@@ -1811,24 +1861,6 @@
         "Breakingthenews.net"
       ],
       "score": 1
-    },
-    {
-      "id": "fff40d323627",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Atmospheric river to pound Southern California and San Diego for New Year's",
-      "url": "https://www.cbs8.com/article/weather/weather-impact/heavy-rains-flooding-new-years-storm-san-diego/509-413ce2d2-f1b4-4267-b0d9-5580001674ad",
-      "source": "cbs8.com",
-      "publishedAt": "2026-12-31T06:50:00.000Z",
-      "latestAt": "2026-12-31T06:50:00.000Z",
-      "firstSeenAt": "2026-12-31T07:31:56.248Z",
-      "outlets": 1,
-      "outletNames": [
-        "cbs8.com"
-      ],
-      "trending": 100,
-      "trendTerm": "san diego",
-      "score": 0.99
     },
     {
       "id": "99c33f882ef4",
@@ -1909,38 +1941,6 @@
         "ESA"
       ],
       "score": 0.89
-    },
-    {
-      "id": "3a7b7bf14cc9",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Australian share traders alerted over data breach",
-      "url": "https://www.msn.com/en-au/news/other/australian-share-traders-alerted-over-data-breach/ar-AA2kEBdF",
-      "source": "AAP Newsroom on MSN",
-      "publishedAt": "2026-12-30T23:22:54.000Z",
-      "latestAt": "2026-12-30T23:22:54.000Z",
-      "firstSeenAt": "2026-12-31T07:31:56.248Z",
-      "outlets": 1,
-      "outletNames": [
-        "AAP Newsroom on MSN"
-      ],
-      "score": 0.86
-    },
-    {
-      "id": "852dbb0096d8",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "AI-fuelled cyberattacks put the world on alert",
-      "url": "https://www.financialexpress.com/world-news/ai-fuelled-cyberattacks-put-the-world-on-alert/4422886/",
-      "source": "The Financial Express",
-      "publishedAt": "2026-12-30T23:10:00.000Z",
-      "latestAt": "2026-12-30T23:10:00.000Z",
-      "firstSeenAt": "2026-12-31T07:31:56.248Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Financial Express"
-      ],
-      "score": 0.86
     },
     {
       "id": "fa0ed9153fe9",
