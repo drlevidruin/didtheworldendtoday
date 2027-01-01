@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-01T10:50:59.156Z",
+  "buildTime": "2027-01-01T11:06:02.745Z",
   "etDate": "2027-01-01",
-  "etStamp": "2027-01-01 05:50 ET",
+  "etStamp": "2027-01-01 06:06 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -41,16 +41,16 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 243,
-  "lastSuccessAt": "2027-01-01T10:50:59.156Z",
+  "headlinesRead": 288,
+  "lastSuccessAt": "2027-01-01T11:06:02.745Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 9,
-    "hacks": 44,
-    "germs": 6,
-    "weather": 11,
+    "flights": 10,
+    "hacks": 43,
+    "weather": 12,
     "grid": 10,
     "ai": 1,
+    "germs": 5,
     "earth": 5,
     "internet": 4,
     "markets": 4,
@@ -81,7 +81,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "IAH",
+          "hub": true,
+          "reason": "low visibility"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 0,
       "closures": 2,
@@ -174,7 +180,7 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
@@ -185,9 +191,9 @@
     },
     "bing": {
       "ok": true,
-      "count": 207,
-      "error": "5 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2027-01-01T10:50:59.156Z"
+      "count": 249,
+      "error": null,
+      "lastOkAt": "2027-01-01T11:06:02.745Z"
     },
     "gdelt": {
       "ok": false,
@@ -199,58 +205,82 @@
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2027-01-01T10:50:59.156Z"
+      "lastOkAt": "2027-01-01T11:06:02.745Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T10:50:59.156Z"
+      "lastOkAt": "2027-01-01T11:06:02.745Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T10:50:59.156Z"
+      "lastOkAt": "2027-01-01T11:06:02.745Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T10:50:59.156Z"
+      "lastOkAt": "2027-01-01T11:06:02.745Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2027-01-01T10:50:59.156Z"
+      "lastOkAt": "2027-01-01T11:06:02.745Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T10:50:59.156Z"
+      "lastOkAt": "2027-01-01T11:06:02.745Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T10:50:59.156Z"
+      "lastOkAt": "2027-01-01T10:50:59.156Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 27,
+      "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-01T10:50:59.156Z"
+      "lastOkAt": "2027-01-01T11:06:02.745Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-01T10:50:59.156Z"
+      "lastOkAt": "2027-01-01T11:06:02.745Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:IAH:2027-01-01",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at IAH (low visibility)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2027-01-01T11:06:02.745Z",
+      "latestAt": "2027-01-01T11:06:02.745Z",
+      "firstSeenAt": "2027-01-01T11:06:02.745Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "IAH",
+        "hub": true,
+        "nationwide": false,
+        "reason": "low visibility"
+      }
+    },
     {
       "id": "sig:faa-stop:LAS:2026-12-31",
       "cat": "flights",
@@ -336,52 +366,6 @@
       "score": 4.01
     },
     {
-      "id": "sig:faa-stop:AUS:2026-12-31",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at AUS (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-31T13:47:50.762Z",
-      "latestAt": "2026-12-31T13:47:50.762Z",
-      "firstSeenAt": "2026-12-31T13:47:50.762Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "AUS",
-        "hub": false,
-        "nationwide": false,
-        "reason": "low ceilings"
-      }
-    },
-    {
-      "id": "7f6772034344",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Highly contagious bird flu confirmed in Independence and Arkansas counties",
-      "url": "https://www.kark.com/news/state-news/highly-contagious-bird-flu-confirmed-in-independence-and-arkansas-counties/",
-      "source": "KARK",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "latestAt": "2027-01-01T06:37:51.000Z",
-      "firstSeenAt": "2026-12-31T19:18:44.885Z",
-      "outlets": 8,
-      "outletNames": [
-        "KARK",
-        "K8 News | Jonesboro, Arkansas",
-        "The Arkansas Leader",
-        "Arkansas Radio",
-        "Yahoo",
-        "KNWA FOX24",
-        "KATV on MSN",
-        "KAIT on MSN"
-      ],
-      "score": 3.45
-    },
-    {
       "id": "0bcd64e1f931",
       "cat": "hacks",
       "kind": "news",
@@ -437,6 +421,27 @@
         "WVNS-TV on MSN"
       ],
       "score": 2.09
+    },
+    {
+      "id": "d0dd2f9186d5",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Tornado Warning issued for Shasta and Tehama counties",
+      "url": "https://krcrtv.com/news/local/tornado-warning-issued-for-shasta-and-tehama-counties",
+      "source": "KRCR",
+      "publishedAt": "2027-01-01T10:50:00.000Z",
+      "latestAt": "2027-01-01T10:50:00.000Z",
+      "firstSeenAt": "2027-01-01T11:06:02.745Z",
+      "outlets": 2,
+      "outletNames": [
+        "KRCR",
+        "Action News Now"
+      ],
+      "trending": 10000,
+      "trendTerm": "tornado watch",
+      "score": 1.99,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
     },
     {
       "id": "ff941b733760",
@@ -509,6 +514,51 @@
       "score": 1.8
     },
     {
+      "id": "sig:faa-stop:AUS:2026-12-31",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at AUS (low ceilings)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-31T13:47:50.762Z",
+      "latestAt": "2026-12-31T13:47:50.762Z",
+      "firstSeenAt": "2026-12-31T13:47:50.762Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "AUS",
+        "hub": false,
+        "nationwide": false,
+        "reason": "low ceilings"
+      }
+    },
+    {
+      "id": "43967a231b04",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "These 5 states have declared emergencies over AI-driven cyberattacks",
+      "url": "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/",
+      "source": "The Hill",
+      "publishedAt": "2026-12-31T12:49:00.000Z",
+      "latestAt": "2026-12-31T20:49:00.000Z",
+      "firstSeenAt": "2027-01-01T01:34:40.652Z",
+      "outlets": 7,
+      "outletNames": [
+        "The Hill",
+        "EverythingLubbock.com on MSN",
+        "BigCountryHomepage on MSN",
+        "KRQE NEWS 13 on MSN",
+        "WCBD News 2 on MSN",
+        "NWAhomepage on MSN",
+        "WesternSlopeNow.com on MSN"
+      ],
+      "score": 3
+    },
+    {
       "id": "f5e84db759f2",
       "cat": "hacks",
       "kind": "news",
@@ -551,27 +601,6 @@
       "score": 2.89
     },
     {
-      "id": "43967a231b04",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "These 5 states have declared emergencies over AI-driven cyberattacks",
-      "url": "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/",
-      "source": "The Hill",
-      "publishedAt": "2026-12-31T12:49:00.000Z",
-      "latestAt": "2026-12-31T20:49:00.000Z",
-      "firstSeenAt": "2027-01-01T01:34:40.652Z",
-      "outlets": 6,
-      "outletNames": [
-        "The Hill",
-        "EverythingLubbock.com on MSN",
-        "BigCountryHomepage on MSN",
-        "KRQE NEWS 13 on MSN",
-        "WCBD News 2 on MSN",
-        "NWAhomepage on MSN"
-      ],
-      "score": 2.82
-    },
-    {
       "id": "95ee317c6b12",
       "cat": "flights",
       "kind": "news",
@@ -606,25 +635,6 @@
         "Yahoo"
       ],
       "score": 2.23
-    },
-    {
-      "id": "c89f34ce4197",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Ground Stop lifted for flights arriving to San Diego International Airport",
-      "url": "https://www.yahoo.com/news/weather-news/articles/weather-prompts-ground-stop-flights-194108533.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31T11:41:00.000Z",
-      "latestAt": "2026-12-31T21:30:00.000Z",
-      "firstSeenAt": "2027-01-01T05:20:08.822Z",
-      "outlets": 4,
-      "outletNames": [
-        "Yahoo",
-        "FOX 5 San Diego & KUSI News",
-        "cedarnews.net",
-        "FOX 5 San Diego"
-      ],
-      "score": 2.12
     },
     {
       "id": "8be624d217c8",
@@ -670,13 +680,15 @@
       "url": "https://www.yahoo.com/news/articles/tornado-warning-issued-between-redding-005827249.html",
       "source": "Yahoo",
       "publishedAt": "2026-12-31T16:58:00.000Z",
-      "latestAt": "2027-01-01T01:22:35.000Z",
+      "latestAt": "2027-01-01T10:50:00.000Z",
       "firstSeenAt": "2027-01-01T02:49:44.413Z",
       "outlets": 2,
       "outletNames": [
         "Yahoo",
         "San Francisco Chronicle"
       ],
+      "trending": 10000,
+      "trendTerm": "tornado watch",
       "score": 1.67,
       "quiet": true,
       "quietReason": "headline mentions tornado"
@@ -818,20 +830,20 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
-      "id": "d6e2ce85c6d5",
-      "cat": "weather",
+      "id": "49d414e652ab",
+      "cat": "internet",
       "kind": "news",
-      "title": "Year in Review 2026: Vote to sell Williamson Health, saying goodbye to Dolly, massive ice storm mark notable events in past year",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPOWdLMUdYaEVfdVRDanNaVDBHWkFidF9RS2s4Q20zajZvYmtDakRvbHlaOFRrbEZ2X01ReEZrdWhycVJZS0FaSUlQWjNPdUV6S3hrWGtRdDJWNzZjdmdfWlV5dFA5aXpfOENNZWVmNW13emxrZ3JneTJ4M3BZSmZwLVVDZ3M3ZW91UDJqT0hfWnZmRnhMZjJBNUt0ZmVnbzlWZ3hKZXE5VDliZEtXeEdZN2doWU9FVmtCaGctdmw2S1ZWYlAxcmtnSGtaQWVhellwUkFLWkJ2bFFnWEJDY0J3WVQtQ1hoTFBkdzVNNXZKOVNfMmhQdF92NXhkVGQtOUVJUXJMWG5Tb09oSFpiVU44WmF3?oc=5",
-      "source": "Williamson Herald",
-      "publishedAt": "2026-12-31T18:00:00.000Z",
-      "latestAt": "2026-12-31T18:23:02.000Z",
-      "firstSeenAt": "2026-12-31T18:33:36.836Z",
+      "title": "PlayStation Network down: Worldwide outage stops users from signing in and playing online",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2lnYTdMNTdGOE93SXl0dl8waFFJOHBKRmZ3TmtWV3ZUUHF4TE1TSV9Jb1k4aGNhRmVkUzl2cjQ2UVVjTVZYZDB5RlowTFdyVV9Ed0VRMnhNVmJ4SENKUEc1d0JveWY1ckxjd0FmYzN0SlBreDZjRjY5Y2VjZE1DMUdYMGpJeWt0WmdvdDNZMVlVZzRTcWVNcXZBeG1QUQ?oc=5",
+      "source": "The Sun",
+      "publishedAt": "2027-01-01T02:19:58.000Z",
+      "latestAt": "2027-01-01T07:48:42.000Z",
+      "firstSeenAt": "2027-01-01T05:05:05.990Z",
       "outlets": 1,
       "outletNames": [
-        "Williamson Herald"
+        "The Sun"
       ],
-      "score": 1.39
+      "score": 1.34
     },
     {
       "id": "c26b1ce7e6f0",
@@ -921,6 +933,25 @@
         "AOL"
       ],
       "score": 2.17
+    },
+    {
+      "id": "c89f34ce4197",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Ground Stop lifted for flights arriving to San Diego International Airport",
+      "url": "https://www.yahoo.com/news/weather-news/articles/weather-prompts-ground-stop-flights-194108533.html",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-31T11:41:00.000Z",
+      "latestAt": "2026-12-31T21:30:00.000Z",
+      "firstSeenAt": "2027-01-01T05:20:08.822Z",
+      "outlets": 4,
+      "outletNames": [
+        "Yahoo",
+        "FOX 5 San Diego & KUSI News",
+        "cedarnews.net",
+        "FOX 5 San Diego"
+      ],
+      "score": 2.12
     },
     {
       "id": "9c99df97d9de",
@@ -1180,6 +1211,22 @@
       "score": 1.39
     },
     {
+      "id": "d6e2ce85c6d5",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Year in Review 2026: Vote to sell Williamson Health, saying goodbye to Dolly, massive ice storm mark notable events in past year",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPOWdLMUdYaEVfdVRDanNaVDBHWkFidF9RS2s4Q20zajZvYmtDakRvbHlaOFRrbEZ2X01ReEZrdWhycVJZS0FaSUlQWjNPdUV6S3hrWGtRdDJWNzZjdmdfWlV5dFA5aXpfOENNZWVmNW13emxrZ3JneTJ4M3BZSmZwLVVDZ3M3ZW91UDJqT0hfWnZmRnhMZjJBNUt0ZmVnbzlWZ3hKZXE5VDliZEtXeEdZN2doWU9FVmtCaGctdmw2S1ZWYlAxcmtnSGtaQWVhellwUkFLWkJ2bFFnWEJDY0J3WVQtQ1hoTFBkdzVNNXZKOVNfMmhQdF92NXhkVGQtOUVJUXJMWG5Tb09oSFpiVU44WmF3?oc=5",
+      "source": "Williamson Herald",
+      "publishedAt": "2026-12-31T18:00:00.000Z",
+      "latestAt": "2026-12-31T18:23:02.000Z",
+      "firstSeenAt": "2026-12-31T18:33:36.836Z",
+      "outlets": 1,
+      "outletNames": [
+        "Williamson Herald"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "c507633636e7",
       "cat": "hacks",
       "kind": "news",
@@ -1260,22 +1307,6 @@
       ],
       "trending": 5000,
       "trendTerm": "supermarket chain",
-      "score": 1.39
-    },
-    {
-      "id": "ded884214054",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Are Using Nike and Facebook Logos to Conceal a Global iPhone Password Theft Operation",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORml5M2hPbmFzb1NEVU8xMVFyT3BKRUphVDVSSDgxaWZnNFVRVUlCVUlxNHRnYVA5UTJyYW1sa18zUUZRM29wZVd0MkZhLUJEeHU1d1RoN3BQdlFTSFJjMy02d1VzS0ZTc2NOVU5URUU2RTQ4ZEJXeGJrNVp0b0pkamMyeVBNdDhSZFZZ?oc=5",
-      "source": "www.techtimes.co.uk",
-      "publishedAt": "2026-12-31T11:04:10.000Z",
-      "latestAt": "2026-12-31T11:04:10.000Z",
-      "firstSeenAt": "2026-12-31T11:17:28.635Z",
-      "outlets": 1,
-      "outletNames": [
-        "www.techtimes.co.uk"
-      ],
       "score": 1.39
     },
     {
@@ -1361,22 +1392,6 @@
       "score": 1.36
     },
     {
-      "id": "49d414e652ab",
-      "cat": "internet",
-      "kind": "news",
-      "title": "PlayStation Network down: Worldwide outage stops users from signing in and playing online",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2lnYTdMNTdGOE93SXl0dl8waFFJOHBKRmZ3TmtWV3ZUUHF4TE1TSV9Jb1k4aGNhRmVkUzl2cjQ2UVVjTVZYZDB5RlowTFdyVV9Ed0VRMnhNVmJ4SENKUEc1d0JveWY1ckxjd0FmYzN0SlBreDZjRjY5Y2VjZE1DMUdYMGpJeWt0WmdvdDNZMVlVZzRTcWVNcXZBeG1QUQ?oc=5",
-      "source": "The Sun",
-      "publishedAt": "2027-01-01T02:19:58.000Z",
-      "latestAt": "2027-01-01T07:48:42.000Z",
-      "firstSeenAt": "2027-01-01T05:05:05.990Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Sun"
-      ],
-      "score": 1.34
-    },
-    {
       "id": "645c1ca57fd1",
       "cat": "flights",
       "kind": "news",
@@ -1391,23 +1406,6 @@
         "ABC7 Los Angeles"
       ],
       "score": 1.3
-    },
-    {
-      "id": "ac0f32120031",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Wyoming, Virginia declare state of emergency following AI cyberattacks",
-      "url": "https://www.yahoo.com/news/us/articles/wyoming-virginia-declare-state-emergency-185452610.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31T10:54:00.000Z",
-      "latestAt": "2026-12-31T13:49:00.000Z",
-      "firstSeenAt": "2027-01-01T08:50:50.750Z",
-      "outlets": 2,
-      "outletNames": [
-        "Yahoo",
-        "Mashable"
-      ],
-      "score": 1.27
     },
     {
       "id": "b7a961219b95",
@@ -1940,6 +1938,22 @@
         "FXEmpire"
       ],
       "score": 0.9
+    },
+    {
+      "id": "321746fb9382",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "ICICI Bank customers report issues in digital banking services",
+      "url": "https://www.rediff.com/business/report/icici-bank-outage-internet-and-mobile-banking-services-hit-by-technical-issue/20270101.htm",
+      "source": "Rediff.com",
+      "publishedAt": "2027-01-01T02:22:00.000Z",
+      "latestAt": "2027-01-01T02:22:00.000Z",
+      "firstSeenAt": "2027-01-01T11:06:02.745Z",
+      "outlets": 1,
+      "outletNames": [
+        "Rediff.com"
+      ],
+      "score": 0.85
     },
     {
       "id": "dc9c1c3c997e",
