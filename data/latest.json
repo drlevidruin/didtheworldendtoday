@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-01T10:35:53.888Z",
+  "buildTime": "2027-01-01T10:50:59.156Z",
   "etDate": "2027-01-01",
-  "etStamp": "2027-01-01 05:35 ET",
+  "etStamp": "2027-01-01 05:50 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -41,17 +41,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1170,
-  "lastSuccessAt": "2027-01-01T10:35:53.888Z",
+  "headlinesRead": 243,
+  "lastSuccessAt": "2027-01-01T10:50:59.156Z",
   "rollingFallback": false,
   "cats": {
     "flights": 9,
-    "hacks": 45,
+    "hacks": 44,
     "germs": 6,
     "weather": 11,
     "grid": 10,
     "ai": 1,
-    "earth": 4,
+    "earth": 5,
     "internet": 4,
     "markets": 4,
     "sun": 4,
@@ -174,20 +174,20 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 876,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2027-01-01T10:35:53.888Z"
     },
     "bing": {
       "ok": true,
-      "count": 258,
-      "error": null,
-      "lastOkAt": "2027-01-01T10:35:53.888Z"
+      "count": 207,
+      "error": "5 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2027-01-01T10:50:59.156Z"
     },
     "gdelt": {
       "ok": false,
@@ -199,56 +199,55 @@
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2027-01-01T10:35:53.888Z"
+      "lastOkAt": "2027-01-01T10:50:59.156Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T10:35:53.888Z"
+      "lastOkAt": "2027-01-01T10:50:59.156Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T10:35:53.888Z"
+      "lastOkAt": "2027-01-01T10:50:59.156Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T10:35:53.888Z"
+      "lastOkAt": "2027-01-01T10:50:59.156Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T10:35:53.888Z"
+      "lastOkAt": "2027-01-01T10:50:59.156Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T10:35:53.888Z"
+      "lastOkAt": "2027-01-01T10:50:59.156Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T09:50:48.743Z",
-      "skipped": "interval"
+      "lastOkAt": "2027-01-01T10:50:59.156Z"
     },
     "trends": {
       "ok": true,
       "count": 27,
       "error": null,
-      "lastOkAt": "2027-01-01T10:35:53.888Z"
+      "lastOkAt": "2027-01-01T10:50:59.156Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-01T10:35:53.888Z"
+      "lastOkAt": "2027-01-01T10:50:59.156Z"
     }
   },
   "stories": [
@@ -1008,23 +1007,6 @@
         "WSLS"
       ],
       "score": 1.93
-    },
-    {
-      "id": "da4a91947c2b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yRHk5eUVkRmcwX1lBRzZnNk9NR0xRcGt2blhPQUhKM1Q0ZHVNUUNmdWJXeGFPX09DUjZBaFAyOUZQVmxLenNYY1pneVE5UWVtVXNoWWtmZzY3SHNSaXVEVlFn0gFnQVVfeXFMT0x1bm5HMXJPc0ZzSlJKcUFrTWw4WmJjWFRSVzNaWWZpYTRFMlJlMENBWmI3c3FOMXlqc0g3cWlpRUZoZjlhM2RzWWRFdzNiUXFqVFFVZHJyNVduWHcxSV9OWmFJNzA5cw?oc=5",
-      "source": "CyberSecurityNews",
-      "publishedAt": "2026-12-31T10:37:33.000Z",
-      "latestAt": "2026-12-31T12:50:00.000Z",
-      "firstSeenAt": "2026-12-31T13:02:41.656Z",
-      "outlets": 2,
-      "outletNames": [
-        "CyberSecurityNews",
-        "Digital Watch Observatory"
-      ],
-      "score": 1.92
     },
     {
       "id": "e2ab6bc3bfed",
@@ -1892,6 +1874,24 @@
         "7NEWS"
       ],
       "score": 0.97
+    },
+    {
+      "id": "08cc5af32119",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Volcano ERUPTS and tsunami alerts spread to South America after mega quake",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnh3c0phRzNiOFRhWUpFQTJVNGRqMDlhMDgxZVZJUTR0ZXk3a1ZPel9xRFpwczM2THhRR19pWnZKdE9nV0dOVzQ0UUs3UXRZd3lqbEJoRGNBeE13TnpOVmN3NEZHbWJ2dDRETUVxSDVPcWxiOXhsLXQxY3QydTRab3paQVpER2hVNE5fTU1wdlYyX0NBY0lsdWc2ajAxNGh3MTVpRQ?oc=5",
+      "source": "The Sun",
+      "publishedAt": "2026-12-31T12:26:00.000Z",
+      "latestAt": "2027-01-01T03:49:50.000Z",
+      "firstSeenAt": "2026-12-31T14:17:59.624Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Sun"
+      ],
+      "score": 0.97,
+      "quiet": true,
+      "quietReason": "headline mentions tsunami"
     },
     {
       "id": "78dd4d292e36",
