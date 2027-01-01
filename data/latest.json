@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-01T18:07:15.177Z",
+  "buildTime": "2027-01-01T18:22:03.991Z",
   "etDate": "2027-01-01",
-  "etStamp": "2027-01-01 13:07 ET",
+  "etStamp": "2027-01-01 13:22 ET",
   "score": 66,
   "fired": [
     "flights",
@@ -43,15 +43,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1098,
-  "lastSuccessAt": "2027-01-01T18:07:15.177Z",
+  "headlinesRead": 1100,
+  "lastSuccessAt": "2027-01-01T18:22:03.991Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 8,
-    "weather": 15,
+    "flights": 7,
+    "weather": 13,
     "grid": 16,
     "earth": 4,
-    "hacks": 35,
+    "hacks": 38,
     "germs": 4,
     "sun": 4,
     "ai": 2,
@@ -169,7 +169,7 @@
       "tripped": false,
       "reason": null,
       "matches": [
-        "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18"
+        "Israeli attacks kill 17 Palestinians in deadly start to new year in Gaza"
       ]
     },
     "holdUntil": null,
@@ -177,80 +177,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 808,
+      "count": 810,
       "error": null,
-      "lastOkAt": "2027-01-01T18:07:15.177Z"
+      "lastOkAt": "2027-01-01T18:22:03.991Z"
     },
     "bing": {
       "ok": true,
-      "count": 252,
+      "count": 253,
       "error": null,
-      "lastOkAt": "2027-01-01T18:07:15.177Z"
+      "lastOkAt": "2027-01-01T18:22:03.991Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "timeout",
       "lastOkAt": "2027-01-01T11:51:01.677Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2027-01-01T18:07:15.177Z"
+      "lastOkAt": "2027-01-01T18:22:03.991Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T18:07:15.177Z"
+      "lastOkAt": "2027-01-01T18:22:03.991Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T18:07:15.177Z"
+      "lastOkAt": "2027-01-01T18:22:03.991Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T18:07:15.177Z"
+      "lastOkAt": "2027-01-01T18:22:03.991Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T18:07:15.177Z"
+      "lastOkAt": "2027-01-01T18:22:03.991Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T18:07:15.177Z"
+      "lastOkAt": "2027-01-01T18:22:03.991Z"
     },
     "x": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T18:07:15.177Z"
+      "lastOkAt": "2027-01-01T18:07:15.177Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-01T18:07:15.177Z"
+      "lastOkAt": "2027-01-01T18:22:03.991Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-01T18:07:15.177Z"
+      "lastOkAt": "2027-01-01T18:22:03.991Z"
     }
   },
   "stories": [
@@ -514,29 +515,6 @@
         "Industry Odisha"
       ],
       "score": 2.05
-    },
-    {
-      "id": "sig:faa-stop:SAN:2026-12-31",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SAN (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-31T18:18:31.603Z",
-      "latestAt": "2026-12-31T18:18:31.603Z",
-      "firstSeenAt": "2026-12-31T18:18:31.603Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SAN",
-        "hub": true,
-        "nationwide": false,
-        "reason": "wind"
-      }
     },
     {
       "id": "dd4f70560ca9",
@@ -838,21 +816,20 @@
       "score": 1.34
     },
     {
-      "id": "8a9095c65d99",
-      "cat": "hacks",
+      "id": "645c1ca57fd1",
+      "cat": "flights",
       "kind": "news",
-      "title": "Datadog Stock Drops After Hackers Breach Partner Systems",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUGVnNVd1YTFOeXNpLXBvMkQ2OGVEX2ttbldpNEZqd095V0RmSUktX1lPblFzS0o5RDJ6VWFOMlpCejBoX29ZN1hLV21ibG1vZ0RrMDl1WG5ORHFVbHFUdXdjUWJielY1NVZSTFlLVU5pdnNHaTI1V09HV0NoeHptckhMRU56NUY5TUUySzVnTklnZ1lfQXRUREt1LWljZ1J5dlZTdnE3QUNlS09HSEtLM0JrOTI1Zw?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-31T18:16:31.000Z",
-      "latestAt": "2026-12-31T18:16:31.000Z",
-      "firstSeenAt": "2026-12-31T19:33:45.563Z",
-      "outlets": 2,
+      "title": "FAA halts router installation following nationwide ground stop, root cause of issue unknown",
+      "url": "https://news.google.com/rss/articles/CBMitghBVV95cUxPakxXZ2Y1c3BmZkphZzBxU3hKTXhUQklUbmRFMWxTUXVWUWo3MEt4dHNrZk14aG5iVVc3bXRPaDNWYl92ZnRBSzRMY1E5MW1RUkVLdlIxaXBJWUJpVmNUN2JucVU5QWc0N0dCeHFCWXgxTFNWX3VydjdCd0o1OVNuTnpqUHNRSjZtZEpBY3l2WG9veDJJRU8ya193UlRwYlpqci1UUml5YUl0WWxxdEI5SU1uQ0ZwMHl5U0NXSkt5cVMxNXZVVDFGdll0VEVNUEV4SFl1OExJWFlaNnBHcnRvS09VUkpIV3BZVUJWNk9UZndqaldqUmxPZEZXRmhsSXhoTTV0UGZ4MEZEMTFpWFNHaWNHWkp1YXRRZmtBWl93NHduQWl0c2JBWU1sWTZmNDIyRVhYR2Q5RWcwYTJEc25TNVpoLTR6SFlEWVhtVUw0MjFxZ3lINlFwUjM1cVBkYU1kR1BXSThWa2dLcDRWc2lPSHJJUTBIdUJzalc0aTJzUF9GekJ4Wjk4VWkzUGpYZjdGR3FvMlRZbnJYVU5zLXBCSFBlUUVRWTJqZEJxb0xsWThWenk3ZFk1eTNFeDJPbzc1N0FOdXRDSmk5dGJmOXBIZ0hUYlVUbkUzMkY2TktmYkVpeDVhSkFnMHExNWNqaGczX2sxb29Pdmw2NHFaQmx0ZzR0NHdqWF9KV1IxSnktTlRYMDRwY0h1NHpsamt1NkZJTzNWY2xENGVpUUlOVno3S3V1aWJpeVZhQ09VVVJzLXVKbGY2UG00RFBPR1lHNEpuNnVxSERNclFXaEhTS1ZyZDUxVDU5UXVOdlhzLTJWS3NjQTd0U0tMRjBzM0htTVJyRWk0S0tNRTVXekpuRVJ2V2g1TXRfQ3dKbFc2T1kyR1pWUVNwNXJYTjdYdm1uSUc2cE9ILWlSRWxTSkk5TG1wZTk5bFViZVp6Z3ZXeS1LRm1acWJycXBxeHZaNUVTZk15R240VGhmdFAxa2xYakFkbERIcWJOaGlFZWtqZDFYamY2V3RzcHNDV1U4em5CT2d0TW00cnVydVJtUXB2Y3I5U2xkOFBLTTRubUlJZm80czE1b3MteGZrNmFsSDhXTjRfRk9DUWZBaFctYlNuV2VVT1VoUTJUSlFKMllhekw1UXQtczVLZUJFazZ2dXRMQ0hXbkl4eHVFM0Vaal9XTU5vSERxTzE2cTZDX2x4Y0Q3MUhmd3RMVWVkNWQtMkVoVHExUVhsYlVDNTNRSC1OaFBKc3Q0NjZHQ094dGF6cXFoQTZJWlZUQUw1Tlc3bjA1bWpwQkhxODNlWk1YMHZra0VKY1hlQlBEQS1BdzdDUkF2ZlRDa04yTllOdi1YaTBDQ3h6eDI3SG9ZaEVISGtGaXFERFY2aUE3WkZDNzdsMF91N09hTU1aU25HXzRiS21fQmNfQ2E0SnpR?oc=5",
+      "source": "ABC7 Los Angeles",
+      "publishedAt": "2027-01-01T00:28:29.000Z",
+      "latestAt": "2027-01-01T00:28:29.000Z",
+      "firstSeenAt": "2027-01-01T04:50:02.335Z",
+      "outlets": 1,
       "outletNames": [
-        "TradingView",
-        "Benzinga"
+        "ABC7 Los Angeles"
       ],
-      "score": 1.96
+      "score": 1.3
     },
     {
       "id": "918f5232ca22",
@@ -923,25 +900,6 @@
       "score": 1.89
     },
     {
-      "id": "6b2441ab0bf4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZmo0NDk3U0k0cF9oVUg2ZkRzRkVGYXJ4NmZDaWd6TGpMOTJCRE03UmQ2czBwUVROMGJtSkRrb3FxbENtU3VCT2RZeVB2NXdYOFdQRW9CMzR6NjZBMVhQWHlSY2RmVndibFBPYWZUM1hZa3pJU1JSN2VoX2NmRzFDTkJNcmRRanI1dGpULUhrVnZYTDZ1bjlkSUloTHp3NkJIWEUwaHctd0NINGxfcG8zakhuclpjbUtWU0ZXbm9Ea2NGR3NDbW9UTVVsUWp3ZFBRNFJ4ZFdaSTdHT3Nka0xFV0FlanZtczRYdkdobWIycXh4TzVQUnk0a0FJU3JlOVE4QVJHOVJvakJMVmZFRFE?oc=5",
-      "source": "The Lufkin Daily News",
-      "publishedAt": "2026-12-31T18:16:57.000Z",
-      "latestAt": "2027-01-01T06:30:00.000Z",
-      "firstSeenAt": "2027-01-01T18:07:15.177Z",
-      "outlets": 4,
-      "outletNames": [
-        "The Lufkin Daily News",
-        "Geo News",
-        "Business Recorder",
-        "The Japan Times"
-      ],
-      "score": 1.81
-    },
-    {
       "id": "96f555ef0daa",
       "cat": "hacks",
       "kind": "news",
@@ -974,6 +932,23 @@
         "WLWT"
       ],
       "score": 1.71
+    },
+    {
+      "id": "eff0d399537d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Michigan’s largest circuit court disrupted by cyberattack, jury trials postponed",
+      "url": "https://www.aol.com/articles/michigan-largest-circuit-court-disrupted-154457000.html",
+      "source": "AOL",
+      "publishedAt": "2027-01-01T07:44:00.000Z",
+      "latestAt": "2027-01-01T15:44:57.000Z",
+      "firstSeenAt": "2027-01-01T18:22:03.991Z",
+      "outlets": 2,
+      "outletNames": [
+        "AOL",
+        "NBC News"
+      ],
+      "score": 1.65
     },
     {
       "id": "727ce8f0ffd9",
@@ -1151,22 +1126,6 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
-      "id": "645c1ca57fd1",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA halts router installation following nationwide ground stop, root cause of issue unknown",
-      "url": "https://news.google.com/rss/articles/CBMitghBVV95cUxPakxXZ2Y1c3BmZkphZzBxU3hKTXhUQklUbmRFMWxTUXVWUWo3MEt4dHNrZk14aG5iVVc3bXRPaDNWYl92ZnRBSzRMY1E5MW1RUkVLdlIxaXBJWUJpVmNUN2JucVU5QWc0N0dCeHFCWXgxTFNWX3VydjdCd0o1OVNuTnpqUHNRSjZtZEpBY3l2WG9veDJJRU8ya193UlRwYlpqci1UUml5YUl0WWxxdEI5SU1uQ0ZwMHl5U0NXSkt5cVMxNXZVVDFGdll0VEVNUEV4SFl1OExJWFlaNnBHcnRvS09VUkpIV3BZVUJWNk9UZndqaldqUmxPZEZXRmhsSXhoTTV0UGZ4MEZEMTFpWFNHaWNHWkp1YXRRZmtBWl93NHduQWl0c2JBWU1sWTZmNDIyRVhYR2Q5RWcwYTJEc25TNVpoLTR6SFlEWVhtVUw0MjFxZ3lINlFwUjM1cVBkYU1kR1BXSThWa2dLcDRWc2lPSHJJUTBIdUJzalc0aTJzUF9GekJ4Wjk4VWkzUGpYZjdGR3FvMlRZbnJYVU5zLXBCSFBlUUVRWTJqZEJxb0xsWThWenk3ZFk1eTNFeDJPbzc1N0FOdXRDSmk5dGJmOXBIZ0hUYlVUbkUzMkY2TktmYkVpeDVhSkFnMHExNWNqaGczX2sxb29Pdmw2NHFaQmx0ZzR0NHdqWF9KV1IxSnktTlRYMDRwY0h1NHpsamt1NkZJTzNWY2xENGVpUUlOVno3S3V1aWJpeVZhQ09VVVJzLXVKbGY2UG00RFBPR1lHNEpuNnVxSERNclFXaEhTS1ZyZDUxVDU5UXVOdlhzLTJWS3NjQTd0U0tMRjBzM0htTVJyRWk0S0tNRTVXekpuRVJ2V2g1TXRfQ3dKbFc2T1kyR1pWUVNwNXJYTjdYdm1uSUc2cE9ILWlSRWxTSkk5TG1wZTk5bFViZVp6Z3ZXeS1LRm1acWJycXBxeHZaNUVTZk15R240VGhmdFAxa2xYakFkbERIcWJOaGlFZWtqZDFYamY2V3RzcHNDV1U4em5CT2d0TW00cnVydVJtUXB2Y3I5U2xkOFBLTTRubUlJZm80czE1b3MteGZrNmFsSDhXTjRfRk9DUWZBaFctYlNuV2VVT1VoUTJUSlFKMllhekw1UXQtczVLZUJFazZ2dXRMQ0hXbkl4eHVFM0Vaal9XTU5vSERxTzE2cTZDX2x4Y0Q3MUhmd3RMVWVkNWQtMkVoVHExUVhsYlVDNTNRSC1OaFBKc3Q0NjZHQ094dGF6cXFoQTZJWlZUQUw1Tlc3bjA1bWpwQkhxODNlWk1YMHZra0VKY1hlQlBEQS1BdzdDUkF2ZlRDa04yTllOdi1YaTBDQ3h6eDI3SG9ZaEVISGtGaXFERFY2aUE3WkZDNzdsMF91N09hTU1aU25HXzRiS21fQmNfQ2E0SnpR?oc=5",
-      "source": "ABC7 Los Angeles",
-      "publishedAt": "2027-01-01T00:28:29.000Z",
-      "latestAt": "2027-01-01T00:28:29.000Z",
-      "firstSeenAt": "2027-01-01T04:50:02.335Z",
-      "outlets": 1,
-      "outletNames": [
-        "ABC7 Los Angeles"
-      ],
-      "score": 1.3
-    },
-    {
       "id": "589fee905899",
       "cat": "flights",
       "kind": "news",
@@ -1199,6 +1158,23 @@
       "score": 1.24
     },
     {
+      "id": "9d1971e3e086",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers develop new iPhone exploit that could put 350 million devices at risk: Report | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNldQTVlwWEVYQzVCZVBRYlN1cmFweldCUXRXMDNsVzVLREthTUx2Vkhjd3JpdExmVHZtMUZWWkd1aVJMeTYzbVR3WFBMY0dxb0RHLUwxMm93WWRPd0FsMEpLa0t6LUk0STFWeFBGczNkUWpyY3BQTC1FRnBkR2NRQVJ0dm4tdVUzbFd4WUhGR0N1VXdMZGRSZzZpTEJzS1F3ZlFqeU9TZElLckc2c2NHczRLWGhkaUY3SXI0R2h2ajNzN182T1Y2ZDJmV3M2cjBtdkFOTTlYNmpZajNNVU52MmZFWjFHNVJLTUxV0gHwAUFVX3lxTE5wWDF3MmY0NUcxVmVrWEhvMTljSzhZbE1udld3aWNjZllNa1kycHowMkVwckdyVnd0aXhpTzhPQm5GZk8yc0NIRy11U1ViVXIyaGtEclRQaXY3Q2RuVER3ejNJa2NIbk5JVVRDV1l1XzJ3TmIzdkJEUTl4V0VmX3Qxa24zS0RyR1JpTWh0RUZsTEFDYlJoNkFGWk53UkZ1Qk1lay0xRFJSS2FyeExlRFpHQlBpT2dmTmxGR3F4eWNRUWhLaXRuZzVEQUM2UF9WRldKblRBTERpd1BoUW1QdmFWYmtHS2hHTERwc1JxbmNaRw?oc=5",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-31T19:22:03.000Z",
+      "latestAt": "2027-01-01T06:00:02.000Z",
+      "firstSeenAt": "2027-01-01T18:22:03.991Z",
+      "outlets": 2,
+      "outletNames": [
+        "Hindustan Times",
+        "Aaj English TV"
+      ],
+      "score": 1.23
+    },
+    {
       "id": "ac10deb69df9",
       "cat": "internet",
       "kind": "news",
@@ -1229,6 +1205,22 @@
         "WKOW"
       ],
       "score": 1.22
+    },
+    {
+      "id": "640ba44278ed",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers using AI to try and break into hundreds of millions of iPhones",
+      "url": "https://www.msn.com/en-ca/news/other/hackers-using-ai-to-try-and-break-into-hundreds-of-millions-of-iphones/ar-AA2kGOn8",
+      "source": "The Independent on MSN",
+      "publishedAt": "2027-01-01T10:11:52.000Z",
+      "latestAt": "2027-01-01T10:11:52.000Z",
+      "firstSeenAt": "2027-01-01T18:22:03.991Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Independent on MSN"
+      ],
+      "score": 1.21
     },
     {
       "id": "c4cf7d6f26a0",
@@ -1325,6 +1317,38 @@
         "Herald.Wales"
       ],
       "score": 1.01
+    },
+    {
+      "id": "66b8f653167b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Are Testing Unfinished iPhone Malware on Real Website Visitors Without Needing Them to Click Anything",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZzV1ZGNFNnVUdjdlSlBXVGhoT2hsd0NMd0hiWG5xSGc2ZkNJYXBDMWl0amdHSjdpbGoxb0hDcW1VTzViMFJsd2ljeC1Ma2xIMkxQOGZzWHRQZWZMZDFfLWlyZDZ5XzlFeEhrT0RHbXBNNGw3dEFBQ2ZQMmhLWE53elNmSEhRcms?oc=5",
+      "source": "www.techtimes.co.uk",
+      "publishedAt": "2027-01-01T18:14:30.000Z",
+      "latestAt": "2027-01-01T18:14:30.000Z",
+      "firstSeenAt": "2027-01-01T18:22:03.991Z",
+      "outlets": 1,
+      "outletNames": [
+        "www.techtimes.co.uk"
+      ],
+      "score": 1
+    },
+    {
+      "id": "f21f57b6335b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers got card data at a Visa company in Argentina, and banks are blocking cards",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93THY1SWRjVXJYYlhPVDJlREsyZGlMVHZRMXFCclhqYkVRZHlMUG9jVGRGVjJXZEUzRk8xX0JyT01GWVhtYkFtRm5nVzhWY3EyNmtzdm5pMExEQmdlZERuNzBDUXhWSS1WR3FUdmt3cmlra3JQ?oc=5",
+      "source": "Techish Kenya",
+      "publishedAt": "2027-01-01T18:06:04.000Z",
+      "latestAt": "2027-01-01T18:06:04.000Z",
+      "firstSeenAt": "2027-01-01T18:22:03.991Z",
+      "outlets": 1,
+      "outletNames": [
+        "Techish Kenya"
+      ],
+      "score": 1
     },
     {
       "id": "7a086155a1c6",
@@ -1781,6 +1805,22 @@
       "score": 1
     },
     {
+      "id": "bc9f124cf141",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Caixa Geral de Depósitos restores online banking after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tZlVVME5wZUdSY1ZiTG1rU01TRzhPOERhZEg1alQ1UzBwdGp1bmxLbFJDbHVTTE5sdHN1N3A4MDlnZGpCTF83b2dTZDhGZ2dtVml5WTRSVGhPejByd1RlNkM5MXY4Y2VPZEZETEFmTGpYcmVIMlVRVTg5VmFNZw?oc=5",
+      "source": "Crypto Briefing",
+      "publishedAt": "2027-01-01T17:52:14.000Z",
+      "latestAt": "2027-01-01T17:52:14.000Z",
+      "firstSeenAt": "2027-01-01T18:22:03.991Z",
+      "outlets": 1,
+      "outletNames": [
+        "Crypto Briefing"
+      ],
+      "score": 0.99
+    },
+    {
       "id": "5a7d9ce99d5e",
       "cat": "weather",
       "kind": "news",
@@ -1796,60 +1836,6 @@
       ],
       "trending": 2000,
       "trendTerm": "tornado warning irvine",
-      "score": 0.99
-    },
-    {
-      "id": "d3a48480e0ed",
-      "cat": "weather",
-      "kind": "news",
-      "title": "UPDATE: Severe thunderstorm warning in place for Southern California Friday morning",
-      "url": "https://www.sacbee.com/news/weather-news/article318828129.html",
-      "source": "Sacramento Bee",
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "latestAt": "2027-01-01T17:30:00.000Z",
-      "firstSeenAt": "2027-01-01T18:07:15.177Z",
-      "outlets": 1,
-      "outletNames": [
-        "Sacramento Bee"
-      ],
-      "trending": 2000,
-      "trendTerm": "tornado warning irvine",
-      "score": 0.99
-    },
-    {
-      "id": "f90d664e0a28",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Tornado warning affecting Orange County Friday morning – take cover now",
-      "url": "https://www.ocregister.com/2027/01/01/tornado-warning-affecting-orange-county-friday-morning-take-cover-now/",
-      "source": "Orange County Register",
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "latestAt": "2027-01-01T17:30:00.000Z",
-      "firstSeenAt": "2027-01-01T18:07:15.177Z",
-      "outlets": 1,
-      "outletNames": [
-        "Orange County Register"
-      ],
-      "trending": 2000,
-      "trendTerm": "tornado warning irvine",
-      "score": 0.99,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
-      "id": "ab0a4cc57e33",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "PTSB becomes latest Irish company to be hit by cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWk0yclFDZ3JJa0pqeldJR3lHWloxRk5YQzE2M054d2ZMZ2VieFNGeFFOdHk1Z0pjT2VHMDUyaHBrbmp2bUk3bzBnc3k2QXk5bXdaSkJXU3pMQzFGd3lacVlJcWNOcHZjUU1qMDluZ1V2Y3ZpV3dZTXpQdUVjSm9RVEE3ODlFd0sxdm5CTFlrNUdLQ2hOQWlKbURVdw?oc=5",
-      "source": "Business Post",
-      "publishedAt": "2027-01-01T17:05:37.000Z",
-      "latestAt": "2027-01-01T17:05:37.000Z",
-      "firstSeenAt": "2027-01-01T17:36:56.907Z",
-      "outlets": 1,
-      "outletNames": [
-        "Business Post"
-      ],
       "score": 0.99
     },
     {
