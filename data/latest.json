@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-01T04:34:59.326Z",
+  "buildTime": "2027-01-01T04:50:02.335Z",
   "etDate": "2026-12-31",
-  "etStamp": "2026-12-31 23:34 ET",
+  "etStamp": "2026-12-31 23:50 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -42,8 +42,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1232,
-  "lastSuccessAt": "2027-01-01T04:34:59.326Z",
+  "headlinesRead": 1233,
+  "lastSuccessAt": "2027-01-01T04:50:02.335Z",
   "rollingFallback": false,
   "cats": {
     "flights": 6,
@@ -130,8 +130,8 @@
         {
           "id": "zoom",
           "name": "Zoom",
-          "indicator": "none",
-          "description": "All Systems Operational"
+          "indicator": "minor",
+          "description": "Partially Degraded Service"
         },
         {
           "id": "coinbase",
@@ -175,80 +175,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 924,
+      "count": 919,
       "error": null,
-      "lastOkAt": "2027-01-01T04:34:59.326Z"
+      "lastOkAt": "2027-01-01T04:50:02.335Z"
     },
     "bing": {
       "ok": true,
-      "count": 273,
+      "count": 279,
       "error": null,
-      "lastOkAt": "2027-01-01T04:34:59.326Z"
+      "lastOkAt": "2027-01-01T04:50:02.335Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2026-12-31T11:39:18.724Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2027-01-01T04:34:59.326Z"
+      "lastOkAt": "2027-01-01T04:50:02.335Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T04:34:59.326Z"
+      "lastOkAt": "2027-01-01T04:50:02.335Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T04:34:59.326Z"
+      "lastOkAt": "2027-01-01T04:50:02.335Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T04:34:59.326Z"
+      "lastOkAt": "2027-01-01T04:50:02.335Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T04:34:59.326Z"
+      "lastOkAt": "2027-01-01T04:50:02.335Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T04:34:59.326Z"
+      "lastOkAt": "2027-01-01T04:50:02.335Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T04:34:59.326Z"
+      "lastOkAt": "2027-01-01T04:34:59.326Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 28,
       "error": null,
-      "lastOkAt": "2027-01-01T04:34:59.326Z"
+      "lastOkAt": "2027-01-01T04:50:02.335Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-01T04:34:59.326Z"
+      "lastOkAt": "2027-01-01T04:50:02.335Z"
     }
   },
   "stories": [
@@ -545,29 +546,6 @@
       "score": 3.23
     },
     {
-      "id": "6b2441ab0bf4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-      "url": "https://www.taiwannews.com.tw/news/6495346",
-      "source": "Taiwan News",
-      "publishedAt": "2026-12-31T15:01:16.000Z",
-      "latestAt": "2026-12-31T18:56:00.000Z",
-      "firstSeenAt": "2027-01-01T04:34:59.326Z",
-      "outlets": 8,
-      "outletNames": [
-        "www.marketscreener.com",
-        "CNA",
-        "The Straits Times",
-        "Taiwan News",
-        "Euronext Markets: Real-time Stock Market Data | live",
-        "Reuters",
-        "PrimeXBT",
-        "Geo News"
-      ],
-      "score": 3.1
-    },
-    {
       "id": "0bcd64e1f931",
       "cat": "hacks",
       "kind": "news",
@@ -587,6 +565,25 @@
         "Michigan Public"
       ],
       "score": 3.1
+    },
+    {
+      "id": "f5e84db759f2",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "France ID card website offline after data breach: ministry",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlBYOHpMTHN3X3dVcGRXSm1zNUNLVTZVWF9TbWlNVzZJdDVVVmE4ajhOZ0R2QnRWSDcyR096XzZEa1hSR0xUa2xpQUZUTktEd1gzSXl1cUdLTmdaNEJBcmpKS3JhOXVuc3RJSXlUMVotaWVtT2ZZVDZyd0o3cXk3bVJSMzNvdmZ1cE5FZHZqYVBqNC1O?oc=5",
+      "source": "The Local France",
+      "publishedAt": "2026-12-31T16:14:01.000Z",
+      "latestAt": "2026-12-31T19:28:00.000Z",
+      "firstSeenAt": "2026-12-31T16:48:21.873Z",
+      "outlets": 4,
+      "outletNames": [
+        "The Local France",
+        "Arab News",
+        "CTV News",
+        "The Straits Times"
+      ],
+      "score": 2.97
     },
     {
       "id": "95ee317c6b12",
@@ -835,40 +832,22 @@
       "score": 1.56
     },
     {
-      "id": "c89f34ce4197",
-      "cat": "flights",
+      "id": "3024093ab240",
+      "cat": "weather",
       "kind": "news",
-      "title": "Ground Stop lifted for flights arriving to San Diego International Airport",
-      "url": "https://www.yahoo.com/news/weather-news/articles/weather-prompts-ground-stop-flights-194108533.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31T11:41:00.000Z",
-      "latestAt": "2026-12-31T19:41:08.000Z",
-      "firstSeenAt": "2027-01-01T04:19:57.984Z",
-      "outlets": 2,
+      "title": "Extreme weather of 2026: Record tornadoes, giant hail and a billion-dollar derecho | FOX Chicago",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Wa0ZubGozcHZJSkJ4M0xhbUVqbHg4eV93dUlMRmd6UFVCQnA1aVpzNHNYTjBfT3NZRUZ1b1JFRzlpdkhYY01fUi04OGtDdTRKNFhvZnlKNWRXS3A5SXBIQ1dVRDY4d9IBa0FVX3lxTE15UjBkc3doNHpYTnpUYmYzNHZEbjJQOXpicEdEUUROUDBhTklQQnlReWFSWG5KMzdyQWNGWlN1QWJvMXpBX1BQaS1Fc3FBand1cTBabU05VEoxRnFBN090LTJHU21OMFdyU1Nn?oc=5",
+      "source": "FOX 32 Chicago",
+      "publishedAt": "2026-12-31T18:49:42.000Z",
+      "latestAt": "2026-12-31T18:49:42.000Z",
+      "firstSeenAt": "2026-12-31T19:05:14.478Z",
+      "outlets": 1,
       "outletNames": [
-        "Yahoo",
-        "FOX 5 San Diego & KUSI News"
+        "FOX 32 Chicago"
       ],
-      "score": 1.45
-    },
-    {
-      "id": "f5e84db759f2",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "France ID card website offline after data breach: ministry",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlBYOHpMTHN3X3dVcGRXSm1zNUNLVTZVWF9TbWlNVzZJdDVVVmE4ajhOZ0R2QnRWSDcyR096XzZEa1hSR0xUa2xpQUZUTktEd1gzSXl1cUdLTmdaNEJBcmpKS3JhOXVuc3RJSXlUMVotaWVtT2ZZVDZyd0o3cXk3bVJSMzNvdmZ1cE5FZHZqYVBqNC1O?oc=5",
-      "source": "The Local France",
-      "publishedAt": "2026-12-31T16:14:01.000Z",
-      "latestAt": "2026-12-31T19:28:00.000Z",
-      "firstSeenAt": "2026-12-31T16:48:21.873Z",
-      "outlets": 4,
-      "outletNames": [
-        "The Local France",
-        "Arab News",
-        "CTV News",
-        "The Straits Times"
-      ],
-      "score": 2.97
+      "score": 1.39,
+      "quiet": true,
+      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "2c51562671c8",
@@ -950,7 +929,7 @@
       "url": "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/",
       "source": "The Hill",
       "publishedAt": "2026-12-31T12:49:00.000Z",
-      "latestAt": "2026-12-31T16:12:36.000Z",
+      "latestAt": "2026-12-31T20:49:00.000Z",
       "firstSeenAt": "2027-01-01T01:34:40.652Z",
       "outlets": 4,
       "outletNames": [
@@ -978,6 +957,24 @@
         "Yahoo News Canada"
       ],
       "score": 2.23
+    },
+    {
+      "id": "77684ac6898e",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "3 To Know: Car prices expected to increase; FWC data breach; more",
+      "url": "https://www.aol.com/articles/3-know-car-prices-expected-224336000.html",
+      "source": "AOL",
+      "publishedAt": "2026-12-31T14:43:00.000Z",
+      "latestAt": "2026-12-31T23:02:06.000Z",
+      "firstSeenAt": "2026-12-31T23:19:20.218Z",
+      "outlets": 3,
+      "outletNames": [
+        "AOL",
+        "Bradenton Herald",
+        "Marco Eagle"
+      ],
+      "score": 2.21
     },
     {
       "id": "749b060cd97b",
@@ -1237,23 +1234,6 @@
       "score": 1.8
     },
     {
-      "id": "77684ac6898e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "3 To Know: Car prices expected to increase; FWC data breach; more",
-      "url": "https://www.aol.com/articles/3-know-car-prices-expected-224336000.html",
-      "source": "AOL",
-      "publishedAt": "2026-12-31T14:43:00.000Z",
-      "latestAt": "2026-12-31T23:02:06.000Z",
-      "firstSeenAt": "2026-12-31T23:19:20.218Z",
-      "outlets": 2,
-      "outletNames": [
-        "AOL",
-        "Bradenton Herald"
-      ],
-      "score": 1.71
-    },
-    {
       "id": "6760b1227d39",
       "cat": "hacks",
       "kind": "news",
@@ -1503,24 +1483,6 @@
       "trending": 500,
       "trendTerm": "canada cyberattack cash advice",
       "score": 1.39
-    },
-    {
-      "id": "3024093ab240",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Extreme weather of 2026: Record tornadoes, giant hail and a billion-dollar derecho | FOX Chicago",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Wa0ZubGozcHZJSkJ4M0xhbUVqbHg4eV93dUlMRmd6UFVCQnA1aVpzNHNYTjBfT3NZRUZ1b1JFRzlpdkhYY01fUi04OGtDdTRKNFhvZnlKNWRXS3A5SXBIQ1dVRDY4d9IBa0FVX3lxTE15UjBkc3doNHpYTnpUYmYzNHZEbjJQOXpicEdEUUROUDBhTklQQnlReWFSWG5KMzdyQWNGWlN1QWJvMXpBX1BQaS1Fc3FBand1cTBabU05VEoxRnFBN090LTJHU21OMFdyU1Nn?oc=5",
-      "source": "FOX 32 Chicago",
-      "publishedAt": "2026-12-31T18:49:42.000Z",
-      "latestAt": "2026-12-31T18:49:42.000Z",
-      "firstSeenAt": "2026-12-31T19:05:14.478Z",
-      "outlets": 1,
-      "outletNames": [
-        "FOX 32 Chicago"
-      ],
-      "score": 1.39,
-      "quiet": true,
-      "quietReason": "headline mentions tornadoes"
     },
     {
       "id": "d6e2ce85c6d5",
@@ -1787,6 +1749,22 @@
       "score": 1.36
     },
     {
+      "id": "645c1ca57fd1",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA halts router installation following nationwide ground stop, root cause of issue unknown",
+      "url": "https://news.google.com/rss/articles/CBMitghBVV95cUxPakxXZ2Y1c3BmZkphZzBxU3hKTXhUQklUbmRFMWxTUXVWUWo3MEt4dHNrZk14aG5iVVc3bXRPaDNWYl92ZnRBSzRMY1E5MW1RUkVLdlIxaXBJWUJpVmNUN2JucVU5QWc0N0dCeHFCWXgxTFNWX3VydjdCd0o1OVNuTnpqUHNRSjZtZEpBY3l2WG9veDJJRU8ya193UlRwYlpqci1UUml5YUl0WWxxdEI5SU1uQ0ZwMHl5U0NXSkt5cVMxNXZVVDFGdll0VEVNUEV4SFl1OExJWFlaNnBHcnRvS09VUkpIV3BZVUJWNk9UZndqaldqUmxPZEZXRmhsSXhoTTV0UGZ4MEZEMTFpWFNHaWNHWkp1YXRRZmtBWl93NHduQWl0c2JBWU1sWTZmNDIyRVhYR2Q5RWcwYTJEc25TNVpoLTR6SFlEWVhtVUw0MjFxZ3lINlFwUjM1cVBkYU1kR1BXSThWa2dLcDRWc2lPSHJJUTBIdUJzalc0aTJzUF9GekJ4Wjk4VWkzUGpYZjdGR3FvMlRZbnJYVU5zLXBCSFBlUUVRWTJqZEJxb0xsWThWenk3ZFk1eTNFeDJPbzc1N0FOdXRDSmk5dGJmOXBIZ0hUYlVUbkUzMkY2TktmYkVpeDVhSkFnMHExNWNqaGczX2sxb29Pdmw2NHFaQmx0ZzR0NHdqWF9KV1IxSnktTlRYMDRwY0h1NHpsamt1NkZJTzNWY2xENGVpUUlOVno3S3V1aWJpeVZhQ09VVVJzLXVKbGY2UG00RFBPR1lHNEpuNnVxSERNclFXaEhTS1ZyZDUxVDU5UXVOdlhzLTJWS3NjQTd0U0tMRjBzM0htTVJyRWk0S0tNRTVXekpuRVJ2V2g1TXRfQ3dKbFc2T1kyR1pWUVNwNXJYTjdYdm1uSUc2cE9ILWlSRWxTSkk5TG1wZTk5bFViZVp6Z3ZXeS1LRm1acWJycXBxeHZaNUVTZk15R240VGhmdFAxa2xYakFkbERIcWJOaGlFZWtqZDFYamY2V3RzcHNDV1U4em5CT2d0TW00cnVydVJtUXB2Y3I5U2xkOFBLTTRubUlJZm80czE1b3MteGZrNmFsSDhXTjRfRk9DUWZBaFctYlNuV2VVT1VoUTJUSlFKMllhekw1UXQtczVLZUJFazZ2dXRMQ0hXbkl4eHVFM0Vaal9XTU5vSERxTzE2cTZDX2x4Y0Q3MUhmd3RMVWVkNWQtMkVoVHExUVhsYlVDNTNRSC1OaFBKc3Q0NjZHQ094dGF6cXFoQTZJWlZUQUw1Tlc3bjA1bWpwQkhxODNlWk1YMHZra0VKY1hlQlBEQS1BdzdDUkF2ZlRDa04yTllOdi1YaTBDQ3h6eDI3SG9ZaEVISGtGaXFERFY2aUE3WkZDNzdsMF91N09hTU1aU25HXzRiS21fQmNfQ2E0SnpR?oc=5",
+      "source": "ABC7 Los Angeles",
+      "publishedAt": "2027-01-01T00:28:29.000Z",
+      "latestAt": "2027-01-01T00:28:29.000Z",
+      "firstSeenAt": "2027-01-01T04:50:02.335Z",
+      "outlets": 1,
+      "outletNames": [
+        "ABC7 Los Angeles"
+      ],
+      "score": 1.3
+    },
+    {
       "id": "381603b3cd66",
       "cat": "markets",
       "kind": "news",
@@ -1801,6 +1779,22 @@
         "Investopedia"
       ],
       "score": 1.18
+    },
+    {
+      "id": "d2f8057054fd",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3kzNzBSNmtNODlsLVVOdTFmOVNCMk1HM2g5TjVDVGNMQ1RBYUo2RGRKUzhzeF9SSWMtcFl0RWdnN3dnOUF3c2pfTFJRVUN5VWVaN1RoRkhVcWttUmlCakYyV2pzZzhteWd0MWV2NDNaam9TeVVLUDRORG12QjlzRUFaMmNDYURHX0sxSi1DMGwxWG5zSHNZQUFtMlg3M3FlSnJGWTNncEZYSHot?oc=5",
+      "source": "New York Post",
+      "publishedAt": "2026-12-31T18:00:00.000Z",
+      "latestAt": "2026-12-31T18:00:00.000Z",
+      "firstSeenAt": "2027-01-01T04:50:02.335Z",
+      "outlets": 1,
+      "outletNames": [
+        "New York Post"
+      ],
+      "score": 1.15
     },
     {
       "id": "c438b2db12b2",
