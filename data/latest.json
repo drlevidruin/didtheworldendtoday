@@ -1,15 +1,14 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-01T11:36:01.002Z",
+  "buildTime": "2027-01-01T11:51:01.677Z",
   "etDate": "2027-01-01",
-  "etStamp": "2027-01-01 06:36 ET",
-  "score": 54,
+  "etStamp": "2027-01-01 06:51 ET",
+  "score": 48,
   "fired": [
     "flights",
     "hacks",
     "internet",
     "earth",
-    "markets",
     "grid",
     "germs",
     "weather"
@@ -21,7 +20,7 @@
       "points": 6
     }
   ],
-  "change": -6,
+  "change": -12,
   "yesterday": {
     "date": "2026-12-31",
     "score": 60,
@@ -41,19 +40,19 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 313,
-  "lastSuccessAt": "2027-01-01T11:36:01.002Z",
+  "headlinesRead": 340,
+  "lastSuccessAt": "2027-01-01T11:51:01.677Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 10,
+    "flights": 8,
     "hacks": 44,
-    "weather": 14,
-    "grid": 9,
+    "grid": 11,
+    "weather": 15,
     "ai": 1,
     "germs": 4,
     "internet": 4,
     "earth": 4,
-    "markets": 4,
+    "markets": 3,
     "sun": 4,
     "space": 2
   },
@@ -164,15 +163,16 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 2,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "India news: Dozens dead after avalanche buries Kashmir village"
+        "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "More than 40 dead and dozens missing in Kashmir avalanche that buried village"
       ]
     },
     "holdUntil": null,
@@ -180,81 +180,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 29,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
+      "ok": false,
+      "count": 0,
+      "error": "4 of 26 queries failed: HTTP 503 (gave up after 4 failures in a row)",
       "lastOkAt": "2027-01-01T11:36:01.002Z"
     },
     "bing": {
       "ok": true,
-      "count": 250,
+      "count": 251,
       "error": null,
-      "lastOkAt": "2027-01-01T11:36:01.002Z"
+      "lastOkAt": "2027-01-01T11:51:01.677Z"
     },
     "gdelt": {
-      "ok": false,
-      "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
-      "lastOkAt": "2027-01-01T07:43:08.541Z"
+      "ok": true,
+      "count": 50,
+      "error": "rate limited (HTTP 429)",
+      "lastOkAt": "2027-01-01T11:51:01.677Z"
     },
     "hn": {
       "ok": true,
-      "count": 4,
+      "count": 9,
       "error": null,
-      "lastOkAt": "2027-01-01T11:36:01.002Z"
+      "lastOkAt": "2027-01-01T11:51:01.677Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T11:36:01.002Z"
+      "lastOkAt": "2027-01-01T11:51:01.677Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T11:36:01.002Z"
+      "lastOkAt": "2027-01-01T11:51:01.677Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T11:36:01.002Z"
+      "lastOkAt": "2027-01-01T11:51:01.677Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2027-01-01T11:36:01.002Z"
+      "lastOkAt": "2027-01-01T11:51:01.677Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T11:36:01.002Z"
+      "lastOkAt": "2027-01-01T11:51:01.677Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T10:50:59.156Z",
-      "skipped": "interval"
+      "lastOkAt": "2027-01-01T11:51:01.677Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-01T11:36:01.002Z"
+      "lastOkAt": "2027-01-01T11:51:01.677Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-01T11:36:01.002Z"
+      "lastOkAt": "2027-01-01T11:51:01.677Z"
     }
   },
   "stories": [
@@ -366,25 +365,44 @@
       "score": 4.01
     },
     {
-      "id": "0bcd64e1f931",
+      "id": "43967a231b04",
       "cat": "hacks",
       "kind": "news",
-      "title": "Cyberattack on Wayne County Circuit Court will delay jury trials",
-      "url": "https://www.detroitnews.com/story/news/local/wayne-county/2026/12/31/wayne-county-circuit-court-delays-trials-after-cyberattack/93440975007/",
-      "source": "The Detroit News",
-      "publishedAt": "2026-12-31T14:13:00.000Z",
-      "latestAt": "2027-01-01T02:31:00.000Z",
-      "firstSeenAt": "2026-12-31T22:19:09.768Z",
-      "outlets": 6,
+      "title": "These 5 states have declared emergencies over AI-driven cyberattacks",
+      "url": "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/",
+      "source": "The Hill",
+      "publishedAt": "2026-12-31T12:49:00.000Z",
+      "latestAt": "2026-12-31T20:49:00.000Z",
+      "firstSeenAt": "2027-01-01T01:34:40.652Z",
+      "outlets": 8,
       "outletNames": [
-        "The Detroit News",
-        "Audacy",
-        "CBS News",
-        "Yahoo",
-        "USA TODAY",
-        "Michigan Public"
+        "The Hill",
+        "EverythingLubbock.com on MSN",
+        "BigCountryHomepage on MSN",
+        "KRQE NEWS 13 on MSN",
+        "WCBD News 2 on MSN",
+        "NWAhomepage on MSN",
+        "WesternSlopeNow.com on MSN",
+        "WVNS-TV on MSN"
       ],
-      "score": 3.1
+      "score": 3.15
+    },
+    {
+      "id": "4d74af9e7442",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Major power outage hits Sligo Town",
+      "url": "https://www.oceanfm.ie/news/major-power-outage-hits-sligo-town-1625871",
+      "source": "oceanfm.ie",
+      "publishedAt": "2026-12-31T14:24:00.000Z",
+      "latestAt": "2026-12-31T17:45:00.000Z",
+      "firstSeenAt": "2026-12-31T14:32:52.342Z",
+      "outlets": 2,
+      "outletNames": [
+        "Ocean FM",
+        "oceanfm.ie"
+      ],
+      "score": 2.79
     },
     {
       "id": "fdecb44bdd03",
@@ -480,23 +498,6 @@
       "score": 1.89
     },
     {
-      "id": "42ce2409c438",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Thousands still without power in Massachusetts days after nor'easter",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHBYUjJhdHZiX0dIMHJLNUU2eVV3ZVNYbjJKamExSXAzTlItcHVIWFZ4cFVWOUZuRnZGakJ0bTJ0QWdDNDhMOW81TUVDNWN0SXpCc0I1SnlDTjVVdEU1ODlRcXk1QlAtbW9jVGZIdEwwaVdRX3QxZkc5dUJ1ZEZtY3NsaEVCcV82LUE?oc=5",
-      "source": "CBS News",
-      "publishedAt": "2026-12-31T23:16:00.000Z",
-      "latestAt": "2027-01-01T05:01:15.000Z",
-      "firstSeenAt": "2027-01-01T04:34:59.326Z",
-      "outlets": 2,
-      "outletNames": [
-        "CBS News",
-        "Facebook"
-      ],
-      "score": 1.82
-    },
-    {
       "id": "5fab02e1bfb2",
       "cat": "ai",
       "kind": "news",
@@ -537,6 +538,27 @@
       }
     },
     {
+      "id": "0bcd64e1f931",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack on Wayne County Circuit Court will delay jury trials",
+      "url": "https://www.detroitnews.com/story/news/local/wayne-county/2026/12/31/wayne-county-circuit-court-delays-trials-after-cyberattack/93440975007/",
+      "source": "The Detroit News",
+      "publishedAt": "2026-12-31T14:13:00.000Z",
+      "latestAt": "2027-01-01T02:31:00.000Z",
+      "firstSeenAt": "2026-12-31T22:19:09.768Z",
+      "outlets": 6,
+      "outletNames": [
+        "The Detroit News",
+        "Audacy",
+        "CBS News",
+        "Yahoo",
+        "USA TODAY",
+        "Michigan Public"
+      ],
+      "score": 3.1
+    },
+    {
       "id": "6b2441ab0bf4",
       "cat": "hacks",
       "kind": "news",
@@ -559,28 +581,6 @@
         "The Lufkin Daily News"
       ],
       "score": 3.01
-    },
-    {
-      "id": "43967a231b04",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "These 5 states have declared emergencies over AI-driven cyberattacks",
-      "url": "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/",
-      "source": "The Hill",
-      "publishedAt": "2026-12-31T12:49:00.000Z",
-      "latestAt": "2026-12-31T20:49:00.000Z",
-      "firstSeenAt": "2027-01-01T01:34:40.652Z",
-      "outlets": 7,
-      "outletNames": [
-        "The Hill",
-        "EverythingLubbock.com on MSN",
-        "BigCountryHomepage on MSN",
-        "KRQE NEWS 13 on MSN",
-        "WCBD News 2 on MSN",
-        "NWAhomepage on MSN",
-        "WesternSlopeNow.com on MSN"
-      ],
-      "score": 3
     },
     {
       "id": "f5e84db759f2",
@@ -620,22 +620,21 @@
       "score": 2.58
     },
     {
-      "id": "ed702cf27678",
-      "cat": "flights",
+      "id": "42ce2409c438",
+      "cat": "grid",
       "kind": "news",
-      "title": "Weather prompts Ground Stop for flights headed to San Diego: FAA",
-      "url": "https://fox5sandiego.com/news/faa-ground-stop-san-wind/",
-      "source": "FOX 5 San Diego",
-      "publishedAt": "2026-12-31T11:41:00.000Z",
-      "latestAt": "2026-12-31T19:41:08.000Z",
-      "firstSeenAt": "2026-12-31T19:48:48.693Z",
-      "outlets": 3,
+      "title": "Thousands still without power in Massachusetts days after nor'easter",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHBYUjJhdHZiX0dIMHJLNUU2eVV3ZVNYbjJKamExSXAzTlItcHVIWFZ4cFVWOUZuRnZGakJ0bTJ0QWdDNDhMOW81TUVDNWN0SXpCc0I1SnlDTjVVdEU1ODlRcXk1QlAtbW9jVGZIdEwwaVdRX3QxZkc5dUJ1ZEZtY3NsaEVCcV82LUE?oc=5",
+      "source": "CBS News",
+      "publishedAt": "2026-12-31T23:16:00.000Z",
+      "latestAt": "2027-01-01T05:01:15.000Z",
+      "firstSeenAt": "2027-01-01T04:34:59.326Z",
+      "outlets": 2,
       "outletNames": [
-        "FOX 5 San Diego",
-        "FOX 5 San Diego & KUSI News",
-        "Yahoo"
+        "CBS News",
+        "Facebook"
       ],
-      "score": 2.23
+      "score": 1.82
     },
     {
       "id": "8be624d217c8",
@@ -746,22 +745,6 @@
       "score": 1.42
     },
     {
-      "id": "4d74af9e7442",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Major power outage hits Sligo Town",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAycHNXVkt5cElCcndQMm55M0hwT2RGUUVvLV9EMUpvSm5hUkNMa2hDODVhaXc1aEF4SUlYeVNKOHJKZ0p2NG9CRXVZTDYtbWR0eEc2RkNacEktcTZHSWUyaVgxUlVyWEhBVEFwWUZzcEZVZmZ2M3lKcVB3?oc=5",
-      "source": "Ocean FM",
-      "publishedAt": "2026-12-31T14:24:00.000Z",
-      "latestAt": "2026-12-31T14:24:00.000Z",
-      "firstSeenAt": "2026-12-31T14:32:52.342Z",
-      "outlets": 1,
-      "outletNames": [
-        "Ocean FM"
-      ],
-      "score": 1.4
-    },
-    {
       "id": "3024093ab240",
       "cat": "weather",
       "kind": "news",
@@ -778,6 +761,22 @@
       "score": 1.39,
       "quiet": true,
       "quietReason": "headline mentions tornadoes"
+    },
+    {
+      "id": "dcd28ccd8b64",
+      "cat": "flights",
+      "kind": "news",
+      "title": "American Airlines flights resume after brief IT outage led to nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBualA4LWNuZkc4eTZybC1GdlJFbHo5QV9EWDY5MEFUYTVncjFQdElhYVVYNktKdERYeXY5WWxWeWwxS0Y2ZXd0cVFsZnUxYi1QeU50Sm8zbHZVek5URXRHckpEQUhIXzNJUDhZdzN2NkQ5cm84X0t1ZnZWYk81b0d5MUIzM3lhSWdGdGFrSV9RYjdaOS0yeUdzNm1yMEdSRzBDb9IBqgFBVV95cUxOc2JMNVZ2TXN0RVNJcXRMVXgwMWw0bTdGQnFLcDF3eEJtSndBYTRoSjM2RWwxeUJIdXhNX3ZJWlpFUVB3MjZQcWRoZVBPOXMxYUVaVjk4QmRlZDA4Znl3c1lyOV9RdWQ1QW55bUw1dGVDdHJCYzRabk0xc2VxdU1jSktQX2hyQWhkTHdvYzBPcTJXaUdUclVpTHN0ZTFGbUZhblFENEtlSDBwQQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2027-01-01T09:10:02.000Z",
+      "latestAt": "2027-01-01T09:10:02.000Z",
+      "firstSeenAt": "2027-01-01T10:21:07.698Z",
+      "outlets": 1,
+      "outletNames": [
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      "score": 1.37
     },
     {
       "id": "49d414e652ab",
@@ -931,43 +930,6 @@
         "AOL"
       ],
       "score": 2.17
-    },
-    {
-      "id": "c89f34ce4197",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Ground Stop lifted for flights arriving to San Diego International Airport",
-      "url": "https://www.yahoo.com/news/weather-news/articles/weather-prompts-ground-stop-flights-194108533.html",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31T11:41:00.000Z",
-      "latestAt": "2026-12-31T21:30:00.000Z",
-      "firstSeenAt": "2027-01-01T05:20:08.822Z",
-      "outlets": 4,
-      "outletNames": [
-        "Yahoo",
-        "FOX 5 San Diego & KUSI News",
-        "cedarnews.net",
-        "FOX 5 San Diego"
-      ],
-      "score": 2.12
-    },
-    {
-      "id": "9c99df97d9de",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Virginia governor declares state of emergency as cyberattacks plague government agencies",
-      "url": "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies",
-      "source": "Fox News",
-      "publishedAt": "2026-12-31T11:42:47.000Z",
-      "latestAt": "2026-12-31T20:01:22.000Z",
-      "firstSeenAt": "2026-12-31T23:49:46.340Z",
-      "outlets": 3,
-      "outletNames": [
-        "Fox News",
-        "Hindustan Times on MSN",
-        "UPI on MSN"
-      ],
-      "score": 2.06
     },
     {
       "id": "7ce1c0a41425",
@@ -1359,22 +1321,6 @@
       "score": 1.38
     },
     {
-      "id": "dcd28ccd8b64",
-      "cat": "flights",
-      "kind": "news",
-      "title": "American Airlines flights resume after brief IT outage led to nationwide ground stop",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBualA4LWNuZkc4eTZybC1GdlJFbHo5QV9EWDY5MEFUYTVncjFQdElhYVVYNktKdERYeXY5WWxWeWwxS0Y2ZXd0cVFsZnUxYi1QeU50Sm8zbHZVek5URXRHckpEQUhIXzNJUDhZdzN2NkQ5cm84X0t1ZnZWYk81b0d5MUIzM3lhSWdGdGFrSV9RYjdaOS0yeUdzNm1yMEdSRzBDb9IBqgFBVV95cUxOc2JMNVZ2TXN0RVNJcXRMVXgwMWw0bTdGQnFLcDF3eEJtSndBYTRoSjM2RWwxeUJIdXhNX3ZJWlpFUVB3MjZQcWRoZVBPOXMxYUVaVjk4QmRlZDA4Znl3c1lyOV9RdWQ1QW55bUw1dGVDdHJCYzRabk0xc2VxdU1jSktQX2hyQWhkTHdvYzBPcTJXaUdUclVpTHN0ZTFGbUZhblFENEtlSDBwQQ?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2027-01-01T09:10:02.000Z",
-      "latestAt": "2027-01-01T09:10:02.000Z",
-      "firstSeenAt": "2027-01-01T10:21:07.698Z",
-      "outlets": 1,
-      "outletNames": [
-        "ABC News - Breaking News, Latest News and Videos"
-      ],
-      "score": 1.37
-    },
-    {
       "id": "3fc25d3ba1b4",
       "cat": "weather",
       "kind": "news",
@@ -1490,6 +1436,22 @@
       "score": 1.15
     },
     {
+      "id": "0d1cb9d203ce",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "ICICI Bank app, online banking services restored after major outage, bank reveals cause",
+      "url": "https://www.msn.com/en-in/money/other/icici-bank-app-online-banking-services-restored-after-major-outage-bank-reveals-cause/ar-AA2kJ3xn",
+      "source": "India Today on MSN",
+      "publishedAt": "2026-12-31T22:17:22.000Z",
+      "latestAt": "2026-12-31T22:17:22.000Z",
+      "firstSeenAt": "2027-01-01T11:51:01.677Z",
+      "outlets": 1,
+      "outletNames": [
+        "India Today on MSN"
+      ],
+      "score": 1.08
+    },
+    {
       "id": "6dcf7db21f0b",
       "cat": "hacks",
       "kind": "news",
@@ -1582,6 +1544,22 @@
       "outlets": 1,
       "outletNames": [
         "finance.biggo.com"
+      ],
+      "score": 1
+    },
+    {
+      "id": "b216f0f0678a",
+      "cat": "grid",
+      "kind": "news",
+      "title": "At Latham data center , a short power outage caused millions in damage",
+      "url": "https://poststar.com/news/state-regional/article_e3e72644-1b42-5ddd-84ae-66944dc56408.html",
+      "source": "poststar.com",
+      "publishedAt": "2026-12-31T18:45:00.000Z",
+      "latestAt": "2026-12-31T18:45:00.000Z",
+      "firstSeenAt": "2027-01-01T11:51:01.677Z",
+      "outlets": 1,
+      "outletNames": [
+        "poststar.com"
       ],
       "score": 1
     },
@@ -1818,6 +1796,26 @@
       "score": 0.99
     },
     {
+      "id": "89f0f7688296",
+      "cat": "weather",
+      "kind": "news",
+      "title": "NWS Extends Tornado Warning Across Santa Barbara County",
+      "url": "https://bsinews.id/en/santa-barbara-tornado-warning",
+      "source": "bsinews.id",
+      "publishedAt": "2027-01-01T10:50:00.000Z",
+      "latestAt": "2027-01-01T10:50:00.000Z",
+      "firstSeenAt": "2027-01-01T11:51:01.677Z",
+      "outlets": 1,
+      "outletNames": [
+        "bsinews.id"
+      ],
+      "trending": 10000,
+      "trendTerm": "tornado watch",
+      "score": 0.98,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
+    },
+    {
       "id": "fb1da8be9218",
       "cat": "hacks",
       "kind": "news",
@@ -1918,18 +1916,18 @@
       "quietReason": "headline mentions tsunami"
     },
     {
-      "id": "78dd4d292e36",
-      "cat": "markets",
+      "id": "284aa9343b0c",
+      "cat": "grid",
       "kind": "news",
-      "title": "World’s biggest mining companies lose $830 billion after best start in seven years",
-      "url": "https://www.mining.com/worlds-biggest-mining-companies-lose-830-billion-after-best-start-in-seven-years/",
-      "source": "MINING.COM",
-      "publishedAt": "2026-12-31T11:43:00.000Z",
-      "latestAt": "2026-12-31T11:43:00.000Z",
-      "firstSeenAt": "2027-01-01T08:05:53.823Z",
+      "title": "More than 2 , 200 Pendleton County customers without power on New Year Eve",
+      "url": "https://www.whsv.com/2027/01/01/more-than-2200-pendleton-county-customers-without-power-new-years-eve/",
+      "source": "whsv.com",
+      "publishedAt": "2027-01-01T07:15:00.000Z",
+      "latestAt": "2027-01-01T07:15:00.000Z",
+      "firstSeenAt": "2027-01-01T11:51:01.677Z",
       "outlets": 1,
       "outletNames": [
-        "MINING.COM"
+        "whsv.com"
       ],
       "score": 0.92
     },
