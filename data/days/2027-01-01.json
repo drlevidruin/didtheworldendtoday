@@ -21,6 +21,29 @@
   "change": -6,
   "stories": [
     {
+      "id": "sig:faa-stop:LAS:2027-01-01",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at LAS (low ceilings)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2027-01-01T15:36:39.173Z",
+      "latestAt": "2027-01-01T15:36:39.173Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "LAS",
+        "hub": true,
+        "nationwide": false,
+        "reason": "low ceilings"
+      }
+    },
+    {
       "id": "sig:faa-stop:IAH:2027-01-01",
       "cat": "flights",
       "kind": "signal",
@@ -61,29 +84,6 @@
       "signal": {
         "type": "faa-ground-stop",
         "airport": "LAS",
-        "hub": true,
-        "nationwide": false,
-        "reason": "wind"
-      }
-    },
-    {
-      "id": "sig:faa-stop:SAN:2026-12-31",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at SAN (wind)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2026-12-31T18:18:31.603Z",
-      "latestAt": "2026-12-31T18:18:31.603Z",
-      "firstSeenAt": "2026-12-31T18:18:31.603Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "SAN",
         "hub": true,
         "nationwide": false,
         "reason": "wind"
@@ -148,6 +148,26 @@
       "score": 3.31
     },
     {
+      "id": "fdecb44bdd03",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Thunderstorms with pea-sized hail in Central Valley Thursday",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6aGZoRUZNVmlSaGtOWVBFNkM2dHJHa2xYUktoUXdvZVJ4SWtPSzdNbzdUYXpPZ1oxVTJvQmlnS2JfVnZHVUtGelU4Mkw5ZmIzdzF1ZVZlNE12MDI5b1hYc0dEVWw2UWJOYy1vajVVSkxveVZlTkNoRA?oc=5",
+      "source": "San Luis Obispo Tribune",
+      "publishedAt": "2026-12-31T22:12:06.000Z",
+      "latestAt": "2027-01-01T14:34:05.000Z",
+      "firstSeenAt": "2027-01-01T02:04:41.728Z",
+      "outlets": 5,
+      "outletNames": [
+        "San Luis Obispo Tribune",
+        "Sacramento Bee",
+        "cwibc.co.id",
+        "Howl.Link",
+        "Fresno Bee"
+      ],
+      "score": 3.11
+    },
+    {
       "id": "f5e84db759f2",
       "cat": "hacks",
       "kind": "news",
@@ -167,25 +187,6 @@
       "score": 2.97
     },
     {
-      "id": "fdecb44bdd03",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Thunderstorms with pea-sized hail in Central Valley Thursday",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6aGZoRUZNVmlSaGtOWVBFNkM2dHJHa2xYUktoUXdvZVJ4SWtPSzdNbzdUYXpPZ1oxVTJvQmlnS2JfVnZHVUtGelU4Mkw5ZmIzdzF1ZVZlNE12MDI5b1hYc0dEVWw2UWJOYy1vajVVSkxveVZlTkNoRA?oc=5",
-      "source": "San Luis Obispo Tribune",
-      "publishedAt": "2026-12-31T22:12:06.000Z",
-      "latestAt": "2027-01-01T14:34:05.000Z",
-      "firstSeenAt": "2027-01-01T02:04:41.728Z",
-      "outlets": 4,
-      "outletNames": [
-        "San Luis Obispo Tribune",
-        "Sacramento Bee",
-        "cwibc.co.id",
-        "Howl.Link"
-      ],
-      "score": 2.81
-    },
-    {
       "id": "0ba5dd44720d",
       "cat": "weather",
       "kind": "news",
@@ -203,20 +204,20 @@
       "score": 2.77
     },
     {
-      "id": "5fb9197f73fe",
+      "id": "09a416ee12c0",
       "cat": "weather",
       "kind": "news",
-      "title": "Be ready for quarter-sized hail with thunderstorms in San Luis Obispo and Santa Barbara counties",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VVE10OWdnSE04R0tfZDZyYUJWSTVLRUdrTkx5QlJjeHEwZlphWEF4RGkyMWxRcXQyeER4Tk5jbFJfT3FRdXozNzM1MFBJZldZbHFvdW1HMWhoX2RvelZRX2ZHWUhfRXNlU0lDUU90bw?oc=5",
-      "source": "Sacramento Bee",
-      "publishedAt": "2027-01-01T11:36:07.000Z",
-      "latestAt": "2027-01-01T13:01:06.000Z",
+      "title": "Update: Marble-sized hail predicted with thunderstorms in 5 Freeway north of LA Friday",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUXVjbko3SG5uNUpXQjg2Sng2cWFOeWoxQjNXM0tMTUp6R29CY0l4RTY1SzM2NUZlZVpFZmNfNkpvYVBEME1zcmNYNGNIMXFIU09DYmNCSjJsUnFhekdvWFRJN3hLMFA5WjBsemcwR2ZycG9YUk5SQ3dSZG5rVzhESkFaYl9mTnV2d2JtVy1KaFBmcno1Q2VuWVpmM0hoMHBRZ1czRjNPaUktb1doNkRMRU9weFI3aC1DSVJLWlJRVXZlZw?oc=5",
+      "source": "Orange County Register",
+      "publishedAt": "2027-01-01T11:31:33.000Z",
+      "latestAt": "2027-01-01T12:34:22.000Z",
       "firstSeenAt": "2027-01-01T12:21:09.346Z",
       "outlets": 3,
       "outletNames": [
-        "Sacramento Bee",
-        "Fresno Bee",
-        "San Luis Obispo Tribune"
+        "Orange County Register",
+        "San Bernardino Sun",
+        "Howl.Link"
       ],
       "score": 2.55
     },
@@ -274,22 +275,46 @@
       "score": 1.82
     },
     {
-      "id": "09a416ee12c0",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Update: Marble-sized hail predicted with thunderstorms in 5 Freeway north of LA Friday",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUXVjbko3SG5uNUpXQjg2Sng2cWFOeWoxQjNXM0tMTUp6R29CY0l4RTY1SzM2NUZlZVpFZmNfNkpvYVBEME1zcmNYNGNIMXFIU09DYmNCSjJsUnFhekdvWFRJN3hLMFA5WjBsemcwR2ZycG9YUk5SQ3dSZG5rVzhESkFaYl9mTnV2d2JtVy1KaFBmcno1Q2VuWVpmM0hoMHBRZ1czRjNPaUktb1doNkRMRU9weFI3aC1DSVJLWlJRVXZlZw?oc=5",
-      "source": "Orange County Register",
-      "publishedAt": "2027-01-01T11:31:33.000Z",
-      "latestAt": "2027-01-01T12:34:22.000Z",
-      "firstSeenAt": "2027-01-01T12:21:09.346Z",
-      "outlets": 3,
+      "id": "sig:faa-stop:SAN:2026-12-31",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SAN (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2026-12-31T18:18:31.603Z",
+      "latestAt": "2026-12-31T18:18:31.603Z",
+      "firstSeenAt": "2026-12-31T18:18:31.603Z",
+      "outlets": 1,
       "outletNames": [
-        "Orange County Register",
-        "San Bernardino Sun",
-        "Howl.Link"
+        "FAA"
       ],
-      "score": 2.55
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SAN",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
+    {
+      "id": "10b327a04e5d",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+      "url": "https://www.reuters.com/legal/litigation/italian-utility-a2a-says-customer-data-stolen-ai-assisted-cyberattack-2027-01-01/",
+      "source": "Reuters",
+      "publishedAt": "2027-01-01T06:55:00.000Z",
+      "latestAt": "2027-01-01T15:09:00.000Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
+      "outlets": 4,
+      "outletNames": [
+        "Reuters",
+        "www.marketscreener.com",
+        "CNA",
+        "The Straits Times"
+      ],
+      "score": 2.57
     },
     {
       "id": "749b060cd97b",
@@ -325,23 +350,6 @@
         "AOL"
       ],
       "score": 2.17
-    },
-    {
-      "id": "0d1cb9d203ce",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "ICICI Bank app, online banking services restored after major outage, bank reveals cause",
-      "url": "https://www.msn.com/en-in/money/other/icici-bank-app-online-banking-services-restored-after-major-outage-bank-reveals-cause/ar-AA2kJ3xn",
-      "source": "India Today on MSN",
-      "publishedAt": "2026-12-31T22:17:22.000Z",
-      "latestAt": "2027-01-01T06:17:22.000Z",
-      "firstSeenAt": "2027-01-01T14:21:31.993Z",
-      "outlets": 2,
-      "outletNames": [
-        "India Today on MSN",
-        "Industry Odisha"
-      ],
-      "score": 2.05
     },
     {
       "id": "d0dd2f9186d5",
@@ -401,21 +409,23 @@
       "score": 1.76
     },
     {
-      "id": "a8fe9421e3ca",
-      "cat": "germs",
+      "id": "8d5d88127265",
+      "cat": "weather",
       "kind": "news",
-      "title": "Costco meatballs sold in 12 states recalled over contamination worries",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUUwNE50QzBsWVNXbkZQQkN3Y054OUFqd3Buemd2cnV4QlM3OS1kX2dzdmhVMVQwS1pDem9jRkl5TUZ1RE1DcFBhdXl5bkN4VEZoVHhPX3V6Snp2SEJPTEFwdFRFeGt0UnlrZ3JmT1NkMTVudWVQclBoTTVOd1J0QnpMQnMxUHFTb3VRU0ZRSVRzRzdSWDJvY1I2Q2FkQk9aNFBZX1lzX1JtOVk2b2pZ?oc=5",
-      "source": "Cincinnati Enquirer",
-      "publishedAt": "2026-12-31T15:32:00.000Z",
-      "latestAt": "2026-12-31T15:32:02.000Z",
-      "firstSeenAt": "2027-01-01T02:49:44.413Z",
+      "title": "Tornado in Altadena destroys mobile home of man who lost his home in fires",
+      "url": "https://www.msn.com/en-ca/news/other/tornado-in-altadena-destroys-mobile-home-of-man-who-lost-his-home-in-fires/vi-AA2kIyyF",
+      "source": "The Canadian Press on MSN",
+      "publishedAt": "2026-12-31T19:19:53.000Z",
+      "latestAt": "2026-12-31T19:22:00.000Z",
+      "firstSeenAt": "2027-01-01T04:19:57.984Z",
       "outlets": 2,
       "outletNames": [
-        "Cincinnati Enquirer",
-        "AOL.ca"
+        "The Canadian Press on MSN",
+        "Associated Press News"
       ],
-      "score": 1.62
+      "score": 1.7,
+      "quiet": true,
+      "quietReason": "headline mentions tornado"
     },
     {
       "id": "dd4f70560ca9",
@@ -435,21 +445,21 @@
       "score": 1.58
     },
     {
-      "id": "5be9e313d96c",
+      "id": "d316c5399175",
       "cat": "grid",
       "kind": "news",
-      "title": "'Never say die': How Aklavik’s resiliency led the N.W.T. community through a prolonged power outage",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNXBIUWx1X2xUS0I4N0dtTmNYSGxoQXh4TGk4b2VFMVkwNUJJTGlxUVVPWEhQSl9MNDUwQldZNzhNQWw5X2RmY254WnBvY2hWWXgxeDVSVThSaUU5T1FyaWNoV3RJVndzVVZFZVNyTlFqMk8xY3FLN3lHUFpBaTB5SEtCWWlwS1F4eFE?oc=5",
-      "source": "CBC",
-      "publishedAt": "2026-12-31T15:30:49.000Z",
-      "latestAt": "2027-01-01T00:21:07.000Z",
-      "firstSeenAt": "2027-01-01T08:50:50.750Z",
+      "title": "Western Sierra County power outage could last through Sunday due to avalanche danger, PG&E says",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOam1vR3RYOXBEWjdYa0lCSHFQbmlNMU94el8zZGdwTUwySjBvc1ljZWtsNlpHTGlaNFVWMXkxZV9jbzN6bnNnSmdMdFdNZnphTUNiejlOR09KaXFQTG5wcHlDb3hnbkNxUVk4RkdYMmZLTzhSY19HRnBTc0NQSEd4ZEk4Y0ptRjRyd1dpVXk5c1dnVnJSZE5z?oc=5",
+      "source": "CBS News",
+      "publishedAt": "2027-01-01T01:00:00.000Z",
+      "latestAt": "2027-01-01T15:03:55.000Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
       "outlets": 2,
       "outletNames": [
-        "CBC",
-        "Yahoo News Canada"
+        "CBS News",
+        "Hoodline"
       ],
-      "score": 1.42
+      "score": 1.51
     },
     {
       "id": "dcd28ccd8b64",
@@ -580,6 +590,23 @@
       "score": 1.06
     },
     {
+      "id": "0d1cb9d203ce",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "ICICI Bank app, online banking services restored after major outage, bank reveals cause",
+      "url": "https://www.msn.com/en-in/money/other/icici-bank-app-online-banking-services-restored-after-major-outage-bank-reveals-cause/ar-AA2kJ3xn",
+      "source": "India Today on MSN",
+      "publishedAt": "2026-12-31T22:17:22.000Z",
+      "latestAt": "2027-01-01T06:17:22.000Z",
+      "firstSeenAt": "2027-01-01T14:21:31.993Z",
+      "outlets": 2,
+      "outletNames": [
+        "India Today on MSN",
+        "Industry Odisha"
+      ],
+      "score": 2.05
+    },
+    {
       "id": "7ce1c0a41425",
       "cat": "hacks",
       "kind": "news",
@@ -646,6 +673,25 @@
         "WSLS"
       ],
       "score": 1.93
+    },
+    {
+      "id": "6b2441ab0bf4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T17:44:15.000Z",
+      "latestAt": "2026-12-31T18:56:00.000Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
+      "outlets": 4,
+      "outletNames": [
+        "Reuters",
+        "PrimeXBT",
+        "The Lufkin Daily News",
+        "Geo News"
+      ],
+      "score": 1.91
     },
     {
       "id": "e2ab6bc3bfed",
@@ -716,25 +762,6 @@
       "score": 1.71
     },
     {
-      "id": "8d5d88127265",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Tornado in Altadena destroys mobile home of man who lost his home in fires",
-      "url": "https://www.msn.com/en-ca/news/other/tornado-in-altadena-destroys-mobile-home-of-man-who-lost-his-home-in-fires/vi-AA2kIyyF",
-      "source": "The Canadian Press on MSN",
-      "publishedAt": "2026-12-31T19:19:53.000Z",
-      "latestAt": "2026-12-31T19:22:00.000Z",
-      "firstSeenAt": "2027-01-01T04:19:57.984Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Canadian Press on MSN",
-        "Associated Press News"
-      ],
-      "score": 1.7,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
       "id": "9280745aba5e",
       "cat": "weather",
       "kind": "news",
@@ -754,6 +781,23 @@
       "score": 1.67,
       "quiet": true,
       "quietReason": "headline mentions tornado"
+    },
+    {
+      "id": "13b4217bbdad",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "ICICI Bank outage linked to internal technical issue",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Bdi1nV1p0QU5ZUks5cVhWZU9WalhvWlljM0g0MWxOV2JUVlo2bTZwMkdvUTJDMlRjSHVCTjg0NG9zZGlZbGR4MDVjZ2hpUmV0T0ZhUHJ0bjdVT0lkdWFobDdiU2Y1aGh5SHB5cXU0Wk41aVBtemtqekpSeWZnUQ?oc=5",
+      "source": "https://www.newsage.in/",
+      "publishedAt": "2026-12-31T23:49:25.000Z",
+      "latestAt": "2027-01-01T12:51:33.000Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
+      "outlets": 2,
+      "outletNames": [
+        "https://www.newsage.in/",
+        "TechGig"
+      ],
+      "score": 1.47
     },
     {
       "id": "f78a29160625",
@@ -892,22 +936,6 @@
       "score": 1.39
     },
     {
-      "id": "c7589699f7b0",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Cities That Set Record Low Temperatures In 2026",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQODdRS3NlQjN1ek81Z2FKdmk2Q0lYOHlQN0dUaHUxc2lxdlUwdjVFUVpmZHhNMFQ3RFpFelBJb1FnSDJBeERVUjhEQTlDRWFEa2szLVZQdVJzNm1Jdml4ekl1UW14enFkNlVDYkcxd21FVFBBOTB4cUNrT05nVjNjbk5qLXlNQzZ4cGdBbTJ5bE5yWE5OeWMxaF9IY3paZ00?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31T15:27:00.000Z",
-      "latestAt": "2026-12-31T15:27:00.000Z",
-      "firstSeenAt": "2026-12-31T16:03:12.693Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "bd2d0bce9249",
       "cat": "weather",
       "kind": "news",
@@ -942,6 +970,22 @@
       "score": 1.37,
       "quiet": true,
       "quietReason": "headline mentions tornadoes"
+    },
+    {
+      "id": "1c67f9501b8b",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "ICICI Bank Restores App and Online Banking After Major Outage, Rules Out Cyber Breach",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2c1Uk5KOE5aZVo3ZHNjRk55Q1RmMnBwSl9OVWdqUjN2cmtUcENxZkxyelhQMzJwNzRCUFZ6UndZam5PbW1aUmR1T2ZGb2RsTW1UVkdyY3ZIaGRYS2N6US1pejFtVTJOT3pWZXpNSG92SDh2M24yMEFfaGZqbWdFMXhXSmh4cXpIVGZHVGJScnV0eFpra0lDaktDcTM4WnZSOFVOaVNSak9wMU0?oc=5",
+      "source": "IT Voice Media",
+      "publishedAt": "2027-01-01T08:55:11.000Z",
+      "latestAt": "2027-01-01T08:55:11.000Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
+      "outlets": 1,
+      "outletNames": [
+        "IT Voice Media"
+      ],
+      "score": 1.24
     },
     {
       "id": "b7a961219b95",
@@ -1006,6 +1050,56 @@
         "Herald.Wales"
       ],
       "score": 1.01
+    },
+    {
+      "id": "69618bb400a3",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTjU3Nk1DdUJJcGloMWMwXzFYMk5IbUJMZ3NVaEJ2ME5ScjV1U09kaGJCZGl4MGx3S2JqQjE1UWg1ZDdjWktmMlkxS0xYMy1odWhwVjhSQ041TThyNEdKWXI1UGc0eHZQdkd1NjlaNDNWanY4U0pBdld2WVlSd3NSR0dTYVpSSUtXc2RJdlNHcGEwYjJGYzNLM205Ny0tVVlvYTQ2THNvRUpYaU5aMU0tcmoyV2dGVVBiaWJjQ193?oc=5",
+      "source": "9to5Mac",
+      "publishedAt": "2027-01-01T15:31:00.000Z",
+      "latestAt": "2027-01-01T15:31:00.000Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
+      "outlets": 1,
+      "outletNames": [
+        "9to5Mac"
+      ],
+      "score": 1
+    },
+    {
+      "id": "d563999f9f04",
+      "cat": "grid",
+      "kind": "news",
+      "title": "ECG announces power outage at Adum Central Market over faulty transformer",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORmhiN2dyazJDM3NIa01WaUZwSTRnQ0dGaFRTNWVfX2k4SlBXb2lXU2JrdFdjejhCOTJlQlJwcGtPWHBXVnRWNXlZQkhFUVFpakVNaTVJWTFyZ1J2NjRfU2g0VmUwY2RIVXZwZkg3SnlESlV0a19SNVU3WjRGYTREU0ZxM29wT29Jc3V1bDh2cGR2QUFWTE9VTEU2aDJ4UEliQjR6aUY5NmgtWWxRV0pvMTZmOXNGdnc5MUVQU1A0LWU?oc=5",
+      "source": "Graphic Online",
+      "publishedAt": "2027-01-01T15:29:56.000Z",
+      "latestAt": "2027-01-01T15:29:56.000Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
+      "outlets": 1,
+      "outletNames": [
+        "Graphic Online"
+      ],
+      "score": 1
+    },
+    {
+      "id": "b5128215d9d8",
+      "cat": "ai",
+      "kind": "news",
+      "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+      "source": "Bloomberg.com",
+      "publishedAt": "2027-01-01T15:20:00.000Z",
+      "latestAt": "2027-01-01T15:20:00.000Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
+      "outlets": 1,
+      "outletNames": [
+        "Bloomberg.com"
+      ],
+      "trending": 200,
+      "trendTerm": "debt",
+      "score": 1
     },
     {
       "id": "3475d5a6f424",
@@ -1412,22 +1506,6 @@
       "score": 0.99
     },
     {
-      "id": "4ae35708f173",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Why the cyberattack on Maybank Singapore has security experts worried",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTzhHUDI3MldycHlRckR1dEFKNDkyVFFJaWVYa0VyS2d6X21qekRVdGNObEVwYzNMOEtXWk5tU1dzd2N2TjBBUDU3Ni1DcDRDeTY2WFYwTTRUcnpnMGFESDF4S0NLUU5SMXVmZk1NVDE5QW1jZXRKREd2b2phRGxmSXk2eVhNdDI4ZHhQUnJhMVdlX2NQdVJjd1VJWUJqclptMTVORDNZUDZIT0NZUHppQnhzenQ3R2ZCa0FPZDB0aE1YeWpXZk9TUVdqZ3dpMGxZ0gHQAUFVX3lxTE1kV0tCaGNlQTl1a3R2MHRsLVdWb2ItNlFfZ0xVa2lDbjR5cjFfV1E0N2p2R1RRR0s1U1JFQXpMUG4yZ2JPSEEwN19oREMwSkdzeDlXT2ZqYWN1TXVmZkIzcE1jaXpMN2dlWHY0WHFBRlo1ak1hOEUzU2F6X0VMY0FEcE5WT1lkZTNOZDRucEtXb0dMTUpUZjgzeGQ3a2g5LU9ibXRiUU1YSE50WkZ2TE0wVzhaZVBqbTRIb0tiT1p4SFNzZXBQQ1d6dHNZS2NNSFM?oc=5",
-      "source": "South China Morning Post",
-      "publishedAt": "2027-01-01T11:45:45.000Z",
-      "latestAt": "2027-01-01T11:45:45.000Z",
-      "firstSeenAt": "2027-01-01T12:06:07.413Z",
-      "outlets": 1,
-      "outletNames": [
-        "South China Morning Post"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "767feadf5bc9",
       "cat": "weather",
       "kind": "news",
@@ -1502,38 +1580,6 @@
       "quietReason": "headline mentions tornado"
     },
     {
-      "id": "89260ef82b1e",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Foxit says hackers stole Entra secrets later used to sign in to Microsoft 365",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWtpLTc0ZV9kRV9IeUJhZ0NEVjdILW9lLVBobzRpWFl4WVBBaHFxRU8tRGs0d2t3eHEzS3RSVU9nN2NXaTBrUGFfQWFYRVpwVHRGdjAta21EblJuMHI4OFI3U1JsWVhMNF9YS0oyRHpubTVadVFnVmJmME55dUx5ejJkWVB2RnNaaDlIaFBSeWwxRDExck1tMmJGSFM0RWM?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2027-01-01T10:47:32.000Z",
-      "latestAt": "2027-01-01T10:47:32.000Z",
-      "firstSeenAt": "2027-01-01T11:20:58.635Z",
-      "outlets": 1,
-      "outletNames": [
-        "MLQ.ai"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "dcab6efac710",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers are testing an iPhone Safari exploit that could steal logins without a password",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tWVNmWjJoU1p1WEdFSE5nYjNuU1B5WlJPUEUyZjVTTkg0ejFmdGNxaWdoNDRPek9iendsWU9SRjJFTE1SV2pkclpHaHZNX3YwVHdnYzVfZ3VqeGR4bi1seVN3blNJSHZyaEtIbVZIR1RpZUFlclJz?oc=5",
-      "source": "astig.ph",
-      "publishedAt": "2027-01-01T10:10:39.000Z",
-      "latestAt": "2027-01-01T10:10:39.000Z",
-      "firstSeenAt": "2027-01-01T10:35:53.888Z",
-      "outlets": 1,
-      "outletNames": [
-        "astig.ph"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "c9bbda3f8308",
       "cat": "germs",
       "kind": "news",
@@ -1564,22 +1610,6 @@
         "SSBCrack"
       ],
       "score": 0.99
-    },
-    {
-      "id": "3774814341be",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage after loud noise near Iris Court, Stockton CA",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa0pXc2NzOS0tQU9Zd2c4bmRIY3RaczRRMjI0aHFOVWVKS09leERDY18xZDdDaVdFU0ZRWTNuT1VPR2ZaZXRsX0M5RG5aaWFqWTJpVkpac09zbDNJbzZObU1BeXBhZHFadkI1MjQ1aFJTZ1FpM2p5UnEtdUxRT2diYi1xXzNsMDNWS0E3YlhPYndLTVI1T0FFUV9QaXBuZ280NVBQdGtPdVR6bEJQTUhreE82V2o?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "publishedAt": "2027-01-01T13:26:13.000Z",
-      "latestAt": "2027-01-01T13:26:13.000Z",
-      "firstSeenAt": "2027-01-01T14:21:31.993Z",
-      "outlets": 1,
-      "outletNames": [
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 0.98
     },
     {
       "id": "ddb7dbe95b57",
@@ -1616,6 +1646,22 @@
       "quietReason": "headline mentions evacuated"
     },
     {
+      "id": "b10eaaf59d14",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Zebra on the loose in Flamborough: Hamilton police",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmh5d2o2ZHFaS2VUZGNPVHhhUWJ3TWRwR2JIdDJCSExndzFmYlJDdGhEaWJNUFo5Z2EyVktMdUN2SU9kdEZFR21uYVhyZzg2X1BXNElzZEhoWkoxVGxDNFlscmtjaWt2RHZ5ODZaTHdZRkhyRVdBOGktWlJrOGZJdEJmM1pSdUZ5QTNFeGVBNE9KQVE?oc=5",
+      "source": "CTV News",
+      "publishedAt": "2027-01-01T13:59:29.000Z",
+      "latestAt": "2027-01-01T13:59:29.000Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
+      "outlets": 1,
+      "outletNames": [
+        "CTV News"
+      ],
+      "score": 0.97
+    },
+    {
       "id": "840b8f351077",
       "cat": "earth",
       "kind": "news",
@@ -1632,54 +1678,20 @@
       "score": 0.97
     },
     {
-      "id": "7e16634603a1",
-      "cat": "weather",
+      "id": "176fea0dc34c",
+      "cat": "germs",
       "kind": "news",
-      "title": "UPDATE: Tornado with quarter-sized hail possible in Santa Barbara County Friday",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IekhucnVrcFgtSnRJOUVjTUw4NjNEdlpZeTFMeTRjdkx3ZDZXaGpVMHotVEFBNlY5a2JYLW5yTU5YUmtnYUxPZloyZGNOdXpKd3Z6OXMzZkV1R0tRb1FrZjNsNDIxV1VJeGJCQnhOOA?oc=5",
-      "source": "Sacramento Bee",
-      "publishedAt": "2027-01-01T11:50:08.000Z",
-      "latestAt": "2027-01-01T11:50:08.000Z",
-      "firstSeenAt": "2027-01-01T14:21:31.993Z",
+      "title": "Dixee cheese, guava biscuits recalled over possible metal contamination",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOXzBkVmVkLXowd1oya2VYaWpNRVUtSWYzVVFxM1RGODJQZFNvR0tmU1BQYmJMRVVEeGxON0Z1QkRqNG0xZ2pjRkx5ZWxEc3NsdDZpMkVqYlFsbzc5dFY4X2VsOUNGbEVaSXpNX2pQdF9VVjItZVNZV2NpeFkzcW9iNUo3d0VNTlRWSnVuMFpjSGZ2VTZHZnZ6T3g5LWI3cVZMQ08zZg?oc=5",
+      "source": "News Room Guyana",
+      "publishedAt": "2027-01-01T11:13:45.000Z",
+      "latestAt": "2027-01-01T11:13:45.000Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
       "outlets": 1,
       "outletNames": [
-        "Sacramento Bee"
+        "News Room Guyana"
       ],
-      "score": 0.96,
-      "quiet": true,
-      "quietReason": "headline mentions tornado"
-    },
-    {
-      "id": "e5e9b0bc598c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "PTSB and Accor hotels among new cyberattack targets",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXI2N2kxZGRTQ1BFeXFFRE40T3Yxa1FhN0ttWmk2bEw2cGp5YU1OREhhQ1BQeERNUF9QcGNMUDJCMVJpX1RteVlkekhzWlZTd3UyS1ZpaklfZExSOUdjUTh3LUlIYjlTVVFpbldvbkw3UU1kaF9RYlk5X2ZMQThqNnJQMGRUQUR6WEl2SkpTVHJqa1FlQ1JYcXZyR1JrdnptWTR6clJnUQ?oc=5",
-      "source": "Irish Independent",
-      "publishedAt": "2027-01-01T11:45:00.000Z",
-      "latestAt": "2027-01-01T11:45:00.000Z",
-      "firstSeenAt": "2027-01-01T14:21:31.993Z",
-      "outlets": 1,
-      "outletNames": [
-        "Irish Independent"
-      ],
-      "score": 0.96
-    },
-    {
-      "id": "c50e210cd25a",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers weaponising iOS flaws warn researchers | Tap to know more | Inshorts",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaU5DNnNrcEd4NDkzdFJJc0ljNDZFVmpjQXRILXdzVjlCT3gtSi1qRFBjTFNHdE9ZLTMzTVZkeVJoN2FMdkRSenlVbkkxbHRUbHJBc1RhZlFtLTQwa3VpbEFlWnlycGs1X2hNVjRSNC0zRlcxM0l0YlRNOEszLS1NUmZxMHE5VmxibElLVGFpTVdYTlNjbWR3Y2c4dzNJeXhaemtzX3BR0gGrAUFVX3lxTE1YMUlCZ2tpSDhyUDYyaTdyaXlLYmxTTjRwY2padkxsNWZ0djBRaUVqXzlYdzRQRzdCd2YzM1lFWnczb0UxRHNVNU1VV1FxZ2h3UUtmdlljTGx0OXViTmJ1LW1HdTlXWkU0eVNLS1hYUGRSX19QSWVoeXdlWk40dm9YTElJMW1fT1o5UTJQTlNyQUptc1B4aUlVWlhSSmQ0a2hxZjhrZGZnRVI2dw?oc=5",
-      "source": "Inshorts",
-      "publishedAt": "2027-01-01T11:23:02.000Z",
-      "latestAt": "2027-01-01T11:23:02.000Z",
-      "firstSeenAt": "2027-01-01T15:06:34.615Z",
-      "outlets": 1,
-      "outletNames": [
-        "Inshorts"
-      ],
-      "score": 0.94
+      "score": 0.93
     },
     {
       "id": "9c0e401240bc",
@@ -1730,5 +1742,5 @@
       "score": 0.8
     }
   ],
-  "updatedAt": "2027-01-01T15:21:33.999Z"
+  "updatedAt": "2027-01-01T15:36:39.173Z"
 }
