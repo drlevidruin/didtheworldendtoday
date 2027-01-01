@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-01T22:37:55.515Z",
+  "buildTime": "2027-01-01T22:52:43.365Z",
   "etDate": "2027-01-01",
-  "etStamp": "2027-01-01 17:37 ET",
+  "etStamp": "2027-01-01 17:52 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -42,11 +42,11 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1024,
-  "lastSuccessAt": "2027-01-01T22:37:55.515Z",
+  "headlinesRead": 1028,
+  "lastSuccessAt": "2027-01-01T22:52:43.365Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 10,
+    "flights": 11,
     "grid": 14,
     "weather": 13,
     "hacks": 38,
@@ -54,7 +54,7 @@
     "germs": 4,
     "sun": 1,
     "ai": 2,
-    "internet": 7,
+    "internet": 6,
     "markets": 4,
     "animals": 2,
     "space": 1
@@ -180,80 +180,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 730,
+      "count": 736,
       "error": null,
-      "lastOkAt": "2027-01-01T22:37:55.515Z"
+      "lastOkAt": "2027-01-01T22:52:43.365Z"
     },
     "bing": {
       "ok": true,
-      "count": 255,
+      "count": 253,
       "error": null,
-      "lastOkAt": "2027-01-01T22:37:55.515Z"
+      "lastOkAt": "2027-01-01T22:52:43.365Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "timeout",
       "lastOkAt": "2027-01-01T22:19:04.201Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2027-01-01T22:37:55.515Z"
+      "lastOkAt": "2027-01-01T22:52:43.365Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T22:37:55.515Z"
+      "lastOkAt": "2027-01-01T22:52:43.365Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T22:37:55.515Z"
+      "lastOkAt": "2027-01-01T22:52:43.365Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T22:37:55.515Z"
+      "lastOkAt": "2027-01-01T22:52:43.365Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2027-01-01T22:37:55.515Z"
+      "lastOkAt": "2027-01-01T22:52:43.365Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T22:37:55.515Z"
+      "lastOkAt": "2027-01-01T22:52:43.365Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T22:37:55.515Z"
+      "lastOkAt": "2027-01-01T22:37:55.515Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-01T22:37:55.515Z"
+      "lastOkAt": "2027-01-01T22:52:43.365Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-01T22:37:55.515Z"
+      "lastOkAt": "2027-01-01T22:52:43.365Z"
     }
   },
   "stories": [
@@ -656,6 +657,25 @@
       "quietReason": "headline mentions tornado"
     },
     {
+      "id": "b92d0f993b95",
+      "cat": "flights",
+      "kind": "news",
+      "title": "‘Aircraft emergency' causes ground stop at Fort Lauderdale International Airport, FAA says",
+      "url": "https://www.nbcmiami.com/news/local/ground-stop-fort-lauderdale-international-airport-faa/3906367/",
+      "source": "NBC 6 South Florida",
+      "publishedAt": "2027-01-01T22:10:00.000Z",
+      "latestAt": "2027-01-01T22:45:40.000Z",
+      "firstSeenAt": "2027-01-01T22:52:43.365Z",
+      "outlets": 2,
+      "outletNames": [
+        "NBC 6 South Florida",
+        "Facebook"
+      ],
+      "trending": 2000,
+      "trendTerm": "fort lauderdale airport",
+      "score": 1.98
+    },
+    {
       "id": "ff941b733760",
       "cat": "weather",
       "kind": "news",
@@ -710,6 +730,24 @@
       "score": 1.95
     },
     {
+      "id": "6d708559c69f",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Bird flu confirmed at commercial poultry farm, backyard flock in Arkansas",
+      "url": "https://www.ktlo.com/2027/01/01/bird-flu-confirmed-at-commercial-poultry-farm-backyard-flock-in-arkansas/",
+      "source": "KTLO",
+      "publishedAt": "2027-01-01T00:30:18.000Z",
+      "latestAt": "2027-01-01T15:52:15.000Z",
+      "firstSeenAt": "2027-01-01T16:06:42.740Z",
+      "outlets": 3,
+      "outletNames": [
+        "5newsonline.com",
+        "KTLO",
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 1.91
+    },
+    {
       "id": "0f6889061b9e",
       "cat": "germs",
       "kind": "news",
@@ -762,23 +800,6 @@
       "score": 1.65
     },
     {
-      "id": "6d708559c69f",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird flu confirmed at commercial poultry farm, backyard flock in Arkansas",
-      "url": "https://www.ktlo.com/2027/01/01/bird-flu-confirmed-at-commercial-poultry-farm-backyard-flock-in-arkansas/",
-      "source": "KTLO",
-      "publishedAt": "2027-01-01T00:30:18.000Z",
-      "latestAt": "2027-01-01T15:52:15.000Z",
-      "firstSeenAt": "2027-01-01T16:06:42.740Z",
-      "outlets": 2,
-      "outletNames": [
-        "5newsonline.com",
-        "KTLO"
-      ],
-      "score": 1.48
-    },
-    {
       "id": "b5128215d9d8",
       "cat": "ai",
       "kind": "news",
@@ -814,22 +835,6 @@
       "score": 1.38,
       "quiet": true,
       "quietReason": "headline mentions tornadoes"
-    },
-    {
-      "id": "dcd28ccd8b64",
-      "cat": "flights",
-      "kind": "news",
-      "title": "American Airlines flights resume after brief IT outage led to nationwide ground stop",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBualA4LWNuZkc4eTZybC1GdlJFbHo5QV9EWDY5MEFUYTVncjFQdElhYVVYNktKdERYeXY5WWxWeWwxS0Y2ZXd0cVFsZnUxYi1QeU50Sm8zbHZVek5URXRHckpEQUhIXzNJUDhZdzN2NkQ5cm84X0t1ZnZWYk81b0d5MUIzM3lhSWdGdGFrSV9RYjdaOS0yeUdzNm1yMEdSRzBDb9IBqgFBVV95cUxOc2JMNVZ2TXN0RVNJcXRMVXgwMWw0bTdGQnFLcDF3eEJtSndBYTRoSjM2RWwxeUJIdXhNX3ZJWlpFUVB3MjZQcWRoZVBPOXMxYUVaVjk4QmRlZDA4Znl3c1lyOV9RdWQ1QW55bUw1dGVDdHJCYzRabk0xc2VxdU1jSktQX2hyQWhkTHdvYzBPcTJXaUdUclVpTHN0ZTFGbUZhblFENEtlSDBwQQ?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2027-01-01T09:10:02.000Z",
-      "latestAt": "2027-01-01T09:10:02.000Z",
-      "firstSeenAt": "2027-01-01T10:21:07.698Z",
-      "outlets": 1,
-      "outletNames": [
-        "ABC News - Breaking News, Latest News and Videos"
-      ],
-      "score": 1.37
     },
     {
       "id": "3fc25d3ba1b4",
@@ -971,6 +976,25 @@
       "score": 1.78
     },
     {
+      "id": "30a2e76200d3",
+      "cat": "flights",
+      "kind": "news",
+      "title": "FAA issues ground stop at FLL after JetBlue flight’s landing gear collapsed on runway",
+      "url": "https://wsvn.com/news/local/broward/jetblue-landing-gear-collapse-fll/",
+      "source": "WSVN 7News",
+      "publishedAt": "2027-01-01T14:30:00.000Z",
+      "latestAt": "2027-01-01T22:29:45.000Z",
+      "firstSeenAt": "2027-01-01T22:37:55.515Z",
+      "outlets": 2,
+      "outletNames": [
+        "WSVN",
+        "WSVN 7News"
+      ],
+      "trending": 2000,
+      "trendTerm": "fort lauderdale airport",
+      "score": 1.73
+    },
+    {
       "id": "d563999f9f04",
       "cat": "grid",
       "kind": "news",
@@ -1003,6 +1027,23 @@
         "Business Insider"
       ],
       "score": 1.72
+    },
+    {
+      "id": "98d86b7d6ce0",
+      "cat": "grid",
+      "kind": "news",
+      "title": "More than 13,000 SDG&E customers without power as powerful storm hits San Diego",
+      "url": "https://www.msn.com/en-us/weather/general/more-than-13-000-sdg-e-customers-without-power-as-powerful-storm-hits-san-diego/ar-AA2kMhFS",
+      "source": "FOX 5 San Diego on MSN",
+      "publishedAt": "2027-01-01T14:00:45.000Z",
+      "latestAt": "2027-01-01T22:00:45.000Z",
+      "firstSeenAt": "2027-01-01T22:37:55.515Z",
+      "outlets": 2,
+      "outletNames": [
+        "FOX 5 San Diego & KUSI News",
+        "FOX 5 San Diego on MSN"
+      ],
+      "score": 1.71
     },
     {
       "id": "eff0d399537d",
@@ -1173,6 +1214,22 @@
         "@spectatorindex on X"
       ],
       "score": 1.38
+    },
+    {
+      "id": "dcd28ccd8b64",
+      "cat": "flights",
+      "kind": "news",
+      "title": "American Airlines flights resume after brief IT outage led to nationwide ground stop",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBualA4LWNuZkc4eTZybC1GdlJFbHo5QV9EWDY5MEFUYTVncjFQdElhYVVYNktKdERYeXY5WWxWeWwxS0Y2ZXd0cVFsZnUxYi1QeU50Sm8zbHZVek5URXRHckpEQUhIXzNJUDhZdzN2NkQ5cm84X0t1ZnZWYk81b0d5MUIzM3lhSWdGdGFrSV9RYjdaOS0yeUdzNm1yMEdSRzBDb9IBqgFBVV95cUxOc2JMNVZ2TXN0RVNJcXRMVXgwMWw0bTdGQnFLcDF3eEJtSndBYTRoSjM2RWwxeUJIdXhNX3ZJWlpFUVB3MjZQcWRoZVBPOXMxYUVaVjk4QmRlZDA4Znl3c1lyOV9RdWQ1QW55bUw1dGVDdHJCYzRabk0xc2VxdU1jSktQX2hyQWhkTHdvYzBPcTJXaUdUclVpTHN0ZTFGbUZhblFENEtlSDBwQQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2027-01-01T09:10:02.000Z",
+      "latestAt": "2027-01-01T09:10:02.000Z",
+      "firstSeenAt": "2027-01-01T10:21:07.698Z",
+      "outlets": 1,
+      "outletNames": [
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      "score": 1.37
     },
     {
       "id": "d94c3e761c10",
@@ -1415,22 +1472,6 @@
         "Dailyhunt"
       ],
       "score": 1.06
-    },
-    {
-      "id": "30a2e76200d3",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA issues ground stop at FLL after JetBlue flight’s landing gear collapsed on runway",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkc1RWbmNnS1BUQVR3NkhIMXFMejFySXJ5SXhzYW95MHlhcTRta0R4YWxCR2h1NDRvbGdUa2FkQXFPeVVTaVdCdllmUTZGZ1lTNkRNQ1dVQjMtQnNlcU1Wb3VsRE4yeFZSNDZKMmRDM0R0cGFodTBQVUZn?oc=5",
-      "source": "WSVN",
-      "publishedAt": "2027-01-01T22:29:45.000Z",
-      "latestAt": "2027-01-01T22:29:45.000Z",
-      "firstSeenAt": "2027-01-01T22:37:55.515Z",
-      "outlets": 1,
-      "outletNames": [
-        "WSVN"
-      ],
-      "score": 1
     },
     {
       "id": "519ab88e4b51",
@@ -1843,38 +1884,6 @@
         "finance.biggo.com"
       ],
       "score": 1
-    },
-    {
-      "id": "cda5f676642b",
-      "cat": "internet",
-      "kind": "x",
-      "title": "User reports indicate problems with Disney+ since 8:13 PM EST.",
-      "url": "https://x.com/downdetector/status/2138806951228153937",
-      "source": "@downdetector on X",
-      "publishedAt": "2027-01-01T01:18:08.000Z",
-      "latestAt": "2027-01-01T01:18:08.000Z",
-      "firstSeenAt": "2027-01-01T01:19:35.971Z",
-      "outlets": 1,
-      "outletNames": [
-        "@downdetector on X"
-      ],
-      "score": 1
-    },
-    {
-      "id": "98d86b7d6ce0",
-      "cat": "grid",
-      "kind": "news",
-      "title": "More than 13,000 SDG&E customers without power as powerful storm hits San Diego",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcGtOeURkOExtOVQ2bmc4TlNiM3J3U3dOMkRsOVNDR3NXcWxNY2lmeXB3Nmd1YXdVNFV0amdtTVNTOWgxM2VWTF95OXo1SlNQbExERWJOVUtXcXZNZVFCNi1VME1JZVNJMV93ODJpbC1hSWhTcG9LV0hTS2wyb2JtMVVncmEyMUlE0gGOAUFVX3lxTFBqdWRvM0ZQZUpraC1Xd1FMVU5PWFZhTjNFNjZ5SjNuNWJ0cjA1ZVNKRWg1LVZVSmQzM0FEdTN3YzRKMjNFeU9TYUdyaVFBeUFvUVd1clpKZFRrY2VCOEx4ZklRc01PWkgtYXJkOHk2ay1ZX0R6RGx4OVM0Y1VMOF8zMEIxb1BhQnNMa1dEN2c?oc=5",
-      "source": "FOX 5 San Diego & KUSI News",
-      "publishedAt": "2027-01-01T22:00:45.000Z",
-      "latestAt": "2027-01-01T22:00:45.000Z",
-      "firstSeenAt": "2027-01-01T22:37:55.515Z",
-      "outlets": 1,
-      "outletNames": [
-        "FOX 5 San Diego & KUSI News"
-      ],
-      "score": 0.99
     },
     {
       "id": "b10eaaf59d14",
