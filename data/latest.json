@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-01T02:04:41.728Z",
+  "buildTime": "2027-01-01T02:19:41.966Z",
   "etDate": "2026-12-31",
-  "etStamp": "2026-12-31 21:04 ET",
-  "score": 65,
+  "etStamp": "2026-12-31 21:19 ET",
+  "score": 60,
   "fired": [
     "flights",
     "hacks",
@@ -17,17 +17,12 @@
   ],
   "bumps": [
     {
-      "key": "quake",
-      "label": "Quake M6 or more",
-      "points": 5
-    },
-    {
       "key": "faa",
       "label": "Ground stop at a major hub",
       "points": 6
     }
   ],
-  "change": 0,
+  "change": -5,
   "yesterday": {
     "date": "2026-12-30",
     "score": 65,
@@ -47,29 +42,29 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1220,
-  "lastSuccessAt": "2027-01-01T02:04:41.728Z",
+  "headlinesRead": 1209,
+  "lastSuccessAt": "2027-01-01T02:19:41.966Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 7,
-    "hacks": 48,
-    "earth": 4,
+    "flights": 6,
+    "hacks": 50,
     "germs": 6,
-    "weather": 11,
+    "weather": 10,
     "grid": 8,
     "ai": 3,
     "markets": 4,
     "internet": 4,
+    "earth": 4,
     "sun": 4,
     "space": 1
   },
   "vital": {
     "quake": {
-      "mag": 6,
-      "place": "144 km S of Boyolangu, Indonesia",
-      "time": "2026-12-31T02:17:00.127Z",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
-      "pager": "green",
+      "mag": 5.1,
+      "place": "248 km ESE of Biak, Indonesia",
+      "time": "2026-12-31T11:37:04.620Z",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
+      "pager": null,
       "tsunami": false
     },
     "kp": {
@@ -181,81 +176,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 925,
+      "count": 924,
       "error": null,
-      "lastOkAt": "2027-01-01T02:04:41.728Z"
+      "lastOkAt": "2027-01-01T02:19:41.966Z"
     },
     "bing": {
       "ok": true,
-      "count": 259,
-      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2027-01-01T02:04:41.728Z"
+      "count": 249,
+      "error": "3 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2027-01-01T02:19:41.966Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2026-12-31T11:39:18.724Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2027-01-01T02:04:41.728Z"
+      "lastOkAt": "2027-01-01T02:19:41.966Z"
     },
     "usgs": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T02:04:41.728Z"
+      "lastOkAt": "2027-01-01T02:19:41.966Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T02:04:41.728Z"
+      "lastOkAt": "2027-01-01T02:19:41.966Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T02:04:41.728Z"
+      "lastOkAt": "2027-01-01T02:19:41.966Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T02:04:41.728Z"
+      "lastOkAt": "2027-01-01T02:19:41.966Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T02:04:41.728Z"
+      "lastOkAt": "2027-01-01T02:19:41.966Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-01T01:19:35.971Z",
-      "skipped": "interval"
+      "lastOkAt": "2027-01-01T02:19:41.966Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-01T02:04:41.728Z"
+      "lastOkAt": "2027-01-01T02:19:41.966Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-01T02:04:41.728Z"
+      "lastOkAt": "2027-01-01T02:19:41.966Z"
     }
   },
   "stories": [
@@ -397,29 +391,6 @@
       }
     },
     {
-      "id": "sig:quake:us7000u9hv",
-      "cat": "earth",
-      "kind": "signal",
-      "title": "M 6.1 - 145 km S of Boyolangu, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
-      "source": "USGS",
-      "publishedAt": "2026-12-31T02:17:00.127Z",
-      "latestAt": "2026-12-31T02:17:00.127Z",
-      "firstSeenAt": "2026-12-31T02:46:10.211Z",
-      "outlets": 1,
-      "outletNames": [
-        "USGS"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "quake",
-        "mag": 6.1,
-        "place": "145 km S of Boyolangu, Indonesia",
-        "pager": "green",
-        "tsunami": false
-      }
-    },
-    {
       "id": "eb317432494b",
       "cat": "hacks",
       "kind": "news",
@@ -557,6 +528,23 @@
       "score": 1.89
     },
     {
+      "id": "fdecb44bdd03",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Thunderstorms with pea-sized hail in Central Valley Thursday",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6aGZoRUZNVmlSaGtOWVBFNkM2dHJHa2xYUktoUXdvZVJ4SWtPSzdNbzdUYXpPZ1oxVTJvQmlnS2JfVnZHVUtGelU4Mkw5ZmIzdzF1ZVZlNE12MDI5b1hYc0dEVWw2UWJOYy1vajVVSkxveVZlTkNoRA?oc=5",
+      "source": "San Luis Obispo Tribune",
+      "publishedAt": "2026-12-31T22:12:06.000Z",
+      "latestAt": "2027-01-01T00:58:06.000Z",
+      "firstSeenAt": "2027-01-01T02:04:41.728Z",
+      "outlets": 2,
+      "outletNames": [
+        "San Luis Obispo Tribune",
+        "Sacramento Bee"
+      ],
+      "score": 1.87
+    },
+    {
       "id": "24bc4672613d",
       "cat": "hacks",
       "kind": "news",
@@ -595,26 +583,27 @@
       "score": 3.46
     },
     {
-      "id": "40811f77a3ce",
+      "id": "6b2441ab0bf4",
       "cat": "hacks",
       "kind": "news",
-      "title": "France's ID agency suspends services after data breach",
-      "url": "https://www.msn.com/en-us/news/other/frances-id-agency-suspends-services-after-data-breach/ar-AA2kGVkw",
-      "source": "Reuters on MSN",
-      "publishedAt": "2026-12-31T07:15:00.000Z",
-      "latestAt": "2026-12-31T17:14:34.000Z",
-      "firstSeenAt": "2026-12-31T16:18:15.261Z",
-      "outlets": 7,
+      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "url": "https://telecom.economictimes.indiatimes.com/news/devices/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities-researchers-say/137213835",
+      "source": "ET Telecom",
+      "publishedAt": "2026-12-31T15:01:16.000Z",
+      "latestAt": "2026-12-31T18:56:00.000Z",
+      "firstSeenAt": "2027-01-01T02:19:41.966Z",
+      "outlets": 8,
       "outletNames": [
-        "Reuters on MSN",
-        "93.3 The Drive",
+        "www.marketscreener.com",
         "CNA",
-        "Yahoo News UK",
-        "Firstpost",
-        "Latest news from Azerbaijan",
-        "StreetInsider"
+        "The Straits Times",
+        "ET Telecom",
+        "Euronext Markets: Real-time Stock Market Data | live",
+        "Reuters",
+        "PrimeXBT",
+        "Geo News"
       ],
-      "score": 3.23
+      "score": 3.25
     },
     {
       "id": "95ee317c6b12",
@@ -687,23 +676,6 @@
         "FOX 5 San Diego"
       ],
       "score": 2.01
-    },
-    {
-      "id": "fdecb44bdd03",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Thunderstorms with pea-sized hail in Central Valley Thursday",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6aGZoRUZNVmlSaGtOWVBFNkM2dHJHa2xYUktoUXdvZVJ4SWtPSzdNbzdUYXpPZ1oxVTJvQmlnS2JfVnZHVUtGelU4Mkw5ZmIzdzF1ZVZlNE12MDI5b1hYc0dEVWw2UWJOYy1vajVVSkxveVZlTkNoRA?oc=5",
-      "source": "San Luis Obispo Tribune",
-      "publishedAt": "2026-12-31T22:12:06.000Z",
-      "latestAt": "2027-01-01T00:58:06.000Z",
-      "firstSeenAt": "2027-01-01T02:04:41.728Z",
-      "outlets": 2,
-      "outletNames": [
-        "San Luis Obispo Tribune",
-        "Sacramento Bee"
-      ],
-      "score": 1.87
     },
     {
       "id": "5fab02e1bfb2",
@@ -877,6 +849,65 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
+      "id": "d6e2ce85c6d5",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Year in Review 2026: Vote to sell Williamson Health, saying goodbye to Dolly, massive ice storm mark notable events in past year",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPOWdLMUdYaEVfdVRDanNaVDBHWkFidF9RS2s4Q20zajZvYmtDakRvbHlaOFRrbEZ2X01ReEZrdWhycVJZS0FaSUlQWjNPdUV6S3hrWGtRdDJWNzZjdmdfWlV5dFA5aXpfOENNZWVmNW13emxrZ3JneTJ4M3BZSmZwLVVDZ3M3ZW91UDJqT0hfWnZmRnhMZjJBNUt0ZmVnbzlWZ3hKZXE5VDliZEtXeEdZN2doWU9FVmtCaGctdmw2S1ZWYlAxcmtnSGtaQWVhellwUkFLWkJ2bFFnWEJDY0J3WVQtQ1hoTFBkdzVNNXZKOVNfMmhQdF92NXhkVGQtOUVJUXJMWG5Tb09oSFpiVU44WmF3?oc=5",
+      "source": "Williamson Herald",
+      "publishedAt": "2026-12-31T18:00:00.000Z",
+      "latestAt": "2026-12-31T18:23:02.000Z",
+      "firstSeenAt": "2026-12-31T18:33:36.836Z",
+      "outlets": 1,
+      "outletNames": [
+        "Williamson Herald"
+      ],
+      "score": 1.39
+    },
+    {
+      "id": "40811f77a3ce",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "France's ID agency suspends services after data breach",
+      "url": "https://www.msn.com/en-us/news/other/frances-id-agency-suspends-services-after-data-breach/ar-AA2kGVkw",
+      "source": "Reuters on MSN",
+      "publishedAt": "2026-12-31T07:15:00.000Z",
+      "latestAt": "2026-12-31T17:14:34.000Z",
+      "firstSeenAt": "2026-12-31T16:18:15.261Z",
+      "outlets": 7,
+      "outletNames": [
+        "Reuters on MSN",
+        "93.3 The Drive",
+        "CNA",
+        "Yahoo News UK",
+        "Firstpost",
+        "Latest news from Azerbaijan",
+        "StreetInsider"
+      ],
+      "score": 3.23
+    },
+    {
+      "id": "0bcd64e1f931",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack on Wayne County Circuit Court will delay jury trials",
+      "url": "https://www.detroitnews.com/story/news/local/wayne-county/2026/12/31/wayne-county-circuit-court-delays-trials-after-cyberattack/93440975007/",
+      "source": "The Detroit News",
+      "publishedAt": "2026-12-31T14:13:00.000Z",
+      "latestAt": "2026-12-31T22:47:20.000Z",
+      "firstSeenAt": "2026-12-31T22:19:09.768Z",
+      "outlets": 6,
+      "outletNames": [
+        "The Detroit News",
+        "Audacy",
+        "CBS News",
+        "Yahoo",
+        "USA TODAY",
+        "Michigan Public"
+      ],
+      "score": 3.1
+    },
+    {
       "id": "f5e84db759f2",
       "cat": "hacks",
       "kind": "news",
@@ -894,26 +925,6 @@
         "The Straits Times"
       ],
       "score": 2.97
-    },
-    {
-      "id": "0bcd64e1f931",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack on Wayne County Circuit Court will delay jury trials",
-      "url": "https://www.detroitnews.com/story/news/local/wayne-county/2026/12/31/wayne-county-circuit-court-delays-trials-after-cyberattack/93440975007/",
-      "source": "The Detroit News",
-      "publishedAt": "2026-12-31T14:13:00.000Z",
-      "latestAt": "2026-12-31T22:47:20.000Z",
-      "firstSeenAt": "2026-12-31T22:19:09.768Z",
-      "outlets": 5,
-      "outletNames": [
-        "The Detroit News",
-        "Audacy",
-        "CBS News",
-        "Yahoo",
-        "USA TODAY"
-      ],
-      "score": 2.87
     },
     {
       "id": "2c51562671c8",
@@ -1498,6 +1509,22 @@
       "score": 1.4
     },
     {
+      "id": "37c26a7d4180",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZMGl6ME5vblR4TnFXOG4xNWFjcVRpRE9zWU9QSnFjYkRCQ0gyNFdzSHBJSm9BU3AxTV9sNEJBNTUxcXQ1X2dFNnRjTHlYSWpBQVVBMDVqLURqQUstUldFSGRHR1VQdlhZWWJGdnFVOUJBSWZoUjZLbGZHSQ?oc=5",
+      "source": "The Hacker News",
+      "publishedAt": "2027-01-01T02:03:00.000Z",
+      "latestAt": "2027-01-01T02:03:00.000Z",
+      "firstSeenAt": "2027-01-01T02:19:41.966Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Hacker News"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "96435c817c4b",
       "cat": "hacks",
       "kind": "news",
@@ -1511,24 +1538,8 @@
       "outletNames": [
         "WSJ"
       ],
-      "trending": 200,
+      "trending": 500,
       "trendTerm": "canada cyberattack cash advice",
-      "score": 1.39
-    },
-    {
-      "id": "d6e2ce85c6d5",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Year in Review 2026: Vote to sell Williamson Health, saying goodbye to Dolly, massive ice storm mark notable events in past year",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPOWdLMUdYaEVfdVRDanNaVDBHWkFidF9RS2s4Q20zajZvYmtDakRvbHlaOFRrbEZ2X01ReEZrdWhycVJZS0FaSUlQWjNPdUV6S3hrWGtRdDJWNzZjdmdfWlV5dFA5aXpfOENNZWVmNW13emxrZ3JneTJ4M3BZSmZwLVVDZ3M3ZW91UDJqT0hfWnZmRnhMZjJBNUt0ZmVnbzlWZ3hKZXE5VDliZEtXeEdZN2doWU9FVmtCaGctdmw2S1ZWYlAxcmtnSGtaQWVhellwUkFLWkJ2bFFnWEJDY0J3WVQtQ1hoTFBkdzVNNXZKOVNfMmhQdF92NXhkVGQtOUVJUXJMWG5Tb09oSFpiVU44WmF3?oc=5",
-      "source": "Williamson Herald",
-      "publishedAt": "2026-12-31T18:00:00.000Z",
-      "latestAt": "2026-12-31T18:23:02.000Z",
-      "firstSeenAt": "2026-12-31T18:33:36.836Z",
-      "outlets": 1,
-      "outletNames": [
-        "Williamson Herald"
-      ],
       "score": 1.39
     },
     {
@@ -1714,22 +1725,6 @@
       "quietReason": "quake M6.5 or more"
     },
     {
-      "id": "d324350ee051",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Record heat roasts agriculture, recreation",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbjliT0NGUFlRQ3pwSnNEYjlsempkX0J0TlFvWDU1SEEtWExfV2tFUGVMTk5QZGc4azh6cllTTl9PVzc2SFRVWDZwZkNuOXhmc2RqcHQ2ZDJjd0NVc3pDcllxdXBGaTBwSzg1bmwwZUI0ekFqd3B3czJ5UmV3Yk9CMU1BSl9tdw?oc=5",
-      "source": "Ouray News",
-      "publishedAt": "2026-12-31T02:12:11.000Z",
-      "latestAt": "2026-12-31T06:37:35.000Z",
-      "firstSeenAt": "2026-12-31T02:46:10.211Z",
-      "outlets": 1,
-      "outletNames": [
-        "Ouray News"
-      ],
-      "score": 1.39
-    },
-    {
       "id": "f298c311f559",
       "cat": "weather",
       "kind": "news",
@@ -1812,22 +1807,6 @@
         "UkrMedia News"
       ],
       "score": 1.36
-    },
-    {
-      "id": "645c1ca57fd1",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA halts router installation following nationwide ground stop, root cause of issue unknown",
-      "url": "https://news.google.com/rss/articles/CBMitghBVV95cUxPakxXZ2Y1c3BmZkphZzBxU3hKTXhUQklUbmRFMWxTUXVWUWo3MEt4dHNrZk14aG5iVVc3bXRPaDNWYl92ZnRBSzRMY1E5MW1RUkVLdlIxaXBJWUJpVmNUN2JucVU5QWc0N0dCeHFCWXgxTFNWX3VydjdCd0o1OVNuTnpqUHNRSjZtZEpBY3l2WG9veDJJRU8ya193UlRwYlpqci1UUml5YUl0WWxxdEI5SU1uQ0ZwMHl5U0NXSkt5cVMxNXZVVDFGdll0VEVNUEV4SFl1OExJWFlaNnBHcnRvS09VUkpIV3BZVUJWNk9UZndqaldqUmxPZEZXRmhsSXhoTTV0UGZ4MEZEMTFpWFNHaWNHWkp1YXRRZmtBWl93NHduQWl0c2JBWU1sWTZmNDIyRVhYR2Q5RWcwYTJEc25TNVpoLTR6SFlEWVhtVUw0MjFxZ3lINlFwUjM1cVBkYU1kR1BXSThWa2dLcDRWc2lPSHJJUTBIdUJzalc0aTJzUF9GekJ4Wjk4VWkzUGpYZjdGR3FvMlRZbnJYVU5zLXBCSFBlUUVRWTJqZEJxb0xsWThWenk3ZFk1eTNFeDJPbzc1N0FOdXRDSmk5dGJmOXBIZ0hUYlVUbkUzMkY2TktmYkVpeDVhSkFnMHExNWNqaGczX2sxb29Pdmw2NHFaQmx0ZzR0NHdqWF9KV1IxSnktTlRYMDRwY0h1NHpsamt1NkZJTzNWY2xENGVpUUlOVno3S3V1aWJpeVZhQ09VVVJzLXVKbGY2UG00RFBPR1lHNEpuNnVxSERNclFXaEhTS1ZyZDUxVDU5UXVOdlhzLTJWS3NjQTd0U0tMRjBzM0htTVJyRWk0S0tNRTVXekpuRVJ2V2g1TXRfQ3dKbFc2T1kyR1pWUVNwNXJYTjdYdm1uSUc2cE9ILWlSRWxTSkk5TG1wZTk5bFViZVp6Z3ZXeS1LRm1acWJycXBxeHZaNUVTZk15R240VGhmdFAxa2xYakFkbERIcWJOaGlFZWtqZDFYamY2V3RzcHNDV1U4em5CT2d0TW00cnVydVJtUXB2Y3I5U2xkOFBLTTRubUlJZm80czE1b3MteGZrNmFsSDhXTjRfRk9DUWZBaFctYlNuV2VVT1VoUTJUSlFKMllhekw1UXQtczVLZUJFazZ2dXRMQ0hXbkl4eHVFM0Vaal9XTU5vSERxTzE2cTZDX2x4Y0Q3MUhmd3RMVWVkNWQtMkVoVHExUVhsYlVDNTNRSC1OaFBKc3Q0NjZHQ094dGF6cXFoQTZJWlZUQUw1Tlc3bjA1bWpwQkhxODNlWk1YMHZra0VKY1hlQlBEQS1BdzdDUkF2ZlRDa04yTllOdi1YaTBDQ3h6eDI3SG9ZaEVISGtGaXFERFY2aUE3WkZDNzdsMF91N09hTU1aU25HXzRiS21fQmNfQ2E0SnpR?oc=5",
-      "source": "ABC7 Los Angeles",
-      "publishedAt": "2026-12-31T23:13:07.000Z",
-      "latestAt": "2026-12-31T23:13:07.000Z",
-      "firstSeenAt": "2027-01-01T01:34:40.652Z",
-      "outlets": 1,
-      "outletNames": [
-        "ABC7 Los Angeles"
-      ],
-      "score": 1.34
     },
     {
       "id": "381603b3cd66",
@@ -2040,6 +2019,22 @@
         "The Economic Times on MSN"
       ],
       "score": 0.85
+    },
+    {
+      "id": "7528a0ab7416",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Mexico’s Popocatepetl Volcano Erupts, Sends 1-KM Column of Ash Into Sky | Volcano | Videos",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNHFwX05YTFp4UkVBRDQ5R1R3aXJZQXladklnWWZzVFA2NUlWeld4Rk9aTlhWQkk0eDFRaGg0RFVCeXNpT0oyNEVpYThZT2ZJQnNGcVlpYWVTU3N3YUtPN1VVc0JpcXpibUptcTh4RzhGUGlPdGJPTU9WemhSbERjTVR3YTExOHdZOXFOU2RsazRZdDIyNGhsM2RqdTRXMzYzX0pfRGFaMnNmcWFTVXhCUlhiTmxqLWFXYXpJdUh2YkVxZ2JOY2FtWERUSmFZNUJjaWfSAdcBQVVfeXFMTjZKdzdjTjE1M25rbG9vM01mOTJyNmlfODZnbG5sWmxnRWtHWVg0OEhKa1RZODdGRG95ZWdTRjQyMklyVGFBM2xGdXJTR1VYSTZCOHlWZUlCZ29lT1BDZDNpT3dNNGJrSElQTFZuUWNfWWx5bENDTk5QV29Rc1l5T1Z6Z09XUGl2VUNXNWpCZlQ2eHktUk5pUXJ5Tjh4VnF0NFAwR2VsMTJOT1AwUm5yeWJKWkVOejZUYWt0dlZDUXRBT05UcjFfZzdZREZqeUJvNHhNX3J4U2s?oc=5",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-31T11:12:01.000Z",
+      "latestAt": "2026-12-31T11:12:01.000Z",
+      "firstSeenAt": "2027-01-01T02:19:41.966Z",
+      "outlets": 1,
+      "outletNames": [
+        "Hindustan Times"
+      ],
+      "score": 0.75
     }
   ]
 }
