@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-02T18:25:30.232Z",
+  "buildTime": "2027-01-02T18:40:44.951Z",
   "etDate": "2027-01-02",
-  "etStamp": "2027-01-02 13:25 ET",
+  "etStamp": "2027-01-02 13:40 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -41,8 +41,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1004,
-  "lastSuccessAt": "2027-01-02T18:25:30.232Z",
+  "headlinesRead": 588,
+  "lastSuccessAt": "2027-01-02T18:40:44.951Z",
   "rollingFallback": false,
   "cats": {
     "flights": 12,
@@ -174,81 +174,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 721,
-      "error": null,
-      "lastOkAt": "2027-01-02T18:25:30.232Z"
+      "count": 300,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 15 of 26 queries)",
+      "lastOkAt": "2027-01-02T18:40:44.951Z"
     },
     "bing": {
       "ok": true,
-      "count": 246,
+      "count": 251,
       "error": null,
-      "lastOkAt": "2027-01-02T18:25:30.232Z"
+      "lastOkAt": "2027-01-02T18:40:44.951Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2027-01-02T13:54:51.263Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2027-01-02T18:25:30.232Z"
+      "lastOkAt": "2027-01-02T18:40:44.951Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T18:25:30.232Z"
+      "lastOkAt": "2027-01-02T18:40:44.951Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T18:25:30.232Z"
+      "lastOkAt": "2027-01-02T18:40:44.951Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T18:25:30.232Z"
+      "lastOkAt": "2027-01-02T18:40:44.951Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T18:25:30.232Z"
+      "lastOkAt": "2027-01-02T18:40:44.951Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T18:25:30.232Z"
+      "lastOkAt": "2027-01-02T18:40:44.951Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T17:25:41.836Z",
-      "skipped": "interval"
+      "lastOkAt": "2027-01-02T18:40:44.951Z"
     },
     "trends": {
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2027-01-02T18:25:30.232Z"
+      "lastOkAt": "2027-01-02T18:40:44.951Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T18:25:30.232Z"
+      "lastOkAt": "2027-01-02T18:40:44.951Z"
     }
   },
   "stories": [
@@ -705,7 +704,7 @@
       "url": "https://www.modbee.com/news/california/earthquakes/article318836500.html",
       "source": "Modesto Bee",
       "publishedAt": "2027-01-01T22:02:00.000Z",
-      "latestAt": "2027-01-02T14:02:05.000Z",
+      "latestAt": "2027-01-02T16:40:06.000Z",
       "firstSeenAt": "2027-01-02T15:40:01.923Z",
       "outlets": 2,
       "outletNames": [
@@ -1803,22 +1802,6 @@
       "score": 0.92
     },
     {
-      "id": "ccb4ccfa12f8",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Power has been restored in the Zaporizhzhia region following a major outage",
-      "url": "https://ua.news/en/money/na-zaporizhzhi-vidnovili-elektropostachannia-pislia-masshtabnoyi-avariyi",
-      "source": "UA.NEWS",
-      "publishedAt": "2027-01-01T18:34:00.000Z",
-      "latestAt": "2027-01-02T15:12:40.000Z",
-      "firstSeenAt": "2027-01-02T15:25:02.934Z",
-      "outlets": 1,
-      "outletNames": [
-        "UA.NEWS"
-      ],
-      "score": 0.91
-    },
-    {
       "id": "9214a674005e",
       "cat": "space",
       "kind": "news",
@@ -1929,6 +1912,22 @@
         "Mashable"
       ],
       "score": 0.72
+    },
+    {
+      "id": "8ac1ecc48f46",
+      "cat": "internet",
+      "kind": "news",
+      "title": "USGS says earthquake reported in Tuolumne County was a false alert",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xMkhiNW9KaEFhanZ1Sk5IUEVpZDl5bTJ0NGNtT01XXzRoT3JUV1ctQ21LS2VkLTdMemRLMVhwZTExZGhhYThFbGNNR1FqTVFXREpzLWRnRkNCTm9ZTjNnUFJ1bl9PZTBrT2lOUndwd0Ytdw?oc=5",
+      "source": "KCRA",
+      "publishedAt": "2027-01-01T22:26:00.000Z",
+      "latestAt": "2027-01-01T22:26:00.000Z",
+      "firstSeenAt": "2027-01-02T18:40:44.951Z",
+      "outlets": 1,
+      "outletNames": [
+        "KCRA"
+      ],
+      "score": 0.66
     }
   ]
 }
