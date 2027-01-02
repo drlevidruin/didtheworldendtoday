@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-02T14:39:56.300Z",
+  "buildTime": "2027-01-02T14:54:58.105Z",
   "etDate": "2027-01-02",
-  "etStamp": "2027-01-02 09:39 ET",
+  "etStamp": "2027-01-02 09:54 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,12 +40,12 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1016,
-  "lastSuccessAt": "2027-01-02T14:39:56.300Z",
+  "headlinesRead": 546,
+  "lastSuccessAt": "2027-01-02T14:54:58.105Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 15,
-    "hacks": 46,
+    "flights": 14,
+    "hacks": 47,
     "weather": 5,
     "grid": 14,
     "earth": 4,
@@ -178,15 +178,15 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 731,
-      "error": null,
-      "lastOkAt": "2027-01-02T14:39:56.300Z"
+      "count": 277,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 10 of 26 queries)",
+      "lastOkAt": "2027-01-02T14:54:58.105Z"
     },
     "bing": {
       "ok": true,
-      "count": 249,
-      "error": null,
-      "lastOkAt": "2027-01-02T14:39:56.300Z"
+      "count": 233,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2027-01-02T14:54:58.105Z"
     },
     "gdelt": {
       "ok": false,
@@ -198,37 +198,37 @@
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2027-01-02T14:39:56.300Z"
+      "lastOkAt": "2027-01-02T14:54:58.105Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T14:39:56.300Z"
+      "lastOkAt": "2027-01-02T14:54:58.105Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T14:39:56.300Z"
+      "lastOkAt": "2027-01-02T14:54:58.105Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T14:39:56.300Z"
+      "lastOkAt": "2027-01-02T14:54:58.105Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T14:39:56.300Z"
+      "lastOkAt": "2027-01-02T14:54:58.105Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T14:39:56.300Z"
+      "lastOkAt": "2027-01-02T14:54:58.105Z"
     },
     "x": {
       "ok": true,
@@ -241,13 +241,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T14:39:56.300Z"
+      "lastOkAt": "2027-01-02T14:54:58.105Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T14:39:56.300Z"
+      "lastOkAt": "2027-01-02T14:54:58.105Z"
     }
   },
   "stories": [
@@ -975,23 +975,6 @@
       "score": 1.63
     },
     {
-      "id": "9cf1127e682f",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Grounded flights to Cuba, rising U.S. aggression complicate Canada’s role as a mediating force",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQU5SblN1Y3FEZlZ1SW5EM3p2SkMxWVJNcEtrSkk5ZTViZXBDcjNidnBEZjdVajAzc2lwYkM2ZUJybFA0dmkySURTclZSckdiS1gtNlg4MmxYTUYwbk9RSXUwSU9aRFlyZnJNdEw2UE1ncjNLM0VSQXBEOUo0OUJPUTNSTDhucUQzOWxmNXV3Y0k3cGNzaEFmdHl4Z2NRRFlHMmc?oc=5",
-      "source": "The Globe and Mail",
-      "publishedAt": "2027-01-01T21:23:44.000Z",
-      "latestAt": "2027-01-01T22:05:21.000Z",
-      "firstSeenAt": "2027-01-02T10:09:19.077Z",
-      "outlets": 2,
-      "outletNames": [
-        "The Globe and Mail",
-        "unpublished.ca"
-      ],
-      "score": 1.57
-    },
-    {
       "id": "8e5ebd2e709b",
       "cat": "grid",
       "kind": "news",
@@ -1089,6 +1072,22 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 1.33
+    },
+    {
+      "id": "90d1e3dddbc8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers access South Africans' ID and account numbers in major data breach",
+      "url": "https://www.msn.com/en-za/news/other/hackers-access-south-africans-id-and-account-numbers-in-major-data-breach/ar-AA2kNFpZ",
+      "source": "Briefly on MSN",
+      "publishedAt": "2027-01-02T06:34:38.000Z",
+      "latestAt": "2027-01-02T06:34:38.000Z",
+      "firstSeenAt": "2027-01-02T14:54:58.105Z",
+      "outlets": 1,
+      "outletNames": [
+        "Briefly on MSN"
+      ],
+      "score": 1.21
     },
     {
       "id": "0cd80ecd54cf",
