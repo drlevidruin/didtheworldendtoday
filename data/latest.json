@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-02T06:23:58.493Z",
+  "buildTime": "2027-01-02T06:38:47.377Z",
   "etDate": "2027-01-02",
-  "etStamp": "2027-01-02 01:23 ET",
-  "score": 54,
+  "etStamp": "2027-01-02 01:38 ET",
+  "score": 60,
   "fired": [
     "flights",
     "hacks",
@@ -12,7 +12,8 @@
     "earth",
     "grid",
     "germs",
-    "weather"
+    "weather",
+    "animals"
   ],
   "bumps": [
     {
@@ -21,7 +22,7 @@
       "points": 6
     }
   ],
-  "change": 0,
+  "change": 6,
   "yesterday": {
     "date": "2027-01-01",
     "score": 54,
@@ -40,20 +41,20 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 284,
-  "lastSuccessAt": "2027-01-02T06:23:58.493Z",
+  "headlinesRead": 1006,
+  "lastSuccessAt": "2027-01-02T06:38:47.377Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 13,
-    "grid": 13,
-    "weather": 17,
+    "flights": 14,
     "hacks": 35,
-    "earth": 6,
+    "grid": 13,
+    "weather": 16,
+    "earth": 5,
+    "animals": 2,
     "germs": 4,
     "sun": 2,
     "internet": 4,
     "markets": 2,
-    "animals": 1,
     "space": 2,
     "ai": 1
   },
@@ -158,15 +159,16 @@
     },
     "auto": {
       "checked": true,
-      "via": "bbc-top-stories",
+      "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 2,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
-        "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
+        "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
+        "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days"
       ]
     },
     "holdUntil": null,
@@ -178,16 +180,16 @@
   },
   "sources": {
     "google": {
-      "ok": false,
-      "count": 0,
-      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
-      "lastOkAt": "2027-01-02T06:08:41.365Z"
+      "ok": true,
+      "count": 731,
+      "error": null,
+      "lastOkAt": "2027-01-02T06:38:47.377Z"
     },
     "bing": {
       "ok": true,
-      "count": 249,
-      "error": null,
-      "lastOkAt": "2027-01-02T06:23:58.493Z"
+      "count": 240,
+      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2027-01-02T06:38:47.377Z"
     },
     "gdelt": {
       "ok": false,
@@ -199,37 +201,37 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "lastOkAt": "2027-01-02T06:23:58.493Z"
+      "lastOkAt": "2027-01-02T06:38:47.377Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T06:23:58.493Z"
+      "lastOkAt": "2027-01-02T06:38:47.377Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T06:23:58.493Z"
+      "lastOkAt": "2027-01-02T06:38:47.377Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T06:23:58.493Z"
+      "lastOkAt": "2027-01-02T06:38:47.377Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T06:23:58.493Z"
+      "lastOkAt": "2027-01-02T06:38:47.377Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T06:23:58.493Z"
+      "lastOkAt": "2027-01-02T06:38:47.377Z"
     },
     "x": {
       "ok": true,
@@ -242,13 +244,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T06:23:58.493Z"
+      "lastOkAt": "2027-01-02T06:38:47.377Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T06:23:58.493Z"
+      "lastOkAt": "2027-01-02T06:38:47.377Z"
     }
   },
   "stories": [
@@ -322,6 +324,26 @@
       }
     },
     {
+      "id": "7a086155a1c6",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyber surge: hackers outpace defences as Canberra faces heat",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVkJkUmZEb1NsTVhyRWJLR1Mtd05BQzVCM2RHd2lMS0dTa1VfRXluMWFpbnJHZlV2VXRVanJ4S3pXQnVNMU9DQU1wNFhGQzdmZl9tZVpMSlE2STVTNDE0T19xUUFKVkZJc0Q3M1g2TThkTzhOaUJHaUFMNy1ncjBJNjJFUjJILUNGd3BYeUdZMVBQUEpIblU5WWVtZmQwYVlrSHh6cGZBUDNEWUxwei1vOWN3a3BZLTRVcHhCVFB2X0V3WHlUM0RyeXhyTmx1ZUZRUEo3Sl9FdXQ3UQ?oc=5",
+      "source": "The Cairns Post",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "latestAt": "2027-01-01T18:00:00.000Z",
+      "firstSeenAt": "2027-01-01T18:07:15.177Z",
+      "outlets": 5,
+      "outletNames": [
+        "The Cairns Post",
+        "Toowoomba Chronicle",
+        "News.com.au",
+        "Herald Sun",
+        "The Daily Telegraph"
+      ],
+      "score": 3.32
+    },
+    {
       "id": "ee0d58cf977a",
       "cat": "grid",
       "kind": "news",
@@ -360,25 +382,6 @@
         "Daily Bulletin"
       ],
       "score": 3.28
-    },
-    {
-      "id": "7a086155a1c6",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyber surge: hackers outpace defences as Canberra faces heat",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVkJkUmZEb1NsTVhyRWJLR1Mtd05BQzVCM2RHd2lMS0dTa1VfRXluMWFpbnJHZlV2VXRVanJ4S3pXQnVNMU9DQU1wNFhGQzdmZl9tZVpMSlE2STVTNDE0T19xUUFKVkZJc0Q3M1g2TThkTzhOaUJHaUFMNy1ncjBJNjJFUjJILUNGd3BYeUdZMVBQUEpIblU5WWVtZmQwYVlrSHh6cGZBUDNEWUxwei1vOWN3a3BZLTRVcHhCVFB2X0V3WHlUM0RyeXhyTmx1ZUZRUEo3Sl9FdXQ3UQ?oc=5",
-      "source": "The Cairns Post",
-      "publishedAt": "2027-01-01T18:00:00.000Z",
-      "latestAt": "2027-01-01T18:00:00.000Z",
-      "firstSeenAt": "2027-01-01T18:07:15.177Z",
-      "outlets": 4,
-      "outletNames": [
-        "The Cairns Post",
-        "Toowoomba Chronicle",
-        "News.com.au",
-        "Herald Sun"
-      ],
-      "score": 2.99
     },
     {
       "id": "cf419e5f13e5",
@@ -434,6 +437,24 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 2.59
+    },
+    {
+      "id": "b10eaaf59d14",
+      "cat": "animals",
+      "kind": "news",
+      "title": "Zebra on the loose in Flamborough: Hamilton police",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmh5d2o2ZHFaS2VUZGNPVHhhUWJ3TWRwR2JIdDJCSExndzFmYlJDdGhEaWJNUFo5Z2EyVktMdUN2SU9kdEZFR21uYVhyZzg2X1BXNElzZEhoWkoxVGxDNFlscmtjaWt2RHZ5ODZaTHdZRkhyRVdBOGktWlJrOGZJdEJmM1pSdUZ5QTNFeGVBNE9KQVE?oc=5",
+      "source": "CTV News",
+      "publishedAt": "2027-01-01T13:59:29.000Z",
+      "latestAt": "2027-01-02T06:00:28.000Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
+      "outlets": 3,
+      "outletNames": [
+        "CTV News",
+        "FlamboroughToday.com",
+        "Halton Hills News"
+      ],
+      "score": 2.52
     },
     {
       "id": "10b327a04e5d",
@@ -493,24 +514,6 @@
       "score": 2.23
     },
     {
-      "id": "98d86b7d6ce0",
-      "cat": "grid",
-      "kind": "news",
-      "title": "More than 13,000 SDG&E customers without power as powerful storm hits San Diego",
-      "url": "https://www.msn.com/en-us/weather/general/more-than-13-000-sdg-e-customers-without-power-as-powerful-storm-hits-san-diego/ar-AA2kMhFS",
-      "source": "FOX 5 San Diego on MSN",
-      "publishedAt": "2027-01-01T14:00:00.000Z",
-      "latestAt": "2027-01-01T22:00:45.000Z",
-      "firstSeenAt": "2027-01-01T22:37:55.515Z",
-      "outlets": 3,
-      "outletNames": [
-        "FOX 5 San Diego & KUSI News",
-        "FOX 5 San Diego on MSN",
-        "Yahoo"
-      ],
-      "score": 2.21
-    },
-    {
       "id": "sig:faa-stop:LAS:2027-01-01",
       "cat": "flights",
       "kind": "signal",
@@ -561,12 +564,12 @@
       "cat": "flights",
       "kind": "news",
       "title": "JetBlue landing issue prompts ground stop at FLL; passenger shares experience",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcVJObzJIOGVQTmVZdVZrd2EzTC1EeUhlUnJUZ3ZRZ3puaUFEZzFRdFg3M1hzMnlDTzZWa1A3R01ZT0dURkV1MURNak05a2k3NEpLYVJSeEg5LUpRVjN0ZTJob2d4WnVRTlNuUmVEUjE3bGxBYW5wcXJ4dVlIUEFqSWpjb2tGZXdHTUxubnpwT1NDNUFsUDJFTTVQaXRMaDZ6TzV0eUdSNE14cXprcW96VWlieTIzRXpUWWl1YlJhc1JLNVQ5UE5JVUVNRXJFY1E3RWFr?oc=5",
-      "source": "KOKI FOX 23",
-      "publishedAt": "2027-01-02T02:38:34.000Z",
-      "latestAt": "2027-01-02T04:20:06.000Z",
+      "url": "https://cbs12.com/news/local/fort-lauderdale-airport-shuts-down-after-aircraft-incident-passengers-evacuated",
+      "source": "WPEC CBS 12",
+      "publishedAt": "2027-01-01T15:05:00.000Z",
+      "latestAt": "2027-01-02T04:38:00.000Z",
       "firstSeenAt": "2027-01-02T04:08:27.265Z",
-      "outlets": 10,
+      "outlets": 12,
       "outletNames": [
         "KOKI FOX 23",
         "WSYX",
@@ -577,9 +580,29 @@
         "WJAR",
         "WBMA",
         "KFDM",
-        "KOKH"
+        "KOKH",
+        "WPEC CBS 12",
+        "WJLA"
       ],
-      "score": 4.21
+      "score": 3.59
+    },
+    {
+      "id": "98d86b7d6ce0",
+      "cat": "grid",
+      "kind": "news",
+      "title": "More than 13,000 SDG&E customers without power as powerful storm hits San Diego",
+      "url": "https://www.msn.com/en-us/weather/general/more-than-13-000-sdg-e-customers-without-power-as-powerful-storm-hits-san-diego/ar-AA2kMhFS",
+      "source": "FOX 5 San Diego on MSN",
+      "publishedAt": "2027-01-01T14:00:00.000Z",
+      "latestAt": "2027-01-01T22:00:45.000Z",
+      "firstSeenAt": "2027-01-01T22:37:55.515Z",
+      "outlets": 3,
+      "outletNames": [
+        "FOX 5 San Diego & KUSI News",
+        "FOX 5 San Diego on MSN",
+        "Yahoo"
+      ],
+      "score": 2.21
     },
     {
       "id": "35d0ab220841",
@@ -829,22 +852,6 @@
         "The Mainichi"
       ],
       "score": 1.44
-    },
-    {
-      "id": "a10898814014",
-      "cat": "internet",
-      "kind": "news",
-      "title": "AWS growth offsets outage risk, but massive severanc",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNclZzbWJlNUJLTU8xcHBnYm10ekcxS0NhR2pOSDlNMmtOYWFxR3JDdTVadlJScEV5dVJLLWg3dzJadDhsRGNsSy0zSWhwSWpDdndGUDhLenVVaTAwMlRaQldoTlZIOGtlTHQ2ZTNOd2FEV0dGNzdvRzV6SDEtTFZEaGFTWGROS3BSUmhwZXBBVTdCTkl2eEpNTml5M3RpcURoYzllV0VhZUtKdXBSX1BBWFZxaVdoSnVUaGxYU3lDd25oRUFZQVozR3hYOVVYZWs0NUFDUWo3cjk5RE1pXzAzNE5ORC1xai1OYmY1Rk9BbTFiYjk0czNyNDJLSnB5VGFoNXV0dHJZalBLeDlqeWZJWlRkSEw1ejJDeEVXUnE3aWtBOVh2M0QyamlISXM2LXVZR014cU5LMWZqYmYtaWVJNGMyZGhxc1FZeFhodVVnc1d6VjUtM0ZWTENOelU?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "publishedAt": "2027-01-01T17:42:36.000Z",
-      "latestAt": "2027-01-01T17:42:36.000Z",
-      "firstSeenAt": "2027-01-01T20:22:20.285Z",
-      "outlets": 1,
-      "outletNames": [
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.34
     },
     {
       "id": "sig:faa-stop:BZN:2027-01-01",
@@ -1111,6 +1118,22 @@
       "score": 1.4
     },
     {
+      "id": "deeb51bea372",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Middle East Airspace Standoff: Dubai Airspace Closed; 10+ Air India Long-Haul Flights Diverted, IndiGo Warns of Cancellations as Airlines Face Major Disruption",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQ2tzVzY0S1VmZTRrN2NLV29xXzRPdU5nanZhRkxqelhZTGpsTUl3MlYzV19ud0tXeW9wd1dXaTdHUmVacHFETjlaMDg2YmpSMTFWZGhwd0c4d0pHMHltR0NtSGtmV1Etc0FSV3diNE8xa3AzRjI4cDdTWGZETjZoVGlsSUd6c2Jyd1JPdFZFWThDWEFBRjZkanZwd0FvSEp0dVFPQUNaMzNpNG5YV1hRcGl3M2t3UFJZVEUzaU15MmdVcFVzanViY1labDRwWTNDS0dQOUNDTDh6OFRrZmJjN2d2Wk1hUXVVTUlpcXFGZnZyVTNLWHRReXc5dVhRN2loMEprUTJaUS1sakZJRTZUT2Rn?oc=5",
+      "source": "Live From A Lounge",
+      "publishedAt": "2027-01-02T06:20:54.000Z",
+      "latestAt": "2027-01-02T06:20:54.000Z",
+      "firstSeenAt": "2027-01-02T06:38:47.377Z",
+      "outlets": 1,
+      "outletNames": [
+        "Live From A Lounge"
+      ],
+      "score": 1.39
+    },
+    {
       "id": "da7e2238657a",
       "cat": "hacks",
       "kind": "news",
@@ -1177,19 +1200,18 @@
       "score": 1.37
     },
     {
-      "id": "1474f6e303bb",
-      "cat": "earth",
+      "id": "a10898814014",
+      "cat": "internet",
       "kind": "news",
-      "title": "NCM records 2.8-magnitude earthquake in Ghuwaifat",
-      "url": "https://www.emirates247.com/uae/ncm-records-28-magnitude-earthquake-in-ghuwaifat-abu-dhabis-al-dhafra-region/9483",
-      "source": "Emirates 24/7",
-      "publishedAt": "2027-01-01T06:31:00.000Z",
-      "latestAt": "2027-01-01T22:00:04.000Z",
-      "firstSeenAt": "2027-01-02T02:23:29.960Z",
-      "outlets": 2,
+      "title": "AWS growth offsets outage risk, but massive severanc",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNclZzbWJlNUJLTU8xcHBnYm10ekcxS0NhR2pOSDlNMmtOYWFxR3JDdTVadlJScEV5dVJLLWg3dzJadDhsRGNsSy0zSWhwSWpDdndGUDhLenVVaTAwMlRaQldoTlZIOGtlTHQ2ZTNOd2FEV0dGNzdvRzV6SDEtTFZEaGFTWGROS3BSUmhwZXBBVTdCTkl2eEpNTml5M3RpcURoYzllV0VhZUtKdXBSX1BBWFZxaVdoSnVUaGxYU3lDd25oRUFZQVozR3hYOVVYZWs0NUFDUWo3cjk5RE1pXzAzNE5ORC1xai1OYmY1Rk9BbTFiYjk0czNyNDJLSnB5VGFoNXV0dHJZalBLeDlqeWZJWlRkSEw1ejJDeEVXUnE3aWtBOVh2M0QyamlISXM2LXVZR014cU5LMWZqYmYtaWVJNGMyZGhxc1FZeFhodVVnc1d6VjUtM0ZWTENOelU?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2027-01-01T17:42:36.000Z",
+      "latestAt": "2027-01-01T17:42:36.000Z",
+      "firstSeenAt": "2027-01-01T20:22:20.285Z",
+      "outlets": 1,
       "outletNames": [
-        "Emirates 24/7",
-        "UrduPoint"
+        "NewsBreak: Local News & Alerts"
       ],
       "score": 1.34
     },
@@ -1340,6 +1362,22 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
+      "id": "056b5e10db7c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack Cripples Over 20 Chhattisgarh Government Servers and Websites; Hackers Demand Up to $1,500 Ransom",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSTBHQm8yZ3pWdXpxeWd0WlRwZDZZMTAycUU0WFZGUmNEWTZOZmNuZ0k2c3g0U1BqWDJybGhXYTZZbFVhczlVWXk3d1dFMmlfaUt2V2xHQWxNNklkdTJ5aG1fUmpVc2pJSzZWWXdCSENVbmt3eWl2UFZmaFVsNWVsdG9iWmZRSHkzSHdYVkRZVEtzNGZLbS1XQllFd2xZNUpHaFN4cUZPMlZ5ekEycEQzMTB0X0ZmTUJlSlFpVlk4R1l2dEt6VVNDV1E0VFp0dldyRjQzczdnRUZ3MHBwaFkyam9rNVBxZjFKZXRuWjZZaWpvZlBT?oc=5",
+      "source": "www.thehawk.in",
+      "publishedAt": "2027-01-02T06:32:20.000Z",
+      "latestAt": "2027-01-02T06:32:20.000Z",
+      "firstSeenAt": "2027-01-02T06:38:47.377Z",
+      "outlets": 1,
+      "outletNames": [
+        "www.thehawk.in"
+      ],
+      "score": 1
+    },
+    {
       "id": "6ce4909d8853",
       "cat": "hacks",
       "kind": "news",
@@ -1363,7 +1401,7 @@
       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRWd4Rm1MYld5Y1p5Qmg3dWFrRjZDT1A0R2dhM1dzU0d5SjVWOFNjNTJLbnU2Y2dWM0YyR1YzNkxwWW1oZHkxb1FlTWFBWGI1SUpnQjZLbmdQWlBOQkhOTmtQZ1FkYWllTjlGd0xzOFoydVphRmMzTG01OUpuX21ZUS1fR0JickFpQjZjTmZRcndBbFFvZ2dJMzBqc1ZzOXkyY0VyTFlLdWVWZGxiai1JaGRRX1paUVA0cmh6OGVTWUVKTjBsdkNpN29QYnJ2Q1pqUHlLNXc3UzBTdEJUWksyTXUtaUJsb1U5bTlZZ0o4aWlXZ3plMlJVWHM1V3lNeFEzMHItYXYteXNhNllVbXFodUUxYkdTWmw5TXFTbVB0TGc?oc=5",
       "source": "BusinessTech",
       "publishedAt": "2027-01-02T05:49:54.000Z",
-      "latestAt": "2027-01-02T05:49:54.000Z",
+      "latestAt": "2027-01-02T05:51:04.000Z",
       "firstSeenAt": "2027-01-02T05:53:38.176Z",
       "outlets": 1,
       "outletNames": [
@@ -1816,38 +1854,6 @@
       "score": 1
     },
     {
-      "id": "3a6a246ffe2f",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Pea-sized hail expected with thunderstorms in Eastern San Gabriel Mountains and San Gabriel Valley Friday",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Jby03NmV6eXBsOVFMNVQteFhmSE9fUFAyYU1MZnBKaGRjRS1sYXJheWR1dDBZWFY2TS1v?oc=5",
-      "source": "Howl.link",
-      "publishedAt": "2027-01-02T05:32:58.000Z",
-      "latestAt": "2027-01-02T05:32:58.000Z",
-      "firstSeenAt": "2027-01-02T05:53:38.176Z",
-      "outlets": 1,
-      "outletNames": [
-        "Howl.link"
-      ],
-      "score": 0.99
-    },
-    {
-      "id": "2e21b6b36fed",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Italy's energy giant A2A says AI tools used to hack into company’s systems; website and app continue to r",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOdHhHMDJ4RThHcUxTR0ZNNGNzMnpIbEx2TldJOWhhZmF2WHVQcDNQS1RwMEpWQkVhSUFreG9VVVRSa3g3MUJ1d1B2aFd0bXBQYnI3Nmg5MFc0QW9VLWYyWWtRQkJYR3NlRDZqVzJlZngzdzk1UjZxWWJ2Z0pfQXk5M3JkNW9iTkpSSGhKUndPQzc1RzFSTG1sVnZubWJNRGZFUHFDNFVVU2czUVlZVWFBelF3RV9kbkF2T2RVaHhPOVpIVnFfLVdILWN2VFY5Yk5TUExtTDJJLTdNQlBGTVVkLWgxRDF5M01jWmtjcGVsUFNUeXNxSTNNbTFhSDlHeGZLRHFKa3VGaFFWX1VKby15UVlLcUdQWFhPYTBaajJkd3pBMDJITkcwV2JPWlNlaGVUZ09PRDhSb0zSAb4CQVVfeXFMTlJaZkdHXzMweW1qMEhDalF2UmtFOEduVml0X1hQMHZVbkRiaFZGVkRuUC1VYm82emc5ZXEwX1BIZnRHd2tHQUVzRzFGS1JsVlRmWlAxZGNBLXhyQmJQdnFaQWJGVW4tVGRIVkJYSmpzeTJodVBPRFVGUzhIOUQ2b3ZtSS1rT3VlZV9VUTgtM3N3dzZNeVJCMng3dndXNzhaXzdlVkcxb0JLWDRoLW54RE5BdGhmNWlFVENvejFsQjVaQm9OZWxTcWd1OGdCaUFkemVKS2tnM1hZUzBTSVZrQ0tNWWt6dGFKVE84Z3Y1eUowVGV1SWV3WktvTVVYdG9TejZjUGxRbHo0OTVyTU9raF8wd3p4Z0toX1U5T0J0MEstMFVYTW16VVAyQ2lUTVlaZGtsZGNMeHBHcXdNLUF3?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2027-01-02T03:42:00.000Z",
-      "latestAt": "2027-01-02T03:42:00.000Z",
-      "firstSeenAt": "2027-01-02T04:23:28.498Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Times of India"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "c06c90a4c3bc",
       "cat": "markets",
       "kind": "news",
@@ -1880,20 +1886,20 @@
       "score": 0.97
     },
     {
-      "id": "b10eaaf59d14",
+      "id": "3de3b8abfac4",
       "cat": "animals",
       "kind": "news",
-      "title": "Zebra on the loose in Flamborough: Hamilton police",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmh5d2o2ZHFaS2VUZGNPVHhhUWJ3TWRwR2JIdDJCSExndzFmYlJDdGhEaWJNUFo5Z2EyVktMdUN2SU9kdEZFR21uYVhyZzg2X1BXNElzZEhoWkoxVGxDNFlscmtjaWt2RHZ5ODZaTHdZRkhyRVdBOGktWlJrOGZJdEJmM1pSdUZ5QTNFeGVBNE9KQVE?oc=5",
-      "source": "CTV News",
-      "publishedAt": "2027-01-01T13:59:29.000Z",
-      "latestAt": "2027-01-01T13:59:29.000Z",
-      "firstSeenAt": "2027-01-01T15:36:39.173Z",
+      "title": "UPDATED: Zebra on the loose in Flamborough",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMVY4VXloQ21KVVNTQUVwaUlOdWs2TjM5SUtHUldjRHE0cWo4YU55eDRBMTV3Z0FmbzBzLXhnVDVKaVA1WDB1Y2YyLXBMS1Q5dUk1UHdvVHgzb1NCRm9xQ0FVV2tKQXR5Ym9JbWhIT2phVlNNYmo2eUFqc1BSM1EwWk5IM0FMdk9R?oc=5",
+      "source": "ThoroldToday.ca",
+      "publishedAt": "2027-01-02T03:44:34.000Z",
+      "latestAt": "2027-01-02T03:44:34.000Z",
+      "firstSeenAt": "2027-01-02T06:38:47.377Z",
       "outlets": 1,
       "outletNames": [
-        "CTV News"
+        "ThoroldToday.ca"
       ],
-      "score": 0.97
+      "score": 0.95
     },
     {
       "id": "80ee309ade86",
@@ -1910,6 +1916,22 @@
         "HT Tech"
       ],
       "score": 0.92
+    },
+    {
+      "id": "59668476f441",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Spotify sees users reporting issues, offers fix",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pWWxCQ0h3QmZBRVlqVXNzMkphYk5KdHNjRXN1c2E0OFU0VGZMcVo2MFJENzVMUzhKSnBMV2lDTlM1UFM4Rng2RjNHeXR6TmJBN0JGaFg1QUpFc3hERW43X20zSjRfQQ?oc=5",
+      "source": "Mashable",
+      "publishedAt": "2027-01-02T01:28:44.000Z",
+      "latestAt": "2027-01-02T01:28:44.000Z",
+      "firstSeenAt": "2027-01-02T06:38:47.377Z",
+      "outlets": 1,
+      "outletNames": [
+        "Mashable"
+      ],
+      "score": 0.91
     },
     {
       "id": "3aac46d81c52",
@@ -1942,22 +1964,6 @@
         "shattered.io"
       ],
       "score": 0.86
-    },
-    {
-      "id": "7c19103c5d98",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-      "url": "https://news.ycombinator.com/item?id=51150910",
-      "source": "news.ycombinator.com",
-      "publishedAt": "2027-01-01T19:22:16.000Z",
-      "latestAt": "2027-01-01T19:22:16.000Z",
-      "firstSeenAt": "2027-01-02T04:38:29.292Z",
-      "outlets": 1,
-      "outletNames": [
-        "news.ycombinator.com"
-      ],
-      "score": 0.85
     },
     {
       "id": "692091a34d76",
