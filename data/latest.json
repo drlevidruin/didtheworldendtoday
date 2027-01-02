@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-02T01:53:09.227Z",
+  "buildTime": "2027-01-02T02:08:07.404Z",
   "etDate": "2027-01-01",
-  "etStamp": "2027-01-01 20:53 ET",
+  "etStamp": "2027-01-01 21:08 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -42,15 +42,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 993,
-  "lastSuccessAt": "2027-01-02T01:53:09.227Z",
+  "headlinesRead": 966,
+  "lastSuccessAt": "2027-01-02T02:08:07.404Z",
   "rollingFallback": false,
   "cats": {
     "flights": 11,
     "grid": 12,
     "weather": 15,
-    "hacks": 38,
-    "earth": 5,
+    "hacks": 39,
+    "earth": 4,
     "germs": 4,
     "internet": 5,
     "sun": 2,
@@ -187,80 +187,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 707,
+      "count": 705,
       "error": null,
-      "lastOkAt": "2027-01-02T01:53:09.227Z"
+      "lastOkAt": "2027-01-02T02:08:07.404Z"
     },
     "bing": {
       "ok": true,
-      "count": 248,
-      "error": null,
-      "lastOkAt": "2027-01-02T01:53:09.227Z"
+      "count": 223,
+      "error": "2 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2027-01-02T02:08:07.404Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2027-01-01T22:19:04.201Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2027-01-02T01:53:09.227Z"
+      "lastOkAt": "2027-01-02T02:08:07.404Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T01:53:09.227Z"
+      "lastOkAt": "2027-01-02T02:08:07.404Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T01:53:09.227Z"
+      "lastOkAt": "2027-01-02T02:08:07.404Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T01:53:09.227Z"
+      "lastOkAt": "2027-01-02T02:08:07.404Z"
     },
     "faa": {
       "ok": true,
       "count": 2,
       "error": null,
-      "lastOkAt": "2027-01-02T01:53:09.227Z"
+      "lastOkAt": "2027-01-02T02:08:07.404Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T01:53:09.227Z"
+      "lastOkAt": "2027-01-02T02:08:07.404Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T01:53:09.227Z"
+      "lastOkAt": "2027-01-02T01:53:09.227Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 29,
       "error": null,
-      "lastOkAt": "2027-01-02T01:53:09.227Z"
+      "lastOkAt": "2027-01-02T02:08:07.404Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T01:53:09.227Z"
+      "lastOkAt": "2027-01-02T02:08:07.404Z"
     }
   },
   "stories": [
@@ -805,24 +806,6 @@
       "score": 1.72
     },
     {
-      "id": "1474f6e303bb",
-      "cat": "earth",
-      "kind": "news",
-      "title": "NCM records 2.8-magnitude earthquake in Ghuwaifat",
-      "url": "https://www.wam.ae/en/article/18nmp7g-ncm-records-28-magnitude-earthquake-ghuwaifat",
-      "source": "Emirates News Agency",
-      "publishedAt": "2027-01-01T02:00:00.000Z",
-      "latestAt": "2027-01-01T22:00:04.000Z",
-      "firstSeenAt": "2027-01-01T22:07:35.529Z",
-      "outlets": 3,
-      "outletNames": [
-        "UrduPoint",
-        "Emirates News Agency",
-        "Emirates 24/7"
-      ],
-      "score": 1.72
-    },
-    {
       "id": "b6f17c7b2af6",
       "cat": "weather",
       "kind": "news",
@@ -857,6 +840,23 @@
         "Yahoo"
       ],
       "score": 1.52
+    },
+    {
+      "id": "b1a67220a65d",
+      "cat": "earth",
+      "kind": "news",
+      "title": "Japan marks 3 years since powerful Noto quake as rebuilding efforts continue",
+      "url": "https://japantoday.com/category/national/japan-marks-3-yrs-since-powerful-noto-quake-as-rebuilding-efforts-continue",
+      "source": "Japan Today",
+      "publishedAt": "2027-01-01T08:25:00.000Z",
+      "latestAt": "2027-01-01T16:00:00.000Z",
+      "firstSeenAt": "2027-01-02T01:08:05.171Z",
+      "outlets": 2,
+      "outletNames": [
+        "Japan Today",
+        "The Mainichi"
+      ],
+      "score": 1.44
     },
     {
       "id": "7ce1c0a41425",
@@ -1050,23 +1050,6 @@
       "quietReason": "headline mentions flash floods"
     },
     {
-      "id": "b1a67220a65d",
-      "cat": "earth",
-      "kind": "news",
-      "title": "Japan marks 3 years since powerful Noto quake as rebuilding efforts continue",
-      "url": "https://japantoday.com/category/national/japan-marks-3-yrs-since-powerful-noto-quake-as-rebuilding-efforts-continue",
-      "source": "Japan Today",
-      "publishedAt": "2027-01-01T08:25:00.000Z",
-      "latestAt": "2027-01-01T16:00:00.000Z",
-      "firstSeenAt": "2027-01-02T01:08:05.171Z",
-      "outlets": 2,
-      "outletNames": [
-        "Japan Today",
-        "The Mainichi"
-      ],
-      "score": 1.44
-    },
-    {
       "id": "71c8eec9c297",
       "cat": "hacks",
       "kind": "news",
@@ -1133,22 +1116,6 @@
       "score": 1.39,
       "quiet": true,
       "quietReason": "headline mentions flooding"
-    },
-    {
-      "id": "37c26a7d4180",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZMGl6ME5vblR4TnFXOG4xNWFjcVRpRE9zWU9QSnFjYkRCQ0gyNFdzSHBJSm9BU3AxTV9sNEJBNTUxcXQ1X2dFNnRjTHlYSWpBQVVBMDVqLURqQUstUldFSGRHR1VQdlhZWWJGdnFVOUJBSWZoUjZLbGZHSQ?oc=5",
-      "source": "The Hacker News",
-      "publishedAt": "2027-01-01T02:03:00.000Z",
-      "latestAt": "2027-01-01T02:03:00.000Z",
-      "firstSeenAt": "2027-01-01T02:19:41.966Z",
-      "outlets": 1,
-      "outletNames": [
-        "The Hacker News"
-      ],
-      "score": 1.39
     },
     {
       "id": "6d23b730af26",
@@ -1839,6 +1806,22 @@
       "score": 0.99
     },
     {
+      "id": "e71bd4263769",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Standard Chartered Hit By Second Digital Banking Outage This Month",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEQyTi1sVGVsV3hnVjNCaG94VE00Vk0zNG41T2NYcjFxYzVQbk92cWpQLUpnRTR5WUZFYi1YeEhrd2dGcWR0NHczMUFCZm1pbnk5NS15SWxJdHktY1Rnb2lnejFxTkc4U2kwWHhWdzVJQ2NDRFpURjFxQTNrMG1zY0ZlMWQ1b0lfZ3hwTzRjU1FucC1FWjNSR0NGcjUyQ1EwV0kzeW9aOUVmQmp2OHhV?oc=5",
+      "source": "BW Businessworld",
+      "publishedAt": "2027-01-02T00:54:01.000Z",
+      "latestAt": "2027-01-02T00:54:01.000Z",
+      "firstSeenAt": "2027-01-02T02:08:07.404Z",
+      "outlets": 1,
+      "outletNames": [
+        "BW Businessworld"
+      ],
+      "score": 0.98
+    },
+    {
       "id": "089d9e554b2a",
       "cat": "flights",
       "kind": "news",
@@ -1861,12 +1844,28 @@
       "title": "Hinds and Madison county websites back online after cyberattack",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeURsaWJ5SEtQalZFWk5kajdMOXFCN2VJUC1pSV9HTXJUM2E4MFFGSk1pTEROWEl0aTBNeHIybnU2Y1dlUzlpZXdGTkNOcEJaSlhDa1FOWHF3NUI2NkQ1T2RCY1BGT2trSFJONmlwQ2t3WS1NcUVjWTNrSHV2NGJmNm5tcEJpdG9WWkxPMlhlSGxiZkdxTEdv0gGrAUFVX3lxTE1VZjYwcU1adTdTdWV3RjhZN2dSd3cweXFZcHlWZW84NHdwUXpxUVBtSkhtYmFHa3RhUEgyaTRlY3c3NXdZanNzYUdmOFlqS0hwU1otRjhrM2FUXzQwQUVqVVRlRnp2UHotcnB3OGZKdC1NUHlJUldyNFZDVG15TFBNUnJKUG43VTlLSDNMcDBYc3M5b3ZzSlRHcUh2cWRVRHZyY0dEZG9qYU5KRQ?oc=5",
       "source": "WLBT",
-      "publishedAt": "2027-01-02T00:19:00.000Z",
+      "publishedAt": "2027-01-02T00:18:00.000Z",
       "latestAt": "2027-01-02T00:19:00.000Z",
       "firstSeenAt": "2027-01-02T01:53:09.227Z",
       "outlets": 1,
       "outletNames": [
         "WLBT"
+      ],
+      "score": 0.97
+    },
+    {
+      "id": "6652d501e6d8",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cosmos Bank cyberattack in 2018 shocked the world, but no lessons learnt: Experts",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM1Q2V0M4cDRvak1XTkZ6ZFdxNy1wSzdYT19nQS1aaTdoVHFCVWkzWGFfU0x5aExLMzk3ckNzWkNhY1AwcHZieWsxSTlWUVdlYXIwOVpiUU5lT3JHQldPSk13dUZKdUZCUHFUbk5VSUl4QzNLdjJkOWhGaFVGUUlKUUgyUnoxQWs2MHhmY2dsU1RMaHdPOVFwLVNLOVFVcHVxWl9JOEgtb2dkYzVmaUZxUHJBa1lTOFl1VW1jSWQ5MmZUeWNyQ3k5ek1zRjFqa291REFtTXJhU2RFX3NCdzFWSmRGczFxZ9IB6wFBVV95cUxNZGR6c0R4d1lVamY0THBtRHR5ckpHZnBWYndYTHBKNl94THUzcTZtVnVfb1NFY0poMkdBbkdleWV5bWJqeWRRUlk2clB3ZF9oci02azg2dUhaNTlYT0FncnhNZUVvcnZJOTZzbEh3WjdGNTMta3RVbGJ6SGhyNmF3UWJuR21ZTlRqMzlmVWJFZTBkOExodUg3V0JTV0k3cHotLVFVZVhuR3hGT1NRY1JCYUFTR3h6MFNYeE5EZ0t2dUVOWHNHT2gtRzVlbVlVdkoxakhqeWZScWQ1UnBOck1EOTdDTDdQTXNGOHl3?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2027-01-02T00:18:00.000Z",
+      "latestAt": "2027-01-02T00:18:00.000Z",
+      "firstSeenAt": "2027-01-02T02:08:07.404Z",
+      "outlets": 1,
+      "outletNames": [
+        "The Times of India"
       ],
       "score": 0.97
     },
