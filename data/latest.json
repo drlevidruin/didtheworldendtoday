@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-02T20:55:49.451Z",
+  "buildTime": "2027-01-02T21:10:59.747Z",
   "etDate": "2027-01-02",
-  "etStamp": "2027-01-02 15:55 ET",
+  "etStamp": "2027-01-02 16:10 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,15 +40,15 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 965,
-  "lastSuccessAt": "2027-01-02T20:55:49.451Z",
+  "headlinesRead": 283,
+  "lastSuccessAt": "2027-01-02T21:10:59.747Z",
   "rollingFallback": false,
   "cats": {
     "flights": 13,
-    "grid": 17,
+    "grid": 16,
     "earth": 4,
     "hacks": 44,
-    "germs": 5,
+    "germs": 6,
     "weather": 5,
     "internet": 4,
     "markets": 4,
@@ -66,8 +66,8 @@
       "tsunami": false
     },
     "kp": {
-      "value": 2.67,
-      "time": "2027-01-02T15:00:00.000Z",
+      "value": 2,
+      "time": "2027-01-02T18:00:00.000Z",
       "max24": 3.33
     },
     "asteroid": {
@@ -80,15 +80,9 @@
       "upcoming": false
     },
     "faa": {
-      "groundStops": [
-        {
-          "airport": "RIL",
-          "hub": false,
-          "reason": "airport volume"
-        }
-      ],
+      "groundStops": [],
       "nationwide": false,
-      "groundDelays": 5,
+      "groundDelays": 4,
       "closures": 2,
       "url": "https://nasstatus.faa.gov/"
     },
@@ -179,80 +173,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
-      "ok": true,
-      "count": 686,
-      "error": null,
+      "ok": false,
+      "count": 0,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 0 of 26 queries)",
       "lastOkAt": "2027-01-02T20:55:49.451Z"
     },
     "bing": {
       "ok": true,
-      "count": 245,
+      "count": 250,
       "error": null,
-      "lastOkAt": "2027-01-02T20:55:49.451Z"
+      "lastOkAt": "2027-01-02T21:10:59.747Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2027-01-02T13:54:51.263Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2027-01-02T20:55:49.451Z"
+      "lastOkAt": "2027-01-02T21:10:59.747Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T20:55:49.451Z"
+      "lastOkAt": "2027-01-02T21:10:59.747Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T20:55:49.451Z"
+      "lastOkAt": "2027-01-02T21:10:59.747Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T20:55:49.451Z"
+      "lastOkAt": "2027-01-02T21:10:59.747Z"
     },
     "faa": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T20:55:49.451Z"
+      "lastOkAt": "2027-01-02T21:10:59.747Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T20:55:49.451Z"
+      "lastOkAt": "2027-01-02T21:10:59.747Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T20:55:49.451Z"
+      "lastOkAt": "2027-01-02T20:55:49.451Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 28,
+      "count": 27,
       "error": null,
-      "lastOkAt": "2027-01-02T20:55:49.451Z"
+      "lastOkAt": "2027-01-02T21:10:59.747Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T20:55:49.451Z"
+      "lastOkAt": "2027-01-02T21:10:59.747Z"
     }
   },
   "stories": [
@@ -453,23 +448,6 @@
       "score": 2
     },
     {
-      "id": "35d0ab220841",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Ibadan power outage: IBEDC lists the areas affected",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXBTWXNEbklPNnJMczlVa3dEaGpuai0xbThwMDl0SGxmeHJoUGJnVmFzbE95aXJVeG1UTndackFtZUljQ0VxTmVZYkN2NEFVRGFpbzFpSktLUEdmQU5pV1RUQWxHQ09rVTVaOTRjNkRJbFVhTkJyZDJXZzN1Vk13aU1obERJN0tpcmdVSlIyVHNhTWtRWTJYUTVfV09HaUQzN2VyeWM5dFpHNDkxUUl0NVBYUnc?oc=5",
-      "source": "theradar.ng",
-      "publishedAt": "2027-01-01T21:00:01.000Z",
-      "latestAt": "2027-01-01T21:00:01.000Z",
-      "firstSeenAt": "2027-01-01T21:07:25.451Z",
-      "outlets": 2,
-      "outletNames": [
-        "theradar.ng",
-        "TheRadar"
-      ],
-      "score": 2
-    },
-    {
       "id": "343e073f86dd",
       "cat": "earth",
       "kind": "news",
@@ -502,6 +480,23 @@
         "Mangalore Today"
       ],
       "score": 1.99
+    },
+    {
+      "id": "c728e0f92223",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Fruit puree pouches voluntarily recalled over potential for plastic contamination",
+      "url": "https://news.google.com/rss/articles/CBMitwhBVV95cUxPN25UZ3RaMXRHdXlPVm9MUEZKR05SUWc3a0k5cGRKX2ZSNW5VQU5iMUZmTzB1SlhsTWI0ZW52Tk1FenhOREUyRGd0eURRYkgwS0Q4WjV0bURkS29aX3JPV2tmWVRXWF9sanRjY1dpRnJkZkctcXpQb09ra3A3dWhodUVJazF0SklRSHJ3ZXh5WExVYnB0T2ZSeXZ6N1VEaHhlU2ttTVktU3FXRzVCVEk1NHg4Q0tDR0ZqR01TWVl2bjg5bW5Qc1gzejhqV09DS1pQczRiWHNhNVEySjBacE9KWUZZMTVKNGg5Zm5xYURjSThUenVkbXpSdVF3eURiQ3JsUHpaMU9LVkNTbTU2ZFJDa0o4LWdpZTVQOUUzeU9aX21jb2NBRklEdkt2bVo1dFZ1RkZOZzZkUGp1bF9VRzNCX01QUFp5MU8wb3F1N1E3LW5PdXJoV3lfQjZNUWRrTDFFNDBKQUF0M3BVWHIySFRiek5BZU1MQ2ZqOGJlYnNJc1F4NTAzLV8wWFZCX0tMd3NZNGZhY2hNRVRmbWJvRlRJcHhRRTQxajZRN2FXc0tHZkF4VTFuN0gtZXZRNFgteGMwQkp6a1JmLTBINW5NSldMV19YVzhiZHJERjdfOVR1Q3pFN1hQbHktLUgzVVdDNnlFRXNPQmRkYnVyeDQ1RDFCSWVmeERWQTJ4cXFPTjRvTHZUNjlERXNCWGpkMUpKdkgzbVMyWlQ4YUljNUVBbjY5S29jeTdEcmNrdmNLQkwwdm9jWmhWTU1PdHdMbVN0Mnp5dzF3RUlRaXU5VXY0R3dZbV9pTXZWbW9jYnE4ZExha19HcklqZ1hWRU1uVEdnenBDX0RhNGF2NExSMzlzbEhRYnJ3Wms5ems1NzFQZzNkSV9FcWNkUVVYQTFJelpMZW8xMzl4eTIzYnQwN3NrSF95U25JeDMtWDBfTGsxOHozQ0tzbS1obDA3cXk2ZjJKZ0pmUENiM2ZLODFrSmhHLUhkZTdHcEljRl9lVFZzTDhHUnU4OFp5dl9HNDFzSTl3NFFNeE9pN244czZlZXllclJTSGVtYzZwLWdjZklTa0d2amwxakJrckQtUVlTU0N6Tm5lUkMxVnR5VXBNYl9hV1hGeHZ0b3czMTNVbTktQVRIZmpjaDRsY3AwTmlXbktIekY0aUFJOWZYcndjWjVfV0VLeFRIWVdsaDBOYTJlTzhRX2xDOWxNS3hvNDVuLUhSb19PZndwV1NuWHFjNGNoRm15RnBwY2hLdGx1bnJCSWNFdm5LSmVTSURxcEZic1ExS2VoNURPc2ZFbnYxSTRNMnZuQ3NEc1RZZXRGRlZTZGhaSHA3eTNPZUhERmVJV1BadEd2Wi13LVp6MUt5X3FYekdzRThQTWxqUURUTVJfVkt6ZTgxcVd2NUJRRzFoTnNqb0NNTm43czZqUQ?oc=5",
+      "source": "ABC13 Houston",
+      "publishedAt": "2027-01-02T01:08:45.000Z",
+      "latestAt": "2027-01-02T01:13:56.000Z",
+      "firstSeenAt": "2027-01-02T03:08:19.163Z",
+      "outlets": 2,
+      "outletNames": [
+        "ABC13 Houston",
+        "ABC7 Los Angeles"
+      ],
+      "score": 1.93
     },
     {
       "id": "sig:faa-stop:ASE:2027-01-02",
@@ -617,23 +612,6 @@
         "London School of Business and Research (LSBR)"
       ],
       "score": 1.99
-    },
-    {
-      "id": "c728e0f92223",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Fruit puree pouches voluntarily recalled over potential for plastic contamination",
-      "url": "https://news.google.com/rss/articles/CBMitwhBVV95cUxPN25UZ3RaMXRHdXlPVm9MUEZKR05SUWc3a0k5cGRKX2ZSNW5VQU5iMUZmTzB1SlhsTWI0ZW52Tk1FenhOREUyRGd0eURRYkgwS0Q4WjV0bURkS29aX3JPV2tmWVRXWF9sanRjY1dpRnJkZkctcXpQb09ra3A3dWhodUVJazF0SklRSHJ3ZXh5WExVYnB0T2ZSeXZ6N1VEaHhlU2ttTVktU3FXRzVCVEk1NHg4Q0tDR0ZqR01TWVl2bjg5bW5Qc1gzejhqV09DS1pQczRiWHNhNVEySjBacE9KWUZZMTVKNGg5Zm5xYURjSThUenVkbXpSdVF3eURiQ3JsUHpaMU9LVkNTbTU2ZFJDa0o4LWdpZTVQOUUzeU9aX21jb2NBRklEdkt2bVo1dFZ1RkZOZzZkUGp1bF9VRzNCX01QUFp5MU8wb3F1N1E3LW5PdXJoV3lfQjZNUWRrTDFFNDBKQUF0M3BVWHIySFRiek5BZU1MQ2ZqOGJlYnNJc1F4NTAzLV8wWFZCX0tMd3NZNGZhY2hNRVRmbWJvRlRJcHhRRTQxajZRN2FXc0tHZkF4VTFuN0gtZXZRNFgteGMwQkp6a1JmLTBINW5NSldMV19YVzhiZHJERjdfOVR1Q3pFN1hQbHktLUgzVVdDNnlFRXNPQmRkYnVyeDQ1RDFCSWVmeERWQTJ4cXFPTjRvTHZUNjlERXNCWGpkMUpKdkgzbVMyWlQ4YUljNUVBbjY5S29jeTdEcmNrdmNLQkwwdm9jWmhWTU1PdHdMbVN0Mnp5dzF3RUlRaXU5VXY0R3dZbV9pTXZWbW9jYnE4ZExha19HcklqZ1hWRU1uVEdnenBDX0RhNGF2NExSMzlzbEhRYnJ3Wms5ems1NzFQZzNkSV9FcWNkUVVYQTFJelpMZW8xMzl4eTIzYnQwN3NrSF95U25JeDMtWDBfTGsxOHozQ0tzbS1obDA3cXk2ZjJKZ0pmUENiM2ZLODFrSmhHLUhkZTdHcEljRl9lVFZzTDhHUnU4OFp5dl9HNDFzSTl3NFFNeE9pN244czZlZXllclJTSGVtYzZwLWdjZklTa0d2amwxakJrckQtUVlTU0N6Tm5lUkMxVnR5VXBNYl9hV1hGeHZ0b3czMTNVbTktQVRIZmpjaDRsY3AwTmlXbktIekY0aUFJOWZYcndjWjVfV0VLeFRIWVdsaDBOYTJlTzhRX2xDOWxNS3hvNDVuLUhSb19PZndwV1NuWHFjNGNoRm15RnBwY2hLdGx1bnJCSWNFdm5LSmVTSURxcEZic1ExS2VoNURPc2ZFbnYxSTRNMnZuQ3NEc1RZZXRGRlZTZGhaSHA3eTNPZUhERmVJV1BadEd2Wi13LVp6MUt5X3FYekdzRThQTWxqUURUTVJfVkt6ZTgxcVd2NUJRRzFoTnNqb0NNTm43czZqUQ?oc=5",
-      "source": "ABC13 Houston",
-      "publishedAt": "2027-01-02T01:08:45.000Z",
-      "latestAt": "2027-01-02T01:13:56.000Z",
-      "firstSeenAt": "2027-01-02T03:08:19.163Z",
-      "outlets": 2,
-      "outletNames": [
-        "ABC13 Houston",
-        "ABC7 Los Angeles"
-      ],
-      "score": 1.93
     },
     {
       "id": "4dcc6c1f482f",
@@ -819,6 +797,22 @@
         "The HK HUB"
       ],
       "score": 1.25
+    },
+    {
+      "id": "ab10537eec6a",
+      "cat": "markets",
+      "kind": "news",
+      "title": "Insiders Are Pouring Millions into These 5 Stocks After Major Sell-Off",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/insiders-pouring-millions-5-stocks-193718337.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2027-01-02T11:37:00.000Z",
+      "latestAt": "2027-01-02T11:37:00.000Z",
+      "firstSeenAt": "2027-01-02T19:55:41.538Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo Finance"
+      ],
+      "score": 1.21
     },
     {
       "id": "0cd80ecd54cf",
@@ -1024,22 +1018,6 @@
         "CEO Magazyn"
       ],
       "score": 1.39
-    },
-    {
-      "id": "ab10537eec6a",
-      "cat": "markets",
-      "kind": "news",
-      "title": "Insiders Are Pouring Millions into These 5 Stocks After Major Sell-Off",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/insiders-pouring-millions-5-stocks-193718337.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2027-01-02T11:37:00.000Z",
-      "latestAt": "2027-01-02T11:37:00.000Z",
-      "firstSeenAt": "2027-01-02T19:55:41.538Z",
-      "outlets": 1,
-      "outletNames": [
-        "Yahoo Finance"
-      ],
-      "score": 1.21
     },
     {
       "id": "496415155d42",
@@ -1840,6 +1818,22 @@
       "outlets": 1,
       "outletNames": [
         "Sixteen:Nine"
+      ],
+      "score": 1
+    },
+    {
+      "id": "72e38ad44e53",
+      "cat": "germs",
+      "kind": "news",
+      "title": "Hollywood director's estate investigated again over bird flu rules despite warning",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMTYtZnNEa2hONzd6TWx6a2VpSVNXa2oxTEFTQmV6ck1RQWlXNzkxamVRZmFfZ2pCVmVCNUFUSVlIcS1uQngxS3VtT2tIQmVaVGRVYmw1X3Y1MkFYSHFiMWVUd3NDQ05DWUdnNTVOSjJXRk1zY2ZIRXB5U0pHSHhvSnRnRGxLcWZlZEZZSkNENEljQWlMWEE?oc=5",
+      "source": "Dorset Echo",
+      "publishedAt": "2027-01-02T02:34:00.000Z",
+      "latestAt": "2027-01-02T02:34:00.000Z",
+      "firstSeenAt": "2027-01-02T02:46:32.891Z",
+      "outlets": 1,
+      "outletNames": [
+        "Dorset Echo"
       ],
       "score": 1
     },
