@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-02T05:08:32.484Z",
+  "buildTime": "2027-01-02T05:23:33.315Z",
   "etDate": "2027-01-02",
-  "etStamp": "2027-01-02 00:08 ET",
+  "etStamp": "2027-01-02 00:23 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,8 +40,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1001,
-  "lastSuccessAt": "2027-01-02T05:08:32.484Z",
+  "headlinesRead": 1017,
+  "lastSuccessAt": "2027-01-02T05:23:33.315Z",
   "rollingFallback": false,
   "cats": {
     "flights": 13,
@@ -78,7 +78,7 @@
       "sizeM": 7.6,
       "size": "a bus",
       "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YM3",
-      "upcoming": true
+      "upcoming": false
     },
     "faa": {
       "groundStops": [
@@ -181,80 +181,81 @@
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 711,
+      "count": 726,
       "error": null,
-      "lastOkAt": "2027-01-02T05:08:32.484Z"
+      "lastOkAt": "2027-01-02T05:23:33.315Z"
     },
     "bing": {
       "ok": true,
-      "count": 252,
+      "count": 253,
       "error": null,
-      "lastOkAt": "2027-01-02T05:08:32.484Z"
+      "lastOkAt": "2027-01-02T05:23:33.315Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "timeout",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2027-01-01T22:19:04.201Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2027-01-02T05:08:32.484Z"
+      "lastOkAt": "2027-01-02T05:23:33.315Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T05:08:32.484Z"
+      "lastOkAt": "2027-01-02T05:23:33.315Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T05:08:32.484Z"
+      "lastOkAt": "2027-01-02T05:23:33.315Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T05:08:32.484Z"
+      "lastOkAt": "2027-01-02T05:23:33.315Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2027-01-02T05:08:32.484Z"
+      "lastOkAt": "2027-01-02T05:23:33.315Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T05:08:32.484Z"
+      "lastOkAt": "2027-01-02T05:23:33.315Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T05:08:32.484Z"
+      "lastOkAt": "2027-01-02T05:08:32.484Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T05:08:32.484Z"
+      "lastOkAt": "2027-01-02T05:23:33.315Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T05:08:32.484Z"
+      "lastOkAt": "2027-01-02T05:23:33.315Z"
     }
   },
   "stories": [
@@ -368,28 +369,6 @@
       "score": 3.28
     },
     {
-      "id": "e713ba6123d0",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Plaud confirms a data breach that exposed its users’ private recordings, transcripts, and AI summaries",
-      "url": "https://www.digitaltrends.com/computing/plaud-data-breach-private-recordings/",
-      "source": "Digital Trends",
-      "publishedAt": "2027-01-01T05:23:00.000Z",
-      "latestAt": "2027-01-01T21:40:07.000Z",
-      "firstSeenAt": "2027-01-01T17:52:19.509Z",
-      "outlets": 7,
-      "outletNames": [
-        "The Mac Observer",
-        "9to5Mac",
-        "Meteora Web",
-        "The Tech Buzz",
-        "9to5Google",
-        "Techloy",
-        "Digital Trends"
-      ],
-      "score": 3.01
-    },
-    {
       "id": "7a086155a1c6",
       "cat": "hacks",
       "kind": "news",
@@ -483,6 +462,24 @@
       "score": 2.48
     },
     {
+      "id": "711a4ada6666",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers stole data on 2.9 million users of Lithuania’s government portal",
+      "url": "https://hacked.com/news/lithuania-government-portal-data-theft/",
+      "source": "Hacked.com",
+      "publishedAt": "2027-01-01T15:47:00.000Z",
+      "latestAt": "2027-01-02T01:01:52.000Z",
+      "firstSeenAt": "2027-01-02T00:07:49.029Z",
+      "outlets": 3,
+      "outletNames": [
+        "Hacked.com",
+        "Startup Fortune",
+        "Il Politico Web"
+      ],
+      "score": 2.23
+    },
+    {
       "id": "98d86b7d6ce0",
       "cat": "grid",
       "kind": "news",
@@ -572,10 +569,10 @@
       "title": "JetBlue landing issue prompts ground stop at FLL; passenger shares experience",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcVJObzJIOGVQTmVZdVZrd2EzTC1EeUhlUnJUZ3ZRZ3puaUFEZzFRdFg3M1hzMnlDTzZWa1A3R01ZT0dURkV1MURNak05a2k3NEpLYVJSeEg5LUpRVjN0ZTJob2d4WnVRTlNuUmVEUjE3bGxBYW5wcXJ4dVlIUEFqSWpjb2tGZXdHTUxubnpwT1NDNUFsUDJFTTVQaXRMaDZ6TzV0eUdSNE14cXprcW96VWlieTIzRXpUWWl1YlJhc1JLNVQ5UE5JVUVNRXJFY1E3RWFr?oc=5",
       "source": "KOKI FOX 23",
-      "publishedAt": "2027-01-02T02:50:34.000Z",
-      "latestAt": "2027-01-02T04:12:36.000Z",
+      "publishedAt": "2027-01-02T02:38:34.000Z",
+      "latestAt": "2027-01-02T04:20:06.000Z",
       "firstSeenAt": "2027-01-02T04:08:27.265Z",
-      "outlets": 8,
+      "outlets": 9,
       "outletNames": [
         "KOKI FOX 23",
         "WSYX",
@@ -584,27 +581,10 @@
         "WPEC",
         "KSNV",
         "WJAR",
-        "WBMA"
+        "WBMA",
+        "KFDM"
       ],
-      "score": 3.91
-    },
-    {
-      "id": "711a4ada6666",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers stole data on 2.9 million users of Lithuania’s government portal",
-      "url": "https://hacked.com/news/lithuania-government-portal-data-theft/",
-      "source": "Hacked.com",
-      "publishedAt": "2027-01-01T15:47:00.000Z",
-      "latestAt": "2027-01-02T01:01:52.000Z",
-      "firstSeenAt": "2027-01-02T00:07:49.029Z",
-      "outlets": 3,
-      "outletNames": [
-        "Hacked.com",
-        "Startup Fortune",
-        "Il Politico Web"
-      ],
-      "score": 2.23
+      "score": 4.07
     },
     {
       "id": "640ba44278ed",
@@ -673,6 +653,23 @@
         "FashionUnited"
       ],
       "score": 2
+    },
+    {
+      "id": "a031e68c533c",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "CISA sets Jan. 3 emergency deadline for HaloPSA Halo2Shell zero-day",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0ZWZ3p1a1BfRXJGeVRPMVBzTHpzLXhzZjFlMTJNSGg0a1VqdVNBbElFRlpfR240bUhDOUxpTk1Mc2NGVjVwLWx2OHFtV3lGNE5tOW1SYTc0TmMzMjJUSUdYV0NsVWI0TElxdmNMcFpralc2aXVXejRMNHhPOVUzMWs5bVE1R1BRRmdlSkctbEQ?oc=5",
+      "source": "MLQ.ai",
+      "publishedAt": "2027-01-01T13:24:02.000Z",
+      "latestAt": "2027-01-01T18:55:44.000Z",
+      "firstSeenAt": "2027-01-01T13:36:21.277Z",
+      "outlets": 2,
+      "outletNames": [
+        "MLQ.ai",
+        "Howl.Link"
+      ],
+      "score": 1.99
     },
     {
       "id": "d0dd2f9186d5",
@@ -894,23 +891,6 @@
         "AOL.com"
       ],
       "score": 2.01
-    },
-    {
-      "id": "a031e68c533c",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "CISA sets Jan. 3 emergency deadline for HaloPSA Halo2Shell zero-day",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0ZWZ3p1a1BfRXJGeVRPMVBzTHpzLXhzZjFlMTJNSGg0a1VqdVNBbElFRlpfR240bUhDOUxpTk1Mc2NGVjVwLWx2OHFtV3lGNE5tOW1SYTc0TmMzMjJUSUdYV0NsVWI0TElxdmNMcFpralc2aXVXejRMNHhPOVUzMWs5bVE1R1BRRmdlSkctbEQ?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2027-01-01T13:24:02.000Z",
-      "latestAt": "2027-01-01T18:55:44.000Z",
-      "firstSeenAt": "2027-01-01T13:36:21.277Z",
-      "outlets": 2,
-      "outletNames": [
-        "MLQ.ai",
-        "Howl.Link"
-      ],
-      "score": 1.99
     },
     {
       "id": "6dcf7db21f0b",
@@ -1417,6 +1397,22 @@
         "GB News"
       ],
       "score": 1.03
+    },
+    {
+      "id": "2d0e259caf77",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Banks’ new No. 1 priority: Keeping hackers out, whatever it costs",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFozdlBxbjVIelZicVh2bE1rVXJ4TUdhU0dvZlU1ZWRNSVlySEMtMUlFUEZ0TTB1Y2g2TXB1b3luZWhndmVGcnB4VTNFWk9tODRKczRNNmZZZjd1NkVUc1lwVDdkWE1IRjBjNWpEby0xdWNrcUJlV016WEhUU2xvRmhqZTIydVE?oc=5",
+      "source": "ARYnews.tv",
+      "publishedAt": "2027-01-02T05:16:07.000Z",
+      "latestAt": "2027-01-02T05:16:07.000Z",
+      "firstSeenAt": "2027-01-02T05:23:33.315Z",
+      "outlets": 1,
+      "outletNames": [
+        "ARYnews.tv"
+      ],
+      "score": 1
     },
     {
       "id": "bdbd644b7529",
