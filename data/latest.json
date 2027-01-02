@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-02T17:10:18.491Z",
+  "buildTime": "2027-01-02T17:25:41.836Z",
   "etDate": "2027-01-02",
-  "etStamp": "2027-01-02 12:10 ET",
+  "etStamp": "2027-01-02 12:25 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,13 +40,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 979,
-  "lastSuccessAt": "2027-01-02T17:10:18.491Z",
+  "headlinesRead": 300,
+  "lastSuccessAt": "2027-01-02T17:25:41.836Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 12,
+    "flights": 13,
     "hacks": 49,
-    "grid": 13,
+    "grid": 12,
     "earth": 4,
     "germs": 4,
     "weather": 5,
@@ -173,81 +173,80 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 707,
-      "error": null,
-      "lastOkAt": "2027-01-02T17:10:18.491Z"
+      "count": 10,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 2 of 26 queries)",
+      "lastOkAt": "2027-01-02T17:25:41.836Z"
     },
     "bing": {
       "ok": true,
-      "count": 234,
-      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
-      "lastOkAt": "2027-01-02T17:10:18.491Z"
+      "count": 252,
+      "error": null,
+      "lastOkAt": "2027-01-02T17:25:41.836Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "timeout",
       "lastOkAt": "2027-01-02T13:54:51.263Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2027-01-02T17:10:18.491Z"
+      "lastOkAt": "2027-01-02T17:25:41.836Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T17:10:18.491Z"
+      "lastOkAt": "2027-01-02T17:25:41.836Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T17:10:18.491Z"
+      "lastOkAt": "2027-01-02T17:25:41.836Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T17:10:18.491Z"
+      "lastOkAt": "2027-01-02T17:25:41.836Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T17:10:18.491Z"
+      "lastOkAt": "2027-01-02T17:25:41.836Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T17:10:18.491Z"
+      "lastOkAt": "2027-01-02T17:25:41.836Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T16:25:12.009Z",
-      "skipped": "interval"
+      "lastOkAt": "2027-01-02T17:25:41.836Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T17:10:18.491Z"
+      "lastOkAt": "2027-01-02T17:25:41.836Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T17:10:18.491Z"
+      "lastOkAt": "2027-01-02T17:25:41.836Z"
     }
   },
   "stories": [
@@ -647,23 +646,6 @@
       "score": 1.68
     },
     {
-      "id": "b86f707be6a6",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Tens of thousands left without power as extremely dangerous storm batters California",
-      "url": "https://www.msn.com/en-us/weather/general/tens-of-thousands-left-without-power-as-extremely-dangerous-storm-batters-california/ar-AA2kMvCh",
-      "source": "New York Post on MSN",
-      "publishedAt": "2027-01-01T17:21:50.000Z",
-      "latestAt": "2027-01-02T03:01:00.000Z",
-      "firstSeenAt": "2027-01-02T05:08:32.484Z",
-      "outlets": 2,
-      "outletNames": [
-        "New York Post",
-        "AOL.co.uk"
-      ],
-      "score": 1.61
-    },
-    {
       "id": "8e5ebd2e709b",
       "cat": "grid",
       "kind": "news",
@@ -778,6 +760,22 @@
         "wach.com"
       ],
       "score": 1.19
+    },
+    {
+      "id": "f5b30dba85d1",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Nationwide blackouts could last up to FIVE days and cost £13billion",
+      "url": "https://www.investmentwatchblog.com/nationwide-blackouts-could-last-up-to-five-days-and-cost-13billion/",
+      "source": "investmentwatchblog.com",
+      "publishedAt": "2027-01-01T18:45:00.000Z",
+      "latestAt": "2027-01-01T18:45:00.000Z",
+      "firstSeenAt": "2027-01-02T11:09:25.506Z",
+      "outlets": 1,
+      "outletNames": [
+        "investmentwatchblog.com"
+      ],
+      "score": 1.02
     },
     {
       "id": "ba6821333b68",
@@ -997,6 +995,22 @@
       "score": 1.33
     },
     {
+      "id": "af64c168cc57",
+      "cat": "flights",
+      "kind": "news",
+      "title": "All flights grounded: Stuck in total airport chaos! ️",
+      "url": "https://www.msn.com/en-us/news/other/all-flights-grounded-stuck-in-total-airport-chaos-%EF%B8%8F/vi-AA2kO9Wi",
+      "source": "Deer Meat for Dinner on MSN",
+      "publishedAt": "2027-01-02T09:06:36.000Z",
+      "latestAt": "2027-01-02T09:06:36.000Z",
+      "firstSeenAt": "2027-01-02T17:25:41.836Z",
+      "outlets": 1,
+      "outletNames": [
+        "Deer Meat for Dinner on MSN"
+      ],
+      "score": 1.21
+    },
+    {
       "id": "90d1e3dddbc8",
       "cat": "hacks",
       "kind": "news",
@@ -1059,22 +1073,6 @@
         "BleepingComputer"
       ],
       "score": 1.09
-    },
-    {
-      "id": "f5b30dba85d1",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Nationwide blackouts could last up to FIVE days and cost £13billion",
-      "url": "https://www.investmentwatchblog.com/nationwide-blackouts-could-last-up-to-five-days-and-cost-13billion/",
-      "source": "investmentwatchblog.com",
-      "publishedAt": "2027-01-01T18:45:00.000Z",
-      "latestAt": "2027-01-01T18:45:00.000Z",
-      "firstSeenAt": "2027-01-02T11:09:25.506Z",
-      "outlets": 1,
-      "outletNames": [
-        "investmentwatchblog.com"
-      ],
-      "score": 1.02
     },
     {
       "id": "e89ae63b2e5d",
