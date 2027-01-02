@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-02T14:10:17.054Z",
+  "buildTime": "2027-01-02T14:24:57.016Z",
   "etDate": "2027-01-02",
-  "etStamp": "2027-01-02 09:10 ET",
+  "etStamp": "2027-01-02 09:24 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -40,8 +40,8 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1004,
-  "lastSuccessAt": "2027-01-02T14:10:17.054Z",
+  "headlinesRead": 295,
+  "lastSuccessAt": "2027-01-02T14:24:57.016Z",
   "rollingFallback": false,
   "cats": {
     "flights": 16,
@@ -157,97 +157,95 @@
     },
     "auto": {
       "checked": true,
-      "via": "google-top-stories",
+      "via": "bbc-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 2,
+      "matched": 0,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": [
-        "1 killed in Dubai amid Iranian attack; IRGC says it targeted US Navy’s Fifth Fleet in Bahrain",
-        "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days"
-      ]
+      "matches": []
     },
     "holdUntil": null,
     "reason": null
   },
   "x": {
     "enabled": true,
-    "skipped": null
+    "skipped": "interval"
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 727,
-      "error": null,
-      "lastOkAt": "2027-01-02T14:10:17.054Z"
+      "count": 18,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 3 of 26 queries)",
+      "lastOkAt": "2027-01-02T14:24:57.016Z"
     },
     "bing": {
       "ok": true,
-      "count": 243,
+      "count": 242,
       "error": null,
-      "lastOkAt": "2027-01-02T14:10:17.054Z"
+      "lastOkAt": "2027-01-02T14:24:57.016Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "rate limited (HTTP 429)",
       "lastOkAt": "2027-01-02T13:54:51.263Z"
     },
     "hn": {
       "ok": true,
       "count": 6,
       "error": null,
-      "lastOkAt": "2027-01-02T14:10:17.054Z"
+      "lastOkAt": "2027-01-02T14:24:57.016Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T14:10:17.054Z"
+      "lastOkAt": "2027-01-02T14:24:57.016Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T14:10:17.054Z"
+      "lastOkAt": "2027-01-02T14:24:57.016Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T14:10:17.054Z"
+      "lastOkAt": "2027-01-02T14:24:57.016Z"
     },
     "faa": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T14:10:17.054Z"
+      "lastOkAt": "2027-01-02T14:24:57.016Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T14:10:17.054Z"
+      "lastOkAt": "2027-01-02T14:24:57.016Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T14:10:17.054Z"
+      "lastOkAt": "2027-01-02T14:10:17.054Z",
+      "skipped": "interval"
     },
     "trends": {
       "ok": true,
-      "count": 28,
+      "count": 29,
       "error": null,
-      "lastOkAt": "2027-01-02T14:10:17.054Z"
+      "lastOkAt": "2027-01-02T14:24:57.016Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T14:10:17.054Z"
+      "lastOkAt": "2027-01-02T14:24:57.016Z"
     }
   },
   "stories": [
@@ -837,6 +835,23 @@
       "score": 1
     },
     {
+      "id": "cf5317b47d82",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Flights grounded, airports disrupted: Middle East strikes send global air travel into chaos",
+      "url": "https://www.msn.com/en-za/news/other/flights-grounded-airports-disrupted-middle-east-strikes-send-global-air-travel-into-chaos/ar-AA2kNkoU",
+      "source": "IOL on MSN",
+      "publishedAt": "2027-01-02T05:21:15.000Z",
+      "latestAt": "2027-01-02T13:15:12.000Z",
+      "firstSeenAt": "2027-01-02T13:24:45.320Z",
+      "outlets": 2,
+      "outletNames": [
+        "Post",
+        "IOL on MSN"
+      ],
+      "score": 2.42
+    },
+    {
       "id": "f03441e392f4",
       "cat": "flights",
       "kind": "news",
@@ -1008,22 +1023,6 @@
         "NewsBreak: Local News & Alerts"
       ],
       "score": 1.51
-    },
-    {
-      "id": "cf5317b47d82",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Flights grounded, airports disrupted: Middle East strikes send global air travel into chaos",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaS1XWUlCbWJjYXZVSFFZNUVUNnlzendUcUwyTUw3VmFUbXcxdi1aZG1EWDRtaW9mMEVkdkhqRS1zNkkxQ2UwTGd3MUwwZjZoaVNBSTVXQjhRVlpmdjdOSFNNU2pHMHMxYjFPa1B4dXlRSDZoYnREVmRrWFktTDRMTWJmZXVXZnlLeF9SbzBEWUhRaUp6T1RkRE1wRlpSb3dJcWNhWVVfWFJHYjNxUW9yZkY5dVhKU1p0NTRwVE9iRE5TdzlDakNNR1ZPRmpiNERheFE?oc=5",
-      "source": "Post",
-      "publishedAt": "2027-01-02T13:15:12.000Z",
-      "latestAt": "2027-01-02T13:15:12.000Z",
-      "firstSeenAt": "2027-01-02T13:24:45.320Z",
-      "outlets": 1,
-      "outletNames": [
-        "Post"
-      ],
-      "score": 1.4
     },
     {
       "id": "71c8eec9c297",
