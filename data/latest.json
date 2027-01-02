@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-02T04:53:30.033Z",
-  "etDate": "2027-01-01",
-  "etStamp": "2027-01-01 23:53 ET",
+  "buildTime": "2027-01-02T05:08:32.484Z",
+  "etDate": "2027-01-02",
+  "etStamp": "2027-01-02 00:08 ET",
   "score": 54,
   "fired": [
     "flights",
@@ -21,17 +21,16 @@
       "points": 6
     }
   ],
-  "change": -6,
+  "change": 0,
   "yesterday": {
-    "date": "2026-12-31",
-    "score": 60,
+    "date": "2027-01-01",
+    "score": 54,
     "fired": [
       "flights",
       "hacks",
       "internet",
+      "sun",
       "earth",
-      "markets",
-      "ai",
       "grid",
       "germs",
       "weather"
@@ -41,14 +40,14 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1003,
-  "lastSuccessAt": "2027-01-02T04:53:30.033Z",
+  "headlinesRead": 1001,
+  "lastSuccessAt": "2027-01-02T05:08:32.484Z",
   "rollingFallback": false,
   "cats": {
     "flights": 13,
-    "grid": 11,
+    "grid": 12,
     "weather": 16,
-    "hacks": 38,
+    "hacks": 37,
     "earth": 6,
     "germs": 4,
     "sun": 2,
@@ -82,7 +81,13 @@
       "upcoming": true
     },
     "faa": {
-      "groundStops": [],
+      "groundStops": [
+        {
+          "airport": "SAN",
+          "hub": true,
+          "reason": "wind"
+        }
+      ],
       "nationwide": false,
       "groundDelays": 2,
       "closures": 2,
@@ -162,11 +167,12 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 1,
+      "matched": 2,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
       "matches": [
+        "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
         "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18"
       ]
     },
@@ -175,84 +181,106 @@
   },
   "x": {
     "enabled": true,
-    "skipped": "interval"
+    "skipped": null
   },
   "sources": {
     "google": {
       "ok": true,
-      "count": 713,
+      "count": 711,
       "error": null,
-      "lastOkAt": "2027-01-02T04:53:30.033Z"
+      "lastOkAt": "2027-01-02T05:08:32.484Z"
     },
     "bing": {
       "ok": true,
       "count": 252,
       "error": null,
-      "lastOkAt": "2027-01-02T04:53:30.033Z"
+      "lastOkAt": "2027-01-02T05:08:32.484Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "timeout",
       "lastOkAt": "2027-01-01T22:19:04.201Z"
     },
     "hn": {
       "ok": true,
       "count": 8,
       "error": null,
-      "lastOkAt": "2027-01-02T04:53:30.033Z"
+      "lastOkAt": "2027-01-02T05:08:32.484Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T04:53:30.033Z"
+      "lastOkAt": "2027-01-02T05:08:32.484Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T04:53:30.033Z"
+      "lastOkAt": "2027-01-02T05:08:32.484Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T04:53:30.033Z"
+      "lastOkAt": "2027-01-02T05:08:32.484Z"
     },
     "faa": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2027-01-02T04:53:30.033Z"
+      "lastOkAt": "2027-01-02T05:08:32.484Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T04:53:30.033Z"
+      "lastOkAt": "2027-01-02T05:08:32.484Z"
     },
     "x": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T04:08:27.265Z",
-      "skipped": "interval"
+      "lastOkAt": "2027-01-02T05:08:32.484Z"
     },
     "trends": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T04:53:30.033Z"
+      "lastOkAt": "2027-01-02T05:08:32.484Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T04:53:30.033Z"
+      "lastOkAt": "2027-01-02T05:08:32.484Z"
     }
   },
   "stories": [
+    {
+      "id": "sig:faa-stop:SAN:2027-01-02",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at SAN (wind)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2027-01-02T05:08:32.484Z",
+      "latestAt": "2027-01-02T05:08:32.484Z",
+      "firstSeenAt": "2027-01-02T05:08:32.484Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "SAN",
+        "hub": true,
+        "nationwide": false,
+        "reason": "wind"
+      }
+    },
     {
       "id": "sig:faa-stop:FLL:2027-01-01",
       "cat": "flights",
@@ -297,29 +325,6 @@
         "hub": true,
         "nationwide": false,
         "reason": "thunderstorms"
-      }
-    },
-    {
-      "id": "sig:faa-stop:LAS:2027-01-01",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at LAS (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2027-01-01T15:36:39.173Z",
-      "latestAt": "2027-01-01T15:36:39.173Z",
-      "firstSeenAt": "2027-01-01T15:36:39.173Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 4.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "LAS",
-        "hub": true,
-        "nationwide": false,
-        "reason": "low ceilings"
       }
     },
     {
@@ -515,6 +520,29 @@
       "score": 2.21
     },
     {
+      "id": "sig:faa-stop:LAS:2027-01-01",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at LAS (low ceilings)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2027-01-01T15:36:39.173Z",
+      "latestAt": "2027-01-01T15:36:39.173Z",
+      "firstSeenAt": "2027-01-01T15:36:39.173Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 4.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "LAS",
+        "hub": true,
+        "nationwide": false,
+        "reason": "low ceilings"
+      }
+    },
+    {
       "id": "sig:faa-stop:IAH:2027-01-01",
       "cat": "flights",
       "kind": "signal",
@@ -547,7 +575,7 @@
       "publishedAt": "2027-01-02T02:50:34.000Z",
       "latestAt": "2027-01-02T04:12:36.000Z",
       "firstSeenAt": "2027-01-02T04:08:27.265Z",
-      "outlets": 7,
+      "outlets": 8,
       "outletNames": [
         "KOKI FOX 23",
         "WSYX",
@@ -555,32 +583,10 @@
         "WCTI",
         "WPEC",
         "KSNV",
-        "WJAR"
+        "WJAR",
+        "WBMA"
       ],
-      "score": 3.72
-    },
-    {
-      "id": "sig:faa-stop:BZN:2027-01-01",
-      "cat": "flights",
-      "kind": "signal",
-      "title": "FAA ground stop at BZN (low ceilings)",
-      "url": "https://nasstatus.faa.gov/",
-      "source": "FAA",
-      "publishedAt": "2027-01-01T18:52:04.462Z",
-      "latestAt": "2027-01-01T18:52:04.462Z",
-      "firstSeenAt": "2027-01-01T18:52:04.462Z",
-      "outlets": 1,
-      "outletNames": [
-        "FAA"
-      ],
-      "score": 3.5,
-      "signal": {
-        "type": "faa-ground-stop",
-        "airport": "BZN",
-        "hub": false,
-        "nationwide": false,
-        "reason": "low ceilings"
-      }
+      "score": 3.91
     },
     {
       "id": "711a4ada6666",
@@ -849,6 +855,29 @@
       "score": 1.34
     },
     {
+      "id": "sig:faa-stop:BZN:2027-01-01",
+      "cat": "flights",
+      "kind": "signal",
+      "title": "FAA ground stop at BZN (low ceilings)",
+      "url": "https://nasstatus.faa.gov/",
+      "source": "FAA",
+      "publishedAt": "2027-01-01T18:52:04.462Z",
+      "latestAt": "2027-01-01T18:52:04.462Z",
+      "firstSeenAt": "2027-01-01T18:52:04.462Z",
+      "outlets": 1,
+      "outletNames": [
+        "FAA"
+      ],
+      "score": 3.5,
+      "signal": {
+        "type": "faa-ground-stop",
+        "airport": "BZN",
+        "hub": false,
+        "nationwide": false,
+        "reason": "low ceilings"
+      }
+    },
+    {
       "id": "f03441e392f4",
       "cat": "flights",
       "kind": "news",
@@ -916,6 +945,23 @@
         "NewsNation"
       ],
       "score": 1.97
+    },
+    {
+      "id": "b86f707be6a6",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Tens of thousands left without power as extremely dangerous storm batters California",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYXVaOUdQMTRBOVhRaE5scHVvbFlsN3dfTEljdTR3TUhYLU1XVUVqd0JCX3o2cXhDWnNlNkFsMnhiVk1fQmRLTUxhZ2RaeU40b1czRGNGNV9rbUczWmlEOWJQdWRMVGpRRm9sZEdUVWZJVzlfMWNIVlNhb1dSUDdEWDdnbzc4aVhLRTBsQ2xKRHF0MnNOb3dpUHE5bWlBNnd6VlZaMVJpS0JjX3JHclpNZVlxdEM?oc=5",
+      "source": "New York Post",
+      "publishedAt": "2027-01-02T01:21:00.000Z",
+      "latestAt": "2027-01-02T01:27:00.000Z",
+      "firstSeenAt": "2027-01-02T05:08:32.484Z",
+      "outlets": 2,
+      "outletNames": [
+        "New York Post",
+        "AOL.co.uk"
+      ],
+      "score": 1.87
     },
     {
       "id": "66b8f653167b",
@@ -1373,6 +1419,22 @@
       "score": 1.03
     },
     {
+      "id": "bdbd644b7529",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Hackers Take Over Nicaragua's Pro-Government El 19 Digital With Threat to Ortega and Murillo",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmJ6aHFVUERwU3E5YnBsOWdlWEFsbHhvNGNmVlRlYWNpSnU0dVZrTUNuZ0wzZmw5RFBQZmwzaGJQeURFaHVSTno4SW94NWw5OG9WeGQ3b25JZW9EMWYtUnlXNFpZT2hPMTU3TFhlQTdENXBuMk9XaXktWl9sR3JxTFQzc0U4bTR0N1FF?oc=5",
+      "source": "Latin Times",
+      "publishedAt": "2027-01-02T04:56:41.000Z",
+      "latestAt": "2027-01-02T04:56:41.000Z",
+      "firstSeenAt": "2027-01-02T05:08:32.484Z",
+      "outlets": 1,
+      "outletNames": [
+        "Latin Times"
+      ],
+      "score": 1
+    },
+    {
       "id": "38056cc0f5a1",
       "cat": "earth",
       "kind": "news",
@@ -1801,22 +1863,6 @@
       "score": 0.99
     },
     {
-      "id": "635ffc99413e",
-      "cat": "flights",
-      "kind": "news",
-      "title": "Fort Lauderdale Airport: JetBlue Ground Stop Extended to 10:30 PM, but Fewer Flights Are Covered",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVdUZzR0WkdKcTZNSkMxM2ZDZlNLaE95RXo5MDVMN2YzUFY4UzgtcU5YbTgtTmZjdHpOaXNTNFRUS05VZzZocF92OWthWTJRcjlBV1NuTzVJTDNOSFA3R2FZTjRELU04Uldaem1LZ18xc3NaZGx3X0xkV3F4Y3ZqaGxfTmp4VzczOFdfSHgyRWtPVkgteHNPMlVxXzhnangxNTUyT053T0ZaOUwxcE1ybExiOXNSVnNZS2ZudFdpODNGNTdoOHZ3?oc=5",
-      "source": "gadget.qoo10.co.id",
-      "publishedAt": "2027-01-02T02:26:16.000Z",
-      "latestAt": "2027-01-02T02:26:16.000Z",
-      "firstSeenAt": "2027-01-02T02:46:32.891Z",
-      "outlets": 1,
-      "outletNames": [
-        "gadget.qoo10.co.id"
-      ],
-      "score": 0.99
-    },
-    {
       "id": "c06c90a4c3bc",
       "cat": "markets",
       "kind": "news",
@@ -1863,38 +1909,6 @@
         "CTV News"
       ],
       "score": 0.97
-    },
-    {
-      "id": "e59f8cdc3600",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Seville venue warns ticket holders about refund scams after Vivaticket cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ySVhURzQwNzlfZUN2YmR4UExzeU83OFN5WWtFS25WeHMtNHVkY3kwd2FDa212Q203ckV2dExKRGRRTDR3ekIycmg1blVKRTU5UVJ5ZGJ5aGp5SWJoVEVKc0hxdmROeURUMl9uOFFybEc3cEhXa0ozSV9pZ2N5Vlk?oc=5",
-      "source": "Hacked.com",
-      "publishedAt": "2027-01-02T02:43:06.000Z",
-      "latestAt": "2027-01-02T02:43:06.000Z",
-      "firstSeenAt": "2027-01-02T04:53:30.033Z",
-      "outlets": 1,
-      "outletNames": [
-        "Hacked.com"
-      ],
-      "score": 0.96
-    },
-    {
-      "id": "a46884c6606b",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Italy received more data breach reports in two months than in all of 2025",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hNGhPZzAtaHJRaXVqR0c1Q0RSc1RjM3FmemsydmFlRXBfY1JHbVQ5SkVIRDB3c2hVYXJ6SGNBR1pUQ1hOOXFETHRYQ1lqbnprbTlYUGF5Z2VCUExsWVllSnpJRGtQUlhOMFlKSEdCdHVhX29D?oc=5",
-      "source": "Hacked.com",
-      "publishedAt": "2027-01-02T02:43:05.000Z",
-      "latestAt": "2027-01-02T02:43:05.000Z",
-      "firstSeenAt": "2027-01-02T04:53:30.033Z",
-      "outlets": 1,
-      "outletNames": [
-        "Hacked.com"
-      ],
-      "score": 0.96
     },
     {
       "id": "80ee309ade86",
