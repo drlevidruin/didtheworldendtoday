@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-02T00:22:55.198Z",
+  "buildTime": "2027-01-02T00:37:55.614Z",
   "etDate": "2027-01-01",
-  "etStamp": "2027-01-01 19:22 ET",
+  "etStamp": "2027-01-01 19:37 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -42,17 +42,17 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 1009,
-  "lastSuccessAt": "2027-01-02T00:22:55.198Z",
+  "headlinesRead": 416,
+  "lastSuccessAt": "2027-01-02T00:37:55.614Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 12,
+    "flights": 11,
     "grid": 11,
     "weather": 13,
     "hacks": 40,
-    "earth": 4,
-    "germs": 4,
-    "internet": 6,
+    "earth": 5,
+    "germs": 2,
+    "internet": 8,
     "sun": 2,
     "markets": 4,
     "animals": 2,
@@ -88,11 +88,6 @@
           "airport": "FLL",
           "hub": true,
           "reason": "other"
-        },
-        {
-          "airport": "BZN",
-          "hub": false,
-          "reason": "low visibility"
         }
       ],
       "nationwide": false,
@@ -174,11 +169,13 @@
       "via": "google-top-stories",
       "error": null,
       "headlines": 30,
-      "matched": 0,
+      "matched": 1,
       "tripAt": 3,
       "tripped": false,
       "reason": null,
-      "matches": []
+      "matches": [
+        "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza"
+      ]
     },
     "holdUntil": null,
     "reason": null
@@ -190,57 +187,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 721,
-      "error": null,
-      "lastOkAt": "2027-01-02T00:22:55.198Z"
+      "count": 127,
+      "error": "1 of 26 queries failed: HTTP 429 (blocked after 9 of 26 queries)",
+      "lastOkAt": "2027-01-02T00:37:55.614Z"
     },
     "bing": {
       "ok": true,
-      "count": 249,
+      "count": 250,
       "error": null,
-      "lastOkAt": "2027-01-02T00:22:55.198Z"
+      "lastOkAt": "2027-01-02T00:37:55.614Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2027-01-01T22:19:04.201Z"
     },
     "hn": {
       "ok": true,
       "count": 9,
       "error": null,
-      "lastOkAt": "2027-01-02T00:22:55.198Z"
+      "lastOkAt": "2027-01-02T00:37:55.614Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T00:22:55.198Z"
+      "lastOkAt": "2027-01-02T00:37:55.614Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T00:22:55.198Z"
+      "lastOkAt": "2027-01-02T00:37:55.614Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T00:22:55.198Z"
+      "lastOkAt": "2027-01-02T00:37:55.614Z"
     },
     "faa": {
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null,
-      "lastOkAt": "2027-01-02T00:22:55.198Z"
+      "lastOkAt": "2027-01-02T00:37:55.614Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T00:22:55.198Z"
+      "lastOkAt": "2027-01-02T00:37:55.614Z"
     },
     "x": {
       "ok": true,
@@ -253,13 +250,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T00:22:55.198Z"
+      "lastOkAt": "2027-01-02T00:37:55.614Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T00:22:55.198Z"
+      "lastOkAt": "2027-01-02T00:37:55.614Z"
     }
   },
   "stories": [
@@ -718,24 +715,6 @@
       "score": 1.95
     },
     {
-      "id": "6d708559c69f",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Bird flu confirmed at commercial poultry farm, backyard flock in Arkansas",
-      "url": "https://www.ktlo.com/2027/01/01/bird-flu-confirmed-at-commercial-poultry-farm-backyard-flock-in-arkansas/",
-      "source": "KTLO",
-      "publishedAt": "2027-01-01T00:30:18.000Z",
-      "latestAt": "2027-01-01T15:52:15.000Z",
-      "firstSeenAt": "2027-01-01T16:06:42.740Z",
-      "outlets": 3,
-      "outletNames": [
-        "5newsonline.com",
-        "KTLO",
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.91
-    },
-    {
       "id": "0f6889061b9e",
       "cat": "germs",
       "kind": "news",
@@ -825,24 +804,6 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
-      "id": "5318b41dd12c",
-      "cat": "germs",
-      "kind": "news",
-      "title": "Costco Recalls Meatballs in 12 States Due to Possible Hard Plastic Contamination",
-      "url": "https://www.yahoo.com/news/us/articles/costco-recalls-meatballs-12-states-182519077.html",
-      "source": "Yahoo",
-      "publishedAt": "2027-01-01T00:32:09.000Z",
-      "latestAt": "2027-01-01T18:25:19.000Z",
-      "firstSeenAt": "2027-01-01T22:07:35.529Z",
-      "outlets": 3,
-      "outletNames": [
-        "www.suaralandak.co.id",
-        "Yahoo",
-        "Parade Magazine"
-      ],
-      "score": 1.65
-    },
-    {
       "id": "bd2d0bce9249",
       "cat": "weather",
       "kind": "news",
@@ -859,6 +820,39 @@
       "score": 1.38,
       "quiet": true,
       "quietReason": "headline mentions tornadoes"
+    },
+    {
+      "id": "a10898814014",
+      "cat": "internet",
+      "kind": "news",
+      "title": "AWS growth offsets outage risk, but massive severanc",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNclZzbWJlNUJLTU8xcHBnYm10ekcxS0NhR2pOSDlNMmtOYWFxR3JDdTVadlJScEV5dVJLLWg3dzJadDhsRGNsSy0zSWhwSWpDdndGUDhLenVVaTAwMlRaQldoTlZIOGtlTHQ2ZTNOd2FEV0dGNzdvRzV6SDEtTFZEaGFTWGROS3BSUmhwZXBBVTdCTkl2eEpNTml5M3RpcURoYzllV0VhZUtKdXBSX1BBWFZxaVdoSnVUaGxYU3lDd25oRUFZQVozR3hYOVVYZWs0NUFDUWo3cjk5RE1pXzAzNE5ORC1xai1OYmY1Rk9BbTFiYjk0czNyNDJLSnB5VGFoNXV0dHJZalBLeDlqeWZJWlRkSEw1ejJDeEVXUnE3aWtBOVh2M0QyamlISXM2LXVZR014cU5LMWZqYmYtaWVJNGMyZGhxc1FZeFhodVVnc1d6VjUtM0ZWTENOelU?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2027-01-01T17:42:36.000Z",
+      "latestAt": "2027-01-01T17:42:36.000Z",
+      "firstSeenAt": "2027-01-01T20:22:20.285Z",
+      "outlets": 1,
+      "outletNames": [
+        "NewsBreak: Local News & Alerts"
+      ],
+      "score": 1.34
+    },
+    {
+      "id": "1474f6e303bb",
+      "cat": "earth",
+      "kind": "news",
+      "title": "NCM records 2.8-magnitude earthquake in Ghuwaifat",
+      "url": "https://www.wam.ae/en/article/18nmp7g-ncm-records-28-magnitude-earthquake-ghuwaifat",
+      "source": "Emirates News Agency",
+      "publishedAt": "2027-01-01T02:00:00.000Z",
+      "latestAt": "2027-01-01T22:00:04.000Z",
+      "firstSeenAt": "2027-01-01T22:07:35.529Z",
+      "outlets": 2,
+      "outletNames": [
+        "UrduPoint",
+        "Emirates News Agency"
+      ],
+      "score": 1.33
     },
     {
       "id": "a031e68c533c",
@@ -1202,39 +1196,6 @@
       "quietReason": "headline mentions tornadoes"
     },
     {
-      "id": "a10898814014",
-      "cat": "internet",
-      "kind": "news",
-      "title": "AWS growth offsets outage risk, but massive severanc",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNclZzbWJlNUJLTU8xcHBnYm10ekcxS0NhR2pOSDlNMmtOYWFxR3JDdTVadlJScEV5dVJLLWg3dzJadDhsRGNsSy0zSWhwSWpDdndGUDhLenVVaTAwMlRaQldoTlZIOGtlTHQ2ZTNOd2FEV0dGNzdvRzV6SDEtTFZEaGFTWGROS3BSUmhwZXBBVTdCTkl2eEpNTml5M3RpcURoYzllV0VhZUtKdXBSX1BBWFZxaVdoSnVUaGxYU3lDd25oRUFZQVozR3hYOVVYZWs0NUFDUWo3cjk5RE1pXzAzNE5ORC1xai1OYmY1Rk9BbTFiYjk0czNyNDJLSnB5VGFoNXV0dHJZalBLeDlqeWZJWlRkSEw1ejJDeEVXUnE3aWtBOVh2M0QyamlISXM2LXVZR014cU5LMWZqYmYtaWVJNGMyZGhxc1FZeFhodVVnc1d6VjUtM0ZWTENOelU?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "publishedAt": "2027-01-01T17:42:36.000Z",
-      "latestAt": "2027-01-01T17:42:36.000Z",
-      "firstSeenAt": "2027-01-01T20:22:20.285Z",
-      "outlets": 1,
-      "outletNames": [
-        "NewsBreak: Local News & Alerts"
-      ],
-      "score": 1.34
-    },
-    {
-      "id": "1474f6e303bb",
-      "cat": "earth",
-      "kind": "news",
-      "title": "NCM records 2.8-magnitude earthquake in Ghuwaifat",
-      "url": "https://www.wam.ae/en/article/18nmp7g-ncm-records-28-magnitude-earthquake-ghuwaifat",
-      "source": "Emirates News Agency",
-      "publishedAt": "2027-01-01T02:00:00.000Z",
-      "latestAt": "2027-01-01T22:00:04.000Z",
-      "firstSeenAt": "2027-01-01T22:07:35.529Z",
-      "outlets": 2,
-      "outletNames": [
-        "UrduPoint",
-        "Emirates News Agency"
-      ],
-      "score": 1.33
-    },
-    {
       "id": "b92d0f993b95",
       "cat": "flights",
       "kind": "news",
@@ -1251,22 +1212,6 @@
       ],
       "trending": 2000,
       "trendTerm": "fort lauderdale airport",
-      "score": 1.3
-    },
-    {
-      "id": "645c1ca57fd1",
-      "cat": "flights",
-      "kind": "news",
-      "title": "FAA halts router installation following nationwide ground stop, root cause of issue unknown",
-      "url": "https://news.google.com/rss/articles/CBMitghBVV95cUxPakxXZ2Y1c3BmZkphZzBxU3hKTXhUQklUbmRFMWxTUXVWUWo3MEt4dHNrZk14aG5iVVc3bXRPaDNWYl92ZnRBSzRMY1E5MW1RUkVLdlIxaXBJWUJpVmNUN2JucVU5QWc0N0dCeHFCWXgxTFNWX3VydjdCd0o1OVNuTnpqUHNRSjZtZEpBY3l2WG9veDJJRU8ya193UlRwYlpqci1UUml5YUl0WWxxdEI5SU1uQ0ZwMHl5U0NXSkt5cVMxNXZVVDFGdll0VEVNUEV4SFl1OExJWFlaNnBHcnRvS09VUkpIV3BZVUJWNk9UZndqaldqUmxPZEZXRmhsSXhoTTV0UGZ4MEZEMTFpWFNHaWNHWkp1YXRRZmtBWl93NHduQWl0c2JBWU1sWTZmNDIyRVhYR2Q5RWcwYTJEc25TNVpoLTR6SFlEWVhtVUw0MjFxZ3lINlFwUjM1cVBkYU1kR1BXSThWa2dLcDRWc2lPSHJJUTBIdUJzalc0aTJzUF9GekJ4Wjk4VWkzUGpYZjdGR3FvMlRZbnJYVU5zLXBCSFBlUUVRWTJqZEJxb0xsWThWenk3ZFk1eTNFeDJPbzc1N0FOdXRDSmk5dGJmOXBIZ0hUYlVUbkUzMkY2TktmYkVpeDVhSkFnMHExNWNqaGczX2sxb29Pdmw2NHFaQmx0ZzR0NHdqWF9KV1IxSnktTlRYMDRwY0h1NHpsamt1NkZJTzNWY2xENGVpUUlOVno3S3V1aWJpeVZhQ09VVVJzLXVKbGY2UG00RFBPR1lHNEpuNnVxSERNclFXaEhTS1ZyZDUxVDU5UXVOdlhzLTJWS3NjQTd0U0tMRjBzM0htTVJyRWk0S0tNRTVXekpuRVJ2V2g1TXRfQ3dKbFc2T1kyR1pWUVNwNXJYTjdYdm1uSUc2cE9ILWlSRWxTSkk5TG1wZTk5bFViZVp6Z3ZXeS1LRm1acWJycXBxeHZaNUVTZk15R240VGhmdFAxa2xYakFkbERIcWJOaGlFZWtqZDFYamY2V3RzcHNDV1U4em5CT2d0TW00cnVydVJtUXB2Y3I5U2xkOFBLTTRubUlJZm80czE1b3MteGZrNmFsSDhXTjRfRk9DUWZBaFctYlNuV2VVT1VoUTJUSlFKMllhekw1UXQtczVLZUJFazZ2dXRMQ0hXbkl4eHVFM0Vaal9XTU5vSERxTzE2cTZDX2x4Y0Q3MUhmd3RMVWVkNWQtMkVoVHExUVhsYlVDNTNRSC1OaFBKc3Q0NjZHQ094dGF6cXFoQTZJWlZUQUw1Tlc3bjA1bWpwQkhxODNlWk1YMHZra0VKY1hlQlBEQS1BdzdDUkF2ZlRDa04yTllOdi1YaTBDQ3h6eDI3SG9ZaEVISGtGaXFERFY2aUE3WkZDNzdsMF91N09hTU1aU25HXzRiS21fQmNfQ2E0SnpR?oc=5",
-      "source": "ABC7 Los Angeles",
-      "publishedAt": "2027-01-01T00:28:29.000Z",
-      "latestAt": "2027-01-01T00:28:29.000Z",
-      "firstSeenAt": "2027-01-01T04:50:02.335Z",
-      "outlets": 1,
-      "outletNames": [
-        "ABC7 Los Angeles"
-      ],
       "score": 1.3
     },
     {
@@ -1922,6 +1867,54 @@
         "HT Tech"
       ],
       "score": 0.92
+    },
+    {
+      "id": "7c19103c5d98",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+      "url": "https://news.ycombinator.com/item?id=51150910",
+      "source": "news.ycombinator.com",
+      "publishedAt": "2027-01-01T19:22:16.000Z",
+      "latestAt": "2027-01-01T19:22:16.000Z",
+      "firstSeenAt": "2027-01-02T00:37:55.614Z",
+      "outlets": 1,
+      "outletNames": [
+        "news.ycombinator.com"
+      ],
+      "score": 0.91
+    },
+    {
+      "id": "650a3677b1ec",
+      "cat": "earth",
+      "kind": "news",
+      "title": "3.6-magnitude earthquake hits south of San Francisco, USGS says",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzdFTk9MVUs3bklLSGw3dkNUWHlQYnVSbGdYRHZvS0RkMkJSTGI3enlwa0ZiUzZ6V2dxd2tMSURValU3LWJyQU9oMThkVmNjWXpLQmxtQlpuazVEQXY5X0pRTG9oVGx1VmgyN2pleDV6WjhlNVlZeXhySUlWb29DdmRjRk9iZ3R4dkNIMTRQaw?oc=5",
+      "source": "KCRA",
+      "publishedAt": "2027-01-01T18:12:59.000Z",
+      "latestAt": "2027-01-01T18:12:59.000Z",
+      "firstSeenAt": "2027-01-02T00:37:55.614Z",
+      "outlets": 1,
+      "outletNames": [
+        "KCRA"
+      ],
+      "score": 0.89
+    },
+    {
+      "id": "59668476f441",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Spotify sees users reporting issues, offers fix",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pWWxCQ0h3QmZBRVlqVXNzMkphYk5KdHNjRXN1c2E0OFU0VGZMcVo2MFJENzVMUzhKSnBMV2lDTlM1UFM4Rng2RjNHeXR6TmJBN0JGaFg1QUpFc3hERW43X20zSjRfQQ?oc=5",
+      "source": "Mashable",
+      "publishedAt": "2027-01-01T17:03:06.000Z",
+      "latestAt": "2027-01-01T17:03:06.000Z",
+      "firstSeenAt": "2027-01-02T00:37:55.614Z",
+      "outlets": 1,
+      "outletNames": [
+        "Mashable"
+      ],
+      "score": 0.87
     },
     {
       "id": "6b365ce603e9",
