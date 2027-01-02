@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildTime": "2027-01-02T18:55:29.981Z",
+  "buildTime": "2027-01-02T19:10:34.335Z",
   "etDate": "2027-01-02",
-  "etStamp": "2027-01-02 13:55 ET",
+  "etStamp": "2027-01-02 14:10 ET",
   "score": 60,
   "fired": [
     "flights",
@@ -41,13 +41,13 @@
     "date": "2026-12-07",
     "score": 94
   },
-  "headlinesRead": 972,
-  "lastSuccessAt": "2027-01-02T18:55:29.981Z",
+  "headlinesRead": 964,
+  "lastSuccessAt": "2027-01-02T19:10:34.335Z",
   "rollingFallback": false,
   "cats": {
-    "flights": 12,
-    "hacks": 44,
-    "germs": 5,
+    "flights": 13,
+    "germs": 6,
+    "hacks": 42,
     "grid": 15,
     "earth": 4,
     "weather": 6,
@@ -85,7 +85,7 @@
         {
           "airport": "ASE",
           "hub": false,
-          "reason": "WIND"
+          "reason": "wind"
         }
       ],
       "nationwide": false,
@@ -185,57 +185,57 @@
   "sources": {
     "google": {
       "ok": true,
-      "count": 684,
+      "count": 686,
       "error": null,
-      "lastOkAt": "2027-01-02T18:55:29.981Z"
+      "lastOkAt": "2027-01-02T19:10:34.335Z"
     },
     "bing": {
       "ok": true,
-      "count": 251,
-      "error": null,
-      "lastOkAt": "2027-01-02T18:55:29.981Z"
+      "count": 241,
+      "error": "1 of 26 queries failed: feed has no channel (not an RSS response)",
+      "lastOkAt": "2027-01-02T19:10:34.335Z"
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "rate limited (HTTP 429)",
+      "error": "network error: UND_ERR_CONNECT_TIMEOUT",
       "lastOkAt": "2027-01-02T13:54:51.263Z"
     },
     "hn": {
       "ok": true,
       "count": 7,
       "error": null,
-      "lastOkAt": "2027-01-02T18:55:29.981Z"
+      "lastOkAt": "2027-01-02T19:10:34.335Z"
     },
     "usgs": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T18:55:29.981Z"
+      "lastOkAt": "2027-01-02T19:10:34.335Z"
     },
     "swpc": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T18:55:29.981Z"
+      "lastOkAt": "2027-01-02T19:10:34.335Z"
     },
     "jpl": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T18:55:29.981Z"
+      "lastOkAt": "2027-01-02T19:10:34.335Z"
     },
     "faa": {
       "ok": true,
       "count": 1,
       "error": null,
-      "lastOkAt": "2027-01-02T18:55:29.981Z"
+      "lastOkAt": "2027-01-02T19:10:34.335Z"
     },
     "status": {
       "ok": true,
       "count": 0,
       "error": null,
-      "lastOkAt": "2027-01-02T18:55:29.981Z"
+      "lastOkAt": "2027-01-02T19:10:34.335Z"
     },
     "x": {
       "ok": true,
@@ -248,13 +248,13 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T18:55:29.981Z"
+      "lastOkAt": "2027-01-02T19:10:34.335Z"
     },
     "topstories": {
       "ok": true,
       "count": 30,
       "error": null,
-      "lastOkAt": "2027-01-02T18:55:29.981Z"
+      "lastOkAt": "2027-01-02T19:10:34.335Z"
     }
   },
   "stories": [
@@ -326,26 +326,6 @@
         "nationwide": false,
         "reason": "thunderstorms"
       }
-    },
-    {
-      "id": "0c6ed6be62de",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Craftsman Automation and its subsidiary DR Axion India hit by a ransomware attack",
-      "url": "https://www.thehindubusinessline.com/info-tech/craftsman-automation-and-its-subsidiary-dr-axion-india-hit-by-a-ransomware-attack/article71883145.ece",
-      "source": "The Hindu BusinessLine",
-      "publishedAt": "2027-01-01T19:02:00.000Z",
-      "latestAt": "2027-01-02T11:32:38.000Z",
-      "firstSeenAt": "2027-01-02T10:09:19.077Z",
-      "outlets": 5,
-      "outletNames": [
-        "The Hindu BusinessLine",
-        "BusinessLine",
-        "CNBC TV18",
-        "TradingView",
-        "Moneycontrol"
-      ],
-      "score": 2.48
     },
     {
       "id": "be7635173e47",
@@ -436,6 +416,40 @@
       "score": 2
     },
     {
+      "id": "7cc3ab0ff170",
+      "cat": "grid",
+      "kind": "news",
+      "title": "CLIPPERS POSTCAST_ 2nd night of a back to back...Power outage on the floor Power outage on the show",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQR3ZjTVUzbkUyLVhEZ3ZRazBYZDFhUUdaN2RfeXBNWjQ0V0dDbzlGejBQXzlVTzMwempDSkdDRGlreXJlSDNyNEx4V1ZiVW82VUo2cDRlZ0NCOWhOVm9kVENfYUo1UDNpblR5eDdpdFJrcTlvNk9CT29sME9qYlAyM0VGMDJCdC1GaGM3X2NWYkNScjg2c2txMnR5WTV1N3N3TzRrdklzeFpqbDBCU29QM3RuOExfTkFjX1BDWElxRDBNcC1SbWdDUTBWRGJkNGVCOHVaZWJKU2t3Y3ZXUUtDSDBtRVk0MnZGSGVyS28xZ3NhMTZDMWNOWWRveGxleW9ETGx4TkdsMmcwOExhMHVlejctOFFRcDdoaHJQN3hPLXNOSEI4N0VzdTZIazVPaW8xZlNVNThfUm5iRDNWcDN4YQ?oc=5",
+      "source": "weareiowa.com",
+      "publishedAt": "2027-01-02T18:14:00.000Z",
+      "latestAt": "2027-01-02T18:18:15.000Z",
+      "firstSeenAt": "2027-01-02T18:25:30.232Z",
+      "outlets": 2,
+      "outletNames": [
+        "weareiowa.com",
+        "cbs19.tv"
+      ],
+      "score": 1.99
+    },
+    {
+      "id": "5b0a3198e4d4",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Cyberattack on Lithuanian government platform exposes data of 2.9M users",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXVfTGZfZjJDaTdnd3FLMzlyeHNsMUpQOXJCSGl3VEFaV19lWXZHMzdJSXVXNDdfU1M5Y0xXSXlJN29xVE83ck9GeGU4eF9nalpmWjBrN281YTg4WDEtM0lsSU5GTjlZYTZTcTF4VzhhN0dSR3VEVWNJZkxreGkwZGJ3SUZqeXlldTZjMVhxeFdFT2Vvbi1pWE54RU1KaVBkcGh1X1hZb1hDcVI0YVdkN0RGNNIBuAFBVV95cUxQdFdmdUdjNzBYcGY4elE2U1kxVVd5c2tpTWV0VWp6RU5XOTI5SXNUYmFNMEJhT1VCc3hVc0Z5QnRGakY0YnFiS0NqRG5oVkp4TXpMSGxmLTNuOWJZWGpLbjdZRmpJLU11STJDV2ZabV9Dc2tjY1d1ZWttbk9TRGtkMWtTdTRVUTdORG5vN3dFWmotZ3dhSVpwSTZhcnVwZm1lVGNubnEwVFZlcHFvVWJYYk1Ybkhsdl9W?oc=5",
+      "source": "A News",
+      "publishedAt": "2027-01-02T15:15:10.000Z",
+      "latestAt": "2027-01-02T17:04:41.000Z",
+      "firstSeenAt": "2027-01-02T15:25:02.934Z",
+      "outlets": 2,
+      "outletNames": [
+        "A News",
+        "Anadolu Ajansı"
+      ],
+      "score": 1.99
+    },
+    {
       "id": "343e073f86dd",
       "cat": "earth",
       "kind": "news",
@@ -485,23 +499,6 @@
         "www.pressenterprise.com"
       ],
       "score": 1.97
-    },
-    {
-      "id": "5c50d0c2e548",
-      "cat": "grid",
-      "kind": "news",
-      "title": "Power outage affects Loyalton , Portola and surrounding communities",
-      "url": "https://www.2news.com/news/local/power-outage-affects-loyalton-portola-and-surrounding-communities/article_f1e1fab4-f3f7-4602-ad19-893eae1e8eab.html",
-      "source": "2news.com",
-      "publishedAt": "2027-01-01T20:49:00.000Z",
-      "latestAt": "2027-01-01T21:15:00.000Z",
-      "firstSeenAt": "2027-01-01T22:19:04.201Z",
-      "outlets": 2,
-      "outletNames": [
-        "KTVN",
-        "2news.com"
-      ],
-      "score": 1.95
     },
     {
       "id": "sig:faa-stop:ASE:2027-01-02",
@@ -568,23 +565,6 @@
       "score": 3.13
     },
     {
-      "id": "5b0a3198e4d4",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Cyberattack on Lithuanian government platform exposes data of 2.9M users",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXVfTGZfZjJDaTdnd3FLMzlyeHNsMUpQOXJCSGl3VEFaV19lWXZHMzdJSXVXNDdfU1M5Y0xXSXlJN29xVE83ck9GeGU4eF9nalpmWjBrN281YTg4WDEtM0lsSU5GTjlZYTZTcTF4VzhhN0dSR3VEVWNJZkxreGkwZGJ3SUZqeXlldTZjMVhxeFdFT2Vvbi1pWE54RU1KaVBkcGh1X1hZb1hDcVI0YVdkN0RGNNIBuAFBVV95cUxQdFdmdUdjNzBYcGY4elE2U1kxVVd5c2tpTWV0VWp6RU5XOTI5SXNUYmFNMEJhT1VCc3hVc0Z5QnRGakY0YnFiS0NqRG5oVkp4TXpMSGxmLTNuOWJZWGpLbjdZRmpJLU11STJDV2ZabV9Dc2tjY1d1ZWttbk9TRGtkMWtTdTRVUTdORG5vN3dFWmotZ3dhSVpwSTZhcnVwZm1lVGNubnEwVFZlcHFvVWJYYk1Ybkhsdl9W?oc=5",
-      "source": "A News",
-      "publishedAt": "2027-01-02T15:15:10.000Z",
-      "latestAt": "2027-01-02T17:04:41.000Z",
-      "firstSeenAt": "2027-01-02T15:25:02.934Z",
-      "outlets": 2,
-      "outletNames": [
-        "A News",
-        "Anadolu Ajansı"
-      ],
-      "score": 1.99
-    },
-    {
       "id": "2cd36eee49b2",
       "cat": "hacks",
       "kind": "news",
@@ -617,6 +597,40 @@
         "London School of Business and Research (LSBR)"
       ],
       "score": 1.99
+    },
+    {
+      "id": "9a344a318c08",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "December Crypto Hack Losses Fall 25% to About $206 Million",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FVEFVRVdiOHRnNEpzM3hRRXN0em1EN1ItSGJUTlpHaFRGY080eFN4aVBFV2g1S1Awc1dXSlRUcUo2Ym02b1dXdmhGbW1SSTJGRG9aQ2psU0tzQUU?oc=5",
+      "source": "TOKENPOST",
+      "publishedAt": "2027-01-02T09:07:07.000Z",
+      "latestAt": "2027-01-02T15:57:27.000Z",
+      "firstSeenAt": "2027-01-02T09:24:29.662Z",
+      "outlets": 2,
+      "outletNames": [
+        "TOKENPOST",
+        "The Cryptonomist"
+      ],
+      "score": 1.99
+    },
+    {
+      "id": "5c50d0c2e548",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Power outage affects Loyalton , Portola and surrounding communities",
+      "url": "https://www.2news.com/news/local/power-outage-affects-loyalton-portola-and-surrounding-communities/article_f1e1fab4-f3f7-4602-ad19-893eae1e8eab.html",
+      "source": "2news.com",
+      "publishedAt": "2027-01-01T20:49:00.000Z",
+      "latestAt": "2027-01-01T21:15:00.000Z",
+      "firstSeenAt": "2027-01-01T22:19:04.201Z",
+      "outlets": 2,
+      "outletNames": [
+        "KTVN",
+        "2news.com"
+      ],
+      "score": 1.95
     },
     {
       "id": "c728e0f92223",
@@ -704,21 +718,21 @@
       "score": 1.68
     },
     {
-      "id": "b86f707be6a6",
-      "cat": "grid",
+      "id": "294e362170ff",
+      "cat": "germs",
       "kind": "news",
-      "title": "Tens of thousands left without power as extremely dangerous storm batters California",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYXVaOUdQMTRBOVhRaE5scHVvbFlsN3dfTEljdTR3TUhYLU1XVUVqd0JCX3o2cXhDWnNlNkFsMnhiVk1fQmRLTUxhZ2RaeU40b1czRGNGNV9rbUczWmlEOWJQdWRMVGpRRm9sZEdUVWZJVzlfMWNIVlNhb1dSUDdEWDdnbzc4aVhLRTBsQ2xKRHF0MnNOb3dpUHE5bWlBNnd6VlZaMVJpS0JjX3JHclpNZVlxdEM?oc=5",
-      "source": "New York Post",
-      "publishedAt": "2027-01-02T01:21:00.000Z",
-      "latestAt": "2027-01-02T03:01:00.000Z",
-      "firstSeenAt": "2027-01-02T17:40:19.036Z",
+      "title": "Costco recalls meatballs due to foreign material contamination",
+      "url": "https://dayton247now.com/news/local/costco-recalls-meatballs-due-to-foreign-material-contamination",
+      "source": "Dayton 24/7 Now",
+      "publishedAt": "2027-01-02T05:28:00.000Z",
+      "latestAt": "2027-01-02T18:32:04.000Z",
+      "firstSeenAt": "2027-01-02T19:10:34.335Z",
       "outlets": 2,
       "outletNames": [
-        "New York Post",
-        "AOL.com"
+        "Dayton 24/7 Now",
+        "WKEF"
       ],
-      "score": 1.46
+      "score": 1.54
     },
     {
       "id": "f2459e9e6cfa",
@@ -802,39 +816,6 @@
         "The HK HUB"
       ],
       "score": 1.25
-    },
-    {
-      "id": "ee0e0982ca04",
-      "cat": "weather",
-      "kind": "news",
-      "title": "Sunshine, near-record heat expected this week",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUjYzb016U3pjM1NycXROeHB6UUtjNllVeW84cDFBS0ZNM1VfVmZGRkRKbzRfYWhNUTBXWFZkR3EwVDJuSXhYVmF4SDJ2RGtPVndjand4aXoxeWQtdENjMW04bldHazV4Q1dHcE5DTEx4Q3plLUlfOFNObVY4Nk9VRXNlbzhpa1BFeUlhcVduWXRtMEN0VTlN?oc=5",
-      "source": "wach.com",
-      "publishedAt": "2027-01-02T06:21:41.000Z",
-      "latestAt": "2027-01-02T06:21:41.000Z",
-      "firstSeenAt": "2027-01-02T15:25:02.934Z",
-      "outlets": 1,
-      "outletNames": [
-        "wach.com"
-      ],
-      "score": 1.19
-    },
-    {
-      "id": "9a344a318c08",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "December Crypto Hack Losses Fall 25% to About $206 Million",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FVEFVRVdiOHRnNEpzM3hRRXN0em1EN1ItSGJUTlpHaFRGY080eFN4aVBFV2g1S1Awc1dXSlRUcUo2Ym02b1dXdmhGbW1SSTJGRG9aQ2psU0tzQUU?oc=5",
-      "source": "TOKENPOST",
-      "publishedAt": "2027-01-02T09:07:07.000Z",
-      "latestAt": "2027-01-02T15:57:27.000Z",
-      "firstSeenAt": "2027-01-02T09:24:29.662Z",
-      "outlets": 2,
-      "outletNames": [
-        "TOKENPOST",
-        "The Cryptonomist"
-      ],
-      "score": 1.99
     },
     {
       "id": "a451f6139f90",
@@ -938,6 +919,23 @@
         "Fortune"
       ],
       "score": 1.63
+    },
+    {
+      "id": "b86f707be6a6",
+      "cat": "grid",
+      "kind": "news",
+      "title": "Tens of thousands left without power as extremely dangerous storm batters California",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYXVaOUdQMTRBOVhRaE5scHVvbFlsN3dfTEljdTR3TUhYLU1XVUVqd0JCX3o2cXhDWnNlNkFsMnhiVk1fQmRLTUxhZ2RaeU40b1czRGNGNV9rbUczWmlEOWJQdWRMVGpRRm9sZEdUVWZJVzlfMWNIVlNhb1dSUDdEWDdnbzc4aVhLRTBsQ2xKRHF0MnNOb3dpUHE5bWlBNnd6VlZaMVJpS0JjX3JHclpNZVlxdEM?oc=5",
+      "source": "New York Post",
+      "publishedAt": "2027-01-02T01:21:00.000Z",
+      "latestAt": "2027-01-02T03:01:00.000Z",
+      "firstSeenAt": "2027-01-02T17:40:19.036Z",
+      "outlets": 2,
+      "outletNames": [
+        "New York Post",
+        "AOL.com"
+      ],
+      "score": 1.46
     },
     {
       "id": "a8c83cc187b1",
@@ -1085,6 +1083,38 @@
       "score": 1.2
     },
     {
+      "id": "ee0e0982ca04",
+      "cat": "weather",
+      "kind": "news",
+      "title": "Sunshine, near-record heat expected this week",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUjYzb016U3pjM1NycXROeHB6UUtjNllVeW84cDFBS0ZNM1VfVmZGRkRKbzRfYWhNUTBXWFZkR3EwVDJuSXhYVmF4SDJ2RGtPVndjand4aXoxeWQtdENjMW04bldHazV4Q1dHcE5DTEx4Q3plLUlfOFNObVY4Nk9VRXNlbzhpa1BFeUlhcVduWXRtMEN0VTlN?oc=5",
+      "source": "wach.com",
+      "publishedAt": "2027-01-02T06:21:41.000Z",
+      "latestAt": "2027-01-02T06:21:41.000Z",
+      "firstSeenAt": "2027-01-02T15:25:02.934Z",
+      "outlets": 1,
+      "outletNames": [
+        "wach.com"
+      ],
+      "score": 1.19
+    },
+    {
+      "id": "e2ab7a6e7751",
+      "cat": "internet",
+      "kind": "news",
+      "title": "Holly Hill under boil water advisory after major valve failure cuts water to entire town",
+      "url": "https://www.yahoo.com/news/articles/holly-hill-under-boil-water-164233500.html",
+      "source": "Yahoo",
+      "publishedAt": "2027-01-02T08:42:00.000Z",
+      "latestAt": "2027-01-02T08:42:00.000Z",
+      "firstSeenAt": "2027-01-02T19:10:34.335Z",
+      "outlets": 1,
+      "outletNames": [
+        "Yahoo"
+      ],
+      "score": 1.16
+    },
+    {
       "id": "ccb4ccfa12f8",
       "cat": "internet",
       "kind": "news",
@@ -1149,18 +1179,50 @@
       "score": 1.02
     },
     {
-      "id": "7cc3ab0ff170",
-      "cat": "grid",
+      "id": "ea9b5976c64a",
+      "cat": "hacks",
       "kind": "news",
-      "title": "CLIPPERS POSTCAST_ 2nd night of a back to back...Power outage on the floor Power outage on the show",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQR3ZjTVUzbkUyLVhEZ3ZRazBYZDFhUUdaN2RfeXBNWjQ0V0dDbzlGejBQXzlVTzMwempDSkdDRGlreXJlSDNyNEx4V1ZiVW82VUo2cDRlZ0NCOWhOVm9kVENfYUo1UDNpblR5eDdpdFJrcTlvNk9CT29sME9qYlAyM0VGMDJCdC1GaGM3X2NWYkNScjg2c2txMnR5WTV1N3N3TzRrdklzeFpqbDBCU29QM3RuOExfTkFjX1BDWElxRDBNcC1SbWdDUTBWRGJkNGVCOHVaZWJKU2t3Y3ZXUUtDSDBtRVk0MnZGSGVyS28xZ3NhMTZDMWNOWWRveGxleW9ETGx4TkdsMmcwOExhMHVlejctOFFRcDdoaHJQN3hPLXNOSEI4N0VzdTZIazVPaW8xZlNVNThfUm5iRDNWcDN4YQ?oc=5",
-      "source": "weareiowa.com",
-      "publishedAt": "2027-01-02T18:14:00.000Z",
-      "latestAt": "2027-01-02T18:14:00.000Z",
-      "firstSeenAt": "2027-01-02T18:25:30.232Z",
+      "title": "Hackers used AI agents to steal over 23,900 WhatsApp Business keys, CloudSEK says",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZDZJYy1hMDVNRWdFN1VlQVNVX2FtVnNiLTRYcG9LS2tkVGsyZjM5ZXg2enJ1WUhJWnBJaXljdGwwQzZpTW1tUEZSR3hNLUFYTWFlTHcyTVdfOWp3eUFnX2JRal80Q1RyZDc5NVBHaWpYYnJobk8yY3BNOFRoTF9HZVZLaEpTRVlNVE5XdVp1V3BWVGxUY3dJTlloMW9QanQ3UWRrbjJCQm51UQ?oc=5",
+      "source": "Arageek",
+      "publishedAt": "2027-01-02T19:06:50.000Z",
+      "latestAt": "2027-01-02T19:06:50.000Z",
+      "firstSeenAt": "2027-01-02T19:10:34.335Z",
       "outlets": 1,
       "outletNames": [
-        "weareiowa.com"
+        "Arageek"
+      ],
+      "score": 1
+    },
+    {
+      "id": "127c47393aae",
+      "cat": "flights",
+      "kind": "news",
+      "title": "Iraq to keep its airspace closed for another 72 hours",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWVlETFNsVzhYclVlVFBnWFl6VDU1aEh2UWdNcEM4ajl3Uk1acUFNOFJqTm1zY1QzOHN1Y0FwSEVobXAzQ1FldFNzTS1sT1ZDUjU0T0h5LVFidGFRcDllTm90VnpFUC05ak9QS1FLekJMQ1RIS3Zwb0loX2dnVWNxcUVwMkZiR1dEaTRv?oc=5",
+      "source": "Apa.az",
+      "publishedAt": "2027-01-02T19:06:00.000Z",
+      "latestAt": "2027-01-02T19:06:00.000Z",
+      "firstSeenAt": "2027-01-02T19:10:34.335Z",
+      "outlets": 1,
+      "outletNames": [
+        "Apa.az"
+      ],
+      "score": 1
+    },
+    {
+      "id": "3d02e542e6f1",
+      "cat": "hacks",
+      "kind": "news",
+      "title": "Accor Data Breach: What Was Exposed and What Guests Should Do",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tVzVCOVRRMmxVam5nTVF3MHpjLXhaZGVENUN6LTJnUHNRN1VUSVVqTHMwY1VXenpyemgxOGVfcHo4TXA4eDB5aFZzWlphRHFETmxxSVIxMWhFUVBO?oc=5",
+      "source": "Digital Boom",
+      "publishedAt": "2027-01-02T18:54:16.000Z",
+      "latestAt": "2027-01-02T18:54:16.000Z",
+      "firstSeenAt": "2027-01-02T19:10:34.335Z",
+      "outlets": 1,
+      "outletNames": [
+        "Digital Boom"
       ],
       "score": 1
     },
@@ -1729,54 +1791,6 @@
       "score": 1
     },
     {
-      "id": "cf9de73f5720",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers take 1.3 million euros from Czech bank accounts",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWh4ZFBDelNiWnBpZy1yX0dSNHNFQWRlODcyT3VJNXFpX3pEWGdFcU5VTDE0ZFJIZ1RaemNXb0k0RHlIaFN0WWtWdDZzcmVJZEhxQkxtbEFlN1l5NUdfVk5FaXpDdnNSUmJkbFVKMUllS0VJRFhvQUxZVUpQNnlHM3lTX3NyVldheGhIaFlNWnNoQm9QTlo5UTl2Q1g5NndtZ2p5UFNzclFWTEc5Y1R4dmRNTQ?oc=5",
-      "source": "Revolution Radio",
-      "publishedAt": "2027-01-02T05:39:01.000Z",
-      "latestAt": "2027-01-02T11:35:03.000Z",
-      "firstSeenAt": "2027-01-02T05:53:38.176Z",
-      "outlets": 1,
-      "outletNames": [
-        "Revolution Radio"
-      ],
-      "score": 1
-    },
-    {
-      "id": "2d0e259caf77",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Banks’ new No. 1 priority: Keeping hackers out, whatever it costs",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFozdlBxbjVIelZicVh2bE1rVXJ4TUdhU0dvZlU1ZWRNSVlySEMtMUlFUEZ0TTB1Y2g2TXB1b3luZWhndmVGcnB4VTNFWk9tODRKczRNNmZZZjd1NkVUc1lwVDdkWE1IRjBjNWpEby0xdWNrcUJlV016WEhUU2xvRmhqZTIydVE?oc=5",
-      "source": "ARYnews.tv",
-      "publishedAt": "2027-01-02T05:16:07.000Z",
-      "latestAt": "2027-01-02T05:16:07.000Z",
-      "firstSeenAt": "2027-01-02T05:23:33.315Z",
-      "outlets": 1,
-      "outletNames": [
-        "ARYnews.tv"
-      ],
-      "score": 1
-    },
-    {
-      "id": "bdbd644b7529",
-      "cat": "hacks",
-      "kind": "news",
-      "title": "Hackers Take Over Nicaragua's Pro-Government El 19 Digital With Threat to Ortega and Murillo",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmJ6aHFVUERwU3E5YnBsOWdlWEFsbHhvNGNmVlRlYWNpSnU0dVZrTUNuZ0wzZmw5RFBQZmwzaGJQeURFaHVSTno4SW94NWw5OG9WeGQ3b25JZW9EMWYtUnlXNFpZT2hPMTU3TFhlQTdENXBuMk9XaXktWl9sR3JxTFQzc0U4bTR0N1FF?oc=5",
-      "source": "Latin Times",
-      "publishedAt": "2027-01-02T04:56:41.000Z",
-      "latestAt": "2027-01-02T04:56:41.000Z",
-      "firstSeenAt": "2027-01-02T05:08:32.484Z",
-      "outlets": 1,
-      "outletNames": [
-        "Latin Times"
-      ],
-      "score": 1
-    },
-    {
       "id": "c06c90a4c3bc",
       "cat": "markets",
       "kind": "news",
@@ -1919,22 +1933,6 @@
         "The Chosun Ilbo on MSN"
       ],
       "score": 0.84
-    },
-    {
-      "id": "59668476f441",
-      "cat": "internet",
-      "kind": "news",
-      "title": "Spotify sees users reporting issues, offers fix",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pWWxCQ0h3QmZBRVlqVXNzMkphYk5KdHNjRXN1c2E0OFU0VGZMcVo2MFJENzVMUzhKSnBMV2lDTlM1UFM4Rng2RjNHeXR6TmJBN0JGaFg1QUpFc3hERW43X20zSjRfQQ?oc=5",
-      "source": "Mashable",
-      "publishedAt": "2027-01-02T01:28:44.000Z",
-      "latestAt": "2027-01-02T01:28:44.000Z",
-      "firstSeenAt": "2027-01-02T18:10:24.370Z",
-      "outlets": 1,
-      "outletNames": [
-        "Mashable"
-      ],
-      "score": 0.72
     }
   ]
 }
